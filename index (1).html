@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="R∞">
+<meta name="theme-color" content="#0a0a0a">
+<title>R∞ Network</title>
+<link id="touchIcon" rel="apple-touch-icon">
+<script src="https://unpkg.com/globe.gl@2.27.2/dist/globe.gl.min.js"></script>
+<script src="https://unpkg.com/force-graph@1.43.5/dist/force-graph.min.js"></script>
+<style>
+:root,[data-theme=noir]{--bg:#0a0a0a;--card:#161616;--line:#2a2a2a;--txt:#f2f2f2;--mut:#9a9a9a;--acc:#e5383b;--ok:#2ec27e;--late:#ff9f1c}
+[data-theme=esmeralda]{--bg:#06281e;--card:#0d3b2c;--line:#1f5a45;--txt:#f5efd9;--mut:#b7c4a8;--acc:#d4af37;--ok:#7bd389;--late:#e07a5f}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,Helvetica,sans-serif;padding:env(safe-area-inset-top) 0 90px;transition:background .3s,color .3s}
+header{display:flex;align-items:center;gap:10px;padding:12px 14px;flex-wrap:wrap}
+header canvas{width:38px;height:38px;border-radius:9px}
+header h1{font-size:19px}
+.hright{margin-left:auto;display:flex;align-items:flex-start;gap:6px}
+.hright small{display:block;color:var(--mut);font-size:10px;margin-top:3px;text-align:right}
+.view{display:none;padding:0 14px}.view.on{display:block}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:var(--card);border-radius:14px;padding:14px}
+.tile b{font-size:30px;color:var(--acc);display:block}
+.tile span{font-size:12px;color:var(--mut)}
+.card{background:var(--card);border-radius:14px;padding:14px;margin-top:12px}
+.card h3{font-size:14px;color:var(--mut);margin-bottom:8px}
+.bar{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px}
+.bar i{display:block;height:10px;background:var(--acc);border-radius:5px}
+#globe{height:300px;border-radius:14px;overflow:hidden;margin-top:8px;background:var(--card)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+.chip{flex:none;padding:6px 12px;border-radius:20px;background:var(--card);color:var(--txt);border:1px solid var(--line);font-size:13px}
+.chip.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.due{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tabs .chip{flex:1;text-align:center;padding:6px 4px;font-size:12px}
+#pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}
+.page{flex:none;width:100%;scroll-snap-align:start}
+.row{display:flex;align-items:center;justify-content:space-between;background:var(--card);border-radius:12px;padding:12px;margin-bottom:8px;border-left:4px solid var(--ok)}
+.row.late{border-left-color:var(--late)}
+.row small{color:var(--mut);display:block;font-size:12px}
+.btn{background:var(--acc);color:var(--bg);border:none;border-radius:10px;padding:9px 13px;font-weight:600;font-size:13px}
+.btn.ghost{background:var(--card);color:var(--txt);border:1px solid var(--line)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:10px 0 calc(10px + env(safe-area-inset-bottom));z-index:10}
+nav button{flex:1;background:none;border:none;color:var(--mut);font-size:13px}
+nav button.on{color:var(--acc);font-weight:600}
+input,select{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-size:16px;margin:4px 0 10px}
+#v-net{padding:0;position:relative}
+#modeBtn{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:5}
+#netCard{display:none;position:fixed;left:14px;right:14px;bottom:90px;z-index:6}
+#nag{display:none;border:1px solid var(--late);justify-content:space-between;align-items:center;gap:8px}
+.msg{color:var(--mut);font-size:13px;padding:20px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <canvas id="logo" width="180" height="180"></canvas>
+  <h1>R∞ Network</h1>
+  <div class="hright">
+    <button class="btn ghost" id="themeBtn">◐</button>
+    <div><button class="btn ghost" id="saveTag">Guardado ✓</button><small id="upd"></small></div>
+  </div>
+</header>
+
+<section id="v-dash" class="view on">
+  <div class="card" id="nag"></div>
+  <div class="tiles" style="margin-top:12px">
+    <div class="tile"><b id="kTotal">0</b><span>Contactos</span></div>
+    <div class="tile"><b id="kYtd">0</b><span>Nuevos este año</span></div>
+    <div class="tile"><b id="kDue">0</b><span>Hablar antes de fin de año</span></div>
+    <div class="tile"><b id="kGoal">0/100</b><span>Meta Acquaintance</span></div>
+  </div>
+  <div class="card"><h3>Hablar lo antes posible</h3><div id="dueList"></div></div>
+  <div class="card"><h3>Por capa</h3><div id="layerBars"></div></div>
+  <div class="chips" id="flagStrip"></div>
+  <div id="globe"></div>
+  <div class="chips" id="areaChips"></div>
+  <div class="chips" id="layerChips"></div>
+</section>
+
+<section id="v-net" class="view">
+  <button class="btn" id="modeBtn"></button>
+  <div id="net"></div>
+  <div class="card" id="netCard"></div>
+</section>
+
+<section id="v-list" class="view">
+  <div class="tabs" id="tabs"></div>
+  <div id="pages"></div>
+</section>
+
+<section id="v-add" class="view">
+  <div class="card">
+    <h3>Nuevo contacto</h3>
+    <input id="fName" placeholder="Nombre">
+    <select id="selLayer"></select>
+    <select id="selArea"></select>
+    <input id="fCountry" placeholder="País (ej. Nicaragua, Brasil, USA)">
+    <select id="fTie"><option>Weak</option><option>Strong</option><option>Bridge</option><option>Hub</option></select>
+    <button class="btn" id="addBtn">Guardar contacto</button>
+  </div>
+  <div class="card">
+    <h3>Respaldo</h3>
+    <button class="btn" id="bkBtn">Respaldar por correo (Excel)</button>
+    <button class="btn ghost" id="exportBtn" style="margin-top:8px">Exportar respaldo completo (JSON)</button>
+  </div>
+  <div class="card">
+    <h3>Importar / restaurar</h3>
+    <p style="font-size:12px;color:var(--mut);margin-bottom:8px">CSV con columnas: Nombre, Capa, Area, Pais, Tie, Ultima, Creado. O un respaldo .json.</p>
+    <input type="file" id="importFile" accept=".csv,.json,text/csv,application/json">
+  </div>
+</section>
+
+<nav>
+  <button data-v="dash" class="on">Dashboard</button>
+  <button data-v="net">Red</button>
+  <button data-v="list">Contactos</button>
+  <button data-v="add">Agregar</button>
+</nav>
+
+<script>
+// ================= CONFIG =================
+const CADENCE = {Core:30, Close:30, Acquaintance:90, Wide:365};          // días entre contactos
+const LAYER_GOAL = {Core:15, Close:35, Acquaintance:100, Wide:0};        // 0 = sin meta
+const AREA_GOAL = {'Agricultura Nicaragua':30,'Business & Finance':20,'Dairy processing':15,
+  'Import/Export & logistics':15,'Wildcards':10,'Irrigation':5,'Aviation':5,'Estado':0,'Amigos':0};
+const LAYERS = Object.keys(CADENCE), AREAS = Object.keys(AREA_GOAL);
+const DIST = {Core:60, Close:95, Acquaintance:140, Wide:190};
+const K = {db:'rnet.v1', upd:'rnet.updated', theme:'rnet.theme', bk:'rnet.lastBackup'};
+const strip = s => (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').trim().toLowerCase();
+const ALIASES = {'brasil':'Brazil','estados unidos':'United States of America','usa':'United States of America',
+  'eeuu':'United States of America','ee.uu.':'United States of America','us':'United States of America',
+  'mexico':'Mexico','espana':'Spain','panama':'Panama','peru':'Peru','alemania':'Germany','francia':'France',
+  'italia':'Italy','reino unido':'United Kingdom','inglaterra':'United Kingdom','japon':'Japan','canada':'Canada',
+  'holanda':'Netherlands','paises bajos':'Netherlands','suiza':'Switzerland','republica dominicana':'Dominican Republic',
+  'belice':'Belize','suecia':'Sweden','noruega':'Norway','dinamarca':'Denmark','belgica':'Belgium'};
+let ADMIN_BY_NORM = {}, ISO_BY_ADMIN = {};
+const countryKey = n => ALIASES[strip(n)] || ADMIN_BY_NORM[strip(n)] || (n||'').trim();
+
+// ================= DATOS =================
+const $ = id => document.getElementById(id);
+let db = []; try { db = JSON.parse(localStorage.getItem(K.db) || '[]'); } catch(e) { db = []; }
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,7);
+const today = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset()*6e4).toISOString().slice(0,10); };
+const daysSince = d => d ? Math.floor((Date.now() - new Date(d + 'T00:00')) / 864e5) : 9999;
+const cad = c => CADENCE[c.layer] || 365;
+const isLate = c => daysSince(c.last) > cad(c);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+
+function save(){
+  db.forEach(c => { c.history = c.history || [];
+    if (c.last && c.history[c.history.length-1] !== c.last) c.history.push(c.last); });
+  try {
+    localStorage.setItem(K.db, JSON.stringify(db));
+    localStorage.setItem(K.upd, new Date().toISOString());
+    showSaved();
+  } catch(e) { $('saveTag').textContent = 'Guardar ⚠'; alert('No se pudo guardar: ' + e.message); }
+}
+function showSaved(){
+  $('saveTag').textContent = 'Guardado ✓'; $('saveTag').style.color = 'var(--ok)';
+  const u = localStorage.getItem(K.upd);
+  $('upd').textContent = u ? 'Últ. act.: ' + new Date(u).toLocaleString('es',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}) : 'Sin cambios aún';
+}
+$('saveTag').onclick = () => { try { localStorage.setItem(K.db, JSON.stringify(db)); } catch(e){} showSaved(); ding(); };
+window.addEventListener('pagehide', () => { try { localStorage.setItem(K.db, JSON.stringify(db)); } catch(e){} });
+
+// ================= TEMA + LOGO =================
+const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function hexA(h, a){ const n = parseInt((h||'#ffffff').slice(1),16); return `rgba(${n>>16},${n>>8&255},${n&255},${a})`; }
+function drawLogo(){
+  const cv = $('logo'), x = cv.getContext('2d'), s = cv.width;
+  x.clearRect(0,0,s,s); x.fillStyle = cssVar('--bg'); x.fillRect(0,0,s,s);
+  x.fillStyle = cssVar('--acc'); x.font = `bold ${s*0.62}px -apple-system,Helvetica`;
+  x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('R', s*0.42, s*0.46);
+  x.strokeStyle = cssVar('--txt'); x.lineWidth = s*0.045; x.beginPath();
+  for (let t = 0; t <= Math.PI*2 + 0.05; t += 0.05) { const k = 1 + Math.sin(t)**2;
+    const px = s*0.72 + s*0.16*Math.cos(t)/k, py = s*0.78 + s*0.16*Math.sin(t)*Math.cos(t)/k;
+    t ? x.lineTo(px,py) : x.moveTo(px,py); }
+  x.stroke();
+  try { $('touchIcon').href = cv.toDataURL('image/png'); } catch(e){}
+}
+function applyTheme(t){
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem(K.theme, t); } catch(e){}
+  $('themeBtn').textContent = t === 'noir' ? '◐ Esmeralda' : '◐ Noir';
+  document.querySelector('meta[name=theme-color]').setAttribute('content', cssVar('--bg'));
+  drawLogo();
+  if (globe) { globe.backgroundColor(cssVar('--card')); paintGlobe(); }
+  if (net) net.backgroundColor(cssVar('--bg'));
+}
+$('themeBtn').onclick = () => applyTheme(document.documentElement.dataset.theme === 'noir' ? 'esmeralda' : 'noir');
+
+// ================= SONIDO =================
+let ac;
+function ding(){
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    [880, 1320].forEach((f,i) => { const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + i*0.12;
+      o.frequency.value = f; g.gain.setValueAtTime(0.25,t); g.gain.exponentialRampToValueAtTime(0.001,t+0.25);
+      o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t+0.25); });
+  } catch(e){}
+}
+function hable(c){ c.last = today(); save(); ding(); }
+
+// ================= NAVEGACIÓN =================
+let view = 'dash';
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  view = b.dataset.v;
+  document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + view));
+  render();
+});
+function render(){ ({dash:renderDash, net:renderNet, list:renderList, add:()=>{}})[view](); }
+
+// ================= BANDERAS =================
+const flag = iso => iso && /^[A-Z]{2}$/.test(iso) ? String.fromCodePoint(...[...iso].map(c => 127397 + c.charCodeAt())) : '🏳️';
+const flagOf = country => country ? flag(ISO_BY_ADMIN[countryKey(country)]) : '';
+
+// ================= DASHBOARD =================
+let fArea = null, fLayer = null, globe = null, countries = [];
+const filtered = () => db.filter(c => (!fArea || c.area === fArea) && (!fLayer || c.layer === fLayer));
+function renderDash(){
+  const y = new Date().getFullYear();
+  const toYearEnd = Math.max(0, Math.ceil((new Date(y,11,31) - Date.now()) / 864e5));
+  $('kTotal').textContent = db.length;
+  $('kYtd').textContent = '+' + db.filter(c => (c.created||'').startsWith(String(y))).length;
+  $('kDue').textContent = db.filter(c => daysSince(c.last) + toYearEnd > cad(c)).length;
+  $('kGoal').textContent = db.filter(c => c.layer === 'Acquaintance').length + '/100';
+  const due = db.filter(isLate).sort((a,b) => (daysSince(b.last)-cad(b)) - (daysSince(a.last)-cad(a))).slice(0,5);
+  $('dueList').innerHTML = due.map(c => `<div class="due"><span>${flagOf(c.country)} ${esc(c.name)}</span><span style="color:var(--late)">${c.last ? daysSince(c.last)+' días' : 'nunca'}</span></div>`).join('')
+    || '<small style="color:var(--mut)">Todo al día 👌</small>';
+  const max = Math.max(1, ...LAYERS.map(l => db.filter(c => c.layer === l).length));
+  $('layerBars').innerHTML = LAYERS.map(l => { const n = db.filter(c => c.layer === l).length, g = LAYER_GOAL[l];
+    return `<div class="bar"><span style="width:95px">${l}</span><i style="width:${n/max*55}%"></i>${n}${g ? '/'+g : ''}</div>`; }).join('');
+  chips($('areaChips'), AREAS, fArea, v => { fArea = v; renderDash(); });
+  chips($('layerChips'), LAYERS, fLayer, v => { fLayer = v; renderDash(); });
+  showNag();
+  initGlobe();
+}
+function chips(el, items, cur, cb){
+  el.innerHTML = ['Todos', ...items].map(i => `<button class="chip ${(cur||'Todos') === i ? 'on' : ''}">${esc(i)}</button>`).join('');
+  el.querySelectorAll('button').forEach(b => b.onclick = () => cb(b.textContent === 'Todos' ? null : b.textContent));
+}
+
+// ================= GLOBO 3D =================
+function activeSet(){ return new Set(filtered().map(c => countryKey(c.country)).filter(Boolean)); }
+function centerOf(f){
+  const g = f.geometry, polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+  const ring = polys.map(p => p[0]).sort((a,b) => b.length - a.length)[0];
+  return {lng: ring.reduce((s,p) => s+p[0], 0)/ring.length, lat: ring.reduce((s,p) => s+p[1], 0)/ring.length};
+}
+function paintGlobe(){
+  const on = activeSet(), acc = cssVar('--acc');
+  const pts = countries.filter(f => on.has(f.properties.ADMIN)).map(f => ({...centerOf(f),
+    iso: ISO_BY_ADMIN[f.properties.ADMIN], n: filtered().filter(c => countryKey(c.country) === f.properties.ADMIN).length}));
+  $('flagStrip').innerHTML = pts.slice().sort((a,b) => b.n - a.n).map(p => `<span class="chip">${flag(p.iso)} ${p.n}</span>`).join('');
+  if (!globe) return;
+  globe.polygonCapColor(d => on.has(d.properties.ADMIN) ? hexA(acc,.9) : 'rgba(255,255,255,0.06)')
+       .polygonAltitude(d => on.has(d.properties.ADMIN) ? 0.04 : 0.005)
+       .htmlElementsData(pts).htmlAltitude(0.07).htmlElement(d => {
+         const el = document.createElement('div');
+         el.style.cssText = 'font-size:22px;text-shadow:0 0 6px #000;pointer-events:none';
+         el.textContent = flag(d.iso); return el; });
+}
+function initGlobe(){
+  if (globe) return paintGlobe();
+  const el = $('globe');
+  if (typeof Globe === 'undefined') { el.innerHTML = '<div class="msg">El globo necesita internet para cargar.</div>'; return; }
+  globe = Globe()(el).width(el.clientWidth).height(300).backgroundColor(cssVar('--card'))
+    .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-dark.jpg')
+    .polygonSideColor(() => 'rgba(0,0,0,0)').polygonStrokeColor(() => '#333')
+    .polygonLabel(d => `${flag(ISO_BY_ADMIN[d.properties.ADMIN])} ${d.properties.ADMIN}: ${db.filter(c => countryKey(c.country) === d.properties.ADMIN).length}`);
+  globe.controls().autoRotate = true; globe.controls().autoRotateSpeed = 0.6;
+  fetch('https://raw.githubusercontent.com/vasturiano/globe.gl/master/example/datasets/ne_110m_admin_0_countries.geojson')
+    .then(r => r.json()).then(g => {
+      countries = g.features;
+      countries.forEach(f => { const p = f.properties;
+        ISO_BY_ADMIN[p.ADMIN] = (p.ISO_A2_EH && p.ISO_A2_EH !== '-99') ? p.ISO_A2_EH : p.ISO_A2;
+        ADMIN_BY_NORM[strip(p.ADMIN)] = p.ADMIN; });
+      globe.polygonsData(countries); paintGlobe();
+      if (view === 'list') renderList();
+    }).catch(() => {});
+}
+
+// ================= RED: PULPO (TATUAJE FAR CRY 3) =================
+let net = null, netMode = 'capa';
+const MAX_LOCKED = 12;
+function setModeLabel(){ $('modeBtn').textContent = netMode === 'capa' ? 'Vista: Cercanía ⇄ Área' : 'Vista: Área ⇄ Cercanía'; }
+$('modeBtn').onclick = () => { netMode = netMode === 'capa' ? 'area' : 'capa'; setModeLabel(); renderNet(); };
+setModeLabel();
+function netData(){
+  const people = filtered(), byCapa = netMode === 'capa';
+  const groups = byCapa ? LAYERS : AREAS, goals = byCapa ? LAYER_GOAL : AREA_GOAL;
+  const keyOf = c => byCapa ? c.layer : (c.area || 'Sin área');
+  const nodes = [{id:'me', kind:'me', fx:0, fy:0}], links = [];
+  groups.concat(byCapa ? [] : ['Sin área']).forEach(g => {
+    const mine = people.filter(c => keyOf(c) === g), goal = goals[g] || 0;
+    if (!mine.length && !goal) return;
+    nodes.push({id:'h:'+g, kind:'hub', label:g, have:mine.length, goal});
+    links.push({source:'me', target:'h:'+g, kind:'arm', done: goal ? mine.length/goal : 1});
+    mine.forEach(c => { nodes.push({id:c.id, kind:'person', c}); links.push({source:'h:'+g, target:c.id, layer:c.layer}); });
+    for (let i = 0; i < Math.min(MAX_LOCKED, Math.max(0, goal - mine.length)); i++) {
+      nodes.push({id:'x:'+g+':'+i, kind:'locked'}); links.push({source:'h:'+g, target:'x:'+g+':'+i, kind:'locked'}); }
+  });
+  return {nodes, links};
+}
+function drawNode(n, ctx, k){
+  const acc = cssVar('--acc'), txt = cssVar('--txt'), mut = cssVar('--mut');
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  if (n.kind === 'me') { const s = 50; ctx.save(); ctx.beginPath(); ctx.arc(n.x,n.y,s/2,0,2*Math.PI); ctx.clip();
+    ctx.drawImage($('logo'), n.x-s/2, n.y-s/2, s, s); ctx.restore();
+    ctx.strokeStyle = acc; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(n.x,n.y,s/2,0,2*Math.PI); ctx.stroke(); return; }
+  if (n.kind === 'hub') { const r = 16, p = n.goal ? Math.min(1, n.have/n.goal) : 1;
+    ctx.lineWidth = 4; ctx.strokeStyle = hexA(acc,.2); ctx.beginPath(); ctx.arc(n.x,n.y,r,0,2*Math.PI); ctx.stroke();
+    ctx.strokeStyle = acc; ctx.beginPath(); ctx.arc(n.x,n.y,r,-Math.PI/2,-Math.PI/2+p*2*Math.PI); ctx.stroke();
+    ctx.fillStyle = p >= 1 ? acc : cssVar('--card'); ctx.beginPath(); ctx.arc(n.x,n.y,r-4,0,2*Math.PI); ctx.fill();
+    ctx.fillStyle = p >= 1 ? cssVar('--bg') : txt; ctx.font = 'bold 9px -apple-system';
+    ctx.fillText(n.goal ? `${n.have}/${n.goal}` : n.have, n.x, n.y);
+    ctx.fillStyle = txt; ctx.font = `bold ${12/k}px -apple-system`; ctx.fillText(n.label, n.x, n.y - r - 10/k); return; }
+  if (n.kind === 'locked') { ctx.setLineDash([2,2]); ctx.strokeStyle = hexA(mut,.6); ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.arc(n.x,n.y,4,0,2*Math.PI); ctx.stroke(); ctx.setLineDash([]); return; }
+  const r = {Core:7, Close:6, Acquaintance:5, Wide:4}[n.c.layer] || 4;
+  ctx.shadowColor = acc; ctx.shadowBlur = 8;
+  ctx.fillStyle = isLate(n.c) ? cssVar('--late') : txt; ctx.beginPath(); ctx.arc(n.x,n.y,r,0,2*Math.PI); ctx.fill();
+  ctx.shadowBlur = 0;
+  if (k > 1.4) { ctx.fillStyle = mut; ctx.font = `${10/k}px -apple-system`; ctx.fillText(flagOf(n.c.country) + ' ' + n.c.name, n.x, n.y + r + 9/k); }
+}
+function showCard(c){
+  const card = $('netCard'); card.style.display = 'block';
+  card.innerHTML = `<h3>${esc(c.layer)} · ${esc(c.area)}</h3><div style="display:flex;justify-content:space-between;align-items:center">
+    <div><b>${flagOf(c.country)} ${esc(c.name)}</b><small style="display:block;color:var(--mut)">${esc(c.country)} · última: ${c.last || 'nunca'} · ${(c.history||[]).length} veces</small></div>
+    <button class="btn" id="netHable">Hablé</button></div>`;
+  $('netHable').onclick = () => { hable(c); showCard(c); };
+}
+function renderNet(){
+  const el = $('net');
+  el.style.height = (window.innerHeight - 170) + 'px';
+  if (typeof ForceGraph === 'undefined') { el.innerHTML = '<div class="msg">La red necesita internet para cargar.</div>'; return; }
+  if (!net) {
+    net = ForceGraph()(el).width(el.clientWidth).height(el.clientHeight)
+      .nodeCanvasObject(drawNode)
+      .nodePointerAreaPaint((n, color, ctx) => { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(n.x,n.y,n.kind==='me'?25:10,0,2*Math.PI); ctx.fill(); })
+      .linkCurvature(l => l.kind === 'arm' ? 0.25 : 0.4)
+      .linkLineDash(l => l.kind === 'locked' ? [2,3] : null)
+      .linkColor(l => l.kind === 'locked' ? hexA(cssVar('--mut'),.25) : hexA(cssVar('--acc'), l.kind === 'arm' ? .85 : .4))
+      .linkWidth(l => l.kind === 'arm' ? 3 + 5*Math.min(1, l.done) : 1.2)
+      .linkDirectionalParticles(l => l.kind === 'arm' ? 3 : l.kind === 'locked' ? 0 : 1)
+      .linkDirectionalParticleSpeed(0.004)
+      .linkDirectionalParticleColor(() => cssVar('--txt'))
+      .onNodeClick(n => n.kind === 'person' ? showCard(n.c) : ($('netCard').style.display = 'none'))
+      .onBackgroundClick(() => $('netCard').style.display = 'none');
+    net.d3Force('link').distance(l => l.kind === 'arm' ? 120 : l.kind === 'locked' ? 70 : DIST[l.layer] || 110);
+    net.d3Force('charge').strength(-80);
+  }
+  net.backgroundColor(cssVar('--bg')).graphData(netData());
+  setTimeout(() => net.zoomToFit(600, 40), 900);
+}
+
+// ================= CONTACTOS (PESTAÑAS DESLIZABLES) =================
+function renderList(){
+  const pages = $('pages'), left = pages.scrollLeft;
+  $('tabs').innerHTML = LAYERS.map((l,i) => `<button class="chip" data-i="${i}">${l}</button>`).join('');
+  pages.innerHTML = LAYERS.map(l => `<div class="page">${db.filter(c => c.layer === l)
+    .sort((a,b) => (daysSince(b.last)-cad(b)) - (daysSince(a.last)-cad(a)))
+    .map(c => `<div class="row ${isLate(c) ? 'late' : ''}"><div>${flagOf(c.country)} ${esc(c.name)}<small>${c.last || 'sin fecha'} · ${esc(c.area)} · ${esc(c.country)}</small></div><button class="btn" data-id="${c.id}">Hablé</button></div>`).join('')
+    || '<div class="msg">Sin contactos en esta capa</div>'}</div>`).join('');
+  const mark = () => { const i = Math.round(pages.scrollLeft / (pages.clientWidth || 1));
+    $('tabs').querySelectorAll('.chip').forEach((b,j) => b.classList.toggle('on', i === j)); };
+  $('tabs').querySelectorAll('.chip').forEach(b => b.onclick = () => pages.scrollTo({left: b.dataset.i * pages.clientWidth, behavior:'smooth'}));
+  pages.onscroll = mark; pages.scrollLeft = left; mark();
+  pages.querySelectorAll('[data-id]').forEach(b => b.onclick = () => { hable(db.find(x => x.id === b.dataset.id)); renderList(); });
+}
+
+// ================= AGREGAR =================
+$('selLayer').innerHTML = LAYERS.map(l => `<option>${l}</option>`).join('');
+$('selArea').innerHTML = AREAS.map(a => `<option>${esc(a)}</option>`).join('');
+$('addBtn').onclick = () => {
+  const name = $('fName').value.trim(); if (!name) return;
+  db.push({id:uid(), name, layer:$('selLayer').value, area:$('selArea').value, country:$('fCountry').value.trim(),
+    tie:$('fTie').value, last:'', created:today(), history:[]});
+  save(); ding(); $('fName').value = ''; $('fCountry').value = '';
+  $('addBtn').textContent = '¡Agregado! ✓'; setTimeout(() => $('addBtn').textContent = 'Guardar contacto', 1200);
+};
+
+// ================= IMPORTAR / RESTAURAR =================
+function parseCSV(text){
+  const part = text.replace(/^﻿/, '').trim().split(/\r?\n\s*\r?\n/)[0];   // solo contactos, no el HISTORIAL
+  return part.split(/\r?\n/).slice(1).map(line => {
+    const out = []; let cur = '', q = false;
+    for (let i = 0; i < line.length; i++) { const ch = line[i];
+      if (q) { if (ch === '"') { if (line[i+1] === '"') { cur += '"'; i++; } else q = false; } else cur += ch; }
+      else if (ch === '"') q = true; else if (ch === ',') { out.push(cur.trim()); cur = ''; } else cur += ch; }
+    out.push(cur.trim()); return out; });
+}
+$('importFile').onchange = e => {
+  const file = e.target.files[0]; if (!file) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      if (/\.json$/i.test(file.name)) {
+        const data = JSON.parse(r.result);
+        if (!Array.isArray(data)) throw new Error('archivo no válido');
+        if (!confirm(`¿Reemplazar tus ${db.length} contactos por los ${data.length} del respaldo?`)) return;
+        db = data; save(); alert('Respaldo restaurado ✓');
+      } else {
+        let nuevos = 0, act = 0;
+        parseCSV(r.result).forEach(([name, layer, area, country, tie, last, created]) => {
+          if (!name) return;
+          const ex = db.find(c => strip(c.name) === strip(name));
+          const rec = {layer: CADENCE[layer] ? layer : 'Wide', area: area || '', country: country || '', tie: tie || 'Weak'};
+          if (ex) { Object.assign(ex, rec); if (last && last > (ex.last||'')) ex.last = last; act++; }
+          else { db.push({id:uid(), name, ...rec, last: last || '', created: created || today(), history: last ? [last] : []}); nuevos++; }
+        });
+        save(); alert(`${nuevos} nuevos, ${act} actualizados ✓`);
+      }
+    } catch(err) { alert('No se pudo importar: ' + err.message); }
+    e.target.value = '';
+  };
+  r.readAsText(file);
+};
+
+// ================= RESPALDOS =================
+$('exportBtn').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(db, null, 1)], {type:'application/json'}));
+  a.download = 'R-network-respaldo-' + today() + '.json'; a.click();
+};
+const qv = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+function buildCSV(){
+  const head = ['Nombre','Capa','Area','Pais','Tie','Ultima','Creado','Veces que hablamos'];
+  const rows = db.map(c => [c.name, c.layer, c.area, c.country, c.tie, c.last, c.created, (c.history||[]).length]);
+  const hist = db.flatMap(c => (c.history||[]).map(d => [d, c.name, c.layer, c.area])).sort((a,b) => b[0].localeCompare(a[0]));
+  return '﻿' + [head, ...rows].map(r => r.map(qv).join(',')).join('\n')
+    + '\n\n' + [['HISTORIAL'], ['Fecha','Nombre','Capa','Area'], ...hist].map(r => r.map(qv).join(',')).join('\n');
+}
+async function backup(){
+  const name = 'R-network-respaldo-' + today() + '.csv';
+  const blob = new Blob([buildCSV()], {type:'text/csv'});
+  try {
+    const file = new File([blob], name, {type:'text/csv'});
+    if (navigator.canShare && navigator.canShare({files:[file]})) {
+      await navigator.share({files:[file], title:'Respaldo R∞ Network', text:'Respaldo de mi red al ' + today()});
+    } else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); }
+    localStorage.setItem(K.bk, today()); ding(); showNag();
+  } catch(e) { /* canceló el menú compartir */ }
+}
+$('bkBtn').onclick = backup;
+function showNag(){
+  const last = localStorage.getItem(K.bk), d = daysSince(last), nag = $('nag');
+  if (db.length && d > 7) {
+    nag.style.display = 'flex';
+    nag.innerHTML = `<span style="font-size:13px">${last ? 'Tu último respaldo fue hace ' + d + ' días' : 'Aún no has hecho un respaldo'}</span><button class="btn" id="nagBtn">Respaldar</button>`;
+    $('nagBtn').onclick = backup;
+  } else nag.style.display = 'none';
+}
+
+// ================= ARRANQUE =================
+applyTheme(localStorage.getItem(K.theme) || 'noir');
+showSaved();
+render();
+</script>
+</body>
+</html>
