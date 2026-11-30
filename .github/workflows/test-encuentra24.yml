@@ -3,19 +3,68 @@ name: Prueba Encuentra24
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   prueba:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Probar si Encuentra24 deja entrar al robot
+        shell: bash {0}
         run: |
-          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+          mkdir -p paginas
           OK=0
+          N=0
           for URL in \
             "https://www.encuentra24.com/nicaragua-es" \
             "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-casas" \
             "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-fincas"
           do
-            CODE=$(curl -s -L -o page.html -w "%{http_code}" -A "$UA" \
-              -H "Accept-Language: es-NI,es;q=0.9" "$URL")
-            SIZE=$(wc -c < page.html)
+            N=$((N+1))
+            F="paginas/pagina$N.html"
+            H="paginas/pagina$N-headers.txt"
+            CODE=$(curl -s -L --compressed --max-time 30 -o "$F" -D "$H" -w "%{http_code}" \
+              -A "$UA" \
+              -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" \
+              -H "Accept-Language: es-NI,es;q=0.9,en;q=0.8" \
+              "$URL")
+            CURLEXIT=$?
+            touch "$F" "$H"
+            SIZE=$(wc -c < "$F")
+            TITLE=$(grep -o -i '<title>[^<]*' "$F" | head -1 | sed 's/<title>//I')
+            SERVER=$(grep -i '^server:' "$H" | tail -1 | tr -d '\r')
+            LINKS=$(grep -o 'bienes-raices[^"]*/[0-9]\{5,\}' "$F" | sort -u | wc -l)
+            MURO=$(grep -i -c -E 'cf-chl|<title>(just a moment|attention required|access denied)' "$F")
+            echo "----------------------------------------"
+            echo "Pagina   : $URL"
+            echo "Codigo   : $CODE   (200 = entro bien)"
+            echo "Curl     : $CURLEXIT   (0 = conexion ok)"
+            echo "Servidor : $SERVER"
+            echo "Tamano   : $SIZE bytes"
+            echo "Titulo   : $TITLE"
+            echo "Anuncios : $LINKS enlaces de anuncios encontrados"
+            echo "Muro     : $MURO   (0 = sin pantalla anti-robot)"
+            if [ "$CODE" = "200" ] && [ "$SIZE" -gt 20000 ] && [ "$MURO" -eq 0 ]; then OK=$((OK+1)); fi
+            sleep 5
+          done
+          echo "========================================"
+          if [ "$OK" -eq 3 ]; then
+            echo "RESULTADO: VERDE - Encuentra24 deja entrar al robot. Plan A funciona."
+          elif [ "$OK" -gt 0 ]; then
+            echo "RESULTADO: AMARILLO - Entro a $OK de 3 paginas. Mandale esto a Claude."
+          else
+            echo "RESULTADO: ROJO - Encuentra24 bloquea a GitHub. Vamos al Plan B."
+          fi
+          exit 0
+
+      - name: Guardar las paginas para que Claude las estudie
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: paginas-encuentra24
+          path: paginas/
+          if-no-files-found: warn
+          retention-days: 7
