@@ -194,15 +194,15 @@ body:not(.arq) #arqNav,body:not(.arq) .aview{display:none!important}
 .seg.mistake{border-color:#ef5350}.seg.mistake .k{color:#ef5350}
 .seg.didyouknow .k,.seg.trend .k{color:var(--terra)}.seg.didyouknow,.seg.trend{border-color:var(--terra)}
 .seg.spend .k,.seg.world .k,.seg.showme .k{color:var(--leaf)}.seg.spend,.seg.world,.seg.showme{border-color:var(--leaf)}
-.roi{background:#0f1210;border:1px solid var(--aline);border-radius:8px;padding:8px 10px;margin-top:8px}
+.roi{background:var(--abg);border:1px solid var(--aline);border-radius:8px;padding:8px 10px;margin-top:8px}
 .roi div{display:flex;justify-content:space-between;gap:10px;font-size:12px;padding:4px 0;border-bottom:1px solid var(--aline)}
 .roi div:last-child{border-bottom:none}.roi span:first-child{color:var(--amut);flex:none;width:72px}.roi span:last-child{text-align:right}
 .src{font-size:11px;margin-top:6px}.src a{color:var(--amut)}
 .tiers{display:grid;grid-template-columns:1fr;gap:8px}
-.tiers div{background:#0f1210;border:1px solid var(--aline);border-radius:8px;padding:9px;font-size:13px;line-height:1.4}
+.tiers div{background:var(--abg);border:1px solid var(--aline);border-radius:8px;padding:9px;font-size:13px;line-height:1.4}
 .tiers b{display:block;font-size:12px;margin-bottom:3px}
 .sites{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.sites div{background:#0f1210;border:1px solid var(--aline);border-radius:8px;padding:9px;font-size:12px;line-height:1.4}
+.sites div{background:var(--abg);border:1px solid var(--aline);border-radius:8px;padding:9px;font-size:12px;line-height:1.4}
 .sites b{display:block;font-size:12px;margin-bottom:2px}.v{font-weight:800;font-size:15px;display:block;margin-bottom:4px}
 .v.Build{color:var(--leaf)}.v.Adapt{color:var(--agold)}.v.Skip{color:#ef5350}
 .safety{border:1px solid #e3b34155;color:#f0d68a;background:#e3b3410f;border-radius:8px;padding:9px 10px;font-size:13px;line-height:1.4;margin-top:10px}
@@ -214,17 +214,38 @@ ol.steps{padding-left:20px;font-size:14px;line-height:1.5}ol.steps li{margin:5px
 .abtn.gh{background:var(--acard);color:var(--atxt);border:1px solid var(--aline);font-weight:600}
 .abtn.full{width:100%;margin-top:8px}
 .fb{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-#arqSheet{position:fixed;inset:0;z-index:1500;background:var(--abg,#0f1210);color:var(--atxt,#ecebe4);overflow-y:auto;display:none;padding:calc(10px + env(safe-area-inset-top)) 12px 40px}
+#arqSheet{position:fixed;inset:0;z-index:1500;background:var(--abg);color:var(--atxt,#ecebe4);overflow-y:auto;display:none;padding:calc(10px + env(safe-area-inset-top)) 12px 40px}
 #arqSheet .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px}
-.ainput,.atext{width:100%;padding:9px;border-radius:8px;border:1px solid var(--aline);background:#0f1210;color:var(--atxt);font-size:16px;margin:4px 0 8px;font-family:inherit}
+.ainput,.atext{width:100%;padding:9px;border-radius:8px;border:1px solid var(--aline);background:var(--abg);color:var(--atxt);font-size:16px;margin:4px 0 8px;font-family:inherit}
 .atext{height:90px}
 .qz{margin:12px 0}.qz p{font-size:14px;font-weight:600;margin-bottom:6px}
-.qz button{display:block;width:100%;text-align:left;background:#0f1210;border:1px solid var(--aline);color:var(--atxt);border-radius:8px;padding:9px;margin:5px 0;font-size:13px}
+.qz button{display:block;width:100%;text-align:left;background:var(--abg);border:1px solid var(--aline);color:var(--atxt);border-radius:8px;padding:9px;margin:5px 0;font-size:13px}
 .qz button.pick{border-color:var(--terra)}.qz button.ok{border-color:var(--leaf);font-weight:800}.qz button.bad{border-color:#ef5350;opacity:.7}
 .mat{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--aline);font-size:13px}
 .mat:last-child{border-bottom:none}.mat small{display:block;color:var(--amut);font-size:11px}
 .aempty{color:var(--amut);font-size:13px;text-align:center;padding:24px 10px}
 @media print{body *{visibility:hidden}#printArea,#printArea *{visibility:visible}#printArea{position:absolute;left:0;top:0}}
+[data-theme=esmeralda] body.arq{--abg:#06281e;--acard:#0d3b2c;--aline:#1f5a45;--atxt:#f5efd9;--amut:#b7c4a8;--terra:#d4af37;--agold:#f0c75e}
+[data-theme=esmeralda] body.arq .hook{background:linear-gradient(135deg,#14503b,#0d3b2c);border-color:#d4af3755}
+[data-theme=esmeralda] #houseBox{background:radial-gradient(ellipse at 50% 30%,#14503b,#06281e 75%)}
+#langSel{display:none;gap:2px;background:var(--acard);border:1px solid var(--aline);border-radius:10px;padding:2px}
+body.arq #langSel{display:flex}
+#langSel button{background:none;border:none;color:var(--amut);font-size:12px;font-weight:700;padding:6px 7px;border-radius:8px}
+#langSel button.on{background:var(--terra);color:#1a0f0a}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -2px}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:none;width:86%;scroll-snap-align:start;margin:0}
+.gal img{width:100%;height:220px;object-fit:cover;border-radius:10px;display:block;background:var(--aline)}
+.gal figcaption{font-size:13px;line-height:1.35;margin-top:6px}
+.gal figcaption small{display:block;color:var(--amut);font-size:10px;margin-top:3px}
+.gal figcaption a{color:var(--amut)}
+.yts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.yt{text-decoration:none;color:var(--atxt)}
+.yt .th{position:relative;width:100%;aspect-ratio:16/9;background-size:cover;background-position:center;border-radius:8px;background-color:var(--aline)}
+.yt .th span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:38px;height:27px;border-radius:7px;background:#e02424;color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+.yt .tt{font-size:11px;line-height:1.3;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hookimg{width:calc(100% + 28px);margin:-14px -14px 10px;height:150px;object-fit:cover;display:block;border-radius:14px 14px 0 0}
+.lcimg{width:100%;height:110px;object-fit:cover;border-radius:8px;margin-bottom:6px;display:block}
 </style>
 </head>
 <body>
@@ -474,6 +495,77 @@ const HI = {}; HS.forEach(h => HI[h[0]] = {id:h[0], zone:h[1], n:h[2], v:h[3], x
 const SEG = {didyouknow:['💡','Did you know?'], cheapwin:['💎','Cheap Win'], invest:['🛡️','Smart Investment'], showme:['🛠️','Let me show you'],
   world:['🌍','From around the world'], mistake:['⚠️','Mistake to avoid'], spend:['🎯','Where to spend'], trend:['🔥','Trend']};
 
+// ---------- idiomas ----------
+const LANGS = ['es','en','pt'];
+let lang = ld('arq.lang', 'es'); if (!LANGS.includes(lang)) lang = 'es';
+const LI = () => LANGS.indexOf(lang);
+const T = {
+ casa:['Casa','Home','Casa'], hoy:['Hoy','Today','Hoje'], semana:['Semana','Week','Semana'], biblio:['Biblioteca','Library','Biblioteca'], favs:['Favoritos','Favorites','Favoritos'],
+ ext:['🏡 Exterior','🏡 Exterior','🏡 Exterior'], int:['🛋️ Interior','🛋️ Interior','🛋️ Interior'], roi:['💎 Mejor ROI','💎 Best ROI','💎 Melhor ROI'], all:['Todo','All','Tudo'],
+ parts:['partes con lecciones','parts with lessons','partes com lições'], lessons:['lecciones','lessons','lições'], level:['tu nivel','your level','seu nível'],
+ lv1:['Aprendiz','Apprentice','Aprendiz'], lv2:['Constructor','Builder','Construtor'], lv3:['Maestro','Master','Mestre'],
+ zones:['La casa por zonas','The house by zone','A casa por zonas'], built:['construida','built','construída'],
+ lblO:['Casa tropical en L · toca un punto','L-shaped tropical house · tap a point','Casa tropical em L · toque num ponto'],
+ lblI:['Interior en corte · toca un punto','Cutaway interior · tap a point','Interior em corte · toque num ponto'],
+ readFull:['Leer la lección completa →','Read the full lesson →','Ler a lição completa →'],
+ first:['Hey Ricardo, tu primera lección llega mañana a las 6:45 AM.','Hey Ricardo, your first lesson arrives tomorrow at 6:45 AM.','Hey Ricardo, sua primeira lição chega amanhã às 6:45 AM.'],
+ week:['Semana','Week','Semana'], back:['← Volver','← Back','← Voltar'], lesson:['Lección','Lesson','Lição'],
+ fav:['☆ Favorito','☆ Favorite','☆ Favorito'], faved:['⭐ En favoritos','⭐ Saved','⭐ Nos favoritos'],
+ inspected:['✔ Revisado por The Inspector','✔ Checked by The Inspector','✔ Revisado pelo The Inspector'],
+ cost:['Costo','Cost','Custo'], result:['Resultado','Result','Resultado'], avoid:['Evitas','You avoid','Você evita'], standout:['Destaca','Stand-out','Destaque'], verdict:['Veredicto','Verdict','Veredito'],
+ src:['Fuente','Source','Fonte'], photos:['📸 Fotos reales','📸 Real photos','📸 Fotos reais'], videos:['▶️ Videos en YouTube','▶️ YouTube videos','▶️ Vídeos no YouTube'],
+ diagram:['🛠️ Diagrama','🛠️ Diagram','🛠️ Diagrama'], tiers:['💲 Tres niveles de precio','💲 Three price levels','💲 Três níveis de preço'],
+ cheap:['💲 Barato','💲 Cheap','💲 Barato'], smart:['💲💲 Inteligente (recomendado)','💲💲 Smart (recommended)','💲💲 Inteligente (recomendado)'], premium:['💲💲💲 Premium','💲💲💲 Premium','💲💲💲 Premium'],
+ sites:['📍 Veredicto por finca','📍 Verdict per site','📍 Veredito por fazenda'], steps:['📋 Paso a paso','📋 Step by step','📋 Passo a passo'], refs:['🔗 Más ejemplos','🔗 More examples','🔗 Mais exemplos'],
+ crew:['👷 Hoja para la cuadrilla (español)','👷 Crew sheet (Spanish)','👷 Folha para a equipe (espanhol)'], print:['🖨 Imprimir','🖨 Print','🖨 Imprimir'],
+ mats:['🧱 Materiales','🧱 Materials','🧱 Materiais'], tell:['💬 Dile a The Builder','💬 Tell The Builder','💬 Diga ao The Builder'],
+ fb1:['👍 Más de esto','👍 More of this','👍 Mais disso'], fb2:['👎 Menos','👎 Less','👎 Menos'], fb3:['🎓 Muy básico','🎓 Too basic','🎓 Muito básico'], fb4:['🤯 Muy avanzado','🤯 Too advanced','🤯 Muito avançado'],
+ allsrc:['📚 Todas las fuentes','📚 All sources','📚 Todas as fontes'],
+ Build:['Construir','Build','Construir'], Adapt:['Adaptar','Adapt','Adaptar'], Skip:['Omitir','Skip','Pular'],
+ pac:['Aposentillo (Pacífico)','Aposentillo (Pacific)','Aposentillo (Pacífico)'], car:['La Cruz de Río Grande (Caribe)','La Cruz de Río Grande (Caribbean)','La Cruz de Río Grande (Caribe)'],
+ lvl:['Nivel','Level','Nível'], about1:['lección sobre esta parte.','lesson on this part.','lição sobre esta parte.'], aboutN:['lecciones sobre esta parte.','lessons on this part.','lições sobre esta parte.'],
+ none:['Todavía sin lecciones. The Builder la va a construir pronto.','No lessons yet. The Builder will build it soon.','Ainda sem lições. The Builder vai construí-la em breve.'],
+ notes:['📝 Mis notas','📝 My notes','📝 Minhas notas'], notePh:['Ej: preguntarle al carpintero por…','E.g. ask the carpenter about…','Ex: perguntar ao carpinteiro sobre…'],
+ save:['Guardar nota','Save note','Salvar nota'], saved:['Guardado ✓','Saved ✓','Salvo ✓'], ask:['🎯 Pedir una lección','🎯 Request a lesson','🎯 Pedir uma lição'],
+ askTxt:['Le pide a The Builder que enseñe sobre esta parte pronto.','Asks The Builder to teach about this part soon.','Pede ao The Builder para ensinar sobre esta parte em breve.'],
+ askBtn:['Pedir lección sobre','Request a lesson on','Pedir lição sobre'], exterior:['Exterior','Exterior','Exterior'], interior:['Interior','Interior','Interior'],
+ thisWeek:['esta semana. Próximo reporte:','this week. Next report:','nesta semana. Próximo relatório:'], fridays:['Reportes del viernes','Friday reports','Relatórios de sexta'],
+ firstRep:['El primer reporte llega el viernes.','The first report arrives Friday.','O primeiro relatório chega na sexta.'], quizPend:['Quiz pendiente','Quiz pending','Quiz pendente'],
+ weekly:['Reporte semanal','Weekly report','Relatório semanal'], wins:['💎 Mejores Cheap Wins','💎 Top Cheap Wins','💎 Melhores Cheap Wins'], invests:['🛡️ Smart Investments','🛡️ Smart Investments','🛡️ Smart Investments'],
+ guide:['📋 Guía completa','📋 Full guide','📋 Guia completo'], seeRes:['Ver resultados','See results','Ver resultados'], again:['Repetir','Try again','Repetir'], nextWk:['➡️ Próxima semana','➡️ Next week','➡️ Próxima semana'],
+ searchPh:['Buscar: puerta, piedra, techo, borato…','Search: door, stone, roof, borate…','Buscar: porta, pedra, telhado, borato…'], nothing:['Nada todavía con ese filtro.','Nothing yet with that filter.','Nada ainda com esse filtro.'],
+ matBoard:['🧱 Tablero de materiales','🧱 Materials board','🧱 Quadro de materiais'], matEmpty:['Los materiales aparecen aquí a medida que aprendes.','Materials show up here as you learn.','Os materiais aparecem aqui conforme você aprende.'],
+ savedL:['⭐ Lecciones guardadas','⭐ Saved lessons','⭐ Lições salvas'], savedEmpty:['Toca ☆ en cualquier lección para guardarla aquí: tu lista de «lo quiero en mi casa».','Tap ☆ on any lesson to save it here: your “I want this in my house” list.','Toque ☆ em qualquer lição para salvar aqui: sua lista de «quero isso na minha casa».'],
+ notesL:['📝 Mis notas por parte de la casa','📝 My notes by part of the house','📝 Minhas notas por parte da casa'], notesEmpty:['Agrega notas tocando una parte de la casa.','Add notes by tapping a part of the house.','Adicione notas tocando uma parte da casa.'],
+ loading:['Cargando…','Loading…','Carregando…'], loadErr:['No pude cargar','Could not load','Não consegui carregar'], tapPlay:['Toca para ver','Tap to watch','Toque para ver']
+};
+const t = k => (T[k] ? T[k][LI()] : k);
+const HN = { // nombres en inglés y portugués [en, pt]
+ 'lot-layout':['Lot layout','Distribuição do lote'],'orientation':['Sun/wind orientation','Orientação sol/vento'],'drainage':['Drainage','Drenagem'],'paths':['Paths','Caminhos'],
+ 'fence-gate':['Fence & gate','Cerca e portão'],'shade-trees':['Shade trees','Árvores de sombra'],'garden':['Garden','Horta / jardim'],'foundation':['Foundation / plinth','Fundação / embasamento'],
+ 'walls':['Walls','Paredes'],'columns':['Columns','Pilares'],'seismic':['Seismic (ring beam)','Antissísmico (cinta)'],'roof-frame':['Roof frame','Estrutura do telhado'],
+ 'roofing':['Roofing (tile, zinc)','Cobertura (telha, zinco)'],'roof-pitch':['Pitch for rain','Inclinação para chuva'],'overhangs':['Overhangs','Beirais'],'gutters':['Gutters','Calhas'],
+ 'rain-tank':['Rain tank','Cisterna de chuva'],'cross-vent':['Cross-ventilation','Ventilação cruzada'],'high-vents':['High vents','Ventilação alta'],'ceiling-height':['Ceiling height','Pé-direito'],
+ 'shutters':['Shutters','Venezianas'],'screens':['Insect screens','Telas mosquiteiras'],'shading':['Shade / pergola','Sombra / pérgola'],'door-ext':['Exterior door','Porta externa'],
+ 'door-int':['Interior doors','Portas internas'],'windows':['Windows','Janelas'],'louvers':['Louvers','Venezianas fixas'],'veranda':['Veranda','Varanda'],'courtyard':['Courtyard','Pátio central'],
+ 'outdoor-kitchen':['Outdoor kitchen','Cozinha externa'],'hammock':['Hammock zone','Área de rede'],'outdoor-shower':['Outdoor shower','Chuveiro externo'],'living':['Living room','Sala'],
+ 'kitchen':['Kitchen','Cozinha'],'dining':['Dining','Sala de jantar'],'bedrooms':['Bedrooms','Quartos'],'bathroom':['Bathroom','Banheiro'],'laundry':['Laundry / sink','Lavanderia / tanque'],
+ 'storage':['Storage','Depósito'],'couch':['Couch','Sofá'],'table':['Dining table','Mesa de jantar'],'beds':['Beds','Camas'],'shelving':['Shelving','Prateleiras'],
+ 'outdoor-furniture':['Veranda furniture','Móveis de varanda'],'floors':['Floors','Pisos'],'tiles':['Tiles / brick','Azulejos / tijolo'],'lime-paint':['Lime / paint','Cal / pintura'],
+ 'ceilings':['Ceilings','Forros'],'wood-finish':['Wood finish','Acabamento de madeira'],'water':['Drinking water','Água potável'],'septic':['Septic tank','Fossa séptica'],
+ 'electrical':['Electrical','Elétrica'],'solar':['Solar panels','Painéis solares'],'lighting':['Lighting / fans','Iluminação / ventiladores'],'termites-mold':['Termites & mold','Cupim e mofo']};
+const ZNT = {site:['Site','Terreno'],structure:['Structure','Estrutura'],roof:['Roof','Telhado'],climate:['Climate','Clima'],openings:['Doors & windows','Portas e janelas'],
+ outdoor:['Outdoor living','Vida ao ar livre'],rooms:['Interior','Interior'],furniture:['Furniture','Móveis'],finishes:['Finishes','Acabamentos'],systems:['Systems','Sistemas']};
+const hn = id => lang === 'es' ? (HI[id] ? HI[id].n : id) : (HN[id] ? HN[id][lang === 'en' ? 0 : 1] : id);
+const zn = z => lang === 'es' ? ZN[z].n : ZNT[z][lang === 'en' ? 0 : 1];
+const SEGT = {didyouknow:['¿Sabías que…?','Did you know?','Você sabia?'], cheapwin:['Cheap Win','Cheap Win','Cheap Win'], invest:['Smart Investment','Smart Investment','Smart Investment'],
+ showme:['Déjame mostrarte','Let me show you','Deixa eu te mostrar'], world:['Desde el mundo','From around the world','Pelo mundo'], mistake:['Error a evitar','Mistake to avoid','Erro a evitar'],
+ spend:['Dónde gastar','Where to spend','Onde gastar'], trend:['Tendencia','Trend','Tendência']};
+const segLbl = ty => SEGT[ty] ? SEGT[ty][LI()] : ty;
+function merge(a, b){ if (b == null) return a; if (Array.isArray(a) && Array.isArray(b)) return a.map((x,i) => i < b.length ? merge(x, b[i]) : x).concat(b.slice(a.length));
+  if (a && typeof a === 'object' && typeof b === 'object' && !Array.isArray(b)) { const o = Object.assign({}, a); Object.keys(b).forEach(k => o[k] = merge(a[k], b[k])); return o; } return b; }
+const loc = x => (x && x.tr && lang !== 'en' && x.tr[lang]) ? merge(x, x.tr[lang]) : x;
+const ytId = u => { const m = String(u).match(/(?:v=|youtu\.be\/|shorts\/)([\w-]{11})/); return m ? m[1] : null; };
 let IDX = null, LES = {}, WK = {}, loadErr = null;
 let aView = ld(AK.view, 'casa'), side = ld(AK.side, 'o'), zf = 'all', roiOn = false, libZone = 'all', libQ = '', dayId = null;
 let favs = ld(AK.favs, {}), notes = ld(AK.notes, {}), quiz = ld(AK.quiz, {});
@@ -486,7 +578,8 @@ async function weekly(id){ if (!WK[id]) WK[id] = await getJ('data/arq/weekly/' +
 const lessonsFor = h => (IDX ? IDX.lessons : []).filter(l => (l.hotspots||[]).includes(h));
 const levelOf = n => n >= 6 ? 3 : n >= 3 ? 2 : n >= 1 ? 1 : 0;
 const lvlHTML = n => '<span class="lvl">' + [1,2,3].map(i => '<i class="' + (levelOf(n) >= i ? 'f' : '') + '"></i>').join('') + '</span>';
-const fmtD = d => { try { return new Date(d + 'T12:00:00').toLocaleDateString('es-NI', {weekday:'short', day:'numeric', month:'short'}); } catch(e) { return d; } };
+const LOC = {es:'es-NI', en:'en-US', pt:'pt-BR'};
+const fmtD = d => { try { return new Date(d + 'T12:00:00').toLocaleDateString(LOC[lang], {weekday:'short', day:'numeric', month:'short'}); } catch(e) { return d; } };
 
 // ---------- la casa isométrica ----------
 const U = 12, CX = 0.866 * U, SY = 0.5 * U, ZZ = 0.95 * U;
@@ -644,79 +737,92 @@ function pinsSVG(){
 }
 function drawHouse(){
   $('houseSvg').innerHTML = '<svg viewBox="-262 -92 524 392" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Helvetica,sans-serif">' + (side === 'o' ? outside() : inside()) + pinsSVG() + '</svg>';
-  $('aLbl').textContent = side === 'o' ? 'Casa tropical en L · toca un punto' : 'Interior en corte · toca un punto';
+  $('aLbl').textContent = side === 'o' ? t('lblO') : t('lblI');
   $('houseSvg').querySelectorAll('.pin').forEach(g => g.onclick = () => openHotspot(g.dataset.h));
 }
 
 // ---------- vistas ----------
 function chip(lbl, on, cls=''){ return '<button class="achip ' + cls + (on ? ' on' : '') + '">' + lbl + '</button>'; }
 function bindChips(el, vals, fn){ el.querySelectorAll('.achip').forEach((b,i) => b.onclick = () => fn(vals[i])); }
-function hookCard(l){ if (!l) return '<div class="hook"><small>The Builder</small><p>Hey Ricardo, tu primera lección llega mañana a las 6:45 AM.</p></div>';
-  return '<div class="hook" id="hookGo"><small>☀️ Hoy · ' + esc(fmtD(l.date)) + ' · ' + esc(l.theme) + '</small><p>' + esc(l.hook) + '</p><div class="more">Leer la lección completa →</div></div>'; }
+function hookCard(l){ if (!l) return '<div class="hook"><small>The Builder</small><p>' + t('first') + '</p></div>'; l = loc(l);
+  return '<div class="hook" id="hookGo">' + (l.photo ? '<img class="hookimg" src="' + esc(l.photo) + '" alt="" loading="lazy" onerror="this.remove()">' : '') + '<small>☀️ ' + t('hoy') + ' · ' + esc(fmtD(l.date)) + ' · ' + esc(l.theme) + '</small><p>' + esc(l.hook) + '</p><div class="more">' + t('readFull') + '</div></div>'; }
 function renderCasa(){
   const L = IDX.lessons, latest = L[0];
   $('aHook').innerHTML = (loadErr ? '<div class="safety">No pude cargar las lecciones (' + esc(loadErr) + ').</div>' : '') + hookCard(latest);
   if ($('hookGo')) $('hookGo').onclick = () => { dayId = latest.id; go('hoy'); };
-  $('aSide').innerHTML = chip('🏡 Exterior', side === 'o') + chip('🛋️ Interior', side === 'i') + chip('💎 Mejor ROI', roiOn, 'gold');
+  $('aSide').innerHTML = chip(t('ext'), side === 'o') + chip(t('int'), side === 'i') + chip(t('roi'), roiOn, 'gold');
   bindChips($('aSide'), ['o','i','roi'], v => { if (v === 'roi') roiOn = !roiOn; else { side = v; sv(AK.side, v); } renderCasa(); });
-  $('aZones').innerHTML = chip('Todo', zf === 'all') + ZONES.map(z => chip(z.e + ' ' + z.n, zf === z.id)).join('');
+  $('aZones').innerHTML = chip(t('all'), zf === 'all') + ZONES.map(z => chip(z.e + ' ' + zn(z.id), zf === z.id)).join('');
   bindChips($('aZones'), ['all'].concat(ZONES.map(z => z.id)), v => { zf = v; renderCasa(); });
   drawHouse();
   const covered = HS.filter(h => lessonsFor(h[0]).length).length;
   $('aParts').textContent = covered + '/' + HS.length; $('aLessons').textContent = L.length;
-  $('aLevel').textContent = L.length >= 60 ? 'Maestro' : L.length >= 20 ? 'Constructor' : 'Aprendiz';
-  $('aPct').textContent = Math.round(100 * covered / HS.length) + '% construida';
+  $('aLevel').textContent = L.length >= 60 ? t('lv3') : L.length >= 20 ? t('lv2') : t('lv1');
+  $('aPct').textContent = Math.round(100 * covered / HS.length) + '% ' + t('built');
   $('aZoneList').innerHTML = ZONES.map(z => { const hs = HS.filter(h => h[1] === z.id), done = hs.filter(h => lessonsFor(h[0]).length).length;
-    return '<div class="zrow" data-z="' + z.id + '"><span>' + z.e + '</span><div class="n">' + z.n + '<div class="zbar"><i style="width:' + Math.round(100*done/hs.length) + '%"></i></div></div><span class="c">' + done + '/' + hs.length + '</span></div>'; }).join('');
+    return '<div class="zrow" data-z="' + z.id + '"><span>' + z.e + '</span><div class="n">' + zn(z.id) + '<div class="zbar"><i style="width:' + Math.round(100*done/hs.length) + '%"></i></div></div><span class="c">' + done + '/' + hs.length + '</span></div>'; }).join('');
   $('aZoneList').querySelectorAll('.zrow').forEach(r => r.onclick = () => openZone(r.dataset.z));
 }
 function sheet(html){ const s = $('arqSheet'); s.innerHTML = html; s.style.display = 'block'; s.scrollTop = 0; const c = s.querySelector('.close'); if (c) c.onclick = () => s.style.display = 'none'; }
-const topBar = t => '<div class="top"><button class="abtn gh close">← Volver</button><b style="flex:1;text-align:right;font-size:14px">' + esc(t) + '</b></div>';
-function lcard(l){ return '<div class="lc" data-l="' + l.id + '"><div class="d">' + esc(fmtD(l.date)) + ' · Semana ' + l.week + ' · ' + esc(l.theme) + (favs[l.id] ? ' · ⭐' : '') + '</div><div class="t">' + esc(l.title) + '</div><div class="h">' + esc(l.hook) + '</div>' +
-  (l.types||[]).map(t => SEG[t] ? '<span class="tag' + (t === 'cheapwin' ? ' g' : t === 'invest' ? ' l' : '') + '">' + SEG[t][0] + ' ' + SEG[t][1] + '</span>' : '').join('') + '</div>'; }
+const topBar = x => '<div class="top"><button class="abtn gh close">' + t('back') + '</button><b style="flex:1;text-align:right;font-size:14px">' + esc(x) + '</b></div>';
+function lcard(l){ const id = l.id; l = loc(l); return '<div class="lc" data-l="' + id + '">' + (l.photo ? '<img class="lcimg" src="' + esc(l.photo) + '" alt="" loading="lazy" onerror="this.remove()">' : '') + '<div class="d">' + esc(fmtD(l.date)) + ' · ' + t('week') + ' ' + l.week + ' · ' + esc(l.theme) + (favs[id] ? ' · ⭐' : '') + '</div><div class="t">' + esc(l.title) + '</div><div class="h">' + esc(l.hook) + '</div>' +
+  (l.types||[]).map(ty => SEG[ty] ? '<span class="tag' + (ty === 'cheapwin' ? ' g' : ty === 'invest' ? ' l' : '') + '">' + SEG[ty][0] + ' ' + segLbl(ty) + '</span>' : '').join('') + '</div>'; }
 function bindL(root){ root.querySelectorAll('.lc[data-l]').forEach(c => c.onclick = () => openLesson(c.dataset.l)); }
 function openZone(z){
-  const Z = ZN[z]; sheet(topBar(Z.e + ' ' + Z.n) + '<div class="ac">' + HS.filter(h => h[1] === z).map(h => { const n = lessonsFor(h[0]).length;
-    return '<div class="zrow" data-h="' + h[0] + '"><div class="n">' + esc(h[2]) + '<div class="c">' + (h[3] === 'o' ? 'Exterior' : 'Interior') + ' · ' + n + ' lecciones</div></div>' + lvlHTML(n) + '</div>'; }).join('') + '</div>');
+  const Z = ZN[z]; sheet(topBar(Z.e + ' ' + zn(z)) + '<div class="ac">' + HS.filter(h => h[1] === z).map(h => { const n = lessonsFor(h[0]).length;
+    return '<div class="zrow" data-h="' + h[0] + '"><div class="n">' + esc(hn(h[0])) + '<div class="c">' + (h[3] === 'o' ? t('exterior') : t('interior')) + ' · ' + n + ' ' + t('lessons') + '</div></div>' + lvlHTML(n) + '</div>'; }).join('') + '</div>');
   $('arqSheet').querySelectorAll('.zrow').forEach(r => r.onclick = () => openHotspot(r.dataset.h));
 }
 function openHotspot(id){
   const h = HI[id], L = lessonsFor(id), n = L.length;
-  sheet(topBar(h.n) + '<div class="ac"><h3>' + ZN[h.zone].e + ' ' + ZN[h.zone].n + ' <span>Nivel ' + levelOf(n) + ' ' + lvlHTML(n) + '</span></h3>' +
-    (n ? '<div style="font-size:13px">' + n + ' lección' + (n > 1 ? 'es' : '') + ' sobre esta parte.</div>' : '<div class="aempty">Todavía sin lecciones. The Builder la va a construir pronto.</div>') + '</div>' +
+  const nm = hn(id);
+  sheet(topBar(nm) + '<div class="ac"><h3>' + ZN[h.zone].e + ' ' + zn(h.zone) + ' <span>' + t('lvl') + ' ' + levelOf(n) + ' ' + lvlHTML(n) + '</span></h3>' +
+    (n ? '<div style="font-size:13px">' + n + ' ' + (n > 1 ? t('aboutN') : t('about1')) + '</div>' : '<div class="aempty">' + t('none') + '</div>') + '</div>' +
     L.map(lcard).join('') +
-    '<div class="ac"><h3>📝 Mis notas</h3><textarea class="atext" id="hNote" placeholder="Ej: preguntarle al carpintero por…">' + esc(notes[id] || '') + '</textarea><button class="abtn full" id="hSave">Guardar nota</button></div>' +
-    '<div class="ac"><h3>🎯 Pedir una lección</h3><div style="font-size:12px;color:var(--amut)">Le pide a The Builder que enseñe sobre esta parte pronto.</div><button class="abtn gh full" id="hAsk">Pedir lección sobre «' + esc(h.n) + '»</button></div>');
+    '<div class="ac"><h3>' + t('notes') + '</h3><textarea class="atext" id="hNote" placeholder="' + esc(t('notePh')) + '">' + esc(notes[id] || '') + '</textarea><button class="abtn full" id="hSave">' + t('save') + '</button></div>' +
+    '<div class="ac"><h3>' + t('ask') + '</h3><div style="font-size:12px;color:var(--amut)">' + t('askTxt') + '</div><button class="abtn gh full" id="hAsk">' + t('askBtn') + ' «' + esc(nm) + '»</button></div>');
   bindL($('arqSheet'));
-  $('hSave').onclick = () => { notes[id] = $('hNote').value.trim(); if (!notes[id]) delete notes[id]; sv(AK.notes, notes); $('hSave').textContent = 'Guardado ✓'; };
-  $('hAsk').onclick = () => issue('[Builder] Request: ' + h.n + ' (' + id + ')', 'Ricardo wants a lesson on hotspot `' + id + '` (' + h.n + ') soon.');
+  $('hSave').onclick = () => { notes[id] = $('hNote').value.trim(); if (!notes[id]) delete notes[id]; sv(AK.notes, notes); $('hSave').textContent = t('saved'); };
+  $('hAsk').onclick = () => issue('[Builder] Request: ' + hn(id) + ' (' + id + ')', 'Ricardo wants a lesson on hotspot `' + id + '` (' + HI[id].n + ') soon.');
 }
 function issue(title, body){ window.open('https://github.com/' + REPO + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank'); }
 const links = (a) => (a||[]).map(x => '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t) + ' ↗</a>').join('');
-const srcs = (a) => (a && a.length) ? '<div class="src">Fuente: ' + a.map(x => '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t.split(' — ')[0]) + '</a>').join(' · ') + '</div>' : '';
-function lessonHTML(L){
-  const stars = n => '⭐'.repeat(Math.max(0, Math.min(3, n||0)));
-  let h = '<div class="hook"><small>' + esc(fmtD(L.date)) + ' · Semana ' + L.week + ' · ' + esc(L.theme) + '</small><p style="font-size:19px;font-weight:700">' + esc(L.title) + '</p><p>' + esc(L.hook) + '</p>' +
-    '<div style="margin-top:6px">' + (L.hotspots||[]).map(id => HI[id] ? '<span class="tag t" data-hs="' + id + '">📍 ' + esc(HI[id].n) + '</span>' : '').join('') + (L.inspected ? '<span class="tag l">✔ Revisado por The Inspector</span>' : '') + '</div></div>';
-  h += '<div style="display:flex;gap:8px;margin-top:8px"><button class="abtn gh" style="flex:1" id="favBtn">' + (favs[L.id] ? '⭐ En favoritos' : '☆ Favorito') + '</button></div>';
+const srcs = (a) => (a && a.length) ? '<div class="src">' + t('src') + ': ' + a.map(x => '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t.split(' — ')[0]) + '</a>').join(' · ') + '</div>' : '';
+function photosHTML(P){
+  if (!P || !P.length) return '';
+  return '<div class="ac"><h3>' + t('photos') + '</h3><div class="gal">' + P.map(p => '<figure><a href="' + esc(p.page || p.src) + '" target="_blank" rel="noopener"><img src="' + esc(p.src) + '" alt="' + esc(p.caption) + '" loading="lazy" onerror="this.remove()"></a><figcaption>' + esc(p.caption) +
+    '<small>📷 ' + esc(p.author || '') + ' · <a href="' + esc(p.license_url || p.page || '#') + '" target="_blank" rel="noopener">' + esc(p.license || '') + '</a> · <a href="' + esc(p.page || p.src) + '" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure>').join('') + '</div></div>';
+}
+function ytHTML(V){
+  if (!V || !V.length) return '';
+  return '<div class="ac"><h3>' + t('videos') + '</h3><div class="yts">' + V.map(v => { const id = ytId(v.u);
+    return '<a class="yt" href="' + esc(v.u) + '" target="_blank" rel="noopener">' + (id ? '<div class="th" style="background-image:url(https://i.ytimg.com/vi/' + id + '/hqdefault.jpg)"><span>▶</span></div>' : '') + '<div class="tt">' + esc(v.t) + '</div></a>'; }).join('') + '</div></div>';
+}
+function lessonHTML(L0){
+  const L = loc(L0), stars = n => '⭐'.repeat(Math.max(0, Math.min(3, n||0)));
+  let h = '<div class="hook"><small>' + esc(fmtD(L.date)) + ' · ' + t('week') + ' ' + L.week + ' · ' + esc(L.theme) + '</small><p style="font-size:19px;font-weight:700">' + esc(L.title) + '</p><p>' + esc(L.hook) + '</p>' +
+    '<div style="margin-top:6px">' + (L.hotspots||[]).map(id => HI[id] ? '<span class="tag t" data-hs="' + id + '">📍 ' + esc(hn(id)) + '</span>' : '').join('') + (L.inspected ? '<span class="tag l">' + t('inspected') + '</span>' : '') + '</div></div>';
+  h += '<div style="display:flex;gap:8px;margin-top:8px"><button class="abtn gh" style="flex:1" id="favBtn">' + (favs[L.id] ? t('faved') : t('fav')) + '</button></div>';
+  h += photosHTML(L.photos);
   h += '<div class="ac">' + (L.segments||[]).map(s => { const k = SEG[s.type] || ['•', s.type];
-    return '<div class="seg ' + esc(s.type) + '"><div class="k">' + k[0] + ' ' + k[1] + '</div><h4>' + esc(s.title) + '</h4><p>' + esc(s.text) + '</p>' +
-      (s.roi ? '<div class="roi"><div><span>Costo</span><span>' + esc(s.roi.cost) + '</span></div><div><span>Resultado</span><span>' + esc(s.roi.result) + '</span></div><div><span>Evitas</span><span>' + esc(s.roi.avoid) + '</span></div><div><span>Destaca</span><span>' + stars(s.roi.standout) + '</span></div><div><span>Veredicto</span><span><b>' + esc(s.roi.verdict) + '</b></span></div></div>' : '') +
+    return '<div class="seg ' + esc(s.type) + '"><div class="k">' + k[0] + ' ' + segLbl(s.type) + '</div><h4>' + esc(s.title) + '</h4><p>' + esc(s.text) + '</p>' +
+      (s.roi ? '<div class="roi"><div><span>' + t('cost') + '</span><span>' + esc(s.roi.cost) + '</span></div><div><span>' + t('result') + '</span><span>' + esc(s.roi.result) + '</span></div><div><span>' + t('avoid') + '</span><span>' + esc(s.roi.avoid) + '</span></div><div><span>' + t('standout') + '</span><span>' + stars(s.roi.standout) + '</span></div><div><span>' + t('verdict') + '</span><span><b>' + esc(s.roi.verdict) + '</b></span></div></div>' : '') +
       srcs(s.sources) + '</div>'; }).join('') + '</div>';
-  if (L.diagram) h += '<div class="ac"><h3>🛠️ Diagrama</h3><div class="diag">' + L.diagram + '</div></div>';
-  if (L.tiers) h += '<div class="ac"><h3>💲 Tres niveles de precio</h3><div class="tiers"><div><b style="color:var(--leaf)">💲 Barato</b>' + esc(L.tiers.cheap) + '</div><div><b style="color:var(--agold)">💲💲 Inteligente (recomendado)</b>' + esc(L.tiers.smart) + '</div><div><b style="color:var(--terra)">💲💲💲 Premium</b>' + esc(L.tiers.premium) + '</div></div></div>';
-  if (L.sites) h += '<div class="ac"><h3>📍 Veredicto por finca</h3><div class="sites">' + [['pacific','Aposentillo (Pacífico)'],['caribbean','La Cruz de Río Grande (Caribe)']].map(([k,n]) => L.sites[k] ? '<div><b>' + n + '</b><span class="v ' + esc(L.sites[k].verdict) + '">' + esc(L.sites[k].verdict) + '</span>' + esc(L.sites[k].why) + '</div>' : '').join('') + '</div>' +
+  h += ytHTML(L.youtube);
+  if (L.diagram) h += '<div class="ac"><h3>' + t('diagram') + '</h3><div class="diag">' + L.diagram + '</div></div>';
+  if (L.tiers) h += '<div class="ac"><h3>' + t('tiers') + '</h3><div class="tiers"><div><b style="color:var(--leaf)">' + t('cheap') + '</b>' + esc(L.tiers.cheap) + '</div><div><b style="color:var(--agold)">' + t('smart') + '</b>' + esc(L.tiers.smart) + '</div><div><b style="color:var(--terra)">' + t('premium') + '</b>' + esc(L.tiers.premium) + '</div></div></div>';
+  if (L.sites) h += '<div class="ac"><h3>' + t('sites') + '</h3><div class="sites">' + [['pacific','pac'],['caribbean','car']].map(([k,n]) => L.sites[k] ? '<div><b>' + t(n) + '</b><span class="v ' + esc(L.sites[k].verdict) + '">' + esc(t(L.sites[k].verdict)) + '</span>' + esc(L.sites[k].why) + '</div>' : '').join('') + '</div>' +
     (L.safety ? '<div class="safety">⚠️ ' + esc(L.safety) + '</div>' : '') + '</div>';
-  if (L.steps && L.steps.length) h += '<div class="ac"><h3>📋 Paso a paso</h3><ol class="steps">' + L.steps.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
-  if ((L.videos||[]).length || (L.refs||[]).length) h += '<div class="ac"><h3>🎬 Videos y ejemplos</h3><div class="links">' + links(L.videos) + links(L.refs) + '</div></div>';
-  if (L.crew_es && L.crew_es.length) h += '<div class="ac"><h3>👷 Hoja para la cuadrilla <span><button class="abtn gh" id="crewPrint" style="padding:5px 9px;font-size:12px">🖨 Imprimir</button></span></h3><ol class="steps">' + L.crew_es.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
-  if (L.materials && L.materials.length) h += '<div class="ac"><h3>🧱 Materiales</h3>' + L.materials.map(m => '<div class="mat"><div>' + esc(m.name) + '<small>' + esc(m.use) + '</small></div><div style="text-align:right">' + esc(m.cost) + '<small>' + esc(m.life) + '</small></div></div>').join('') + '</div>';
-  h += '<div class="ac"><h3>💬 Dile a The Builder</h3><div class="fb"><button class="abtn gh" data-fb="More of this">👍 Más de esto</button><button class="abtn gh" data-fb="Less of this">👎 Menos</button><button class="abtn gh" data-fb="Too basic, go deeper">🎓 Muy básico</button><button class="abtn gh" data-fb="Too advanced, simplify">🤯 Muy avanzado</button></div></div>';
-  if (L.sources && L.sources.length) h += '<details class="ac"><summary style="font-size:12px;color:var(--amut)">📚 Todas las fuentes (' + L.sources.length + ')</summary><div class="links" style="margin-top:6px">' + links(L.sources) + '</div></details>';
+  if (L.steps && L.steps.length) h += '<div class="ac"><h3>' + t('steps') + '</h3><ol class="steps">' + L.steps.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+  if ((L.videos||[]).length || (L.refs||[]).length) h += '<div class="ac"><h3>' + t('refs') + '</h3><div class="links">' + links(L.videos) + links(L.refs) + '</div></div>';
+  if (L.crew_es && L.crew_es.length) h += '<div class="ac"><h3>' + t('crew') + ' <span><button class="abtn gh" id="crewPrint" style="padding:5px 9px;font-size:12px">' + t('print') + '</button></span></h3><ol class="steps">' + L.crew_es.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+  if (L.materials && L.materials.length) h += '<div class="ac"><h3>' + t('mats') + '</h3>' + L.materials.map(m => '<div class="mat"><div>' + esc(m.name) + '<small>' + esc(m.use) + '</small></div><div style="text-align:right">' + esc(m.cost) + '<small>' + esc(m.life) + '</small></div></div>').join('') + '</div>';
+  h += '<div class="ac"><h3>' + t('tell') + '</h3><div class="fb"><button class="abtn gh" data-fb="More of this">' + t('fb1') + '</button><button class="abtn gh" data-fb="Less of this">' + t('fb2') + '</button><button class="abtn gh" data-fb="Too basic, go deeper">' + t('fb3') + '</button><button class="abtn gh" data-fb="Too advanced, simplify">' + t('fb4') + '</button></div></div>';
+  if (L.sources && L.sources.length) h += '<details class="ac"><summary style="font-size:12px;color:var(--amut)">' + t('allsrc') + ' (' + L.sources.length + ')</summary><div class="links" style="margin-top:6px">' + links(L.sources) + '</div></details>';
   return h;
 }
 function bindLesson(root, L){
-  const f = root.querySelector('#favBtn'); if (f) f.onclick = () => { if (favs[L.id]) delete favs[L.id]; else favs[L.id] = 1; sv(AK.favs, favs); f.textContent = favs[L.id] ? '⭐ En favoritos' : '☆ Favorito'; };
+  const f = root.querySelector('#favBtn'); if (f) f.onclick = () => { if (favs[L.id]) delete favs[L.id]; else favs[L.id] = 1; sv(AK.favs, favs); f.textContent = favs[L.id] ? t('faved') : t('fav'); };
   root.querySelectorAll('[data-hs]').forEach(t => t.onclick = () => openHotspot(t.dataset.hs));
   root.querySelectorAll('[data-fb]').forEach(b => b.onclick = () => issue('[Builder] Feedback ' + L.id + ': ' + b.dataset.fb, 'Lesson: ' + L.title + '\nFeedback: ' + b.dataset.fb + '\n\n(Add details here)'));
   const p = root.querySelector('#crewPrint'); if (p) p.onclick = () => printCrew(L);
@@ -726,40 +832,40 @@ function printCrew(L){
   w.document.write('<html><head><meta charset="utf-8"><title>Hoja de cuadrilla</title><style>body{font-family:Helvetica,sans-serif;padding:28px;font-size:18px}h1{font-size:22px}li{margin:12px 0}</style></head><body><h1>' + esc(L.title) + '</h1><p><i>Hoja para la cuadrilla · ' + esc(L.date) + '</i></p>' + (L.diagram || '') + '<ol>' + L.crew_es.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></body></html>');
   w.document.close(); setTimeout(() => { try { w.print(); } catch(e) {} }, 400);
 }
-async function openLesson(id){ try { const L = await lesson(id); sheet(topBar('Lección') + lessonHTML(L)); bindLesson($('arqSheet'), L); } catch(e) { sheet(topBar('Lección') + '<div class="aempty">No pude abrir la lección: ' + esc(e.message) + '</div>'); } }
+async function openLesson(id){ try { const L = await lesson(id); sheet(topBar(t('lesson')) + lessonHTML(L)); bindLesson($('arqSheet'), L); } catch(e) { sheet(topBar(t('lesson')) + '<div class="aempty">' + t('loadErr') + ': ' + esc(e.message) + '</div>'); } }
 async function renderHoy(){
   const L = IDX.lessons; if (!L.length) { $('aDays').innerHTML = ''; $('aToday').innerHTML = hookCard(null); return; }
   if (!dayId || !L.some(l => l.id === dayId)) dayId = L[0].id;
   const last = L.slice(0, 7);
   $('aDays').innerHTML = last.map(l => chip(fmtD(l.date), l.id === dayId)).join('');
   bindChips($('aDays'), last.map(l => l.id), v => { dayId = v; renderHoy(); });
-  $('aToday').innerHTML = '<div class="aempty">Cargando…</div>';
+  $('aToday').innerHTML = '<div class="aempty">' + t('loading') + '</div>';
   try { const X = await lesson(dayId); $('aToday').innerHTML = lessonHTML(X); bindLesson($('aToday'), X); }
-  catch(e) { $('aToday').innerHTML = '<div class="aempty">No pude cargar: ' + esc(e.message) + '</div>'; }
+  catch(e) { $('aToday').innerHTML = '<div class="aempty">' + t('loadErr') + ': ' + esc(e.message) + '</div>'; }
 }
-function nextFriday(){ const d = new Date(); d.setDate(d.getDate() + ((5 - d.getDay() + 7) % 7 || 7)); return d.toLocaleDateString('es-NI', {weekday:'long', day:'numeric', month:'short'}); }
+function nextFriday(){ const d = new Date(); d.setDate(d.getDate() + ((5 - d.getDay() + 7) % 7 || 7)); return d.toLocaleDateString(LOC[lang], {weekday:'long', day:'numeric', month:'short'}); }
 function renderSemana(){
   const W = IDX.weeklies || [], L = IDX.lessons, cur = L.length ? L[0].week : 1, thisWeek = L.filter(l => l.week === cur);
-  let h = '<div class="ac"><h3>📘 Semana ' + cur + ' <span>' + esc(thisWeek[0] ? thisWeek[0].theme : '') + '</span></h3><div style="font-size:13px">' + thisWeek.length + ' lección' + (thisWeek.length === 1 ? '' : 'es') + ' esta semana. Próximo reporte: <b>' + esc(nextFriday()) + ', 6:30 AM</b>.</div></div>';
+  let h = '<div class="ac"><h3>📘 ' + t('week') + ' ' + cur + ' <span>' + esc(thisWeek[0] ? loc(thisWeek[0]).theme : '') + '</span></h3><div style="font-size:13px">' + thisWeek.length + ' ' + t('lessons') + ' ' + t('thisWeek') + ' <b>' + esc(nextFriday()) + ', 6:25 AM</b>.</div></div>';
   h += thisWeek.map(lcard).join('');
-  h += '<div class="ac"><h3>Reportes del viernes</h3>' + (W.length ? W.map(w => '<div class="zrow" data-w="' + w.id + '"><div class="n">Semana ' + w.week + ' · ' + esc(w.theme) + '<div class="c">' + esc(fmtD(w.date)) + (quiz[w.id] && quiz[w.id].done ? ' · Quiz: ' + quiz[w.id].score + '/' + quiz[w.id].n : ' · Quiz pendiente') + '</div></div><span>→</span></div>').join('') : '<div class="aempty">El primer reporte llega el viernes.</div>') + '</div>';
+  h += '<div class="ac"><h3>' + t('fridays') + '</h3>' + (W.length ? W.map(w => '<div class="zrow" data-w="' + w.id + '"><div class="n">' + t('week') + ' ' + w.week + ' · ' + esc(loc(w).theme) + '<div class="c">' + esc(fmtD(w.date)) + (quiz[w.id] && quiz[w.id].done ? ' · Quiz: ' + quiz[w.id].score + '/' + quiz[w.id].n : ' · ' + t('quizPend')) + '</div></div><span>→</span></div>').join('') : '<div class="aempty">' + t('firstRep') + '</div>') + '</div>';
   $('aWeek').innerHTML = h; bindL($('aWeek'));
   $('aWeek').querySelectorAll('[data-w]').forEach(r => r.onclick = () => openWeekly(r.dataset.w));
 }
 async function openWeekly(id){
-  let W; try { W = await weekly(id); } catch(e) { sheet(topBar('Reporte') + '<div class="aempty">' + esc(e.message) + '</div>'); return; }
+  let W; try { W = loc(await weekly(id)); } catch(e) { sheet(topBar(t('weekly')) + '<div class="aempty">' + esc(e.message) + '</div>'); return; }
   const Q = quiz[id] || {a:{}};
   const qHTML = () => (W.quiz||[]).map((q,i) => '<div class="qz"><p>' + (i+1) + '. ' + esc(q.q) + '</p>' + q.options.map((o,j) => {
       let c = ''; if (Q.done) c = j === q.a ? 'ok' : (Q.a[i] === j ? 'bad' : ''); else if (Q.a[i] === j) c = 'pick';
       return '<button class="' + c + '" data-q="' + i + '" data-o="' + j + '">' + (Q.done && j === q.a ? '✓ ' : '') + esc(o) + '</button>'; }).join('') + '</div>').join('');
   const draw = () => {
-    let h = topBar('Reporte semanal') + '<div class="hook"><small>Semana ' + W.week + ' · ' + esc(fmtD(W.date)) + '</small><p style="font-size:19px;font-weight:700">' + esc(W.theme) + '</p><p>' + esc(W.summary) + '</p></div>';
-    if (W.wins && W.wins.length) h += '<div class="ac"><h3>💎 Mejores Cheap Wins</h3><ol class="steps">' + W.wins.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
-    if (W.investments && W.investments.length) h += '<div class="ac"><h3>🛡️ Smart Investments</h3><ol class="steps">' + W.investments.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
-    if (W.guide && W.guide.length) h += '<div class="ac"><h3>📋 Guía completa</h3><ol class="steps">' + W.guide.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
-    if (W.sites) h += '<div class="ac"><h3>📍 Veredicto por finca</h3><div class="sites">' + [['pacific','Aposentillo'],['caribbean','La Cruz de Río Grande']].map(([k,n]) => W.sites[k] ? '<div><b>' + n + '</b><span class="v ' + esc(W.sites[k].verdict) + '">' + esc(W.sites[k].verdict) + '</span>' + esc(W.sites[k].why) + '</div>' : '').join('') + '</div></div>';
-    if (W.quiz && W.quiz.length) h += '<div class="ac"><h3>📝 Quiz <span>' + (Q.done ? Q.score + '/' + W.quiz.length : '') + '</span></h3>' + qHTML() + (Q.done ? '<button class="abtn gh full" id="qReset">Repetir</button>' : '<button class="abtn full" id="qDone">Ver resultados</button>') + '</div>';
-    if (W.next_theme) h += '<div class="ac"><h3>➡️ Próxima semana</h3><div style="font-size:14px">' + esc(W.next_theme) + '</div></div>';
+    let h = topBar(t('weekly')) + '<div class="hook"><small>' + t('week') + ' ' + W.week + ' · ' + esc(fmtD(W.date)) + '</small><p style="font-size:19px;font-weight:700">' + esc(W.theme) + '</p><p>' + esc(W.summary) + '</p></div>';
+    if (W.wins && W.wins.length) h += '<div class="ac"><h3>' + t('wins') + '</h3><ol class="steps">' + W.wins.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+    if (W.investments && W.investments.length) h += '<div class="ac"><h3>' + t('invests') + '</h3><ol class="steps">' + W.investments.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+    if (W.guide && W.guide.length) h += '<div class="ac"><h3>' + t('guide') + '</h3><ol class="steps">' + W.guide.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+    if (W.sites) h += '<div class="ac"><h3>' + t('sites') + '</h3><div class="sites">' + [['pacific','pac'],['caribbean','car']].map(([k,n]) => W.sites[k] ? '<div><b>' + t(n) + '</b><span class="v ' + esc(W.sites[k].verdict) + '">' + esc(t(W.sites[k].verdict)) + '</span>' + esc(W.sites[k].why) + '</div>' : '').join('') + '</div></div>';
+    if (W.quiz && W.quiz.length) h += '<div class="ac"><h3>📝 Quiz <span>' + (Q.done ? Q.score + '/' + W.quiz.length : '') + '</span></h3>' + qHTML() + (Q.done ? '<button class="abtn gh full" id="qReset">' + t('again') + '</button>' : '<button class="abtn full" id="qDone">' + t('seeRes') + '</button>') + '</div>';
+    if (W.next_theme) h += '<div class="ac"><h3>' + t('nextWk') + '</h3><div style="font-size:14px">' + esc(W.next_theme) + '</div></div>';
     sheet(h);
     $('arqSheet').querySelectorAll('[data-q]').forEach(b => b.onclick = () => { if (Q.done) return; Q.a[+b.dataset.q] = +b.dataset.o; quiz[id] = Q; sv(AK.quiz, quiz); draw(); });
     if ($('qDone')) $('qDone').onclick = () => { Q.done = true; Q.n = W.quiz.length; Q.score = W.quiz.filter((q,i) => Q.a[i] === q.a).length; quiz[id] = Q; sv(AK.quiz, quiz); draw(); };
@@ -769,26 +875,41 @@ async function openWeekly(id){
 }
 async function renderBiblio(){
   const L = IDX.lessons;
-  $('aLibZones').innerHTML = chip('Todo', libZone === 'all') + ZONES.map(z => chip(z.e + ' ' + z.n, libZone === z.id)).join('');
+  $('aLibZones').innerHTML = chip(t('all'), libZone === 'all') + ZONES.map(z => chip(z.e + ' ' + zn(z.id), libZone === z.id)).join('');
   bindChips($('aLibZones'), ['all'].concat(ZONES.map(z => z.id)), v => { libZone = v; renderBiblio(); });
   const q = libQ.toLowerCase();
   const list = L.filter(l => (libZone === 'all' || (l.hotspots||[]).some(h => HI[h] && HI[h].zone === libZone)) &&
-    (!q || (l.title + ' ' + l.hook + ' ' + l.theme + ' ' + (l.hotspots||[]).map(h => HI[h] ? HI[h].n : h).join(' ')).toLowerCase().includes(q)));
-  $('aLib').innerHTML = list.length ? list.map(lcard).join('') : '<div class="aempty">Nada todavía con ese filtro.</div>'; bindL($('aLib'));
+    (!q || [l.title, l.hook, l.theme].concat(Object.values(l.tr || {}).map(x => x.title + ' ' + x.hook)).concat((l.hotspots||[]).map(h => (HI[h] ? HI[h].n : h) + ' ' + (HN[h] ? HN[h].join(' ') : ''))).join(' ').toLowerCase().includes(q)));
+  $('aLib').innerHTML = list.length ? list.map(lcard).join('') : '<div class="aempty">' + t('nothing') + '</div>'; bindL($('aLib'));
   const mats = {};
-  await Promise.all(L.map(l => lesson(l.id).then(X => (X.materials||[]).forEach(m => { if (!mats[m.name]) mats[m.name] = m; })).catch(() => {})));
+  await Promise.all(L.map(l => lesson(l.id).then(X => (loc(X).materials||[]).forEach(m => { if (!mats[m.name]) mats[m.name] = m; })).catch(() => {})));
   const M = Object.values(mats);
-  $('aMats').innerHTML = M.length ? M.map(m => '<div class="mat"><div>' + esc(m.name) + '<small>' + esc(m.use) + '</small></div><div style="text-align:right">' + esc(m.cost) + '<small>' + esc(m.life) + '</small></div></div>').join('') : '<div class="aempty">Los materiales aparecen aquí a medida que aprendes.</div>';
+  $('aMats').innerHTML = M.length ? M.map(m => '<div class="mat"><div>' + esc(m.name) + '<small>' + esc(m.use) + '</small></div><div style="text-align:right">' + esc(m.cost) + '<small>' + esc(m.life) + '</small></div></div>').join('') : '<div class="aempty">' + t('matEmpty') + '</div>';
 }
 $('aQ').oninput = () => { libQ = $('aQ').value; renderBiblio(); };
 function renderFavs(){
   const F = IDX.lessons.filter(l => favs[l.id]), N = Object.keys(notes);
-  $('aFavs').innerHTML = '<div class="ac"><h3>⭐ Lecciones guardadas</h3>' + (F.length ? '' : '<div class="aempty">Toca ☆ en cualquier lección para guardarla aquí: tu lista de «lo quiero en mi casa».</div>') + '</div>' + F.map(lcard).join('') +
-    '<div class="ac"><h3>📝 Mis notas por parte de la casa</h3>' + (N.length ? N.map(id => '<div class="zrow" data-h="' + id + '"><div class="n">' + esc(HI[id] ? HI[id].n : id) + '<div class="c">' + esc(notes[id]) + '</div></div></div>').join('') : '<div class="aempty">Agrega notas tocando una parte de la casa.</div>') + '</div>';
+  $('aFavs').innerHTML = '<div class="ac"><h3>' + t('savedL') + '</h3>' + (F.length ? '' : '<div class="aempty">' + t('savedEmpty') + '</div>') + '</div>' + F.map(lcard).join('') +
+    '<div class="ac"><h3>' + t('notesL') + '</h3>' + (N.length ? N.map(id => '<div class="zrow" data-h="' + id + '"><div class="n">' + esc(hn(id)) + '<div class="c">' + esc(notes[id]) + '</div></div></div>').join('') : '<div class="aempty">' + t('notesEmpty') + '</div>') + '</div>';
   bindL($('aFavs')); $('aFavs').querySelectorAll('[data-h]').forEach(r => r.onclick = () => openHotspot(r.dataset.h));
 }
 function go(v){ aView = v; sv(AK.view, v); window.scrollTo(0,0); window.arqRender(); }
+function staticLabels(){
+  const nav = {casa:'casa', hoy:'hoy', semana:'semana', biblio:'biblio', favs:'favs'};
+  document.querySelectorAll('#arqNav button').forEach(b => { const e = b.querySelector('b').outerHTML; b.innerHTML = e + t(nav[b.dataset.a]); });
+  const tl = document.querySelectorAll('.atiles span'); if (tl.length === 3) { tl[0].textContent = t('parts'); tl[1].textContent = t('lessons'); tl[2].textContent = t('level'); }
+  const zh = document.querySelector('#aZoneList') && document.querySelector('#aZoneList').parentNode.querySelector('h3'); if (zh) zh.firstChild.textContent = t('zones') + ' ';
+  const mh = document.querySelector('#aMats') && document.querySelector('#aMats').parentNode.querySelector('h3'); if (mh) mh.textContent = t('matBoard');
+  $('aQ').placeholder = t('searchPh');
+  document.querySelectorAll('#langSel button').forEach(b => b.classList.toggle('on', b.dataset.l === lang));
+}
+(function(){ const box = document.createElement('div'); box.id = 'langSel';
+  box.innerHTML = LANGS.map(l => '<button data-l="' + l + '">' + l.toUpperCase() + '</button>').join('');
+  const hr = document.querySelector('header .hright'); if (hr) hr.prepend(box);
+  box.querySelectorAll('button').forEach(b => b.onclick = () => { lang = b.dataset.l; sv('arq.lang', lang); window.arqRender(); });
+})();
 window.arqRender = async function(){
+  staticLabels();
   document.querySelectorAll('#arqNav button').forEach(b => b.classList.toggle('on', b.dataset.a === aView));
   document.querySelectorAll('.aview').forEach(v => v.classList.toggle('on', v.id === 'a-' + aView));
   await loadIdx();

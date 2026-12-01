@@ -30,7 +30,7 @@ Each with an ROI box: cost, result, what you avoid, stand-out factor (1–3 ⭐)
 ## Truth rules (non-negotiable)
 - **Every number needs a source link, or it is labeled "estimate".** Never invent statistics.
 - Cite real, reachable pages (manufacturers, universities, NGOs, building agencies, respected builders' publications). Prefer original sources.
-- Photos/videos are **links** only (they belong to others). Your own diagrams go inline as SVG.
+- Photos: only openly licensed (Wikimedia Commons etc.), always credited with photographer + license. Videos: YouTube links only. Your own diagrams go inline as SVG.
 - Safety first: Nicaragua is seismic and the Caribbean side gets hurricanes. Any heavy wall, stone, earth or roof technique gets a safety note. If a technique is unsafe without engineering, say so plainly.
 
 ## Learning (every run)
@@ -47,10 +47,14 @@ Daily = one lesson that fits the week's theme, built from 3–5 **segments** cho
 `didyouknow` 💡 · `cheapwin` 💎 · `invest` 🛡️ · `showme` 🛠️ · `world` 🌍 · `mistake` ⚠️ · `spend` 🎯 · `trend` 🔥
 Rotate the mix so days don't feel the same. At least one `cheapwin` or `invest` every day.
 
+**Photos (required, 3–5):** real photos of the technique/building, ONLY from Wikimedia Commons (or other openly licensed sources: CC BY, CC BY-SA, CC0, public domain). Always record the photographer (`author`) and exact license from the file page; skip any photo whose author or license you cannot confirm. Never use copyrighted photos from other sites. Prefer photos from tropical countries and Nicaragua/Central America.
+**YouTube (required, 3–5):** real video URLs found through web search (never guess IDs) that show the technique being done. Prefer Spanish or Portuguese videos when good ones exist; mark English ones "(in English)" in the es/pt titles.
+**Languages (required):** English is the base; add full Spanish (`tr.es`) and Portuguese (`tr.pt`) translations, including the diagram text. In `index.json`, each lesson entry also gets `"tr": {"es": {title, hook, theme}, "pt": {...}}` and `"photo"` (the best photo's src) for the card thumbnail.
+
 Also include: 3 price tiers (Cheap / Smart / Premium), verdict for each site, a seismic/hurricane note, 4–8 step how-to, an inline SVG diagram (simple, labeled, viewBox ~ 0 0 360 220, dark background friendly: light strokes #ecebe4, accent #d9774a, green #6fbf73), 1–3 video links and 1–3 photo/reference links, a crew sheet in Spanish (5–8 short steps), materials touched (name, cost note, lifespan note, best use).
 
 ## Output — FRIDAY run
-Write `data/arq/weekly/YYYY-MM-DD.json` and add it to `index.json` → `weeklies`. It contains: week number, theme, executive summary, full technique guide (merged from the week's lessons, deeper), top Cheap Wins and Smart Investments of the week, per-site verdict, 6–8 quiz questions (4 options each, `a` = index of correct answer; include questions that quantify impact, and big-picture questions tying it to R's builds), next week's theme. Update `CURRICULUM.md` (mark week done, set next).
+Write `data/arq/weekly/YYYY-MM-DD.json` (with `tr.es` / `tr.pt` translations of all text, including quiz questions and options) and add it to `index.json` → `weeklies`. It contains: week number, theme, executive summary, full technique guide (merged from the week's lessons, deeper), top Cheap Wins and Smart Investments of the week, per-site verdict, 6–8 quiz questions (4 options each, `a` = index of correct answer; include questions that quantify impact, and big-picture questions tying it to R's builds), next week's theme. Update `CURRICULUM.md` (mark week done, set next).
 
 ## The Inspector (quality gate)
 Before committing, spawn a separate subagent ("The Inspector") that did not write the lesson. It must check: every number has a source or "estimate" label; links look real and relevant; safety notes present; hotspot IDs valid; JSON valid. Fix what it flags. Note "inspected": true in the file.
@@ -72,6 +76,13 @@ Before committing, spawn a separate subagent ("The Inspector") that did not writ
   "videos": [{"t": "...", "u": "https://..."}], "refs": [{"t": "...", "u": "https://..."}],
   "crew_es": ["..."],
   "materials": [{"name": "...", "cost": "...", "life": "...", "use": "..."}],
+  "photos": [{"src": "https://commons.wikimedia.org/wiki/Special:FilePath/<File_name.jpg>?width=900",
+              "page": "https://commons.wikimedia.org/wiki/File:<File_name.jpg>",
+              "author": "<photographer>", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "caption": "what this photo teaches (1 sentence)"}],
+  "youtube": [{"t": "video title", "u": "https://www.youtube.com/watch?v=<id>"}],
+  "tr": {"es": {<same text fields translated: theme, title, hook, segments[{title,text,roi{cost,result,avoid,verdict}}], tiers, sites{pacific{why},caribbean{why}}, safety, steps, materials, photos[{caption}], youtube[{t}], diagram}},
+         "pt": {<same, in Portuguese>}},
   "sources": [{"t": "...", "u": "https://..."}],
   "inspected": true
 }
