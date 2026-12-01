@@ -147,6 +147,84 @@ table.tk tr{cursor:pointer}
 .stsel{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0}
 body.re #saveTag,body.re #upd{display:none}
 .darktiles{filter:invert(1) hue-rotate(180deg) brightness(.8) contrast(.9) saturate(.4)}
+/* ===== R∞ ARQUITECTURA (The Builder) ===== */
+body.arq{--abg:#0f1210;--acard:#181d1a;--aline:#2a332d;--atxt:#ecebe4;--amut:#8f998f;--terra:#d9774a;--leaf:#6fbf73;--agold:#e3b341;--asky:#7fb2c8;background:var(--abg);color:var(--atxt)}
+body.arq header h1{color:var(--atxt)}
+body.arq #netNav,body.arq .view,body.arq #saveTag,body.arq #upd{display:none!important}
+body:not(.arq) #arqNav,body:not(.arq) .aview{display:none!important}
+.aview{display:none;padding:0 12px}.aview.on{display:block}
+#arqNav{position:fixed;z-index:1100;bottom:0;left:0;right:0;display:flex;background:var(--acard);border-top:1px solid var(--aline);padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
+#arqNav button{flex:1;background:none;border:none;color:var(--amut);font-size:11px}
+#arqNav button b{display:block;font-size:18px;font-weight:400;margin-bottom:2px}
+#arqNav button.on{color:var(--atxt);font-weight:600}
+.ac{background:var(--acard);border:1px solid var(--aline);border-radius:12px;padding:12px;margin-top:10px}
+.ac h3{font-size:11px;color:var(--amut);text-transform:uppercase;letter-spacing:.8px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.ac h3 span{text-transform:none;letter-spacing:0}
+.achips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
+.achips::-webkit-scrollbar{display:none}
+.achip{flex:none;padding:6px 11px;border-radius:16px;background:var(--acard);color:var(--atxt);border:1px solid var(--aline);font-size:12px}
+.achip.on{background:var(--terra);color:#1a0f0a;border-color:var(--terra);font-weight:700}
+.achip.gold.on{background:var(--agold);border-color:var(--agold)}
+.hook{background:linear-gradient(135deg,#2a1a12,#181d1a);border:1px solid #d9774a55;border-radius:14px;padding:14px;margin-top:10px;cursor:pointer}
+.hook small{color:var(--terra);font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase}
+.hook p{font-size:16px;line-height:1.4;margin-top:6px}
+.hook .more{color:var(--amut);font-size:12px;margin-top:8px}
+#houseBox{position:relative;margin-top:8px;border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#22302a,#0f1210 75%);border:1px solid var(--aline)}
+#houseBox svg{display:block;width:100%;height:auto;touch-action:manipulation}
+#houseBox .pin{cursor:pointer;transition:opacity .2s}
+#houseBox .pin.dim{opacity:.12}
+#houseBox .lbl{position:absolute;left:10px;top:8px;font-size:11px;color:var(--amut)}
+.atiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.atiles div{background:var(--acard);border:1px solid var(--aline);border-radius:10px;padding:9px;text-align:center}
+.atiles b{display:block;font-size:22px;color:var(--terra)}.atiles span{font-size:10px;color:var(--amut)}
+.zrow{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--aline);font-size:13px;cursor:pointer}
+.zrow:last-child{border-bottom:none}
+.zrow .n{flex:1}.zrow .c{color:var(--amut);font-size:11px}
+.lvl{display:inline-flex;gap:2px}.lvl i{width:8px;height:8px;border-radius:2px;background:var(--aline)}.lvl i.f{background:var(--terra)}
+.zbar{height:6px;background:var(--aline);border-radius:3px;overflow:hidden;margin-top:4px}.zbar i{display:block;height:100%;background:var(--leaf)}
+.lc{background:var(--acard);border:1px solid var(--aline);border-radius:10px;padding:10px;margin-top:8px;cursor:pointer}
+.lc .d{font-size:11px;color:var(--amut)}.lc .t{font-size:14px;font-weight:600;margin:3px 0}.lc .h{font-size:12px;color:var(--amut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:10px;padding:2px 6px;border-radius:4px;margin:4px 4px 0 0;background:var(--aline);color:var(--atxt)}
+.tag.g{background:#e3b34122;color:var(--agold)}.tag.t{background:#d9774a22;color:var(--terra)}.tag.l{background:#6fbf7322;color:var(--leaf)}
+.seg{border-left:3px solid var(--aline);padding:2px 0 2px 10px;margin:14px 0}
+.seg .k{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.seg h4{font-size:15px;margin:3px 0 5px}.seg p{font-size:14px;line-height:1.45;color:#d9d8d0}
+.seg.cheapwin{border-color:var(--agold)}.seg.cheapwin .k{color:var(--agold)}
+.seg.invest{border-color:var(--asky)}.seg.invest .k{color:var(--asky)}
+.seg.mistake{border-color:#ef5350}.seg.mistake .k{color:#ef5350}
+.seg.didyouknow .k,.seg.trend .k{color:var(--terra)}.seg.didyouknow,.seg.trend{border-color:var(--terra)}
+.seg.spend .k,.seg.world .k,.seg.showme .k{color:var(--leaf)}.seg.spend,.seg.world,.seg.showme{border-color:var(--leaf)}
+.roi{background:#0f1210;border:1px solid var(--aline);border-radius:8px;padding:8px 10px;margin-top:8px}
+.roi div{display:flex;justify-content:space-between;gap:10px;font-size:12px;padding:4px 0;border-bottom:1px solid var(--aline)}
+.roi div:last-child{border-bottom:none}.roi span:first-child{color:var(--amut);flex:none;width:72px}.roi span:last-child{text-align:right}
+.src{font-size:11px;margin-top:6px}.src a{color:var(--amut)}
+.tiers{display:grid;grid-template-columns:1fr;gap:8px}
+.tiers div{background:#0f1210;border:1px solid var(--aline);border-radius:8px;padding:9px;font-size:13px;line-height:1.4}
+.tiers b{display:block;font-size:12px;margin-bottom:3px}
+.sites{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sites div{background:#0f1210;border:1px solid var(--aline);border-radius:8px;padding:9px;font-size:12px;line-height:1.4}
+.sites b{display:block;font-size:12px;margin-bottom:2px}.v{font-weight:800;font-size:15px;display:block;margin-bottom:4px}
+.v.Build{color:var(--leaf)}.v.Adapt{color:var(--agold)}.v.Skip{color:#ef5350}
+.safety{border:1px solid #e3b34155;color:#f0d68a;background:#e3b3410f;border-radius:8px;padding:9px 10px;font-size:13px;line-height:1.4;margin-top:10px}
+.diag{margin-top:6px;border-radius:8px;overflow:hidden}.diag svg{width:100%;height:auto;display:block}
+ol.steps{padding-left:20px;font-size:14px;line-height:1.5}ol.steps li{margin:5px 0}
+.links a{display:block;color:var(--asky);font-size:13px;padding:7px 0;border-bottom:1px solid var(--aline);text-decoration:none}
+.links a:last-child{border-bottom:none}
+.abtn{background:var(--terra);color:#1a0f0a;border:none;border-radius:8px;padding:9px 12px;font-weight:700;font-size:13px}
+.abtn.gh{background:var(--acard);color:var(--atxt);border:1px solid var(--aline);font-weight:600}
+.abtn.full{width:100%;margin-top:8px}
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#arqSheet{position:fixed;inset:0;z-index:1500;background:var(--abg,#0f1210);color:var(--atxt,#ecebe4);overflow-y:auto;display:none;padding:calc(10px + env(safe-area-inset-top)) 12px 40px}
+#arqSheet .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px}
+.ainput,.atext{width:100%;padding:9px;border-radius:8px;border:1px solid var(--aline);background:#0f1210;color:var(--atxt);font-size:16px;margin:4px 0 8px;font-family:inherit}
+.atext{height:90px}
+.qz{margin:12px 0}.qz p{font-size:14px;font-weight:600;margin-bottom:6px}
+.qz button{display:block;width:100%;text-align:left;background:#0f1210;border:1px solid var(--aline);color:var(--atxt);border-radius:8px;padding:9px;margin:5px 0;font-size:13px}
+.qz button.pick{border-color:var(--terra)}.qz button.ok{border-color:var(--leaf);font-weight:800}.qz button.bad{border-color:#ef5350;opacity:.7}
+.mat{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--aline);font-size:13px}
+.mat:last-child{border-bottom:none}.mat small{display:block;color:var(--amut);font-size:11px}
+.aempty{color:var(--amut);font-size:13px;text-align:center;padding:24px 10px}
+@media print{body *{visibility:hidden}#printArea,#printArea *{visibility:visible}#printArea{position:absolute;left:0;top:0}}
 </style>
 </head>
 <body>
@@ -240,6 +318,7 @@ body.re #saveTag,body.re #upd{display:none}
   <h2>R∞ WAR ROOM</h2>
   <button class="item" data-sec="net">🤝 <span>Networking<small>Contactos, red, tareas</small></span></button>
   <button class="item" data-sec="re">🏘️ <span>Real Estate Nicaragua<small>Encuentra24 · índices, gangas, mapa</small></span></button>
+  <button class="item" data-sec="arq">🏡 <span>Arquitectura<small>The Builder · casa, lecciones, reportes</small></span></button>
   <button class="item soon" disabled>🐄 <span>Ganado<small>Próximamente</small></span></button>
   <button class="item soon" disabled>🥛 <span>Lechería<small>Próximamente</small></span></button>
 </div></div>
@@ -319,6 +398,406 @@ body.re #saveTag,body.re #upd{display:none}
   <button data-r="watch"><b>⭐</b>Watchlist</button>
   <button data-r="tools"><b>🧰</b>Herramientas</button>
 </nav>
+
+<!-- ===== R∞ ARQUITECTURA (The Builder) ===== -->
+<section id="a-casa" class="aview on">
+  <div id="aHook"></div>
+  <div class="achips" id="aSide"></div>
+  <div id="houseBox"><span class="lbl" id="aLbl"></span><div id="houseSvg"></div></div>
+  <div class="achips" id="aZones"></div>
+  <div class="atiles"><div><b id="aParts">0</b><span>partes con lecciones</span></div><div><b id="aLessons">0</b><span>lecciones</span></div><div><b id="aLevel">–</b><span>tu nivel</span></div></div>
+  <div class="ac"><h3>La casa por zonas <span id="aPct" class="mu"></span></h3><div id="aZoneList"></div></div>
+</section>
+<section id="a-hoy" class="aview"><div id="aDays" class="achips"></div><div id="aToday"></div></section>
+<section id="a-semana" class="aview"><div id="aWeek"></div></section>
+<section id="a-biblio" class="aview">
+  <input class="ainput" id="aQ" placeholder="Buscar: puerta, piedra, techo, borato…">
+  <div class="achips" id="aLibZones"></div>
+  <div id="aLib"></div>
+  <div class="ac"><h3>🧱 Tablero de materiales</h3><div id="aMats"></div></div>
+</section>
+<section id="a-favs" class="aview"><div id="aFavs"></div></section>
+<div id="arqSheet"></div>
+<nav id="arqNav">
+  <button data-a="casa" class="on"><b>🏡</b>Casa</button>
+  <button data-a="hoy"><b>☀️</b>Hoy</button>
+  <button data-a="semana"><b>📘</b>Semana</button>
+  <button data-a="biblio"><b>📚</b>Biblioteca</button>
+  <button data-a="favs"><b>⭐</b>Favoritos</button>
+</nav>
+
+<script>
+// ================= R∞ ARQUITECTURA — The Builder =================
+// Lee data/arq/index.json + lecciones que escribe el agente The Builder (builder/AGENT.md).
+(function(){
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const ld = (k,d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch(e) { return d; } };
+const sv = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
+const AK = {favs:'arq.favs', notes:'arq.notes', quiz:'arq.quiz', view:'arq.view', side:'arq.side'};
+const REPO = 'raragoncordeiro/r-network';
+
+const ZONES = [
+  {id:'site',n:'Terreno',e:'🗺️'},{id:'structure',n:'Estructura',e:'🧱'},{id:'roof',n:'Techo',e:'🏠'},
+  {id:'climate',n:'Clima',e:'🌬️'},{id:'openings',n:'Puertas y ventanas',e:'🪟'},{id:'outdoor',n:'Vida exterior',e:'🌿'},
+  {id:'rooms',n:'Interior',e:'🛋️'},{id:'furniture',n:'Muebles',e:'🪑'},{id:'finishes',n:'Acabados',e:'✨'},{id:'systems',n:'Sistemas',e:'⚙️'}];
+const ZN = {}; ZONES.forEach(z => ZN[z.id] = z);
+// [id, zona, nombre, vista (o=exterior, i=interior), x, y, z]
+const HS = [
+ ['lot-layout','site','Distribución del lote','o',22.5,2,0],['orientation','site','Orientación sol/viento','o',22.6,6.5,0],
+ ['drainage','site','Drenaje','o',12,23,0],['paths','site','Caminos','o',21,11.8,0],['fence-gate','site','Cerca y portón','o',24,10.6,0.9],
+ ['shade-trees','site','Árboles de sombra','o',3,21.5,3.2],['garden','site','Huerto / jardín','o',20.2,15,0.5],
+ ['foundation','structure','Cimientos / zócalo','o',17,6.8,0.3],['walls','structure','Paredes','o',17,3,2],
+ ['columns','structure','Columnas','o',12.6,10.3,2.2],['seismic','structure','Antisísmico (viga corona)','o',8,18,3.3],
+ ['roof-frame','structure','Estructura del techo','o',13,5,6.2],
+ ['roofing','roof','Cubierta (teja, zinc)','o',4,13,4.8],['roof-pitch','roof','Pendiente para lluvia','o',5,16.5,6.2],
+ ['overhangs','roof','Aleros','o',18,10.8,3.2],['gutters','roof','Canales','o',14,10.8,3.2],['rain-tank','roof','Tanque de lluvia','o',21,1.5,2.9],
+ ['cross-vent','climate','Ventilación cruzada','o',8,12.2,1.9],['high-vents','climate','Ventilas altas','o',17,5,4.2],
+ ['ceiling-height','climate','Altura de cielo','i',2.15,5,3.0],['shutters','climate','Contraventanas','o',8,14.3,1.9],
+ ['screens','climate','Cedazo / mosquitero','i',17,5,1.3],['shading','climate','Sombra / pérgola','o',10.8,15,3.2],
+ ['door-ext','openings','Puerta exterior','o',14.1,8,1.8],['door-int','openings','Puertas interiores','i',5.4,10.5,1.2],
+ ['windows','openings','Ventanas','o',11.6,8,1.9],['louvers','openings','Celosías','o',17,7.3,1.9],
+ ['veranda','outdoor','Corredor / veranda','o',13,9.4,0.6],['courtyard','outdoor','Patio central','o',15.5,16,0],
+ ['outdoor-kitchen','outdoor','Cocina exterior','o',15,12.6,1.2],['hammock','outdoor','Zona de hamaca','o',16.5,21,1.3],
+ ['outdoor-shower','outdoor','Ducha exterior','o',18.6,7.9,2.3],
+ ['living','rooms','Sala','i',4.5,4,0.6],['kitchen','rooms','Cocina','i',14.5,4,0.6],['dining','rooms','Comedor','i',10.5,2.8,0.6],
+ ['bedrooms','rooms','Dormitorios','i',6.5,12.5,0.6],['bathroom','rooms','Baño','i',3.5,9.2,0.6],['laundry','rooms','Lavandero / pila','i',16.2,9.1,1.6],
+ ['storage','rooms','Bodega','i',6.5,9.2,0.6],
+ ['couch','furniture','Sofá','i',5,6.1,1.6],['table','furniture','Mesa de comedor','i',10.5,5,1.3],['beds','furniture','Camas','i',3.8,16.2,1.1],
+ ['shelving','furniture','Repisas','i',2.55,14.6,2.6],['outdoor-furniture','furniture','Muebles de corredor','i',12,9.3,1.2],
+ ['floors','finishes','Pisos','i',7.4,6.8,0.6],['tiles','finishes','Azulejos / ladrillo','i',15.5,7,0.6],['lime-paint','finishes','Cal / pintura','o',17,2.4,1.1],
+ ['ceilings','finishes','Cielos','i',9,2.15,3.0],['wood-finish','finishes','Acabado de madera','i',2.15,12,2.4],
+ ['water','systems','Agua potable','i',13,2.4,1.5],['septic','systems','Fosa séptica','o',20.5,20.5,0.2],['electrical','systems','Eléctrico','i',11.5,2.15,2.3],
+ ['solar','systems','Paneles solares','o',14.5,7,4.9],['lighting','systems','Iluminación / abanicos','i',5,4.5,2.9],['termites-mold','systems','Comején y moho','i',2.15,9,0.9]
+];
+const HI = {}; HS.forEach(h => HI[h[0]] = {id:h[0], zone:h[1], n:h[2], v:h[3], x:h[4], y:h[5], z:h[6]});
+const SEG = {didyouknow:['💡','Did you know?'], cheapwin:['💎','Cheap Win'], invest:['🛡️','Smart Investment'], showme:['🛠️','Let me show you'],
+  world:['🌍','From around the world'], mistake:['⚠️','Mistake to avoid'], spend:['🎯','Where to spend'], trend:['🔥','Trend']};
+
+let IDX = null, LES = {}, WK = {}, loadErr = null;
+let aView = ld(AK.view, 'casa'), side = ld(AK.side, 'o'), zf = 'all', roiOn = false, libZone = 'all', libQ = '', dayId = null;
+let favs = ld(AK.favs, {}), notes = ld(AK.notes, {}), quiz = ld(AK.quiz, {});
+
+// ---------- datos ----------
+async function getJ(p){ const r = await fetch(p + '?v=' + Math.floor(Date.now()/6e5), {cache:'no-cache'}); if (!r.ok) throw new Error(p + ' ' + r.status); return r.json(); }
+async function loadIdx(force){ if (IDX && !force) return; try { IDX = await getJ('data/arq/index.json'); loadErr = null; } catch(e) { loadErr = e.message; IDX = {lessons:[], weeklies:[]}; } }
+async function lesson(id){ if (!LES[id]) LES[id] = await getJ('data/arq/lessons/' + id + '.json'); return LES[id]; }
+async function weekly(id){ if (!WK[id]) WK[id] = await getJ('data/arq/weekly/' + id + '.json'); return WK[id]; }
+const lessonsFor = h => (IDX ? IDX.lessons : []).filter(l => (l.hotspots||[]).includes(h));
+const levelOf = n => n >= 6 ? 3 : n >= 3 ? 2 : n >= 1 ? 1 : 0;
+const lvlHTML = n => '<span class="lvl">' + [1,2,3].map(i => '<i class="' + (levelOf(n) >= i ? 'f' : '') + '"></i>').join('') + '</span>';
+const fmtD = d => { try { return new Date(d + 'T12:00:00').toLocaleDateString('es-NI', {weekday:'short', day:'numeric', month:'short'}); } catch(e) { return d; } };
+
+// ---------- la casa isométrica ----------
+const U = 12, CX = 0.866 * U, SY = 0.5 * U, ZZ = 0.95 * U;
+const P = (x,y,z=0) => [(x - y) * CX, (x + y) * SY - z * ZZ];
+const pts = a => a.map(p => P(p[0],p[1],p[2]||0).map(v => v.toFixed(1)).join(',')).join(' ');
+const poly = (a, f, ex='') => '<polygon points="' + pts(a) + '" fill="' + f + '" ' + ex + '/>';
+const ln = (a, b, c, w=1, ex='') => { const p = P(...a), q = P(...b); return '<line x1="' + p[0].toFixed(1) + '" y1="' + p[1].toFixed(1) + '" x2="' + q[0].toFixed(1) + '" y2="' + q[1].toFixed(1) + '" stroke="' + c + '" stroke-width="' + w + '" ' + ex + '/>'; };
+function box(x0,y0,x1,y1,z0,z1,c){ // c = [top, cara izquierda (y=y1), cara derecha (x=x1)]
+  return poly([[x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1]], c[1]) + poly([[x1,y0,z0],[x1,y1,z0],[x1,y1,z1],[x1,y0,z1]], c[2]) + poly([[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]], c[0]);
+}
+const recY = (y,xa,xb,za,zb,f,ex='') => poly([[xa,y,za],[xb,y,za],[xb,y,zb],[xa,y,zb]], f, ex);
+const recX = (x,ya,yb,za,zb,f,ex='') => poly([[x,ya,za],[x,yb,za],[x,yb,zb],[x,ya,zb]], f, ex);
+function cyl(cx,cy,r,h,c){ const b = P(cx,cy,0), t = P(cx,cy,h), rx = 1.414*r*CX, ry = 1.414*r*SY;
+  return '<ellipse cx="'+b[0].toFixed(1)+'" cy="'+b[1].toFixed(1)+'" rx="'+rx.toFixed(1)+'" ry="'+ry.toFixed(1)+'" fill="'+c[1]+'"/>' +
+    '<rect x="'+(b[0]-rx).toFixed(1)+'" y="'+t[1].toFixed(1)+'" width="'+(2*rx).toFixed(1)+'" height="'+(b[1]-t[1]).toFixed(1)+'" fill="'+c[1]+'"/>' +
+    '<ellipse cx="'+t[0].toFixed(1)+'" cy="'+t[1].toFixed(1)+'" rx="'+rx.toFixed(1)+'" ry="'+ry.toFixed(1)+'" fill="'+c[0]+'"/>'; }
+function tree(x,y,h,r){ const t = P(x,y,h); return box(x-0.25,y-0.25,x+0.25,y+0.25,0,h,['#6b4a2c','#5a3d22','#4a321c']) +
+  '<ellipse cx="'+t[0].toFixed(1)+'" cy="'+(t[1]-r*3).toFixed(1)+'" rx="'+(r*13).toFixed(1)+'" ry="'+(r*10).toFixed(1)+'" fill="#2f6b3a"/>' +
+  '<ellipse cx="'+(t[0]-r*3).toFixed(1)+'" cy="'+(t[1]-r*6).toFixed(1)+'" rx="'+(r*8).toFixed(1)+'" ry="'+(r*6).toFixed(1)+'" fill="#3f8a4a"/>'; }
+const WALL = ['#f2ede0','#e6dfcc','#cbc2ab'], STONE = ['#8a8274','#766e61','#635c51'], WOOD = ['#9a6434','#7a4a24','#5f3a1c'];
+const zr = (y) => 6.2 - (y - 5) * 3 / 5.8;   // altura del techo A en y (faldón frontal)
+function win(face, c, a, b, za, zb){ // ventana con marco de madera y contraventanas
+  const f = face === 'y' ? recY : recX, w = (b - a);
+  return f(c, a-0.35, a-0.05, za, zb, '#7a4a24') + f(c, b+0.05, b+0.35, za, zb, '#7a4a24') + f(c, a, b, za, zb, '#2b3a3f') +
+    f(c, a, b, za, za+0.12, '#cbc2ab') + (face === 'y' ? ln([a + w/2, c, za],[a + w/2, c, zb],'#5f3a1c',1) : ln([c, a + w/2, za],[c, a + w/2, zb],'#5f3a1c',1));
+}
+function ground(){
+  let s = poly([[0,24,0],[24,24,0],[24,24,-0.8],[0,24,-0.8]], '#5b4632') + poly([[24,0,0],[24,24,0],[24,24,-0.8],[24,0,-0.8]], '#4a3828');
+  s += poly([[0,0,0],[24,0,0],[24,24,0],[0,24,0]], '#3f5e3b');
+  for (let i = 0; i <= 24; i += 2) { s += ln([i,0,0],[i,0,0.9],'#8a6a4a',1.2) + ln([0,i,0],[0,i,0.9],'#8a6a4a',1.2); }
+  s += ln([0,0,0.7],[24,0,0.7],'#8a6a4a',0.8) + ln([0,0,0.7],[0,24,0.7],'#8a6a4a',0.8);
+  s += poly([[1,22.6,0],[23,22.6,0],[23,23.4,0],[1,23.4,0]], '#3d6f86');
+  s += poly([[10.5,11,0],[24,11,0],[24,12.6,0],[10.5,12.6,0]], '#b9a57f');
+  for (let x = 12; x < 24; x += 1.5) s += ln([x,11,0],[x,12.6,0],'#a3906a',0.6);
+  // brújula
+  const c = P(22.6,6.5,0); s += '<g transform="translate('+c[0].toFixed(1)+','+c[1].toFixed(1)+')"><ellipse rx="13" ry="7" fill="none" stroke="#8f998f" stroke-width="0.8"/><path d="M0,-6 L3,0 L0,6 L-3,0Z" fill="#d9774a"/><text x="0" y="-9" font-size="7" fill="#ecebe4" text-anchor="middle">N</text></g>';
+  return s;
+}
+function outside(){
+  let s = ground();
+  s += tree(1.5,3,3.6,1.1);
+  s += cyl(21,1.5,1.2,2.9,['#7a9aa8','#5f7f8f']);
+  // casa: zócalo de piedra + paredes de cal
+  s += box(2,2,17,8,0,0.6,STONE) + box(2,2,17,8,0.6,3.4,WALL);
+  s += box(2,8,8,18,0,0.6,STONE) + box(2,8,8,18,0.6,3.4,WALL);
+  for (let x = 3; x < 17; x += 1) s += ln([x,8,0],[x,8,0.6],'#5f584e',0.5);
+  // hastiales
+  s += poly([[17,2,3.4],[17,5,5.7],[17,8,3.4]], '#d9d1bc') + recX(17,4.6,5.4,3.9,4.5,'#5f3a1c');
+  for (let z = 4; z < 4.5; z += 0.15) s += ln([17,4.6,z],[17,5.4,z],'#9a6434',0.6);
+  s += poly([[2,18,3.4],[5,18,5.7],[8,18,3.4]], '#ece5d2');
+  // aberturas
+  s += win('y', 8, 10.8, 12.4, 1.2, 2.6) + win('y', 8, 15.5, 16.4, 1.2, 2.6);
+  s += recY(8, 13.3, 14.9, 0.6, 2.95, '#7a4a24') + recY(8, 13.45, 14.75, 0.75, 1.75, '#8d5a2e') + recY(8, 13.45, 14.75, 1.9, 2.8, '#8d5a2e') + recY(8, 13.3, 14.9, 2.95, 3.15, '#2b3a3f');
+  s += recX(17, 4.0, 6.0, 1.2, 2.6, '#5f3a1c'); for (let z = 1.35; z < 2.6; z += 0.22) s += ln([17,4.05,z],[17,5.95,z],'#b07a45',1);
+  s += recX(17, 6.8, 7.7, 1.2, 2.6, '#2b3a3f') + recX(17, 2.6, 3.4, 1.2, 2.6, '#2b3a3f');
+  s += win('x', 8, 11.5, 13, 1.2, 2.6) + win('x', 8, 15.2, 16.7, 1.2, 2.6) + recX(8, 9.0, 10.2, 0.6, 2.9, '#7a4a24');
+  s += win('y', 18, 4, 6, 1.2, 2.6);
+  // ducha exterior
+  s += box(17.9,7.0,19.2,8.6,0,2.2,['#9a6434','#8d5a2e','#6e4520']); for (let x = 18.1; x < 19.2; x += 0.3) s += ln([x,8.6,0.1],[x,8.6,2.1],'#5f3a1c',0.6);
+  // corredor de barro
+  s += box(8,8,17,10.5,0,0.6,['#b5653f','#8a4a2e','#7a3f26']) + box(8,10.5,10.5,18,0,0.6,['#b5653f','#8a4a2e','#7a3f26']);
+  for (let x = 9; x < 17; x += 1) s += ln([x,8,0.6],[x,10.5,0.6],'#a35a37',0.5);
+  for (let y = 11.5; y < 18; y += 1) s += ln([8,y,0.6],[10.5,y,0.6],'#a35a37',0.5);
+  s += box(10.5,11,11.3,12.6,0,0.3,STONE);
+  // cocina exterior (fogón + chimenea)
+  s += box(13.5,11.3,16.5,12.6,0,1.0,['#c9bfa8','#b0a690','#968c77']) + box(16,11.4,16.4,11.9,1.0,2.6,['#a99f88','#8f8571','#776e5d']);
+  s += ln([13.8,12.6,0.5],[15.8,12.6,0.5],'#5f3a1c',1.5);
+  // techo
+  s += poly([[0.8,5,6.2],[18,5,6.2],[18,0.5,3.2],[0.8,0.5,3.2]], '#8f3f22');
+  // columnas (detrás del alero)
+  [[10.3,10.3],[12.6,10.3],[14.9,10.3],[16.8,10.3],[10.3,12.6],[10.3,14.9],[10.3,17.6]].sort((a,b)=>(a[0]+a[1])-(b[0]+b[1]))
+    .forEach(c => s += box(c[0]-0.18,c[1]-0.18,c[0]+0.18,c[1]+0.18,0.6,3.25,WOOD));
+  s += poly([[0.8,5,6.2],[18,5,6.2],[18,10.8,3.2],[0.8,10.8,3.2]], '#b9552f');
+  for (let t = 0.17; t < 1; t += 0.17) { const y = 5 + t*5.8; s += ln([0.8,y,zr(y)],[18,y,zr(y)],'#9c4626',0.8); }
+  for (let x = 2; x < 18; x += 0.8) s += ln([x,5,6.2],[x,10.8,3.2],'#a84c2a',0.3);
+  // paneles solares
+  { const y0 = 5 + 0.22*5.8, y1 = 5 + 0.62*5.8; s += poly([[12.2,y0,zr(y0)+0.08],[16.6,y0,zr(y0)+0.08],[16.6,y1,zr(y1)+0.08],[12.2,y1,zr(y1)+0.08]], '#1f3550', 'stroke="#5a7a9a" stroke-width="0.6"');
+    for (let x = 13.3; x < 16.6; x += 1.1) s += ln([x,y0,zr(y0)+0.08],[x,y1,zr(y1)+0.08],'#5a7a9a',0.5);
+    const ym = (y0+y1)/2; s += ln([12.2,ym,zr(ym)+0.08],[16.6,ym,zr(ym)+0.08],'#5a7a9a',0.5); }
+  s += poly([[5,5,6.2],[5,19.2,6.2],[0.5,19.2,3.2],[0.5,10.8,3.2]], '#8f3f22');
+  s += poly([[5,5,6.2],[5,19.2,6.2],[10.8,19.2,3.2],[10.8,10.8,3.2]], '#c45d34');
+  for (let t = 0.17; t < 1; t += 0.17) { const x = 5 + t*5.8, z = 6.2 - t*3; s += ln([x, 5 + t*5.8, z],[x,19.2,z],'#9c4626',0.8); }
+  s += ln([0.8,5,6.25],[18,5,6.25],'#6e2f18',2.2) + ln([5,5,6.25],[5,19.2,6.25],'#6e2f18',2.2) + ln([5,5,6.2],[10.8,10.8,3.2],'#7a3519',1.2);
+  s += ln([10.8,10.8,3.15],[18,10.8,3.15],'#9aa7ad',2.4) + ln([10.8,10.8,3.15],[10.8,19.2,3.15],'#9aa7ad',2.4) + ln([18,10.8,3.15],[18,10.8,0.1],'#9aa7ad',1.6);
+  s += poly([[18,0.5,3.2],[18,5,6.2],[18,10.8,3.2]], 'none', 'stroke="#6e2f18" stroke-width="1.4"');
+  // jardín, fosa, patio
+  [[18.6,14.2],[18.6,16.4],[18.6,18.6]].forEach(g => { s += box(g[0],g[1],g[0]+3.4,g[1]+1.3,0,0.4,['#4a3a26','#5b4632','#4a3828']);
+    for (let x = g[0]+0.5; x < g[0]+3.4; x += 0.7) { const p = P(x,g[1]+0.65,0.6); s += '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="2.3" fill="#6fbf73"/>'; } });
+  s += box(19.9,19.9,21.1,21.1,0,0.15,['#a8a294','#8f897c','#7c7669']);
+  s += tree(13.5,20.3,3.0,0.9) + tree(19.2,22,3.0,0.9);
+  { const a = P(13.5,20.3,1.3), b = P(19.2,22,1.3); s += '<path d="M'+a[0].toFixed(1)+','+a[1].toFixed(1)+' Q'+((a[0]+b[0])/2).toFixed(1)+','+((a[1]+b[1])/2+14).toFixed(1)+' '+b[0].toFixed(1)+','+b[1].toFixed(1)+'" fill="none" stroke="#e3b341" stroke-width="2.2"/>'; }
+  s += tree(3,21.5,3.4,1.1) + tree(7.5,22.6,2.8,0.9);
+  for (let i = 0; i <= 24; i += 2) { if (!(i > 10 && i < 13)) s += ln([24,i,0],[24,i,0.9],'#8a6a4a',1.2); s += ln([i,24,0],[i,24,0.9],'#8a6a4a',1.2); }
+  s += ln([24,0,0.7],[24,10.8,0.7],'#8a6a4a',0.8) + ln([24,12.8,0.7],[24,24,0.7],'#8a6a4a',0.8) + ln([0,24,0.7],[24,24,0.7],'#8a6a4a',0.8);
+  s += box(23.8,10.6,24.2,11,0,1.3,WOOD) + box(23.8,12.6,24.2,13,0,1.3,WOOD);
+  return s;
+}
+function inside(){
+  let s = ground();
+  s += cyl(21,1.5,1.2,2.9,['#7a9aa8','#5f7f8f']);
+  s += box(2,2,17,8,0,0.6,STONE) + box(2,8,8,18,0,0.6,STONE);
+  // pisos por cuarto
+  const fl = (x0,y0,x1,y1,c) => poly([[x0,y0,0.6],[x1,y0,0.6],[x1,y1,0.6],[x0,y1,0.6]], c);
+  s += fl(2,2,9,8,'#c9a77a') + fl(9,2,12,8,'#c2a072') + fl(12,2,17,8,'#b5653f');
+  for (let x = 12.8; x < 17; x += 0.8) s += ln([x,2,0.6],[x,8,0.6],'#a35a37',0.5);
+  for (let y = 2.8; y < 8; y += 0.8) s += ln([12,y,0.6],[17,y,0.6],'#a35a37',0.5);
+  for (let x = 2.7; x < 12; x += 0.7) s += ln([x,2,0.6],[x,8,0.6],'#b39266',0.4);
+  s += fl(2,8,5,10.5,'#8fb3b8') + fl(5,8,8,10.5,'#a89a80') + fl(2,10.5,8,14,'#c2a57a') + fl(2,14,8,18,'#c2a57a');
+  s += box(8,8,17,10.5,0,0.6,['#b5653f','#8a4a2e','#7a3f26']) + box(8,10.5,10.5,18,0,0.6,['#b5653f','#8a4a2e','#7a3f26']);
+  // paredes del fondo (altas) — cortes
+  s += box(2,1.8,17,2.1,0.6,3.0,WALL) + box(1.8,2,2.1,18,0.6,3.0,WALL);
+  s += recY(2.1, 4, 6.5, 1.4, 2.5, '#2b3a3f') + recX(2.1, 11.5, 13, 1.4, 2.5, '#2b3a3f') + recX(2.1, 15.2, 16.7, 1.4, 2.5, '#2b3a3f');
+  s += recY(2.1, 13, 16.5, 2.55, 2.85, '#5f3a1c');
+  // cocina
+  s += box(12.3,2.1,16.7,3.0,0.6,1.5,['#d9d1bc','#7a4a24','#5f3a1c']) + box(13.3,5,15.7,6,0.6,1.5,['#d9d1bc','#7a4a24','#5f3a1c']);
+  { const p = P(13,2.5,1.5); s += '<ellipse cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" rx="7" ry="3.5" fill="#9aa7ad"/>'; }
+  // repisas, baño, bodega
+  s += box(2.1,14.3,2.7,15.6,0.6,2.7,WOOD); for (let z = 1.2; z < 2.7; z += 0.5) s += ln([2.7,14.3,z],[2.7,15.6,z],'#d9a066',1);
+  s += box(2.2,8.2,3.4,9.2,0.6,1.0,['#f4f4f0','#dcdcd6','#c4c4be']) + box(4.1,9.6,4.8,10.3,0.6,1.1,['#f4f4f0','#dcdcd6','#c4c4be']);
+  s += box(5.3,8.2,7.8,8.9,0.6,1.8,WOOD);
+  // tabiques bajos
+  const pw = (x0,y0,x1,y1,h=1.5) => box(x0,y0,x1,y1,0.6,h,['#f2ede0','#d9d1bc','#c4bba4']);
+  s += pw(8.9,2.1,9.1,3.6) + pw(2.1,7.9,4.5,8.1) + pw(5.8,7.9,8,8.1) + pw(4.95,8.1,5.05,10.4) + pw(2.1,10.45,4.9,10.55) + pw(6.1,10.45,8,10.55) + pw(2.1,13.95,8,14.05);
+  // muebles
+  s += box(3,5.6,7.2,6.6,0.6,1.1,['#d9774a','#b85f37','#9c4e2c']) + box(3,6.3,7.2,6.6,1.1,1.7,['#d9774a','#b85f37','#9c4e2c']);
+  s += box(4.2,4.1,6.2,5.0,0.6,0.95,WOOD);
+  s += box(9.7,4,11.3,6,0.6,1.35,WOOD);
+  [[9.2,4.4],[9.2,5.3],[11.5,4.4],[11.5,5.3]].forEach(c => s += box(c[0],c[1],c[0]+0.5,c[1]+0.5,0.6,1.0,['#7a4a24','#5f3a1c','#4a2d16']));
+  s += box(2.4,11,5,13.2,0.6,1.1,['#ecebe4','#b9b4a5','#a29d8f']) + box(2.4,11,2.7,13.2,1.1,1.8,WOOD);
+  s += box(2.4,15.1,5,17.3,0.6,1.1,['#ecebe4','#b9b4a5','#a29d8f']) + box(2.4,15.1,2.7,17.3,1.1,1.8,WOOD);
+  s += box(15.6,8.5,16.8,9.6,0.6,1.5,['#c9bfa8','#b0a690','#968c77']);
+  s += box(11.2,8.7,12,9.5,0.6,1.1,WOOD) + box(12.8,8.7,13.6,9.5,0.6,1.1,WOOD);
+  // abanico de techo
+  { const p = P(5,4.5,2.9); s += '<line x1="'+p[0].toFixed(1)+'" y1="'+(p[1]-14).toFixed(1)+'" x2="'+p[0].toFixed(1)+'" y2="'+p[1].toFixed(1)+'" stroke="#8f998f"/><ellipse cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" rx="16" ry="4" fill="#7a4a24" opacity=".85"/>'; }
+  // paredes frontales bajas (corte)
+  s += box(16.8,2.1,17,8,0.6,1.4,WALL) + box(7.8,8.1,8,18,0.6,1.4,WALL) + box(2.1,17.8,7.8,18,0.6,1.4,WALL);
+  s += box(2.1,7.8,13.3,8,0.6,1.4,WALL).replace(/^/, '') + box(14.9,7.8,16.8,8,0.6,1.4,WALL);
+  // etiquetas
+  [['Sala',5,3],['Comedor',10.5,2.5],['Cocina',15.5,4],['Baño',3,9.5],['Bodega',6.4,9.6],['Dorm. 1',5.7,12.2],['Dorm. 2',5.7,16.2],['Corredor',13,9.9],['Patio',16,16]]
+    .forEach(l => { const p = P(l[1],l[2],0.62); s += '<text x="'+p[0].toFixed(1)+'" y="'+p[1].toFixed(1)+'" font-size="7.5" fill="#0f1210" fill-opacity=".75" text-anchor="middle" font-weight="700">'+l[0]+'</text>'; });
+  s += tree(13.5,20.3,3.0,0.9) + tree(19.2,22,3.0,0.9) + tree(3,21.5,3.4,1.1);
+  return s;
+}
+function pinsSVG(){
+  return HS.filter(h => h[3] === side).map(h => {
+    const id = h[0], n = lessonsFor(id).length, p = P(h[4],h[5],h[6]);
+    const roi = roiOn && (IDX ? IDX.lessons : []).some(l => l.roi && (l.hotspots||[]).includes(id));
+    const dim = (zf !== 'all' && h[1] !== zf) || (roiOn && !roi);
+    const fill = n ? (roi ? '#e3b341' : '#d9774a') : '#0f1210';
+    return '<g class="pin' + (dim ? ' dim' : '') + '" data-h="' + id + '" transform="translate(' + p[0].toFixed(1) + ',' + p[1].toFixed(1) + ')">' +
+      (n ? '<circle r="11" fill="' + fill + '" opacity=".25"/>' : '') +
+      '<circle r="7" fill="' + fill + '" stroke="' + (n ? '#fff' : '#ecebe4') + '" stroke-width="1.3"/>' +
+      (n ? '<text y="3" font-size="8" font-weight="800" text-anchor="middle" fill="#1a0f0a">' + n + '</text>' : '<circle r="1.8" fill="#ecebe4"/>') + '</g>';
+  }).join('');
+}
+function drawHouse(){
+  $('houseSvg').innerHTML = '<svg viewBox="-262 -92 524 392" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Helvetica,sans-serif">' + (side === 'o' ? outside() : inside()) + pinsSVG() + '</svg>';
+  $('aLbl').textContent = side === 'o' ? 'Casa tropical en L · toca un punto' : 'Interior en corte · toca un punto';
+  $('houseSvg').querySelectorAll('.pin').forEach(g => g.onclick = () => openHotspot(g.dataset.h));
+}
+
+// ---------- vistas ----------
+function chip(lbl, on, cls=''){ return '<button class="achip ' + cls + (on ? ' on' : '') + '">' + lbl + '</button>'; }
+function bindChips(el, vals, fn){ el.querySelectorAll('.achip').forEach((b,i) => b.onclick = () => fn(vals[i])); }
+function hookCard(l){ if (!l) return '<div class="hook"><small>The Builder</small><p>Hey Ricardo, tu primera lección llega mañana a las 6:45 AM.</p></div>';
+  return '<div class="hook" id="hookGo"><small>☀️ Hoy · ' + esc(fmtD(l.date)) + ' · ' + esc(l.theme) + '</small><p>' + esc(l.hook) + '</p><div class="more">Leer la lección completa →</div></div>'; }
+function renderCasa(){
+  const L = IDX.lessons, latest = L[0];
+  $('aHook').innerHTML = (loadErr ? '<div class="safety">No pude cargar las lecciones (' + esc(loadErr) + ').</div>' : '') + hookCard(latest);
+  if ($('hookGo')) $('hookGo').onclick = () => { dayId = latest.id; go('hoy'); };
+  $('aSide').innerHTML = chip('🏡 Exterior', side === 'o') + chip('🛋️ Interior', side === 'i') + chip('💎 Mejor ROI', roiOn, 'gold');
+  bindChips($('aSide'), ['o','i','roi'], v => { if (v === 'roi') roiOn = !roiOn; else { side = v; sv(AK.side, v); } renderCasa(); });
+  $('aZones').innerHTML = chip('Todo', zf === 'all') + ZONES.map(z => chip(z.e + ' ' + z.n, zf === z.id)).join('');
+  bindChips($('aZones'), ['all'].concat(ZONES.map(z => z.id)), v => { zf = v; renderCasa(); });
+  drawHouse();
+  const covered = HS.filter(h => lessonsFor(h[0]).length).length;
+  $('aParts').textContent = covered + '/' + HS.length; $('aLessons').textContent = L.length;
+  $('aLevel').textContent = L.length >= 60 ? 'Maestro' : L.length >= 20 ? 'Constructor' : 'Aprendiz';
+  $('aPct').textContent = Math.round(100 * covered / HS.length) + '% construida';
+  $('aZoneList').innerHTML = ZONES.map(z => { const hs = HS.filter(h => h[1] === z.id), done = hs.filter(h => lessonsFor(h[0]).length).length;
+    return '<div class="zrow" data-z="' + z.id + '"><span>' + z.e + '</span><div class="n">' + z.n + '<div class="zbar"><i style="width:' + Math.round(100*done/hs.length) + '%"></i></div></div><span class="c">' + done + '/' + hs.length + '</span></div>'; }).join('');
+  $('aZoneList').querySelectorAll('.zrow').forEach(r => r.onclick = () => openZone(r.dataset.z));
+}
+function sheet(html){ const s = $('arqSheet'); s.innerHTML = html; s.style.display = 'block'; s.scrollTop = 0; const c = s.querySelector('.close'); if (c) c.onclick = () => s.style.display = 'none'; }
+const topBar = t => '<div class="top"><button class="abtn gh close">← Volver</button><b style="flex:1;text-align:right;font-size:14px">' + esc(t) + '</b></div>';
+function lcard(l){ return '<div class="lc" data-l="' + l.id + '"><div class="d">' + esc(fmtD(l.date)) + ' · Semana ' + l.week + ' · ' + esc(l.theme) + (favs[l.id] ? ' · ⭐' : '') + '</div><div class="t">' + esc(l.title) + '</div><div class="h">' + esc(l.hook) + '</div>' +
+  (l.types||[]).map(t => SEG[t] ? '<span class="tag' + (t === 'cheapwin' ? ' g' : t === 'invest' ? ' l' : '') + '">' + SEG[t][0] + ' ' + SEG[t][1] + '</span>' : '').join('') + '</div>'; }
+function bindL(root){ root.querySelectorAll('.lc[data-l]').forEach(c => c.onclick = () => openLesson(c.dataset.l)); }
+function openZone(z){
+  const Z = ZN[z]; sheet(topBar(Z.e + ' ' + Z.n) + '<div class="ac">' + HS.filter(h => h[1] === z).map(h => { const n = lessonsFor(h[0]).length;
+    return '<div class="zrow" data-h="' + h[0] + '"><div class="n">' + esc(h[2]) + '<div class="c">' + (h[3] === 'o' ? 'Exterior' : 'Interior') + ' · ' + n + ' lecciones</div></div>' + lvlHTML(n) + '</div>'; }).join('') + '</div>');
+  $('arqSheet').querySelectorAll('.zrow').forEach(r => r.onclick = () => openHotspot(r.dataset.h));
+}
+function openHotspot(id){
+  const h = HI[id], L = lessonsFor(id), n = L.length;
+  sheet(topBar(h.n) + '<div class="ac"><h3>' + ZN[h.zone].e + ' ' + ZN[h.zone].n + ' <span>Nivel ' + levelOf(n) + ' ' + lvlHTML(n) + '</span></h3>' +
+    (n ? '<div style="font-size:13px">' + n + ' lección' + (n > 1 ? 'es' : '') + ' sobre esta parte.</div>' : '<div class="aempty">Todavía sin lecciones. The Builder la va a construir pronto.</div>') + '</div>' +
+    L.map(lcard).join('') +
+    '<div class="ac"><h3>📝 Mis notas</h3><textarea class="atext" id="hNote" placeholder="Ej: preguntarle al carpintero por…">' + esc(notes[id] || '') + '</textarea><button class="abtn full" id="hSave">Guardar nota</button></div>' +
+    '<div class="ac"><h3>🎯 Pedir una lección</h3><div style="font-size:12px;color:var(--amut)">Le pide a The Builder que enseñe sobre esta parte pronto.</div><button class="abtn gh full" id="hAsk">Pedir lección sobre «' + esc(h.n) + '»</button></div>');
+  bindL($('arqSheet'));
+  $('hSave').onclick = () => { notes[id] = $('hNote').value.trim(); if (!notes[id]) delete notes[id]; sv(AK.notes, notes); $('hSave').textContent = 'Guardado ✓'; };
+  $('hAsk').onclick = () => issue('[Builder] Request: ' + h.n + ' (' + id + ')', 'Ricardo wants a lesson on hotspot `' + id + '` (' + h.n + ') soon.');
+}
+function issue(title, body){ window.open('https://github.com/' + REPO + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank'); }
+const links = (a) => (a||[]).map(x => '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t) + ' ↗</a>').join('');
+const srcs = (a) => (a && a.length) ? '<div class="src">Fuente: ' + a.map(x => '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t.split(' — ')[0]) + '</a>').join(' · ') + '</div>' : '';
+function lessonHTML(L){
+  const stars = n => '⭐'.repeat(Math.max(0, Math.min(3, n||0)));
+  let h = '<div class="hook"><small>' + esc(fmtD(L.date)) + ' · Semana ' + L.week + ' · ' + esc(L.theme) + '</small><p style="font-size:19px;font-weight:700">' + esc(L.title) + '</p><p>' + esc(L.hook) + '</p>' +
+    '<div style="margin-top:6px">' + (L.hotspots||[]).map(id => HI[id] ? '<span class="tag t" data-hs="' + id + '">📍 ' + esc(HI[id].n) + '</span>' : '').join('') + (L.inspected ? '<span class="tag l">✔ Revisado por The Inspector</span>' : '') + '</div></div>';
+  h += '<div style="display:flex;gap:8px;margin-top:8px"><button class="abtn gh" style="flex:1" id="favBtn">' + (favs[L.id] ? '⭐ En favoritos' : '☆ Favorito') + '</button></div>';
+  h += '<div class="ac">' + (L.segments||[]).map(s => { const k = SEG[s.type] || ['•', s.type];
+    return '<div class="seg ' + esc(s.type) + '"><div class="k">' + k[0] + ' ' + k[1] + '</div><h4>' + esc(s.title) + '</h4><p>' + esc(s.text) + '</p>' +
+      (s.roi ? '<div class="roi"><div><span>Costo</span><span>' + esc(s.roi.cost) + '</span></div><div><span>Resultado</span><span>' + esc(s.roi.result) + '</span></div><div><span>Evitas</span><span>' + esc(s.roi.avoid) + '</span></div><div><span>Destaca</span><span>' + stars(s.roi.standout) + '</span></div><div><span>Veredicto</span><span><b>' + esc(s.roi.verdict) + '</b></span></div></div>' : '') +
+      srcs(s.sources) + '</div>'; }).join('') + '</div>';
+  if (L.diagram) h += '<div class="ac"><h3>🛠️ Diagrama</h3><div class="diag">' + L.diagram + '</div></div>';
+  if (L.tiers) h += '<div class="ac"><h3>💲 Tres niveles de precio</h3><div class="tiers"><div><b style="color:var(--leaf)">💲 Barato</b>' + esc(L.tiers.cheap) + '</div><div><b style="color:var(--agold)">💲💲 Inteligente (recomendado)</b>' + esc(L.tiers.smart) + '</div><div><b style="color:var(--terra)">💲💲💲 Premium</b>' + esc(L.tiers.premium) + '</div></div></div>';
+  if (L.sites) h += '<div class="ac"><h3>📍 Veredicto por finca</h3><div class="sites">' + [['pacific','Aposentillo (Pacífico)'],['caribbean','La Cruz de Río Grande (Caribe)']].map(([k,n]) => L.sites[k] ? '<div><b>' + n + '</b><span class="v ' + esc(L.sites[k].verdict) + '">' + esc(L.sites[k].verdict) + '</span>' + esc(L.sites[k].why) + '</div>' : '').join('') + '</div>' +
+    (L.safety ? '<div class="safety">⚠️ ' + esc(L.safety) + '</div>' : '') + '</div>';
+  if (L.steps && L.steps.length) h += '<div class="ac"><h3>📋 Paso a paso</h3><ol class="steps">' + L.steps.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+  if ((L.videos||[]).length || (L.refs||[]).length) h += '<div class="ac"><h3>🎬 Videos y ejemplos</h3><div class="links">' + links(L.videos) + links(L.refs) + '</div></div>';
+  if (L.crew_es && L.crew_es.length) h += '<div class="ac"><h3>👷 Hoja para la cuadrilla <span><button class="abtn gh" id="crewPrint" style="padding:5px 9px;font-size:12px">🖨 Imprimir</button></span></h3><ol class="steps">' + L.crew_es.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+  if (L.materials && L.materials.length) h += '<div class="ac"><h3>🧱 Materiales</h3>' + L.materials.map(m => '<div class="mat"><div>' + esc(m.name) + '<small>' + esc(m.use) + '</small></div><div style="text-align:right">' + esc(m.cost) + '<small>' + esc(m.life) + '</small></div></div>').join('') + '</div>';
+  h += '<div class="ac"><h3>💬 Dile a The Builder</h3><div class="fb"><button class="abtn gh" data-fb="More of this">👍 Más de esto</button><button class="abtn gh" data-fb="Less of this">👎 Menos</button><button class="abtn gh" data-fb="Too basic, go deeper">🎓 Muy básico</button><button class="abtn gh" data-fb="Too advanced, simplify">🤯 Muy avanzado</button></div></div>';
+  if (L.sources && L.sources.length) h += '<details class="ac"><summary style="font-size:12px;color:var(--amut)">📚 Todas las fuentes (' + L.sources.length + ')</summary><div class="links" style="margin-top:6px">' + links(L.sources) + '</div></details>';
+  return h;
+}
+function bindLesson(root, L){
+  const f = root.querySelector('#favBtn'); if (f) f.onclick = () => { if (favs[L.id]) delete favs[L.id]; else favs[L.id] = 1; sv(AK.favs, favs); f.textContent = favs[L.id] ? '⭐ En favoritos' : '☆ Favorito'; };
+  root.querySelectorAll('[data-hs]').forEach(t => t.onclick = () => openHotspot(t.dataset.hs));
+  root.querySelectorAll('[data-fb]').forEach(b => b.onclick = () => issue('[Builder] Feedback ' + L.id + ': ' + b.dataset.fb, 'Lesson: ' + L.title + '\nFeedback: ' + b.dataset.fb + '\n\n(Add details here)'));
+  const p = root.querySelector('#crewPrint'); if (p) p.onclick = () => printCrew(L);
+}
+function printCrew(L){
+  const w = window.open('', '_blank'); if (!w) return;
+  w.document.write('<html><head><meta charset="utf-8"><title>Hoja de cuadrilla</title><style>body{font-family:Helvetica,sans-serif;padding:28px;font-size:18px}h1{font-size:22px}li{margin:12px 0}</style></head><body><h1>' + esc(L.title) + '</h1><p><i>Hoja para la cuadrilla · ' + esc(L.date) + '</i></p>' + (L.diagram || '') + '<ol>' + L.crew_es.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></body></html>');
+  w.document.close(); setTimeout(() => { try { w.print(); } catch(e) {} }, 400);
+}
+async function openLesson(id){ try { const L = await lesson(id); sheet(topBar('Lección') + lessonHTML(L)); bindLesson($('arqSheet'), L); } catch(e) { sheet(topBar('Lección') + '<div class="aempty">No pude abrir la lección: ' + esc(e.message) + '</div>'); } }
+async function renderHoy(){
+  const L = IDX.lessons; if (!L.length) { $('aDays').innerHTML = ''; $('aToday').innerHTML = hookCard(null); return; }
+  if (!dayId || !L.some(l => l.id === dayId)) dayId = L[0].id;
+  const last = L.slice(0, 7);
+  $('aDays').innerHTML = last.map(l => chip(fmtD(l.date), l.id === dayId)).join('');
+  bindChips($('aDays'), last.map(l => l.id), v => { dayId = v; renderHoy(); });
+  $('aToday').innerHTML = '<div class="aempty">Cargando…</div>';
+  try { const X = await lesson(dayId); $('aToday').innerHTML = lessonHTML(X); bindLesson($('aToday'), X); }
+  catch(e) { $('aToday').innerHTML = '<div class="aempty">No pude cargar: ' + esc(e.message) + '</div>'; }
+}
+function nextFriday(){ const d = new Date(); d.setDate(d.getDate() + ((5 - d.getDay() + 7) % 7 || 7)); return d.toLocaleDateString('es-NI', {weekday:'long', day:'numeric', month:'short'}); }
+function renderSemana(){
+  const W = IDX.weeklies || [], L = IDX.lessons, cur = L.length ? L[0].week : 1, thisWeek = L.filter(l => l.week === cur);
+  let h = '<div class="ac"><h3>📘 Semana ' + cur + ' <span>' + esc(thisWeek[0] ? thisWeek[0].theme : '') + '</span></h3><div style="font-size:13px">' + thisWeek.length + ' lección' + (thisWeek.length === 1 ? '' : 'es') + ' esta semana. Próximo reporte: <b>' + esc(nextFriday()) + ', 6:30 AM</b>.</div></div>';
+  h += thisWeek.map(lcard).join('');
+  h += '<div class="ac"><h3>Reportes del viernes</h3>' + (W.length ? W.map(w => '<div class="zrow" data-w="' + w.id + '"><div class="n">Semana ' + w.week + ' · ' + esc(w.theme) + '<div class="c">' + esc(fmtD(w.date)) + (quiz[w.id] && quiz[w.id].done ? ' · Quiz: ' + quiz[w.id].score + '/' + quiz[w.id].n : ' · Quiz pendiente') + '</div></div><span>→</span></div>').join('') : '<div class="aempty">El primer reporte llega el viernes.</div>') + '</div>';
+  $('aWeek').innerHTML = h; bindL($('aWeek'));
+  $('aWeek').querySelectorAll('[data-w]').forEach(r => r.onclick = () => openWeekly(r.dataset.w));
+}
+async function openWeekly(id){
+  let W; try { W = await weekly(id); } catch(e) { sheet(topBar('Reporte') + '<div class="aempty">' + esc(e.message) + '</div>'); return; }
+  const Q = quiz[id] || {a:{}};
+  const qHTML = () => (W.quiz||[]).map((q,i) => '<div class="qz"><p>' + (i+1) + '. ' + esc(q.q) + '</p>' + q.options.map((o,j) => {
+      let c = ''; if (Q.done) c = j === q.a ? 'ok' : (Q.a[i] === j ? 'bad' : ''); else if (Q.a[i] === j) c = 'pick';
+      return '<button class="' + c + '" data-q="' + i + '" data-o="' + j + '">' + (Q.done && j === q.a ? '✓ ' : '') + esc(o) + '</button>'; }).join('') + '</div>').join('');
+  const draw = () => {
+    let h = topBar('Reporte semanal') + '<div class="hook"><small>Semana ' + W.week + ' · ' + esc(fmtD(W.date)) + '</small><p style="font-size:19px;font-weight:700">' + esc(W.theme) + '</p><p>' + esc(W.summary) + '</p></div>';
+    if (W.wins && W.wins.length) h += '<div class="ac"><h3>💎 Mejores Cheap Wins</h3><ol class="steps">' + W.wins.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+    if (W.investments && W.investments.length) h += '<div class="ac"><h3>🛡️ Smart Investments</h3><ol class="steps">' + W.investments.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+    if (W.guide && W.guide.length) h += '<div class="ac"><h3>📋 Guía completa</h3><ol class="steps">' + W.guide.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
+    if (W.sites) h += '<div class="ac"><h3>📍 Veredicto por finca</h3><div class="sites">' + [['pacific','Aposentillo'],['caribbean','La Cruz de Río Grande']].map(([k,n]) => W.sites[k] ? '<div><b>' + n + '</b><span class="v ' + esc(W.sites[k].verdict) + '">' + esc(W.sites[k].verdict) + '</span>' + esc(W.sites[k].why) + '</div>' : '').join('') + '</div></div>';
+    if (W.quiz && W.quiz.length) h += '<div class="ac"><h3>📝 Quiz <span>' + (Q.done ? Q.score + '/' + W.quiz.length : '') + '</span></h3>' + qHTML() + (Q.done ? '<button class="abtn gh full" id="qReset">Repetir</button>' : '<button class="abtn full" id="qDone">Ver resultados</button>') + '</div>';
+    if (W.next_theme) h += '<div class="ac"><h3>➡️ Próxima semana</h3><div style="font-size:14px">' + esc(W.next_theme) + '</div></div>';
+    sheet(h);
+    $('arqSheet').querySelectorAll('[data-q]').forEach(b => b.onclick = () => { if (Q.done) return; Q.a[+b.dataset.q] = +b.dataset.o; quiz[id] = Q; sv(AK.quiz, quiz); draw(); });
+    if ($('qDone')) $('qDone').onclick = () => { Q.done = true; Q.n = W.quiz.length; Q.score = W.quiz.filter((q,i) => Q.a[i] === q.a).length; quiz[id] = Q; sv(AK.quiz, quiz); draw(); };
+    if ($('qReset')) $('qReset').onclick = () => { Q.done = false; Q.a = {}; quiz[id] = Q; sv(AK.quiz, quiz); draw(); };
+  };
+  draw();
+}
+async function renderBiblio(){
+  const L = IDX.lessons;
+  $('aLibZones').innerHTML = chip('Todo', libZone === 'all') + ZONES.map(z => chip(z.e + ' ' + z.n, libZone === z.id)).join('');
+  bindChips($('aLibZones'), ['all'].concat(ZONES.map(z => z.id)), v => { libZone = v; renderBiblio(); });
+  const q = libQ.toLowerCase();
+  const list = L.filter(l => (libZone === 'all' || (l.hotspots||[]).some(h => HI[h] && HI[h].zone === libZone)) &&
+    (!q || (l.title + ' ' + l.hook + ' ' + l.theme + ' ' + (l.hotspots||[]).map(h => HI[h] ? HI[h].n : h).join(' ')).toLowerCase().includes(q)));
+  $('aLib').innerHTML = list.length ? list.map(lcard).join('') : '<div class="aempty">Nada todavía con ese filtro.</div>'; bindL($('aLib'));
+  const mats = {};
+  await Promise.all(L.map(l => lesson(l.id).then(X => (X.materials||[]).forEach(m => { if (!mats[m.name]) mats[m.name] = m; })).catch(() => {})));
+  const M = Object.values(mats);
+  $('aMats').innerHTML = M.length ? M.map(m => '<div class="mat"><div>' + esc(m.name) + '<small>' + esc(m.use) + '</small></div><div style="text-align:right">' + esc(m.cost) + '<small>' + esc(m.life) + '</small></div></div>').join('') : '<div class="aempty">Los materiales aparecen aquí a medida que aprendes.</div>';
+}
+$('aQ').oninput = () => { libQ = $('aQ').value; renderBiblio(); };
+function renderFavs(){
+  const F = IDX.lessons.filter(l => favs[l.id]), N = Object.keys(notes);
+  $('aFavs').innerHTML = '<div class="ac"><h3>⭐ Lecciones guardadas</h3>' + (F.length ? '' : '<div class="aempty">Toca ☆ en cualquier lección para guardarla aquí: tu lista de «lo quiero en mi casa».</div>') + '</div>' + F.map(lcard).join('') +
+    '<div class="ac"><h3>📝 Mis notas por parte de la casa</h3>' + (N.length ? N.map(id => '<div class="zrow" data-h="' + id + '"><div class="n">' + esc(HI[id] ? HI[id].n : id) + '<div class="c">' + esc(notes[id]) + '</div></div></div>').join('') : '<div class="aempty">Agrega notas tocando una parte de la casa.</div>') + '</div>';
+  bindL($('aFavs')); $('aFavs').querySelectorAll('[data-h]').forEach(r => r.onclick = () => openHotspot(r.dataset.h));
+}
+function go(v){ aView = v; sv(AK.view, v); window.scrollTo(0,0); window.arqRender(); }
+window.arqRender = async function(){
+  document.querySelectorAll('#arqNav button').forEach(b => b.classList.toggle('on', b.dataset.a === aView));
+  document.querySelectorAll('.aview').forEach(v => v.classList.toggle('on', v.id === 'a-' + aView));
+  await loadIdx();
+  ({casa:renderCasa, hoy:renderHoy, semana:renderSemana, biblio:renderBiblio, favs:renderFavs})[aView]();
+};
+document.querySelectorAll('#arqNav button').forEach(b => b.onclick = () => go(b.dataset.a));
+document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('arq')) { IDX = null; window.arqRender(); } });
+})();
+</script>
 
 <script>
 // ================= CONFIG =================
@@ -435,9 +914,9 @@ $('undoBtn').onclick = () => { $('toast').style.display = 'none'; if (undoFn) un
 
 // ================= NAVEGACIÓN =================
 let view = 'hoy';
-document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+document.querySelectorAll('#netNav button').forEach(b => b.onclick = () => {
   view = b.dataset.v;
-  document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('#netNav button').forEach(x => x.classList.toggle('on', x === b));
   document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + view));
   render();
 });
@@ -1377,11 +1856,12 @@ document.querySelectorAll('#reNav button').forEach(b => b.onclick = () => { rVie
 
 function setSection(sec){
   document.body.classList.toggle('re', sec === 're');
+  document.body.classList.toggle('arq', sec === 'arq');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (typeof window.render === 'function') window.render();
 }
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
 document.querySelector('header').prepend(mb);
@@ -1389,7 +1869,7 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { return localStorage.getItem(RK.sec) === 're' ? 're' : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' ? v : 'net'; } catch(e) { return 'net'; } })());
 })();
 </script>
 </body>
