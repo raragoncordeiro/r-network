@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-01",
+ "hello": "Hey R, here's what I have for you today. I'm The Chief, your chief of staff: I watch the Builder, the Broker and the Scholar and bring you only what moves money. Today: 66.6 lakefront manzanas on Ometepe at $550k ($8,259/mz) for the orphanage dairy, a holding-pen misting test worth +7% milk, and a few-dollar borate fix that keeps doors alive 30 years.",
+ "top": [
+  {
+   "agent": "broker",
+   "title": "Ometepe lakefront: 66.6 mz for $550k",
+   "text": "$8,259/mz with lake water for irrigation — 5× cheaper per manzana than the 22.7-mz Ometepe place ($41.9k/mz), but still 2.5–4× the Matagalpa dairy-belt benchmark ($2–3.2k/mz). Before any visit: title, lake-shore setback and road access.",
+   "go": "broker",
+   "ref": "32333875"
+  },
+  {
+   "agent": "scholar",
+   "title": "Mist the holding pen: +7% milk",
+   "text": "Misting before milking cut air temp 2.5 °C and raised daily milk 7.28%; fans + spray over shade gave +2.33 kg/cow/day (+11%). Do it in Aposentillo on half the milking cows for 30 days and weigh the milk — cost not in the paper (estimate: small, price nozzles + one fan locally). Less useful in humid La Cruz.",
+   "go": "scholar",
+   "ref": "https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/download/62/pdf/367"
+  },
+  {
+   "agent": "builder",
+   "title": "Borate + seal all 6 sides + heartwood only",
+   "text": "A few dollars of borate per door (estimate) plus 10–20 min sealing the top and bottom edges stops termites and swelling; reject the pale sapwood edge at the sawmill (~10–20% more board, estimate). Apply it to every door of the orphanage and worker housing from day one.",
+   "go": "arq",
+   "ref": "2026-12-01"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "2 lessons today (doors + heartwood), valid JSON, sources on every segment, ES/PT present; notebook +10 lines.",
+   "kb_lines": 42
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "5 houses, 3 orphanage options, 3 fincas, 5 market reads; links on all; notebook +7. Flags to verify: El Cacao $65k finca (80% below median, thin n=2) and a possible duplicate Villa Fontana listing.",
+   "kb_lines": 24
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 open-access papers (PT/ES/EN) with input → result → cost and confidence; costs honestly marked 'estimate' where missing; notebook +11.",
+   "kb_lines": 46
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Builder continues wood week; Broker watches if today's 5 houses cut price again (first weekly trend Dec 7); Scholar brings 3 more papers.",
+ "tr": {
+  "es": {
+   "hello": "Hey R, esto es lo que tengo para usted hoy. Soy El Jefe, su jefe de gabinete: superviso al Constructor, al Corredor y al Académico y le traigo solo lo que mueve dinero. Hoy: 66.6 manzanas frente al lago en Ometepe a $550k ($8,259/mz) para la lechería del orfanato, una prueba de nebulización en el corral de espera que vale +7% de leche, y un arreglo de bórax de pocos dólares que mantiene las puertas vivas 30 años.",
+   "top": [
+    {
+     "agent": "broker",
+     "title": "Ometepe frente al lago: 66.6 mz por $550k",
+     "text": "$8,259/mz con agua del lago para riego — 5× más barato por manzana que la propiedad de 22.7 mz en Ometepe ($41.9k/mz), pero aún 2.5–4× el precio de referencia de la zona lechera de Matagalpa ($2–3.2k/mz). Antes de visitar: escritura, retiro de la orilla del lago y acceso por carretera.",
+     "go": "broker",
+     "ref": "32333875"
+    },
+    {
+     "agent": "scholar",
+     "title": "Nebulice el corral de espera: +7% de leche",
+     "text": "Nebulizar antes del ordeño bajó la temperatura 2.5 °C y subió la leche diaria 7.28%; ventiladores + aspersión bajo sombra dieron +2.33 kg/vaca/día (+11%). Hágalo en Aposentillo con la mitad de las vacas en ordeño por 30 días y pese la leche — el costo no está en el estudio (estimado: bajo, cotice boquillas + un ventilador localmente). Sirve menos en La Cruz, que es húmeda.",
+     "go": "scholar",
+     "ref": "https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/download/62/pdf/367"
+    },
+    {
+     "agent": "builder",
+     "title": "Bórax + sellar los 6 lados + solo duramen",
+     "text": "Unos pocos dólares de bórax por puerta (estimado) más 10–20 min sellando los cantos de arriba y abajo detienen comején e hinchazón; rechace el borde claro de albura en el aserrío (~10–20% más tabla, estimado). Aplíquelo a cada puerta del orfanato y de las casas de trabajadores desde el primer día.",
+     "go": "arq",
+     "ref": "2026-12-01"
+    }
+   ],
+   "team": [
+    {
+     "agent": "builder",
+     "status": "ok",
+     "note": "2 lecciones hoy (puertas + duramen), JSON válido, fuentes en cada segmento, ES/PT presentes; cuaderno +10 líneas.",
+     "kb_lines": 42
+    },
+    {
+     "agent": "broker",
+     "status": "ok",
+     "note": "5 casas, 3 opciones para el orfanato, 3 fincas, 5 lecturas de mercado; enlaces en todo; cuaderno +7. Por verificar: finca de El Cacao a $65k (80% bajo la mediana, n=2) y un posible anuncio duplicado en Villa Fontana.",
+     "kb_lines": 24
+    },
+    {
+     "agent": "scholar",
+     "status": "ok",
+     "note": "3 estudios de acceso abierto (PT/ES/EN) con insumo → resultado → costo y confianza; costos marcados como 'estimado' cuando faltan; cuaderno +11.",
+     "kb_lines": 46
+    }
+   ],
+   "answers": [],
+   "tomorrow": "El Constructor sigue con la semana de madera; el Corredor vigila si las 5 casas de hoy bajan precio otra vez (primera tendencia semanal el 7 dic); el Académico trae 3 estudios más."
+  },
+  "pt": {
+   "hello": "Hey R, aqui está o que tenho para você hoje. Sou O Chefe, seu chefe de gabinete: supervisiono o Construtor, o Corretor e o Acadêmico e trago só o que mexe com dinheiro. Hoje: 66,6 manzanas à beira do lago em Ometepe por $550k ($8.259/mz) para a leiteria do orfanato, um teste de nebulização na sala de espera que vale +7% de leite, e um tratamento com borato de poucos dólares que mantém as portas vivas por 30 anos.",
+   "top": [
+    {
+     "agent": "broker",
+     "title": "Ometepe à beira do lago: 66,6 mz por $550k",
+     "text": "$8.259/mz com água do lago para irrigação — 5× mais barato por manzana que a propriedade de 22,7 mz em Ometepe ($41,9k/mz), mas ainda 2,5–4× a referência do cinturão leiteiro de Matagalpa ($2–3,2k/mz). Antes de visitar: escritura, recuo da margem do lago e acesso por estrada.",
+     "go": "broker",
+     "ref": "32333875"
+    },
+    {
+     "agent": "scholar",
+     "title": "Nebulize a sala de espera: +7% de leite",
+     "text": "Nebulizar antes da ordenha baixou a temperatura 2,5 °C e aumentou o leite diário 7,28%; ventiladores + aspersão sob sombra deram +2,33 kg/vaca/dia (+11%). Faça em Aposentillo com metade das vacas em lactação por 30 dias e pese o leite — custo não está no artigo (estimativa: baixo, cote bicos + um ventilador localmente). Funciona menos em La Cruz, que é úmida.",
+     "go": "scholar",
+     "ref": "https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/download/62/pdf/367"
+    },
+    {
+     "agent": "builder",
+     "title": "Borato + selar os 6 lados + só cerne",
+     "text": "Poucos dólares de borato por porta (estimativa) mais 10–20 min selando os topos de cima e de baixo param cupim e inchaço; rejeite a borda clara de alburno na serraria (~10–20% mais tábua, estimativa). Aplique em cada porta do orfanato e das casas dos trabalhadores desde o primeiro dia.",
+     "go": "arq",
+     "ref": "2026-12-01"
+    }
+   ],
+   "team": [
+    {
+     "agent": "builder",
+     "status": "ok",
+     "note": "2 lições hoje (portas + cerne), JSON válido, fontes em cada segmento, ES/PT presentes; caderno +10 linhas.",
+     "kb_lines": 42
+    },
+    {
+     "agent": "broker",
+     "status": "ok",
+     "note": "5 casas, 3 opções para o orfanato, 3 fincas, 5 leituras de mercado; links em tudo; caderno +7. A verificar: finca de El Cacao a $65k (80% abaixo da mediana, n=2) e um possível anúncio duplicado em Villa Fontana.",
+     "kb_lines": 24
+    },
+    {
+     "agent": "scholar",
+     "status": "ok",
+     "note": "3 artigos de acesso aberto (PT/ES/EN) com insumo → resultado → custo e confiança; custos marcados como 'estimativa' quando faltam; caderno +11.",
+     "kb_lines": 46
+    }
+   ],
+   "answers": [],
+   "tomorrow": "O Construtor continua a semana da madeira; o Corretor vigia se as 5 casas de hoje baixam o preço de novo (primeira tendência semanal em 7 dez); o Acadêmico traz mais 3 artigos."
+  }
+ }
+}
