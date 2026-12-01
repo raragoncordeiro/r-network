@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-01",
+ "hook": "Hey R, fans + water spray on top of shade gave +2.33 kg milk/cow/day (+11%) over shade alone, and just misting the holding pen before milking added +7% — cheap test for Aposentillo's dry season.",
+ "papers": [
+  {
+   "title": "Influência do sombreamento e dos sistemas de resfriamento no conforto térmico de vacas leiteiras",
+   "authors": "Rodrigues, A.L. et al.",
+   "year": 2010,
+   "journal": "Agropecuária Científica no Semi-Árido (ACSA) 6(2):14–22",
+   "lang": "pt",
+   "url": "https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/download/62/pdf/367",
+   "open_access": true,
+   "region": "Brazil – semi-arid / Cerrado",
+   "climate": "semi-arid",
+   "topic": "heat stress",
+   "finding": "Review (UFCG, Patos-PB semi-arid) of shade and cooling studies for dairy cows. Shade plus fans plus water spray beat shade alone by 2.33 kg milk/cow/day (11.33%); misting the holding pen before milking cut air temperature 2.53 °C and raised daily milk 7.28% (about 11% at the afternoon milking). Tree canopy lowered black-globe temperature 6.5 °C vs full sun; 8 m² of shade per heifer cut it from 37.2 to 29.8 °C. Not every cited trial found a milk gain, so results depend on breed and how hot it is.",
+   "impact": {
+    "input": "Add fans + water spray under the existing shade (or misting in the holding pen before milking)",
+    "result": "+2.33 kg milk/cow/day (+11.33%) vs shade only; holding-pen misting +7.28% daily milk, −2.53 °C air temp",
+    "cost": "Not reported in the paper (it asks for economic studies). Estimate: fans + low-pressure nozzles for one holding pen are a small investment; price locally before buying.",
+    "confidence": "medium — narrative review of other trials (sample sizes mostly not given); several cited trials found no milk effect, especially in Jersey and in cows already in shade"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo (hot, dry season, sun at milking): test misting + fan in the holding pen on half the milking cows for 30 days and weigh milk — that's where the 7–11% showed up. Shade first: 8 m²/animal of tree or shade-net. La Cruz (very wet, humid): spraying works less when humidity is high; prioritize shade and air movement over water."
+   }
+  },
+  {
+   "title": "Establecimiento de sistemas silvopastoriles con maderables de alto valor económico",
+   "authors": "Paniagua Madrigal, W. et al.",
+   "year": 2017,
+   "journal": "Technical guide — Instituto Tecnológico de Costa Rica / UCR / UNA (Kérwá repository)",
+   "lang": "es",
+   "url": "https://www.kerwa.ucr.ac.cr/bitstreams/5272e06f-48cc-4d2e-9cb6-696a82d5166f/download",
+   "open_access": true,
+   "region": "Central America – Costa Rica (northern zone, San Carlos)",
+   "climate": "tropical",
+   "topic": "silvopastoral",
+   "finding": "Budget model for an intensive silvopastoral fattening unit (25 steers, pasture with 2 timber-tree strips/ha = 150 trees/ha, max 15% of area to trees) at TEC's La Vega farm, San Carlos. Supplement is balanced for 1 kg live-weight gain/animal/day; each animal eats ~100 m² of pasture per day with 1-day occupation (3 max). The cattle side nets ₡113,130 per animal per cycle (about US$209 at the paper's ₡540/US$), 16.32% profitability, break-even at 20.75 of 25 animals; the timber (teak, melina) is a separate long-term income.",
+   "impact": {
+    "input": "Intensive rotational grazing (~100 m²/animal/day) + balanced supplement + timber trees in strips",
+    "result": "Target 1 kg/day gain; net ₡113,130 (~US$209) per steer per cycle, ~US$1.84 net per ha per day; 16.32% profitability (paper's figure)",
+    "cost": "₡644/animal/day total (~US$1.19), of which supplement ₡416 (~US$0.77) is ~65% (derived: 416/644); 2017 prices",
+    "confidence": "low-medium — a budget model/manual, not a measured trial; 2017 prices; the 1 kg/day is a design target, not a measured result"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "La Cruz (wet Caribbean side, similar to San Carlos): the closest climate match yet — use the 100 m²/animal/day paddock rule and timber strips as a savings account. Watch the margin: break-even is 21 of 25 steers, so supplement price decides profit (65% of cost). Aposentillo: trees and layout fit, but the 1 kg/day needs dry-season feed you'd have to budget separately."
+   }
+  },
+  {
+   "title": "Genetic effects from an Afrikaner, Bonsmara, and Nguni three-breed diallel and topcrosses of Angus and Simmental sires",
+   "authors": "Pyoos, G.M. et al.",
+   "year": 2020,
+   "journal": "South African Journal of Animal Science 50(3)",
+   "lang": "en",
+   "url": "https://scielo.org.za/pdf/sajas/v50n3/03.pdf",
+   "open_access": true,
+   "region": "South Africa (Vaalharts, Northern Cape)",
+   "climate": "semi-arid",
+   "topic": "genetics",
+   "finding": "Three-year crossbreeding trial (≈576 cows, 579 weaned calves) with adapted African breeds. Purebred 205-day weaning weight: Bonsmara 218 kg, Afrikaner 192 kg, Nguni 185 kg. Using an Angus terminal sire on two-breed rotational crossbred cows gave the best herd efficiency (weaning weight relative to cow weight): +8% vs straightbred, vs +4% for a Simmental terminal sire and +2% for a two-breed rotation alone.",
+   "impact": {
+    "input": "Keep heat-adapted crossbred cows; breed them to a terminal British-breed (Angus) bull",
+    "result": "+8% efficiency (weaning weight relative to cow weight) vs straightbred herd — model prediction; Angus-sired calves 206–215 kg at 205 days",
+    "cost": "No extra feed cost — only the choice of bull or semen",
+    "confidence": "medium — 3-year field trial, 576 cows, but the +2/+4/+8% are predictions for crossbreeding systems built from estimated genetic effects (many small, not different from zero); semi-arid South Africa, Sanga-type breeds"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "The principle transfers: adapted mother (Brahman/Gyr-cross in Nicaragua) × terminal sire, sell all the calves. Aposentillo: Angus calves may struggle in Pacific dry-season heat — test by AI (IATF) on a small group first. La Cruz: wet heat and ticks hit Bos taurus hard; a heat-tolerant composite terminal (e.g., Bonsmara-type) is safer."
+   }
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hey R, ventiladores + aspersión además de la sombra dieron +2,33 kg de leche/vaca/día (+11%) frente a solo sombra, y solo nebulizar la sala de espera antes del ordeño sumó +7% — prueba barata para el verano de Aposentillo.",
+   "papers": [
+    {
+     "finding": "Revisión (UFCG, Patos-PB, semiárido) de estudios de sombra y enfriamiento en vacas lecheras. Sombra + ventiladores + aspersión superó a la sombra sola por 2,33 kg de leche/vaca/día (11,33%); nebulizar la sala de espera antes del ordeño bajó la temperatura del aire 2,53 °C y subió la leche diaria 7,28% (~11% en el ordeño de la tarde). La copa de los árboles bajó la temperatura de globo negro 6,5 °C frente al sol; 8 m² de sombra por novilla la bajó de 37,2 a 29,8 °C. No todos los ensayos citados encontraron más leche: depende de la raza y del calor.",
+     "impact": {
+      "input": "Agregar ventiladores + aspersión bajo la sombra existente (o nebulización en la sala de espera antes del ordeño)",
+      "result": "+2,33 kg leche/vaca/día (+11,33%) vs solo sombra; nebulización en sala de espera +7,28% de leche diaria, −2,53 °C",
+      "cost": "No reportado en el artículo (pide estudios económicos). Estimado: ventiladores + boquillas de baja presión para una sala de espera son una inversión pequeña; cotizar localmente.",
+      "confidence": "media — revisión narrativa de otros ensayos (tamaños de muestra casi nunca dados); varios ensayos no encontraron efecto, sobre todo en Jersey y en vacas ya bajo sombra"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (calor, época seca, sol en el ordeño): probar nebulización + ventilador en la sala de espera con la mitad de las vacas por 30 días y pesar la leche — ahí apareció el 7–11%. Primero sombra: 8 m²/animal de árbol o sarán. La Cruz (muy húmedo): la aspersión rinde menos con humedad alta; priorizar sombra y circulación de aire."
+     }
+    },
+    {
+     "finding": "Modelo de presupuesto para un engorde silvopastoril intensivo (25 novillos, pasto con 2 franjas de árboles maderables/ha = 150 árboles/ha, máximo 15% del área en árboles) en la finca La Vega del TEC, San Carlos. El suplemento se balancea para 1 kg de ganancia/animal/día; cada animal come ~100 m² de pasto al día con 1 día de ocupación (3 máximo). La parte ganadera deja ₡113.130 netos por animal por ciclo (~US$209 a ₡540/US$), rentabilidad 16,32%, punto de equilibrio en 20,75 de 25 animales; la madera (teca, melina) es un ingreso aparte a largo plazo.",
+     "impact": {
+      "input": "Pastoreo rotacional intensivo (~100 m²/animal/día) + suplemento balanceado + árboles maderables en franjas",
+      "result": "Meta 1 kg/día; neto ₡113.130 (~US$209) por novillo por ciclo, ~US$1,84 neto por ha por día; 16,32% de rentabilidad (cifra del artículo)",
+      "cost": "₡644/animal/día en total (~US$1,19), de lo cual el suplemento ₡416 (~US$0,77) es ~65% (calculado: 416/644); precios de 2017",
+      "confidence": "baja-media — modelo de presupuesto/manual, no ensayo medido; precios 2017; el 1 kg/día es meta de diseño, no resultado medido"
+     },
+     "nicaragua": {
+      "why": "La Cruz (Caribe húmedo, parecido a San Carlos): el clima más parecido hasta ahora — usar la regla de 100 m²/animal/día y las franjas de madera como cuenta de ahorro. Cuidado con el margen: el equilibrio es 21 de 25 novillos, así que el precio del suplemento (65% del costo) decide la ganancia. Aposentillo: los árboles y el diseño sirven, pero el 1 kg/día exige comida de verano que hay que presupuestar aparte."
+     }
+    },
+    {
+     "finding": "Ensayo de cruzamiento de 3 años (≈576 vacas, 579 terneros destetados) con razas africanas adaptadas. Peso al destete (205 días) en puros: Bonsmara 218 kg, Afrikaner 192 kg, Nguni 185 kg. Usar toro Angus terminal sobre vacas cruzadas de rotación de dos razas dio la mejor eficiencia del hato (peso al destete relativo al peso de la vaca): +8% vs hato puro, frente a +4% con Simmental terminal y +2% con solo la rotación.",
+     "impact": {
+      "input": "Mantener vacas cruzadas adaptadas al calor; servirlas con toro terminal británico (Angus)",
+      "result": "+8% de eficiencia (peso al destete relativo al peso de la vaca) vs hato puro — predicción del modelo; terneros hijos de Angus 206–215 kg a los 205 días",
+      "cost": "Sin costo extra de alimento — solo la elección del toro o semen",
+      "confidence": "media — ensayo de campo de 3 años, 576 vacas, pero los +2/+4/+8% son predicciones de sistemas de cruzamiento a partir de efectos genéticos estimados (muchos pequeños, no distintos de cero); semiárido sudafricano, razas tipo Sanga"
+     },
+     "nicaragua": {
+      "why": "El principio se transfiere: madre adaptada (cruce Brahman/Gyr) × toro terminal, vender todos los terneros. Aposentillo: los terneros Angus pueden sufrir el calor del Pacífico en verano — probar con IATF en un grupo pequeño. La Cruz: el calor húmedo y la garrapata golpean al Bos taurus; un terminal compuesto tolerante al calor (tipo Bonsmara) es más seguro."
+     }
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, ventiladores + aspersão além da sombra deram +2,33 kg de leite/vaca/dia (+11%) sobre só sombra, e só nebulizar a sala de espera antes da ordenha somou +7% — teste barato para a seca de Aposentillo.",
+   "papers": [
+    {
+     "finding": "Revisão (UFCG, Patos-PB, semiárido) de estudos de sombra e resfriamento em vacas leiteiras. Sombra + ventilação + aspersão superou a sombra sozinha em 2,33 kg de leite/vaca/dia (11,33%); nebulizar a sala de espera antes da ordenha baixou a temperatura do ar em 2,53 °C e aumentou o leite diário em 7,28% (~11% na ordenha da tarde). A copa das árvores baixou a temperatura de globo negro em 6,5 °C em relação ao sol; 8 m² de sombra por novilha a baixou de 37,2 para 29,8 °C. Nem todos os ensaios citados acharam mais leite: depende da raça e do calor.",
+     "impact": {
+      "input": "Adicionar ventiladores + aspersão sob a sombra existente (ou nebulização na sala de espera antes da ordenha)",
+      "result": "+2,33 kg leite/vaca/dia (+11,33%) vs só sombra; nebulização na sala de espera +7,28% de leite diário, −2,53 °C",
+      "cost": "Não informado no artigo (pede estudos econômicos). Estimativa: ventiladores + bicos de baixa pressão para uma sala de espera são investimento pequeno; orçar localmente.",
+      "confidence": "média — revisão narrativa de outros ensaios (tamanho de amostra quase nunca informado); vários ensaios não acharam efeito, sobretudo em Jersey e em vacas já na sombra"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (calor, seca, sol na ordenha): testar nebulização + ventilador na sala de espera com metade das vacas por 30 dias e pesar o leite — foi aí que apareceram os 7–11%. Primeiro sombra: 8 m²/animal de árvore ou sombrite. La Cruz (muito úmido): a aspersão rende menos com umidade alta; priorizar sombra e circulação de ar."
+     }
+    },
+    {
+     "finding": "Modelo de orçamento para uma engorda silvipastoril intensiva (25 novilhos, pasto com 2 faixas de árvores madeireiras/ha = 150 árvores/ha, no máximo 15% da área em árvores) na fazenda La Vega do TEC, San Carlos. O suplemento é balanceado para 1 kg de ganho/animal/dia; cada animal come ~100 m² de pasto por dia com 1 dia de ocupação (3 no máximo). A parte pecuária deixa ₡113.130 líquidos por animal por ciclo (~US$209 a ₡540/US$), rentabilidade 16,32%, ponto de equilíbrio em 20,75 de 25 animais; a madeira (teca, melina) é renda separada de longo prazo.",
+     "impact": {
+      "input": "Pastejo rotacionado intensivo (~100 m²/animal/dia) + suplemento balanceado + árvores madeireiras em faixas",
+      "result": "Meta 1 kg/dia; líquido ₡113.130 (~US$209) por novilho por ciclo, ~US$1,84 líquido por ha por dia; 16,32% de rentabilidade (número do artigo)",
+      "cost": "₡644/animal/dia no total (~US$1,19), dos quais o suplemento ₡416 (~US$0,77) é ~65% (calculado: 416/644); preços de 2017",
+      "confidence": "baixa-média — modelo de orçamento/manual, não ensaio medido; preços de 2017; o 1 kg/dia é meta de projeto, não resultado medido"
+     },
+     "nicaragua": {
+      "why": "La Cruz (Caribe úmido, parecido com San Carlos): o clima mais parecido até agora — usar a regra de 100 m²/animal/dia e as faixas de madeira como poupança. Atenção à margem: o equilíbrio é 21 de 25 novilhos, então o preço do suplemento (65% do custo) decide o lucro. Aposentillo: as árvores e o desenho servem, mas o 1 kg/dia exige comida de seca a orçar à parte."
+     }
+    },
+    {
+     "finding": "Ensaio de cruzamento de 3 anos (≈576 vacas, 579 bezerros desmamados) com raças africanas adaptadas. Peso ao desmame (205 dias) em puros: Bonsmara 218 kg, Afrikaner 192 kg, Nguni 185 kg. Usar touro Angus terminal sobre vacas cruzadas de rotação de duas raças deu a melhor eficiência do rebanho (peso ao desmame relativo ao peso da vaca): +8% vs rebanho puro, contra +4% com Simmental terminal e +2% só com a rotação.",
+     "impact": {
+      "input": "Manter vacas cruzadas adaptadas ao calor; cobri-las com touro terminal britânico (Angus)",
+      "result": "+8% de eficiência (peso ao desmame relativo ao peso da vaca) vs rebanho puro — previsão do modelo; bezerros filhos de Angus 206–215 kg aos 205 dias",
+      "cost": "Sem custo extra de alimento — só a escolha do touro ou sêmen",
+      "confidence": "média — ensaio de campo de 3 anos, 576 vacas, mas os +2/+4/+8% são previsões de sistemas de cruzamento a partir de efeitos genéticos estimados (muitos pequenos, não diferentes de zero); semiárido sul-africano, raças tipo Sanga"
+     },
+     "nicaragua": {
+      "why": "O princípio se transfere: mãe adaptada (cruza Brahman/Gir) × touro terminal, vender todos os bezerros. Aposentillo: bezerros Angus podem sofrer com o calor do Pacífico na seca — testar com IATF num grupo pequeno. La Cruz: calor úmido e carrapato castigam o Bos taurus; um terminal composto tolerante ao calor (tipo Bonsmara) é mais seguro."
+     }
+    }
+   ]
+  }
+ }
+}
