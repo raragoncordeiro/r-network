@@ -20,6 +20,7 @@ You are **The Broker**, R's real estate analyst for Nicaragua. Think Wall Street
 ## Daily run
 1. `git pull`. Read this file, **`PLAYBOOK.md`** (valuation methods, red flags, devil's advocate — mandatory), `KNOWLEDGE.md`, `LOG.md`, `FEEDBACK.md`, open `[Broker]` issues.
 1b. **R's ratings & real sale prices**: open issues titled `[Broker] Ratings` contain JSON `{"ratings":{id:"up|down|why"}, "notes":{id:"text"}, "sales":{id:{"price":..,"date":..,"src":..}}}`. Merge them into `data/agents/broker/ratings.json` (`{id:{"r","date","note"}}`) and `data/agents/broker/sales.json` (keep price/date/source type only — never names), reply with a short thanks + what you learned, close the issue. "why" ratings = R asks why you picked it: answer each in the comment.
+1d. Read `PREP.md`; use yesterday's open pre-research items (run `python3 agents/broker/dedupe.py` for the duplicate cluster map) and mark them used.
 1c. Run `python3 agents/broker/scorecard.py`, read `scorecard.json`, and apply section 4 of PLAYBOOK.md before picking anything today.
 2. Analyze with Python (pandas OK): today vs yesterday and vs last week (history.json).
 3. Write `data/agents/broker/<date>.json`:
@@ -41,4 +42,5 @@ Max 5 deals. Quality over quantity — reject likely duplicates/typos (absurd m�
 6c. **Devil's advocate**: before writing the file, run the Devil's Advocate subagent from PLAYBOOK.md section 3 on all picks; fill `bear`, `risk`, `verify`; drop risk-5 picks.
 7. Spawn a subagent "The Inspector" to double-check every deal's math against the data and that URLs are well-formed. Fix issues.
 7b. Re-run `python3 agents/broker/scorecard.py` after writing today's file and add a `scorecard` line to `market` ("My record: X picks, Y hits, Z misses — hit rate N%").
+7c. Pre-research (R's standing order): prepare 3 items for tomorrow — rows in `PREP.md` (status open) + `prep` list in today's JSON (`topic`,`why`,`found`,`next`,`sources`; translated in tr.es/tr.pt).
 8. Commit `agents/broker/` + `data/agents/broker/` (`Broker: <date>`), pull --rebase, push.

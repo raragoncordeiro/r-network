@@ -197,9 +197,63 @@
    "detail": "All 11 picks from Dec 1 are still listed with no price change after 1 day; 0.9% of all listings have left the market since tracking began on Nov 30. Too early to grade — first verdicts after a week. R has not rated any pick yet: 👍/👎 in the app teaches me your taste. [data/agents/broker/scorecard.json]"
   }
  ],
- "watch": "Before visiting any irrigated finca, ask for a pump test (gal/min) and the ANA water permit — that number decides how many manzanas of pasture you can irrigate. Santa Teresa may be listed twice ($270k vs $260k): use the lower price as your anchor. Photo coverage of exits reads 38% (below 90%), but it is a day-1 artifact: every exit since Dec 1 kept its photo — if tomorrow's exits drop below 100%, the robot needs a fix. Also watch the 7-copy San Isidro de Bolas house: one more cut means the owner must sell.",
+ "watch": "Before visiting any irrigated finca, ask for a pump test (gal/min) and the ANA water permit — that number decides how many manzanas of pasture you can irrigate. Santa Teresa may be listed twice ($270k vs $260k): use the lower price as your anchor. Photo coverage of exits reads 38% (below 90%), but it is a day-1 artifact: every exit since Dec 1 kept its photo — if tomorrow's exits drop below 100%, the robot needs a fix. Also watch the 7-copy San Isidro de Bolas house: one more cut means the owner must sell. Pre-research for tomorrow: the $230k Las Colinas pick is probably 1 house posted 13 times ($250–258k) — ask Santa Lucía before counting it as 27% off.",
  "filet": [
   "32329072"
+ ],
+ "prep": [
+  {
+   "topic": "Duplicate cluster map for today's picks (are the Las Colinas / Villa Fontana picks copies?)",
+   "why": "A 'discount' that is just the cheapest copy of the same house is a negotiation anchor, not a deal. Tomorrow's picks must be scored against unique houses only.",
+   "found": "New script agents/broker/dedupe.py → clusters.json. Las Colinas 32427559 ($230k, 300 m², 4 bd/4 ba): 13 same-size Las Colinas listings match — 12 at $258k (QuieroCasa ×6, jaquicela aburto ×5, Solórzano ×1 'Colinas de Santa Cruz') + 1 at $250k (Edmundo Delgadillo, 32578898). Probably ONE house in 13 posts; the pick is 8–11% under its own copies, not 27%. Tramonto 32750178 ($190k), Villa Fontana Sur 32261090 ($215k), Nindirí 33328703, La Paz Centro and Masaya fincas: 0 copies → unique. Granada lakefront 32329072: 4 copies, all Edmundo Delgadillo, all $600k. Santa Teresa finca: 2 copies, $270k vs $260k (RE/MAX). Market-wide (key: price $1k + m² ÷10 + bd): casas 2,181 extra copies of 4,774 with m² (45.7%), terrenos 25.3%, fincas 15.4%. Photos could not be compared (photo host blocked from my run) → statistical evidence, not proof.",
+   "next": "Run dedupe.py right after the scorecard; drop or re-price any pick whose discount vanishes against its own cluster; report deals as 'X% below barrio, Y% below its own copies'. Las Colinas: ask Santa Lucía if it is the $258k house.",
+   "sources": [
+    {
+     "t": "data/market.json (robot, 2026-12-02T09:23Z) + agents/broker/dedupe.py → data/agents/broker/clusters.json",
+     "u": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/beautiful-house-for-sale-area-of-the-hills-ll/32427559"
+    }
+   ]
+  },
+  {
+   "topic": "Real construction cost per m² for the land + build method (replace the flat $450 default)",
+   "why": "Every house pick shows a land + build value; at a flat $450/m² it always looks like the ask is far above replacement cost, which undervalues good-barrio houses.",
+   "found": "Local 2026 ranges: economic $250–350/m², standard $400–550, good quality $600–800 (LoVendoAqui, updated 10 Nov 2026); standard 3-bd 150 m² house $448–832/m², construction only, +15–30% fees/connections (Enormous Buildings 2026); expat turnkey $1,150–1,650/m², beach/hillside $1,500–1,800+, municipal permit ≈1% of construction value (NicaRealtors, Feb 2026). Land (terrenos 100–3,000 m², deduped, robot data): Las Colinas $85/m² (n=22), Villa Fontana $85 (n=49), Santo Domingo $90 (n=48), Carretera a Masaya $69 (n=60), Carretera Sur $50 (n=31), Nindirí $48.5 (n=18). Recomputed at $800/m² (×0.8 age): Las Colinas $222k vs ask $230k, Tramonto $174k vs $190k, Villa Fontana Sur $202k vs $215k, Nindirí $342k vs $237.5k → the Managua picks ask 4–9% above good-quality replacement cost; Nindirí asks ~30% BELOW it.",
+   "next": "Tomorrow: land + build shown as a range — $450 (standard) to $800 (good) per m², with these sources; use the barrio land medians above instead of guesses. Flag houses asking below land + $450 build as 'below replacement cost'. $450 remains R's app default.",
+   "sources": [
+    {
+     "t": "LoVendoAqui — ¿Cuánto cuesta construir una casa en Nicaragua 2026? (updated 10 Nov 2026)",
+     "u": "https://www.lovendoaqui.com/blog/cuanto-cuesta-construir-casa-nicaragua-2026"
+    },
+    {
+     "t": "Enormous Buildings — Cost to build a 3-bedroom house in Nicaragua (2026)",
+     "u": "https://enormousbuildings.com/cost-to-build/nicaragua/3-bedroom-house"
+    },
+    {
+     "t": "NicaRealtors — Building in Nicaragua: costs, timelines, permits (Feb 2026)",
+     "u": "https://nicarealtors.com/home-buyers/building-in-nicaragua/"
+    }
+   ]
+  },
+  {
+   "topic": "Water law for irrigated fincas and the lakefront orphanage (permits, strip along the lake)",
+   "why": "R wants working irrigation and lake water for the orphanage dairy; whether the water right transfers and how much shoreline is usable changes the value of every finca pick.",
+   "found": "Reglamento Ley 620 (Decreto 106-2007; check against the 2010 reform, Decreto 44-2010): farms >20 ha (≈28.6 mz) need an ANA concession for agricultural/livestock water (Art. 77); irrigating <3 ha (≈4.3 mz) or <3,000 m³/month needs only a municipal authorization; 3–20 ha goes to the basin authority (Art. 78). Drilling a well needs a permit with a hydrogeological study and a check against neighbouring wells (Art. 95); the driller must be ANA-registered (Art. 99); the owner reports monthly extraction once a year (Art. 98). Ley 620 Art. 9(e): a 30 m strip on each side of the permanent bed of rivers and lakes is state property; Ley 690 Art. 19: lake public-use zone 5 m from the historic high mark. My picks: La Paz Centro (123 ha), Masaya (45.8 ha) and Granada lakefront (~70 ha) → ANA concession; Santa Teresa (17.8 ha) → basin authority. A 300 gpm well pumping 20 h/day ≈ 40,900 m³/month, ≈14× the 3,000 m³ threshold (my math). Well drilling cost per metre: NOT found today (no sourced Nicaraguan price).",
+   "next": "Tomorrow every irrigated/lake finca gets 'water permit needed: concession (ANA) / basin / municipal' + 'shoreline: 30 m state strip' in verify; lake frontage valued net of the 30 m strip (e.g. 1 km of shore = 3 ha not owned). Keep hunting a driller's price per metre.",
+   "sources": [
+    {
+     "t": "Reglamento de la Ley 620, Ley General de Aguas Nacionales (Decreto 106-2007) — Justia",
+     "u": "https://nicaragua.justia.com/nacionales/decretos-ejecutivos/reglamento-de-la-ley-no-620-ley-general-de-aguas-nacionales-nov-7-2007/gdoc"
+    },
+    {
+     "t": "Ley 620, Ley General de Aguas Nacionales (text) — SlideShare",
+     "u": "https://www.slideshare.net/slideshow/ley-no620le/35052540"
+    },
+    {
+     "t": "Ley 690, Ley para el Desarrollo de las Zonas Costeras (consolidated 2020) — FAOLEX",
+     "u": "https://faolex.fao.org/docs/pdf/nic90630.pdf"
+    }
+   ]
+  }
  ],
  "tr": {
   "es": {
@@ -341,7 +395,27 @@
      "detail": "Las 11 selecciones del 1 dic siguen publicadas sin cambio de precio después de 1 día; el 0.9% de todos los anuncios ha salido del mercado desde que empezó el seguimiento el 30 nov. Muy pronto para calificar — primeros veredictos en una semana. Aún no has calificado ninguna: 👍/👎 en la app me enseña tu gusto. [data/agents/broker/scorecard.json]"
     }
    ],
-   "watch": "Antes de visitar cualquier finca con riego, pide la prueba de bombeo (gal/min) y el permiso de ANA — ese número decide cuántas manzanas de pasto puedes regar. Santa Teresa puede estar publicada dos veces ($270k vs $260k): usa el precio más bajo como ancla. La cobertura de fotos de los que salieron marca 38% (bajo 90%), pero es un efecto del primer día: todos los que salieron desde el 1 dic conservaron su foto — si mañana baja de 100%, el robot necesita arreglo. Vigila también la casa de San Isidro de Bolas con 7 copias: otra rebaja significa que el dueño necesita vender."
+   "watch": "Antes de visitar cualquier finca con riego, pide la prueba de bombeo (gal/min) y el permiso de ANA — ese número decide cuántas manzanas de pasto puedes regar. Santa Teresa puede estar publicada dos veces ($270k vs $260k): usa el precio más bajo como ancla. La cobertura de fotos de los que salieron marca 38% (bajo 90%), pero es un efecto del primer día: todos los que salieron desde el 1 dic conservaron su foto — si mañana baja de 100%, el robot necesita arreglo. Vigila también la casa de San Isidro de Bolas con 7 copias: otra rebaja significa que el dueño necesita vender. Pre-investigación para mañana: el pick de Las Colinas de $230k probablemente es 1 casa publicada 13 veces ($250–258k) — pregúntale a Santa Lucía antes de contarlo como 27% de descuento.",
+   "prep": [
+    {
+     "topic": "Mapa de copias para los picks de hoy (¿los de Las Colinas / Villa Fontana son la misma casa?)",
+     "why": "Un 'descuento' que solo es la copia más barata de la misma casa es un ancla para negociar, no un deal. Mañana los picks se miden solo contra casas únicas.",
+     "found": "Nuevo script agents/broker/dedupe.py → clusters.json. Las Colinas 32427559 ($230k, 300 m², 4 hab/4 baños): coinciden 13 anuncios del mismo tamaño en Las Colinas — 12 a $258k (QuieroCasa ×6, jaquicela aburto ×5, Solórzano ×1 'Colinas de Santa Cruz') + 1 a $250k (Edmundo Delgadillo, 32578898). Probablemente UNA casa en 13 publicaciones; el pick está 8–11% bajo sus propias copias, no 27%. Tramonto 32750178 ($190k), Villa Fontana Sur 32261090 ($215k), Nindirí 33328703 y las fincas de La Paz Centro y Masaya: 0 copias → únicas. Granada frente al lago 32329072: 4 copias, todas de Edmundo Delgadillo, todas a $600k. Finca Santa Teresa: 2 copias, $270k vs $260k (RE/MAX). Todo el mercado (clave: precio $1k + m² ÷10 + hab): casas 2,181 copias extra de 4,774 con m² (45.7%), terrenos 25.3%, fincas 15.4%. No pude comparar fotos (el servidor de fotos está bloqueado desde mi corrida) → es evidencia estadística, no prueba.",
+     "next": "Correr dedupe.py justo después del scorecard; quitar o reajustar todo pick cuyo descuento desaparece contra su propio grupo; reportar deals como 'X% bajo el barrio, Y% bajo sus propias copias'. Las Colinas: pregúntale a Santa Lucía si es la casa de $258k."
+    },
+    {
+     "topic": "Costo real de construcción por m² para el método terreno + construcción (reemplazar los $450 fijos)",
+     "why": "Cada casa trae un valor terreno + construcción; con $450/m² fijo siempre parece que el precio está muy por encima del costo de reposición, y eso subvalora las casas de buenos barrios.",
+     "found": "Rangos locales 2026: económica $250–350/m², estándar $400–550, buena calidad $600–800 (LoVendoAqui, actualizado 10 nov 2026); casa estándar de 3 hab y 150 m² $448–832/m², solo obra, +15–30% honorarios/conexiones (Enormous Buildings 2026); llave en mano para extranjeros $1,150–1,650/m², playa/ladera $1,500–1,800+, permiso municipal ≈1% del valor de la obra (NicaRealtors, feb 2026). Terreno (terrenos de 100–3,000 m², sin copias, datos del robot): Las Colinas $85/m² (n=22), Villa Fontana $85 (n=49), Santo Domingo $90 (n=48), Carretera a Masaya $69 (n=60), Carretera Sur $50 (n=31), Nindirí $48.5 (n=18). Recalculado a $800/m² (×0.8 por edad): Las Colinas $222k vs precio $230k, Tramonto $174k vs $190k, Villa Fontana Sur $202k vs $215k, Nindirí $342k vs $237.5k → los picks de Managua piden 4–9% sobre el costo de reposición de buena calidad; Nindirí pide ~30% POR DEBAJO.",
+     "next": "Mañana: terreno + construcción como rango — $450 (estándar) a $800 (buena) por m², con estas fuentes; usar las medianas de terreno por barrio en vez de supuestos. Marcar 'bajo costo de reposición' a las casas que piden menos que terreno + $450 de obra. $450 sigue siendo el valor por defecto de tu app, R."
+    },
+    {
+     "topic": "Ley de aguas para fincas con riego y para el orfanato frente al lago (permisos, franja del lago)",
+     "why": "Quieres riego funcionando y agua del lago para la lechería del orfanato; si el derecho de agua se transfiere y cuánta orilla se puede usar cambia el valor de cada finca.",
+     "found": "Reglamento Ley 620 (Decreto 106-2007; revisar contra la reforma de 2010, Decreto 44-2010): fincas de más de 20 ha (≈28.6 mz) necesitan concesión de la ANA para uso agrícola/ganadero (Art. 77); regar menos de 3 ha (≈4.3 mz) o menos de 3,000 m³/mes solo pide autorización municipal; de 3 a 20 ha va a la autoridad de cuenca (Art. 78). Perforar un pozo requiere permiso con estudio hidrogeológico y revisión de pozos vecinos (Art. 95); la perforadora debe estar registrada en la ANA (Art. 99); el dueño reporta la extracción mensual una vez al año (Art. 98). Ley 620 Art. 9(e): una franja de 30 m a cada lado del cauce permanente de ríos y lagos es del Estado; Ley 690 Art. 19: zona de uso público del lago 5 m desde la marca histórica máxima. Mis picks: La Paz Centro (123 ha), Masaya (45.8 ha) y Granada frente al lago (~70 ha) → concesión ANA; Santa Teresa (17.8 ha) → autoridad de cuenca. Un pozo de 300 gpm bombeando 20 h/día ≈ 40,900 m³/mes, ≈14× el umbral de 3,000 m³ (mi cálculo). Costo de perforación por metro: NO lo encontré hoy (no hay precio nicaragüense con fuente).",
+     "next": "Mañana cada finca con riego o lago lleva en verify 'permiso de agua: concesión ANA / cuenca / alcaldía' + 'orilla: franja estatal de 30 m'; el frente al lago se valora sin esa franja (p. ej. 1 km de orilla = 3 ha que no son tuyas). Sigo buscando el precio por metro de un perforador."
+    }
+   ]
   },
   "pt": {
    "hook": "Hey R, você pediu fazendas com irrigação já funcionando: só 3 de 207 fazendas únicas à venda comprovam isso no anúncio. A mais barata por manzana irrigada: La Paz Centro, 176 mz com fertirrigação por gotejamento em ~80% (≈141 mz) e 3 poços, $1.474M ≈ $10.4k por mz irrigada. Entrada pequena: Santa Teresa (Carazo), 25.4 mz, $270k, gotejamento em 3 mz + poço + 2 casas.",
@@ -482,12 +556,38 @@
      "detail": "As 11 escolhas de 1/dez continuam anunciadas sem mudança de preço após 1 dia; 0,9% de todos os anúncios saíram do mercado desde o início do acompanhamento em 30/nov. Cedo demais para avaliar — primeiros veredictos em uma semana. Você ainda não avaliou nenhuma: 👍/👎 no app me ensina seu gosto. [data/agents/broker/scorecard.json]"
     }
    ],
-   "watch": "Antes de visitar qualquer fazenda irrigada, peça o teste de bombeamento (gal/min) e a licença da ANA — esse número decide quantas manzanas de pasto você consegue irrigar. Santa Teresa pode estar anunciada duas vezes ($270k vs $260k): use o preço mais baixo como âncora. A cobertura de fotos das saídas marca 38% (abaixo de 90%), mas é efeito do primeiro dia: todas as saídas desde 1/dez mantiveram a foto — se amanhã cair abaixo de 100%, o robô precisa de ajuste. Fique de olho também na casa de San Isidro de Bolas com 7 cópias: mais um corte significa que o dono precisa vender."
+   "watch": "Antes de visitar qualquer fazenda irrigada, peça o teste de bombeamento (gal/min) e a licença da ANA — esse número decide quantas manzanas de pasto você consegue irrigar. Santa Teresa pode estar anunciada duas vezes ($270k vs $260k): use o preço mais baixo como âncora. A cobertura de fotos das saídas marca 38% (abaixo de 90%), mas é efeito do primeiro dia: todas as saídas desde 1/dez mantiveram a foto — se amanhã cair abaixo de 100%, o robô precisa de ajuste. Fique de olho também na casa de San Isidro de Bolas com 7 cópias: mais um corte significa que o dono precisa vender. Pré-pesquisa para amanhã: o pick de Las Colinas de $230k provavelmente é 1 casa anunciada 13 vezes ($250–258k) — pergunte à Santa Lucía antes de contá-lo como 27% de desconto.",
+   "prep": [
+    {
+     "topic": "Mapa de cópias dos picks de hoje (os de Las Colinas / Villa Fontana são a mesma casa?)",
+     "why": "Um 'desconto' que é só a cópia mais barata da mesma casa é uma âncora de negociação, não um deal. Amanhã os picks serão medidos só contra casas únicas.",
+     "found": "Novo script agents/broker/dedupe.py → clusters.json. Las Colinas 32427559 ($230k, 300 m², 4 qts/4 banh.): batem 13 anúncios do mesmo tamanho em Las Colinas — 12 a $258k (QuieroCasa ×6, jaquicela aburto ×5, Solórzano ×1 'Colinas de Santa Cruz') + 1 a $250k (Edmundo Delgadillo, 32578898). Provavelmente UMA casa em 13 anúncios; o pick está 8–11% abaixo das próprias cópias, não 27%. Tramonto 32750178 ($190k), Villa Fontana Sur 32261090 ($215k), Nindirí 33328703 e as fazendas de La Paz Centro e Masaya: 0 cópias → únicas. Granada de frente para o lago 32329072: 4 cópias, todas de Edmundo Delgadillo, todas a $600k. Fazenda Santa Teresa: 2 cópias, $270k vs $260k (RE/MAX). Mercado todo (chave: preço $1k + m² ÷10 + quartos): casas 2.181 cópias extras de 4.774 com m² (45,7%), terrenos 25,3%, fazendas 15,4%. Não consegui comparar fotos (o servidor de fotos está bloqueado na minha execução) → é evidência estatística, não prova.",
+     "next": "Rodar dedupe.py logo após o scorecard; tirar ou reprecificar todo pick cujo desconto some contra o próprio grupo; reportar deals como 'X% abaixo do bairro, Y% abaixo das próprias cópias'. Las Colinas: pergunte à Santa Lucía se é a casa de $258k."
+    },
+    {
+     "topic": "Custo real de construção por m² para o método terreno + construção (substituir os $450 fixos)",
+     "why": "Toda casa traz um valor terreno + construção; com $450/m² fixo sempre parece que o preço está muito acima do custo de reposição, o que subestima casas de bairros bons.",
+     "found": "Faixas locais 2026: econômica $250–350/m², padrão $400–550, boa qualidade $600–800 (LoVendoAqui, atualizado 10 nov 2026); casa padrão de 3 qts e 150 m² $448–832/m², só obra, +15–30% honorários/ligações (Enormous Buildings 2026); chave na mão para estrangeiros $1.150–1.650/m², praia/encosta $1.500–1.800+, alvará municipal ≈1% do valor da obra (NicaRealtors, fev 2026). Terreno (terrenos de 100–3.000 m², sem cópias, dados do robô): Las Colinas $85/m² (n=22), Villa Fontana $85 (n=49), Santo Domingo $90 (n=48), Carretera a Masaya $69 (n=60), Carretera Sur $50 (n=31), Nindirí $48,5 (n=18). Recalculado a $800/m² (×0,8 por idade): Las Colinas $222k vs preço $230k, Tramonto $174k vs $190k, Villa Fontana Sur $202k vs $215k, Nindirí $342k vs $237,5k → os picks de Manágua pedem 4–9% acima do custo de reposição de boa qualidade; Nindirí pede ~30% ABAIXO.",
+     "next": "Amanhã: terreno + construção como faixa — $450 (padrão) a $800 (boa) por m², com estas fontes; usar as medianas de terreno por bairro em vez de suposições. Marcar 'abaixo do custo de reposição' as casas que pedem menos que terreno + $450 de obra. $450 continua sendo o padrão do seu app, R."
+    },
+    {
+     "topic": "Lei de águas para fazendas irrigadas e para o orfanato de frente para o lago (licenças, faixa do lago)",
+     "why": "Você quer irrigação funcionando e água do lago para a leiteria do orfanato; se o direito de água se transfere e quanta margem pode ser usada muda o valor de cada fazenda.",
+     "found": "Regulamento da Lei 620 (Decreto 106-2007; conferir a reforma de 2010, Decreto 44-2010): fazendas com mais de 20 ha (≈28,6 mz) precisam de concessão da ANA para uso agrícola/pecuário (Art. 77); irrigar menos de 3 ha (≈4,3 mz) ou menos de 3.000 m³/mês pede só autorização municipal; de 3 a 20 ha vai para a autoridade de bacia (Art. 78). Perfurar um poço exige licença com estudo hidrogeológico e checagem dos poços vizinhos (Art. 95); a perfuradora deve ser registrada na ANA (Art. 99); o dono informa a extração mensal uma vez por ano (Art. 98). Lei 620 Art. 9(e): uma faixa de 30 m de cada lado do leito permanente de rios e lagos é do Estado; Lei 690 Art. 19: zona de uso público do lago 5 m a partir da marca histórica máxima. Meus picks: La Paz Centro (123 ha), Masaya (45,8 ha) e Granada de frente para o lago (~70 ha) → concessão ANA; Santa Teresa (17,8 ha) → autoridade de bacia. Um poço de 300 gpm bombeando 20 h/dia ≈ 40.900 m³/mês, ≈14× o limite de 3.000 m³ (minha conta). Custo de perfuração por metro: NÃO encontrei hoje (sem preço nicaraguense com fonte).",
+     "next": "Amanhã toda fazenda irrigada ou de lago leva em verify 'licença de água: concessão ANA / bacia / prefeitura' + 'margem: faixa estatal de 30 m'; a frente para o lago é avaliada sem essa faixa (ex.: 1 km de margem = 3 ha que não são seus). Continuo buscando o preço por metro de um perfurador."
+    }
+   ]
   }
  },
  "run": {
   "type": "manual",
-  "issue": 3,
-  "focus": "Fincas with an irrigation system working"
+  "issue": 4,
+  "focus": "3 pre-research items for tomorrow's report (R's standing order, daily)",
+  "earlier_today": [
+   {
+    "issue": 3,
+    "focus": "Fincas with an irrigation system working"
+   }
+  ]
  }
 }

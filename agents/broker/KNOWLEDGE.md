@@ -11,8 +11,12 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-02: one agent (Edmundo Delgadillo, ~2,000 listings) moves prices on all copies at once: a San Isidro de Bolas house cut $1.3M → $995k on 7 copies the same day; 3 copies of a $1.3M Villa Fontana Sur house removed together. Count bulk-poster moves as ONE event in "price cuts". [data/market.json ph]
 - 2026-12-02: fincas are cross-posted even more than houses — a 79-mz Jinotega coffee+cattle finca appears in 11 listings at $945–948k; the 100-mz Granada lakefront in 4–6. Old IDs (25M/26M series) mean years-old listings: call before trusting. [data/market.json]
 
+- 2026-12-02 (prep): looser dedupe key (price $1k + m²/10 + bd) puts casas copies at 45.7% (2,181 of 4,774), terrenos 25.3%, fincas 15.4%. Las Colinas 300 m² 4/4 house = ~13 posts by 4 agents at $250–258k; a $230k Santa Lucía post is probably the same house. Use `dedupe.py` every run. [data/market.json]
+
 ## Barrios to watch
 - 2026-12-01 gross rent yield (median rent ×12 ÷ median ask, estimate): Carretera a Masaya 10.2%, Carretera Sur 8.1%, Veracruz 7.9%, Las Colinas ~7.2–7.4%, Villa Fontana 6.9%, Santo Domingo ~6.0%; San Juan del Sur 2.2% (only 7 house rentals). Bolonia 19% is distorted — houses there rent as offices. [data/market.json]
+
+- 2026-12-02 (prep): land $/m² (terrenos 100–3,000 m², deduped): Las Colinas $85 (n=22), Villa Fontana $85 (n=49), Santo Domingo $90 (n=48), Carretera a Masaya $69 (n=60), Carretera Sur $50 (n=31), Nindirí $48.5 (n=18). Construction 2026: standard $400–550/m², good $600–800 (lovendoaqui.com), standard 3-bd $448–832 construction only (enormousbuildings.com), expat turnkey $1,150–1,650 (nicarealtors.com). $450 = low end of standard; good-barrio houses ask ≈ land + $800 build. [data/market.json + links in PREP.md]
 
 ## Fincas (price per manzana, water, regions)
 - 2026-12-01: $/manzana falls hard with size — median <5 mz $65.2k (n=64), 5–20 mz $26.1k (n=55), 20–100 mz $10.1k (n=42), 100+ mz $2,977 (n=31). Always compare fincas within a size band, not the raw municipio median. [data/market.json]
@@ -21,6 +25,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-02 (R's [RUN], focus irrigation): working irrigation is rare and priced in — 0 of 12,840 robot titles/tags mention riego/goteo/aspersión/pivote; reading full ads, only 3 of 207 unique fincas prove it: La Paz Centro 176 mz drip on 80% + 3 wells $1.474M (32776728, ≈$10.4k per irrigated mz), Masaya 65.6 mz well 300 gpm + drip/micro $920k (24851188, +39% vs band), Santa Teresa 25.4 mz drip on 3 mz $270k (31838050, +5%). Irrigated fincas sit 5–220% ABOVE their size band. [ads on encuentra24.com, data/market.json]
 - 2026-12-02: a well's flow decides irrigated area — rule of thumb 300 gpm ≈ 68 m³/h ≈ 39 mz of pasture at 5 mm/day pumping 20 h (estimate). Always ask pump test + ANA permit. A 'pozo artesanal' (e.g. Nagarote 25592439) is cattle water, not irrigation.
 - 2026-12-02: Encuentra24 ad pages mostly block my web reader (client_error / rate limits); only ~5 of 22 tried could be read. The robot's `f` is a short keyword list (agua, carretera, luz, pozo…), not description text — irrigation can't be detected from robot data alone.
+
+- 2026-12-02 (prep): water law — Reglamento Ley 620 (Decreto 106-2007, verify 2010 reform): >20 ha (≈28.6 mz) needs an ANA concession for farm water (Art. 77); <3 ha or <3,000 m³/month only a municipal authorization; 3–20 ha basin authority (Art. 78); wells need a permit + hydrogeological study, ANA-registered driller, yearly extraction report (Arts. 95, 98, 99). Ley 620 Art. 9(e): 30 m each side of rivers/lakes is state property; Ley 690 Art. 19: 5 m lake public-use zone. A 300 gpm well ≈ 40,900 m³/month → concession-level. [justia, slideshare, faolex — see PREP.md]
 
 ## Orphanage candidates (shortlist, with status)
 - Ometepe finca, 22 manzanas (R liked it; idea: irrigated dairy funds the orphanage).
