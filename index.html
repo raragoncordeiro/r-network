@@ -356,7 +356,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 
 <section id="r-mkt" class="rview on">
   <div id="reBanner"></div>
-  <div class="kpis"><div><b class="num" id="kAct">–</b><span>Activos</span></div><div><b class="num up" id="kNew">–</b><span>Nuevos hoy</span></div><div><b class="num dn" id="kGone">–</b><span>Salieron hoy</span></div></div>
+  <div class="kpis"><div><b class="num" id="kAct">–</b><span>Activos</span></div><div id="kNewT" style="cursor:pointer"><b class="num up" id="kNew">–</b><span>Nuevos hoy ›</span></div><div id="kGoneT" style="cursor:pointer"><b class="num dn" id="kGone">–</b><span>Salieron hoy ›</span></div></div>
   <div class="rc"><h3>Índices Nicaragua <span class="mu" id="idxNote"></span></h3><div class="idx" id="idxGrid"></div></div>
   <div class="rc"><h3>Esta semana</h3><div id="weekBox"></div></div>
   <div class="rc"><h3>Barrios como acciones <span id="tkSort" class="mu"></span></h3>
@@ -375,6 +375,14 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
   <div id="dList"></div>
 </section>
 
+<section id="r-moves" class="rview">
+  <div class="rchips" id="mvMode"></div>
+  <div class="rchips" id="mvDays"></div>
+  <div class="rchips" id="mvCats"></div>
+  <div class="rc"><h3 id="mvTitle">Resumen</h3><div id="mvSum"></div></div>
+  <div class="mu" style="font-size:12px;margin-top:6px" id="mvNote"></div>
+  <div id="mvList"></div>
+</section>
 <section id="r-map" class="rview">
   <div class="rchips" id="mBtns"></div>
   <div class="rchips" id="mCats"></div>
@@ -425,6 +433,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <nav id="reNav">
   <button data-r="mkt" class="on"><b>📈</b>Mercado</button>
   <button data-r="deals"><b>🔥</b>Gangas</button>
+  <button data-r="moves"><b>🔄</b>Salieron</button>
   <button data-r="map"><b>🗺</b>Mapa</button>
   <button data-r="watch"><b>⭐</b>Watchlist</button>
   <button data-r="tools"><b>🧰</b>Herramientas</button>
@@ -1544,6 +1553,7 @@ const IDX_LABEL = {casas:'CASAS', fincas:'FINCAS', terrenos:'TERRENOS', renta_ca
 const MOTIV_TAGS = /open to offers|opportunity|oportunidad|deal|ganga|negociable|investment|inversi/i;
 
 let M = null, H = [], ST = null, byId = {}, stats = {}, loadErr = null;
+let mvMode = 'out', mvDay = null, mvCat = 'all';
 let rView = 'mkt', tkCat = 'casas', dCat = 'casas', dFlag = {big:true}, mCat = 'casas', wTag = null, map = null, mLayer = null;
 const ld = (k,d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch(e) { return d; } };
 const sv = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
@@ -1666,6 +1676,8 @@ function renderMkt(){
   let n = 0, nw = 0, gone = 0;
   Object.keys(last.cats).forEach(c => { n += last.cats[c].n; nw += last.cats[c].nuevos; gone += last.cats[c].salieron; });
   $('kAct').textContent = n.toLocaleString('en-US'); $('kNew').textContent = '+' + nw; $('kGone').textContent = '−' + gone;
+  $('kGoneT').onclick = () => { mvMode = 'out'; mvDay = null; rView = 'moves'; window.scrollTo(0,0); render(); };
+  $('kNewT').onclick = () => { mvMode = 'in'; mvDay = null; rView = 'moves'; window.scrollTo(0,0); render(); };
   $('idxNote').textContent = H.length < 14 ? 'tendencia confiable en ~' + (14 - H.length) + ' días' : '';
   $('idxGrid').innerHTML = INDEX_CATS.map(c => {
     const s = series(c), cur = stats[c] && stats[c].med, ch7 = change(s, 7), chAll = change(s);
@@ -1792,6 +1804,51 @@ function renderDeals(){
   bindCards($('dList'));
 }
 
+// ---------- SALIERON / ENTRARON ----------
+const goneDay = o => o.gd || o.ls;
+function moveList(){
+  return M.listings.filter(o => mvMode === 'out' ? o.a !== 1 : o.a === 1 && H.length > 1 && o.fs > H[0].d);
+}
+function mvCard(o){
+  const out = o.a !== 1, d = out ? goneDay(o) : o.fs, stay = days(o.fs, out ? goneDay(o) : null);
+  const drop = o.ph && o.ph.length > 1 ? (o.ph[o.ph.length-1][1] - o.ph[0][1]) / o.ph[0][1] * 100 : 0;
+  const size = o.c === 'fincas' && o.m2 ? (o.m2 / MZ).toFixed(1) + ' mz' : o.m2 ? Math.round(o.m2).toLocaleString('en-US') + ' m²' : '';
+  const pills = [];
+  if (out) pills.push(`<span class="pill r">salió · ${stay}d en mercado</span>`); else pills.push(`<span class="pill g">nuevo ${d}</span>`);
+  if (drop < 0) pills.push(`<span class="pill r">${drop.toFixed(0)}% bajó antes</span>`);
+  if (o._disc != null && o._disc >= cfg.deal) pills.push(`<span class="pill g">−${o._disc.toFixed(0)}% vs zona</span>`);
+  if (o.sel) pills.push(`<span class="pill">${esc(o.sel)}</span>`);
+  return `<div class="lcard" data-id="${o.id}">${photo(o) ? `<img loading="lazy" referrerpolicy="no-referrer" src="${photo(o)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'noimg'}))">` : '<div class="noimg"></div>'}
+    <div class="i"><div class="ti">${esc(o.t)}</div><div class="pr num">${fmt$(usd(o))}${CAT[o.c] && CAT[o.c].rent ? '/mes' : ''}</div>
+    <div class="me">${CAT[o.c] ? CAT[o.c].n : o.c} · ${esc(o.loc)}${size ? ' · ' + size : ''}${o.bd ? ' · ' + o.bd + ' cuartos' : ''}</div><div>${pills.join('')}</div></div></div>`;
+}
+function renderMoves(){
+  if (!M) { $('mvList').innerHTML = banner(); return; }
+  $('mvMode').innerHTML = [['out','🔴 Salieron'],['in','🟢 Entraron']].map(m => `<button class="rchip ${mvMode === m[0] ? 'on' : ''}" data-m="${m[0]}">${m[1]}</button>`).join('');
+  $('mvMode').querySelectorAll('button').forEach(b => b.onclick = () => { mvMode = b.dataset.m; mvDay = null; renderMoves(); });
+  const all = moveList(), dayOf = o => mvMode === 'out' ? goneDay(o) : o.fs;
+  const dayList = [...new Set(all.map(dayOf))].sort().reverse().slice(0, 14);
+  $('mvDays').innerHTML = `<button class="rchip ${!mvDay ? 'on' : ''}" data-d="">Todos</button>` + dayList.map(d => `<button class="rchip ${mvDay === d ? 'on' : ''}" data-d="${d}">${d.slice(5)}</button>`).join('');
+  $('mvDays').querySelectorAll('button').forEach(b => b.onclick = () => { mvDay = b.dataset.d || null; renderMoves(); });
+  const byDay = all.filter(o => !mvDay || dayOf(o) === mvDay);
+  const cc = {}; byDay.forEach(o => cc[o.c] = (cc[o.c] || 0) + 1);
+  $('mvCats').innerHTML = `<button class="rchip ${mvCat === 'all' ? 'on' : ''}" data-c="all">Todo (${byDay.length})</button>` + Object.keys(cc).sort((a,b) => cc[b]-cc[a]).map(c => `<button class="rchip ${mvCat === c ? 'on' : ''}" data-c="${c}">${CAT[c] ? CAT[c].n : c} (${cc[c]})</button>`).join('');
+  $('mvCats').querySelectorAll('button').forEach(b => b.onclick = () => { mvCat = b.dataset.c; renderMoves(); });
+  const list = byDay.filter(o => mvCat === 'all' || o.c === mvCat).sort((a,b) => usd(b) - usd(a));
+  // resumen: por barrio y valor
+  const bl = {}; list.forEach(o => { const k = o.loc || '—'; (bl[k] = bl[k] || {n:0, v:0, st:[]}); bl[k].n++; bl[k].v += usd(o); bl[k].st.push(days(o.fs, mvMode === 'out' ? goneDay(o) : null)); });
+  const top = Object.entries(bl).sort((a,b) => b[1].n - a[1].n).slice(0, 8);
+  const tot = list.reduce((a,o) => a + (CAT[o.c] && CAT[o.c].rent ? 0 : usd(o)), 0);
+  $('mvTitle').textContent = mvMode === 'out' ? 'Lo que salió del mercado' : 'Lo que entró al mercado';
+  $('mvSum').innerHTML = list.length ? `<div class="kv"><span>Propiedades</span><span class="num">${list.length}</span></div>
+    <div class="kv"><span>Valor total (venta)</span><span class="num">${fmt$(tot)}</span></div>` +
+    (mvMode === 'out' ? `<div class="kv"><span>Días promedio en el mercado</span><span class="num">${Math.round(list.reduce((a,o) => a + days(o.fs, goneDay(o)), 0) / list.length)}</span></div>` : '') +
+    top.map(([k,v]) => `<div class="kv"><span>${esc(k)}</span><span class="num">${v.n} · ${fmt$(v.v / v.n)} prom.</span></div>`).join('') : '<div class="empty">Nada con estos filtros.</div>';
+  $('mvNote').textContent = mvMode === 'out' ? 'Ojo: "salió" = el anuncio desapareció de Encuentra24. Puede ser venta, alquiler, o que el agente lo bajó o lo vuelve a publicar. Los días cuentan desde que el robot lo vio por primera vez (30 nov).' : (H.length < 2 ? 'Desde el segundo escaneo verás aquí lo nuevo de cada día.' : 'Anuncios que aparecieron después del primer escaneo.');
+  $('mvList').innerHTML = list.slice(0, 200).map(mvCard).join('');
+  bindCards($('mvList'));
+}
+
 // ---------- FICHA ----------
 function openSheet(html){ const s = $('reSheet'); s.innerHTML = html; s.style.display = 'block'; s.scrollTop = 0;
   s.querySelectorAll('[data-close]').forEach(b => b.onclick = () => { s.style.display = 'none'; render(); }); }
@@ -1807,7 +1864,7 @@ function openListing(id){
     ${photo(o) ? `<img class="hero" referrerpolicy="no-referrer" src="${photo(o).replace('t_or_fh_m','t_or_fh_l')}" onerror="this.remove()">` : ''}
     <h2 style="font-size:17px;margin:10px 0 2px">${esc(o.t)}</h2>
     <div class="big num">${fmt$(usd(o))}${CAT[o.c].rent ? '<small class="mu">/mes</small>' : ''}</div>
-    <div class="mu" style="font-size:12px">${CAT[o.c].n} · ${esc(o.loc)} · ${o.a === 1 ? dom + ' días reales en el mercado' + (o.prev ? ' (re-publicado)' : '') : '❌ salió el ' + o.gd}</div>
+    <div class="mu" style="font-size:12px">${CAT[o.c].n} · ${esc(o.loc)} · ${o.a === 1 ? dom + ' días reales en el mercado' + (o.prev ? ' (re-publicado)' : '') : (o.gd ? '❌ salió el ' + o.gd : '❌ salió · visto por última vez el ' + o.ls) + ' · estuvo ' + days(o.fs, o.gd || o.ls) + ' días en el mercado'}</div>
     <div class="rc"><h3>R Estimate</h3>
       <div class="kv"><span>Valor estimado (zona × m²)</span><span class="num">${e.value ? fmt$(e.value) : '—'}</span></div>
       <div class="kv"><span>Precio vs zona</span><span class="num ${o._disc != null ? (o._disc >= 0 ? 'up' : 'dn') : ''}">${o._disc != null && o._disc >= 60 ? '⚠️ ' + o._disc.toFixed(0) + '% más barato: revisa el tamaño, puede ser error del anuncio' : o._disc != null ? (o._disc >= 0 ? o._disc.toFixed(0) + '% más barato' : (-o._disc).toFixed(0) + '% más caro') + ' <small class="mu">(' + o._zn + ' comp.)</small>' : 'pocos comparables'}</span></div>
@@ -2125,7 +2182,7 @@ async function render(){
   document.querySelectorAll('#reNav button').forEach(b => b.classList.toggle('on', b.dataset.r === rView));
   document.querySelectorAll('.rview').forEach(v => v.classList.toggle('on', v.id === 'r-' + rView));
   if (!M && !loadErr) { $('reBanner').innerHTML = '<div class="banner">Cargando datos del robot…</div>'; await load(); }
-  ({mkt:renderMkt, deals:renderDeals, map:renderMap, watch:renderWatch, tools:renderTools})[rView]();
+  ({mkt:renderMkt, deals:renderDeals, moves:renderMoves, map:renderMap, watch:renderWatch, tools:renderTools})[rView]();
 }
 document.querySelectorAll('#reNav button').forEach(b => b.onclick = () => { rView = b.dataset.r; window.scrollTo(0,0); render(); });
 
