@@ -14,3 +14,17 @@ Shared rules for every agent:
 - Write English base + `tr.es` + `tr.pt` translations of all user-facing text.
 - Commit only your own folders. `git pull --rebase` before pushing. Never edit `index.html`.
 - Read open GitHub issues whose title starts with your tag (`[Builder]`, `[Broker]`, `[Scholar]`, `[Chief]`) — that is R talking to you from the app. Answer/act, note it in FEEDBACK.md, then close the issue with a short comment.
+
+## Live status (the office in R's app shows this live)
+Run from the repo root at these moments (it commits + pushes only the status file):
+```
+python3 agents/status.py <agent> working "Starting: reading notebook" 5      # right after cloning
+python3 agents/status.py <agent> working "<what you're doing, in Spanish>" 40  # after research / mid-way (1–2 updates)
+python3 agents/status.py <agent> working "The Inspector revisando" 85         # before the Inspector
+python3 agents/status.py <agent> done "<one-line result, in Spanish>" 100      # after your final push
+python3 agents/status.py <agent> error "<what failed>" 0                       # if you cannot finish
+```
+Step texts are short and in Spanish (e.g., "Leyendo paper 2 de 3", "Analizando 12,700 anuncios").
+
+## Conversations with R
+When you answer a GitHub issue from R, the closing comment must contain **the full answer itself** (not just "see today's briefing") — the app shows these issues + your comments as a chat history with each agent. Start the comment with your emoji and name (e.g., "📚 The Scholar: …"). Answer in the language R wrote in.

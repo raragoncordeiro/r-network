@@ -248,6 +248,32 @@ body.arq #langSel,body.cmd #langSel{display:flex}
 .lcimg{width:100%;height:110px;object-fit:cover;border-radius:8px;margin-bottom:6px;display:block}
 
 /* ===== R∞ MI EQUIPO ===== */
+/* oficina 3D, en vivo, niveles, reunión, chat */
+#cTeam .scr.on{animation:scr 1.2s steps(2) infinite}@keyframes scr{50%{opacity:.55}}
+#cTeam .dots circle{animation:dot 1.2s infinite}#cTeam .dots circle:nth-child(2){animation-delay:.2s}#cTeam .dots circle:nth-child(3){animation-delay:.4s}@keyframes dot{50%{opacity:.2}}
+#cTeam .bub{animation:obub 2s ease-in-out infinite}@keyframes obub{50%{transform:translateY(-2px)}}
+.live{background:var(--abg);border:1px solid #7fb2c855;border-radius:8px;padding:8px 10px;margin-bottom:8px;font-size:13px}
+.lbar{height:8px;background:var(--aline);border-radius:4px;overflow:hidden;margin-bottom:6px}.lbar i{display:block;height:100%;background:linear-gradient(90deg,#7fb2c8,#6fbf73);transition:width .6s}
+.xp{background:var(--abg);border:1px solid var(--aline);border-radius:10px;padding:10px;margin-bottom:8px}
+.xh{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;gap:8px}.xh span{font-size:11px;color:var(--amut)}
+.xbar{height:10px;background:var(--aline);border-radius:5px;overflow:hidden;margin:6px 0 8px}.xbar i{display:block;height:100%;background:linear-gradient(90deg,#e3b341,#d9774a)}
+.bdg{display:flex;flex-wrap:wrap;gap:5px}.bdg span{font-size:11px;padding:3px 7px;border-radius:10px;background:var(--aline);color:var(--amut);opacity:.45;filter:grayscale(1)}
+.bdg span.ok{opacity:1;filter:none;color:var(--atxt);background:#e3b34122;border:1px solid #e3b34155}
+.chat{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.cb{max-width:85%;padding:8px 10px;border-radius:12px;font-size:13px;line-height:1.4;white-space:pre-wrap}
+.cb small{display:block;font-size:10px;opacity:.7;margin-bottom:2px}
+.cb.me{align-self:flex-end;background:var(--terra);color:#1a0f0a;border-bottom-right-radius:3px}
+.cb.ag{align-self:flex-start;background:var(--acard);border:1px solid var(--aline);border-bottom-left-radius:3px}
+.cb.wait{opacity:.6;font-style:italic}
+#meet{position:fixed;inset:0;z-index:3000;background:radial-gradient(ellipse at 50% 30%,#22302a,#07090a 80%);color:#ecebe4;padding:calc(14px + env(safe-area-inset-top)) 18px 30px;display:flex;flex-direction:column;align-items:center;text-align:center}
+#meet .bars{display:flex;gap:4px;width:100%}#meet .bars i{flex:1;height:3px;background:#ffffff33;border-radius:2px;overflow:hidden}
+#meet .bars b{display:block;height:100%;background:#fff}#meet .bars b.run{animation:mbar 9s linear forwards}@keyframes mbar{from{width:0}to{width:100%}}
+#meet .x{position:absolute;top:calc(24px + env(safe-area-inset-top));right:14px;z-index:2;background:none;border:none;color:#fff;font-size:22px}
+#meet .who{margin-top:30px}#meet .nm{font-size:13px;font-weight:800;letter-spacing:.6px;color:#d9774a;margin-top:6px;text-transform:uppercase}
+#meet .said{margin-top:18px;font-size:17px;line-height:1.4;font-weight:600;background:#ecebe4;color:#1a0f0a;border-radius:18px;padding:16px 18px;position:relative;max-width:520px}
+#meet .its{margin-top:14px;font-size:14px;line-height:1.5;text-align:left;max-width:520px;color:#d0cfc6}
+#meet .tap{position:absolute;top:0;bottom:0;width:35%}#meet .tap.l{left:0}#meet .tap.r{right:0;width:65%}
+
 body.cmd #netNav,body.cmd .view,body.cmd #saveTag,body.cmd #upd{display:none!important}
 body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 .cview{display:none;padding:0 12px}.cview.on{display:block}
@@ -1057,103 +1083,231 @@ async function renderScholar(){
   h += askBox('Scholar', t('reqPh'));
   box.innerHTML = h; bindAsk('Scholar');
 }
-async function renderTeam(){
-  const box = $('cTeam');
-  const LI = L3.indexOf(lang());
-  const OT = {
-    title:['La oficina de R','R’s office','O escritório de R'], tap:['Toca un agente para ver qué está diciendo','Tap an agent to see what it’s saying','Toque num agente para ver o que ele está dizendo'],
-    dept:{chief:['Dirección','Leadership','Direção'], builder:['Arquitectura','Architecture','Arquitetura'], broker:['Bienes raíces','Real estate','Imóveis'], scholar:['Investigación','Research','Pesquisa']},
-    says:['💬 Lo que dice hoy','💬 What it says today','💬 O que diz hoje'], latest:['Lo último que trabajó','Latest work','Último trabalho'],
-    openArea:['Abrir su área →','Open its area →','Abrir a área →'], talk:['Hablar con él','Talk to it','Falar com ele'],
-    talkPh:['Escribe una pregunta u orden para este agente…','Write a question or order for this agent…','Escreva uma pergunta ou ordem para este agente…'],
-    silent:['Todavía no ha dicho nada hoy.','Nothing said yet today.','Ainda não disse nada hoje.']
-  };
-  const ot = k => OT[k][LI];
-  // ---- datos de cada agente ----
-  const info = {builder:{}, broker:{}, scholar:{}, chief:{}};
-  try { const A = await getJ('data/arq/index.json'); const l = A.lessons && A.lessons[0]; if (l) { const x = loc(l); info.builder = {date:l.date, says:x.hook, items:A.lessons.slice(0,3).map(z => loc(z).title)}; } } catch(e) {}
+// ---------- OFICINA 3D + estado en vivo + niveles + reunión + chats ----------
+const OT = {
+  dept:{chief:['Dirección','Leadership','Direção'], builder:['Arquitectura','Architecture','Arquitetura'], broker:['Bienes raíces','Real estate','Imóveis'], scholar:['Investigación','Research','Pesquisa']},
+  says:['💬 Lo que dice hoy','💬 What it says today','💬 O que diz hoje'], latest:['Lo último que trabajó','Latest work','Último trabalho'],
+  openArea:['Abrir su área →','Open its area →','Abrir a área →'], talk:['💬 Enviar (GitHub → Submit)','💬 Send (GitHub → Submit)','💬 Enviar (GitHub → Submit)'],
+  talkPh:['Escribe una pregunta u orden para este agente…','Write a question or order for this agent…','Escreva uma pergunta ou ordem para este agente…'],
+  silent:['Todavía no ha dicho nada hoy.','Nothing said yet today.','Ainda não disse nada hoje.'],
+  tap:['Toca un agente','Tap an agent','Toque num agente'], meeting:['▶ Empezar la reunión de la mañana','▶ Start the morning meeting','▶ Começar a reunião da manhã'],
+  working:['Trabajando ahora','Working now','Trabalhando agora'], done:['Terminó','Finished','Terminou'], error:['Problema','Problem','Problema'], stuck:['Atascado','Stuck','Travado'], idle:['Esperando su turno','Waiting for its turn','Esperando a vez'],
+  level:['Nivel','Level','Nível'], xp:['XP','XP','XP'], next:['para el nivel','to level','para o nível'], badges:['Logros','Badges','Conquistas'],
+  tabToday:['Hoy','Today','Hoje'], tabChat:['Chat','Chat','Chat'], chatEmpty:['Todavía no le has escrito. Escríbele abajo: te contesta en su próxima corrida.','You haven’t written yet. Write below: it answers on its next run.','Você ainda não escreveu. Escreva abaixo: ele responde na próxima execução.'],
+  chatErr:['No pude cargar el chat ahora (GitHub). Intenta en un rato.','Couldn’t load the chat now (GitHub). Try later.','Não consegui carregar o chat agora (GitHub). Tente mais tarde.'],
+  waiting:['⏳ Esperando respuesta…','⏳ Waiting for reply…','⏳ Esperando resposta…'], you:['Tú','You','Você'],
+  close:['Listo, R. ¡A trabajar! 💪','That’s it, R. Let’s get to work! 💪','Pronto, R. Mãos à obra! 💪'], meetEnd:['Fin de la reunión','End of meeting','Fim da reunião'],
+  ranks:[['Becario','Intern','Estagiário'],['Junior','Junior','Júnior'],['Analista','Analyst','Analista'],['Senior','Senior','Sênior'],['Experto','Expert','Especialista'],['Maestro','Master','Mestre'],['Leyenda','Legend','Lenda']]
+};
+const oL = () => L3.indexOf(lang());
+const ot = k => OT[k][oL()];
+const STATUS = {}; let INFO = null, CHAT = {}, oTab = 'today', pollT = null;
+async function loadStatus(){ await Promise.all(['chief','builder','broker','scholar'].map(async a => { try { STATUS[a] = await getJ('data/agents/status/' + a + '.json'); } catch(e) { STATUS[a] = null; } })); }
+function liveState(a){
+  const S = STATUS[a]; if (!S) return {k:'idle', pct:0, step:''};
+  const age = (Date.now() - new Date(S.updated)) / 36e5;
+  if (S.state === 'working' && age > 2) return {k:'stuck', pct:S.pct, step:S.step};
+  return {k:S.state === 'working' ? 'working' : S.state === 'error' ? 'error' : 'done', pct:S.pct, step:S.step, updated:S.updated};
+}
+async function kbLines(path){ try { const r = await fetch(path + '?v=' + Math.floor(Date.now()/6e5)); if (!r.ok) return 0; const t = await r.text(); return t.split('\n').filter(l => /^\s*[-*] \S/.test(l) || (/^\|/.test(l) && !/^\|\s*-/.test(l) && !/^\|\s*(Date|Region|Practice|Item|Country)/i.test(l))).length; } catch(e) { return 0; } }
+function streak(dates){ const ds = [...new Set(dates)].sort().reverse(); if (!ds.length) return 0; let n = 1;
+  for (let i = 1; i < ds.length; i++) { const a = new Date(ds[i-1] + 'T12:00'), b = new Date(ds[i] + 'T12:00'); if ((a - b) / 864e5 <= 1.01) n++; else break; } return n; }
+function levelOf(xp){ let lvl = 1, need = 200, rest = xp; while (rest >= need) { rest -= need; lvl++; need = Math.round(need * 1.35); } return {lvl, rest, need}; }
+async function loadInfo(){
+  const info = {builder:{items:[]}, broker:{items:[]}, scholar:{items:[]}, chief:{items:[]}};
+  let A = {lessons:[], weeklies:[]}; try { A = await getJ('data/arq/index.json'); } catch(e) {}
+  const l = A.lessons[0]; if (l) { const x = loc(l); info.builder = {date:l.date, says:x.hook, items:A.lessons.slice(0,3).map(z => loc(z).title)}; }
+  info.builder.stats = {lessons:A.lessons.length, weeklies:(A.weeklies||[]).length, dates:A.lessons.map(z => z.date)};
   for (const a of ['broker','scholar','chief']) {
-    const I = await idx(a); if (!I.days.length) continue; const d = I.days[0].date;
+    const I = await idx(a, true); info[a].stats = {days:I.days.length, dates:I.days.map(d => d.date), deals:I.days.reduce((s,d) => s + (d.n_deals || 0), 0)};
+    if (!I.days.length) continue; const d = I.days[0].date;
     try { const X = loc(await dayFile(a, d)); info[a].date = d;
-      if (a === 'broker') { info[a].says = X.hook; info[a].items = (X.deals || []).slice(0,3).map(z => z.title + (z.price ? ' · $' + Math.round(z.price).toLocaleString('en-US') : '') + (z.metric ? ' · ' + z.metric : '')); }
-      if (a === 'scholar') { info[a].says = X.hook; info[a].items = (X.papers || []).map(p => (p.impact && p.impact.result ? p.impact.result + ' — ' : '') + p.title); }
-      if (a === 'chief') { info[a].says = X.hello; info[a].items = (X.top || []).map(z => z.title); info[a].team = X.team || []; }
+      if (a === 'broker') { info[a].says = X.hook; info[a].items = (X.deals || []).slice(0,3).map(z => z.title + (z.price ? ' · $' + Math.round(z.price).toLocaleString('en-US') : '') + (z.metric ? ' · ' + z.metric : '')); if (!info[a].stats.deals) info[a].stats.deals = (X.deals||[]).length; }
+      if (a === 'scholar') { info[a].says = X.hook; info[a].items = (X.papers || []).map(p => (p.impact && p.impact.result ? p.impact.result + ' — ' : '') + p.title); info[a].stats.papers = I.days.length * 3; }
+      if (a === 'chief') { info[a].says = X.hello; info[a].items = (X.top || []).map(z => z.title + ' — ' + z.text); info[a].top = X.top || []; info[a].team = X.team || []; }
     } catch(e) {}
   }
-  const st = {}; (info.chief.team || []).forEach(x => st[x.agent] = x.status);
-  const today = new Date().toLocaleDateString('en-CA', {timeZone:'America/New_York'});
-  const statusOf = a => st[a] || (info[a].date ? (info[a].date === today ? 'ok' : 'late') : 'late');
-  const SC = {ok:'#6fbf73', late:'#e3b341', problem:'#ef5350'};
-  // ---- dibujo ----
-  const AV = {
-    chief:  {x:180, y:92,  s:1.25, shirt:'#1d2b3a', acc:'#e3b341', screen:'#d9774a', e:'🧭'},
-    builder:{x:62,  y:258, s:1,    shirt:'#9a6434', acc:'#f2c230', screen:'#6fbf73', e:'🏗️'},
-    broker: {x:180, y:258, s:1,    shirt:'#2b2f3a', acc:'#d93b3b', screen:'#7fb2c8', e:'📈'},
-    scholar:{x:298, y:258, s:1,    shirt:'#3e5a44', acc:'#ecebe4', screen:'#e3b341', e:'📚'}
+  const kb = {builder:'builder/KNOWLEDGE.md', broker:'agents/broker/KNOWLEDGE.md', scholar:'agents/scholar/KNOWLEDGE.md', chief:'agents/chief/LOG.md'};
+  await Promise.all(Object.keys(kb).map(async a => { info[a].stats.kb = await kbLines(kb[a]); }));
+  // XP y logros
+  const S = a => info[a].stats;
+  const xp = {
+    builder: S('builder').lessons * 100 + S('builder').weeklies * 250 + S('builder').kb * 10,
+    broker: S('broker').days * 80 + S('broker').deals * 15 + S('broker').kb * 10,
+    scholar: S('scholar').days * 60 + (S('scholar').papers || 0) * 40 + S('scholar').kb * 10,
+    chief: S('chief').days * 90 + S('chief').kb * 10
   };
-  let sel = window._officeSel || 'chief';
-  function person(a){
-    const P = AV[a], s = P.s, x = P.x, y = P.y, on = a === sel, stc = SC[statusOf(a)];
-    let g = `<g class="agent" data-a="${a}" style="cursor:pointer" transform="translate(${x},${y}) scale(${s})">`;
-    g += `<ellipse cx="0" cy="44" rx="58" ry="9" fill="#000" opacity=".25"/>`;
-    if (on) g += `<rect x="-58" y="-58" width="116" height="112" rx="14" fill="none" stroke="var(--terra)" stroke-width="2" stroke-dasharray="4 3"/>`;
-    // silla
-    g += `<rect x="-17" y="-20" width="34" height="34" rx="8" fill="#2a2a2a"/>`;
-    // cuerpo
-    g += `<path d="M-20,14 Q-20,-8 0,-10 Q20,-8 20,14 Z" fill="${P.shirt}"/>`;
-    if (a === 'broker' || a === 'chief') g += `<path d="M-3,-9 L3,-9 L1.5,10 L0,13 L-1.5,10 Z" fill="${P.acc}"/><path d="M-6,-10 L0,-3 L6,-10" fill="none" stroke="#f4f1ea" stroke-width="2"/>`;
-    // cabeza
-    g += `<circle cx="0" cy="-22" r="11" fill="#c58c5c"/>`;
-    if (a === 'builder') g += `<path d="M-13,-25 Q0,-42 13,-25 Z" fill="${P.acc}"/><rect x="-15" y="-26" width="30" height="3" rx="1.5" fill="${P.acc}"/>`;
-    else g += `<path d="M-11,-25 Q-10,-36 0,-35 Q10,-36 11,-25 Q6,-31 0,-30 Q-6,-31 -11,-25 Z" fill="${a === 'scholar' ? '#8a8a8a' : '#2b1d14'}"/>`;
-    if (a === 'scholar') g += `<circle cx="-4.5" cy="-22" r="3.5" fill="none" stroke="#ecebe4" stroke-width="1.3"/><circle cx="4.5" cy="-22" r="3.5" fill="none" stroke="#ecebe4" stroke-width="1.3"/><line x1="-1" y1="-22" x2="1" y2="-22" stroke="#ecebe4" stroke-width="1.3"/>`;
-    else g += `<circle cx="-4" cy="-22" r="1.3" fill="#1a0f0a"/><circle cx="4" cy="-22" r="1.3" fill="#1a0f0a"/>`;
-    g += `<path d="M-3.5,-17 Q0,-14.5 3.5,-17" fill="none" stroke="#1a0f0a" stroke-width="1.1"/>`;
-    // escritorio
-    g += `<rect x="-48" y="10" width="96" height="10" rx="2" fill="#8d5a2e"/><rect x="-44" y="20" width="88" height="22" fill="#6e4520"/>`;
-    g += `<rect x="-14" y="27" width="28" height="9" rx="1.5" fill="#e3b341"/><text x="0" y="34" font-size="6" text-anchor="middle" fill="#1a0f0a" font-weight="800">${AG[a].n.replace('The ','').toUpperCase()}</text>`;
-    // monitor
-    g += `<rect x="22" y="-14" width="26" height="18" rx="2" fill="#111"/><rect x="24" y="-12" width="22" height="14" rx="1" fill="${P.screen}" class="glow"/><rect x="33" y="4" width="4" height="6" fill="#333"/>`;
-    // objetos
-    if (a === 'scholar') g += `<rect x="-44" y="2" width="20" height="4" fill="#d9774a"/><rect x="-42" y="-2" width="18" height="4" fill="#7fb2c8"/><rect x="-43" y="-6" width="19" height="4" fill="#6fbf73"/>`;
-    if (a === 'builder') g += `<path d="M-44,10 L-30,10 L-37,-2 Z" fill="#cfc6b0"/><line x1="-44" y1="10" x2="-37" y2="-2" stroke="#9a6434"/>`;
-    if (a === 'broker') g += `<polyline points="25,0 30,-5 35,-3 40,-9 45,-10" fill="none" stroke="#0b6" stroke-width="1.5"/>`;
-    if (a === 'chief') g += `<circle cx="-36" cy="4" r="6" fill="#ecebe4"/><text x="-36" y="7" font-size="8" text-anchor="middle">🧭</text>`;
-    // estado + burbuja
-    g += `<circle cx="44" cy="-40" r="5" fill="${stc}" stroke="#0f1210" stroke-width="1.5"/>`;
-    if (info[a].says) g += `<g class="bub"><path d="M-36,-62 h46 a6,6 0 0 1 6,6 v10 a6,6 0 0 1 -6,6 h-30 l-8,7 l1,-7 h-9 a6,6 0 0 1 -6,-6 v-10 a6,6 0 0 1 6,-6 z" fill="#ecebe4"/><text x="-13" y="-48" font-size="10" text-anchor="middle">💬 …</text></g>`;
-    return g + '</g>';
-  }
-  const dept = (a, x) => `<text x="${x}" y="326" font-size="10" text-anchor="middle" fill="var(--amut)" font-weight="700" letter-spacing=".6">${OT.dept[a][LI].toUpperCase()}</text>`;
-  let svg = `<svg viewBox="0 0 360 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Helvetica,sans-serif" style="width:100%;display:block">
-    <defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2420"/><stop offset="1" stop-color="#121714"/></linearGradient></defs>
-    <rect width="360" height="340" fill="url(#wall)"/>
-    <rect x="0" y="180" width="360" height="160" fill="#16120e"/>
-    ${[0,1,2,3,4,5,6,7,8].map(i => `<line x1="${i*45}" y1="180" x2="${i*45 - 40}" y2="340" stroke="#221a14" stroke-width="1"/>`).join('')}
-    <rect x="18" y="30" width="70" height="48" rx="3" fill="#24374a" stroke="#3a3127" stroke-width="3"/><line x1="53" y1="30" x2="53" y2="78" stroke="#3a3127" stroke-width="2"/><line x1="18" y1="54" x2="88" y2="54" stroke="#3a3127" stroke-width="2"/>
-    <rect x="272" y="30" width="70" height="48" rx="3" fill="#24374a" stroke="#3a3127" stroke-width="3"/><line x1="307" y1="30" x2="307" y2="78" stroke="#3a3127" stroke-width="2"/><line x1="272" y1="54" x2="342" y2="54" stroke="#3a3127" stroke-width="2"/>
-    <rect x="10" y="148" width="14" height="32" fill="#5a3d22"/><circle cx="17" cy="142" r="14" fill="#2f6b3a"/><circle cx="10" cy="134" r="9" fill="#3f8a4a"/>
-    <rect x="336" y="148" width="14" height="32" fill="#5a3d22"/><circle cx="343" cy="142" r="14" fill="#2f6b3a"/><circle cx="350" cy="134" r="9" fill="#3f8a4a"/>
-    <path d="M180,176 V184 M62,184 H298 M62,184 V198 M180,184 V198 M298,184 V198" stroke="var(--terra)" stroke-width="1.5" fill="none" stroke-dasharray="3 3" opacity=".7"/>
-    ${dept('chief', 180).replace('y="326"', 'y="170"')}
-    ${person('chief')}${person('builder')}${person('broker')}${person('scholar')}
-    ${dept('builder', 62)}${dept('broker', 180)}${dept('scholar', 298)}
-  </svg>`;
-  const I = info[sel], A = AG[sel], s = statusOf(sel);
-  const panel = `<div class="ac"><h3>${A.e} ${esc(A.n)} · ${esc(OT.dept[sel][LI])} <span>${t(s)}</span></h3>
-    <div style="font-size:11px;color:var(--amut);margin-bottom:6px">${t('runs')}: ${A.when}${I.date ? ' · ' + t('last') + ': ' + esc(fmtD(I.date)) : ''}</div>
-    <div class="hook" style="margin-top:4px;cursor:default"><small>${ot('says')}</small><p>${esc(I.says || ot('silent'))}</p></div>
-    ${I.items && I.items.length ? `<div style="margin-top:10px"><div style="font-size:11px;color:var(--amut);text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px">${ot('latest')}</div>${I.items.map(x => `<div class="zrow" style="cursor:default">• ${esc(x)}</div>`).join('')}</div>` : ''}
-    <button class="abtn full" id="oOpen">${ot('openArea')}</button>
-    <textarea class="atext" id="oAsk" placeholder="${esc(ot('talkPh'))}" style="margin-top:10px"></textarea>
-    <button class="abtn gh full" id="oSend">💬 ${ot('talk')} (GitHub → Submit)</button>
-    <div class="links" style="margin-top:6px"><a href="https://github.com/${REPO}/blob/main/${A.kb}" target="_blank" rel="noopener">${t('notebook')}</a></div></div>`;
-  box.innerHTML = `<style>#cTeam .glow{animation:oglow 2.4s ease-in-out infinite}#cTeam .bub{animation:obub 2s ease-in-out infinite}@keyframes oglow{50%{opacity:.55}}@keyframes obub{50%{transform:translateY(-2px)}}</style>
-    <div style="border-radius:14px;overflow:hidden;border:1px solid var(--aline);margin-top:10px">${svg}</div>
-    <div style="font-size:11px;color:var(--amut);text-align:center;margin-top:6px">${ot('tap')} · 🟢 ${t('ok').replace('✅ ','')} · 🟡 ${t('late').replace('⏳ ','')}</div>${panel}`;
-  box.querySelectorAll('.agent').forEach(g => g.onclick = () => { window._officeSel = g.dataset.a; renderTeam(); });
+  const B = (ok, e, t3) => ({ok, e, t:t3[oL()]});
+  Object.keys(info).forEach(a => {
+    const st = S(a), sk = streak(st.dates || []), out = a === 'builder' ? st.lessons : st.days;
+    info[a].xp = xp[a]; info[a].lv = levelOf(xp[a]); info[a].streak = sk;
+    info[a].badges = [
+      B(out >= 1, '🎉', ['Primer día','First day','Primeiro dia']),
+      B(sk >= 3, '🔥', ['3 días seguidos','3-day streak','3 dias seguidos']),
+      B(sk >= 7, '🔥', ['7 días seguidos','7-day streak','7 dias seguidos']),
+      B(st.kb >= 25, '📓', ['Cuaderno 25','Notebook 25','Caderno 25']),
+      B(st.kb >= 100, '🧠', ['Cuaderno 100','Notebook 100','Caderno 100']),
+      a === 'builder' ? B(st.lessons >= 10, '🏠', ['10 lecciones','10 lessons','10 lições']) :
+      a === 'broker' ? B(st.deals >= 25, '💰', ['25 gangas','25 deals','25 oportunidades']) :
+      a === 'scholar' ? B((st.papers||0) >= 10, '📄', ['10 papers','10 papers','10 artigos']) : B(st.days >= 7, '🧭', ['1 semana al mando','1 week in charge','1 semana no comando'])
+    ];
+  });
+  return info;
+}
+// ---- dibujo isométrico ----
+const OU = 11, OCX = 0.866 * OU, OSY = 0.5 * OU, OZZ = 0.95 * OU;
+const OP = (x,y,z=0) => [(x - y) * OCX, (x + y) * OSY - z * OZZ];
+const opts = a => a.map(p => OP(p[0],p[1],p[2]||0).map(v => v.toFixed(1)).join(',')).join(' ');
+const opoly = (a, f, ex='') => `<polygon points="${opts(a)}" fill="${f}" ${ex}/>`;
+function obox(x0,y0,x1,y1,z0,z1,c){ return opoly([[x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1]], c[1]) + opoly([[x1,y0,z0],[x1,y1,z0],[x1,y1,z1],[x1,y0,z1]], c[2]) + opoly([[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]], c[0]); }
+const WOODC = ['#9a6434','#7a4a24','#5f3a1c'];
+const ROOMS = {
+  chief:  {x0:0, y0:0, x1:8, y1:8, floor:'#3a2a20', tint:'#d9774a', desk:[2.6,3,5.6,4.6], who:[4.1,2.2], screen:'#d9774a'},
+  scholar:{x0:10, y0:0, x1:17, y1:7, floor:'#2a3328', tint:'#e3b341', desk:[12,2.6,15,3.8], who:[13.5,1.9], screen:'#e3b341'},
+  builder:{x0:0, y0:10, x1:7, y1:17, floor:'#33301f', tint:'#6fbf73', desk:[2,12.6,5,13.8], who:[3.5,11.9], screen:'#6fbf73'},
+  broker: {x0:10, y0:10, x1:17, y1:17, floor:'#232a33', tint:'#7fb2c8', desk:[12,12.6,15,13.8], who:[13.5,11.9], screen:'#7fb2c8'}
+};
+const LOOK = {chief:{shirt:'#1d2b3a', acc:'#e3b341'}, builder:{shirt:'#9a6434', acc:'#f2c230'}, broker:{shirt:'#2b2f3a', acc:'#d93b3b'}, scholar:{shirt:'#3e5a44', acc:'#ecebe4'}};
+function sprite(a, s){ // personaje plano, origen = pies
+  const P = LOOK[a]; let g = `<g transform="scale(${s})">`;
+  g += `<path d="M-14,0 Q-14,-20 0,-22 Q14,-20 14,0 Z" fill="${P.shirt}"/>`;
+  if (a === 'broker' || a === 'chief') g += `<path d="M-2.2,-21 L2.2,-21 L1.2,-6 L0,-4 L-1.2,-6 Z" fill="${P.acc}"/><path d="M-5,-22 L0,-16 L5,-22" fill="none" stroke="#f4f1ea" stroke-width="1.6"/>`;
+  g += `<circle cx="0" cy="-30" r="8.5" fill="#c58c5c"/>`;
+  if (a === 'builder') g += `<path d="M-10,-32 Q0,-46 10,-32 Z" fill="${P.acc}"/><rect x="-11.5" y="-33" width="23" height="2.6" rx="1.3" fill="${P.acc}"/>`;
+  else g += `<path d="M-8.5,-32 Q-8,-41 0,-40 Q8,-41 8.5,-32 Q5,-37 0,-36.5 Q-5,-37 -8.5,-32 Z" fill="${a === 'scholar' ? '#8a8a8a' : '#2b1d14'}"/>`;
+  if (a === 'scholar') g += `<circle cx="-3.4" cy="-30" r="2.7" fill="none" stroke="#ecebe4" stroke-width="1.1"/><circle cx="3.4" cy="-30" r="2.7" fill="none" stroke="#ecebe4" stroke-width="1.1"/>`;
+  else g += `<circle cx="-3" cy="-30" r="1" fill="#1a0f0a"/><circle cx="3" cy="-30" r="1" fill="#1a0f0a"/>`;
+  g += `<path d="M-2.6,-26.3 Q0,-24.5 2.6,-26.3" fill="none" stroke="#1a0f0a" stroke-width="0.9"/>`;
+  return g + '</g>';
+}
+function roomSVG(a, sel){
+  const R = ROOMS[a], L = liveState(a), I = INFO[a] || {}, on = a === sel;
+  let s = `<g class="room" data-a="${a}" style="cursor:pointer">`;
+  s += opoly([[R.x0,R.y0,0],[R.x1,R.y0,0],[R.x1,R.y1,0],[R.x0,R.y1,0]], R.floor);
+  for (let i = R.x0 + 1; i < R.x1; i++) s += `<line x1="${OP(i,R.y0)[0]}" y1="${OP(i,R.y0)[1]}" x2="${OP(i,R.y1)[0]}" y2="${OP(i,R.y1)[1]}" stroke="#ffffff" stroke-opacity=".04"/>`;
+  // muros de vidrio traseros
+  s += opoly([[R.x0,R.y0,0],[R.x1,R.y0,0],[R.x1,R.y0,3],[R.x0,R.y0,3]], R.tint, 'fill-opacity=".10" stroke="' + R.tint + '" stroke-opacity=".5"');
+  s += opoly([[R.x0,R.y0,0],[R.x0,R.y1,0],[R.x0,R.y1,3],[R.x0,R.y0,3]], R.tint, 'fill-opacity=".07" stroke="' + R.tint + '" stroke-opacity=".5"');
+  // utilería
+  if (a === 'scholar') { s += obox(R.x0+0.2, R.y0+4.2, R.x0+0.9, R.y0+6.6, 0, 2.6, WOODC); [0.6,1.2,1.8,2.3].forEach((z,i) => s += opoly([[R.x0+0.9,R.y0+4.3,z],[R.x0+0.9,R.y0+6.5,z],[R.x0+0.9,R.y0+6.5,z+0.4],[R.x0+0.9,R.y0+4.3,z+0.4]], ['#d9774a','#7fb2c8','#6fbf73','#e3b341'][i])); }
+  if (a === 'builder') { s += obox(R.x0+4.6, R.y0+4.2, R.x0+6.6, R.y0+6.4, 0, 1.0, ['#7fa7c9','#5a7d9a','#486a85']); s += `<path d="M${OP(R.x0+5,R.y0+4.6,1.01).join(',')} L${OP(R.x0+6.2,R.y0+4.6,1.01).join(',')} L${OP(R.x0+6.2,R.y0+6,1.01).join(',')}" stroke="#fff" stroke-width=".8" fill="none" opacity=".8"/>`; const c = OP(R.x0+1,R.y0+5.8); s += `<path d="M${c[0]-4},${c[1]} L${c[0]},${c[1]-11} L${c[0]+4},${c[1]} Z" fill="#f28c28"/>`; }
+  if (a === 'broker') { s += opoly([[R.x0+0.05,R.y0+1.5,1.2],[R.x0+0.05,R.y0+5.5,1.2],[R.x0+0.05,R.y0+5.5,2.7],[R.x0+0.05,R.y0+1.5,2.7]], '#0d1117', 'stroke="#334"');
+    const pts = [[1.8,1.6],[2.4,2.0],[3.0,1.8],[3.6,2.3],[4.2,2.1],[4.9,2.6]].map(p => OP(R.x0+0.05, R.y0+p[0], p[1]).join(',')).join(' '); s += `<polyline points="${pts}" fill="none" stroke="#2ecc71" stroke-width="1.3"/>`; }
+  if (a === 'chief') { s += opoly([[R.x0+1.5,R.y0+5,0.01],[R.x0+6.5,R.y0+5,0.01],[R.x0+6.5,R.y0+7.5,0.01],[R.x0+1.5,R.y0+7.5,0.01]], '#6e2f18', 'fill-opacity=".7"'); const p = OP(R.x0+7,R.y0+1); s += `<rect x="${p[0]-3}" y="${p[1]-14}" width="6" height="14" fill="#5a3d22"/><circle cx="${p[0]}" cy="${p[1]-20}" r="9" fill="#2f6b3a"/><circle cx="${p[0]-5}" cy="${p[1]-25}" r="6" fill="#3f8a4a"/>`; }
+  // silla + persona detrás del escritorio
+  const [dx0,dy0,dx1,dy1] = R.desk, w = OP(R.who[0], R.who[1], 0.2);
+  s += obox(R.who[0]-0.6, R.who[1]-0.9, R.who[0]+0.6, R.who[1]-0.5, 0.4, 2.2, ['#333','#2a2a2a','#222']);
+  s += `<g transform="translate(${w[0].toFixed(1)},${w[1].toFixed(1)})">${sprite(a, a === 'chief' ? 1.15 : 1.0)}</g>`;
+  s += obox(dx0, dy0, dx1, dy1, 0, 1.25, a === 'chief' ? ['#7a4a24','#5f3a1c','#4a2d16'] : WOODC);
+  // monitor
+  const mx = dx1 - 1.1, my = dy0 + 0.2;
+  s += opoly([[mx,my,1.3],[mx+0.9,my,1.3],[mx+0.9,my,2.2],[mx,my,2.2]], L.k === 'working' ? R.screen : '#1b2a33', 'class="' + (L.k === 'working' ? 'scr on' : 'scr') + '" stroke="#111"');
+  // placa
+  const np = OP((dx0+dx1)/2, dy1, 0.6); s += `<rect x="${(np[0]-17).toFixed(1)}" y="${(np[1]-5).toFixed(1)}" width="34" height="8" rx="1.5" fill="#e3b341"/><text x="${np[0].toFixed(1)}" y="${(np[1]+1).toFixed(1)}" font-size="5.5" text-anchor="middle" fill="#1a0f0a" font-weight="800">${AG[a].n.replace('The ','').toUpperCase()}</text>`;
+  // estado sobre la cabeza
+  const hd = OP(R.who[0], R.who[1], 0.2), hx = hd[0], hy = hd[1] - (a === 'chief' ? 56 : 50);
+  const col = {working:'#7fb2c8', done:'#6fbf73', error:'#ef5350', stuck:'#ef5350', idle:'#e3b341'}[L.k];
+  s += `<g transform="translate(${hx.toFixed(1)},${hy.toFixed(1)})">`;
+  if (L.k === 'working') s += `<rect x="-22" y="-9" width="44" height="12" rx="6" fill="#0f1210" stroke="${col}"/><rect x="-20" y="-7" width="${(40 * (L.pct||0) / 100).toFixed(1)}" height="8" rx="4" fill="${col}"/><g class="dots"><circle cx="-6" cy="-16" r="2" fill="${col}"/><circle cx="0" cy="-16" r="2" fill="${col}"/><circle cx="6" cy="-16" r="2" fill="${col}"/></g>`;
+  else if (I.says) s += `<g class="bub"><rect x="-13" y="-12" width="26" height="14" rx="5" fill="#ecebe4"/><path d="M-3,2 L0,7 L3,2 Z" fill="#ecebe4"/><text x="0" y="-2" font-size="8" text-anchor="middle">💬</text></g>`;
+  s += `<circle cx="17" cy="-8" r="3.6" fill="${col}" stroke="#0f1210"/>`;
+  if (I.lv) s += `<g transform="translate(-24,-8)"><rect x="-9" y="-6" width="18" height="11" rx="3" fill="#0f1210" stroke="#e3b341" stroke-width=".8"/><text x="0" y="2" font-size="6.5" text-anchor="middle" fill="#e3b341" font-weight="800">Lv${I.lv.lvl}</text></g>`;
+  s += `</g>`;
+  // etiqueta de departamento
+  const lb = a === 'chief' ? OP(R.x0, R.y0, 3) : OP(R.x1, R.y1, 0); s += `<text x="${(lb[0]).toFixed(1)}" y="${(lb[1] + (a === 'chief' ? -6 : 12)).toFixed(1)}" font-size="8" text-anchor="middle" fill="${on ? 'var(--terra)' : 'var(--amut)'}" font-weight="800" letter-spacing=".5">${OT.dept[a][oL()].toUpperCase()}</text>`;
+  if (on) s += opoly([[R.x0,R.y0,0],[R.x1,R.y0,0],[R.x1,R.y1,0],[R.x0,R.y1,0]], 'none', 'stroke="var(--terra)" stroke-width="2" stroke-dasharray="5 3"');
+  return s + '</g>';
+}
+function officeSVG(sel){
+  let s = `<svg viewBox="-198 -56 396 266" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Helvetica,sans-serif" style="width:100%;display:block">`;
+  s += `<rect x="-198" y="-56" width="396" height="266" fill="#0d110f"/>`;
+  s += opoly([[-1,-1,0],[18,-1,0],[18,18,0],[-1,18,0]], '#141a16');
+  s += opoly([[-1,18,0],[18,18,0],[18,18,-0.7],[-1,18,-0.7]], '#0a0d0b') + opoly([[18,-1,0],[18,18,0],[18,18,-0.7],[18,-1,-0.7]], '#080a09');
+  // pasillo con alfombra que conecta al jefe
+  s += opoly([[8,8,0.01],[10,8,0.01],[10,10,0.01],[8,10,0.01]], '#6e2f18', 'fill-opacity=".6"');
+  s += opoly([[8,3,0.01],[10,3,0.01],[10,8,0.01],[8,8,0.01]], '#6e2f18', 'fill-opacity=".35"') + opoly([[3,8,0.01],[8,8,0.01],[8,10,0.01],[3,10,0.01]], '#6e2f18', 'fill-opacity=".35"');
+  ['chief','scholar','builder','broker'].forEach(a => s += roomSVG(a, sel));
+  return s + '</svg>';
+}
+// ---- chat desde GitHub issues ----
+async function loadChat(a){
+  if (CHAT[a] && Date.now() - CHAT[a].t < 3e5) return CHAT[a].v;
+  const tag = '[' + {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar'}[a] + ']';
+  const r = await fetch('https://api.github.com/repos/' + REPO + '/issues?state=all&per_page=100', {headers:{Accept:'application/vnd.github+json'}});
+  if (!r.ok) throw new Error('GitHub ' + r.status);
+  const all = (await r.json()).filter(i => !i.pull_request && i.title.startsWith(tag)).slice(0, 10).reverse();
+  const v = await Promise.all(all.map(async i => { let cm = []; if (i.comments) { try { const c = await fetch(i.comments_url); if (c.ok) cm = await c.json(); } catch(e) {} }
+    return {q:(i.body && i.body.trim()) || i.title.replace(tag, '').trim(), at:i.created_at, state:i.state, replies:cm.map(c => ({b:c.body, at:c.created_at}))}; }));
+  CHAT[a] = {t:Date.now(), v}; return v;
+}
+function chatHTML(list){
+  if (!list.length) return `<div class="aempty">${ot('chatEmpty')}</div>`;
+  return list.map(m => `<div class="cb me"><small>${ot('you')} · ${esc(m.at.slice(0,10))}</small>${esc(m.q)}</div>` +
+    (m.replies.length ? m.replies.map(r => `<div class="cb ag"><small>${esc(r.at.slice(0,10))}</small>${esc(r.b)}</div>`).join('') : `<div class="cb ag wait">${ot('waiting')}</div>`)).join('');
+}
+// ---- reunión de la mañana (stories) ----
+function bigAvatar(a){ return `<svg viewBox="-40 -60 80 66" style="width:150px;height:124px"><ellipse cx="0" cy="3" rx="30" ry="5" fill="#000" opacity=".35"/>${sprite(a, 1.45)}</svg>`; }
+function startMeeting(){
+  const order = ['chief','broker','scholar','builder','end'];
+  const slides = order.map(a => {
+    if (a === 'end') { const C = INFO.chief; return {a:'chief', title:ot('meetEnd'), text:ot('close'), items:(C.top||[]).map((x,i) => (i+1) + '. ' + x.title)}; }
+    const I = INFO[a]; return {a, title:AG[a].e + ' ' + AG[a].n + ' · ' + OT.dept[a][oL()], text:I.says || ot('silent'), items:a === 'chief' ? [] : (I.items || []).slice(0,3)};
+  });
+  let i = 0, timer = null;
+  const ov = document.createElement('div'); ov.id = 'meet'; document.body.appendChild(ov);
+  const draw = () => {
+    const S = slides[i];
+    ov.innerHTML = `<div class="bars">${slides.map((_,j) => `<i><b style="width:${j < i ? 100 : 0}%" class="${j === i ? 'run' : ''}"></b></i>`).join('')}</div>
+      <button class="x">✕</button>
+      <div class="who">${bigAvatar(S.a)}<div class="nm">${esc(S.title)}</div></div>
+      <div class="said">${esc(S.text)}</div>
+      ${S.items.length ? `<div class="its">${S.items.map(x => `<div>• ${esc(x)}</div>`).join('')}</div>` : ''}
+      <div class="tap l"></div><div class="tap r"></div>`;
+    ov.querySelector('.x').onclick = end;
+    ov.querySelector('.tap.l').onclick = () => { if (i > 0) { i--; draw(); } };
+    ov.querySelector('.tap.r').onclick = next;
+    clearTimeout(timer); timer = setTimeout(next, 9000);
+  };
+  const next = () => { if (i < slides.length - 1) { i++; draw(); } else end(); };
+  const end = () => { clearTimeout(timer); ov.remove(); };
+  draw();
+}
+async function renderTeam(){
+  const box = $('cTeam');
+  if (!INFO) box.innerHTML = '<div class="aempty">' + (lang() === 'en' ? 'Loading the office…' : lang() === 'pt' ? 'Carregando o escritório…' : 'Cargando la oficina…') + '</div>';
+  await loadStatus(); INFO = await loadInfo();
+  const sel = window._officeSel || 'chief', A = AG[sel], I = INFO[sel], L = liveState(sel), lv = I.lv;
+  const stTxt = {working:'🔵 ' + ot('working'), done:'🟢 ' + ot('done'), error:'🔴 ' + ot('error'), stuck:'🔴 ' + ot('stuck'), idle:'🟡 ' + ot('idle')}[L.k];
+  const rank = OT.ranks[Math.min(lv.lvl - 1, OT.ranks.length - 1)][oL()];
+  let h = `<button class="abtn full" id="oMeet" style="margin-top:10px;font-size:15px;padding:12px">${ot('meeting')}</button>`;
+  h += `<div style="border-radius:14px;overflow:hidden;border:1px solid var(--aline);margin-top:10px">${officeSVG(sel)}</div>`;
+  h += `<div class="achips" id="oPick">${['chief','broker','scholar','builder'].map(a => `<button class="achip ${a === sel ? 'on' : ''}" data-a="${a}">${AG[a].e} ${AG[a].n.replace('The ','')} · Lv${INFO[a].lv.lvl}</button>`).join('')}</div>`;
+  h += `<div class="ac"><h3>${A.e} ${esc(A.n)} · ${esc(OT.dept[sel][oL()])} <span>${stTxt}</span></h3>`;
+  if (L.k === 'working' || L.k === 'stuck' || L.k === 'error') h += `<div class="live"><div class="lbar"><i style="width:${L.pct||0}%"></i></div><div>${esc(L.step || '')} · ${L.pct||0}%</div></div>`;
+  else if (L.step) h += `<div style="font-size:12px;color:var(--amut);margin-bottom:6px">✔ ${esc(L.step)}</div>`;
+  h += `<div class="xp"><div class="xh"><b>${ot('level')} ${lv.lvl} · ${esc(rank)}</b><span>${lv.rest}/${lv.need} ${ot('xp')} ${ot('next')} ${lv.lvl + 1}</span></div><div class="xbar"><i style="width:${Math.round(100 * lv.rest / lv.need)}%"></i></div>
+    <div class="bdg">${I.badges.map(b => `<span class="${b.ok ? 'ok' : ''}" title="${esc(b.t)}">${b.e} ${esc(b.t)}</span>`).join('')}</div></div>`;
+  h += `<div class="achips"><button class="achip ${oTab === 'today' ? 'on' : ''}" data-t="today">${ot('tabToday')}</button><button class="achip ${oTab === 'chat' ? 'on' : ''}" data-t="chat">${ot('tabChat')}</button></div><div id="oBody"></div>`;
+  h += `<textarea class="atext" id="oAsk" placeholder="${esc(ot('talkPh'))}" style="margin-top:10px"></textarea><button class="abtn gh full" id="oSend">${ot('talk')}</button>`;
+  h += `<button class="abtn full" id="oOpen">${ot('openArea')}</button>`;
+  h += `<div class="links" style="margin-top:6px"><a href="https://github.com/${REPO}/blob/main/${A.kb}" target="_blank" rel="noopener">${t('notebook')}</a></div></div>`;
+  box.innerHTML = h;
+  const body = $('oBody');
+  if (oTab === 'today') body.innerHTML = `<div class="hook" style="cursor:default"><small>${ot('says')}${I.date ? ' · ' + esc(fmtD(I.date)) : ''}</small><p>${esc(I.says || ot('silent'))}</p></div>` +
+    (I.items && I.items.length ? `<div style="margin-top:10px;font-size:11px;color:var(--amut);text-transform:uppercase;letter-spacing:.8px">${ot('latest')}</div>${I.items.map(x => `<div class="zrow" style="cursor:default">• ${esc(x)}</div>`).join('')}` : '');
+  else { body.innerHTML = `<div class="aempty">…</div>`; loadChat(sel).then(v => body.innerHTML = `<div class="chat">${chatHTML(v)}</div>`).catch(() => body.innerHTML = `<div class="aempty">${ot('chatErr')}</div>`); }
+  box.querySelectorAll('.room').forEach(g => g.onclick = () => { window._officeSel = g.dataset.a; renderTeam(); });
+  box.querySelectorAll('#oPick [data-a]').forEach(b => b.onclick = () => { window._officeSel = b.dataset.a; renderTeam(); });
+  box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { oTab = b.dataset.t; renderTeam(); });
+  $('oMeet').onclick = startMeeting;
   $('oOpen').onclick = () => { if (A.sec) goTo('arq'); else { cView = A.tab; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); } };
-  $('oSend').onclick = () => { const q = $('oAsk').value.trim(); if (!q) return; const tag = {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar'}[sel]; issue('[' + tag + '] ' + q.slice(0, 80), q); };
+  $('oSend').onclick = () => { const q = $('oAsk').value.trim(); if (!q) return; const tag = {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar'}[sel]; delete CHAT[sel]; issue('[' + tag + '] ' + q.slice(0, 80), q); };
+  // refresco en vivo cada 20 s mientras la oficina esté abierta
+  clearInterval(pollT);
+  pollT = setInterval(async () => {
+    if (!document.body.classList.contains('cmd') || cView !== 'team' || document.hidden) return;
+    const before = JSON.stringify(STATUS); await loadStatus(); if (JSON.stringify(STATUS) !== before) renderTeam();
+  }, 20000);
 }
 window.cmdRender = async function(force){
   if (force) IDX = {};

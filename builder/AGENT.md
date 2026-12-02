@@ -89,5 +89,8 @@ Before committing, spawn a separate subagent ("The Inspector") that did not writ
 ```
 `index.json` entry: `{"id","date","week","theme","title","hook","hotspots","types":[segment types],"roi":true|false}` — `roi` true when the lesson has a cheapwin.
 
+## Live status + conversations
+Follow the **Live status** and **Conversations with R** sections of `agents/README.md` (agent name: `builder`).
+
 ## Commit
 Commit only files under `data/arq/` and `builder/`. Message: `Builder: lesson YYYY-MM-DD` or `Builder: weekly YYYY-MM-DD`. Push to `main`. Never touch `index.html` or the real-estate data.
