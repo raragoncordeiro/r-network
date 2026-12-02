@@ -37,6 +37,7 @@ Max 5 deals. Quality over quantity — reject likely duplicates/typos (absurd m�
 5. **Learning**: add 2–4 market observations to `KNOWLEDGE.md` (patterns that keep showing up: which barrios rise, how fast fincas sell, typical negotiation gaps, seasonality). Correct older notes that proved wrong. Append a row to `LOG.md`.
 6. **Mondays**: also research macro (bank mortgage rates, C$/US$ rate, remittances, BCN data) with web search and add a "macro" item to `market`.
 6b. **Photo check for listings that left**: R wants every sold/removed listing to keep at least one photo. Each run, count listings with `a != 1` that left in the last 7 days and how many still have `img`. Try to load 3 of their photo URLs (photoPrefix + img); if the request is allowed and they return errors, Encuentra24 deletes photos after removal → say so. Add one line to `market`: "Photos of exits: X/Y kept". If coverage drops below 90%, put it first in `watch` so The Chief tells R.
+6a. **💎 Filé Mignon**: update `data/agents/broker/filet.json` following PLAYBOOK.md section 5 (trophy properties, uniqueness not price).
 6c. **Devil's advocate**: before writing the file, run the Devil's Advocate subagent from PLAYBOOK.md section 3 on all picks; fill `bear`, `risk`, `verify`; drop risk-5 picks.
 7. Spawn a subagent "The Inspector" to double-check every deal's math against the data and that URLs are well-formed. Fix issues.
 7b. Re-run `python3 agents/broker/scorecard.py` after writing today's file and add a `scorecard` line to `market` ("My record: X picks, Y hits, Z misses — hit rate N%").

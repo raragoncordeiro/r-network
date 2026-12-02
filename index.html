@@ -251,6 +251,11 @@ body.arq #langSel,body.cmd #langSel{display:flex}
 /* oficina 3D, en vivo, niveles, reunión, chat */
 .rate{display:flex;gap:6px;margin-top:8px}.rate button{flex:1;background:var(--abg);border:1px solid var(--aline);color:var(--atxt);border-radius:8px;padding:7px 4px;font-size:12px}
 .rate button.on{background:var(--terra);color:#1a0f0a;border-color:var(--terra);font-weight:700}
+.fmwrap{border-color:#e3b34155;background:linear-gradient(180deg,#e3b3410d,var(--acard) 120px)}
+.fm{border:1px solid #e3b34140;border-radius:12px;overflow:hidden;margin-top:10px;background:var(--abg)}
+.fm img{width:100%;height:190px;object-fit:cover;display:block;background:var(--aline)}
+.fmb{padding:10px;position:relative}.fm .t{font-size:15px;font-weight:700;line-height:1.3}.fm .d{font-size:11px;color:var(--amut)}
+.wow{position:absolute;top:10px;right:10px;background:linear-gradient(135deg,#f0c75e,#d4af37);color:#1a0f0a;font-weight:900;font-size:12px;padding:5px 9px;border-radius:12px;box-shadow:0 4px 12px #0008}
 .bear{margin-top:8px;font-size:12.5px;line-height:1.4;background:#ef53500f;border:1px solid #ef535040;border-radius:8px;padding:7px 9px}
 .urg{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--amut);margin:2px 0 8px}.urg input{width:18px;height:18px;accent-color:#ef5350}
 #cTeam .scr.on{animation:scr 1.2s steps(2) infinite}@keyframes scr{50%{opacity:.55}}
@@ -511,7 +516,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-02-1';
+  const APP_VER = '2026-12-02-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1121,6 +1126,29 @@ function dealCard(d){
     rateRow('brk.ratings', String(d.id), 'deal') +
     '<a class="d" style="display:block;margin-top:8px;color:var(--asky);text-decoration:none" href="' + esc(d.url) + '" target="_blank" rel="noopener">' + t('open') + '</a></div>';
 }
+let filetAll = false;
+async function filetHTML(){
+  let F; try { F = await getJ('data/agents/broker/filet.json'); } catch(e) { return ''; }
+  const L = (F.collection || []).filter(x => x.status !== 'gone').sort((a,b) => (b.wow||0) - (a.wow||0)), G = (F.collection || []).filter(x => x.status === 'gone');
+  if (!L.length && !G.length) return '';
+  const T3 = {h:['💎 Filé Mignon','💎 Filé Mignon','💎 Filé Mignon'], sub:['Propiedades únicas: no por baratas, sino porque no se pueden repetir.','Unique properties: not cheap, irreplaceable.','Imóveis únicos: não baratos, insubstituíveis.'],
+    use:['Mejor uso','Best use','Melhor uso'], prem:['Por qué vale el premium','Why it\u2019s worth the premium','Por que vale o prêmio'], risk:['Verificar','Verify','Verificar'], more:['Ver las {n}','See all {n}','Ver todas as {n}'], less:['Ver menos','See less','Ver menos'], gone:['Ya salieron del mercado','Already left the market','Já saíram do mercado']};
+  const tt = k => T3[k][L3.indexOf(lang())];
+  const card = x0 => { const x = loc(x0);
+    return '<div class="fm">' + (x.img ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener"><img src="' + esc(x.img.replace('t_or_fh_m','t_or_fh_l')) + '" alt="" loading="lazy" onerror="this.remove()"></a>' : '') +
+      '<div class="fmb"><div class="wow">WOW ' + (x.wow||'–') + '/10</div><div class="d">' + esc(x.cat) + ' · ' + esc(x.loc) + (x.size ? ' · ' + esc(x.size) : '') + '</div>' +
+      '<div class="t">' + esc(x.title) + '</div><div style="font-size:18px;font-weight:800;margin:2px 0 4px">$' + Math.round(x.price || 0).toLocaleString('en-US') + '</div>' +
+      (x.tags || []).map(g => '<span class="tag g">' + esc(g) + '</span>').join('') +
+      '<p style="font-size:14px;line-height:1.45;margin-top:8px">' + esc(x.why) + '</p>' +
+      '<div class="roi"><div><span>' + tt('use') + '</span><span>' + esc(x.use) + '</span></div><div><span>' + tt('prem') + '</span><span>' + esc(x.premium) + '</span></div></div>' +
+      (x.risk ? '<div class="bear"><b>⚠️ ' + tt('risk') + ':</b> ' + esc(x.risk) + '</div>' : '') +
+      rateRow('brk.ratings', String(x.id), 'deal') +
+      '<a class="d" style="display:block;margin-top:8px;color:var(--asky);text-decoration:none" href="' + esc(x.url) + '" target="_blank" rel="noopener">' + t('open') + '</a></div></div>'; };
+  const shown = filetAll ? L : L.slice(0, 3);
+  return '<div class="ac fmwrap"><h3>' + tt('h') + ' <span>' + L.length + '</span></h3><div style="font-size:12px;color:var(--amut);margin:-4px 0 10px">' + tt('sub') + '</div>' + shown.map(card).join('') +
+    (L.length > 3 ? '<button class="abtn gh full" id="fmMore">' + (filetAll ? tt('less') : tt('more').replace('{n}', L.length)) + '</button>' : '') +
+    (G.length ? '<details style="margin-top:10px"><summary style="font-size:12px;color:var(--amut)">' + tt('gone') + ' (' + G.length + ')</summary>' + G.map(card).join('') + '</details>' : '') + '</div>';
+}
 async function scoreHTML(){
   let S; try { S = (await getJ('data/agents/broker/scorecard.json')).summary; } catch(e) { return ''; }
   const v = (x, suf='') => x == null ? '—' : x + suf;
@@ -1136,6 +1164,7 @@ async function renderBroker(){
   dayChips($('cBDays'), I.days, day.broker, d => { day.broker = d; renderBroker(); });
   let B; try { B = loc(await dayFile('broker', day.broker)); } catch(e) { box.innerHTML = '<div class="aempty">' + esc(e.message) + '</div>'; return; }
   let h = '<div class="hook"><small>📈 The Broker · ' + esc(fmtD(B.date)) + '</small><p>' + esc(B.hook) + '</p></div>';
+  h += await filetHTML();
   if (B.market && B.market.length) h += '<div class="ac"><h3>' + t('market') + '</h3>' + B.market.map(m => '<div class="seg didyouknow"><h4>' + esc(m.headline) + '</h4><p>' + esc(m.detail) + '</p></div>').join('') + '</div>';
   [['deals','deals'],['orphanage','orph'],['fincas','fincas']].forEach(([k,l]) => { if (B[k] && B[k].length) h += '<div class="ac"><h3>' + t(l) + '</h3>' + B[k].map(dealCard).join('') + '</div>'; });
   if (B.watch) h += '<div class="ac"><h3>' + t('watch') + '</h3><div style="font-size:14px">' + esc(B.watch) + '</div></div>';
@@ -1143,6 +1172,7 @@ async function renderBroker(){
   h += sendBox('Broker', 'brk.ratings', 'brk.sales');
   box.innerHTML = h;
   bindRates(box, renderBroker); bindSend('Broker', 'brk.ratings', 'brk.sales');
+  if ($('fmMore')) $('fmMore').onclick = () => { filetAll = !filetAll; renderBroker(); };
 }
 async function renderScholar(){
   const I = await idx('scholar'); const box = $('cScholar');
