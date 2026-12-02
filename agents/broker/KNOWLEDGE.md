@@ -29,4 +29,4 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-01 · Discounts >35% below comps are treated as suspicious until verified (m² land vs construction, typos, derechos) · day-1 picks were 36–48% below, which is more often a data issue than a real deal.
 
 ## Model trial
-- 2026-12-02 → 2026-12-08: The Broker runs on Claude Fable 5.2 (before: Opus 5.5). Compare scorecard hit rate, R's 👍 rate and Inspector corrections vs the Opus days. Keep the model that picks better.
+- 2026-12-02: Fable 5.2 trial cancelled — that model needs usage credits on R's plan, so the run was blocked and the task switched off. Back on Opus 5.5 (R's choice). IQ now comes from the playbook, devil's advocate, scorecard and R's ratings.
