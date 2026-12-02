@@ -290,6 +290,20 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 #cmdNav button{flex:1;background:none;border:none;color:var(--amut);font-size:11px}
 #cmdNav button b{display:block;font-size:18px;font-weight:400;margin-bottom:2px}
 #cmdNav button.on{color:var(--atxt);font-weight:600}
+
+/* ⟳ refresh */
+#rfBtn{background:#0f1210;border:1px solid #2a332d;color:#ecebe4;border-radius:14px;padding:6px 10px;font-size:12px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+#rfBtn.busy{border-color:#7fb2c8;color:#cfe6f0}
+.rfdot{width:8px;height:8px;border-radius:50%;background:#7fb2c8;animation:rfp 1.2s infinite}@keyframes rfp{50%{opacity:.25}}
+#rfSheet{position:fixed;inset:0;z-index:2500;background:#000a;display:flex;align-items:flex-end}
+.rfbox{width:100%;max-height:88vh;overflow-y:auto;background:#141815;color:#ecebe4;border-radius:18px 18px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom));border-top:1px solid #2a332d}
+.rfh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:15px}.rfh button{background:none;border:none;color:#ecebe4;font-size:20px}
+.rfr{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:8px 0;border-bottom:1px solid #2a332d}.rfr b.working{color:#7fb2c8}.rfr b.done{color:#6fbf73}.rfr b.error{color:#ef5350}
+.rfs{font-size:11.5px;color:#8f998f;margin-top:4px;line-height:1.4}
+.rfbig{width:100%;margin-top:14px;padding:12px;border:none;border-radius:10px;background:#d9774a;color:#1a0f0a;font-weight:800;font-size:15px}
+#rfFocus{width:100%;height:60px;margin:8px 0;padding:8px;border-radius:8px;border:1px solid #2a332d;background:#0f1210;color:#ecebe4;font-size:16px;font-family:inherit}
+.rfgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.rfgrid button{padding:11px 6px;border-radius:10px;border:1px solid #2a332d;background:#0f1210;color:#ecebe4;font-weight:700;font-size:13px}
+.rfgrid button[data-run=all]{grid-column:1/-1;background:#7fb2c8;color:#0f1210;border:none}
 </style>
 </head>
 <body>
@@ -516,7 +530,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-02-2';
+  const APP_VER = '2026-12-02-3';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1442,6 +1456,71 @@ async function maybeAutoMeet(){
 }
 document.querySelectorAll('#cmdNav button').forEach(b => b.onclick = () => { cView = b.dataset.c; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('cmd')) window.cmdRender(true); });
+})();
+</script>
+<script>
+// ================= ⟳ REFRESH: último refresh + refresh manual + poner a trabajar a los agentes =================
+(function(){
+  const REPO = 'raragoncordeiro/r-network';
+  const L3 = ['es','en','pt'];
+  const lang = () => { try { const l = JSON.parse(localStorage.getItem('arq.lang')); return L3.includes(l) ? l : 'es'; } catch(e) { return 'es'; } };
+  const T = {
+    title:['⟳ Estado y actualización','⟳ Status & refresh','⟳ Status e atualização'],
+    app:['Tu app (datos cargados)','Your app (data loaded)','Seu app (dados carregados)'], robot:['🤖 Robot de Encuentra24','🤖 Encuentra24 robot','🤖 Robô do Encuentra24'],
+    refresh:['🔄 Actualizar ahora','🔄 Refresh now','🔄 Atualizar agora'],
+    refreshTxt:['Vuelve a cargar todo lo último que hay en GitHub (gangas, lecciones, papers, briefing).','Reloads the latest from GitHub (deals, lessons, papers, briefing).','Recarrega o mais recente do GitHub.'],
+    work:['🚀 Poner a trabajar ahora','🚀 Put them to work now','🚀 Colocar para trabalhar agora'],
+    workTxt:['Les manda la orden por GitHub (tú le das Submit). El encargado revisa cada hora (7 AM–10 PM, a los :07): empiezan en menos de 1 hora y los ves trabajando en vivo en la Oficina.','Sends the order through GitHub (you tap Submit). The dispatcher checks every hour (7 AM–10 PM, at :07): they start within 1 hour and you’ll see them working live in the Office.','Envia a ordem pelo GitHub (você toca Submit). O despachante verifica a cada hora (7–22h, aos :07): começam em menos de 1 hora.'],
+    all:['👥 Todo el equipo','👥 Whole team','👥 Equipe toda'], focus:['Enfoque (opcional): ej. “busca fincas con río en Chontales”','Focus (optional): e.g. “find fincas with a river in Chontales”','Foco (opcional): ex. “procure fazendas com rio em Chontales”'],
+    ago:['hace','','há'], agoS:['', ' ago', ''], now:['ahora','now','agora'], m:['min','min','min'], h:['h','h','h'], d:['d','d','d'], never:['nunca','never','nunca'],
+    working:['trabajando','working','trabalhando'], done:['listo','done','pronto'], error:['problema','problem','problema'], close:['Cerrar','Close','Fechar'],
+    sent:['✓ Orden lista. Dale Submit en GitHub.','✓ Order ready. Tap Submit on GitHub.','✓ Ordem pronta. Toque Submit no GitHub.']
+  };
+  const t = k => T[k][L3.indexOf(lang())];
+  const ago = iso => { if (!iso) return t('never'); const s = (Date.now() - new Date(iso)) / 1000; if (s < 90) return t('now');
+    const v = s < 3600 ? Math.round(s/60) + ' ' + t('m') : s < 86400 ? Math.round(s/3600) + ' ' + t('h') : Math.round(s/86400) + ' ' + t('d'); return (t('ago') ? t('ago') + ' ' : '') + v + t('agoS'); };
+  const AG = [['chief','🧭','The Chief'],['broker','📈','The Broker'],['scholar','📚','The Scholar'],['builder','🏗️','The Builder']];
+  let loadedAt = new Date().toISOString(), ST = {}, robot = null;
+  async function getJ(p){ const r = await fetch(p + '?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) throw 0; return r.json(); }
+  async function poll(){
+    await Promise.all(AG.map(async ([a]) => { try { ST[a] = await getJ('data/agents/status/' + a + '.json'); } catch(e) {} }));
+    try { robot = await getJ('data/status.json'); } catch(e) {}
+    draw();
+  }
+  const latest = () => [robot && robot.at].concat(AG.map(([a]) => ST[a] && ST[a].updated)).filter(Boolean).sort().pop();
+  function draw(){
+    const b = document.getElementById('rfBtn'); if (!b) return;
+    const busy = AG.some(([a]) => ST[a] && ST[a].state === 'working' && (Date.now() - new Date(ST[a].updated)) < 72e5);
+    b.innerHTML = (busy ? '<span class="rfdot"></span>' : '⟳ ') + ago(latest());
+    b.classList.toggle('busy', busy);
+  }
+  function open(){
+    const s = document.createElement('div'); s.id = 'rfSheet';
+    const row = (ic, nm, st) => '<div class="rfr"><span>' + ic + ' ' + nm + '</span><span>' + (st ? '<b class="' + st.state + '">' + (t(st.state) || st.state) + '</b> · ' + ago(st.updated) : '—') + '</span></div>' + (st && st.step ? '<div class="rfs">' + String(st.step).replace(/[<>&]/g,'') + (st.state === 'working' ? ' · ' + (st.pct||0) + '%' : '') + '</div>' : '');
+    s.innerHTML = '<div class="rfbox"><div class="rfh"><b>' + t('title') + '</b><button id="rfX">✕</button></div>' +
+      '<div class="rfr"><span>📱 ' + t('app') + '</span><span>' + ago(loadedAt) + '</span></div>' +
+      '<div class="rfr"><span>' + t('robot') + '</span><span>' + (robot ? ago(robot.at) + ' · ' + (robot.active||'').toLocaleString('en-US') : '—') + '</span></div>' +
+      AG.map(([a, ic, nm]) => row(ic, nm, ST[a])).join('') +
+      '<button class="rfbig" id="rfReload">' + t('refresh') + '</button><div class="rfs" style="margin-bottom:14px">' + t('refreshTxt') + '</div>' +
+      '<div class="rfh" style="margin-top:4px"><b>' + t('work') + '</b></div><div class="rfs">' + t('workTxt') + '</div>' +
+      '<textarea id="rfFocus" placeholder="' + t('focus') + '"></textarea>' +
+      '<div class="rfgrid"><button data-run="all">' + t('all') + '</button>' + AG.map(([a, ic, nm]) => '<button data-run="' + a + '">' + ic + ' ' + nm.replace('The ','') + '</button>').join('') + '</div><div id="rfMsg" class="rfs"></div></div>';
+    document.body.appendChild(s);
+    s.onclick = e => { if (e.target === s) s.remove(); };
+    s.querySelector('#rfX').onclick = () => s.remove();
+    s.querySelector('#rfReload').onclick = () => { try { sessionStorage.removeItem('updTries'); } catch(e) {} location.replace(location.pathname + '?r=' + Date.now()); };
+    s.querySelectorAll('[data-run]').forEach(b => b.onclick = () => {
+      const who = b.dataset.run, f = s.querySelector('#rfFocus').value.trim();
+      const body = 'Run now: ' + who + (f ? '\nFocus from R: ' + f : '');
+      window.open('https://github.com/' + REPO + '/issues/new?title=' + encodeURIComponent('[RUN] ' + who + (f ? ' — ' + f.slice(0, 60) : '')) + '&body=' + encodeURIComponent(body), '_blank');
+      s.querySelector('#rfMsg').textContent = t('sent');
+    });
+  }
+  const hr = document.querySelector('header .hright');
+  if (hr) { const b = document.createElement('button'); b.id = 'rfBtn'; b.onclick = open; hr.prepend(b); }
+  poll(); setInterval(() => { if (!document.hidden) poll(); }, 30000);
+  setInterval(draw, 30000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) poll(); });
 })();
 </script>
 

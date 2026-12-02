@@ -44,3 +44,12 @@ R can send an urgent message from the app: a GitHub issue whose title starts wit
 
 ## App version (only for whoever edits index.html)
 `index.html` has `APP_VER` and `version.json` has `{"v": ...}`. When you change index.html, bump BOTH to the same new value — phones see the new version and reload themselves. Agents never edit index.html.
+
+## 🚀 Manual run orders from R ([RUN])
+From the app's ⟳ button R can order a run now: GitHub issue titled `[RUN] <all|chief|broker|scholar|builder>` (optionally `— focus`), body may contain "Focus from R: …". The hourly dispatcher (same task as urgent messages) executes it:
+- **broker**: re-run today's analysis with fresh data; overwrite today's file (keep yesterday's picks history for the scorecard); honor the focus.
+- **scholar**: read 3 MORE papers (honor the focus) and append them to today's file (`papers` list), update index hook if better.
+- **builder**: write an extra lesson with id `<today>-N` (or on the focus topic).
+- **chief**: rebuild today's briefing from the latest outputs (overwrite).
+- **all**: broker → scholar → builder → chief, in that order.
+Use live status for each agent. When done, comment on the issue with what was produced (Spanish, "tú") and close it.
