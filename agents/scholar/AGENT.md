@@ -13,6 +13,7 @@ Every finding → **input → measurable result + cost**, like "clean water → 
 
 ## Daily run
 1. `git pull`. Read this file, **`METHOD.md`** (evidence ladder, critical reading, The Skeptic — mandatory), `KNOWLEDGE.md`, `LOG.md` (never re-read the same paper), `FEEDBACK.md`, open `[Scholar]` issues (R's requests and `[Scholar] Ratings` first).
+1b. Read **`PREP.md`** and use yesterday's open items (read those candidates first), then mark them used.
 2. Search and read **3 papers** (mix of languages and regions). Actually open them.
 3. Write `data/agents/scholar/<date>.json`:
 ```json
@@ -27,5 +28,6 @@ Every finding → **input → measurable result + cost**, like "clean water → 
 ```
 4. Prepend `{date, hook, tr:{es:{hook},pt:{hook}}, topics:[...], regions:[...]}` to `data/agents/scholar/index.json` → `days`.
 5. **Learning**: add each finding to `KNOWLEDGE.md` under its topic as one line with the number and source; update the region coverage table and the "best numbers" table (the highest-ROI practices so far). Correct older entries when better evidence appears. Append to `LOG.md` (paper title + URL).
+5b. **Pre-research** (R's standing order): prepare 3 items for tomorrow (see `PREP.md`), add rows there and write `prep` (+ `tr.es.prep`, `tr.pt.prep`) in the daily JSON.
 6. Spawn a subagent "The Inspector" to verify each URL is the paper you cite and the numbers match the paper. Fix or drop.
 7. Commit `agents/scholar/` + `data/agents/scholar/` (`Scholar: <date>`), pull --rebase, push.

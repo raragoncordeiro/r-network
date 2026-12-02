@@ -82,6 +82,87 @@
    "caveat": "No statistics and one ultrasound snapshot; heavier heifers may just have been older or fatter, and the right target depends on mature cow size (often 60–65% of adult weight), not a fixed 360 kg.",
    "transfer": "medium",
    "trial": "Weigh all replacement heifers 30 days before breeding and have the vet check one ovary/corpus luteum by ultrasound or palpation; record weight vs cycling and vs final pregnancy. In 1–2 seasons you have your own cut-off."
+  },
+  {
+   "title": "Beef Cattle on Pasture Have Better Performance When Supplied With Water Trough Than Pond",
+   "authors": "Bica, G.S., Pinheiro Machado Filho, L.C., Teixeira, D.L.",
+   "year": 2021,
+   "journal": "Frontiers in Veterinary Science 8:616904",
+   "lang": "en",
+   "url": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2021.616904/full",
+   "open_access": true,
+   "region": "Brazil – South (São Gabriel, Rio Grande do Sul)",
+   "climate": "subtropical",
+   "topic": "water",
+   "finding": "48 Nelore×Hereford steers (~15 months, 189 kg) on native pasture in São Gabriel, southern Brazil, January–April 2005: 8 paddocks (32 ha), 4 drinking from a natural pond and 4 from a 500 L polyethylene trough with a float valve, filled from the same pond by pump and gravity. Trough steers gained 0.44 vs 0.34 kg/day (P≤0.007, ~29% more) and ended 228.2 vs 219.4 kg (P≤0.0001) after 90 days. Pond steers spent longer drinking (drinking bouts 59.2 vs 43.5, P≤0.001). Trough steers drank 12.5 L/animal/day; pond intake was not measured. Same water source, so the gain came from how cattle drink (no wading into mud, faster drinking), not from cleaner water — water quality was not reported with data.",
+   "impact": {
+    "input": "Pump pond water into a 500 L trough with a float valve and fence the pond off (same water, different access)",
+    "result": "+0.10 kg/day ADG (0.44 vs 0.34 kg/day, ~+29%); +8.8 kg final weight per steer in 90 days (228.2 vs 219.4 kg)",
+    "cost": "Not reported. Estimate: trough + float valve + pipe/small pump ~US$150–400 per watering point; +8.8 kg × ~US$1.5–2.0/kg live weight (estimate) ≈ US$13–18 per steer per 90 days, so one point serving ~25 steers could pay back in one dry season (estimate)",
+    "confidence": "low-medium — 4 paddocks per treatment, one farm, one 90-day season, data from 2005; pasture availability was not controlled, so part of the difference may be grazing, not water"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: in the Pacific dry season ponds shrink and turn into mud holes — exactly where a trough fed from the pond or a well should matter most. La Cruz: water is everywhere in the Caribbean wet climate, so expect a smaller gain; there the bigger win may be keeping cattle out of creeks (hooves, mud, ticks). Start with one paddock at Aposentillo."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: pasture mass was not measured and only 4 paddocks per side — a 0.10 kg/day gap could come from one better paddock; native subtropical pasture with Hereford crosses in summer is not a 6-month dry season with Brahman cows; and the authors give no cost, so the payback is our estimate.",
+   "transfer": "medium",
+   "trial": "Aposentillo, next dry season: two similar lots of steers/heifers, one drinking from the pond, the other from a trough with float valve (pond fenced). Weigh or tape at start and after 60–90 days; record the cost of the trough and pump."
+  },
+  {
+   "title": "Effects of nitrogen fertilization on forage production, animal performance, and greenhouse gas emissions in tropical pastures: a systematic review",
+   "authors": "da Silva, H.R., Difante, G.S. et al.",
+   "year": 2026,
+   "journal": "Agriculture, Ecosystems and Environment 406:110401 (Embrapa Alice repository)",
+   "lang": "en",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1187650/1/Effects-nitrogen-fertilization-forage-2026.pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (31 of 34 studies) + Costa Rica, Honduras, Dominican Republic",
+   "climate": "tropical",
+   "topic": "soils",
+   "finding": "Systematic review of 34 grazing and cutting studies (84,629 documents screened), mostly Brachiaria brizantha Marandu (52.9%) and Panicum (26.5%), fertilized mainly with urea at 0–1,000 kg N/ha/year, usually split into 3 doses. In Brachiaria, going from 0 to 270–300 kg N/ha raised stocking rate +157.7%, gain per hectare +189.4% and daily gain +31.0%; in Panicum, stocking rate rose +195.4% and gain per hectare +77.2% but daily gain only +1.6%. In one key trial (Delevatti 2019, Marandu), 0 → 90 kg N/ha took gain per hectare from 514 to 769 kg and stocking from 3.37 to 4.64 AU/ha. The authors cite 100–150 kg N/ha/year for Panicum and splitting doses of 20–60 kg/ha to cut ammonia losses.",
+   "impact": {
+    "input": "Urea on Brachiaria/Panicum pasture in the rainy season: ~90 kg N/ha (≈195 kg urea/ha), split in 2–3 doses, with stocking raised to match the extra grass",
+    "result": "Gain per hectare 514 → 769 kg (+50%) and stocking 3.37 → 4.64 AU/ha in Delevatti 2019; ≈2.8 kg live weight per kg N (derived); up to +189% gain/ha at 270–300 kg N across Brachiaria studies — mostly from more animals per hectare, not heavier animals",
+    "cost": "Not reported in the review. Estimate: urea ~US$0.55–0.75/kg → ~US$110–150/ha for 90 kg N; +255 kg live weight/ha × ~US$1.5–2.0/kg (estimate) ≈ US$380–510/ha gross, before the cost of the extra animals and labor",
+    "confidence": "medium — systematic review (34 studies) but the % are descriptive group averages, not a statistical meta-analysis; The Inspector could reproduce the +31% ADG but not the exact +157.7%/+189.4%"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz: rain most of the year means grass can use nitrogen for many months — the best place to test it, but split doses because heavy rain washes nitrate away. Aposentillo: only worth it at the start of the rainy season (May–July); urea on dry soil in the dry season is wasted. First do a soil test (pH, P): on acid soils lime and phosphorus come before nitrogen. More grass only pays if you add animals or make hay/silage with the surplus."
+   },
+   "evidence": "A",
+   "caveat": "The Skeptic: the extra gain per hectare comes from carrying more animals — if R doesn't add cattle (capital) or conserve the surplus, the fertilizer is lost; per-animal gain barely moved in Panicum and even fell at the highest dose in Delevatti (0.94 → 0.90 kg/d); 31 of 34 studies are Brazilian research plots on Latosols with good management; and the review gives no costs or soil-pH/liming data.",
+   "transfer": "medium",
+   "trial": "La Cruz: soil-test one paddock; split it in two, apply 2 × 45 kg N/ha (≈100 kg urea/ha each time) after rains start on one half only; measure grass height or count grazing days each half carries over the season (or weigh the lot). Cost the urea against extra grazing days."
+  },
+  {
+   "title": "Nivel de infestación de Rhipicephalus microplus y su asociación con factores climatológicos y la ganancia de peso en bovinos Bos taurus x Bos indicus",
+   "authors": "Castañeda Arriola, R.O., Álvarez Martínez, J.A. et al.",
+   "year": 2021,
+   "journal": "Revista Mexicana de Ciencias Pecuarias 12(1):273–285",
+   "lang": "es",
+   "url": "https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/5392/4514/17491",
+   "open_access": true,
+   "region": "Mexico – Veracruz (Gulf coast)",
+   "climate": "tropical",
+   "topic": "health",
+   "finding": "31 Bos taurus × Bos indicus young cattle (13 heifers, 18 bulls, ~307 days old) at INIFAP La Posta, Medellín, Veracruz (subhumid tropics), counted for semi-engorged ticks every 28 days from August 2014 to October 2015 with NO acaricide applied. Each tick was associated with −34 g of weight gain per 28-day period (−0.03442 kg/tick, P<0.05; r = −0.67 between ticks and gain). Animals with 61+ ticks gained 9.82 kg per 28 days vs 12.70 kg (31–60 ticks) and 13.69 kg (0–30 ticks). Ticks peaked in July (62.9 per animal); the authors recommend stricter control in April–July, the hottest months.",
+   "impact": {
+    "input": "Count ticks (4.5–8 mm, semi-engorged, one side or whole body) every 4 weeks and treat when animals pass ~30–60 ticks, focusing control in the hot months",
+    "result": "−34 g gain per tick per 28 days; >60 ticks: 9.82 kg/28 d (≈0.35 kg/d) vs ≤30 ticks: 13.69 kg/28 d (≈0.49 kg/d) — ≈3.9 kg less per animal per month (≈−28%, derived)",
+    "cost": "Not reported. Estimate: one acaricide bath/pour-on ~US$0.5–1.5 per animal; 3.9 kg × ~US$1.5–2.0/kg live weight (estimate) ≈ US$6–8 lost per heavily infested animal per month",
+    "confidence": "low-medium — only 31 animals, one herd, observational (no treated vs untreated groups); ticks may also be a marker of weaker animals"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "La Cruz (very wet, warm all year) is classic tick country — use monthly tick counts on 10 animals as the trigger for treatment instead of a fixed calendar, and rotate acaricide families because resistance is common in the region. Aposentillo: ticks drop in the dry season; concentrate control when rains start and in the hottest wet months. Brahman-heavy animals carry fewer ticks — that is free control."
+   },
+   "evidence": "D",
+   "caveat": "The Skeptic: observational and tiny (31 animals) — animals with many ticks may already have been weaker or less indicus, so ticks could be a symptom as much as the cause; no treatment arm, so it does not prove that spraying recovers the 3.9 kg, especially with acaricide resistance; and Veracruz crossbreds may differ from R's genetics.",
+   "transfer": "medium",
+   "trial": "La Cruz: tag 10 young animals, count ticks on one side every 4 weeks and weigh/tape them; treat only those above 30 ticks (one side ×2) and record cost per treatment vs gain over 3 months. Note the acaricide used and whether counts drop after treatment (resistance check)."
   }
  ],
  "tr": {
@@ -129,6 +210,68 @@
      },
      "caveat": "Sin estadística y una sola ecografía; las vaquillas más pesadas quizá eran mayores o más gordas, y la meta depende del tamaño adulto (a menudo 60–65% del peso adulto), no de 360 kg fijos.",
      "trial": "Pesa todas las vaquillas de reposición 30 días antes de la monta y que el veterinario revise cuerpo lúteo por ecografía o palpación; anota peso vs ciclicidad y vs preñez final. En 1–2 temporadas tienes tu propio punto de corte."
+    },
+    {
+     "finding": "48 novillos Nelore×Hereford (~15 meses, 189 kg) en pasto nativo en São Gabriel, sur de Brasil, enero–abril de 2005: 8 potreros (32 ha), 4 tomando agua de una laguna natural y 4 de una pila de polietileno de 500 L con flotador, llenada desde la misma laguna con bomba y gravedad. Los novillos con pila ganaron 0,44 vs 0,34 kg/día (P≤0,007, ~29% más) y terminaron con 228,2 vs 219,4 kg (P≤0,0001) a los 90 días. Los de laguna pasaron más tiempo tomando agua (episodios de bebida 59,2 vs 43,5, P≤0,001). Los de pila tomaron 12,5 L/animal/día; el consumo en la laguna no se midió. Misma fuente de agua, así que la ganancia vino de cómo toman (sin meterse al lodo, toman más rápido), no de un agua más limpia — la calidad del agua no se reportó con datos.",
+     "impact": {
+      "input": "Bombear el agua de la laguna a una pila de 500 L con flotador y cercar la laguna (misma agua, distinto acceso)",
+      "result": "+0,10 kg/día de ganancia (0,44 vs 0,34 kg/día, ~+29%); +8,8 kg de peso final por novillo en 90 días (228,2 vs 219,4 kg)",
+      "cost": "No reportado. Estimado: pila + flotador + tubería/bomba pequeña ~US$150–400 por punto de agua; +8,8 kg × ~US$1,5–2,0/kg en pie (estimado) ≈ US$13–18 por novillo en 90 días, así que un punto para ~25 novillos podría pagarse en un verano (estimado)",
+      "confidence": "baja-media — 4 potreros por tratamiento, una finca, una temporada de 90 días, datos de 2005; no se controló la disponibilidad de pasto, así que parte de la diferencia puede ser pastoreo, no agua"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: en el verano del Pacífico las lagunas se achican y se vuelven lodazales — justo donde una pila alimentada desde la laguna o un pozo debería rendir más. La Cruz: con el clima muy lluvioso del Caribe hay agua en todos lados, así que espera menos ganancia; ahí lo que más gana puede ser sacar el ganado de los caños (cascos, lodo, garrapatas). Empieza con un potrero en Aposentillo."
+     },
+     "caveat": "The Skeptic: no se midió la masa de pasto y solo hay 4 potreros por lado — una diferencia de 0,10 kg/día podría venir de un potrero mejor; pasto nativo subtropical con cruces Hereford en verano austral no es un verano de 6 meses con vacas Brahman; y los autores no dan costos, así que el retorno es estimación nuestra.",
+     "trial": "Aposentillo, próximo verano: dos lotes parecidos de novillos/vaquillas, uno tomando de la laguna y el otro de una pila con flotador (laguna cercada). Pesa o mide con cinta al inicio y a los 60–90 días; anota el costo de la pila y la bomba."
+    },
+    {
+     "finding": "Revisión sistemática de 34 estudios de pastoreo y corte (84.629 documentos revisados), sobre todo Brachiaria brizantha Marandu (52,9%) y Panicum (26,5%), fertilizados principalmente con urea a 0–1.000 kg N/ha/año, casi siempre divididos en 3 aplicaciones. En Brachiaria, pasar de 0 a 270–300 kg N/ha subió la carga animal +157,7%, la ganancia por hectárea +189,4% y la ganancia diaria +31,0%; en Panicum, la carga subió +195,4% y la ganancia por hectárea +77,2%, pero la ganancia diaria solo +1,6%. En un ensayo clave (Delevatti 2019, Marandu), pasar de 0 a 90 kg N/ha llevó la ganancia por hectárea de 514 a 769 kg y la carga de 3,37 a 4,64 UA/ha. Los autores citan 100–150 kg N/ha/año para Panicum y dividir en dosis de 20–60 kg/ha para reducir las pérdidas de amoníaco.",
+     "impact": {
+      "input": "Urea en pasto Brachiaria/Panicum en invierno: ~90 kg N/ha (≈195 kg de urea/ha), dividido en 2–3 aplicaciones, subiendo la carga para aprovechar el pasto extra",
+      "result": "Ganancia por hectárea 514 → 769 kg (+50%) y carga 3,37 → 4,64 UA/ha en Delevatti 2019; ≈2,8 kg de peso vivo por kg de N (derivado); hasta +189% de ganancia/ha con 270–300 kg N en los estudios de Brachiaria — sobre todo por más animales por hectárea, no por animales más pesados",
+      "cost": "No reportado en la revisión. Estimado: urea ~US$0,55–0,75/kg → ~US$110–150/ha por 90 kg N; +255 kg de peso vivo/ha × ~US$1,5–2,0/kg (estimado) ≈ US$380–510/ha bruto, antes del costo de los animales extra y la mano de obra",
+      "confidence": "media — revisión sistemática (34 estudios) pero los % son promedios descriptivos de grupos, no un metaanálisis estadístico; The Inspector pudo reproducir el +31% de ganancia diaria pero no exactamente el +157,7%/+189,4%"
+     },
+     "nicaragua": {
+      "why": "La Cruz: llueve casi todo el año, así que el pasto puede usar nitrógeno muchos meses — el mejor lugar para probarlo, pero divide las dosis porque las lluvias fuertes lavan el nitrato. Aposentillo: solo vale al inicio del invierno (mayo–julio); urea en suelo seco en verano se pierde. Primero haz un análisis de suelo (pH, fósforo): en suelos ácidos la cal y el fósforo van antes que el nitrógeno. Más pasto solo paga si agregas animales o haces heno/ensilaje con el sobrante."
+     },
+     "caveat": "The Skeptic: la ganancia extra por hectárea viene de cargar más animales — si R no agrega ganado (capital) o no conserva el sobrante, el fertilizante se pierde; la ganancia por animal casi no cambió en Panicum e incluso bajó con la dosis más alta en Delevatti (0,94 → 0,90 kg/d); 31 de 34 estudios son parcelas de investigación brasileñas en Latosoles con buen manejo; y la revisión no da costos ni datos de pH o encalado.",
+     "trial": "La Cruz: análisis de suelo de un potrero; divídelo en dos y aplica 2 × 45 kg N/ha (≈100 kg de urea/ha cada vez) al entrar las lluvias solo en una mitad; mide la altura del pasto o cuenta los días de pastoreo que aguanta cada mitad en la temporada (o pesa el lote). Compara el costo de la urea con los días de pastoreo extra."
+    },
+    {
+     "finding": "31 bovinos jóvenes Bos taurus × Bos indicus (13 vaquillas, 18 toretes, ~307 días de edad) en INIFAP La Posta, Medellín, Veracruz (trópico subhúmedo), con conteo de garrapatas semirrepletas cada 28 días de agosto 2014 a octubre 2015 SIN aplicar garrapaticida. Cada garrapata se asoció con −34 g de ganancia de peso por periodo de 28 días (−0,03442 kg/garrapata, P<0,05; r = −0,67 entre garrapatas y ganancia). Los animales con 61+ garrapatas ganaron 9,82 kg por 28 días vs 12,70 kg (31–60 garrapatas) y 13,69 kg (0–30 garrapatas). Las garrapatas llegaron al máximo en julio (62,9 por animal); los autores recomiendan control más estricto de abril a julio, los meses más calientes.",
+     "impact": {
+      "input": "Contar garrapatas (4,5–8 mm, semirrepletas, un lado o todo el cuerpo) cada 4 semanas y tratar cuando los animales pasen de ~30–60 garrapatas, concentrando el control en los meses calientes",
+      "result": "−34 g de ganancia por garrapata cada 28 días; >60 garrapatas: 9,82 kg/28 d (≈0,35 kg/d) vs ≤30 garrapatas: 13,69 kg/28 d (≈0,49 kg/d) — ≈3,9 kg menos por animal por mes (≈−28%, derivado)",
+      "cost": "No reportado. Estimado: un baño o pour-on garrapaticida ~US$0,5–1,5 por animal; 3,9 kg × ~US$1,5–2,0/kg en pie (estimado) ≈ US$6–8 perdidos por animal muy infestado por mes",
+      "confidence": "baja-media — solo 31 animales, un hato, observacional (sin grupos tratados vs no tratados); las garrapatas también pueden ser señal de animales más débiles"
+     },
+     "nicaragua": {
+      "why": "La Cruz (muy lluviosa, caliente todo el año) es zona clásica de garrapata — usa conteos mensuales en 10 animales como señal para tratar en vez de un calendario fijo, y rota familias de garrapaticidas porque la resistencia es común en la región. Aposentillo: las garrapatas bajan en verano; concentra el control al entrar las lluvias y en los meses más calientes del invierno. Los animales más Brahman cargan menos garrapatas — eso es control gratis."
+     },
+     "caveat": "The Skeptic: observacional y muy pequeño (31 animales) — los animales con muchas garrapatas quizá ya eran más débiles o menos índicos, así que las garrapatas pueden ser síntoma tanto como causa; no hay grupo tratado, así que no prueba que bañar recupere los 3,9 kg, sobre todo con resistencia a garrapaticidas; y los cruces de Veracruz pueden diferir de la genética de R.",
+     "trial": "La Cruz: marca 10 animales jóvenes, cuenta garrapatas en un lado cada 4 semanas y pésalos o mídelos con cinta; trata solo los que pasen de 30 garrapatas (un lado ×2) y anota el costo por tratamiento vs la ganancia en 3 meses. Anota el garrapaticida usado y si los conteos bajan después del tratamiento (control de resistencia)."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Forrajes y ensilaje",
+     "why": "Los 6 meses de verano del Pacífico en Aposentillo son un hueco de comida; los planes lecheros de R necesitan alimento de volumen barato y parejo. El ensilaje (sorgo, maíz o pasto tropical) es la forma principal de llevar el pasto del invierno al verano — pero solo si fermenta bien.",
+     "found": "Metaanálisis (evidencia A, 9 estudios, 1984–2015): el ensilaje de sorgo convencional dio −1,64 kg de leche/día frente al ensilaje de sorgo nervadura café (BMR) (104 vacas), mientras que el ensilaje de maíz vs sorgo BMR no mostró diferencia en leche (204 vacas) — Sánchez-Duarte 2019 (visto el resumen). Encuesta en 51 fincas de carne de Brasil sobre ensilajes de pasto tropical: ~86% pasaron de 3 g/kg MS de ácido butírico (mal fermentados), digestibilidad promedio 501 g/kg MS, y los ensilajes con más de 370 g/kg MS tuvieron menor riesgo de clostridios — RBZ 2026 (texto completo abierto).",
+     "next": "Mañana: leer completa la encuesta RBZ 2026 (qué materia seca, edad de corte y prácticas dieron buen ensilaje) y buscar un ensayo de acceso abierto de Brasil o Centroamérica con ensilaje de sorgo o pasto para ganado en verano, con kg de ganancia o L de leche y costo por tonelada."
+    },
+    {
+     "topic": "Manejo de sequía",
+     "why": "Aposentillo enfrenta un verano largo y sequías de El Niño; decidir temprano qué hacer con vacas y terneros (destetar antes, vender, suplementar) protege las preñeces del año siguiente.",
+     "found": "Aún no encontré metaanálisis. Nishimura 2023 (J Anim Sci, 208 vacas Nelore paridas, Brasil, acceso abierto): destetar a los 150 vs 240 días → preñez en la primera IATF 60% vs 45%, acumulada tras 2 IATF 81% vs 63,5%, condición corporal en la siguiente monta 4,5 vs 3,7 (escala 1–9), vacas de 475 vs 450 kg; sin análisis de costos. Waterman 2012 (vacas de campo en Montana/Grandes Llanuras del Norte): el destete precoz siempre mejoró el peso y la condición de la vaca, pero la preñez por IA subió (+12,0%) solo en 1 de 3 experimentos.",
+     "next": "Mañana: leer completo Nishimura 2023 (pesos de los terneros y con qué se alimentaron los destetados precoces — el costo oculto) y buscar un trabajo sobre descarga de animales/presupuesto forrajero en sequía o una guía de Texas A&M AgriLife con números, para darle a R una regla de decisión de destete precoz con costo."
+    },
+    {
+     "topic": "Producción y calidad de leche",
+     "why": "R está construyendo una empresa de procesamiento lácteo: la leche por vaca y qué cruce (fracción Gyr × Holstein) mantener deciden cuánta leche puede procesar y a qué costo.",
+     "found": "Revisión de 23 estudios (Galukande 2013, ILRI/BOKU): los cruces 50% Bos taurus dieron 2,4× la leche por lactancia del ganado local en el trópico seco-húmedo y 2,2× en zonas semiáridas, con intervalo entre partos 0,8× y leche de por vida 1,8× (resumen). Daltro 2021 (12.121 vacas Girolando/Holstein/Gyr, Minas Gerais): la heterosis sumó 945,62 kg de leche por lactancia de 305 días; los promedios de 305 días iban de 3.085 kg (Gyr) a 4.974 kg (7/8 Holstein) en la base de datos.",
+     "next": "Mañana: leer completo Daltro 2021 (producción por fracción Holstein, 1/2 vs 3/4 vs 5/8) y Galukande 2013 para el desempeño con fracciones exóticas más altas; sumar un paper de calidad de leche (sólidos o células somáticas) de Brasil o Centroamérica para que el plan lechero tenga números de volumen y de calidad."
     }
    ]
   },
@@ -176,8 +319,120 @@
      },
      "caveat": "Sem estatística e um só ultrassom; as novilhas mais pesadas talvez fossem mais velhas ou mais gordas, e a meta depende do tamanho adulto (geralmente 60–65% do peso adulto), não de 360 kg fixos.",
      "trial": "Pese todas as novilhas de reposição 30 dias antes da monta e peça ao veterinário para checar corpo lúteo por ultrassom ou palpação; anote peso vs ciclicidade e vs prenhez final. Em 1–2 estações você tem seu próprio ponto de corte."
+    },
+    {
+     "finding": "48 garrotes Nelore×Hereford (~15 meses, 189 kg) em pastagem nativa em São Gabriel, sul do Brasil, janeiro–abril de 2005: 8 piquetes (32 ha), 4 bebendo de um açude natural e 4 de um bebedouro de polietileno de 500 L com boia, abastecido pelo mesmo açude por bomba e gravidade. Os garrotes com bebedouro ganharam 0,44 vs 0,34 kg/dia (P≤0,007, ~29% a mais) e terminaram com 228,2 vs 219,4 kg (P≤0,0001) após 90 dias. Os do açude passaram mais tempo bebendo (episódios de bebida 59,2 vs 43,5, P≤0,001). Os do bebedouro beberam 12,5 L/animal/dia; o consumo no açude não foi medido. Mesma fonte de água, então o ganho veio de como bebem (sem entrar na lama, bebem mais rápido), não de água mais limpa — a qualidade da água não foi reportada com dados.",
+     "impact": {
+      "input": "Bombear a água do açude para um bebedouro de 500 L com boia e cercar o açude (mesma água, acesso diferente)",
+      "result": "+0,10 kg/dia de ganho (0,44 vs 0,34 kg/dia, ~+29%); +8,8 kg de peso final por garrote em 90 dias (228,2 vs 219,4 kg)",
+      "cost": "Não reportado. Estimativa: bebedouro + boia + cano/bomba pequena ~US$150–400 por ponto de água; +8,8 kg × ~US$1,5–2,0/kg vivo (estimativa) ≈ US$13–18 por garrote em 90 dias, então um ponto para ~25 garrotes poderia se pagar em uma seca (estimativa)",
+      "confidence": "baixa-média — 4 piquetes por tratamento, uma fazenda, uma estação de 90 dias, dados de 2005; a disponibilidade de pasto não foi controlada, então parte da diferença pode ser pastejo, não água"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: na seca do Pacífico os açudes encolhem e viram lamaçais — justamente onde um bebedouro abastecido pelo açude ou por um poço deveria render mais. La Cruz: com o clima muito chuvoso do Caribe há água em todo lugar, então espere menos ganho; lá o maior ganho pode ser tirar o gado dos córregos (cascos, lama, carrapatos). Comece com um piquete em Aposentillo."
+     },
+     "caveat": "The Skeptic: a massa de forragem não foi medida e só há 4 piquetes por lado — uma diferença de 0,10 kg/dia poderia vir de um piquete melhor; pastagem nativa subtropical com cruzados Hereford no verão não é uma seca de 6 meses com vacas Brahman; e os autores não dão custos, então o retorno é estimativa nossa.",
+     "trial": "Aposentillo, próxima seca: dois lotes parecidos de garrotes/novilhas, um bebendo do açude e o outro de um bebedouro com boia (açude cercado). Pese ou meça com fita no início e após 60–90 dias; anote o custo do bebedouro e da bomba."
+    },
+    {
+     "finding": "Revisão sistemática de 34 estudos de pastejo e corte (84.629 documentos triados), principalmente Brachiaria brizantha Marandu (52,9%) e Panicum (26,5%), adubados sobretudo com ureia a 0–1.000 kg N/ha/ano, geralmente parcelados em 3 aplicações. Em Brachiaria, passar de 0 para 270–300 kg N/ha aumentou a taxa de lotação +157,7%, o ganho por hectare +189,4% e o ganho médio diário +31,0%; em Panicum, a lotação subiu +195,4% e o ganho por hectare +77,2%, mas o ganho diário só +1,6%. Num ensaio-chave (Delevatti 2019, Marandu), passar de 0 para 90 kg N/ha levou o ganho por hectare de 514 para 769 kg e a lotação de 3,37 para 4,64 UA/ha. Os autores citam 100–150 kg N/ha/ano para Panicum e parcelar em doses de 20–60 kg/ha para reduzir perdas de amônia.",
+     "impact": {
+      "input": "Ureia em pasto de Brachiaria/Panicum nas águas: ~90 kg N/ha (≈195 kg de ureia/ha), parcelado em 2–3 aplicações, aumentando a lotação para aproveitar o capim extra",
+      "result": "Ganho por hectare 514 → 769 kg (+50%) e lotação 3,37 → 4,64 UA/ha em Delevatti 2019; ≈2,8 kg de peso vivo por kg de N (derivado); até +189% de ganho/ha com 270–300 kg N nos estudos de Brachiaria — principalmente por mais animais por hectare, não por animais mais pesados",
+      "cost": "Não reportado na revisão. Estimativa: ureia ~US$0,55–0,75/kg → ~US$110–150/ha para 90 kg N; +255 kg de peso vivo/ha × ~US$1,5–2,0/kg (estimativa) ≈ US$380–510/ha bruto, antes do custo dos animais extras e da mão de obra",
+      "confidence": "média — revisão sistemática (34 estudos) mas os % são médias descritivas de grupos, não uma meta-análise estatística; The Inspector conseguiu reproduzir o +31% de ganho diário mas não exatamente o +157,7%/+189,4%"
+     },
+     "nicaragua": {
+      "why": "La Cruz: chove quase o ano todo, então o capim pode usar nitrogênio por muitos meses — o melhor lugar para testar, mas parcele as doses porque chuva forte lava o nitrato. Aposentillo: só vale no início das águas (maio–julho); ureia em solo seco na seca se perde. Primeiro faça análise de solo (pH, fósforo): em solos ácidos o calcário e o fósforo vêm antes do nitrogênio. Mais capim só paga se você puser mais animais ou fizer feno/silagem com a sobra."
+     },
+     "caveat": "The Skeptic: o ganho extra por hectare vem de lotar mais animais — se R não aumentar o rebanho (capital) nem conservar a sobra, o adubo se perde; o ganho por animal quase não mudou em Panicum e até caiu na dose mais alta em Delevatti (0,94 → 0,90 kg/d); 31 de 34 estudos são parcelas de pesquisa brasileiras em Latossolos com bom manejo; e a revisão não traz custos nem dados de pH ou calagem.",
+     "trial": "La Cruz: análise de solo de um piquete; divida-o em dois e aplique 2 × 45 kg N/ha (≈100 kg de ureia/ha cada vez) no início das chuvas só numa metade; meça a altura do capim ou conte os dias de pastejo que cada metade suporta na estação (ou pese o lote). Compare o custo da ureia com os dias de pastejo extras."
+    },
+    {
+     "finding": "31 bovinos jovens Bos taurus × Bos indicus (13 novilhas, 18 tourinhos, ~307 dias de idade) no INIFAP La Posta, Medellín, Veracruz (trópico subúmido), com contagem de carrapatos semi-ingurgitados a cada 28 dias de agosto de 2014 a outubro de 2015 SEM aplicar carrapaticida. Cada carrapato foi associado a −34 g de ganho de peso por período de 28 dias (−0,03442 kg/carrapato, P<0,05; r = −0,67 entre carrapatos e ganho). Animais com 61+ carrapatos ganharam 9,82 kg por 28 dias vs 12,70 kg (31–60 carrapatos) e 13,69 kg (0–30 carrapatos). Os carrapatos chegaram ao pico em julho (62,9 por animal); os autores recomendam controle mais rigoroso de abril a julho, os meses mais quentes.",
+     "impact": {
+      "input": "Contar carrapatos (4,5–8 mm, semi-ingurgitados, um lado ou o corpo todo) a cada 4 semanas e tratar quando os animais passarem de ~30–60 carrapatos, concentrando o controle nos meses quentes",
+      "result": "−34 g de ganho por carrapato a cada 28 dias; >60 carrapatos: 9,82 kg/28 d (≈0,35 kg/d) vs ≤30 carrapatos: 13,69 kg/28 d (≈0,49 kg/d) — ≈3,9 kg a menos por animal por mês (≈−28%, derivado)",
+      "cost": "Não reportado. Estimativa: um banho ou pour-on carrapaticida ~US$0,5–1,5 por animal; 3,9 kg × ~US$1,5–2,0/kg vivo (estimativa) ≈ US$6–8 perdidos por animal muito infestado por mês",
+      "confidence": "baixa-média — só 31 animais, um rebanho, observacional (sem grupos tratados vs não tratados); os carrapatos também podem ser sinal de animais mais fracos"
+     },
+     "nicaragua": {
+      "why": "La Cruz (muito chuvosa, quente o ano todo) é zona clássica de carrapato — use contagens mensais em 10 animais como gatilho para tratar em vez de um calendário fixo, e alterne famílias de carrapaticidas porque a resistência é comum na região. Aposentillo: os carrapatos caem na seca; concentre o controle no início das chuvas e nos meses mais quentes das águas. Animais mais Brahman carregam menos carrapatos — isso é controle grátis."
+     },
+     "caveat": "The Skeptic: observacional e muito pequeno (31 animais) — os animais com muitos carrapatos talvez já fossem mais fracos ou menos zebuínos, então os carrapatos podem ser sintoma tanto quanto causa; não há grupo tratado, então não prova que banhar recupera os 3,9 kg, ainda mais com resistência a carrapaticidas; e os cruzados de Veracruz podem diferir da genética de R.",
+     "trial": "La Cruz: marque 10 animais jovens, conte carrapatos num lado a cada 4 semanas e pese ou meça com fita; trate só os que passarem de 30 carrapatos (um lado ×2) e anote o custo por tratamento vs o ganho em 3 meses. Anote o carrapaticida usado e se as contagens caem após o tratamento (checagem de resistência)."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Forragens e silagem",
+     "why": "Os 6 meses de seca do Pacífico em Aposentillo são um vazio de comida; os planos de leite de R precisam de volumoso barato e constante. A silagem (sorgo, milho ou capim tropical) é a principal forma de levar o capim das águas para a seca — mas só se fermentar bem.",
+     "found": "Meta-análise (evidência A, 9 estudos, 1984–2015): a silagem de sorgo convencional deu −1,64 kg de leite/dia frente à silagem de sorgo BMR (nervura marrom) (104 vacas), enquanto a silagem de milho vs sorgo BMR não mostrou diferença no leite (204 vacas) — Sánchez-Duarte 2019 (visto o resumo). Levantamento em 51 fazendas de corte do Brasil sobre silagens de capim tropical: ~86% passaram de 3 g/kg MS de ácido butírico (mal fermentadas), digestibilidade média 501 g/kg MS, e silagens com mais de 370 g/kg MS tiveram menor risco de clostrídios — RBZ 2026 (texto completo aberto).",
+     "next": "Amanhã: ler na íntegra o levantamento RBZ 2026 (que matéria seca, idade de corte e práticas deram boa silagem) e buscar um ensaio de acesso aberto do Brasil ou da América Central com silagem de sorgo ou capim para gado na seca, com kg de ganho ou L de leite e custo por tonelada."
+    },
+    {
+     "topic": "Manejo da seca",
+     "why": "Aposentillo enfrenta uma seca longa e secas de El Niño; decidir cedo o que fazer com vacas e bezerros (desmamar antes, vender, suplementar) protege as prenhezes do ano seguinte.",
+     "found": "Ainda não encontrei meta-análise. Nishimura 2023 (J Anim Sci, 208 vacas Nelore paridas, Brasil, acesso aberto): desmamar aos 150 vs 240 dias → prenhez na primeira IATF 60% vs 45%, acumulada após 2 IATF 81% vs 63,5%, escore corporal na estação seguinte 4,5 vs 3,7 (escala 1–9), vacas de 475 vs 450 kg; sem análise de custos. Waterman 2012 (vacas de campo em Montana/Grandes Planícies do Norte): a desmama precoce sempre melhorou o peso e a condição da vaca, mas a prenhez por IA subiu (+12,0%) só em 1 de 3 experimentos.",
+     "next": "Amanhã: ler na íntegra Nishimura 2023 (pesos dos bezerros e com que os desmamados precoces foram alimentados — o custo escondido) e buscar um trabalho sobre descarte/orçamento forrageiro na seca ou um guia da Texas A&M AgriLife com números, para dar a R uma regra de decisão de desmama precoce com custo."
+    },
+    {
+     "topic": "Produção e qualidade do leite",
+     "why": "R está construindo uma empresa de processamento de leite: o leite por vaca e qual cruzamento (fração Gir × Holandês) manter decidem quanto leite ele pode processar e a que custo.",
+     "found": "Revisão de 23 estudos (Galukande 2013, ILRI/BOKU): cruzadas 50% Bos taurus deram 2,4× o leite por lactação do gado local no trópico seco-úmido e 2,2× em zonas semiáridas, com intervalo entre partos 0,8× e leite na vida 1,8× (resumo). Daltro 2021 (12.121 vacas Girolando/Holandês/Gir, Minas Gerais): a heterose somou 945,62 kg de leite por lactação de 305 dias; as médias de 305 dias iam de 3.085 kg (Gir) a 4.974 kg (7/8 Holandês) na base de dados.",
+     "next": "Amanhã: ler na íntegra Daltro 2021 (produção por fração Holandês, 1/2 vs 3/4 vs 5/8) e Galukande 2013 para o desempenho com frações exóticas mais altas; somar um paper de qualidade do leite (sólidos ou células somáticas) do Brasil ou da América Central para que o plano de leite tenha números de volume e de qualidade."
     }
    ]
   }
- }
+ },
+ "prep": [
+  {
+   "topic": "Forages & silage",
+   "why": "Aposentillo's 6-month Pacific dry season is a feed gap; R's dairy plans need cheap, consistent bulk feed. Silage (sorghum, corn or tropical grass) is the main way to carry rainy-season grass into the dry season — but only if it ferments well.",
+   "found": "Meta-analysis (evidence A, 9 studies, 1984–2015): conventional sorghum silage gave −1.64 kg milk/day vs brown-midrib (BMR) sorghum silage (104 cows), while corn silage vs BMR sorghum showed no milk difference (204 cows) — Sánchez-Duarte 2019 (abstract seen). On-farm survey of 51 Brazilian beef farms' tropical grass silages: ~86% exceeded 3 g/kg DM butyric acid (poorly fermented), average digestibility 501 g/kg DM, and silages above 370 g/kg DM had lower clostridial risk — RBZ 2026 (full text open).",
+   "next": "Tomorrow: read the RBZ 2026 survey in full (what DM, cutting age and practices gave good silage) and look for an open-access Brazil/Central America trial on sorghum or grass silage for dry-season cattle with kg gain or L milk and cost per ton.",
+   "sources": [
+    {
+     "t": "Sánchez-Duarte et al. 2019 — Meta-analysis of dairy cows fed conventional sorghum or corn silages compared with brown midrib sorghum silage (J Dairy Sci 102:419)",
+     "u": "https://vetsrev.nottingham.ac.uk/bibliography/sanchez-duarte_short_2019.html"
+    },
+    {
+     "t": "Fermentative profile and nutritional composition of tropical grass silages from Brazilian beef farms (Rev Bras Zootec 2026)",
+     "u": "https://scielo.br/j/rbz/a/rBsPSJw9sSQd7KtvfXmdfBK/?ilang=es"
+    }
+   ]
+  },
+  {
+   "topic": "Drought management",
+   "why": "Aposentillo faces a long dry season and El Niño droughts; deciding early what to do with cows and calves (wean early, sell, supplement) protects next year's pregnancies.",
+   "found": "No meta-analysis found yet. Nishimura 2023 (J Anim Sci, 208 suckled Nelore cows, Brazil, open access): weaning at 150 vs 240 days → pregnancy at first timed AI 60% vs 45%, cumulative after 2 TAI 81% vs 63.5%, BCS at next breeding 4.5 vs 3.7 (1–9 scale), cows 475 vs 450 kg; no cost analysis. Waterman 2012 (Montana/Northern Great Plains range cows): early weaning always improved cow weight and condition, but AI pregnancy rose (+12.0%) in only 1 of 3 experiments.",
+   "next": "Tomorrow: read Nishimura 2023 in full (calf weights and what early-weaned calves were fed — the hidden cost) and search for a drought destocking/feed-budget paper or Texas A&M AgriLife guide with numbers, to give R an early-weaning decision rule with cost.",
+   "sources": [
+    {
+     "t": "Nishimura et al. 2023 — Effects of early weaning on the reproductive performance of suckled Nelore cows in the subsequent breeding season",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10642726"
+    },
+    {
+     "t": "Waterman et al. 2012 — Early weaning in Northern Great Plains beef cattle production systems: I. Performance and reproductive response in range beef cows",
+     "u": "https://digitalcommons.unl.edu/usdaarsfacpub/1178"
+    }
+   ]
+  },
+  {
+   "topic": "Dairy yield & milk quality",
+   "why": "R is building toward a dairy processing company: milk per cow and which crossbred (Gyr × Holstein fraction) to keep decide how much milk he can process and at what cost.",
+   "found": "Review of 23 studies (Galukande 2013, ILRI/BOKU): 50% Bos taurus crossbreds gave 2.4× the lactation milk of local cattle in the tropical wet-and-dry zone and 2.2× in semi-arid zones, with calving interval 0.8× and lifetime milk 1.8× (abstract). Daltro 2021 (12,121 Girolando/Holstein/Gyr cows, Minas Gerais): heterosis added 945.62 kg milk per 305-day lactation; average 305-day yields ran from 3,085 kg (Gyr) to 4,974 kg (7/8 Holstein) in the database.",
+   "next": "Tomorrow: read Daltro 2021 in full (yield by Holstein fraction, 1/2 vs 3/4 vs 5/8) and Galukande 2013 for performance at higher exotic fractions; add one milk-quality (solids or somatic cells) paper from Brazil or Central America so the dairy plan has both volume and quality numbers.",
+   "sources": [
+    {
+     "t": "Galukande et al. 2013 — Cross-breeding cattle for milk production in the tropics: achievements, challenges and opportunities (Animal Genetic Resources 52)",
+     "u": "https://www.ilri.org/index.php/knowledge/publications/cross-breeding-cattle-milk-production-tropics-achievements-challenges-and"
+    },
+    {
+     "t": "Daltro et al. 2021 — Breed, heterosis, and recombination effects for lactation curves in Brazilian cattle (Rev Bras Zootec 50:e20200085)",
+     "u": "https://www.scielo.br/j/rbz/a/FbSnWWFhwKXjnCgcDSK4f9y/?lang=en"
+    }
+   ]
+  }
+ ]
 }
