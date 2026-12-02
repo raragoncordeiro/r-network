@@ -509,6 +509,22 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 </nav>
 
 <script>
+// ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
+(function(){
+  const APP_VER = '2026-12-02-1';
+  async function check(){
+    try {
+      const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
+      const v = (await r.json()).v; if (!v || v === APP_VER) { sessionStorage.removeItem('updTries'); return; }
+      const n = +(sessionStorage.getItem('updTries') || 0); if (n >= 2) return;
+      sessionStorage.setItem('updTries', n + 1);
+      location.replace(location.pathname + '?v=' + encodeURIComponent(v));
+    } catch(e) {}
+  }
+  check(); document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
+})();
+</script>
+<script>
 // ================= R∞ ARQUITECTURA — The Builder =================
 // Lee data/arq/index.json + lecciones que escribe el agente The Builder (builder/AGENT.md).
 (function(){

@@ -41,3 +41,6 @@ R can send an urgent message from the app: a GitHub issue whose title starts wit
 3. Do the investigation properly (web research and/or data analysis, sources, numbers first).
 4. Post the **full answer as a comment** on the issue (starting with the agent's emoji + name), then close it.
 5. Add one line to that agent's FEEDBACK.md (what R asked) and LOG.md (what you answered). If you learned something durable, add it to KNOWLEDGE.md.
+
+## App version (only for whoever edits index.html)
+`index.html` has `APP_VER` and `version.json` has `{"v": ...}`. When you change index.html, bump BOTH to the same new value — phones see the new version and reload themselves. Agents never edit index.html.
