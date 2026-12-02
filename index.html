@@ -293,6 +293,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 
 /* ⟳ refresh */
 #rfBtn{background:#0f1210;border:1px solid #2a332d;color:#ecebe4;border-radius:14px;padding:6px 10px;font-size:12px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.rfnx{color:#8f998f;font-weight:500}
 #rfBtn.busy{border-color:#7fb2c8;color:#cfe6f0}
 .rfdot{width:8px;height:8px;border-radius:50%;background:#7fb2c8;animation:rfp 1.2s infinite}@keyframes rfp{50%{opacity:.25}}
 #rfSheet{position:fixed;inset:0;z-index:2500;background:#000a;display:flex;align-items:flex-end}
@@ -530,7 +531,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-02-3';
+  const APP_VER = '2026-12-02-4';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1474,12 +1475,25 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && do
     all:['👥 Todo el equipo','👥 Whole team','👥 Equipe toda'], focus:['Enfoque (opcional): ej. “busca fincas con río en Chontales”','Focus (optional): e.g. “find fincas with a river in Chontales”','Foco (opcional): ex. “procure fazendas com rio em Chontales”'],
     ago:['hace','','há'], agoS:['', ' ago', ''], now:['ahora','now','agora'], m:['min','min','min'], h:['h','h','h'], d:['d','d','d'], never:['nunca','never','nunca'],
     working:['trabajando','working','trabalhando'], done:['listo','done','pronto'], error:['problema','problem','problema'], close:['Cerrar','Close','Fechar'],
-    sent:['✓ Orden lista. Dale Submit en GitHub.','✓ Order ready. Tap Submit on GitHub.','✓ Ordem pronta. Toque Submit no GitHub.']
+    sent:['✓ Orden lista. Dale Submit en GitHub.','✓ Order ready. Tap Submit on GitHub.','✓ Ordem pronta. Toque Submit no GitHub.'],
+    in:['en','in','em'], next:['Próximo','Next','Próximo'], nextUp:['⏭ Próximas actualizaciones (hora NY)','⏭ Next updates (NY time)','⏭ Próximas atualizações (hora NY)'],
+    disp:['🚀 Despachador (urgentes y órdenes)','🚀 Dispatcher (urgent & orders)','🚀 Despachante (urgentes e ordens)'], fri:['📘 Reporte del viernes: viernes 6:25 AM','📘 Friday report: Fridays 6:25 AM','📘 Relatório de sexta: sextas 6:25 AM']
   };
   const t = k => T[k][L3.indexOf(lang())];
   const ago = iso => { if (!iso) return t('never'); const s = (Date.now() - new Date(iso)) / 1000; if (s < 90) return t('now');
     const v = s < 3600 ? Math.round(s/60) + ' ' + t('m') : s < 86400 ? Math.round(s/3600) + ' ' + t('h') : Math.round(s/86400) + ' ' + t('d'); return (t('ago') ? t('ago') + ' ' : '') + v + t('agoS'); };
   const AG = [['chief','🧭','The Chief'],['broker','📈','The Broker'],['scholar','📚','The Scholar'],['builder','🏗️','The Builder']];
+  // horarios fijos (hora de Nueva York): [h, m]
+  const SCHED = {robot:[[4,25]], broker:[[7,10]], scholar:[[7,40]], builder:[[10,55]], chief:[[12,10]], dispatch:Array.from({length:16}, (_, i) => [7 + i, 7])};
+  const etNow = () => { const p = {}; new Intl.DateTimeFormat('en-US', {timeZone:'America/New_York', hour12:false, hour:'2-digit', minute:'2-digit', weekday:'short'}).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+    return {min: (+p.hour % 24) * 60 + +p.minute, wd: p.weekday}; };
+  function nextIn(list){ const n = etNow().min; let best = 1e9; list.forEach(([h,m]) => { let d = h * 60 + m - n; if (d <= 0) d += 1440; best = Math.min(best, d); }); return best; }
+  const fmtIn = mins => (mins >= 60 ? Math.floor(mins / 60) + ' h ' : '') + (mins % 60) + ' min';
+  const fmtClock = ([h,m]) => ((h % 12) || 12) + ':' + String(m).padStart(2,'0') + (h < 12 ? ' AM' : ' PM');
+  function nextLabel(key){ const list = SCHED[key], mins = nextIn(list), n = etNow().min;
+    const slot = list.map(x => [x, (x[0]*60 + x[1] - n + 1440) % 1440 || 1440]).sort((a,b) => a[1] - b[1])[0][0];
+    return fmtClock(slot) + ' · ' + t('in') + ' ' + fmtIn(mins); }
+  function nextOverall(){ let best = null; ['broker','scholar','builder','chief'].forEach(k => { const m = nextIn(SCHED[k]); if (!best || m < best.m) best = {k, m}; }); return best; }
   let loadedAt = new Date().toISOString(), ST = {}, robot = null;
   async function getJ(p){ const r = await fetch(p + '?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) throw 0; return r.json(); }
   async function poll(){
@@ -1491,7 +1505,8 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && do
   function draw(){
     const b = document.getElementById('rfBtn'); if (!b) return;
     const busy = AG.some(([a]) => ST[a] && ST[a].state === 'working' && (Date.now() - new Date(ST[a].updated)) < 72e5);
-    b.innerHTML = (busy ? '<span class="rfdot"></span>' : '⟳ ') + ago(latest());
+    const nx = nextOverall();
+    b.innerHTML = (busy ? '<span class="rfdot"></span>' : '⟳ ') + ago(latest()) + ' <span class="rfnx">· ' + t('next') + ' ' + fmtIn(nx.m) + '</span>';
     b.classList.toggle('busy', busy);
   }
   function open(){
@@ -1501,6 +1516,11 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && do
       '<div class="rfr"><span>📱 ' + t('app') + '</span><span>' + ago(loadedAt) + '</span></div>' +
       '<div class="rfr"><span>' + t('robot') + '</span><span>' + (robot ? ago(robot.at) + ' · ' + (robot.active||'').toLocaleString('en-US') : '—') + '</span></div>' +
       AG.map(([a, ic, nm]) => row(ic, nm, ST[a])).join('') +
+      '<div class="rfh" style="margin-top:14px"><b>' + t('nextUp') + '</b></div>' +
+      [['robot','🤖', t('robot').replace('🤖 ','')],['broker','📈','The Broker'],['scholar','📚','The Scholar'],['builder','🏗️','The Builder'],['chief','🧭','The Chief'],['dispatch','', t('disp')]]
+        .map(([k, ic, nm]) => ({k, ic, nm, m: nextIn(SCHED[k])})).sort((a,b) => a.m - b.m)
+        .map(x => '<div class="rfr"><span>' + (x.ic ? x.ic + ' ' : '') + x.nm + '</span><span><b>' + nextLabel(x.k) + '</b></span></div>').join('') +
+      '<div class="rfs">' + t('fri') + '</div>' +
       '<button class="rfbig" id="rfReload">' + t('refresh') + '</button><div class="rfs" style="margin-bottom:14px">' + t('refreshTxt') + '</div>' +
       '<div class="rfh" style="margin-top:4px"><b>' + t('work') + '</b></div><div class="rfs">' + t('workTxt') + '</div>' +
       '<textarea id="rfFocus" placeholder="' + t('focus') + '"></textarea>' +
