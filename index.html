@@ -249,6 +249,9 @@ body.arq #langSel,body.cmd #langSel{display:flex}
 
 /* ===== R∞ MI EQUIPO ===== */
 /* oficina 3D, en vivo, niveles, reunión, chat */
+.rate{display:flex;gap:6px;margin-top:8px}.rate button{flex:1;background:var(--abg);border:1px solid var(--aline);color:var(--atxt);border-radius:8px;padding:7px 4px;font-size:12px}
+.rate button.on{background:var(--terra);color:#1a0f0a;border-color:var(--terra);font-weight:700}
+.bear{margin-top:8px;font-size:12.5px;line-height:1.4;background:#ef53500f;border:1px solid #ef535040;border-radius:8px;padding:7px 9px}
 .urg{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--amut);margin:2px 0 8px}.urg input{width:18px;height:18px;accent-color:#ef5350}
 #cTeam .scr.on{animation:scr 1.2s steps(2) infinite}@keyframes scr{50%{opacity:.55}}
 #cTeam .dots circle{animation:dot 1.2s infinite}#cTeam .dots circle:nth-child(2){animation-delay:.2s}#cTeam .dots circle:nth-child(3){animation-delay:.4s}@keyframes dot{50%{opacity:.2}}
@@ -1050,13 +1053,65 @@ async function renderHoy(){
   box.innerHTML = h; bindAsk('Chief');
   box.querySelectorAll('[data-go]').forEach(el => el.onclick = () => goTo(el.dataset.go));
 }
+// ---- calificaciones de R (entrenan a los agentes) ----
+const RT = {up:['👍 Ganga real','👍 Real deal','👍 Oportunidade real'], down:['👎 No me sirve','👎 Not for me','👎 Não serve'], why:['🤔 ¿Por qué?','🤔 Why?','🤔 Por quê?'],
+  pup:['👍 Útil','👍 Useful','👍 Útil'], pdown:['👎 No útil','👎 Not useful','👎 Não útil'],
+  send:['Enviar {n} calificaciones a {a} (GitHub → Submit)','Send {n} ratings to {a} (GitHub → Submit)','Enviar {n} avaliações para {a} (GitHub → Submit)'],
+  sent:['✓ Enviadas. Las lee en su próxima corrida.','✓ Sent. It reads them on its next run.','✓ Enviadas. Lê na próxima execução.'],
+  risk:['Riesgo','Risk','Risco'], bear:['😈 Abogado del diablo','😈 Devil\u2019s advocate','😈 Advogado do diabo'], verify:['Verificar antes de visitar','Verify before visiting','Verificar antes de visitar'], value:['Valor','Value','Valor'],
+  score:['📊 Récord de The Broker','📊 The Broker\u2019s track record','📊 Histórico do The Broker'], picks:['picks','picks','picks'], hits:['aciertos','hits','acertos'], misses:['fallos','misses','erros'],
+  hr:['tasa de acierto','hit rate','taxa de acerto'], rated:['calificadas por ti','rated by you','avaliadas por você'], sales:['precios reales','real prices','preços reais'], pend:['El récord se llena a medida que las propiedades se venden y tú calificas.','The record fills in as properties sell and you rate them.','O histórico se preenche conforme os imóveis vendem e você avalia.'],
+  evidence:['Evidencia','Evidence','Evidência'], caveat:['🧐 El escéptico','🧐 The skeptic','🧐 O cético'], trial:['🧪 Prueba en tu finca','🧪 Test on your farm','🧪 Teste na sua fazenda']};
+const rt = k => RT[k][L3.indexOf(lang())];
+function rateRow(store, key, kind){
+  const R = ld(store, {}), cur = R[key] && R[key].r, ks = kind === 'paper' ? [['up','pup'],['down','pdown'],['why','why']] : [['up','up'],['down','down'],['why','why']];
+  return '<div class="rate" data-store="' + store + '" data-key="' + esc(key) + '">' + ks.map(([v,l]) => '<button class="' + (cur === v ? 'on' : '') + '" data-v="' + v + '">' + rt(l) + '</button>').join('') + '</div>';
+}
+function bindRates(root, after){
+  root.querySelectorAll('.rate button').forEach(b => b.onclick = e => { e.preventDefault(); e.stopPropagation();
+    const w = b.parentNode, st = w.dataset.store, k = w.dataset.key, R = ld(st, {}), v = b.dataset.v;
+    if (R[k] && R[k].r === v && !R[k].sent) delete R[k]; else R[k] = {r:v, date:new Date().toISOString().slice(0,10), sent:false};
+    sv(st, R); after(); });
+}
+function sendBox(agent, store, extraStore){
+  const R = ld(store, {}), X = extraStore ? ld(extraStore, {}) : {};
+  const n = Object.values(R).filter(x => !x.sent).length + Object.values(X).filter(x => !x.sent).length;
+  if (!n) return '';
+  return '<button class="abtn full" id="rateSend" style="position:sticky;bottom:86px;z-index:5;box-shadow:0 6px 20px #0008">' + rt('send').replace('{n}', n).replace('{a}', 'The ' + agent) + '</button>';
+}
+function bindSend(agent, store, extraStore, after){
+  const b = $('rateSend'); if (!b) return;
+  b.onclick = () => {
+    const R = ld(store, {}), X = extraStore ? ld(extraStore, {}) : {}, ratings = {}, sales = {};
+    Object.entries(R).forEach(([k,v]) => { if (!v.sent) ratings[k] = v.r; });
+    Object.entries(X).forEach(([k,v]) => { if (!v.sent) sales[k] = {price:v.price, date:v.date, src:v.src}; });
+    const body = JSON.stringify(agent === 'Broker' ? {ratings, sales} : {ratings}, null, 1);
+    issue('[' + agent + '] Ratings ' + new Date().toISOString().slice(0,10), body);
+    Object.values(R).forEach(v => v.sent = true); sv(store, R); if (extraStore) { Object.values(X).forEach(v => v.sent = true); sv(extraStore, X); }
+    b.outerHTML = '<div class="aempty">' + rt('sent') + '</div>';
+  };
+}
 function dealCard(d){
-  const rc = {green:'l', yellow:'g', red:'t'}[d.rent] || '';
-  return '<a class="lc" style="display:block;text-decoration:none;color:inherit" href="' + esc(d.url) + '" target="_blank" rel="noopener">' + (d.img ? '<img class="lcimg" src="' + esc(d.img) + '" alt="" loading="lazy" onerror="this.remove()">' : '') +
+  const rc = {green:'l', yellow:'g', red:'t'}[d.rent] || '', rk = +d.risk || 0;
+  return '<div class="lc">' + (d.img ? '<img class="lcimg" src="' + esc(d.img) + '" alt="" loading="lazy" onerror="this.remove()">' : '') +
     '<div class="d">' + esc(d.cat || '') + ' · ' + esc(d.loc || '') + '</div><div class="t">' + esc(d.title) + '</div>' +
     '<div style="font-size:18px;font-weight:800;margin:2px 0">' + (d.price ? '$' + Math.round(d.price).toLocaleString('en-US') : '') + '</div>' +
     '<span class="tag g">' + esc(d.metric || '') + '</span>' + (d.rent && d.rent !== 'n/a' ? '<span class="tag ' + rc + '">1%: ' + esc(d.rent) + '</span>' : '') +
-    '<div class="h" style="-webkit-line-clamp:4;margin-top:6px">' + esc(d.why || '') + '</div><div class="d" style="margin-top:6px">' + t('open') + '</div></a>';
+    (rk ? '<span class="tag ' + (rk >= 4 ? 't' : rk >= 3 ? 'g' : 'l') + '">' + rt('risk') + ' ' + '●'.repeat(rk) + '○'.repeat(5 - rk) + '</span>' : '') +
+    (d.value ? '<div class="h" style="-webkit-line-clamp:3;margin-top:6px"><b>' + rt('value') + ':</b> ' + esc(d.value) + '</div>' : '') +
+    '<div class="h" style="-webkit-line-clamp:5;margin-top:6px">' + esc(d.why || '') + '</div>' +
+    (d.bear ? '<div class="bear"><b>' + rt('bear') + '</b> ' + esc(d.bear) + '</div>' : '') +
+    (d.verify && d.verify.length ? '<div class="h" style="margin-top:6px;-webkit-line-clamp:4"><b>' + rt('verify') + ':</b> ' + d.verify.map(esc).join(' · ') + '</div>' : '') +
+    rateRow('brk.ratings', String(d.id), 'deal') +
+    '<a class="d" style="display:block;margin-top:8px;color:var(--asky);text-decoration:none" href="' + esc(d.url) + '" target="_blank" rel="noopener">' + t('open') + '</a></div>';
+}
+async function scoreHTML(){
+  let S; try { S = (await getJ('data/agents/broker/scorecard.json')).summary; } catch(e) { return ''; }
+  const v = (x, suf='') => x == null ? '—' : x + suf;
+  return '<div class="ac"><h3>' + rt('score') + '</h3><div class="atiles" style="margin-top:0">' +
+    '<div><b>' + S.picks + '</b><span>' + rt('picks') + '</span></div><div><b style="color:var(--leaf)">' + S.hits + '</b><span>' + rt('hits') + '</span></div><div><b style="color:#ef5350">' + S.misses + '</b><span>' + rt('misses') + '</span></div></div>' +
+    '<div class="roi"><div><span>' + rt('hr') + '</span><span><b>' + v(S.hit_rate, '%') + '</b></span></div><div><span>' + rt('rated') + '</span><span>' + S.r_rated + (S.r_up_rate != null ? ' · 👍 ' + S.r_up_rate + '%' : '') + '</span></div><div><span>' + rt('sales') + '</span><span>' + S.sales_logged + '</span></div></div>' +
+    (S.hits + S.misses === 0 ? '<div style="font-size:12px;color:var(--amut);margin-top:6px">' + rt('pend') + '</div>' : '') + '</div>';
 }
 async function renderBroker(){
   const I = await idx('broker'); const box = $('cBroker');
@@ -1068,7 +1123,10 @@ async function renderBroker(){
   if (B.market && B.market.length) h += '<div class="ac"><h3>' + t('market') + '</h3>' + B.market.map(m => '<div class="seg didyouknow"><h4>' + esc(m.headline) + '</h4><p>' + esc(m.detail) + '</p></div>').join('') + '</div>';
   [['deals','deals'],['orphanage','orph'],['fincas','fincas']].forEach(([k,l]) => { if (B[k] && B[k].length) h += '<div class="ac"><h3>' + t(l) + '</h3>' + B[k].map(dealCard).join('') + '</div>'; });
   if (B.watch) h += '<div class="ac"><h3>' + t('watch') + '</h3><div style="font-size:14px">' + esc(B.watch) + '</div></div>';
+  h += await scoreHTML();
+  h += sendBox('Broker', 'brk.ratings', 'brk.sales');
   box.innerHTML = h;
+  bindRates(box, renderBroker); bindSend('Broker', 'brk.ratings', 'brk.sales');
 }
 async function renderScholar(){
   const I = await idx('scholar'); const box = $('cScholar');
@@ -1083,9 +1141,14 @@ async function renderScholar(){
       '<p style="font-size:14px;line-height:1.45">' + esc(p.finding) + '</p>' +
       '<div class="roi"><div><span>' + t('input') + '</span><span>' + esc(im.input) + '</span></div><div><span>' + t('result') + '</span><span><b>' + esc(im.result) + '</b></span></div><div><span>' + t('cost') + '</span><span>' + esc(im.cost) + '</span></div><div><span>' + t('conf') + '</span><span>' + esc(im.confidence) + '</span></div></div>' +
       '<div class="sites" style="grid-template-columns:1fr;margin-top:8px"><div><b>' + t('fit') + '</b><span class="v ' + ({Use:'Build',Test:'Adapt',Skip:'Skip'}[nf.fit] || '') + '">' + esc(t(nf.fit) || '') + '</span>' + esc(nf.why) + '</div></div>' +
-      (p.url ? '<div class="links" style="margin-top:6px"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + t('readPaper') + '</a></div>' : '') + '</div>'; }).join('');
+      (p.evidence ? '<span class="tag g">' + rt('evidence') + ' ' + esc(p.evidence) + '</span>' : '') + (p.transfer ? '<span class="tag">→ NI: ' + esc(p.transfer) + '</span>' : '') +
+      (p.caveat ? '<div class="bear"><b>' + rt('caveat') + '</b> ' + esc(p.caveat) + '</div>' : '') +
+      (p.trial ? '<div class="h" style="margin-top:6px;-webkit-line-clamp:4"><b>' + rt('trial') + ':</b> ' + esc(p.trial) + '</div>' : '') +
+      (p.url ? '<div class="links" style="margin-top:6px"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + t('readPaper') + '</a></div>' : '') +
+      (p.url ? rateRow('sch.ratings', p.url, 'paper') : '') + '</div>'; }).join('');
+  h += sendBox('Scholar', 'sch.ratings');
   h += askBox('Scholar', t('reqPh'));
-  box.innerHTML = h; bindAsk('Scholar');
+  box.innerHTML = h; bindAsk('Scholar'); bindRates(box, renderScholar); bindSend('Scholar', 'sch.ratings');
 }
 // ---------- OFICINA 3D + estado en vivo + niveles + reunión + chats ----------
 const OT = {
@@ -2135,11 +2198,23 @@ function openListing(id){
       ${(o.f||[]).length ? `<div class="kv"><span>En el anuncio dice</span><span>${o.f.map(x => '✓ ' + x).join(' ')}</span></div>` : (o.c === 'fincas' && !o.dt ? '<div class="kv"><span>Agua, luz, pastos…</span><span class="mu">pendiente (el robot lo lee pronto)</span></div>' : '')}</div>
     <div class="rc"><h3>Agente</h3><div class="kv"><span>${esc(o.sel || '—')}</span><span>${o.sel ? `<button class="rbtn" id="agAdd">+ A mi red</button>` : ''}</span></div></div>
     <div class="rc"><h3>⭐ Watchlist</h3><div id="wEdit"></div></div>
+    ${CAT[o.c].rent ? '' : `<div class="rc"><h3>💵 Precio real de venta <span class="mu">entrena a The Broker</span></h3><div id="saleBox"></div></div>`}
     ${CAT[o.c].rent ? '' : `<button class="rbtn full" id="loanBtn" style="background:var(--up);color:#fff">🏦 Armar préstamo con cash flow positivo</button><div id="loanBox"></div>`}
     <a class="rbtn gh full" style="display:block;text-align:center;text-decoration:none" href="${link(o)}" target="_blank">Ver anuncio en Encuentra24 ↗</a>`);
   if ($('loanBtn')) $('loanBtn').onclick = () => { $('loanBtn').style.display = 'none'; renderLoan(o); $('loanBox').scrollIntoView({behavior:'smooth'}); };
   if (o.sel) $('agAdd').onclick = () => addAgent(o.sel, 'vende ' + o.t.slice(0,40));
   renderWatchEdit(o);
+  if ($('saleBox')) renderSale(o);
+}
+function renderSale(o){
+  const S = ld('brk.sales', {}), x = S[o.id] || {};
+  $('saleBox').innerHTML = `<div class="mu" style="font-size:12px;margin-bottom:6px">¿Sabes en cuánto se vendió de verdad (notario, agente, comprador)? Es el dato que más inteligencia le da a The Broker. No pongas nombres: el repo es público.</div>
+    <div class="kv"><span>Precio de cierre (US$)</span><input id="slP" type="number" inputmode="numeric" value="${x.price || ''}" style="width:120px;padding:6px;border-radius:6px;border:1px solid var(--reline);background:var(--rebg);color:var(--retxt)"></div>
+    <div class="kv"><span>Fecha</span><input id="slD" type="date" value="${x.date || new Date().toISOString().slice(0,10)}" style="padding:6px;border-radius:6px;border:1px solid var(--reline);background:var(--rebg);color:var(--retxt)"></div>
+    <div class="kv"><span>Fuente</span><select id="slS" style="padding:6px;border-radius:6px;border:1px solid var(--reline);background:var(--rebg);color:var(--retxt)">${['notario','agente','comprador','vendedor','otro'].map(v => `<option ${x.src === v ? 'selected' : ''}>${v}</option>`).join('')}</select></div>
+    ${x.price && usd(o) ? `<div class="kv"><span>Cierre vs precio pedido</span><span class="num ${x.price < usd(o) ? 'dn' : 'up'}">${((x.price - usd(o)) / usd(o) * 100).toFixed(1)}%</span></div>` : ''}
+    <button class="rbtn full" id="slSave">${x.price ? 'Actualizar' : 'Guardar'} · se envía con tus calificaciones al Broker</button>`;
+  $('slSave').onclick = () => { const pr = +$('slP').value; if (!pr) return; const S2 = ld('brk.sales', {}); S2[o.id] = {price:pr, date:$('slD').value, src:$('slS').value, sent:false}; sv('brk.sales', S2); renderSale(o); };
 }
 
 // ---------- PRÉSTAMO CON CASH FLOW POSITIVO ----------

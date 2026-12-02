@@ -2,6 +2,10 @@
 
 One line per finding: **input → result (+cost)** · conditions · confidence · [source]. Correct when better evidence appears.
 
+## What R finds useful (from his ratings)
+
+## Trial ideas for R (cheap on-farm tests)
+
 ## Best numbers so far (highest ROI for R)
 | Practice | Result | Cost | Evidence |
 |---|---|---|---|
