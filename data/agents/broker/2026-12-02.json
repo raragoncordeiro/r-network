@@ -1,0 +1,436 @@
+{
+ "date": "2026-12-02",
+ "hook": "Hey R, best house today: Las Colinas, 4 bd / 300 m² built, $230k — 27% below same-size houses in the barrio (n=35), new on my radar today; 3 deals pass my stricter test, all at $190k–230k. Orphanage: 100 manzanas facing Lake Nicaragua next to Granada, $600k — lake water + a city, but 2× the price per manzana of big fincas.",
+ "deals": [
+  {
+   "id": "32427559",
+   "title": "Beautiful house, Las Colinas area — 4 bd / 4 ba, 300 m² built on 352.5 m² lot",
+   "cat": "casas",
+   "loc": "Las Colinas, Managua",
+   "price": 230000,
+   "metric": "27% below same-size Las Colinas houses ($767/m² vs median $1,045, n=35 at 240–375 m²); 25% below the ½–2× band ($1,018, n=82)",
+   "value": "Comps (same-size IQR) $246k–348k, median $314k · land+build ≈ $138k (land $84/m² × 352.5 + $450/m² × 300 × 0.8 — estimate)",
+   "why": "New on my radar today (published 30/09). Built area and lot are both stated, so the $/m² is real built $/m², not lot. Other agents post 300 m² Las Colinas houses at $250k–258k — if it is the same house, this is the cheapest ask for it.",
+   "bear": "The barrio median is pulled up by luxury stock; against the exact-size cluster at $250k–258k the real discount is only ~8–11%. Almost no yard (300 m² house on 352.5 m²) and 2 months on market.",
+   "risk": 3,
+   "verify": [
+    "Ask if it is the same house as the $250k–258k listings (e.g. 32578898) and which price is current",
+    "Exact address: Las Colinas proper or a neighbouring colonia",
+    "Year built and condition"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/beautiful-house-for-sale-area-of-the-hills-ll/32427559",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/42/75/59/32427559_33ed864"
+  },
+  {
+   "id": "32750178",
+   "title": "House in Condominio Tramonto (first entrance, Las Colinas) — 5 bd / 4 ba, 240 m²",
+   "cat": "casas",
+   "loc": "Condominio Tramonto, Las Colinas, Managua",
+   "price": 190000,
+   "metric": "22% below same-size Las Colinas houses ($792/m² vs $1,020, n=38 at 192–300 m²); 22.5% below the ½–2× band ($1,022, n=82)",
+   "value": "Comps (same-size IQR) $200k–290k, median $245k · land+build ≈ $107k (lot not stated; assumes 240 m² lot — estimate)",
+   "why": "Gated condo = security, cheapest 5-bedroom entry into Las Colinas. Rent: barrio $6.71/m² × 240 = $1,610/mo (0.85%) → yellow; 5-bd rentals ask $2,300 (n=38) but those are bigger houses, so I don't count it green.",
+   "bear": "5 bedrooms in 240 m² means small rooms (likely a townhouse) plus a monthly condo fee; 240 m² may be lot, not construction. Only Tramonto listing, so no in-condo comps.",
+   "risk": 3,
+   "verify": [
+    "Built m² vs lot m² and the monthly condo fee",
+    "Recent Tramonto sales or rents",
+    "Title under régimen de propiedad horizontal"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/vendo-espectacular-casa-en-condominio-tramonto-primer-entrada-las-colinas/32750178",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/75/01/78/32750178_b4908e0"
+  },
+  {
+   "id": "32261090",
+   "title": "House in Villa Fontana Sur — 5 bd / 3 ba, 278.5 m²",
+   "cat": "casas",
+   "loc": "Villa Fontana Sur, Managua",
+   "price": 215000,
+   "metric": "22% below same-size Villa Fontana houses ($772/m² vs $992, n=20 at 223–348 m²); 25% below the ½–2× band ($1,033, n=57)",
+   "value": "Comps (same-size IQR) $204k–342k, median $276k · land+build ≈ $124k (land $85/m² + $450/m² × 0.8, lot = listed m² — estimate)",
+   "why": "Cheapest 5-bedroom entry into Villa Fontana, a noble barrio. Rent: ~$7.3–7.5/m² × 278.5 = $2,025–2,089/mo (0.94–0.97%, depends on size filter) → yellow, close to green.",
+   "bear": "Probably the same house as 31049411 ($230k, 280.74 m², still listed) and 31289569 ($230k, 281 m², gone as of Dec 2) — i.e. cut from $230k to $215k; repeated cuts can signal a defect. Bedroom count conflicts between copies (5 vs 3).",
+   "risk": 3,
+   "verify": [
+    "Confirm it is the same house as 31049411/31289569 and why 31289569 was removed",
+    "Count bedrooms/bathrooms on site",
+    "Ask the agent for price history and how long it has been for sale"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/venta-de-casa-en-villa-fontana-sur-managua/32261090",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/26/10/90/32261090_8d3d8b41d9f640b47f7e6b757889c30e-f31d99d"
+  }
+ ],
+ "orphanage": [
+  {
+   "id": "32329072",
+   "title": "Unique property facing Lake Nicaragua, Granada — ~100 manzanas (704,225 m²)",
+   "cat": "fincas",
+   "loc": "Granada (lakeshore, likely Asese area)",
+   "price": 600000,
+   "metric": "$5,953 per manzana (704,225 m² ≈ 100.8 mz at 6,987 m²/mz); national 100+ mz median $2,904 (n=27) — about 2× the band, not cheap",
+   "value": "Lakefront premium vs band: +105% · alternative: 33157783, 40 mz \"frente al Cocibolca\", also $600k (~$15k/mz, worse)",
+   "why": "Best fit today for the dairy-funds-the-orphanage idea: lake water for irrigation plus Granada city 10–20 min away (hospital, schools, volunteers) — no ferry like Ometepe. Kept at risk 4 because the location upside is big.",
+   "bear": "Per manzana it is twice the big-finca median; size is a round 100 mz (no survey). Lake water needs an ANA water permit, the shoreline has a public setback, and a dairy draining into Cocibolca (Granada's water source) will face pushback. Posted 4–6× by one bulk poster.",
+   "risk": 4,
+   "verify": [
+    "Plano catastrado with real manzanas; overlap with Mombacho/Isletas protected area",
+    "ANA water-use permit feasibility and shoreline setback",
+    "Road access and pasture soil (volcanic/rocky?)"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/unique-property-facing-lake-nicaragua-in-granada/32329072",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/32/90/72/32329072_d4649ac185c276771c85bfb8d3d9b3d2-43da7d5"
+  },
+  {
+   "id": "33328703",
+   "title": "5-bedroom house in Nindirí with large garden — 5 bd / 5 ba, 445 m² on 1,170 m² lot (tagged \"Foreclosure\")",
+   "cat": "casas",
+   "loc": "Nindirí, Masaya",
+   "price": 237500,
+   "metric": "$237.5k for 5 bd / 5 ba on 1,170 m²; NOT a rule deal — after dedupe only 4% below Nindirí's ½–2× median ($556/m², n=14); same-size comps too spread ($315–936/m²)",
+   "value": "Land+build ≈ $219k (land $50/m² × 1,170 + $450/m² × 445 × 0.8 — estimate) · ask is ~8% above that",
+   "why": "Orphanage city option: 5 bedrooms + 5 bathrooms and a big garden for kids, between Managua and Masaya, new this week (published 30/11). The seller tags it \"Foreclosure\" → room to negotiate.",
+   "bear": "\"Foreclosure\" is the agency's badge (SOVINIC), not proof of a bank sale; a real repossession can mean an occupant, liens and an eviction fight — bad optics for a children's home. Next to a busy highway.",
+   "risk": 3,
+   "verify": [
+    "Libertad de gravamen + who really sells (bank or owner) + is it occupied",
+    "Confirm 445 m² built / 1,170 m² lot in escritura or catastro",
+    "MIFAMILIA rules for children's homes and Nindirí zoning; check drainage (cauce) in rainy season"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-de-5-dormitorios-en-nindiri-masaya-con-amplio-jardin-y-area-social/33328703",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/32/87/03/33328703_003ce4b"
+  }
+ ],
+ "fincas": [
+  {
+   "id": "25592439",
+   "title": "Cattle finca with planted pasture (\"ganadera empastada\"), Nagarote — 86.2 mz (602,000 m²)",
+   "cat": "fincas",
+   "loc": "Nagarote, León",
+   "price": 223600,
+   "metric": "$2,595 per manzana; only 1 other Nagarote finca of this size (32357751, $3,969/mz) → municipio test impossible (n<5). Vs national 100+ mz median $2,904 only ~11% below",
+   "value": "Productive value ≈ $2.5–3.5k/mz (estimate: ~1 head/mz on improved pasture, ~150 kg gain/yr at ~$1.8/kg live, 8% return) · ask sits at the low end",
+   "why": "Already a cattle farm with planted pasture, 40–50 km from Managua on the León highway side. Seller says \"OPORTUNIDAD\" (motivated keyword). Cheapest pasture finca of its size near Managua.",
+   "bear": "Old listing (25M-series ID) — may be stale or sold. Nagarote is dry-corridor land: \"empastada\" means little without a well; no water word in the ad. The 74% gap I first saw vs the 20–100 mz band was a band-edge artifact.",
+   "risk": 4,
+   "verify": [
+    "Call: still available and price current?",
+    "Well or water source and dry-season carrying capacity",
+    "Distance to paved road (León highway)"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/quot-oportunidad-de-inversion-quot-finca-ganadera-empastada-en-nagarote-quot/25592439",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/25/59/24/39/25592439_aa5a2f"
+  },
+  {
+   "id": "26002414",
+   "title": "115 manzanas on the Masachapa–Managua road, San Rafael del Sur (805,000 m²)",
+   "cat": "fincas",
+   "loc": "San Rafael del Sur, Managua",
+   "price": 175000,
+   "metric": "$1,519 per manzana vs national 100+ mz median $2,904 (n=27) → 48% below; municipio comps thin. >35% = suspicious until proven",
+   "value": "Productive value ≈ $2.5–3.5k/mz (same cattle estimate) → ask is ~40–55% under productive value if pasture is usable",
+   "why": "Big, cheap land on a paved road 60 km from Managua, 1 seller with 1 listing (not a bulk poster). If the land is usable pasture it is the cheapest cattle scale near the capital.",
+   "bear": "Old listing (26M-series ID), machine-translated (\"115 apples\" = 115 manzanas); the hinterland is hilly, dry sugar-cane country — could be steep, rocky, behind the road frontage, or leased to the sugar mill.",
+   "risk": 4,
+   "verify": [
+    "Still available and full escritura (not derechos)?",
+    "Slope, soil and how much fronts the road (satellite + visit)",
+    "Water for cattle (well/river)"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/we-sell-115-apples-located-carretera-masachapa-managua-emc/26002414",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/26/00/24/14/26002414_befd8d"
+  }
+ ],
+ "market": [
+  {
+   "headline": "Casas inventory 5,424 → 5,434 (+0.2% d/d); median ask flat at $210,000",
+   "detail": "20 new, 11 gone. Median $/m² $868.94 → $868.42 (flat). Terrenos 2,015 (9 in / 9 out), fincas 304 → 306. Still only 3 days of robot history — first week-on-week reading on Dec 7. [data/history.json]"
+  },
+  {
+   "headline": "16 price cuts today — 7 of them are the same house",
+   "detail": "One San Isidro de Bolas house posted 7× by the same agent was cut $1.3M → $995k (−23.5%) on every copy at once; the same agent pulled 3 copies of a $1.3M Villa Fontana Sur house (1,100 m²). A Las Colinas listing going \"$1.3M → $155k\" and a lot going \"$165k → $120\" are typo fixes, not cuts. Biggest real single cut: San Juan del Sur, El Encanto del Sur, $330k → $239k (−27.6%, id 33089125). [data/market.json ph]"
+  },
+  {
+   "headline": "Tighter house test: barrio discount must also hold vs same-size houses (0.8–1.25×)",
+   "detail": "The ½–2× band lets big luxury houses pull the median up. Today 109 houses >$180k (outside the catch-all \"Managua\" locations) sit 15–35% below on both tests; Nindirí's \"16.6% below\" fell to 4% after stricter dedupe, so it moved from deals to orphanage. Most \"discounts\" in Santo Domingo and Carretera Sur are clusters of identical houses at one going price ($289–330k and ~$230k) — that is the market, not a deal."
+  },
+  {
+   "headline": "One Jinotega finca is posted 11 times",
+   "detail": "The 79-manzana coffee + cattle finca 12 km from Jinotega (road to Pantasma) appears in 11 listings by several agents at $945k–948k (≈$11.9k/mz). Finca counts overstate supply even more than houses — always dedupe by size+price before calling a municipio median."
+  },
+  {
+   "headline": "Photos of exits: 43/112 kept (38%) — but 42/42 (100%) of yesterday's exits kept theirs",
+   "detail": "All 69 exits without a photo left on Nov 30, the robot's first day (before it saved photos). From Dec 1 on, coverage is 100%. I could not test the photo URLs from this run (the photo host is blocked from my cloud machine), so I can't yet confirm whether Encuentra24 deletes photos after removal."
+  },
+  {
+   "headline": "My record: 18 picks, 0 hits, 0 misses — hit rate n/a (all still active)",
+   "detail": "All 11 picks from Dec 1 are still listed with no price change after 1 day; 0.9% of all listings have left the market since tracking began on Nov 30. Too early to grade — first verdicts after a week. R has not rated any pick yet: 👍/👎 in the app teaches me your taste. [data/agents/broker/scorecard.json]"
+  }
+ ],
+ "watch": "Photo coverage of exits reads 38% (below 90%), but it is a day-1 artifact: every exit since Dec 1 kept its photo — if tomorrow's exits drop below 100%, the robot needs a fix. Also watch the 7-copy San Isidro de Bolas house: one more cut means the owner must sell.",
+ "filet": [
+  "32329072"
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hey R, mejor casa hoy: Las Colinas, 4 hab. / 300 m² construidos, $230k — 27% bajo casas del mismo tamaño en el barrio (n=35), nueva en mi radar hoy; 3 gangas pasan mi prueba más estricta, todas entre $190k y $230k. Orfanato: 100 manzanas frente al Lago de Nicaragua junto a Granada, $600k — agua del lago + ciudad, pero cuesta el doble por manzana que las fincas grandes.",
+   "deals": [
+    {
+     "id": "32427559",
+     "title": "Casa bonita zona Las Colinas — 4 hab. / 4 baños, 300 m² construidos en lote de 352.5 m²",
+     "metric": "27% bajo casas del mismo tamaño en Las Colinas ($767/m² vs mediana $1,045, n=35 de 240–375 m²); 25% bajo la banda ½–2× ($1,018, n=82)",
+     "value": "Comparables (rango intercuartil mismo tamaño) $246k–348k, mediana $314k · terreno+construcción ≈ $138k (terreno $84/m² × 352.5 + $450/m² × 300 × 0.8 — estimado)",
+     "why": "Nueva en mi radar hoy (publicada el 30/09). Trae m² construidos y lote por separado, así que el $/m² es de construcción real, no de terreno. Otros agentes publican casas de 300 m² en Las Colinas a $250k–258k — si es la misma casa, este es el precio más bajo.",
+     "bear": "La mediana del barrio la suben las casas de lujo; contra el grupo de casas idénticas a $250k–258k el descuento real es solo ~8–11%. Casi sin patio (casa de 300 m² en 352.5 m²) y lleva 2 meses en el mercado.",
+     "verify": [
+      "Pregunta si es la misma casa que los anuncios de $250k–258k (p. ej. 32578898) y cuál precio vale",
+      "Dirección exacta: Las Colinas o una colonia vecina",
+      "Año de construcción y estado"
+     ]
+    },
+    {
+     "id": "32750178",
+     "title": "Casa en Condominio Tramonto (primera entrada, Las Colinas) — 5 hab. / 4 baños, 240 m²",
+     "metric": "22% bajo casas del mismo tamaño en Las Colinas ($792/m² vs $1,020, n=38 de 192–300 m²); 22.5% bajo la banda ½–2× ($1,022, n=82)",
+     "value": "Comparables (rango intercuartil) $200k–290k, mediana $245k · terreno+construcción ≈ $107k (lote no indicado; asumo 240 m² — estimado)",
+     "why": "Condominio cerrado = seguridad; la entrada más barata a Las Colinas con 5 habitaciones. Renta: $6.71/m² del barrio × 240 = $1,610/mes (0.85%) → amarillo; las casas de 5 hab. se rentan a $2,300 (n=38) pero son más grandes, así que no lo pongo verde.",
+     "bear": "5 habitaciones en 240 m² = cuartos pequeños (probablemente townhouse) más cuota de condominio; los 240 m² pueden ser del lote. Es el único anuncio en Tramonto, sin comparables internos.",
+     "verify": [
+      "m² construidos vs lote y la cuota mensual del condominio",
+      "Ventas o rentas recientes en Tramonto",
+      "Escritura bajo régimen de propiedad horizontal"
+     ]
+    },
+    {
+     "id": "32261090",
+     "title": "Casa en Villa Fontana Sur — 5 hab. / 3 baños, 278.5 m²",
+     "metric": "22% bajo casas del mismo tamaño en Villa Fontana ($772/m² vs $992, n=20 de 223–348 m²); 25% bajo la banda ½–2× ($1,033, n=57)",
+     "value": "Comparables (rango intercuartil) $204k–342k, mediana $276k · terreno+construcción ≈ $124k (terreno $85/m² + $450/m² × 0.8, lote = m² del anuncio — estimado)",
+     "why": "La entrada más barata a Villa Fontana (barrio noble) con 5 habitaciones. Renta: ~$7.3–7.5/m² × 278.5 = $2,025–2,089/mes (0.94–0.97%, según el filtro de tamaño) → amarillo, casi verde.",
+     "bear": "Probablemente es la misma casa que 31049411 ($230k, 280.74 m², sigue activo) y 31289569 ($230k, 281 m², salió el 2 dic) — o sea, bajó de $230k a $215k; rebajas repetidas pueden indicar un defecto. Las copias no coinciden en habitaciones (5 vs 3).",
+     "verify": [
+      "Confirma si es la misma casa que 31049411/31289569 y por qué salió 31289569",
+      "Cuenta habitaciones y baños en sitio",
+      "Pide al agente el historial de precio y cuánto tiempo lleva en venta"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "32329072",
+     "title": "Propiedad única frente al Lago de Nicaragua, Granada — ~100 manzanas (704,225 m²)",
+     "metric": "$5,953 por manzana (704,225 m² ≈ 100.8 mz a 6,987 m²/mz); mediana nacional de fincas 100+ mz $2,904 (n=27) — cerca de 2× la banda, no es barata",
+     "value": "Prima por estar frente al lago vs banda: +105% · alternativa: 33157783, 40 mz \"frente al Cocibolca\", también $600k (~$15k/mz, peor)",
+     "why": "La que mejor encaja hoy con la idea de la lechería que financia el orfanato: agua del lago para riego y la ciudad de Granada a 10–20 min (hospital, escuelas, voluntarios) — sin ferry como Ometepe. La mantengo con riesgo 4 porque el potencial de la ubicación es grande.",
+     "bear": "Por manzana cuesta el doble de la mediana de fincas grandes; el tamaño es un redondo 100 mz (sin medición). El agua del lago requiere permiso de la ANA, la orilla tiene servidumbre pública, y una lechería que drene al Cocibolca (fuente de agua de Granada) tendrá oposición. Un publicador masivo la anuncia 4–6 veces.",
+     "verify": [
+      "Plano catastrado con las manzanas reales; traslape con área protegida Mombacho/Isletas",
+      "Factibilidad de permiso de agua de la ANA y retiro de la orilla",
+      "Acceso por carretera y suelo para pasto (¿volcánico/pedregoso?)"
+     ]
+    },
+    {
+     "id": "33328703",
+     "title": "Casa de 5 habitaciones en Nindirí con jardín amplio — 5 hab. / 5 baños, 445 m² en lote de 1,170 m² (etiqueta \"Foreclosure\")",
+     "metric": "$237.5k por 5 hab. / 5 baños en 1,170 m²; NO es una ganga según la regla — tras quitar duplicados queda solo 4% bajo la mediana ½–2× de Nindirí ($556/m², n=14); los comparables del mismo tamaño están muy dispersos ($315–936/m²)",
+     "value": "Terreno+construcción ≈ $219k (terreno $50/m² × 1,170 + $450/m² × 445 × 0.8 — estimado) · el precio está ~8% arriba",
+     "why": "Opción de ciudad para el orfanato: 5 habitaciones + 5 baños y jardín grande para los niños, entre Managua y Masaya, nueva esta semana (publicada 30/11). El vendedor la marca como \"Foreclosure\" (embargo) → hay espacio para negociar.",
+     "bear": "\"Foreclosure\" es una etiqueta de la agencia (SOVINIC), no prueba de venta bancaria; un embargo real puede traer ocupantes, gravámenes y pleito de desalojo — mala imagen para un hogar de niños. Está junto a una carretera transitada.",
+     "verify": [
+      "Libertad de gravamen + quién vende de verdad (banco o dueño) + si está ocupada",
+      "Confirma 445 m² construidos / 1,170 m² de lote en escritura o catastro",
+      "Requisitos de MIFAMILIA para hogares de niños y uso de suelo en Nindirí; revisa drenaje (cauce) en invierno"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "25592439",
+     "title": "Finca ganadera empastada en Nagarote — 86.2 mz (602,000 m²)",
+     "metric": "$2,595 por manzana; solo hay otra finca de este tamaño en Nagarote (32357751, $3,969/mz) → no se puede aplicar la prueba del municipio (n<5). Contra la mediana nacional 100+ mz ($2,904) solo ~11% abajo",
+     "value": "Valor productivo ≈ $2.5–3.5k/mz (estimado: ~1 cabeza/mz en pasto mejorado, ~150 kg de ganancia/año a ~$1.8/kg en pie, retorno 8%) · el precio está en la parte baja",
+     "why": "Ya es finca ganadera con pasto sembrado, a 40–50 km de Managua por el lado de la carretera a León. El vendedor dice \"OPORTUNIDAD\" (palabra de vendedor motivado). La finca empastada más barata de su tamaño cerca de Managua.",
+     "bear": "Anuncio viejo (ID serie 25M) — puede estar vencido o vendido. Nagarote es corredor seco: \"empastada\" vale poco sin pozo; el anuncio no menciona agua. La brecha de 74% que vi primero contra la banda 20–100 mz era un efecto del borde de la banda.",
+     "verify": [
+      "Llama: ¿sigue disponible y el precio vale?",
+      "Pozo o fuente de agua y capacidad de carga en verano",
+      "Distancia a carretera pavimentada (carretera a León)"
+     ]
+    },
+    {
+     "id": "26002414",
+     "title": "115 manzanas sobre la carretera Masachapa–Managua, San Rafael del Sur (805,000 m²)",
+     "metric": "$1,519 por manzana vs mediana nacional 100+ mz $2,904 (n=27) → 48% abajo; pocos comparables en el municipio. >35% = sospechoso hasta probar lo contrario",
+     "value": "Valor productivo ≈ $2.5–3.5k/mz (mismo estimado ganadero) → el precio está ~40–55% bajo el valor productivo si el pasto sirve",
+     "why": "Tierra grande y barata sobre carretera pavimentada a 60 km de Managua, 1 vendedor con 1 anuncio (no es publicador masivo). Si es pasto utilizable, es la escala ganadera más barata cerca de la capital.",
+     "bear": "Anuncio viejo (ID serie 26M), traducción automática (\"115 apples\" = 115 manzanas); la zona es cañera, seca y quebrada — puede ser pendiente, pedregosa, sin frente a la carretera o arrendada al ingenio.",
+     "verify": [
+      "¿Sigue disponible y con escritura completa (no derechos)?",
+      "Pendiente, suelo y cuánto frente tiene a la carretera (satélite + visita)",
+      "Agua para el ganado (pozo/río)"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Inventario de casas 5,424 → 5,434 (+0.2% d/d); mediana estable en $210,000",
+     "detail": "20 nuevas, 11 salieron. Mediana $/m² $868.94 → $868.42 (estable). Terrenos 2,015 (9 entran / 9 salen), fincas 304 → 306. Solo 3 días de historia del robot — primera lectura semana contra semana el 7 dic. [data/history.json]"
+    },
+    {
+     "headline": "16 rebajas hoy — 7 son la misma casa",
+     "detail": "Una casa en San Isidro de Bolas publicada 7 veces por el mismo agente bajó de $1.3M a $995k (−23.5%) en todas las copias a la vez; el mismo agente quitó 3 copias de una casa de $1.3M en Villa Fontana Sur (1,100 m²). Un anuncio de Las Colinas \"de $1.3M a $155k\" y un terreno \"de $165k a $120\" son correcciones de errores, no rebajas. Mayor rebaja real individual: San Juan del Sur, El Encanto del Sur, $330k → $239k (−27.6%, id 33089125). [data/market.json ph]"
+    },
+    {
+     "headline": "Prueba más estricta para casas: el descuento también debe valer contra casas del mismo tamaño (0.8–1.25×)",
+     "detail": "La banda ½–2× deja que las casas de lujo suban la mediana. Hoy 109 casas >$180k (fuera de las ubicaciones genéricas \"Managua\") quedan 15–35% abajo en ambas pruebas; el \"16.6% abajo\" de Nindirí cayó a 4% con una depuración más estricta, así que pasó de ganga a orfanato. La mayoría de los \"descuentos\" en Santo Domingo y Carretera Sur son grupos de casas idénticas al mismo precio ($289–330k y ~$230k) — eso es el mercado, no una ganga."
+    },
+    {
+     "headline": "Una finca de Jinotega está publicada 11 veces",
+     "detail": "La finca de 79 manzanas de café + ganado a 12 km de Jinotega (carretera a Pantasma) aparece en 11 anuncios de varios agentes a $945k–948k (≈$11.9k/mz). Los conteos de fincas inflan la oferta aún más que las casas — siempre depurar por tamaño+precio antes de calcular una mediana municipal."
+    },
+    {
+     "headline": "Fotos de los que salieron: 43/112 conservadas (38%) — pero 42/42 (100%) de los que salieron ayer la tienen",
+     "detail": "Los 69 sin foto salieron el 30 nov, el primer día del robot (antes de que guardara fotos). Desde el 1 dic la cobertura es 100%. No pude probar las URLs de fotos en esta corrida (el servidor de fotos está bloqueado desde mi máquina en la nube), así que aún no puedo confirmar si Encuentra24 borra las fotos al quitar el anuncio."
+    },
+    {
+     "headline": "Mi récord: 18 selecciones, 0 aciertos, 0 fallos — tasa n/d (todas siguen activas)",
+     "detail": "Las 11 selecciones del 1 dic siguen publicadas sin cambio de precio después de 1 día; el 0.9% de todos los anuncios ha salido del mercado desde que empezó el seguimiento el 30 nov. Muy pronto para calificar — primeros veredictos en una semana. Aún no has calificado ninguna: 👍/👎 en la app me enseña tu gusto. [data/agents/broker/scorecard.json]"
+    }
+   ],
+   "watch": "La cobertura de fotos de los que salieron marca 38% (bajo 90%), pero es un efecto del primer día: todos los que salieron desde el 1 dic conservaron su foto — si mañana baja de 100%, el robot necesita arreglo. Vigila también la casa de San Isidro de Bolas con 7 copias: otra rebaja significa que el dueño necesita vender."
+  },
+  "pt": {
+   "hook": "Hey R, melhor casa hoje: Las Colinas, 4 qts / 300 m² construídos, $230k — 27% abaixo de casas do mesmo tamanho no bairro (n=35), nova no meu radar hoje; 3 pechinchas passam no meu teste mais rígido, todas entre $190k e $230k. Orfanato: 100 manzanas de frente para o Lago da Nicarágua ao lado de Granada, $600k — água do lago + cidade, mas custa o dobro por manzana das fazendas grandes.",
+   "deals": [
+    {
+     "id": "32427559",
+     "title": "Casa bonita região de Las Colinas — 4 qts / 4 banh., 300 m² construídos em lote de 352,5 m²",
+     "metric": "27% abaixo de casas do mesmo tamanho em Las Colinas ($767/m² vs mediana $1.045, n=35 de 240–375 m²); 25% abaixo da faixa ½–2× ($1.018, n=82)",
+     "value": "Comparáveis (intervalo interquartil mesmo tamanho) $246k–348k, mediana $314k · terreno+obra ≈ $138k (terreno $84/m² × 352,5 + $450/m² × 300 × 0,8 — estimativa)",
+     "why": "Nova no meu radar hoje (publicada em 30/09). Traz m² construídos e lote separados, então o $/m² é de construção real, não de terreno. Outros corretores anunciam casas de 300 m² em Las Colinas a $250k–258k — se for a mesma casa, este é o menor preço.",
+     "bear": "A mediana do bairro é puxada por casas de luxo; contra o grupo de casas idênticas a $250k–258k o desconto real é só ~8–11%. Quase sem quintal (casa de 300 m² em 352,5 m²) e 2 meses no mercado.",
+     "verify": [
+      "Perguntar se é a mesma casa dos anúncios de $250k–258k (ex. 32578898) e qual preço vale",
+      "Endereço exato: Las Colinas mesmo ou colônia vizinha",
+      "Ano de construção e estado"
+     ]
+    },
+    {
+     "id": "32750178",
+     "title": "Casa no Condomínio Tramonto (primeira entrada, Las Colinas) — 5 qts / 4 banh., 240 m²",
+     "metric": "22% abaixo de casas do mesmo tamanho em Las Colinas ($792/m² vs $1.020, n=38 de 192–300 m²); 22,5% abaixo da faixa ½–2× ($1.022, n=82)",
+     "value": "Comparáveis (intervalo interquartil) $200k–290k, mediana $245k · terreno+obra ≈ $107k (lote não informado; assumo 240 m² — estimativa)",
+     "why": "Condomínio fechado = segurança; a entrada mais barata em Las Colinas com 5 quartos. Aluguel: $6,71/m² do bairro × 240 = $1.610/mês (0,85%) → amarelo; casas de 5 qts alugam a $2.300 (n=38) mas são maiores, então não marco verde.",
+     "bear": "5 quartos em 240 m² = quartos pequenos (provável townhouse) mais taxa de condomínio; os 240 m² podem ser do lote. Único anúncio no Tramonto, sem comparáveis internos.",
+     "verify": [
+      "m² construídos vs lote e a taxa mensal do condomínio",
+      "Vendas ou aluguéis recentes no Tramonto",
+      "Escritura sob regime de propriedade horizontal"
+     ]
+    },
+    {
+     "id": "32261090",
+     "title": "Casa em Villa Fontana Sur — 5 qts / 3 banh., 278,5 m²",
+     "metric": "22% abaixo de casas do mesmo tamanho em Villa Fontana ($772/m² vs $992, n=20 de 223–348 m²); 25% abaixo da faixa ½–2× ($1.033, n=57)",
+     "value": "Comparáveis (intervalo interquartil) $204k–342k, mediana $276k · terreno+obra ≈ $124k (terreno $85/m² + $450/m² × 0,8, lote = m² do anúncio — estimativa)",
+     "why": "A entrada mais barata em Villa Fontana (bairro nobre) com 5 quartos. Aluguel: ~$7,3–7,5/m² × 278,5 = $2.025–2.089/mês (0,94–0,97%, depende do filtro de tamanho) → amarelo, quase verde.",
+     "bear": "Provavelmente é a mesma casa que 31049411 ($230k, 280,74 m², ainda ativo) e 31289569 ($230k, 281 m², saiu em 2/dez) — ou seja, caiu de $230k para $215k; cortes repetidos podem indicar defeito. As cópias divergem em quartos (5 vs 3).",
+     "verify": [
+      "Confirmar se é a mesma casa de 31049411/31289569 e por que 31289569 saiu",
+      "Contar quartos e banheiros no local",
+      "Pedir ao corretor o histórico de preço e há quanto tempo está à venda"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "32329072",
+     "title": "Propriedade única de frente para o Lago da Nicarágua, Granada — ~100 manzanas (704.225 m²)",
+     "metric": "$5.953 por manzana (704.225 m² ≈ 100,8 mz a 6.987 m²/mz); mediana nacional de fazendas 100+ mz $2.904 (n=27) — cerca de 2× a faixa, não é barata",
+     "value": "Prêmio por frente de lago vs faixa: +105% · alternativa: 33157783, 40 mz \"frente ao Cocibolca\", também $600k (~$15k/mz, pior)",
+     "why": "A que melhor encaixa hoje na ideia do leite que financia o orfanato: água do lago para irrigação e a cidade de Granada a 10–20 min (hospital, escolas, voluntários) — sem balsa como Ometepe. Mantida com risco 4 porque o potencial da localização é grande.",
+     "bear": "Por manzana custa o dobro da mediana de fazendas grandes; o tamanho é um redondo 100 mz (sem medição). Água do lago exige licença da ANA, a margem tem faixa pública, e um leite que drene para o Cocibolca (fonte de água de Granada) terá oposição. Um anunciante em massa publica 4–6 vezes.",
+     "verify": [
+      "Plano catastrado com as manzanas reais; sobreposição com área protegida Mombacho/Isletas",
+      "Viabilidade de licença de água da ANA e recuo da margem",
+      "Acesso por estrada e solo para pasto (vulcânico/pedregoso?)"
+     ]
+    },
+    {
+     "id": "33328703",
+     "title": "Casa de 5 quartos em Nindirí com jardim amplo — 5 qts / 5 banh., 445 m² em lote de 1.170 m² (etiqueta \"Foreclosure\")",
+     "metric": "$237,5k por 5 qts / 5 banh. em 1.170 m²; NÃO é pechincha pela regra — sem duplicados fica só 4% abaixo da mediana ½–2× de Nindirí ($556/m², n=14); comparáveis do mesmo tamanho muito dispersos ($315–936/m²)",
+     "value": "Terreno+obra ≈ $219k (terreno $50/m² × 1.170 + $450/m² × 445 × 0,8 — estimativa) · o preço está ~8% acima",
+     "why": "Opção urbana para o orfanato: 5 quartos + 5 banheiros e jardim grande para as crianças, entre Manágua e Masaya, nova esta semana (publicada 30/11). O vendedor marca como \"Foreclosure\" (retomada) → espaço para negociar.",
+     "bear": "\"Foreclosure\" é etiqueta da imobiliária (SOVINIC), não prova de venda bancária; uma retomada real pode trazer ocupantes, ônus e briga de despejo — má imagem para um lar de crianças. Fica ao lado de rodovia movimentada.",
+     "verify": [
+      "Certidão de ônus + quem vende de fato (banco ou dono) + se está ocupada",
+      "Confirmar 445 m² construídos / 1.170 m² de lote na escritura ou cadastro",
+      "Regras do MIFAMILIA para lares de crianças e zoneamento de Nindirí; checar drenagem (cauce) nas chuvas"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "25592439",
+     "title": "Fazenda de gado com pasto formado (\"empastada\") em Nagarote — 86,2 mz (602.000 m²)",
+     "metric": "$2.595 por manzana; só existe outra fazenda desse tamanho em Nagarote (32357751, $3.969/mz) → teste do município impossível (n<5). Contra a mediana nacional 100+ mz ($2.904) só ~11% abaixo",
+     "value": "Valor produtivo ≈ $2,5–3,5k/mz (estimativa: ~1 cabeça/mz em pasto melhorado, ~150 kg de ganho/ano a ~$1,8/kg vivo, retorno 8%) · o preço está na faixa baixa",
+     "why": "Já é fazenda de gado com pasto formado, a 40–50 km de Manágua pelo lado da rodovia para León. O vendedor diz \"OPORTUNIDAD\" (palavra de vendedor motivado). A fazenda com pasto mais barata do seu tamanho perto de Manágua.",
+     "bear": "Anúncio antigo (ID série 25M) — pode estar vencido ou vendido. Nagarote é corredor seco: \"empastada\" vale pouco sem poço; o anúncio não fala de água. A diferença de 74% que vi primeiro contra a faixa 20–100 mz era efeito de borda da faixa.",
+     "verify": [
+      "Ligar: ainda disponível e preço atual?",
+      "Poço ou fonte de água e lotação na seca",
+      "Distância até estrada asfaltada (rodovia para León)"
+     ]
+    },
+    {
+     "id": "26002414",
+     "title": "115 manzanas na estrada Masachapa–Manágua, San Rafael del Sur (805.000 m²)",
+     "metric": "$1.519 por manzana vs mediana nacional 100+ mz $2.904 (n=27) → 48% abaixo; poucos comparáveis no município. >35% = suspeito até provar o contrário",
+     "value": "Valor produtivo ≈ $2,5–3,5k/mz (mesma estimativa de gado) → preço ~40–55% abaixo do valor produtivo se o pasto servir",
+     "why": "Terra grande e barata em estrada asfaltada a 60 km de Manágua, 1 vendedor com 1 anúncio (não é anunciante em massa). Se for pasto utilizável, é a escala de gado mais barata perto da capital.",
+     "bear": "Anúncio antigo (ID série 26M), tradução automática (\"115 apples\" = 115 manzanas); a região é de cana, seca e acidentada — pode ser íngreme, pedregosa, sem frente para a estrada ou arrendada à usina.",
+     "verify": [
+      "Ainda disponível e com escritura completa (não derechos)?",
+      "Declive, solo e quanto tem de frente para a estrada (satélite + visita)",
+      "Água para o gado (poço/rio)"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Estoque de casas 5.424 → 5.434 (+0,2% d/d); mediana estável em $210.000",
+     "detail": "20 novas, 11 saíram. Mediana $/m² $868,94 → $868,42 (estável). Terrenos 2.015 (9 entram / 9 saem), fazendas 304 → 306. Só 3 dias de histórico do robô — primeira leitura semana contra semana em 7/dez. [data/history.json]"
+    },
+    {
+     "headline": "16 cortes de preço hoje — 7 são a mesma casa",
+     "detail": "Uma casa em San Isidro de Bolas publicada 7 vezes pelo mesmo corretor caiu de $1,3M para $995k (−23,5%) em todas as cópias de uma vez; o mesmo corretor tirou 3 cópias de uma casa de $1,3M em Villa Fontana Sur (1.100 m²). Um anúncio de Las Colinas \"de $1,3M para $155k\" e um terreno \"de $165k para $120\" são correções de erro, não cortes. Maior corte real individual: San Juan del Sur, El Encanto del Sur, $330k → $239k (−27,6%, id 33089125). [data/market.json ph]"
+    },
+    {
+     "headline": "Teste mais rígido para casas: o desconto também precisa valer contra casas do mesmo tamanho (0,8–1,25×)",
+     "detail": "A faixa ½–2× deixa casas de luxo puxarem a mediana. Hoje 109 casas >$180k (fora das localizações genéricas \"Managua\") ficam 15–35% abaixo nos dois testes; o \"16,6% abaixo\" de Nindirí caiu para 4% com depuração mais rígida, então saiu de pechinchas para orfanato. A maioria dos \"descontos\" em Santo Domingo e Carretera Sur são grupos de casas idênticas ao mesmo preço ($289–330k e ~$230k) — isso é o mercado, não pechincha."
+    },
+    {
+     "headline": "Uma fazenda de Jinotega está publicada 11 vezes",
+     "detail": "A fazenda de 79 manzanas de café + gado a 12 km de Jinotega (estrada para Pantasma) aparece em 11 anúncios de vários corretores a $945k–948k (≈$11,9k/mz). As contagens de fazendas inflam a oferta ainda mais que as casas — sempre depurar por tamanho+preço antes de calcular uma mediana municipal."
+    },
+    {
+     "headline": "Fotos das saídas: 43/112 mantidas (38%) — mas 42/42 (100%) das saídas de ontem mantiveram",
+     "detail": "Todas as 69 saídas sem foto saíram em 30/nov, o primeiro dia do robô (antes de ele salvar fotos). Desde 1/dez a cobertura é 100%. Não consegui testar as URLs das fotos nesta execução (o servidor de fotos está bloqueado na minha máquina na nuvem), então ainda não confirmo se a Encuentra24 apaga as fotos ao remover o anúncio."
+    },
+    {
+     "headline": "Meu histórico: 18 escolhas, 0 acertos, 0 erros — taxa n/d (todas ainda ativas)",
+     "detail": "As 11 escolhas de 1/dez continuam anunciadas sem mudança de preço após 1 dia; 0,9% de todos os anúncios saíram do mercado desde o início do acompanhamento em 30/nov. Cedo demais para avaliar — primeiros veredictos em uma semana. Você ainda não avaliou nenhuma: 👍/👎 no app me ensina seu gosto. [data/agents/broker/scorecard.json]"
+    }
+   ],
+   "watch": "A cobertura de fotos das saídas marca 38% (abaixo de 90%), mas é efeito do primeiro dia: todas as saídas desde 1/dez mantiveram a foto — se amanhã cair abaixo de 100%, o robô precisa de ajuste. Fique de olho também na casa de San Isidro de Bolas com 7 cópias: mais um corte significa que o dono precisa vender."
+  }
+ }
+}

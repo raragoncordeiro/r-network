@@ -1,9 +1,9 @@
 {
  "summary": {
-  "updated": "2026-12-01",
-  "picks": 11,
+  "updated": "2026-12-02",
+  "picks": 18,
   "exited": 0,
-  "active": 11,
+  "active": 18,
   "hits": 0,
   "misses": 0,
   "hit_rate": null,
@@ -11,16 +11,135 @@
   "r_rated": 0,
   "sales_logged": 0,
   "pick_exit_rate": 0,
-  "market_exit_rate": 0.6,
+  "market_exit_rate": 0.9,
   "market_median_days_to_exit": {
-   "terrenos": 1.0,
-   "playa": 1,
+   "terrenos": 1,
+   "playa": 1.0,
    "casas": 1.0,
-   "renta_casas": 1.0,
+   "renta_casas": 1.5,
    "renta_local": 1
   }
  },
  "picks": [
+  {
+   "id": "32427559",
+   "flagged": "2026-12-02",
+   "section": "deals",
+   "title": "Beautiful house, Las Colinas area — 4 bd / 4 ba, 300 m² built on 352.5 m² lot",
+   "cat": "casas",
+   "loc": "Las Colinas, Managua",
+   "price_flag": 230000,
+   "metric": "27% below same-size Las Colinas houses ($767/m² vs median $1,045, n=35 at 240–375 m²); 25% below the ½–2× band ($1,018, n=82)",
+   "risk": 3,
+   "times": 1,
+   "price_now": 230000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "32750178",
+   "flagged": "2026-12-02",
+   "section": "deals",
+   "title": "House in Condominio Tramonto (first entrance, Las Colinas) — 5 bd / 4 ba, 240 m²",
+   "cat": "casas",
+   "loc": "Condominio Tramonto, Las Colinas, Managua",
+   "price_flag": 190000,
+   "metric": "22% below same-size Las Colinas houses ($792/m² vs $1,020, n=38 at 192–300 m²); 22.5% below the ½–2× band ($1,022, n=82)",
+   "risk": 3,
+   "times": 1,
+   "price_now": 190000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "32261090",
+   "flagged": "2026-12-02",
+   "section": "deals",
+   "title": "House in Villa Fontana Sur — 5 bd / 3 ba, 278.5 m²",
+   "cat": "casas",
+   "loc": "Villa Fontana Sur, Managua",
+   "price_flag": 215000,
+   "metric": "22% below same-size Villa Fontana houses ($772/m² vs $992, n=20 at 223–348 m²); 25% below the ½–2× band ($1,033, n=57)",
+   "risk": 3,
+   "times": 1,
+   "price_now": 215000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "32329072",
+   "flagged": "2026-12-02",
+   "section": "orphanage",
+   "title": "Unique property facing Lake Nicaragua, Granada — ~100 manzanas (704,225 m²)",
+   "cat": "fincas",
+   "loc": "Granada (lakeshore, likely Asese area)",
+   "price_flag": 600000,
+   "metric": "$5,953 per manzana (704,225 m² ≈ 100.8 mz at 6,987 m²/mz); national 100+ mz median $2,904 (n=27) — about 2× the band, not cheap",
+   "risk": 4,
+   "times": 1,
+   "price_now": 600000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "33328703",
+   "flagged": "2026-12-02",
+   "section": "orphanage",
+   "title": "5-bedroom house in Nindirí with large garden — 5 bd / 5 ba, 445 m² on 1,170 m² lot (tagged \"Foreclosure\")",
+   "cat": "casas",
+   "loc": "Nindirí, Masaya",
+   "price_flag": 237500,
+   "metric": "$237.5k for 5 bd / 5 ba on 1,170 m²; NOT a rule deal — after dedupe only 4% below Nindirí's ½–2× median ($556/m², n=14); same-size comps too spread ($344–950/m²)",
+   "risk": 3,
+   "times": 1,
+   "price_now": 237500,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "25592439",
+   "flagged": "2026-12-02",
+   "section": "fincas",
+   "title": "Cattle finca with planted pasture (\"ganadera empastada\"), Nagarote — 86.2 mz (602,000 m²)",
+   "cat": "fincas",
+   "loc": "Nagarote, León",
+   "price_flag": 223600,
+   "metric": "$2,595 per manzana; only 1 other Nagarote finca of this size (32357751, $3,969/mz) → municipio test impossible (n<5). Vs national 100+ mz median $2,904 only ~11% below",
+   "risk": 4,
+   "times": 1,
+   "price_now": 223600,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "26002414",
+   "flagged": "2026-12-02",
+   "section": "fincas",
+   "title": "115 manzanas on the Masachapa–Managua road, San Rafael del Sur (805,000 m²)",
+   "cat": "fincas",
+   "loc": "San Rafael del Sur, Managua",
+   "price_flag": 175000,
+   "metric": "$1,519 per manzana vs national 100+ mz median $2,904 (n=27) → 48% below; municipio comps thin. >35% = suspicious until proven",
+   "risk": 4,
+   "times": 1,
+   "price_now": 175000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
   {
    "id": "32454725",
    "flagged": "2026-12-01",
@@ -35,7 +154,7 @@
    "price_now": 185000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -52,7 +171,7 @@
    "price_now": 194000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -69,7 +188,7 @@
    "price_now": 193000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -86,7 +205,7 @@
    "price_now": 235000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -103,7 +222,7 @@
    "price_now": 195000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -120,7 +239,7 @@
    "price_now": 550000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -137,7 +256,7 @@
    "price_now": 950000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -154,7 +273,7 @@
    "price_now": 290000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -171,7 +290,7 @@
    "price_now": 65000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -188,7 +307,7 @@
    "price_now": 437500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -205,7 +324,7 @@
    "price_now": 3200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   }
  ]

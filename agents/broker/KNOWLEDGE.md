@@ -7,6 +7,9 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-01: heavy cross-posting — 2,006 of 4,765 casas with m² share exact price+m²+barrio with another listing (539 clusters, 1,467 extra copies ≈31%). Always dedupe before medians; same house via 2–4 agents is normal. [data/market.json]
 - 2026-12-01: `loc` is coarse and sometimes wrong: "Ciudad Managua"/"Managua" are catch-alls (titles show Nindirí, Ticuantepe, León listings inside them); "Altagracia" mixes Barrio Altagracia (Managua) with Altagracia, Ometepe. Never use generic locs at barrio level; check the title for another town. [data/market.json]
 - 2026-12-01: house `m2` is often the LOT, not built area — the 1% rule (rent/m² × m²) shows green on most big-lot houses. Cross-check with bedroom-matched rents (same barrio, same bd, n≥5); that usually drops 1 colour. Price ≤$180k comparisons vs municipio give fake 70–85% "discounts" (poor barrios vs Managua median) — ignore them. [data/market.json]
+- 2026-12-02: same-size clusters set the price. Santo Domingo 330–376 m² houses ask $289–330k, Carretera Sur 400–420 m² ask ~$225–250k, Las Colinas 300 m² ask $250–258k (many agents, same houses). A barrio-median "discount" that is just the cheapest copy of such a cluster is a negotiation anchor, not a deal. [data/market.json, Devil's Advocate check]
+- 2026-12-02: one agent (Edmundo Delgadillo, ~2,000 listings) moves prices on all copies at once: a San Isidro de Bolas house cut $1.3M → $995k on 7 copies the same day; 3 copies of a $1.3M Villa Fontana Sur house removed together. Count bulk-poster moves as ONE event in "price cuts". [data/market.json ph]
+- 2026-12-02: fincas are cross-posted even more than houses — a 79-mz Jinotega coffee+cattle finca appears in 11 listings at $945–948k; the 100-mz Granada lakefront in 4–6. Old IDs (25M/26M series) mean years-old listings: call before trusting. [data/market.json]
 
 ## Barrios to watch
 - 2026-12-01 gross rent yield (median rent ×12 ÷ median ask, estimate): Carretera a Masaya 10.2%, Carretera Sur 8.1%, Veracruz 7.9%, Las Colinas ~7.2–7.4%, Villa Fontana 6.9%, Santo Domingo ~6.0%; San Juan del Sur 2.2% (only 7 house rentals). Bolonia 19% is distorted — houses there rent as offices. [data/market.json]
@@ -14,10 +17,12 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 ## Fincas (price per manzana, water, regions)
 - 2026-12-01: $/manzana falls hard with size — median <5 mz $65.2k (n=64), 5–20 mz $26.1k (n=55), 20–100 mz $10.1k (n=42), 100+ mz $2,977 (n=31). Always compare fincas within a size band, not the raw municipio median. [data/market.json]
 - 2026-12-01: water keyword "agua" falsely matches "Man**agua**" — match whole words only (pozo, río, quebrada, ojo de agua, river, well). Only ~5 fincas have detail text (`f`), so water is mostly title-only. [Inspector check]
+- 2026-12-02: size-band edges distort finca discounts: an 86-mz finca is 74% below the 20–100 mz median ($9,981) but only 11% below the 100+ median ($2,904). Report both when a finca is within ~20% of a band edge. [data/market.json]
 
 ## Orphanage candidates (shortlist, with status)
 - Ometepe finca, 22 manzanas (R liked it; idea: irrigated dairy funds the orphanage).
 - 2026-12-01: Ometepe on the robot = `islas` category (Moyogalpa/Altagracia). 32333825: 22.7 mz lakeside multi-unit, $950k ($41.9k/mz) — likely the one R liked. 32333875: 66.6 mz lakefront, $550k ($8,259/mz), no buildings. Bolonia 7-bd house 31987373 $290k = city option.
+- 2026-12-02: Granada lakefront finca 32329072, ~100 mz on Lake Nicaragua, $600k ($5,953/mz, 2× big-finca median) — lake water + city; verify ANA permit, shoreline setback, Mombacho/Isletas overlap. City option: Nindirí 5bd/5ba on 1,170 m² (33328703, $237.5k, agency "Foreclosure" tag).
 
 ## Agents / sellers
 
@@ -27,6 +32,7 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 
 ## Broker rules I changed (date · rule · evidence)
 - 2026-12-01 · Discounts >35% below comps are treated as suspicious until verified (m² land vs construction, typos, derechos) · day-1 picks were 36–48% below, which is more often a data issue than a real deal.
+- 2026-12-02 · House deals must ALSO be ≥15% below same-size comps (0.8–1.25× m², n≥5) on top of R's ½–2× rule; dedupe on price rounded to $1k + m² rounded to 10 · Devil's Advocate showed luxury stock and multi-posted houses inflate the ½–2× median; Nindirí's "16.6% below" fell to 4% after stricter dedupe.
 
 ## Model trial
 - 2026-12-02: Fable 5.2 trial cancelled — that model needs usage credits on R's plan, so the run was blocked and the task switched off. Back on Opus 5.5 (R's choice). IQ now comes from the playbook, devil's advocate, scorecard and R's ratings.
