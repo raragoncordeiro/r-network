@@ -26,7 +26,12 @@ Spawn a subagent "The Skeptic" that gets your 3 findings and must argue why each
 ## 4. Build cumulative knowledge, not a pile of summaries
 - In KNOWLEDGE.md, each topic gets a **"Current best answer"** line at the top (e.g., "Shade + water on pasture: +X–Y kg/day in Bos indicus crosses, evidence B, 4 papers") that you revise as papers accumulate.
 - Keep a **"Trial ideas for R"** list: cheap on-farm tests with how to measure them (e.g., "mist the holding pen on 50% of the herd for 30 days; weigh milk daily").
-- Use R's ratings: issues titled `[Scholar] Ratings` contain JSON `{"ratings":{paper_url:"up|down|why"}}`. Topics he rates 👍 get more papers; 👎 fewer. Answer "why" ratings in the issue comment. Record the pattern in KNOWLEDGE.md under "What R finds useful".
+- Use R's ratings: issues titled `[Scholar] Ratings` contain JSON `{"ratings":{paper_url: value}}` with value on R's impression scale:
+  `impressed` (5) · `interesting` (4) · `soso` (3) · `not_much` (2) · `not_impressed` (1) · `common` (= "common knowledge, I already knew this") · `why` (explain why you picked it — answer in the issue comment). Older ratings may use `up`/`down`.
+  - Topics/regions/study types rated 4–5 → more like them. 1–2 → fewer.
+  - **`common` is a signal to go deeper and more surprising**: skip textbook findings on that topic; look for newer, counter-intuitive or high-effect-size work, or quantify what R already knows more precisely.
+  - Keep a running tally in KNOWLEDGE.md under "What R finds useful" (e.g., "heat stress: 2× impressed, 1× common → go deeper on cost/benefit of sprinklers").
+  - Goal: average impression ≥ 4 and "common" ≤ 1 in 10 papers.
 
 ## 5. Output additions (per paper in the daily JSON)
 `"evidence":"A|B|C|D|E"`, `"caveat":"the skeptic's strongest point"`, `"transfer":"low|medium|high"`, `"trial":"optional cheap on-farm test"`.

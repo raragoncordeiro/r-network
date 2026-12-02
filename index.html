@@ -250,6 +250,8 @@ body.arq #langSel,body.cmd #langSel{display:flex}
 /* ===== R∞ MI EQUIPO ===== */
 /* oficina 3D, en vivo, niveles, reunión, chat */
 .rate{display:flex;gap:6px;margin-top:8px}.rate button{flex:1;background:var(--abg);border:1px solid var(--aline);color:var(--atxt);border-radius:8px;padding:7px 4px;font-size:12px}
+.impq{font-size:11px;color:var(--amut);margin-top:10px;text-transform:uppercase;letter-spacing:.6px}
+.rate.imp{flex-wrap:wrap}.rate.imp button{flex:1 1 30%;font-size:11.5px}.rate.imp button.wide{flex:1 1 45%}
 .rate button.on{background:var(--terra);color:#1a0f0a;border-color:var(--terra);font-weight:700}
 .fmwrap{border-color:#e3b34155;background:linear-gradient(180deg,#e3b3410d,var(--acard) 120px)}
 .fm{border:1px solid #e3b34140;border-radius:12px;overflow:hidden;margin-top:10px;background:var(--abg)}
@@ -531,7 +533,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-02-4';
+  const APP_VER = '2026-12-02-5';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1092,6 +1094,9 @@ async function renderHoy(){
 // ---- calificaciones de R (entrenan a los agentes) ----
 const RT = {up:['👍 Ganga real','👍 Real deal','👍 Oportunidade real'], down:['👎 No me sirve','👎 Not for me','👎 Não serve'], why:['🤔 ¿Por qué?','🤔 Why?','🤔 Por quê?'],
   pup:['👍 Útil','👍 Useful','👍 Útil'], pdown:['👎 No útil','👎 Not useful','👎 Não útil'],
+  imp5:['🤩 Me impresionó','🤩 Impressed','🤩 Me impressionou'], imp4:['🙂 Interesante','🙂 Interesting','🙂 Interessante'], imp3:['😐 Normal','😐 So-so','😐 Normal'],
+  imp2:['🙁 Poco','🙁 Not much','🙁 Pouco'], imp1:['👎 Nada impresionado','👎 Not impressed','👎 Nada impressionado'], common:['📚 Ya lo sabía (común)','📚 Common knowledge','📚 Já sabia (comum)'],
+  impQ:['¿Qué tanto te impresionó?','How impressed were you?','Quanto te impressionou?'],
   send:['Enviar {n} calificaciones a {a} (GitHub → Submit)','Send {n} ratings to {a} (GitHub → Submit)','Enviar {n} avaliações para {a} (GitHub → Submit)'],
   sent:['✓ Enviadas. Las lee en su próxima corrida.','✓ Sent. It reads them on its next run.','✓ Enviadas. Lê na próxima execução.'],
   risk:['Riesgo','Risk','Risco'], bear:['😈 Abogado del diablo','😈 Devil\u2019s advocate','😈 Advogado do diabo'], verify:['Verificar antes de visitar','Verify before visiting','Verificar antes de visitar'], value:['Valor','Value','Valor'],
@@ -1100,6 +1105,10 @@ const RT = {up:['👍 Ganga real','👍 Real deal','👍 Oportunidade real'], do
   evidence:['Evidencia','Evidence','Evidência'], caveat:['🧐 El escéptico','🧐 The skeptic','🧐 O cético'], trial:['🧪 Prueba en tu finca','🧪 Test on your farm','🧪 Teste na sua fazenda']};
 const rt = k => RT[k][L3.indexOf(lang())];
 function rateRow(store, key, kind){
+  if (kind === 'paper') { const R = ld(store, {}), cur = R[key] && R[key].r;
+    const b = (v, l, cls) => '<button class="' + (cls || '') + (cur === v ? ' on' : '') + '" data-v="' + v + '">' + rt(l) + '</button>';
+    return '<div class="impq">' + rt('impQ') + '</div><div class="rate imp" data-store="' + store + '" data-key="' + esc(key) + '">' +
+      b('impressed','imp5') + b('interesting','imp4') + b('soso','imp3') + b('not_much','imp2') + b('not_impressed','imp1') + b('common','common','wide') + b('why','why','wide') + '</div>'; }
   const R = ld(store, {}), cur = R[key] && R[key].r, ks = kind === 'paper' ? [['up','pup'],['down','pdown'],['why','why']] : [['up','up'],['down','down'],['why','why']];
   return '<div class="rate" data-store="' + store + '" data-key="' + esc(key) + '">' + ks.map(([v,l]) => '<button class="' + (cur === v ? 'on' : '') + '" data-v="' + v + '">' + rt(l) + '</button>').join('') + '</div>';
 }
