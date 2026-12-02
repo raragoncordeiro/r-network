@@ -465,10 +465,10 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <section id="c-scholar" class="cview"><div id="cSDays" class="achips"></div><div id="cScholar"></div></section>
 <section id="c-team" class="cview"><div id="cTeam"></div></section>
 <nav id="cmdNav">
+  <button data-c="team"><b>🏢</b>Oficina</button>
   <button data-c="hoy" class="on"><b>🧭</b>Hoy</button>
   <button data-c="broker"><b>📈</b>Broker</button>
   <button data-c="scholar"><b>📚</b>Papers</button>
-  <button data-c="team"><b>👥</b>Equipo</button>
 </nav>
 <nav id="arqNav">
   <button data-a="casa" class="on"><b>🏡</b>Casa</button>
@@ -961,7 +961,7 @@ const REPO = 'raragoncordeiro/r-network';
 const L3 = ['es','en','pt'];
 const lang = () => { const l = ld('arq.lang', 'es'); return L3.includes(l) ? l : 'es'; };
 const T = {
- hoy:['Hoy','Today','Hoje'], broker:['Broker','Broker','Broker'], scholar:['Papers','Papers','Papers'], team:['Equipo','Team','Equipe'],
+ hoy:['Hoy','Today','Hoje'], broker:['Broker','Broker','Broker'], scholar:['Papers','Papers','Papers'], team:['Oficina','Office','Escritório'],
  chiefSays:['🧭 The Chief','🧭 The Chief','🧭 The Chief'], top:['Lo más importante hoy','Top things today','O mais importante hoje'],
  answers:['💬 Respuestas a tus preguntas','💬 Answers to your questions','💬 Respostas às suas perguntas'], tomorrow:['Mañana','Tomorrow','Amanhã'],
  ask:['💬 Hablar con The Chief','💬 Talk to The Chief','💬 Falar com The Chief'],
@@ -994,7 +994,7 @@ const AG = {
  scholar:{e:'📚', n:'The Scholar', job:['Papers de ganadería','Cattle research papers','Artigos de pecuária'], when:'7:40 AM', kb:'agents/scholar/KNOWLEDGE.md', idx:'data/agents/scholar/index.json', list:'days', tab:'scholar'},
  chief:{e:'🧭', n:'The Chief', job:['Jefe de gabinete','Chief of staff','Chefe de gabinete'], when:'12:10 PM', kb:'agents/chief/LOG.md', idx:'data/agents/chief/index.json', list:'days', tab:'hoy'}
 };
-let cView = ld('cmd.view', 'hoy'), IDX = {}, day = {broker:null, scholar:null, chief:null};
+let cView = ld('cmd.view', 'team'), IDX = {}, day = {broker:null, scholar:null, chief:null};
 async function idx(a, force){ if (!IDX[a] || force) { try { IDX[a] = await getJ(AG[a].idx); } catch(e) { IDX[a] = {days:[], lessons:[]}; } } return IDX[a]; }
 async function dayFile(a, d){ return getJ('data/agents/' + a + '/' + d + '.json'); }
 const chipRow = (items, cur) => items.map(x => '<button class="achip' + (x.id === cur ? ' on' : '') + '" data-d="' + esc(x.id) + '">' + esc(x.lbl) + '</button>').join('');
@@ -1058,18 +1058,102 @@ async function renderScholar(){
   box.innerHTML = h; bindAsk('Scholar');
 }
 async function renderTeam(){
-  const box = $('cTeam'); let chief = null;
-  const I = await idx('chief'); if (I.days.length) { try { chief = await dayFile('chief', I.days[0].date); } catch(e) {} }
-  const st = {}; ((chief && chief.team) || []).forEach(x => st[x.agent] = x);
-  const rows = await Promise.all(Object.keys(AG).map(async a => { const X = await idx(a); const list = X[AG[a].list] || []; return [a, list[0] ? list[0].date : null, list.length]; }));
-  box.innerHTML = rows.map(([a, last, n]) => { const A = AG[a], s = st[a];
-    return '<div class="ac" data-ag="' + a + '" style="cursor:pointer"><h3>' + A.e + ' ' + A.n + ' <span>' + (s ? t(s.status) : (last ? t('ok') : t('late'))) + '</span></h3>' +
-      '<div style="font-size:14px;font-weight:600">' + esc(A.job[L3.indexOf(lang())]) + '</div>' +
-      '<div style="font-size:12px;color:var(--amut);margin-top:4px">' + t('runs') + ': ' + A.when + ' · ' + t('last') + ': ' + (last ? esc(fmtD(last)) : '—') + ' · ' + n + '</div>' +
-      (s && s.note ? '<div style="font-size:13px;margin-top:6px">' + esc(s.note) + '</div>' : '') +
-      '<div class="links" style="margin-top:6px"><a href="https://github.com/' + REPO + '/blob/main/' + A.kb + '" target="_blank" rel="noopener">' + t('notebook') + '</a></div></div>'; }).join('');
-  box.querySelectorAll('[data-ag]').forEach(c => c.onclick = e => { if (e.target.tagName === 'A') return; const A = AG[c.dataset.ag];
-    if (A.sec) { goTo('arq'); return; } cView = A.tab; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); });
+  const box = $('cTeam');
+  const LI = L3.indexOf(lang());
+  const OT = {
+    title:['La oficina de R','R’s office','O escritório de R'], tap:['Toca un agente para ver qué está diciendo','Tap an agent to see what it’s saying','Toque num agente para ver o que ele está dizendo'],
+    dept:{chief:['Dirección','Leadership','Direção'], builder:['Arquitectura','Architecture','Arquitetura'], broker:['Bienes raíces','Real estate','Imóveis'], scholar:['Investigación','Research','Pesquisa']},
+    says:['💬 Lo que dice hoy','💬 What it says today','💬 O que diz hoje'], latest:['Lo último que trabajó','Latest work','Último trabalho'],
+    openArea:['Abrir su área →','Open its area →','Abrir a área →'], talk:['Hablar con él','Talk to it','Falar com ele'],
+    talkPh:['Escribe una pregunta u orden para este agente…','Write a question or order for this agent…','Escreva uma pergunta ou ordem para este agente…'],
+    silent:['Todavía no ha dicho nada hoy.','Nothing said yet today.','Ainda não disse nada hoje.']
+  };
+  const ot = k => OT[k][LI];
+  // ---- datos de cada agente ----
+  const info = {builder:{}, broker:{}, scholar:{}, chief:{}};
+  try { const A = await getJ('data/arq/index.json'); const l = A.lessons && A.lessons[0]; if (l) { const x = loc(l); info.builder = {date:l.date, says:x.hook, items:A.lessons.slice(0,3).map(z => loc(z).title)}; } } catch(e) {}
+  for (const a of ['broker','scholar','chief']) {
+    const I = await idx(a); if (!I.days.length) continue; const d = I.days[0].date;
+    try { const X = loc(await dayFile(a, d)); info[a].date = d;
+      if (a === 'broker') { info[a].says = X.hook; info[a].items = (X.deals || []).slice(0,3).map(z => z.title + (z.price ? ' · $' + Math.round(z.price).toLocaleString('en-US') : '') + (z.metric ? ' · ' + z.metric : '')); }
+      if (a === 'scholar') { info[a].says = X.hook; info[a].items = (X.papers || []).map(p => (p.impact && p.impact.result ? p.impact.result + ' — ' : '') + p.title); }
+      if (a === 'chief') { info[a].says = X.hello; info[a].items = (X.top || []).map(z => z.title); info[a].team = X.team || []; }
+    } catch(e) {}
+  }
+  const st = {}; (info.chief.team || []).forEach(x => st[x.agent] = x.status);
+  const today = new Date().toLocaleDateString('en-CA', {timeZone:'America/New_York'});
+  const statusOf = a => st[a] || (info[a].date ? (info[a].date === today ? 'ok' : 'late') : 'late');
+  const SC = {ok:'#6fbf73', late:'#e3b341', problem:'#ef5350'};
+  // ---- dibujo ----
+  const AV = {
+    chief:  {x:180, y:92,  s:1.25, shirt:'#1d2b3a', acc:'#e3b341', screen:'#d9774a', e:'🧭'},
+    builder:{x:62,  y:258, s:1,    shirt:'#9a6434', acc:'#f2c230', screen:'#6fbf73', e:'🏗️'},
+    broker: {x:180, y:258, s:1,    shirt:'#2b2f3a', acc:'#d93b3b', screen:'#7fb2c8', e:'📈'},
+    scholar:{x:298, y:258, s:1,    shirt:'#3e5a44', acc:'#ecebe4', screen:'#e3b341', e:'📚'}
+  };
+  let sel = window._officeSel || 'chief';
+  function person(a){
+    const P = AV[a], s = P.s, x = P.x, y = P.y, on = a === sel, stc = SC[statusOf(a)];
+    let g = `<g class="agent" data-a="${a}" style="cursor:pointer" transform="translate(${x},${y}) scale(${s})">`;
+    g += `<ellipse cx="0" cy="44" rx="58" ry="9" fill="#000" opacity=".25"/>`;
+    if (on) g += `<rect x="-58" y="-58" width="116" height="112" rx="14" fill="none" stroke="var(--terra)" stroke-width="2" stroke-dasharray="4 3"/>`;
+    // silla
+    g += `<rect x="-17" y="-20" width="34" height="34" rx="8" fill="#2a2a2a"/>`;
+    // cuerpo
+    g += `<path d="M-20,14 Q-20,-8 0,-10 Q20,-8 20,14 Z" fill="${P.shirt}"/>`;
+    if (a === 'broker' || a === 'chief') g += `<path d="M-3,-9 L3,-9 L1.5,10 L0,13 L-1.5,10 Z" fill="${P.acc}"/><path d="M-6,-10 L0,-3 L6,-10" fill="none" stroke="#f4f1ea" stroke-width="2"/>`;
+    // cabeza
+    g += `<circle cx="0" cy="-22" r="11" fill="#c58c5c"/>`;
+    if (a === 'builder') g += `<path d="M-13,-25 Q0,-42 13,-25 Z" fill="${P.acc}"/><rect x="-15" y="-26" width="30" height="3" rx="1.5" fill="${P.acc}"/>`;
+    else g += `<path d="M-11,-25 Q-10,-36 0,-35 Q10,-36 11,-25 Q6,-31 0,-30 Q-6,-31 -11,-25 Z" fill="${a === 'scholar' ? '#8a8a8a' : '#2b1d14'}"/>`;
+    if (a === 'scholar') g += `<circle cx="-4.5" cy="-22" r="3.5" fill="none" stroke="#ecebe4" stroke-width="1.3"/><circle cx="4.5" cy="-22" r="3.5" fill="none" stroke="#ecebe4" stroke-width="1.3"/><line x1="-1" y1="-22" x2="1" y2="-22" stroke="#ecebe4" stroke-width="1.3"/>`;
+    else g += `<circle cx="-4" cy="-22" r="1.3" fill="#1a0f0a"/><circle cx="4" cy="-22" r="1.3" fill="#1a0f0a"/>`;
+    g += `<path d="M-3.5,-17 Q0,-14.5 3.5,-17" fill="none" stroke="#1a0f0a" stroke-width="1.1"/>`;
+    // escritorio
+    g += `<rect x="-48" y="10" width="96" height="10" rx="2" fill="#8d5a2e"/><rect x="-44" y="20" width="88" height="22" fill="#6e4520"/>`;
+    g += `<rect x="-14" y="27" width="28" height="9" rx="1.5" fill="#e3b341"/><text x="0" y="34" font-size="6" text-anchor="middle" fill="#1a0f0a" font-weight="800">${AG[a].n.replace('The ','').toUpperCase()}</text>`;
+    // monitor
+    g += `<rect x="22" y="-14" width="26" height="18" rx="2" fill="#111"/><rect x="24" y="-12" width="22" height="14" rx="1" fill="${P.screen}" class="glow"/><rect x="33" y="4" width="4" height="6" fill="#333"/>`;
+    // objetos
+    if (a === 'scholar') g += `<rect x="-44" y="2" width="20" height="4" fill="#d9774a"/><rect x="-42" y="-2" width="18" height="4" fill="#7fb2c8"/><rect x="-43" y="-6" width="19" height="4" fill="#6fbf73"/>`;
+    if (a === 'builder') g += `<path d="M-44,10 L-30,10 L-37,-2 Z" fill="#cfc6b0"/><line x1="-44" y1="10" x2="-37" y2="-2" stroke="#9a6434"/>`;
+    if (a === 'broker') g += `<polyline points="25,0 30,-5 35,-3 40,-9 45,-10" fill="none" stroke="#0b6" stroke-width="1.5"/>`;
+    if (a === 'chief') g += `<circle cx="-36" cy="4" r="6" fill="#ecebe4"/><text x="-36" y="7" font-size="8" text-anchor="middle">🧭</text>`;
+    // estado + burbuja
+    g += `<circle cx="44" cy="-40" r="5" fill="${stc}" stroke="#0f1210" stroke-width="1.5"/>`;
+    if (info[a].says) g += `<g class="bub"><path d="M-36,-62 h46 a6,6 0 0 1 6,6 v10 a6,6 0 0 1 -6,6 h-30 l-8,7 l1,-7 h-9 a6,6 0 0 1 -6,-6 v-10 a6,6 0 0 1 6,-6 z" fill="#ecebe4"/><text x="-13" y="-48" font-size="10" text-anchor="middle">💬 …</text></g>`;
+    return g + '</g>';
+  }
+  const dept = (a, x) => `<text x="${x}" y="326" font-size="10" text-anchor="middle" fill="var(--amut)" font-weight="700" letter-spacing=".6">${OT.dept[a][LI].toUpperCase()}</text>`;
+  let svg = `<svg viewBox="0 0 360 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Helvetica,sans-serif" style="width:100%;display:block">
+    <defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2420"/><stop offset="1" stop-color="#121714"/></linearGradient></defs>
+    <rect width="360" height="340" fill="url(#wall)"/>
+    <rect x="0" y="180" width="360" height="160" fill="#16120e"/>
+    ${[0,1,2,3,4,5,6,7,8].map(i => `<line x1="${i*45}" y1="180" x2="${i*45 - 40}" y2="340" stroke="#221a14" stroke-width="1"/>`).join('')}
+    <rect x="18" y="30" width="70" height="48" rx="3" fill="#24374a" stroke="#3a3127" stroke-width="3"/><line x1="53" y1="30" x2="53" y2="78" stroke="#3a3127" stroke-width="2"/><line x1="18" y1="54" x2="88" y2="54" stroke="#3a3127" stroke-width="2"/>
+    <rect x="272" y="30" width="70" height="48" rx="3" fill="#24374a" stroke="#3a3127" stroke-width="3"/><line x1="307" y1="30" x2="307" y2="78" stroke="#3a3127" stroke-width="2"/><line x1="272" y1="54" x2="342" y2="54" stroke="#3a3127" stroke-width="2"/>
+    <rect x="10" y="148" width="14" height="32" fill="#5a3d22"/><circle cx="17" cy="142" r="14" fill="#2f6b3a"/><circle cx="10" cy="134" r="9" fill="#3f8a4a"/>
+    <rect x="336" y="148" width="14" height="32" fill="#5a3d22"/><circle cx="343" cy="142" r="14" fill="#2f6b3a"/><circle cx="350" cy="134" r="9" fill="#3f8a4a"/>
+    <path d="M180,176 V184 M62,184 H298 M62,184 V198 M180,184 V198 M298,184 V198" stroke="var(--terra)" stroke-width="1.5" fill="none" stroke-dasharray="3 3" opacity=".7"/>
+    ${dept('chief', 180).replace('y="326"', 'y="170"')}
+    ${person('chief')}${person('builder')}${person('broker')}${person('scholar')}
+    ${dept('builder', 62)}${dept('broker', 180)}${dept('scholar', 298)}
+  </svg>`;
+  const I = info[sel], A = AG[sel], s = statusOf(sel);
+  const panel = `<div class="ac"><h3>${A.e} ${esc(A.n)} · ${esc(OT.dept[sel][LI])} <span>${t(s)}</span></h3>
+    <div style="font-size:11px;color:var(--amut);margin-bottom:6px">${t('runs')}: ${A.when}${I.date ? ' · ' + t('last') + ': ' + esc(fmtD(I.date)) : ''}</div>
+    <div class="hook" style="margin-top:4px;cursor:default"><small>${ot('says')}</small><p>${esc(I.says || ot('silent'))}</p></div>
+    ${I.items && I.items.length ? `<div style="margin-top:10px"><div style="font-size:11px;color:var(--amut);text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px">${ot('latest')}</div>${I.items.map(x => `<div class="zrow" style="cursor:default">• ${esc(x)}</div>`).join('')}</div>` : ''}
+    <button class="abtn full" id="oOpen">${ot('openArea')}</button>
+    <textarea class="atext" id="oAsk" placeholder="${esc(ot('talkPh'))}" style="margin-top:10px"></textarea>
+    <button class="abtn gh full" id="oSend">💬 ${ot('talk')} (GitHub → Submit)</button>
+    <div class="links" style="margin-top:6px"><a href="https://github.com/${REPO}/blob/main/${A.kb}" target="_blank" rel="noopener">${t('notebook')}</a></div></div>`;
+  box.innerHTML = `<style>#cTeam .glow{animation:oglow 2.4s ease-in-out infinite}#cTeam .bub{animation:obub 2s ease-in-out infinite}@keyframes oglow{50%{opacity:.55}}@keyframes obub{50%{transform:translateY(-2px)}}</style>
+    <div style="border-radius:14px;overflow:hidden;border:1px solid var(--aline);margin-top:10px">${svg}</div>
+    <div style="font-size:11px;color:var(--amut);text-align:center;margin-top:6px">${ot('tap')} · 🟢 ${t('ok').replace('✅ ','')} · 🟡 ${t('late').replace('⏳ ','')}</div>${panel}`;
+  box.querySelectorAll('.agent').forEach(g => g.onclick = () => { window._officeSel = g.dataset.a; renderTeam(); });
+  $('oOpen').onclick = () => { if (A.sec) goTo('arq'); else { cView = A.tab; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); } };
+  $('oSend').onclick = () => { const q = $('oAsk').value.trim(); if (!q) return; const tag = {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar'}[sel]; issue('[' + tag + '] ' + q.slice(0, 80), q); };
 }
 window.cmdRender = async function(force){
   if (force) IDX = {};
