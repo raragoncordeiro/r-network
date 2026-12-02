@@ -1,126 +1,127 @@
 {
  "date": "2026-12-02",
- "hello": "Hey R, here's what I have for you today: a Florida herd of 6,503 cows shows AI on cows seen in heat gets 64% pregnant vs 28% with blind timed AI — stop wasting semen, keep the bulls. For the orphanage, The Broker found 100 lakefront manzanas next to Granada at $600k ($5,953/mz, 28% cheaper per manzana than yesterday's Ometepe and no ferry). And The Builder says a ~$67 moisture meter stops every door from jamming. Your order is in: The Scholar now covers water, soils, grasses, vet and supplements.",
+ "run": "RUN #4 (issue #4, focus: 3 pre-research items per agent for tomorrow — daily)",
+ "hello": "Hey R, here's what I have for you today (rebuilt after your ⟳ run): 90 kg of nitrogen per ha on Brachiaria took beef gain from 514 to 769 kg/ha (+50%, ~2.8 kg of live weight per kg N). A $150–400 trough filled from the same pond gave +29% daily gain vs cattle drinking in the pond. And The Broker caught that the $230k Las Colinas 'deal' is probably one house posted 13 times — only 8–11% off, not 27%. Your standing order is live: every agent now prepares 3 pre-research items each day for the next day.",
  "top": [
   {
    "agent": "scholar",
-   "title": "AI only on cows seen in heat: 64% vs 28%",
-   "text": "31 years, 6,503 Angus×Brahman cows: inseminating after a detected heat got 64.1% pregnant vs 28.1% with timed AI; high-Brahman cows only 37% per AI. With clean-up bulls every group still ended ~88% pregnant. Heat patches/tail paint cost a few dollars per cow (estimate) — semen on non-cycling cows is the real waste. Next season at Aposentillo and La Cruz: patch, inseminate only cows in heat, breeding-soundness exam on the bulls.",
+   "title": "Nitrogen on Brachiaria: +50% beef per hectare",
+   "text": "Systematic review (34 studies, mostly tropical Brazil + Costa Rica/Honduras): 0 → 90 kg N/ha raised gain from 514 to 769 kg/ha (~2.8 kg live weight per kg N, calculation). At $1.5–2/kg live (estimate) that is ~$380–510/ha extra for ~$110–150/ha of urea (estimate). The gain comes from carrying more animals, so you need the cattle and the rain: La Cruz yes, Aposentillo only in the rainy season.",
    "go": "scholar",
-   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9733534"
+   "ref": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1187650/1/Effects-nitrogen-fertilization-forage-2026.pdf"
+  },
+  {
+   "agent": "scholar",
+   "title": "Trough instead of pond: +29% daily gain",
+   "text": "Brazil South, 48 steers, 90 days: a 500 L trough with float valve fed from the same pond → 0.44 vs 0.34 kg/day, +8.8 kg per steer. Cost ~$150–400 per watering point (estimate). The Broker adds the legal side: irrigating under 3 ha (or <3,000 m³/month) needs only a municipal authorization; farms over 20 ha need an ANA concession (Ley 620 regulation, Art. 77–78). And at La Cruz, ticks: each semi-engorged tick ≈ −34 g gain per 28 days (Mexico, n=31).",
+   "go": "scholar",
+   "ref": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2021.616904/full"
   },
   {
    "agent": "broker",
-   "title": "Orphanage: 100 mz on Lake Nicaragua, Granada — $600k",
-   "text": "$5,953/mz vs $8,259/mz for yesterday's Ometepe 66.6 mz (−28%), with Granada city 10–20 min away and no ferry. But it is ~2× the national median for 100+ mz fincas ($2,904/mz) and a dairy draining into Cocibolca needs an ANA water permit and shoreline setback. Before any visit: plano catastrado, protected-area overlap, ANA permit.",
+   "title": "Las Colinas $230k: probably 1 house, 13 listings",
+   "text": "Same size, same barrio: 12 copies at $258k and 1 at $250k → real discount 8–11%, not 27%. Use $230k as your negotiation anchor. New land+build check ($450–800/m², sourced): the Managua picks ask 4–9% above land + new build at $800/m²; the Nindirí 5-bedroom orphanage option ($237.5k) asks ~30% below.",
    "go": "broker",
-   "ref": "32329072"
-  },
-  {
-   "agent": "builder",
-   "title": "Build doors at 14–15% moisture, not the US 6–8%",
-   "text": "Chinandega's air (~77% humidity) puts wood near 14–15%, the Caribbean ~17% (estimate from USDA tables). Wood dried to a US spec swells and jams in the rains. A C$2,465 pin meter (~$67, estimate) — measure 3 boards per batch before cutting; this applies to every orphanage and worker-housing door, lakefront Granada included.",
-   "go": "arq",
-   "ref": "2026-12-02"
+   "ref": "32427559"
   }
  ],
  "team": [
   {
    "agent": "builder",
    "status": "ok",
-   "note": "1 lesson (wood moisture), valid JSON, 54 source links, inspected; notebook +11 lines.",
-   "kb_lines": 53
+   "note": "Extra lesson 2026-12-02-2: frame-and-panel + pegged tenons + D4/Type I glue (panel moves ~3.6 mm/season, estimate); 4 CC photos, 5 videos, inspected. Prep for tomorrow: finishes (clear varnish lasts 1–2 yrs in full sun vs paint 7+, USDA FPL). Notebook +6 lines, COSTS +8 SINSA prices.",
+   "kb_lines": 64
   },
   {
    "agent": "broker",
    "status": "ok",
-   "note": "3 house deals ($190–230k, Las Colinas/Villa Fontana), 2 orphanage options, fincas, 6 market reads; links on all; notebook +6. Scorecard: 18 picks, none graded yet (first verdicts after a week). Photo host blocked from its machine — can't verify exit photos.",
-   "kb_lines": 38
+   "note": "Robot data unchanged since 09:23 UTC, picks kept. Prep: duplicate-cluster map (casas 45.7% extra copies), construction cost $400–800/m², water law for fincas (30 m state strip on lakes/rivers). Scorecard 19 picks, none graded yet. Well-drilling cost per metre not found.",
+   "kb_lines": 47
   },
   {
    "agent": "scholar",
    "status": "ok",
-   "note": "3 open-access papers (EN/PT/ES) with input → result → cost and evidence grades; notebook +18. Weak spot: 2 of 3 papers were reproduction again — fixed with R's order (3 different topics per day).",
-   "kb_lines": 62
+   "note": "3 more papers on 3 new topics (water, soils, ticks) — 6 today. Prep for tomorrow: forages/silage, drought (weaning at 150 d: 81% vs 63.5% pregnant), dairy crossbreeding. Weak spot: no Portuguese paper in this batch.",
+   "kb_lines": 75
   }
  ],
  "answers": [
   {
-   "q": "The livestock papers should cover everything that is part of it: water, soils, grasses, vets, supplements.",
-   "a": "Done. I gave The Scholar a standing order (in its FEEDBACK.md): every day 3 papers on 3 DIFFERENT topics, least-covered first. Soils is added to the rotation. So far: 2 days, 6 papers — reproduction 2, heat stress 1, silvopastoral 1, genetics 1, supplementation 1; water, soils, grasses and animal health = 0. Those four come first in the next runs."
+   "q": "[RUN] all — make 3 pre-research items to prepare the next day's article, every day.",
+   "a": "Done and made permanent. The Broker, The Scholar and The Builder each have a PREP.md notebook + a 'prep' list in today's file with 3 items for tomorrow; their AGENT.md and FEEDBACK.md now say: start each run with yesterday's open prep items, end it by preparing 3 new ones. I'll check it in every health check."
   }
  ],
- "tomorrow": "The Scholar starts on water, soils and animal health; The Broker checks if the San Isidro de Bolas house ($1.3M → $995k) cuts again and asks whether Las Colinas $230k is the same house listed at $250–258k; The Builder continues wood week.",
+ "tomorrow": "The Scholar reads the prepped papers (sorghum silage meta-analysis, early weaning in drought, Girolando crossbreeding); The Builder teaches finishes with SINSA prices ready (marine PU varnish C$2,410/gal); The Broker values with land+build ranges and the copy map, and checks water permits on every finca.",
  "tr": {
   "es": {
-   "hello": "Hey R, esto es lo que tengo para ti hoy: un hato de 6,503 vacas en Florida muestra que inseminar solo vacas vistas en celo preña 64% contra 28% con IATF a ciegas — deja de botar semen y quédate con los toros. Para el orfanato, The Broker encontró 100 manzanas frente al lago junto a Granada en $600k ($5,953/mz, 28% más barato por manzana que el de Ometepe de ayer y sin ferry). Y The Builder dice que un medidor de humedad de ~$67 evita que se traben todas las puertas. Tu orden ya está dada: The Scholar ahora cubre agua, suelos, pastos, veterinaria y suplementos.",
+   "hello": "Hey R, esto es lo que tengo para ti hoy (rehecho tras tu ⟳): 90 kg de nitrógeno por ha en Brachiaria subieron la ganancia de carne de 514 a 769 kg/ha (+50%, ~2.8 kg de peso vivo por kg de N). Un bebedero de $150–400 llenado del mismo ojo de agua dio +29% de ganancia diaria contra ganado tomando en la laguna. Y The Broker descubrió que la 'oferta' de $230k en Las Colinas probablemente es una sola casa publicada 13 veces — solo 8–11% abajo, no 27%. Tu orden permanente ya funciona: cada agente prepara ahora 3 pre-investigaciones diarias para el día siguiente.",
    "top": [
     {
-     "title": "IA solo en vacas vistas en celo: 64% vs 28%",
-     "text": "31 años, 6,503 vacas Angus×Brahman: inseminar tras celo detectado preñó 64.1% vs 28.1% con IATF; las vacas de alto Brahman solo 37% por IA. Con toros de repaso todos los grupos terminaron ~88% preñadas. Parches de celo/pintura en la cola cuestan unos pocos dólares por vaca (estimado) — el semen en vacas que no ciclan es la pérdida real. Próxima temporada en Aposentillo y La Cruz: parches, inseminar solo vacas en celo y examen andrológico a los toros."
+     "title": "Nitrógeno en Brachiaria: +50% de carne por hectárea",
+     "text": "Revisión sistemática (34 estudios, sobre todo Brasil tropical + Costa Rica/Honduras): de 0 a 90 kg N/ha la ganancia subió de 514 a 769 kg/ha (~2.8 kg de peso vivo por kg de N, cálculo). A $1.5–2/kg en pie (estimado) son ~$380–510/ha extra por ~$110–150/ha de urea (estimado). La ganancia viene de cargar más animales, así que necesitas el ganado y la lluvia: La Cruz sí, Aposentillo solo en invierno."
     },
     {
-     "title": "Orfanato: 100 mz frente al Lago de Nicaragua, Granada — $600k",
-     "text": "$5,953/mz vs $8,259/mz de las 66.6 mz de Ometepe de ayer (−28%), con Granada a 10–20 min y sin ferry. Pero es ~2× la mediana nacional de fincas de 100+ mz ($2,904/mz), y una lechería que drena al Cocibolca necesita permiso de la ANA y respetar la franja costera. Antes de visitar: plano catastrado, traslape con área protegida, permiso ANA."
+     "title": "Bebedero en vez de laguna: +29% de ganancia diaria",
+     "text": "Sur de Brasil, 48 novillos, 90 días: bebedero de 500 L con flotador alimentado de la misma laguna → 0.44 vs 0.34 kg/día, +8.8 kg por novillo. Costo ~$150–400 por punto de agua (estimado). The Broker agrega lo legal: regar menos de 3 ha (o <3,000 m³/mes) solo pide autorización municipal; fincas de más de 20 ha necesitan concesión de la ANA (Reglamento Ley 620, Arts. 77–78). Y en La Cruz, garrapatas: cada garrapata semi-repleta ≈ −34 g de ganancia cada 28 días (México, n=31)."
     },
     {
-     "title": "Puertas al 14–15% de humedad, no al 6–8% gringo",
-     "text": "El aire de Chinandega (~77% de humedad) deja la madera cerca de 14–15%, el Caribe ~17% (estimado con tablas del USDA). Madera secada a norma de EE. UU. se hincha y se traba en invierno. Un medidor de pines de C$2,465 (~$67, estimado): mide 3 tablas por lote antes de cortar; aplica a todas las puertas del orfanato y de las casas de trabajadores, también frente al lago en Granada."
+     "title": "Las Colinas $230k: probablemente 1 casa, 13 anuncios",
+     "text": "Mismo tamaño, mismo barrio: 12 copias a $258k y 1 a $250k → el descuento real es 8–11%, no 27%. Usa los $230k como ancla para negociar. Nueva prueba terreno+construcción ($450–800/m², con fuente): las casas de Managua piden 4–9% más que terreno + casa nueva a $800/m²; la opción de orfanato en Nindirí de 5 cuartos ($237.5k) pide ~30% menos."
     }
    ],
    "team": [
     {
-     "note": "1 lección (humedad de la madera), JSON válido, 54 enlaces de fuentes, inspeccionada; cuaderno +11 líneas."
+     "note": "Lección extra 2026-12-02-2: puerta entablerada + espigas con tarugo + cola D4/Tipo I (el panel se mueve ~3.6 mm por temporada, estimado); 4 fotos con licencia libre, 5 videos, inspeccionada. Preparado para mañana: acabados (el barniz transparente dura 1–2 años a pleno sol contra 7+ de la pintura, USDA FPL). Cuaderno +6 líneas, COSTS +8 precios de SINSA."
     },
     {
-     "note": "3 casas oferta ($190–230k, Las Colinas/Villa Fontana), 2 opciones de orfanato, fincas, 6 lecturas de mercado; enlaces en todo; cuaderno +6. Marcador: 18 picks, ninguno calificado aún (primeros veredictos en una semana). El host de fotos está bloqueado desde su máquina — no puede verificar fotos de salidas."
+     "note": "Datos del robot sin cambios desde las 09:23 UTC, se mantienen los picks. Preparado: mapa de copias (casas 45.7% de copias extra), costo de construcción $400–800/m², ley de aguas para fincas (franja estatal de 30 m en lagos y ríos). Marcador 19 picks, ninguno calificado aún. No encontró costo de perforación de pozo por metro."
     },
     {
-     "note": "3 papers de acceso abierto (EN/PT/ES) con insumo → resultado → costo y grado de evidencia; cuaderno +18. Punto débil: 2 de 3 papers otra vez de reproducción — corregido con tu orden (3 temas distintos por día)."
+     "note": "3 papers más sobre 3 temas nuevos (agua, suelos, garrapatas) — 6 hoy. Preparado para mañana: forrajes/ensilaje, sequía (destete a 150 d: 81% vs 63.5% preñadas), cruces lecheros. Punto débil: ningún paper en portugués en esta tanda."
     }
    ],
    "answers": [
     {
-     "q": "Los papers de ganadería deben ser de todo lo que hace parte: aguas, suelos, zacates, veterinarios, suplementos.",
-     "a": "Hecho. Le di a The Scholar una orden permanente (en su FEEDBACK.md): cada día 3 papers de 3 temas DISTINTOS, primero los menos cubiertos. Agregué suelos a la rotación. Hasta ahora: 2 días, 6 papers — reproducción 2, estrés calórico 1, silvopastoril 1, genética 1, suplementación 1; agua, suelos, pastos y sanidad = 0. Esos cuatro van primero en las próximas corridas."
+     "q": "[RUN] all — haz 3 pre-investigaciones para preparar el artículo del día siguiente, todos los días.",
+     "a": "Hecho y permanente. The Broker, The Scholar y The Builder tienen cada uno un cuaderno PREP.md + una lista 'prep' en el archivo de hoy con 3 temas para mañana; su AGENT.md y FEEDBACK.md ahora dicen: empieza cada corrida con los temas abiertos de ayer y termínala preparando 3 nuevos. Lo reviso en cada chequeo de salud."
     }
    ],
-   "tomorrow": "The Scholar arranca con agua, suelos y sanidad animal; The Broker revisa si la casa de San Isidro de Bolas ($1.3M → $995k) vuelve a bajar y pregunta si la de Las Colinas a $230k es la misma que anuncian a $250–258k; The Builder sigue con la semana de la madera."
+   "tomorrow": "The Scholar lee los papers preparados (meta-análisis de ensilaje de sorgo, destete precoz en sequía, cruces Girolando); The Builder enseña acabados con precios de SINSA listos (barniz marino PU C$2,410/galón); The Broker valora con rangos de terreno+construcción y el mapa de copias, y revisa permisos de agua en cada finca."
   },
   "pt": {
-   "hello": "Hey R, aqui está o que tenho para você hoje: um rebanho de 6.503 vacas na Flórida mostra que inseminar só vacas vistas em cio emprenha 64% contra 28% com IATF às cegas — pare de desperdiçar sêmen e mantenha os touros. Para o orfanato, The Broker achou 100 manzanas à beira do lago perto de Granada por $600k ($5.953/mz, 28% mais barato por manzana que a de Ometepe de ontem e sem balsa). E The Builder diz que um medidor de umidade de ~$67 evita que todas as portas emperrem. Sua ordem foi dada: The Scholar agora cobre água, solos, pastagens, veterinária e suplementos.",
+   "hello": "Hey R, aqui está o que tenho para você hoje (refeito depois do seu ⟳): 90 kg de nitrogênio por ha em Brachiaria levaram o ganho de carne de 514 para 769 kg/ha (+50%, ~2,8 kg de peso vivo por kg de N). Um bebedouro de $150–400 abastecido pelo mesmo açude deu +29% de ganho diário contra gado bebendo no açude. E The Broker descobriu que a 'oferta' de $230k em Las Colinas provavelmente é uma única casa anunciada 13 vezes — só 8–11% abaixo, não 27%. Sua ordem permanente já está valendo: cada agente agora prepara 3 pré-pesquisas por dia para o dia seguinte.",
    "top": [
     {
-     "title": "IA só em vacas vistas em cio: 64% vs 28%",
-     "text": "31 anos, 6.503 vacas Angus×Brahman: inseminar após cio detectado emprenhou 64,1% vs 28,1% com IATF; vacas com muito Brahman só 37% por IA. Com touros de repasse todos os grupos terminaram ~88% prenhes. Adesivos de cio/tinta na cauda custam poucos dólares por vaca (estimativa) — sêmen em vaca que não cicla é a perda real. Próxima estação em Aposentillo e La Cruz: adesivos, inseminar só vacas em cio e exame andrológico nos touros."
+     "title": "Nitrogênio em Brachiaria: +50% de carne por hectare",
+     "text": "Revisão sistemática (34 estudos, principalmente Brasil tropical + Costa Rica/Honduras): de 0 a 90 kg N/ha o ganho subiu de 514 para 769 kg/ha (~2,8 kg de peso vivo por kg de N, cálculo). A $1,5–2/kg vivo (estimativa) são ~$380–510/ha a mais por ~$110–150/ha de ureia (estimativa). O ganho vem de lotar mais animais, então você precisa do gado e da chuva: La Cruz sim, Aposentillo só nas águas."
     },
     {
-     "title": "Orfanato: 100 mz no Lago da Nicarágua, Granada — $600k",
-     "text": "$5.953/mz vs $8.259/mz das 66,6 mz de Ometepe de ontem (−28%), com Granada a 10–20 min e sem balsa. Mas é ~2× a mediana nacional de fazendas de 100+ mz ($2.904/mz), e um leite drenando para o Cocibolca precisa de licença da ANA e respeitar a faixa da orla. Antes de visitar: plano cadastral, sobreposição com área protegida, licença ANA."
+     "title": "Bebedouro em vez de açude: +29% de ganho diário",
+     "text": "Sul do Brasil, 48 novilhos, 90 dias: bebedouro de 500 L com boia abastecido pelo mesmo açude → 0,44 vs 0,34 kg/dia, +8,8 kg por novilho. Custo ~$150–400 por ponto de água (estimativa). The Broker acrescenta o lado legal: irrigar menos de 3 ha (ou <3.000 m³/mês) só exige autorização municipal; fazendas acima de 20 ha precisam de concessão da ANA (Regulamento da Lei 620, Arts. 77–78). E em La Cruz, carrapatos: cada carrapato semi-ingurgitado ≈ −34 g de ganho a cada 28 dias (México, n=31)."
     },
     {
-     "title": "Portas a 14–15% de umidade, não aos 6–8% americanos",
-     "text": "O ar de Chinandega (~77% de umidade) deixa a madeira perto de 14–15%, o Caribe ~17% (estimativa pelas tabelas do USDA). Madeira seca à norma dos EUA incha e emperra nas chuvas. Um medidor de pinos de C$2.465 (~$67, estimativa): meça 3 tábuas por lote antes de cortar; vale para todas as portas do orfanato e das casas dos trabalhadores, inclusive à beira do lago em Granada."
+     "title": "Las Colinas $230k: provavelmente 1 casa, 13 anúncios",
+     "text": "Mesmo tamanho, mesmo bairro: 12 cópias a $258k e 1 a $250k → o desconto real é 8–11%, não 27%. Use os $230k como âncora de negociação. Novo teste terreno+construção ($450–800/m², com fonte): as casas de Manágua pedem 4–9% acima de terreno + casa nova a $800/m²; a opção de orfanato em Nindirí com 5 quartos ($237,5k) pede ~30% abaixo."
     }
    ],
    "team": [
     {
-     "note": "1 lição (umidade da madeira), JSON válido, 54 links de fontes, inspecionada; caderno +11 linhas."
+     "note": "Lição extra 2026-12-02-2: porta almofadada + espigas cavilhadas + cola D4/Tipo I (o painel se move ~3,6 mm por estação, estimativa); 4 fotos com licença livre, 5 vídeos, inspecionada. Preparado para amanhã: acabamentos (verniz transparente dura 1–2 anos ao sol pleno contra 7+ da tinta, USDA FPL). Caderno +6 linhas, COSTS +8 preços da SINSA."
     },
     {
-     "note": "3 casas oportunidade ($190–230k, Las Colinas/Villa Fontana), 2 opções de orfanato, fazendas, 6 leituras de mercado; links em tudo; caderno +6. Placar: 18 picks, nenhum avaliado ainda (primeiros veredictos em uma semana). O host de fotos está bloqueado na máquina dele — não dá para verificar fotos das saídas."
+     "note": "Dados do robô sem mudança desde 09:23 UTC, picks mantidos. Preparado: mapa de cópias (casas 45,7% de cópias extras), custo de construção $400–800/m², lei de águas para fazendas (faixa estatal de 30 m em lagos e rios). Placar 19 picks, nenhum avaliado ainda. Custo de perfuração de poço por metro não encontrado."
     },
     {
-     "note": "3 papers de acesso aberto (EN/PT/ES) com insumo → resultado → custo e grau de evidência; caderno +18. Ponto fraco: 2 de 3 papers de novo sobre reprodução — corrigido com sua ordem (3 temas diferentes por dia)."
+     "note": "Mais 3 papers sobre 3 temas novos (água, solos, carrapatos) — 6 hoje. Preparado para amanhã: forragens/silagem, seca (desmame aos 150 d: 81% vs 63,5% prenhes), cruzamentos leiteiros. Ponto fraco: nenhum paper em português neste lote."
     }
    ],
    "answers": [
     {
-     "q": "Os papers de pecuária devem ser de tudo que faz parte: águas, solos, capins, veterinária, suplementos.",
-     "a": "Feito. Dei ao The Scholar uma ordem permanente (no FEEDBACK.md dele): todo dia 3 papers de 3 temas DIFERENTES, primeiro os menos cobertos. Solos entrou na rotação. Até agora: 2 dias, 6 papers — reprodução 2, estresse térmico 1, silvipastoril 1, genética 1, suplementação 1; água, solos, capins e sanidade = 0. Esses quatro vêm primeiro nas próximas rodadas."
+     "q": "[RUN] all — faça 3 pré-pesquisas para preparar o artigo do dia seguinte, todos os dias.",
+     "a": "Feito e permanente. The Broker, The Scholar e The Builder têm cada um um caderno PREP.md + uma lista 'prep' no arquivo de hoje com 3 temas para amanhã; o AGENT.md e o FEEDBACK.md deles agora dizem: comece cada rodada com os temas abertos de ontem e termine preparando 3 novos. Eu confiro isso em cada checagem de saúde."
     }
    ],
-   "tomorrow": "The Scholar começa por água, solos e sanidade animal; The Broker vê se a casa de San Isidro de Bolas ($1,3M → $995k) baixa de novo e pergunta se a de Las Colinas a $230k é a mesma anunciada a $250–258k; The Builder segue na semana da madeira."
+   "tomorrow": "The Scholar lê os papers preparados (meta-análise de silagem de sorgo, desmame precoce na seca, cruzamentos Girolando); The Builder ensina acabamentos com preços da SINSA prontos (verniz marítimo PU C$2.410/galão); The Broker avalia com faixas de terreno+construção e o mapa de cópias, e confere licenças de água em cada fazenda."
   }
  }
 }
