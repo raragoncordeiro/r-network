@@ -249,6 +249,7 @@ body.arq #langSel,body.cmd #langSel{display:flex}
 
 /* ===== R∞ MI EQUIPO ===== */
 /* oficina 3D, en vivo, niveles, reunión, chat */
+.urg{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--amut);margin:2px 0 8px}.urg input{width:18px;height:18px;accent-color:#ef5350}
 #cTeam .scr.on{animation:scr 1.2s steps(2) infinite}@keyframes scr{50%{opacity:.55}}
 #cTeam .dots circle{animation:dot 1.2s infinite}#cTeam .dots circle:nth-child(2){animation-delay:.2s}#cTeam .dots circle:nth-child(3){animation-delay:.4s}@keyframes dot{50%{opacity:.2}}
 #cTeam .bub{animation:obub 2s ease-in-out infinite}@keyframes obub{50%{transform:translateY(-2px)}}
@@ -1008,6 +1009,9 @@ const T = {
  days:['Días anteriores','Previous days','Dias anteriores'], review:['📋 Revisión semanal','📋 Weekly review','📋 Revisão semanal']
 };
 const t = k => T[k] ? T[k][L3.indexOf(lang())] : k;
+const URG = ['🚨 Urgente: respuesta en ~1 hora (7 AM–10 PM)','🚨 Urgent: answer in ~1 hour (7 AM–10 PM)','🚨 Urgente: resposta em ~1 hora (7 AM–10 PM)'];
+const urgBox = id => '<label class="urg"><input type="checkbox" id="' + id + '"> ' + URG[L3.indexOf(lang())] + '</label>';
+const urgTitle = (tag, q, urgent) => (urgent ? '[URGENT]' : '') + '[' + tag + '] ' + q.slice(0, 80);
 function merge(a, b){ if (b == null) return a; if (Array.isArray(a) && Array.isArray(b)) return a.map((x,i) => i < b.length ? merge(x, b[i]) : x).concat(b.slice(a.length));
   if (a && typeof a === 'object' && typeof b === 'object' && !Array.isArray(b)) { const o = Object.assign({}, a); Object.keys(b).forEach(k => o[k] = merge(a[k], b[k])); return o; } return b; }
 const loc = x => (x && x.tr && lang() !== 'en' && x.tr[lang()]) ? merge(x, x.tr[lang()]) : x;
@@ -1026,8 +1030,8 @@ async function dayFile(a, d){ return getJ('data/agents/' + a + '/' + d + '.json'
 const chipRow = (items, cur) => items.map(x => '<button class="achip' + (x.id === cur ? ' on' : '') + '" data-d="' + esc(x.id) + '">' + esc(x.lbl) + '</button>').join('');
 function dayChips(el, list, cur, fn){ el.innerHTML = chipRow(list.slice(0, 7).map(d => ({id:d.date, lbl:fmtD(d.date)})), cur); el.querySelectorAll('[data-d]').forEach(b => b.onclick = () => fn(b.dataset.d)); }
 function askBox(prefix, ph){ return '<div class="ac"><h3>' + (prefix === 'Chief' ? t('ask') : t('reqPaper')) + '</h3>' + (prefix === 'Chief' ? '<div style="font-size:12px;color:var(--amut)">' + t('askTxt') + '</div>' : '') +
-  '<textarea class="atext" id="ask' + prefix + '" placeholder="' + esc(ph) + '"></textarea><button class="abtn full" id="send' + prefix + '">' + t('send') + '</button></div>'; }
-function bindAsk(prefix){ const b = $('send' + prefix); if (b) b.onclick = () => { const q = $('ask' + prefix).value.trim(); if (!q) return; issue('[' + prefix + '] ' + q.slice(0, 80), q); }; }
+  '<textarea class="atext" id="ask' + prefix + '" placeholder="' + esc(ph) + '"></textarea>' + urgBox('urg' + prefix) + '<button class="abtn full" id="send' + prefix + '">' + t('send') + '</button></div>'; }
+function bindAsk(prefix){ const b = $('send' + prefix); if (b) b.onclick = () => { const q = $('ask' + prefix).value.trim(); if (!q) return; const u = $('urg' + prefix) && $('urg' + prefix).checked; issue(urgTitle(prefix, q, u), q); }; }
 function goTo(go){ if (go === 'arq') { if (window.setSection) window.setSection('arq'); } else if (go === 'broker' || go === 'scholar') { cView = go; sv('cmd.view', go); window.cmdRender(); } }
 
 async function renderHoy(){
@@ -1279,7 +1283,9 @@ async function renderTeam(){
   const sel = window._officeSel || 'chief', A = AG[sel], I = INFO[sel], L = liveState(sel), lv = I.lv;
   const stTxt = {working:'🔵 ' + ot('working'), done:'🟢 ' + ot('done'), error:'🔴 ' + ot('error'), stuck:'🔴 ' + ot('stuck'), idle:'🟡 ' + ot('idle')}[L.k];
   const rank = OT.ranks[Math.min(lv.lvl - 1, OT.ranks.length - 1)][oL()];
-  let h = `<button class="abtn full" id="oMeet" style="margin-top:10px;font-size:15px;padding:12px">${ot('meeting')}</button>`;
+  const auto = ld('cmd.autoMeet', true);
+  let h = `<button class="abtn full" id="oMeet" style="margin-top:10px;font-size:15px;padding:12px">${ot('meeting')}</button>
+    <label class="urg" style="justify-content:center"><input type="checkbox" id="oAuto" ${auto ? 'checked' : ''}> ${['Abrir la reunión sola cuando hay briefing nuevo','Open the meeting automatically when there is a new briefing','Abrir a reunião sozinha quando houver briefing novo'][oL()]}</label>`;
   h += `<div style="border-radius:14px;overflow:hidden;border:1px solid var(--aline);margin-top:10px">${officeSVG(sel)}</div>`;
   h += `<div class="achips" id="oPick">${['chief','broker','scholar','builder'].map(a => `<button class="achip ${a === sel ? 'on' : ''}" data-a="${a}">${AG[a].e} ${AG[a].n.replace('The ','')} · Lv${INFO[a].lv.lvl}</button>`).join('')}</div>`;
   h += `<div class="ac"><h3>${A.e} ${esc(A.n)} · ${esc(OT.dept[sel][oL()])} <span>${stTxt}</span></h3>`;
@@ -1288,7 +1294,7 @@ async function renderTeam(){
   h += `<div class="xp"><div class="xh"><b>${ot('level')} ${lv.lvl} · ${esc(rank)}</b><span>${lv.rest}/${lv.need} ${ot('xp')} ${ot('next')} ${lv.lvl + 1}</span></div><div class="xbar"><i style="width:${Math.round(100 * lv.rest / lv.need)}%"></i></div>
     <div class="bdg">${I.badges.map(b => `<span class="${b.ok ? 'ok' : ''}" title="${esc(b.t)}">${b.e} ${esc(b.t)}</span>`).join('')}</div></div>`;
   h += `<div class="achips"><button class="achip ${oTab === 'today' ? 'on' : ''}" data-t="today">${ot('tabToday')}</button><button class="achip ${oTab === 'chat' ? 'on' : ''}" data-t="chat">${ot('tabChat')}</button></div><div id="oBody"></div>`;
-  h += `<textarea class="atext" id="oAsk" placeholder="${esc(ot('talkPh'))}" style="margin-top:10px"></textarea><button class="abtn gh full" id="oSend">${ot('talk')}</button>`;
+  h += `<textarea class="atext" id="oAsk" placeholder="${esc(ot('talkPh'))}" style="margin-top:10px"></textarea>${urgBox('oUrg')}<button class="abtn gh full" id="oSend">${ot('talk')}</button>`;
   h += `<button class="abtn full" id="oOpen">${ot('openArea')}</button>`;
   h += `<div class="links" style="margin-top:6px"><a href="https://github.com/${REPO}/blob/main/${A.kb}" target="_blank" rel="noopener">${t('notebook')}</a></div></div>`;
   box.innerHTML = h;
@@ -1300,8 +1306,9 @@ async function renderTeam(){
   box.querySelectorAll('#oPick [data-a]').forEach(b => b.onclick = () => { window._officeSel = b.dataset.a; renderTeam(); });
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { oTab = b.dataset.t; renderTeam(); });
   $('oMeet').onclick = startMeeting;
+  $('oAuto').onchange = e => sv('cmd.autoMeet', e.target.checked);
   $('oOpen').onclick = () => { if (A.sec) goTo('arq'); else { cView = A.tab; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); } };
-  $('oSend').onclick = () => { const q = $('oAsk').value.trim(); if (!q) return; const tag = {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar'}[sel]; delete CHAT[sel]; issue('[' + tag + '] ' + q.slice(0, 80), q); };
+  $('oSend').onclick = () => { const q = $('oAsk').value.trim(); if (!q) return; const tag = {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar'}[sel]; delete CHAT[sel]; issue(urgTitle(tag, q, $('oUrg').checked), q); };
   // refresco en vivo cada 20 s mientras la oficina esté abierta
   clearInterval(pollT);
   pollT = setInterval(async () => {
@@ -1314,8 +1321,16 @@ window.cmdRender = async function(force){
   document.querySelectorAll('#cmdNav button').forEach(b => { const e = b.querySelector('b').outerHTML; b.innerHTML = e + t(b.dataset.c); b.classList.toggle('on', b.dataset.c === cView); });
   document.querySelectorAll('.cview').forEach(v => v.classList.toggle('on', v.id === 'c-' + cView));
   document.querySelectorAll('#langSel button').forEach(b => b.classList.toggle('on', b.dataset.l === lang()));
-  ({hoy:renderHoy, broker:renderBroker, scholar:renderScholar, team:renderTeam})[cView]();
+  await ({hoy:renderHoy, broker:renderBroker, scholar:renderScholar, team:renderTeam})[cView]();
+  maybeAutoMeet();
 };
+async function maybeAutoMeet(){
+  if (!ld('cmd.autoMeet', true) || document.getElementById('meet')) return;
+  const I = await idx('chief'); const d = I.days[0] && I.days[0].date; if (!d || ld('cmd.meetSeen', '') === d) return;
+  sv('cmd.meetSeen', d);
+  if (!INFO) { await loadStatus(); INFO = await loadInfo(); }
+  startMeeting();
+}
 document.querySelectorAll('#cmdNav button').forEach(b => b.onclick = () => { cView = b.dataset.c; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('cmd')) window.cmdRender(true); });
 })();

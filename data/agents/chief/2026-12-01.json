@@ -48,7 +48,7 @@
  "tomorrow": "Builder continues wood week; Broker watches if today's 5 houses cut price again (first weekly trend Dec 7); Scholar brings 3 more papers.",
  "tr": {
   "es": {
-   "hello": "Hey R, esto es lo que tengo para usted hoy. Soy El Jefe, su jefe de gabinete: superviso al Constructor, al Corredor y al Académico y le traigo solo lo que mueve dinero. Hoy: 66.6 manzanas frente al lago en Ometepe a $550k ($8,259/mz) para la lechería del orfanato, una prueba de nebulización en el corral de espera que vale +7% de leche, y un arreglo de bórax de pocos dólares que mantiene las puertas vivas 30 años.",
+   "hello": "Hey R, esto es lo que tengo para ti hoy. Soy The Chief, tu jefe de gabinete: superviso a The Builder, The Broker y The Scholar y te traigo solo lo que mueve dinero. Hoy: 66.6 manzanas frente al lago en Ometepe a $550k ($8,259/mz) para la lechería del orfanato, una prueba de nebulización en el corral de espera que vale +7% de leche, y un arreglo de bórax de pocos dólares que mantiene las puertas vivas 30 años.",
    "top": [
     {
      "agent": "broker",
@@ -59,15 +59,15 @@
     },
     {
      "agent": "scholar",
-     "title": "Nebulice el corral de espera: +7% de leche",
-     "text": "Nebulizar antes del ordeño bajó la temperatura 2.5 °C y subió la leche diaria 7.28%; ventiladores + aspersión bajo sombra dieron +2.33 kg/vaca/día (+11%). Hágalo en Aposentillo con la mitad de las vacas en ordeño por 30 días y pese la leche — el costo no está en el estudio (estimado: bajo, cotice boquillas + un ventilador localmente). Sirve menos en La Cruz, que es húmeda.",
+     "title": "Nebuliza el corral de espera: +7% de leche",
+     "text": "Nebulizar antes del ordeño bajó la temperatura 2.5 °C y subió la leche diaria 7.28%; ventiladores + aspersión bajo sombra dieron +2.33 kg/vaca/día (+11%). Hazlo en Aposentillo con la mitad de las vacas en ordeño por 30 días y pese la leche — el costo no está en el estudio (estimado: bajo, cotiza boquillas + un ventilador localmente). Sirve menos en La Cruz, que es húmeda.",
      "go": "scholar",
      "ref": "https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/download/62/pdf/367"
     },
     {
      "agent": "builder",
      "title": "Bórax + sellar los 6 lados + solo duramen",
-     "text": "Unos pocos dólares de bórax por puerta (estimado) más 10–20 min sellando los cantos de arriba y abajo detienen comején e hinchazón; rechace el borde claro de albura en el aserrío (~10–20% más tabla, estimado). Aplíquelo a cada puerta del orfanato y de las casas de trabajadores desde el primer día.",
+     "text": "Unos pocos dólares de bórax por puerta (estimado) más 10–20 min sellando los cantos de arriba y abajo detienen comején e hinchazón; rechaza el borde claro de albura en el aserrío (~10–20% más tabla, estimado). Aplícalo a cada puerta del orfanato y de las casas de trabajadores desde el primer día.",
      "go": "arq",
      "ref": "2026-12-01"
     }
@@ -93,7 +93,7 @@
     }
    ],
    "answers": [],
-   "tomorrow": "El Constructor sigue con la semana de madera; el Corredor vigila si las 5 casas de hoy bajan precio otra vez (primera tendencia semanal el 7 dic); el Académico trae 3 estudios más."
+   "tomorrow": "The Builder sigue con la semana de madera; The Broker vigila si las 5 casas de hoy bajan precio otra vez (primera tendencia semanal el 7 dic); The Scholar trae 3 estudios más."
   },
   "pt": {
    "hello": "Hey R, aqui está o que tenho para você hoje. Sou O Chefe, seu chefe de gabinete: supervisiono o Construtor, o Corretor e o Acadêmico e trago só o que mexe com dinheiro. Hoje: 66,6 manzanas à beira do lago em Ometepe por $550k ($8.259/mz) para a leiteria do orfanato, um teste de nebulização na sala de espera que vale +7% de leite, e um tratamento com borato de poucos dólares que mantém as portas vivas por 30 anos.",
