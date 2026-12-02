@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-02",
+ "hook": "Hey R, in a 6,503-cow Angus×Brahman herd in Florida, AI on cows seen in heat got 64% pregnant vs 28% with blind timed AI; high-Brahman cows fell to 37% per AI — yet with clean-up bulls every group ended ~88% pregnant. Use AI on heats, never skip the bulls.",
+ "papers": [
+  {
+   "title": "What a 31-yr multibreed herd taught us about the influence of B. indicus genetics on reproductive performance of cows",
+   "authors": "Martins, T., Rocha, C.C. et al.",
+   "year": 2022,
+   "journal": "Journal of Animal Science 100(12):skac366",
+   "lang": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9733534",
+   "open_access": true,
+   "region": "Florida",
+   "climate": "tropical",
+   "topic": "reproduction",
+   "finding": "31 breeding seasons (1989–2020) of the University of Florida Angus×Brahman herd, 6,503 cows grouped by % Brahman. Pregnancy per AI dropped from 51.6% (0–19% Brahman) to 37.4% (81–100%), and showing heat after synchronization fell from 66.3% to 38.4%. Cows inseminated after a detected heat got 64.1% pregnant vs 28.1% with timed AI. With clean-up bulls in a ~90-day season, final pregnancy was the same in every group (89.2% vs 88.2%, P=0.99), but high-Brahman cows took ~25 more median days to conceive.",
+   "impact": {
+    "input": "Inseminate cows seen in heat (heat patches / tail paint after synchronization) + clean-up bulls for a ~90-day season",
+    "result": "64.1% vs 28.1% pregnancy per AI (heat-detected vs timed AI); final pregnancy ~88–89% regardless of Brahman %; high-Brahman cows conceive ~25 median days later (calving interval 375.8 vs 379.0 d, P=0.06, only a tendency)",
+    "cost": "Not reported. Estimate: heat patches/tail paint are a few dollars per cow; the real cost is AI semen wasted on cows that don't show heat",
+    "confidence": "medium-high — very large n (6,503 cows, 31 years) but observational: Brahman % is mixed with year, protocol and cow condition"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Both farms run Brahman-type cows, exactly the group with the worst FTAI response. At Aposentillo, cows come out of the dry season thin, so expect AI results below 37% — inseminate only cows seen in heat and keep fertile, tested bulls for repaso. At La Cruz the same rule applies; check bulls' breeding soundness before turnout."
+   },
+   "evidence": "D",
+   "caveat": "Observational herd under university management; R's thinner, nursing, mostly indicus cows will likely do worse than 37% per AI, and 'equal final pregnancy' depends on fertile bulls in enough numbers — and the 25-day delay means lighter calves at weaning.",
+   "transfer": "high",
+   "trial": "Next season: put heat patches/tail paint on all synchronized cows, inseminate those that show heat, score body condition; pregnancy-check at 35–60 d and compare P/AI for 'seen in heat' vs 'not seen'. Do a breeding-soundness exam on clean-up bulls."
+  },
+  {
+   "title": "Desempenho e análise econômica de novilhos Nelore submetidos a diferentes estratégias de suplementação alimentar nas fases de recria e engorda",
+   "authors": "Bicalho, F.L. et al.",
+   "year": 2014,
+   "journal": "Arquivo Brasileiro de Medicina Veterinária e Zootecnia 66(4):1112–1120",
+   "lang": "pt",
+   "url": "https://www.repositorio.unb.br/bitstream/10482/29182/1/ARTIGO_DesempenhoAnaliseEconomica.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Distrito Federal)",
+   "climate": "tropical",
+   "topic": "supplementation",
+   "finding": "54 weaned Nelore calves (169.6 kg) on Brachiaria brizantha Marandu, University of Brasília farm, followed to slaughter under 8 supplement strategies: dry season 0.1% or 0.2% of body weight in protein-energy-mineral supplement; rainy season 0.5% BW supplement or mineral salt only; finishing in feedlot or 1.4% BW semi-confinement. Lifetime daily gain was the same (0.479–0.546 kg/d, P>0.05). The most profitable plan was 0.2% BW in the dry season + mineral only in the rains + feedlot finish: R$349 cash result, NPV R$252.10, IRR 2.45%/month. Adding the rainy-season supplement cost ~R$150 more per head and lowered NPV (R$212 vs R$231; R$157 vs R$252).",
+   "impact": {
+    "input": "Mineral salt only in the rainy season (no 0.5% BW concentrate), protein supplement 0.2% BW in the dry season",
+    "result": "Same daily gain (0.48–0.55 kg/d, no significant difference) and best NPV: R$252/head vs R$157 with rainy-season supplement (IRR 2.45 vs 1.72%/month)",
+    "cost": "Saves ~R$150/head of supplement over the rainy season (2009–2011 Brazilian prices: supplement R$0.39–0.77/kg)",
+    "confidence": "low-medium — randomized but only 3–10 animals per treatment; economic ranking rests on small cost differences at 2009–11 prices"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: the 6-month Pacific dry season is harsher than Brasília's, so 0.2% BW of protein supplement in the dry season is a floor, not a ceiling — but in the rains, mineral salt alone is probably enough for growing steers. La Cruz: wet-season grass can be rank and low in protein, so test before cutting supplement. Applies to growing steers, not milking cows."
+   },
+   "evidence": "C",
+   "caveat": "Few animals per group and no difference in gain — the economics is about small cost gaps in 2009–11 Brazil, for Nelore steers at 1,000 m altitude, not crossbred milking herds or a 6-month Pacific dry season.",
+   "transfer": "medium",
+   "trial": "Split similar weaned calves into two lots in the rains: mineral only vs 0.5% BW supplement. Weigh (scale or tape) at start and end of the season and compute cost per extra kg against local feed and cattle prices."
+  },
+  {
+   "title": "Manejo reproductivo en Vaquillas",
+   "authors": "Saporitti, S.A.",
+   "year": 2016,
+   "journal": "Trabajo Final de Graduación (pasantía), Facultad de Ciencias Agrarias, UNNE — EEA INTA Sombrerito",
+   "lang": "es",
+   "url": "https://repositorio.unne.edu.ar/bitstreams/c62170be-a276-45a6-903f-e0d7493a2866/download",
+   "open_access": true,
+   "region": "Argentina – NE (Corrientes)",
+   "climate": "tropical",
+   "topic": "reproduction",
+   "finding": "Record of 80 Braford and Brahman×Hereford replacement heifers served at 24–27 months (mean 335 kg) at INTA Sombrerito, subtropical Corrientes. Ultrasound 15 days before service: only 39% were cycling, and they averaged 366 kg, vs 313–316 kg for heifers still in anestrus. Fixed-time AI on day 1 got 36.25% pregnant; clean-up bulls over a 90-day season raised total pregnancy to 80% (calving 77.5%). Calves were early-weaned at ~75 days, averaging 72 kg; heifer rearing gains were 300 g/d (winter 1) and 200 g/d (winter 2) with supplement at 1.2% BW, 18% CP.",
+   "impact": {
+    "input": "Reach ~360 kg on Braford/Brahman-cross heifers before the breeding season (weigh + ultrasound 15–30 days before)",
+    "result": "Cycling heifers averaged 366 kg vs 313–316 kg for anestrous ones; FTAI 36% + bulls → 80% pregnant overall",
+    "cost": "Not reported. Estimate: one scale weighing + vet ultrasound per heifer before breeding",
+    "confidence": "low — descriptive internship report, 80 heifers, no statistics; weight is mixed up with age and condition"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Same breed type as R's (Brahman crosses) and same lesson as the Florida paper: FTAI alone ~36%, bulls do the rest. For heifers at Aposentillo, the dry season is what keeps them light — plan supplement so they arrive at breeding near the target. Use ~60–65% of your adult cows' weight as the target, not a fixed 360 kg."
+   },
+   "evidence": "D",
+   "caveat": "No statistics and one ultrasound snapshot; heavier heifers may just have been older or fatter, and the right target depends on mature cow size (often 60–65% of adult weight), not a fixed 360 kg.",
+   "transfer": "medium",
+   "trial": "Weigh all replacement heifers 30 days before breeding and have the vet check one ovary/corpus luteum by ultrasound or palpation; record weight vs cycling and vs final pregnancy. In 1–2 seasons you have your own cut-off."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hey R, en un hato de 6.503 vacas Angus×Brahman en Florida, inseminar vacas vistas en celo preñó 64% contra 28% con IATF a ciegas; las vacas más Brahman bajaron a 37% por IA — pero con toros de repaso todos los grupos terminaron ~88% preñadas. IA sobre celos, y nunca quites los toros.",
+   "papers": [
+    {
+     "finding": "31 temporadas de monta (1989–2020) del hato Angus×Brahman de la Universidad de Florida, 6.503 vacas agrupadas por % Brahman. La preñez por IA bajó de 51,6% (0–19% Brahman) a 37,4% (81–100%), y las vacas que mostraron celo tras sincronizar bajaron de 66,3% a 38,4%. Las vacas inseminadas tras un celo visto se preñaron 64,1% contra 28,1% con IATF. Con toros de repaso en una temporada de ~90 días, la preñez final fue igual en todos los grupos (89,2% vs 88,2%, P=0,99), pero las vacas más Brahman tardaron ~25 días más (mediana) en preñarse.",
+     "impact": {
+      "input": "Inseminar vacas vistas en celo (parches detectores / pintura en la cola tras sincronizar) + toros de repaso en una temporada de ~90 días",
+      "result": "64,1% vs 28,1% de preñez por IA (celo visto vs IATF); preñez final ~88–89% sin importar el % Brahman; las vacas más Brahman se preñan ~25 días después (intervalo entre partos 375,8 vs 379,0 d, P=0,06, solo tendencia)",
+      "cost": "No reportado. Estimado: parches o pintura cuestan pocos dólares por vaca; el costo real es el semen perdido en vacas que no muestran celo",
+      "confidence": "media-alta — n muy grande (6.503 vacas, 31 años) pero observacional: el % Brahman se mezcla con año, protocolo y condición"
+     },
+     "nicaragua": {
+      "why": "Las dos fincas tienen vacas tipo Brahman, justo el grupo que peor responde a la IATF. En Aposentillo las vacas salen flacas del verano: espera menos de 37% por IA — insemina solo las vistas en celo y mantén toros fértiles y revisados para el repaso. En La Cruz aplica la misma regla; haz examen andrológico a los toros antes de soltarlos."
+     },
+     "caveat": "Hato observacional con manejo universitario; tus vacas más flacas, paridas y más índicas probablemente quedarán por debajo de 37% por IA, y la 'preñez final igual' depende de tener toros fértiles y suficientes — y el retraso de 25 días significa terneros más livianos al destete.",
+     "trial": "Próxima temporada: parches o pintura en todas las vacas sincronizadas, insemina las que muestran celo, anota condición corporal; palpa a los 35–60 d y compara la preñez por IA de 'vistas en celo' vs 'no vistas'. Examen andrológico a los toros de repaso."
+    },
+    {
+     "finding": "54 terneros Nelore destetados (169,6 kg) en Brachiaria brizantha Marandu, finca de la Universidad de Brasilia, seguidos hasta el sacrificio con 8 estrategias: en seca 0,1% o 0,2% del peso vivo de suplemento proteico-energético-mineral; en lluvias 0,5% PV de suplemento o solo sal mineral; terminación en corral o semi-confinamiento al 1,4% PV. La ganancia diaria fue igual (0,479–0,546 kg/d, P>0,05). El plan más rentable fue 0,2% PV en seca + solo sal mineral en lluvias + terminación en corral: R$349 de resultado de caja, VPN R$252,10, TIR 2,45%/mes. Agregar el suplemento de lluvias costó ~R$150 más por cabeza y bajó el VPN (R$212 vs R$231; R$157 vs R$252).",
+     "impact": {
+      "input": "Solo sal mineral en la época de lluvias (sin concentrado al 0,5% PV), suplemento proteico al 0,2% PV en la seca",
+      "result": "Misma ganancia diaria (0,48–0,55 kg/d, sin diferencia significativa) y mejor VPN: R$252/cabeza vs R$157 con suplemento en lluvias (TIR 2,45 vs 1,72%/mes)",
+      "cost": "Ahorra ~R$150/cabeza de suplemento en las lluvias (precios Brasil 2009–2011: suplemento R$0,39–0,77/kg)",
+      "confidence": "baja-media — aleatorizado pero solo 3–10 animales por tratamiento; el ranking económico depende de diferencias de costo pequeñas a precios de 2009–11"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: los 6 meses de verano del Pacífico son más duros que los de Brasilia, así que 0,2% PV de proteína en la seca es un piso, no un techo — pero en invierno, la sal mineral sola probablemente basta para novillos en crecimiento. La Cruz: el pasto de lluvias puede pasarse y quedar bajo en proteína; prueba antes de quitar suplemento. Aplica a novillos en crecimiento, no a vacas de ordeño."
+     },
+     "caveat": "Pocos animales por grupo y sin diferencia en ganancia — la economía depende de pequeñas diferencias de costo en Brasil 2009–11, con novillos Nelore a 1.000 m de altitud, no hatos cruzados de ordeño ni un verano de 6 meses en el Pacífico.",
+     "trial": "En lluvias, divide terneros destetados parecidos en dos lotes: solo sal mineral vs 0,5% PV de suplemento. Pesa (báscula o cinta) al inicio y al final y calcula el costo por kg extra con precios locales de alimento y ganado."
+    },
+    {
+     "finding": "Registro de 80 vaquillas de reposición Braford y Brahman×Hereford servidas a los 24–27 meses (promedio 335 kg) en INTA Sombrerito, Corrientes subtropical. Ecografía 15 días antes del servicio: solo 39% estaban ciclando y pesaban en promedio 366 kg, contra 313–316 kg de las que seguían en anestro. La IATF del día 1 preñó 36,25%; los toros de repaso en 90 días llevaron la preñez total a 80% (parición 77,5%). Los terneros se destetaron precoz a ~75 días con 72 kg promedio; la recría ganó 300 g/d (invierno 1) y 200 g/d (invierno 2) con suplemento al 1,2% PV, 18% PB.",
+     "impact": {
+      "input": "Llevar vaquillas Braford/cruce Brahman a ~360 kg antes de la monta (pesar + ecografía 15–30 días antes)",
+      "result": "Vaquillas ciclando pesaban 366 kg vs 313–316 kg las en anestro; IATF 36% + toros → 80% preñadas en total",
+      "cost": "No reportado. Estimado: una pesada en báscula + ecografía veterinaria por vaquilla antes de la monta",
+      "confidence": "baja — informe descriptivo de pasantía, 80 vaquillas, sin estadística; el peso se mezcla con edad y condición"
+     },
+     "nicaragua": {
+      "why": "Mismo tipo de ganado que el tuyo (cruces Brahman) y misma lección que el paper de Florida: IATF sola ~36%, los toros hacen el resto. En Aposentillo es el verano lo que deja livianas a las vaquillas — planifica el suplemento para que lleguen a la monta cerca de la meta. Usa ~60–65% del peso de tus vacas adultas como meta, no 360 kg fijos."
+     },
+     "caveat": "Sin estadística y una sola ecografía; las vaquillas más pesadas quizá eran mayores o más gordas, y la meta depende del tamaño adulto (a menudo 60–65% del peso adulto), no de 360 kg fijos.",
+     "trial": "Pesa todas las vaquillas de reposición 30 días antes de la monta y que el veterinario revise cuerpo lúteo por ecografía o palpación; anota peso vs ciclicidad y vs preñez final. En 1–2 temporadas tienes tu propio punto de corte."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, num rebanho de 6.503 vacas Angus×Brahman na Flórida, inseminar vacas vistas em cio emprenhou 64% contra 28% com IATF às cegas; vacas mais Brahman caíram para 37% por IA — mas com touros de repasse todos os grupos terminaram ~88% prenhes. IA nos cios, e nunca tire os touros.",
+   "papers": [
+    {
+     "finding": "31 estações de monta (1989–2020) do rebanho Angus×Brahman da Universidade da Flórida, 6.503 vacas agrupadas por % Brahman. A prenhez por IA caiu de 51,6% (0–19% Brahman) para 37,4% (81–100%), e as vacas que mostraram cio após sincronização caíram de 66,3% para 38,4%. Vacas inseminadas após cio detectado emprenharam 64,1% contra 28,1% na IATF. Com touros de repasse numa estação de ~90 dias, a prenhez final foi igual em todos os grupos (89,2% vs 88,2%, P=0,99), mas vacas mais Brahman levaram ~25 dias a mais (mediana) para emprenhar.",
+     "impact": {
+      "input": "Inseminar vacas vistas em cio (adesivos detectores / tinta na cauda após sincronizar) + touros de repasse numa estação de ~90 dias",
+      "result": "64,1% vs 28,1% de prenhez por IA (cio visto vs IATF); prenhez final ~88–89% independente do % Brahman; vacas mais Brahman emprenham ~25 dias depois (intervalo entre partos 375,8 vs 379,0 d, P=0,06, só tendência)",
+      "cost": "Não reportado. Estimativa: adesivos ou tinta custam poucos dólares por vaca; o custo real é o sêmen perdido em vacas que não mostram cio",
+      "confidence": "média-alta — n muito grande (6.503 vacas, 31 anos) mas observacional: o % Brahman se mistura com ano, protocolo e condição"
+     },
+     "nicaragua": {
+      "why": "As duas fazendas têm vacas tipo Brahman, justamente o grupo que pior responde à IATF. Em Aposentillo as vacas saem magras da seca: espere menos de 37% por IA — insemine só as vistas em cio e mantenha touros férteis e examinados no repasse. Em La Cruz vale a mesma regra; faça exame andrológico dos touros antes de soltá-los."
+     },
+     "caveat": "Rebanho observacional com manejo universitário; suas vacas mais magras, paridas e mais zebuínas provavelmente ficarão abaixo de 37% por IA, e a 'prenhez final igual' depende de touros férteis e em número suficiente — e o atraso de 25 dias significa bezerros mais leves na desmama.",
+     "trial": "Próxima estação: adesivos ou tinta em todas as vacas sincronizadas, insemine as que mostram cio, anote escore corporal; faça o diagnóstico aos 35–60 d e compare prenhez por IA de 'vistas em cio' vs 'não vistas'. Exame andrológico nos touros de repasse."
+    },
+    {
+     "finding": "54 bezerros Nelore desmamados (169,6 kg) em Brachiaria brizantha Marandu, fazenda da Universidade de Brasília, acompanhados até o abate com 8 estratégias: na seca 0,1% ou 0,2% do peso vivo de suplemento proteico-energético-mineral; nas águas 0,5% PV de suplemento ou só sal mineral; terminação em confinamento ou semiconfinamento a 1,4% PV. O ganho diário foi igual (0,479–0,546 kg/d, P>0,05). O plano mais rentável foi 0,2% PV na seca + só sal mineral nas águas + terminação em confinamento: R$349 de resultado de caixa, VPL R$252,10, TIR 2,45%/mês. Adicionar o suplemento das águas custou ~R$150 a mais por cabeça e baixou o VPL (R$212 vs R$231; R$157 vs R$252).",
+     "impact": {
+      "input": "Só sal mineral nas águas (sem concentrado a 0,5% PV), suplemento proteico a 0,2% PV na seca",
+      "result": "Mesmo ganho diário (0,48–0,55 kg/d, sem diferença significativa) e melhor VPL: R$252/cabeça vs R$157 com suplemento nas águas (TIR 2,45 vs 1,72%/mês)",
+      "cost": "Economiza ~R$150/cabeça de suplemento nas águas (preços Brasil 2009–2011: suplemento R$0,39–0,77/kg)",
+      "confidence": "baixa-média — casualizado mas só 3–10 animais por tratamento; o ranking econômico depende de pequenas diferenças de custo a preços de 2009–11"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: os 6 meses de seca do Pacífico são mais duros que os de Brasília, então 0,2% PV de proteína na seca é um piso, não um teto — mas nas águas, só sal mineral provavelmente basta para garrotes em crescimento. La Cruz: o capim das águas pode passar do ponto e ficar pobre em proteína; teste antes de cortar suplemento. Vale para garrotes em crescimento, não para vacas em lactação."
+     },
+     "caveat": "Poucos animais por grupo e sem diferença no ganho — a economia depende de pequenas diferenças de custo no Brasil 2009–11, com garrotes Nelore a 1.000 m de altitude, não rebanhos cruzados de leite nem uma seca de 6 meses no Pacífico.",
+     "trial": "Nas águas, divida bezerros desmamados parecidos em dois lotes: só sal mineral vs 0,5% PV de suplemento. Pese (balança ou fita) no início e no fim e calcule o custo por kg extra com preços locais de ração e gado."
+    },
+    {
+     "finding": "Registro de 80 novilhas de reposição Braford e Brahman×Hereford servidas aos 24–27 meses (média 335 kg) no INTA Sombrerito, Corrientes subtropical. Ultrassom 15 dias antes da monta: só 39% estavam ciclando e pesavam em média 366 kg, contra 313–316 kg das que seguiam em anestro. A IATF do dia 1 emprenhou 36,25%; touros de repasse em 90 dias levaram a prenhez total a 80% (parição 77,5%). Os bezerros foram desmamados precocemente com ~75 dias e 72 kg em média; a recria ganhou 300 g/d (inverno 1) e 200 g/d (inverno 2) com suplemento a 1,2% PV, 18% PB.",
+     "impact": {
+      "input": "Levar novilhas Braford/cruza Brahman a ~360 kg antes da monta (pesar + ultrassom 15–30 dias antes)",
+      "result": "Novilhas ciclando pesavam 366 kg vs 313–316 kg as em anestro; IATF 36% + touros → 80% prenhes no total",
+      "cost": "Não reportado. Estimativa: uma pesagem na balança + ultrassom veterinário por novilha antes da monta",
+      "confidence": "baixa — relatório descritivo de estágio, 80 novilhas, sem estatística; o peso se mistura com idade e condição"
+     },
+     "nicaragua": {
+      "why": "Mesmo tipo de gado que o seu (cruzas Brahman) e mesma lição do paper da Flórida: IATF sozinha ~36%, os touros fazem o resto. Em Aposentillo é a seca que deixa as novilhas leves — planeje o suplemento para chegarem à monta perto da meta. Use ~60–65% do peso das suas vacas adultas como meta, não 360 kg fixos."
+     },
+     "caveat": "Sem estatística e um só ultrassom; as novilhas mais pesadas talvez fossem mais velhas ou mais gordas, e a meta depende do tamanho adulto (geralmente 60–65% do peso adulto), não de 360 kg fixos.",
+     "trial": "Pese todas as novilhas de reposição 30 dias antes da monta e peça ao veterinário para checar corpo lúteo por ultrassom ou palpação; anote peso vs ciclicidade e vs prenhez final. Em 1–2 estações você tem seu próprio ponto de corte."
+    }
+   ]
+  }
+ }
+}
