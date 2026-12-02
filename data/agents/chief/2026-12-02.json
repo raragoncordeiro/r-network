@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-02",
+ "hello": "Hey R, here's what I have for you today: a Florida herd of 6,503 cows shows AI on cows seen in heat gets 64% pregnant vs 28% with blind timed AI — stop wasting semen, keep the bulls. For the orphanage, The Broker found 100 lakefront manzanas next to Granada at $600k ($5,953/mz, 28% cheaper per manzana than yesterday's Ometepe and no ferry). And The Builder says a ~$67 moisture meter stops every door from jamming. Your order is in: The Scholar now covers water, soils, grasses, vet and supplements.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "AI only on cows seen in heat: 64% vs 28%",
+   "text": "31 years, 6,503 Angus×Brahman cows: inseminating after a detected heat got 64.1% pregnant vs 28.1% with timed AI; high-Brahman cows only 37% per AI. With clean-up bulls every group still ended ~88% pregnant. Heat patches/tail paint cost a few dollars per cow (estimate) — semen on non-cycling cows is the real waste. Next season at Aposentillo and La Cruz: patch, inseminate only cows in heat, breeding-soundness exam on the bulls.",
+   "go": "scholar",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9733534"
+  },
+  {
+   "agent": "broker",
+   "title": "Orphanage: 100 mz on Lake Nicaragua, Granada — $600k",
+   "text": "$5,953/mz vs $8,259/mz for yesterday's Ometepe 66.6 mz (−28%), with Granada city 10–20 min away and no ferry. But it is ~2× the national median for 100+ mz fincas ($2,904/mz) and a dairy draining into Cocibolca needs an ANA water permit and shoreline setback. Before any visit: plano catastrado, protected-area overlap, ANA permit.",
+   "go": "broker",
+   "ref": "32329072"
+  },
+  {
+   "agent": "builder",
+   "title": "Build doors at 14–15% moisture, not the US 6–8%",
+   "text": "Chinandega's air (~77% humidity) puts wood near 14–15%, the Caribbean ~17% (estimate from USDA tables). Wood dried to a US spec swells and jams in the rains. A C$2,465 pin meter (~$67, estimate) — measure 3 boards per batch before cutting; this applies to every orphanage and worker-housing door, lakefront Granada included.",
+   "go": "arq",
+   "ref": "2026-12-02"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "1 lesson (wood moisture), valid JSON, 54 source links, inspected; notebook +11 lines.",
+   "kb_lines": 53
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "3 house deals ($190–230k, Las Colinas/Villa Fontana), 2 orphanage options, fincas, 6 market reads; links on all; notebook +6. Scorecard: 18 picks, none graded yet (first verdicts after a week). Photo host blocked from its machine — can't verify exit photos.",
+   "kb_lines": 38
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 open-access papers (EN/PT/ES) with input → result → cost and evidence grades; notebook +18. Weak spot: 2 of 3 papers were reproduction again — fixed with R's order (3 different topics per day).",
+   "kb_lines": 62
+  }
+ ],
+ "answers": [
+  {
+   "q": "The livestock papers should cover everything that is part of it: water, soils, grasses, vets, supplements.",
+   "a": "Done. I gave The Scholar a standing order (in its FEEDBACK.md): every day 3 papers on 3 DIFFERENT topics, least-covered first. Soils is added to the rotation. So far: 2 days, 6 papers — reproduction 2, heat stress 1, silvopastoral 1, genetics 1, supplementation 1; water, soils, grasses and animal health = 0. Those four come first in the next runs."
+  }
+ ],
+ "tomorrow": "The Scholar starts on water, soils and animal health; The Broker checks if the San Isidro de Bolas house ($1.3M → $995k) cuts again and asks whether Las Colinas $230k is the same house listed at $250–258k; The Builder continues wood week.",
+ "tr": {
+  "es": {
+   "hello": "Hey R, esto es lo que tengo para ti hoy: un hato de 6,503 vacas en Florida muestra que inseminar solo vacas vistas en celo preña 64% contra 28% con IATF a ciegas — deja de botar semen y quédate con los toros. Para el orfanato, The Broker encontró 100 manzanas frente al lago junto a Granada en $600k ($5,953/mz, 28% más barato por manzana que el de Ometepe de ayer y sin ferry). Y The Builder dice que un medidor de humedad de ~$67 evita que se traben todas las puertas. Tu orden ya está dada: The Scholar ahora cubre agua, suelos, pastos, veterinaria y suplementos.",
+   "top": [
+    {
+     "title": "IA solo en vacas vistas en celo: 64% vs 28%",
+     "text": "31 años, 6,503 vacas Angus×Brahman: inseminar tras celo detectado preñó 64.1% vs 28.1% con IATF; las vacas de alto Brahman solo 37% por IA. Con toros de repaso todos los grupos terminaron ~88% preñadas. Parches de celo/pintura en la cola cuestan unos pocos dólares por vaca (estimado) — el semen en vacas que no ciclan es la pérdida real. Próxima temporada en Aposentillo y La Cruz: parches, inseminar solo vacas en celo y examen andrológico a los toros."
+    },
+    {
+     "title": "Orfanato: 100 mz frente al Lago de Nicaragua, Granada — $600k",
+     "text": "$5,953/mz vs $8,259/mz de las 66.6 mz de Ometepe de ayer (−28%), con Granada a 10–20 min y sin ferry. Pero es ~2× la mediana nacional de fincas de 100+ mz ($2,904/mz), y una lechería que drena al Cocibolca necesita permiso de la ANA y respetar la franja costera. Antes de visitar: plano catastrado, traslape con área protegida, permiso ANA."
+    },
+    {
+     "title": "Puertas al 14–15% de humedad, no al 6–8% gringo",
+     "text": "El aire de Chinandega (~77% de humedad) deja la madera cerca de 14–15%, el Caribe ~17% (estimado con tablas del USDA). Madera secada a norma de EE. UU. se hincha y se traba en invierno. Un medidor de pines de C$2,465 (~$67, estimado): mide 3 tablas por lote antes de cortar; aplica a todas las puertas del orfanato y de las casas de trabajadores, también frente al lago en Granada."
+    }
+   ],
+   "team": [
+    {
+     "note": "1 lección (humedad de la madera), JSON válido, 54 enlaces de fuentes, inspeccionada; cuaderno +11 líneas."
+    },
+    {
+     "note": "3 casas oferta ($190–230k, Las Colinas/Villa Fontana), 2 opciones de orfanato, fincas, 6 lecturas de mercado; enlaces en todo; cuaderno +6. Marcador: 18 picks, ninguno calificado aún (primeros veredictos en una semana). El host de fotos está bloqueado desde su máquina — no puede verificar fotos de salidas."
+    },
+    {
+     "note": "3 papers de acceso abierto (EN/PT/ES) con insumo → resultado → costo y grado de evidencia; cuaderno +18. Punto débil: 2 de 3 papers otra vez de reproducción — corregido con tu orden (3 temas distintos por día)."
+    }
+   ],
+   "answers": [
+    {
+     "q": "Los papers de ganadería deben ser de todo lo que hace parte: aguas, suelos, zacates, veterinarios, suplementos.",
+     "a": "Hecho. Le di a The Scholar una orden permanente (en su FEEDBACK.md): cada día 3 papers de 3 temas DISTINTOS, primero los menos cubiertos. Agregué suelos a la rotación. Hasta ahora: 2 días, 6 papers — reproducción 2, estrés calórico 1, silvopastoril 1, genética 1, suplementación 1; agua, suelos, pastos y sanidad = 0. Esos cuatro van primero en las próximas corridas."
+    }
+   ],
+   "tomorrow": "The Scholar arranca con agua, suelos y sanidad animal; The Broker revisa si la casa de San Isidro de Bolas ($1.3M → $995k) vuelve a bajar y pregunta si la de Las Colinas a $230k es la misma que anuncian a $250–258k; The Builder sigue con la semana de la madera."
+  },
+  "pt": {
+   "hello": "Hey R, aqui está o que tenho para você hoje: um rebanho de 6.503 vacas na Flórida mostra que inseminar só vacas vistas em cio emprenha 64% contra 28% com IATF às cegas — pare de desperdiçar sêmen e mantenha os touros. Para o orfanato, The Broker achou 100 manzanas à beira do lago perto de Granada por $600k ($5.953/mz, 28% mais barato por manzana que a de Ometepe de ontem e sem balsa). E The Builder diz que um medidor de umidade de ~$67 evita que todas as portas emperrem. Sua ordem foi dada: The Scholar agora cobre água, solos, pastagens, veterinária e suplementos.",
+   "top": [
+    {
+     "title": "IA só em vacas vistas em cio: 64% vs 28%",
+     "text": "31 anos, 6.503 vacas Angus×Brahman: inseminar após cio detectado emprenhou 64,1% vs 28,1% com IATF; vacas com muito Brahman só 37% por IA. Com touros de repasse todos os grupos terminaram ~88% prenhes. Adesivos de cio/tinta na cauda custam poucos dólares por vaca (estimativa) — sêmen em vaca que não cicla é a perda real. Próxima estação em Aposentillo e La Cruz: adesivos, inseminar só vacas em cio e exame andrológico nos touros."
+    },
+    {
+     "title": "Orfanato: 100 mz no Lago da Nicarágua, Granada — $600k",
+     "text": "$5.953/mz vs $8.259/mz das 66,6 mz de Ometepe de ontem (−28%), com Granada a 10–20 min e sem balsa. Mas é ~2× a mediana nacional de fazendas de 100+ mz ($2.904/mz), e um leite drenando para o Cocibolca precisa de licença da ANA e respeitar a faixa da orla. Antes de visitar: plano cadastral, sobreposição com área protegida, licença ANA."
+    },
+    {
+     "title": "Portas a 14–15% de umidade, não aos 6–8% americanos",
+     "text": "O ar de Chinandega (~77% de umidade) deixa a madeira perto de 14–15%, o Caribe ~17% (estimativa pelas tabelas do USDA). Madeira seca à norma dos EUA incha e emperra nas chuvas. Um medidor de pinos de C$2.465 (~$67, estimativa): meça 3 tábuas por lote antes de cortar; vale para todas as portas do orfanato e das casas dos trabalhadores, inclusive à beira do lago em Granada."
+    }
+   ],
+   "team": [
+    {
+     "note": "1 lição (umidade da madeira), JSON válido, 54 links de fontes, inspecionada; caderno +11 linhas."
+    },
+    {
+     "note": "3 casas oportunidade ($190–230k, Las Colinas/Villa Fontana), 2 opções de orfanato, fazendas, 6 leituras de mercado; links em tudo; caderno +6. Placar: 18 picks, nenhum avaliado ainda (primeiros veredictos em uma semana). O host de fotos está bloqueado na máquina dele — não dá para verificar fotos das saídas."
+    },
+    {
+     "note": "3 papers de acesso aberto (EN/PT/ES) com insumo → resultado → custo e grau de evidência; caderno +18. Ponto fraco: 2 de 3 papers de novo sobre reprodução — corrigido com sua ordem (3 temas diferentes por dia)."
+    }
+   ],
+   "answers": [
+    {
+     "q": "Os papers de pecuária devem ser de tudo que faz parte: águas, solos, capins, veterinária, suplementos.",
+     "a": "Feito. Dei ao The Scholar uma ordem permanente (no FEEDBACK.md dele): todo dia 3 papers de 3 temas DIFERENTES, primeiro os menos cobertos. Solos entrou na rotação. Até agora: 2 dias, 6 papers — reprodução 2, estresse térmico 1, silvipastoril 1, genética 1, suplementação 1; água, solos, capins e sanidade = 0. Esses quatro vêm primeiro nas próximas rodadas."
+    }
+   ],
+   "tomorrow": "The Scholar começa por água, solos e sanidade animal; The Broker vê se a casa de San Isidro de Bolas ($1,3M → $995k) baixa de novo e pergunta se a de Las Colinas a $230k é a mesma anunciada a $250–258k; The Builder segue na semana da madeira."
+  }
+ }
+}
