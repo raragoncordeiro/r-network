@@ -76,6 +76,49 @@ input,select{width:100%;padding:10px;border-radius:10px;border:1px solid var(--l
 .msg{color:var(--mut);font-size:13px;padding:20px;text-align:center}
 /* ===== R∞ REAL ESTATE (estilo TradingView) ===== */
 #menuBtn{background:none;border:none;color:var(--txt);font-size:24px;padding:2px 4px;line-height:1}
+/* ===== GOALS 2027 ===== */
+body.goals #netNav,body.goals .view,body.goals #saveTag,body.goals #upd{display:none!important}
+body:not(.goals) #goalsApp{display:none!important}
+#goalsApp{padding:4px 14px 40px}
+.g-hero{border:1px solid var(--line);border-radius:16px;padding:18px 16px;background:linear-gradient(140deg,var(--card),var(--bg));margin-bottom:12px}
+.g-hero h2{margin:0;font-size:30px;letter-spacing:2px;font-weight:800}.g-hero h2 span{color:var(--acc)}
+.g-hero p{margin:6px 0 0;color:var(--mut);font-size:13px}
+.g-bar{height:8px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:8px}.g-bar i{display:block;height:100%;background:var(--acc);border-radius:5px}
+.g-bar.ok i{background:var(--ok)}
+.g-kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.g-kp div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}.g-kp b{display:block;font-size:20px}.g-kp span{font-size:10px;color:var(--mut)}
+.g-chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+.g-chip{flex:none;padding:7px 11px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:13px}
+.g-chip.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.g-add{border:1px dashed var(--line);border-radius:14px;padding:10px;margin:4px 0 14px;background:var(--card)}
+.g-add textarea,.g-in,.g-sh textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font-size:16px;padding:10px;font-family:inherit}
+.g-add textarea{height:64px;resize:none}
+.g-row{display:flex;gap:8px;align-items:center;margin-top:8px}
+.g-row select,.g-sel{flex:1;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font-size:15px;padding:9px}
+.g-btn{border:none;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;font-size:15px;padding:10px 14px}
+.g-btn.gh{background:var(--card);color:var(--txt);border:1px solid var(--line);font-weight:500}
+.g-btn.dn{background:none;color:var(--late);border:1px solid var(--line);font-weight:500}
+.g-sec{font-size:12px;letter-spacing:1px;color:var(--mut);margin:16px 2px 8px;text-transform:uppercase}
+.g-card{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;background:var(--card);cursor:pointer}
+.g-card.done{opacity:.65}.g-card.done .g-t{text-decoration:line-through}
+.g-t{font-size:16px;font-weight:700;line-height:1.3}
+.g-m{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;font-size:11px;color:var(--mut)}
+.g-m span{border:1px solid var(--line);border-radius:10px;padding:2px 8px}
+.g-why{font-size:13px;color:var(--mut);margin-top:6px;font-style:italic}
+.g-pc{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:6px}
+.g-empty{text-align:center;color:var(--mut);padding:26px 10px;border:1px dashed var(--line);border-radius:14px;font-size:14px;line-height:1.5}
+.g-foot{display:flex;gap:8px;margin-top:18px}.g-foot button{flex:1}
+#gSheet{position:fixed;inset:0;z-index:2100;display:none;background:rgba(0,0,0,.65)}
+.g-sh{position:absolute;left:0;right:0;bottom:0;max-height:92vh;overflow-y:auto;background:var(--card);border-radius:18px 18px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom))}
+.g-sh label{display:block;font-size:11px;letter-spacing:1px;color:var(--mut);margin:14px 0 6px;text-transform:uppercase}
+.g-sh textarea{height:70px}
+.g-step{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.g-step .ck{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--acc);background:none;color:#fff;font-size:13px}
+.g-step.ok .ck{background:var(--acc)}.g-step.ok span{text-decoration:line-through;color:var(--mut)}
+.g-step span{flex:1}.g-step .x{background:none;border:none;color:var(--mut);font-size:16px}
+.g-q{display:flex;gap:6px}.g-q button{flex:1}
+.g-met{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input[type=range].g-rg{width:100%;accent-color:var(--acc)}
 #drawer{position:fixed;inset:0;z-index:2000;display:none}
 #drawer .dim{position:absolute;inset:0;background:rgba(0,0,0,.6)}
 #drawer .pane{position:absolute;top:0;bottom:0;left:0;width:78%;max-width:300px;background:var(--card);padding:calc(20px + env(safe-area-inset-top)) 16px 20px;border-right:1px solid var(--line)}
@@ -400,8 +443,11 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 </nav>
 
 <!-- ===== R∞ REAL ESTATE: vistas ===== -->
+<div id="goalsApp"></div>
+<div id="gSheet"><div class="g-sh" id="gSh"></div></div>
 <div id="drawer"><div class="dim"></div><div class="pane">
   <h2>R∞ WAR ROOM</h2>
+  <button class="item" data-sec="goals">🎯 <span>Goals 2027<small>Tus metas del año · progreso</small></span></button>
   <button class="item" data-sec="cmd">🧭 <span>Mi Equipo<small>The Chief · Broker · Scholar · Builder</small></span></button>
   <button class="item" data-sec="net">🤝 <span>Networking<small>Contactos, red, tareas</small></span></button>
   <button class="item" data-sec="re">🏘️ <span>Real Estate Nicaragua<small>Encuentra24 · índices, gangas, mapa</small></span></button>
@@ -543,7 +589,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-02-6';
+  const APP_VER = '2026-12-02-7';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -2701,11 +2747,12 @@ function setSection(sec){
   document.body.classList.toggle('re', sec === 're');
   document.body.classList.toggle('arq', sec === 'arq');
   document.body.classList.toggle('cmd', sec === 'cmd');
+  document.body.classList.toggle('goals', sec === 'goals');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (typeof window.render === 'function') window.render();
 }
 window.setSection = setSection;
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
@@ -2714,7 +2761,140 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' ? v : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' ? v : 'net'; } catch(e) { return 'net'; } })());
+})();
+</script>
+<script>
+/* ===== GOALS 2027 — metas de R (se guardan en este teléfono) ===== */
+(function(){
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const KEY = 'goals.2027', YEAR = 2027;
+const AREAS = [
+  ['finca','🐄','Finca & Ganado'],['leche','🥛','Lechería'],['negocio','💼','Negocios'],['dinero','💰','Dinero & Inversión'],
+  ['salud','💪','Salud & Físico'],['amor','❤️','Familia & Relaciones'],['aprender','🧠','Aprender'],['red','🤝','Networking'],
+  ['casa','🏡','Casa & Real Estate'],['personal','🙏','Personal & Fe'],['aventura','✈️','Aventura']
+];
+const AR = Object.fromEntries(AREAS.map(a => [a[0], a]));
+const QS = [['Q1','Mar 31'],['Q2','Jun 30'],['Q3','Sep 30'],['Q4','Dic 31']];
+let G = load(), fArea = 'all', openId = null;
+function load(){ try { const v = JSON.parse(localStorage.getItem(KEY)); return v && Array.isArray(v.goals) ? v : {goals:[]}; } catch(e) { return {goals:[]}; } }
+function save(){ G.saved = new Date().toISOString(); try { localStorage.setItem(KEY, JSON.stringify(G)); } catch(e) { alert('No se pudo guardar en este teléfono.'); } }
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+const prog = g => {
+  if (g.done) return 100;
+  if (g.steps && g.steps.length) return Math.round(g.steps.filter(x => x.ok).length / g.steps.length * 100);
+  if (g.tg) { const c = +g.cur || 0, t = +g.tg, b = +g.base || 0; return Math.max(0, Math.min(100, Math.round((c - b) / ((t - b) || 1) * 100))); }
+  return g.p || 0;
+};
+function yearInfo(){
+  const now = new Date(), a = new Date(YEAR,0,1), z = new Date(YEAR+1,0,1);
+  if (now < a) return {pre:true, left:Math.ceil((a - now) / 864e5)};
+  const d = Math.min(365, Math.floor((now - a) / 864e5) + 1);
+  return {pre:false, day:d, pct:Math.round(d / 365 * 100), left:Math.max(0, Math.ceil((z - now) / 864e5))};
+}
+const fmtN = v => v == null || v === '' ? '' : (+v).toLocaleString('en-US');
+
+function render(){
+  const y = yearInfo(), list = G.goals, done = list.filter(g => g.done).length;
+  const avg = list.length ? Math.round(list.reduce((s,g) => s + prog(g), 0) / list.length) : 0;
+  const used = AREAS.filter(a => list.some(g => g.area === a[0]));
+  const show = list.filter(g => fArea === 'all' || g.area === fArea);
+  const open = show.filter(g => !g.done).sort((a,b) => (a.q || 'Q9').localeCompare(b.q || 'Q9') || (a.ord||0) - (b.ord||0));
+  const fin = show.filter(g => g.done);
+  $('goalsApp').innerHTML = `
+  <div class="g-hero">
+    <h2>GOALS <span>2027</span></h2>
+    <p>${y.pre ? `Faltan <b>${y.left} días</b> para 2027 — buen momento para escribirlas.` : `Día ${y.day} de 365 · quedan ${y.left} días`}</p>
+    ${y.pre ? '' : `<div class="g-bar"><i style="width:${y.pct}%"></i></div><p style="font-size:11px">Año ${y.pct}% · tus metas ${avg}% ${avg >= y.pct ? '✅ vas adelantado' : '⚠️ vas detrás del calendario'}</p>`}
+    <div class="g-kp"><div><b>${list.length}</b><span>Metas</span></div><div><b>${done}</b><span>Logradas</span></div><div><b>${avg}%</b><span>Progreso</span></div></div>
+  </div>
+  <div class="g-add">
+    <textarea id="gNew" placeholder="Escribe una meta para 2027…  ej: Llegar a 200 vacas en ordeño"></textarea>
+    <div class="g-row"><select id="gNewA">${AREAS.map(a => `<option value="${a[0]}" ${fArea === a[0] ? 'selected' : ''}>${a[1]} ${a[2]}</option>`).join('')}</select><button class="g-btn" id="gAddB">+ Agregar</button></div>
+  </div>
+  ${used.length > 1 ? `<div class="g-chips"><button class="g-chip ${fArea === 'all' ? 'on' : ''}" data-a="all">Todas</button>${used.map(a => `<button class="g-chip ${fArea === a[0] ? 'on' : ''}" data-a="${a[0]}">${a[1]} ${a[2]} <small>${list.filter(g => g.area === a[0]).length}</small></button>`).join('')}</div>` : ''}
+  ${!list.length ? `<div class="g-empty">🎯 Todavía no hay metas.<br>Escribe la primera arriba. Luego tócala para agregar el <b>por qué</b>, el número que quieres lograr, la fecha y los pasos.</div>` : ''}
+  ${open.length ? `<div class="g-sec">En camino · ${open.length}</div>` + open.map(card).join('') : ''}
+  ${fin.length ? `<div class="g-sec">Logradas ✅ · ${fin.length}</div>` + fin.map(card).join('') : ''}
+  ${list.length ? `<div class="g-foot"><button class="g-btn gh" id="gExp">⬇️ Copia de seguridad</button><button class="g-btn gh" id="gImp">⬆️ Restaurar</button></div>
+  <p style="font-size:11px;color:var(--mut);text-align:center;margin-top:8px">Se guardan solo en este teléfono${G.saved ? ' · último cambio ' + new Date(G.saved).toLocaleString('es', {day:'numeric', month:'short', hour:'numeric', minute:'2-digit'}) : ''}. Haz una copia de vez en cuando.</p>` : ''}`;
+  $('gAddB').onclick = add;
+  $('gNew').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); add(); } };
+  document.querySelectorAll('#goalsApp .g-chip').forEach(b => b.onclick = () => { fArea = b.dataset.a; render(); });
+  document.querySelectorAll('#goalsApp .g-card').forEach(c => c.onclick = () => openSheet(c.dataset.id));
+  if ($('gExp')) { $('gExp').onclick = exportG; $('gImp').onclick = importG; }
+}
+function card(g){
+  const a = AR[g.area] || AREAS[0], pc = prog(g), st = g.steps || [];
+  return `<div class="g-card ${g.done ? 'done' : ''}" data-id="${g.id}">
+    <div class="g-t">${a[1]} ${esc(g.t)}</div>
+    <div class="g-m"><span>${a[2]}</span>${g.q ? `<span>📅 ${g.q}</span>` : ''}${g.tg ? `<span>🎯 ${fmtN(g.cur || 0)} / ${fmtN(g.tg)} ${esc(g.u || '')}</span>` : ''}${st.length ? `<span>☑️ ${st.filter(x => x.ok).length}/${st.length} pasos</span>` : ''}</div>
+    ${g.why ? `<div class="g-why">“${esc(g.why)}”</div>` : ''}
+    <div class="g-bar ${pc >= 100 ? 'ok' : ''}"><i style="width:${pc}%"></i></div>
+    <div class="g-pc"><span>${g.done ? 'Lograda ' + (g.dd || '') : pc + '%'}</span><span>tocar para editar ›</span></div>
+  </div>`;
+}
+function add(){
+  const t = $('gNew').value.trim(); if (!t) { $('gNew').focus(); return; }
+  const g = {id:uid(), t, area:$('gNewA').value, p:0, steps:[], created:new Date().toISOString().slice(0,10), ord:G.goals.length};
+  G.goals.push(g); save(); render(); openSheet(g.id);
+}
+const find = id => G.goals.find(g => g.id === id);
+function openSheet(id){
+  openId = id; const g = find(id); if (!g) return;
+  const st = g.steps || [], auto = st.length || g.tg;
+  $('gSh').innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:13px;color:var(--mut);letter-spacing:1px">META 2027</b><button class="g-btn gh" id="gClose">Listo</button></div>
+    <label>Meta</label><textarea id="gT" style="height:60px">${esc(g.t)}</textarea>
+    <label>Área</label><select class="g-sel" id="gA" style="width:100%">${AREAS.map(a => `<option value="${a[0]}" ${g.area === a[0] ? 'selected' : ''}>${a[1]} ${a[2]}</option>`).join('')}</select>
+    <label>¿Por qué es importante?</label><textarea id="gW" placeholder="La razón que te va a mover cuando cueste…">${esc(g.why || '')}</textarea>
+    <label>¿Para cuándo?</label><div class="g-q">${QS.map(q => `<button class="g-btn ${g.q === q[0] ? '' : 'gh'}" data-q="${q[0]}">${q[0]}<br><small style="font-weight:400;font-size:10px">${q[1]}</small></button>`).join('')}</div>
+    <label>Número a lograr (opcional)</label>
+    <div class="g-met" style="font-size:10px;color:var(--mut);margin-bottom:3px"><span>Inicio</span><span>Actual</span><span>Meta</span></div>
+    <div class="g-met"><input class="g-in" id="gB" type="number" inputmode="decimal" placeholder="Hoy / inicio" value="${g.base ?? ''}"><input class="g-in" id="gC" type="number" inputmode="decimal" placeholder="Actual" value="${g.cur ?? ''}"><input class="g-in" id="gG" type="number" inputmode="decimal" placeholder="Meta" value="${g.tg ?? ''}"></div>
+    <input class="g-in" id="gU" placeholder="Unidad — ej: vacas, litros/día, USD, kg" value="${esc(g.u || '')}" style="margin-top:6px">
+    <label>Pasos</label>
+    <div id="gSteps">${st.map((x,i) => `<div class="g-step ${x.ok ? 'ok' : ''}"><button class="ck" data-i="${i}">${x.ok ? '✓' : ''}</button><span>${esc(x.t)}</span><button class="x" data-i="${i}">✕</button></div>`).join('')}</div>
+    <div class="g-row"><input class="g-in" id="gS" placeholder="Agregar un paso…"><button class="g-btn" id="gSB">+</button></div>
+    <label><span id="gPm">Progreso ${auto ? '(se calcula solo con ' + (st.length ? 'los pasos' : 'el número') + ')' : 'manual'}</span> · <b id="gPv">${prog(g)}%</b></label>
+    ${auto ? `<div class="g-bar"><i id="gPb" style="width:${prog(g)}%"></i></div>` : `<input type="range" class="g-rg" id="gP" min="0" max="100" step="5" value="${g.p || 0}">`}
+    <label>Notas</label><textarea id="gN" placeholder="Ideas, avances, lo que aprendiste…">${esc(g.notes || '')}</textarea>
+    <div class="g-row" style="margin-top:16px"><button class="g-btn ${g.done ? 'gh' : ''}" id="gDone" style="flex:2">${g.done ? '↩️ Reabrir meta' : '✅ ¡Lograda!'}</button><button class="g-btn dn" id="gDel">Borrar</button></div>`;
+  $('gSheet').style.display = 'block';
+  const keep = () => {
+    g.t = $('gT').value.trim() || g.t; g.area = $('gA').value; g.why = $('gW').value.trim(); g.notes = $('gN').value;
+    const n = id => { const v = $(id).value; return v === '' ? null : +v; };
+    g.base = n('gB'); g.cur = n('gC'); g.tg = n('gG'); g.u = $('gU').value.trim();
+    save();
+  };
+  ['gT','gA','gW','gN','gU'].forEach(k => $(k).onchange = () => { keep(); $('gPv').textContent = prog(g) + '%'; });
+  ['gB','gC','gG'].forEach(k => $(k).oninput = () => { keep(); const pc = prog(g); $('gPv').textContent = pc + '%'; if ($('gPb')) $('gPb').style.width = pc + '%'; if ($('gP')) { $('gP').disabled = !!(g.tg || st.length); $('gP').value = pc; } $('gPm').textContent = st.length ? 'Progreso (se calcula solo con los pasos)' : g.tg ? 'Progreso (se calcula solo con el número)' : 'Progreso manual'; });
+  $('gSh').querySelectorAll('[data-q]').forEach(b => b.onclick = () => { keep(); g.q = g.q === b.dataset.q ? null : b.dataset.q; save(); openSheet(id); });
+  $('gSh').querySelectorAll('.g-step .ck').forEach(b => b.onclick = () => { keep(); st[+b.dataset.i].ok = !st[+b.dataset.i].ok; save(); openSheet(id); });
+  $('gSh').querySelectorAll('.g-step .x').forEach(b => b.onclick = () => { keep(); st.splice(+b.dataset.i, 1); g.steps = st; save(); openSheet(id); });
+  const addStep = () => { const t = $('gS').value.trim(); if (!t) return; keep(); g.steps = st; st.push({t, ok:false}); save(); openSheet(id); setTimeout(() => $('gS') && $('gS').focus(), 50); };
+  $('gSB').onclick = addStep; $('gS').onkeydown = e => { if (e.key === 'Enter') addStep(); };
+  if ($('gP')) $('gP').oninput = e => { g.p = +e.target.value; $('gPv').textContent = g.p + '%'; save(); };
+  $('gDone').onclick = () => { keep(); g.done = !g.done; g.dd = g.done ? new Date().toLocaleDateString('es', {day:'numeric', month:'short'}) : null; save(); close(); };
+  $('gDel').onclick = () => { if (confirm('¿Borrar esta meta?')) { G.goals = G.goals.filter(x => x.id !== id); save(); close(); } };
+  $('gClose').onclick = () => { keep(); close(); };
+}
+function close(){ $('gSheet').style.display = 'none'; openId = null; render(); }
+$('gSheet').onclick = e => { if (e.target.id === 'gSheet') { const b = $('gClose'); if (b) b.click(); } };
+async function exportG(){
+  const txt = JSON.stringify(G, null, 1), name = 'goals-2027-' + new Date().toISOString().slice(0,10) + '.json';
+  try { const f = new File([txt], name, {type:'application/json'}); if (navigator.canShare && navigator.canShare({files:[f]})) { await navigator.share({files:[f], title:'Goals 2027'}); return; } } catch(e) { if (e.name === 'AbortError') return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], {type:'application/json'})); a.download = name; a.click();
+}
+function importG(){
+  const i = document.createElement('input'); i.type = 'file'; i.accept = '.json,application/json';
+  i.onchange = async () => { try { const v = JSON.parse(await i.files[0].text()); if (!v || !Array.isArray(v.goals)) throw 0;
+    if (confirm('Restaurar ' + v.goals.length + ' metas de la copia? Reemplaza lo que hay ahora.')) { G = v; save(); render(); } } catch(e) { alert('Ese archivo no es una copia de Goals 2027.'); } };
+  i.click();
+}
+window.goalsRender = render;
+if (document.body.classList.contains('goals')) render();
 })();
 </script>
 </body>
