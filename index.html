@@ -119,6 +119,10 @@ table.tk td:first-child small{color:var(--remut);font-size:10px}
 table.tk tr{cursor:pointer}
 .rchips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
 .rchips::-webkit-scrollbar{display:none}
+.rprice{margin-top:8px;padding:8px 10px;border:1px solid var(--reline);border-radius:6px;background:var(--recard)}
+.rpl{font-size:12px;font-weight:600;margin-bottom:4px}
+.rpin{display:flex;gap:6px;align-items:center;margin:6px 0}
+.rpin input{flex:1;min-width:0;padding:6px 8px;border-radius:4px;border:1px solid var(--reline);background:var(--rebg);color:var(--retxt);font-size:13px}
 .rchip{flex:none;padding:6px 11px;border-radius:4px;background:var(--recard);color:var(--retxt);border:1px solid var(--reline);font-size:12px}
 .rchip.on{background:var(--retxt);color:var(--rebg);border-color:var(--retxt);font-weight:600}
 .lcard{display:flex;gap:10px;background:var(--recard);border:1px solid var(--reline);border-radius:8px;padding:9px;margin-top:8px;cursor:pointer}
@@ -423,6 +427,12 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <section id="r-deals" class="rview">
   <div class="rchips" id="dCats"></div>
   <div class="rchips" id="dFlags"></div>
+  <div class="rprice">
+    <div class="rpl">💲 Precio <span id="dPLbl" class="mu"></span></div>
+    <div class="rchips" id="dPrice"></div>
+    <div class="rpin"><input id="dMin" type="number" inputmode="numeric" placeholder="Mín $"><span>–</span><input id="dMax" type="number" inputmode="numeric" placeholder="Máx $"><button class="rchip" id="dPGo">Buscar</button></div>
+    <div class="rchips" id="dSort"></div>
+  </div>
   <div class="mu" style="font-size:12px;margin-top:6px" id="dCount"></div>
   <div id="dList"></div>
 </section>
@@ -533,7 +543,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-02-5';
+  const APP_VER = '2026-12-02-6';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -2024,9 +2034,18 @@ const MOTIV_TAGS = /open to offers|opportunity|oportunidad|deal|ganga|negociable
 
 let M = null, H = [], ST = null, byId = {}, stats = {}, loadErr = null;
 let mvMode = 'out', mvDay = null, mvCat = 'all';
-let rView = 'mkt', tkCat = 'casas', dCat = 'casas', dFlag = {big:true}, mCat = 'casas', wTag = null, map = null, mLayer = null;
+let rView = 'mkt', tkCat = 'casas', dCat = 'casas', dFlag = {}, mCat = 'casas', wTag = null, map = null, mLayer = null;
 const ld = (k,d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch(e) { return d; } };
 const sv = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
+// price filter (per category, saved): {min,max} in USD (rent = per month)
+let dPrice = ld('re_price', {casas:{min:180000,max:null}}), dSortBy = ld('re_sort', 'disc');
+const PRESETS = {
+  sale: [[null,null,'Cualquiera'],[null,100000,'< $100k'],[100000,180000,'$100–180k'],[180000,null,'≥ $180k'],[180000,300000,'$180–300k'],[300000,500000,'$300–500k'],[500000,1000000,'$500k–1M'],[1000000,null,'> $1M']],
+  rent: [[null,null,'Cualquiera'],[null,500,'< $500'],[500,1000,'$500–1k'],[1000,2000,'$1–2k'],[2000,null,'> $2k']]
+};
+const pr = () => dPrice[dCat] || {min:null,max:null};
+const inPrice = o => { const r = pr(), v = usd(o); if (!v) return !(r.min || r.max); return (!r.min || v >= r.min) && (!r.max || v <= r.max); };
+const kfmt = v => v >= 1e6 ? '$' + (v/1e6).toFixed(v % 1e6 ? 1 : 0) + 'M' : v >= 1000 ? '$' + Math.round(v/1000) + 'k' : '$' + v;
 let watch = ld(RK.watch, {}), tags = ld(RK.tags, ['Orfanato','Inversión','Finca propia']);
 let cfg = Object.assign({fx:36.62, deal:15, bcost:450, rate:9.5, years:15, exp:25, minDown:20, target:100, cash:50000, mRates:'', mDowns:'10,20,30,40,50,60,70', extra:100, lump:0}, ld(RK.set, {}));
 const $ = id => document.getElementById(id);
@@ -2236,14 +2255,14 @@ function deals(){
   return M.listings.filter(o => {
     if (o.a !== 1 || o.c !== dCat) return false;
     const f = o.f || [];
-    if (dFlag.big && o.c === 'casas' && usd(o) < 180000) return false;
+    if (!inPrice(o)) return false;
     if (dFlag.mot && !(MOTIV_TAGS.test(o.tag) || f.includes('motivado'))) return false;
     if (dFlag.red && !(o.red > 0 || (o.ph && o.ph.length > 1 && o.ph[o.ph.length-1][1] < o.ph[0][1]))) return false;
     if (dFlag.rem && !f.includes('remodelar')) return false;
     if (dFlag.nw && days(o.fs) > 7) return false;
     if (dFlag.all) return true;
     return o._disc != null && o._disc >= cfg.deal && o._disc < 60;
-  }).sort((a,b) => (b._disc ?? -999) - (a._disc ?? -999));
+  }).sort(dSortBy === 'up' ? (a,b) => usd(a) - usd(b) : dSortBy === 'down' ? (a,b) => usd(b) - usd(a) : (a,b) => (b._disc ?? -999) - (a._disc ?? -999));
 }
 function card(o){
   const e = rEstimate(o), dom = days(o.fs), w = watch[o.id];
@@ -2265,9 +2284,19 @@ function renderDeals(){
   if (!M) { $('dList').innerHTML = banner(); return; }
   $('dCats').innerHTML = DCATS.filter(c => stats[c]).map(c => `<button class="rchip ${c === dCat ? 'on' : ''}" data-c="${c}">${CAT[c].n}</button>`).join('');
   $('dCats').querySelectorAll('button').forEach(b => b.onclick = () => { dCat = b.dataset.c; renderDeals(); });
-  const F = [['all','Ver todos'],['big','Casas ≥ $180k'],['mot','Vendedor motivado'],['red','Rebajados'],['nw','Nuevos 7d'],['rem','Para remodelar']];
-  $('dFlags').innerHTML = F.filter(f => f[0] !== 'big' || dCat === 'casas').map(f => `<button class="rchip ${dFlag[f[0]] ? 'on' : ''}" data-f="${f[0]}">${f[1]}</button>`).join('');
+  const F = [['all','Ver todos'],['mot','Vendedor motivado'],['red','Rebajados'],['nw','Nuevos 7d'],['rem','Para remodelar']];
+  $('dFlags').innerHTML = F.map(f => `<button class="rchip ${dFlag[f[0]] ? 'on' : ''}" data-f="${f[0]}">${f[1]}</button>`).join('');
   $('dFlags').querySelectorAll('button').forEach(b => b.onclick = () => { dFlag[b.dataset.f] = !dFlag[b.dataset.f]; renderDeals(); });
+  const P = PRESETS[CAT[dCat].rent ? 'rent' : 'sale'], r = pr();
+  $('dPrice').innerHTML = P.map((x,i) => `<button class="rchip ${(x[0] || null) === (r.min || null) && (x[1] || null) === (r.max || null) ? 'on' : ''}" data-i="${i}">${x[2]}</button>`).join('');
+  $('dPrice').querySelectorAll('button').forEach(b => b.onclick = () => { const x = P[+b.dataset.i]; dPrice[dCat] = {min:x[0], max:x[1]}; sv('re_price', dPrice); renderDeals(); });
+  $('dMin').value = r.min || ''; $('dMax').value = r.max || '';
+  $('dMin').placeholder = CAT[dCat].rent ? 'Mín $/mes' : 'Mín $'; $('dMax').placeholder = CAT[dCat].rent ? 'Máx $/mes' : 'Máx $';
+  const go = () => { const a = +$('dMin').value || null, b = +$('dMax').value || null; dPrice[dCat] = a && b && a > b ? {min:b, max:a} : {min:a, max:b}; sv('re_price', dPrice); renderDeals(); };
+  $('dPGo').onclick = go; $('dMin').onkeydown = $('dMax').onkeydown = e => { if (e.key === 'Enter') go(); };
+  $('dPLbl').textContent = r.min || r.max ? '· ' + (r.min ? kfmt(r.min) : '$0') + ' – ' + (r.max ? kfmt(r.max) : 'sin tope') + (CAT[dCat].rent ? '/mes' : '') : '· sin filtro';
+  $('dSort').innerHTML = [['disc','Mejor ganga'],['up','Precio ↑'],['down','Precio ↓']].map(x => `<button class="rchip ${dSortBy === x[0] ? 'on' : ''}" data-s="${x[0]}">${x[1]}</button>`).join('');
+  $('dSort').querySelectorAll('button').forEach(b => b.onclick = () => { dSortBy = b.dataset.s; sv('re_sort', dSortBy); renderDeals(); });
   const list = deals();
   $('dCount').textContent = `${list.length} ${dFlag.all ? 'propiedades' : 'gangas (≥' + cfg.deal + '% bajo el precio/' + (CAT[dCat].unit === 'mz' ? 'mz' : 'm²') + ' de propiedades de tamaño parecido en su zona, mín. 5)'}`;
   $('dList').innerHTML = list.slice(0, 150).map(card).join('') || `<div class="empty">Ninguna por ahora con estos filtros.${M.test ? '<br>Los datos son de la prueba rápida; con el escaneo completo hay muchos más comparables.' : ''}</div>`;
