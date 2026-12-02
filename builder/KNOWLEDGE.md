@@ -23,6 +23,12 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Drying time scales badly with thickness: 1-in red oak to 20% in ~60 days vs ~320 days for 2-in (Missouri); OSU says 2-in takes 3–4× longer. Most checking happens in the first third of moisture loss; below ~22% MC risk of new cracks is low; below 20% no decay/sap stain inside — but surface mold and dry-wood insects (Lyctus, drywood termites) still attack. [MU; OSU; Bond et al. 2011]
 - Solar kiln (USDA tropical design, Bond et al. 2011): 500–800 bf/load, ~1 month per 1-in load, 2-in ≈ 2.5× longer; 1 ft² collector per 10 bf of 1-in lumber; collector slope ≈ latitude (17° in tropical drawings); fans on timer, off at night and rainy days; empty kiln can exceed 90°C; clear north wall suggested for the tropics. Solar kilns reach 6–10% MC (Oklahoma State). Pin meters are unreliable above ~30% MC and need species/temperature corrections; oven-dry sample boards are the reference. [Bond et al.; OK State; OSU]
 
+- Seasonal panel movement = width × tangential shrinkage × (ΔMC ÷ 28). Shrinkage green→oven-dry (tang/rad): mahogany 5.1/3.7%, teak 4.0/2.2%, white pine 7.4/4.1%. A 5-point swing (≈12→17%, Pacific dry vs Caribbean wet — estimate) moves a 40 cm mahogany panel ~3.6 mm, teak ~2.9 mm; a 90 cm glued slab door ~8 mm. Quartersawn moves ~half as much as flat-sawn. → wide parts must float (frame-and-panel), never be glued across the grain. [OSU Dimensional Changes in Wood; Fine Homebuilding 1997]
+- Frame-and-panel rules: no glue in the groove; pin the panel at the centre of top/bottom rails; prefinish panel incl. edges before assembly; dry-season build needs ≥1/8 in (3 mm) per side per foot of panel, wet-season ~1/16 in (1.5 mm); 1/4 in (6 mm) grooves can show gaps → go deeper (~12 mm, estimate). [Woodcraft; Fine Homebuilding]
+- Joint strength (hobbyist bench test, scrap spruce, 3–5 samples): pocket screw ~99 lb, glued dowel ~156 lb, mortise-and-tenon ~202–236 lb (≈2×). FWW 2009 (18 joints, cherry, Titebond III): stub tenon weakest, half-lap strongest → no stub/cope-and-stick tenons on heavy doors. Drawbore offset ≤1/16 in (1.5 mm), straight-grained (heartwood) pegs; holds without glue. [woodgears.ca; Fine Woodworking; Popular Woodworking]
+- Glue in humid heat (USDA FPL Wood Handbook ch. 10): PVAc = low moisture/heat resistance, creeps; cross-linked PVAc better; 1-part PU limited wet-dry resistance; epoxy can delaminate under repeated wet-dry; resorcinol/PRF more durable than wood. Adhesives designed for 6–14% MC; bond at in-service EMC; keep parts within ~2% MC (dense) / ~5% (light species). Titebond III (ANSI Type I) 4,000 psi → 800 psi after a night at 150°F; resorcinol needs ≥70°F, wood ≤15% MC, thin glue line. → design exterior joints to hold with no glue (pegs/wedges). [FPL-GTR-282 ch. 10; Titebond TDS; Practical Sailor]
+- Glue classes: EN 204 D3 = interior with frequent short water exposure, not exterior unprotected; D4 = exterior only under an adequate surface coating. ANSI/HPVA Type II ≈ Titebond II, Type I ≈ Titebond III; none for continuous wetting. Nicaragua (SINSA) sells Pegaforte D1/D3 (Sur), Grip Bond 3/4 (Lanco), Resistol 850. [IVK EN 204/205 leaflet; Titebond; SINSA]
+
 ## Stone & masonry
 
 ## Roofs & rain
@@ -34,6 +40,7 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 ## Layout & house form
 
 ## Finishes
+- Exterior finish service life (USDA FPL, Knaebe 2013): paint 7+ yrs, solid stain 3–7, semitransparent stain 3–8, clear varnish 1–2 yrs in full sun, water-repellent preservative 1–2, water repellent 6–12 months. UV absorbers may only double a clear finish's life; pigments greatly extend mildewcide life. Plain linseed oil excludes 0% of moisture (AH 647 table). [FPL FinishLine; UC ANR ch. 15] (prep for 2026-12-03)
 
 ## Regional techniques (by country)
 | Country / region | Technique | Why it works | Fit for Nicaragua |
@@ -41,6 +48,7 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 | Honduras / Guatemala (ROCAP/AID, 1980s) | Roofed air-drying pile on 35 cm piers, 60 cm grid, 13 cm vertical air channels | Ventilation from below and through the pile; zinc roof blocks sun and rain → less warp, stain and end splits | Build — the Pacific site; Caribbean only for pre-drying |
 | Puerto Rico (USDA / UPR Mayagüez) | Small solar kiln sized 1 ft² collector per 10 bf | Sun heat + fans dry beyond what humid air allows | Adapt — Pacific first; Caribbean needs more collector/fans |
 | Australia (tropical Qld) | Specify timber by durability class (AS 5604), heartwood only | Turns "good wood" into a number of years per exposure | Build — use the class table when choosing species per job |
+| Europe / colonial Latin America (traditional joinery) | Drawbored (pegged) mortise-and-tenon with floating frame-and-panel doors | Mechanical lock doesn't depend on glue; panel moves freely with the seasons | Build — ideal for both sites; pegs must be heartwood |
 
 ## Open questions to research next
 - Seasonal EMC swing at each site: measured monthly RH for Chinandega (INETER) → dry-season vs rainy-season EMC, and how much clearance a 90 cm door needs.
@@ -51,3 +59,6 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Test-based durability data for laurel (Cordia alliodora), níspero, guayacán and pochote — Nicaraguan or Costa Rican field trials.
 - Heartwood % of Nicaraguan plantation teak by age/diameter (Norteak / CATIE chapter 5) and local price per pulgada of heartwood vs mixed boards.
 - Legal sourcing of guanacaste/cenízaro in Nicaragua (INAFOR permits) and typical slab prices.
+- Container sizes + test class (EN 204 D3/D4?) of SINSA glues Pegaforte D3 and Grip Bond 4; is resorcinol (e.g. Cascophen) or marine epoxy sold in Nicaragua, and at what price?
+- Measured surface temperature of dark vs light wooden doors in Chinandega sun (does it reach the 60°C+ where PVA glue softens?).
+- Tropical exterior-finish exposure data (Puerto Rico, IPT Brazil, Australia) — does varnish last <1 yr at 12°N? Mildewcides sold in Nicaragua.

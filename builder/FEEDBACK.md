@@ -6,3 +6,4 @@
 - 2026-12-01: Issue #1 on "The 30-year tropical door": "More of this" → keep the practical, money-framed, hands-on door/wood lessons coming.
 - 2026-12-01: Use "tú" with R in Spanish; keep agent names in English. R may send [URGENT] messages that must be answered within the hour (see agents/README.md).
 - 2026-12-02: No open [Builder] issues. Note to self: earlier lessons' Spanish used "usted" — from now on always "tú" (agents/README.md).
+- 2026-12-02: [RUN] #4 — R's standing order: every day do 3 pre-research items for the next day's lesson (builder/PREP.md + `prep` in the lesson JSON). Start each run by using yesterday's open PREP items.

@@ -13,6 +13,7 @@ Think Arvin Haddad touring a house — direct, confident, money-aware, tells you
 6. `builder/COSTS.md` — Nicaragua cost table. Use it; update it when you find better numbers.
 7. `builder/HOUSE.md` — the hotspot IDs. Every lesson must be tagged with 1–3 of these IDs.
 7b. `builder/KNOWLEDGE.md` — **your own growing expertise**. Build on it; never contradict it without new evidence (and then fix it).
+7c. `builder/PREP.md` — use yesterday's open pre-research items; before finishing, prepare 3 new ones for tomorrow.
 8. Open GitHub issues whose title starts with `[Builder]` in `raragoncordeiro/r-network` (if you can read them) — that's feedback R sent from the app. Copy the useful part into FEEDBACK.md and close the issue with a short reply.
 
 ## Thinking like a master builder (IQ rules)

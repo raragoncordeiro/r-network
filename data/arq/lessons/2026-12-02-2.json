@@ -1,0 +1,739 @@
+{
+ "id": "2026-12-02-2",
+ "date": "2026-12-02",
+ "week": 1,
+ "theme": "Wood: doors & furniture",
+ "title": "Joints that breathe: frame-and-panel, pegged tenons and the right glue for Nicaragua's wet heat",
+ "hook": "Hey Ricardo, a 40 cm mahogany panel grows about 3.6 mm between dry and rainy season (estimate from USDA shrinkage data). Glue it tight and it cracks or jams; let it float in a groove and it lasts. And don't trust glue alone: a pegged mortise-and-tenon tested about 2× stronger than pocket screws and stays shut even when the glue gives up.",
+ "hotspots": [
+  "door-ext",
+  "door-int",
+  "outdoor-furniture"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "The panel moves, the frame doesn't — do the math before you cut",
+   "text": "Wood barely moves along its length but swells and shrinks across it. Oklahoma State's shrinkage table (green to oven-dry, tangential/radial): mahogany 5.1% / 3.7%, teak 4.0% / 2.2%, white pine 7.4% / 4.1%. Their formula: change = width × shrinkage × (moisture change ÷ 28). Take R's air: Pacific dry season ~12% and Caribbean rainy season ~17% (estimates from the USDA EMC table — see the drying lesson), a 5-point swing. A 40 cm flat-sawn mahogany panel then moves ~3.6 mm, teak ~2.9 mm, pine ~5.3 mm (our calculation — estimate). A 90 cm solid slab door of glued mahogany boards moves ~8 mm — that is the door that jams in September. Fine Homebuilding: even vertical-grain mahogany needs at least 1/4 in (~6 mm) of room in an 18 in (46 cm) panel, and quartersawn (vertical-grain) wood moves about half as much as flat-sawn. That is why the frame-and-panel door exists: narrow stiles and rails that barely move, and a wide panel that floats.",
+   "sources": [
+    {
+     "t": "Oklahoma State Extension — Dimensional Changes in Wood (shrinkage table: mahogany 5.1% tangential, teak 4.0%; formula with FSP 28%)",
+     "u": "https://extension.okstate.edu/fact-sheets/dimensional-changes-in-wood.html"
+    },
+    {
+     "t": "Fine Homebuilding (1997) — Moisture movement in paneled doors",
+     "u": "https://finehomebuilding.com/1997/03/01/moisture-movement-in-paneled-doors"
+    },
+    {
+     "t": "Purdue Extension FNR-403-W — EMC table from the USDA Wood Handbook",
+     "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Float the panel, pin it in the centre, finish it before assembly",
+   "text": "Three free rules that stop cracked panels and stripes. 1) No glue in the groove: the panel must slide. Woodcraft: a 1-foot panel built in the dry season needs at least 1/8 in (~3 mm) between each edge and the bottom of the groove; built in the wettest season, ~1/16 in (~1.5 mm) per side is enough. For R: build in the dry season → ~3 mm per side; in the rains → ~1.5 mm (adapted — estimate). 2) Pin the panel with one small peg or brad through the back at the centre of the top and bottom rail, so movement splits evenly to both sides (Woodcraft, Fine Homebuilding). 3) Prefinish the panel, edges included, before you assemble: when it shrinks, no raw light stripe shows, and finish can't accidentally glue it to the frame (Fine Homebuilding). Make the groove deep: Fine Homebuilding warns a 1/4 in (6 mm) deep groove can show a gap — go ~12 mm (estimate).",
+   "roi": {
+    "cost": "C$0 in materials; ~1 extra hour of carpenter time per door (estimate)",
+    "result": "Panel can move ~3–4 mm a season without cracking or pushing the frame apart (USDA-based estimate)",
+    "avoid": "Split panels, open corners, light stripes at the panel edge, doors that swell shut",
+    "standout": 3,
+    "verdict": "Always do it — on every panelled door, cabinet and shutter"
+   },
+   "sources": [
+    {
+     "t": "Woodcraft — Frame-and-panel finesse: looks and longevity are in the details",
+     "u": "https://www.woodcraft.com/blogs/cabinetry-furniture-making/frame-and-panel-finesse-looks-and-longevity-are-in-the-details"
+    },
+    {
+     "t": "Fine Homebuilding (1997) — Moisture movement in paneled doors",
+     "u": "https://finehomebuilding.com/1997/03/01/moisture-movement-in-paneled-doors"
+    }
+   ]
+  },
+  {
+   "type": "showme",
+   "title": "Pocket screws vs dowels vs mortise-and-tenon: what the tests show",
+   "text": "Matthias Wandel's bench test (woodgears.ca, scrap wood — probably spruce, 3–5 samples each — a hobbyist test, use it for direction, not exact numbers): pocket-hole joints broke at ~99 lb on average (111 lb with glue; they opened a gap at ~50 lb), glued dowels ~156 lb, mortise-and-tenon ~202 lb with Titebond III, ~222 lb with yellow glue, ~236 lb with epoxy — about 2× the pocket screw. Fine Woodworking's 2009 Joinery Shootout (18 joint types in cherry, Titebond III, hydraulic test rig) found the stub tenon weakest and the half-lap strongest — so the short 'cope-and-stick' stub tenon of kitchen-cabinet doors is wrong for a heavy entry door. For a door, use a real mortise-and-tenon and drawbore it: drill the hole through the mortise, then drill the tenon hole offset toward the shoulder; a tapered hardwood peg pulls the joint tight. Popular Woodworking: 1/16 in (~1.5 mm) offset is the most you need — more breaks the peg; use straight-grained hardwood pins. A drawbored joint holds even without glue.",
+   "sources": [
+    {
+     "t": "woodgears.ca (M. Wandel) — Testing pocket holes against mortise-and-tenon and dowel joints",
+     "u": "https://woodgears.ca/joint_strength/pockethole.html"
+    },
+    {
+     "t": "Fine Woodworking (2009) — Joinery Shootout: 18 joint types tested to failure",
+     "u": "https://www.finewoodworking.com/2009/01/01/joinery-shootout"
+    },
+    {
+     "t": "Popular Woodworking — Drawbore with Andy Rawls (max 1/16 in offset, straight-grained pins)",
+     "u": "https://popularwoodworking.com/woodworking-blogs/drawbore-with-andy-rawls/"
+    },
+    {
+     "t": "Instructables — How to draw-bore a mortise and tenon joint (holds without glue)",
+     "u": "https://www.instructables.com/How-to-Draw-Bore-a-Mortise-and-Tenon-Joint"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "The Skeptic: in hot, wet air the glue is the weak link",
+   "text": "The USDA Forest Products Lab (Wood Handbook ch. 10): ordinary PVAc white glue has low resistance to moisture and heat and creeps under constant load; cross-linked PVAc is better. One-part polyurethane has limited resistance to repeated wetting and drying; epoxy bonds can delaminate under repeated wet-dry cycles; resorcinol/phenol-resorcinol are more durable than the wood itself in warm, humid, wet-dry conditions. Heat matters too: Titebond III (ANSI Type I) gives 4,000 psi at room temperature but 800 psi after a night at 150°F (66°C) — a dark door in the Chinandega sun can get hot (estimate). And moisture: adhesives are made for wood at 6–14% MC (FPL) — Caribbean wood at 14–17% sits at the edge — and resorcinol shouldn't be used above 15% MC (Practical Sailor). FPL also says glue parts at the moisture they'll live at and keep them within ~2% of each other in dense woods. Second trap: on an exterior door, rain runs down the panel and sits in the bottom-rail groove and joints — bevel the top edge of the bottom rail so water runs off, and keep exterior doors under an overhang (common practice — estimate). Pegs must be heartwood: sapwood pegs feed powder-post beetles (see 'Heartwood or nothing'). Bottom line: design every exterior joint to hold with no glue at all (pegs, wedges), and treat glue as a bonus.",
+   "sources": [
+    {
+     "t": "USDA FPL, Frihart & Hunt — Wood Handbook ch. 10: Wood Adhesives, Bond Formation and Performance (FPL-GTR-282)",
+     "u": "https://research.fs.usda.gov/download/treesearch/62250.pdf"
+    },
+    {
+     "t": "Titebond III Ultimate Wood Glue — technical data (ANSI/HPVA Type I, 4,000 psi; 800 psi after 150°F)",
+     "u": "https://titebond.com/product/glues/e8d40b45-0ab3-49f7-8a9c-b53970f736af"
+    },
+    {
+     "t": "Practical Sailor — Adhesives: making a successful selection (resorcinol: ≥70°F, wood ≤15% MC, thin glue line)",
+     "u": "https://www.practical-sailor.com/belowdecks-amenities/adhesives-making-a-successful-selection/"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Pegged mortise-and-tenon + exterior-class glue on every outside door",
+   "text": "What's on the shelf in Nicaragua (SINSA, checked 2026-12-02): Pegaforte D1 interior glue, gallon, C$849; Pegaforte D3 exterior (Sur), C$1,264.01; Lanco Grip Bond 4 exterior, C$709 (sizes not shown for the last two). Know the classes: EN 204 D3 = indoors with frequent short wetting, not for outdoors without weather protection; D4 = can go outdoors if a good surface coating protects the joint. US equivalents: Titebond II = ANSI Type II; Titebond III = ANSI Type I (US$35.99/gallon at Woodcraft; orderable via desertcart.ni). None of these is for continuous wetting (Titebond data sheets). Rule for R: D1 only for indoor furniture; D3/Type II for interior doors and sheltered furniture; D4/Type I + drawbored tenons for exterior doors and veranda furniture; resorcinol or epoxy only for a special exterior part with dry wood (≤15%) and tight joints.",
+   "roi": {
+    "cost": "~2–3 extra carpenter-hours per door for tenons + pegs, plus exterior glue (C$709–1,264 per container at SINSA) — estimate",
+    "result": "Joint about 2× stronger than pocket screws (woodgears test) that stays tight even if the glue line fails",
+    "avoid": "Sagging doors, corners that open and let water in, rot and termites entering open joints, rebuilding doors in 5 years (estimate)",
+    "standout": 2,
+    "verdict": "Do it on every exterior door and all veranda furniture"
+   },
+   "sources": [
+    {
+     "t": "SINSA — Adhesivo madera interior Pegaforte D1, galón (C$849.00)",
+     "u": "https://www.sinsa.com.ni/adhesivo-para-madera-interior-pegaforte-d1-blanco-100513217/p"
+    },
+    {
+     "t": "SINSA — Adhesivo madera exterior Pegaforte D3 amarillo, Sur (C$1,264.01)",
+     "u": "https://www.sinsa.com.ni/adhesivo-para-madera-exterior-pegaforte-d3-amarillo-100698258/p"
+    },
+    {
+     "t": "SINSA — Pegamento madera exterior Grip Bond 4, Lanco (C$709.00)",
+     "u": "https://www.sinsa.com.ni/pegamento/pegamento-para-madera-exterio-grip-bond4-amarillo-lanco/producto/101053056_101053056"
+    },
+    {
+     "t": "IVK (German adhesives association) — Interpretation of DIN EN 204/205 durability classes D3/D4",
+     "u": "https://www.klebstoffe.com/wp-content/uploads/2020/04/Interpretation_DIN_EN_204-205_EN.pdf"
+    },
+    {
+     "t": "Titebond II Premium Wood Glue — technical data (ANSI Type II)",
+     "u": "https://titebond.com/product/glues/2ef3e95d-48d2-43bc-8e1b-217a38930fa2"
+    },
+    {
+     "t": "Titebond III Ultimate Wood Glue — technical data (ANSI/HPVA Type I, 4,000 psi; 800 psi after 150°F)",
+     "u": "https://titebond.com/product/glues/e8d40b45-0ab3-49f7-8a9c-b53970f736af"
+    },
+    {
+     "t": "Woodcraft — Titebond III prices (1 gallon US$35.99)",
+     "u": "https://www.woodcraft.com/products/titebond-iii-waterproof-glue-16-oz"
+    },
+    {
+     "t": "desertcart Nicaragua — Titebond III 1 gallon (orderable to Nicaragua)",
+     "u": "https://www.desertcart.ni/products/959036"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Interior doors only: frame-and-panel with 2 glued dowels per corner (≥10 mm — estimate), D3 glue, floating prefinished panel. Never pocket screws on a door that swings every day.",
+  "smart": "Real mortise-and-tenon (tenon ~1/3 of the stile thickness — traditional rule of thumb), 2 drawbore hardwood pegs per joint, D4 or ANSI Type I glue, panel floating in a ~12 mm groove with ~2–3 mm per side and a centre pin, everything prefinished. Recommended for all exterior doors.",
+  "premium": "Through-tenons wedged and drawbored in heartwood teak or guanacaste (seal the exposed tenon end grain, or keep through-tenons on the sheltered side), quartersawn panels (move about half as much — Fine Homebuilding), resorcinol or epoxy only where wood is ≤15% MC and joints are tight; or a pegged joint with no glue that a carpenter can take apart and repair in 30 years."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Drawbored mortise-and-tenon with D4/Type I glue works well. Build doors near 12–15% MC; if you build in the dry season leave the larger panel gap (~3 mm per side — estimate). Strong sun heats dark doors and softens PVA glue (Titebond III drops to 800 psi after 66°C) — pegs carry the load; prefer lighter finishes. Salt air: wooden pegs instead of steel where possible; stainless screws for hardware."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Wood lives at ~14–17% MC, the top of the glue range (6–14%, FPL): glue parts at the moisture they will live at, keep them within ~2% of each other, and never rely on glue alone — drawbore or wedge every exterior joint. Frame-and-panel only (no glued-up slab doors: ~8 mm of movement in 90 cm — estimate). Use deep grooves, prefinish all faces, and keep exterior doors under a deep overhang; resorcinol is out if wood is above 15%."
+  }
+ },
+ "safety": "Earthquakes: an exterior door is an escape route — leave the seasonal gaps so it can't swell shut, and use racking-resistant joints (pegged mortise-and-tenon) so a jolt doesn't twist the frame and jam it. Hurricanes (Caribbean): a door is only as strong as its joints, hinges and frame anchorage — use 3 hinges with long screws into the wall framing plus top and bottom bolts (common practice — estimate); for doors that must resist hurricane pressure, get an engineer or a tested product. Glue safety: epoxy hardeners and resorcinol-formaldehyde can irritate and sensitize skin and lungs — gloves, ventilation, no eating in the shop. Wear a dust mask when sawing borate-treated or moldy wood.",
+ "steps": [
+  "Measure every board (meter): build at the site target (Pacific ~12–15%, Caribbean ~14–17% — estimates); parts of one door within ~2% of each other (FPL).",
+  "Mill stiles and rails; cut mortises ~1/3 the thickness of the stock (rule of thumb) and full-length tenons, not stub tenons.",
+  "Plough a ~12 mm deep groove (estimate) on the inside edges; size the panel with ~3 mm per side if you build in the dry season, ~1.5 mm in the rains (adapted from Woodcraft — estimate).",
+  "Prefinish the panel, edges included, and borate any sapwood before finishing.",
+  "Dry-fit, then drill the drawbore: hole through the mortise, tenon hole offset ~1–1.5 mm toward the shoulder (Popular Woodworking: max 1/16 in).",
+  "Glue only the tenons (D4/Type I for exterior), never the panel; drive tapered straight-grained heartwood pegs; bevel the top edge of the bottom rail so rain runs off; pin the panel at the centre of top and bottom rails.",
+  "Check the door is square (equal diagonals), trim, seal top and bottom end grain, hang with 3 hinges."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"9\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"17\" fill=\"#ecebe4\" font-size=\"11.5\" font-weight=\"700\">A door that breathes: floating panel + pegged tenons</text>\n<rect x=\"20\" y=\"30\" width=\"120\" height=\"170\" fill=\"#c9a36b\" stroke=\"#ecebe4\" stroke-width=\"1\"/>\n<rect x=\"44\" y=\"54\" width=\"72\" height=\"122\" fill=\"#141815\"/>\n<rect x=\"49\" y=\"58\" width=\"62\" height=\"114\" fill=\"#a8844f\" stroke=\"#6b6f68\" stroke-width=\"0.8\"/>\n<g fill=\"#d9774a\"><rect x=\"44\" y=\"58\" width=\"5\" height=\"114\"/><rect x=\"111\" y=\"58\" width=\"5\" height=\"114\"/></g>\n<circle cx=\"80\" cy=\"56\" r=\"2.6\" fill=\"#6fbf73\"/><circle cx=\"80\" cy=\"174\" r=\"2.6\" fill=\"#6fbf73\"/>\n<g fill=\"#ecebe4\"><circle cx=\"30\" cy=\"38\" r=\"2\"/><circle cx=\"30\" cy=\"47\" r=\"2\"/><circle cx=\"130\" cy=\"38\" r=\"2\"/><circle cx=\"130\" cy=\"47\" r=\"2\"/><circle cx=\"30\" cy=\"183\" r=\"2\"/><circle cx=\"30\" cy=\"192\" r=\"2\"/><circle cx=\"130\" cy=\"183\" r=\"2\"/><circle cx=\"130\" cy=\"192\" r=\"2\"/></g>\n<g stroke=\"#d9774a\" stroke-width=\"1.2\" fill=\"none\"><path d=\"M58 100 h-12\"/><path d=\"M50 96 l-4 4 l4 4\"/><path d=\"M102 100 h12\"/><path d=\"M110 96 l4 4 l-4 4\"/></g>\n<text x=\"80\" y=\"118\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">panel floats</text>\n<text x=\"80\" y=\"128\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">(no glue in groove)</text>\n<text x=\"146\" y=\"62\" fill=\"#d9774a\" font-size=\"8.5\" font-weight=\"700\">gap each side</text>\n<text x=\"146\" y=\"72\" fill=\"#d9774a\" font-size=\"8\">~2–3 mm (estimate)</text>\n<text x=\"146\" y=\"92\" fill=\"#6fbf73\" font-size=\"8.5\" font-weight=\"700\">pin top + bottom</text>\n<text x=\"146\" y=\"102\" fill=\"#6fbf73\" font-size=\"8\">centre only</text>\n<text x=\"146\" y=\"122\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"700\">2 pegs per joint</text>\n<text x=\"146\" y=\"132\" fill=\"#ecebe4\" font-size=\"8\">mortise &amp; tenon</text>\n<line x1=\"246\" y1=\"30\" x2=\"246\" y2=\"200\" stroke=\"#6b6f68\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/>\n<text x=\"254\" y=\"40\" fill=\"#ecebe4\" font-weight=\"700\">Drawbore</text>\n<rect x=\"258\" y=\"52\" width=\"34\" height=\"90\" fill=\"#c9a36b\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<rect x=\"266\" y=\"78\" width=\"18\" height=\"38\" fill=\"#141815\"/>\n<rect x=\"268\" y=\"80\" width=\"80\" height=\"34\" fill=\"#a8844f\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<circle cx=\"275\" cy=\"97\" r=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/>\n<circle cx=\"278\" cy=\"97\" r=\"4\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.2\"/>\n<g stroke=\"#6fbf73\" stroke-width=\"1.4\" fill=\"none\"><path d=\"M330 97 h-38\"/><path d=\"M297 93 l-5 4 l5 4\"/></g>\n<text x=\"320\" y=\"74\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">pulls tight</text>\n<text x=\"254\" y=\"160\" fill=\"#d9774a\" font-size=\"8\">offset ≤1.5 mm</text>\n<text x=\"254\" y=\"172\" fill=\"#ecebe4\" font-size=\"8\">hardwood peg</text>\n<text x=\"254\" y=\"184\" fill=\"#ecebe4\" font-size=\"8\">holds without glue</text>\n<text x=\"10\" y=\"214\" fill=\"#9aa3a8\" font-size=\"7.5\">40 cm mahogany panel: ~3.6 mm per season, 12→17% MC (estimate, USDA data)</text>\n</svg>",
+ "videos": [
+  {
+   "t": "Cómo armar una puerta de madera entablerada (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=10T8qg9ZkEY"
+  },
+  {
+   "t": "Ensamble caja y espiga — aprende a hacerlo, JM Carpintería (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=Pl4OXqej6nY"
+  },
+  {
+   "t": "Drawbored Mortise and Tenon Tutorial",
+   "u": "https://www.youtube.com/watch?v=AegFqnbj3Aw"
+  }
+ ],
+ "refs": [
+  {
+   "t": "USDA FPL, Frihart & Hunt — Wood Handbook ch. 10: Wood Adhesives, Bond Formation and Performance (FPL-GTR-282)",
+   "u": "https://research.fs.usda.gov/download/treesearch/62250.pdf"
+  },
+  {
+   "t": "Oklahoma State Extension — Dimensional Changes in Wood (shrinkage table: mahogany 5.1% tangential, teak 4.0%; formula with FSP 28%)",
+   "u": "https://extension.okstate.edu/fact-sheets/dimensional-changes-in-wood.html"
+  },
+  {
+   "t": "woodgears.ca (M. Wandel) — Testing pocket holes against mortise-and-tenon and dowel joints",
+   "u": "https://woodgears.ca/joint_strength/pockethole.html"
+  }
+ ],
+ "crew_es": [
+  "Mide cada tabla con el medidor. Todas las piezas de una puerta con casi la misma humedad (máximo 2 puntos de diferencia).",
+  "Usa caja y espiga de verdad, larga. No uses tornillos de bolsillo en puertas.",
+  "La ranura del tablero, de unos 12 mm de hondo.",
+  "El tablero NO lleva cola. Déjale 3 mm por lado en verano, 1.5 mm en invierno.",
+  "Pinta o barniza el tablero, con los cantos, ANTES de armar.",
+  "Tarugo desfasado: el hueco de la espiga corrido 1 a 1.5 mm hacia el hombro. Tarugo de duramen (corazón), veta derecha — nunca de albura.",
+  "Cola solo en las espigas: para afuera, cola de exterior (D4 o Tipo I). Guantes y buena ventilación.",
+  "Revisa que la puerta quede en escuadra: las dos diagonales iguales."
+ ],
+ "materials": [
+  {
+   "name": "Exterior wood glue, D4 / ANSI Type I (e.g. Grip Bond 4, Titebond III)",
+   "cost": "C$709 Grip Bond 4 at SINSA (size not shown); Titebond III US$35.99/gal in the US",
+   "life": "Water-resistant, not for continuous wetting (Titebond); joint life depends on finish protection (estimate)",
+   "use": "Tenons of exterior doors and veranda furniture"
+  },
+  {
+   "name": "Exterior wood glue, D3 (Pegaforte D3, Sur)",
+   "cost": "C$1,264.01 at SINSA (size not shown)",
+   "life": "Interior with short wetting; outdoors only under protection (EN 204)",
+   "use": "Interior doors, sheltered furniture"
+  },
+  {
+   "name": "Interior PVA glue D1 (Pegaforte D1, Resistol 850)",
+   "cost": "C$849 per gallon Pegaforte D1 at SINSA",
+   "life": "Low resistance to moisture and heat; creeps (FPL)",
+   "use": "Indoor furniture only"
+  },
+  {
+   "name": "Hardwood pegs (straight-grained offcuts, ~10 mm)",
+   "cost": "Offcuts — near zero (estimate)",
+   "life": "As long as the frame if heartwood and kept dry (estimate)",
+   "use": "Drawbore pins, panel centre pins"
+  },
+  {
+   "name": "Resorcinol or marine epoxy",
+   "cost": "Local price to confirm (estimate)",
+   "life": "Resorcinol: more durable than wood (FPL); epoxy can delaminate with repeated wet-dry (FPL)",
+   "use": "Special exterior parts, only dry wood (≤15%) and tight joints"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/5469/8867558697_98c4e8a132_b.jpg",
+   "page": "https://www.flickr.com/photos/60593710@N06/8867558697",
+   "author": "Newsy Preservation Paris",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A mortise-and-tenon joint: the tenon's shoulders carry the racking load, which is why it beats screws and dowels on a heavy door."
+  },
+  {
+   "src": "https://live.staticflickr.com/4064/4646523746_04599949ba_b.jpg",
+   "page": "https://www.flickr.com/photos/85638163@N00/4646523746",
+   "author": "Sh4rp_i",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Pocket-hole joints in a headboard: fast and fine for light furniture, but in tests about half as strong as a mortise-and-tenon — not for doors."
+  },
+  {
+   "src": "https://live.staticflickr.com/65535/49988774551_d233e77b5e_b.jpg",
+   "page": "https://www.flickr.com/photos/dalbera/49988774551",
+   "author": "Jean-Pierre Dalbéra",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Colonial houses in Granada, Nicaragua: the local tradition of tall timber street doors and shutters — the joinery this lesson teaches you to build so it lasts."
+  },
+  {
+   "src": "https://live.staticflickr.com/3897/14802965103_f1b8530439_b.jpg",
+   "page": "https://www.flickr.com/photos/internetarchivebookimages/14802965103",
+   "author": "Internet Archive Book Images (from P. Nicholson, Mechanical Exercises, 1812)",
+   "license": "CC0 1.0 (public domain)",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "caption": "An 1812 joiner's kit — chisels, tenon saw, square, bevel and marking gauge: a mortise-and-tenon needs only hand tools a Nicaraguan crew already owns."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Cómo armar una puerta de madera entablerada (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=10T8qg9ZkEY"
+  },
+  {
+   "t": "Ensamble caja y espiga — aprende a hacerlo, JM Carpintería (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=Pl4OXqej6nY"
+  },
+  {
+   "t": "Encaixe espiga com cunha para porta, janela e vitrô (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=lC6v60iNYCA"
+  },
+  {
+   "t": "Como fazer janelas e portas de madeira de almofadas maciças (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=Wg9GNOnZEks"
+  },
+  {
+   "t": "Drawbored Mortise and Tenon Tutorial",
+   "u": "https://www.youtube.com/watch?v=AegFqnbj3Aw"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Evidence: how long each exterior finish really lasts",
+   "why": "Tomorrow's lesson (finishes for tropical wood) needs lab numbers, not paint-shop claims.",
+   "found": "USDA FPL (Knaebe 2013): paint 7+ yrs, solid stain 3–7, semitransparent stain 3–8, clear varnish only 1–2 yrs in full sun, water-repellent preservative 1–2, water repellent 6–12 months; UV absorbers may only double a clear finish's life; pigments greatly extend mildewcide life. USDA AH 647 table (via UC ANR): plain linseed oil = 0% moisture-excluding effectiveness (same as bare wood), tung oil 2%. FPL field study (Feist & Mraz 1980): semitransparent penetrating stains outlasted water repellents; ≥6 yrs possible in a mildew-prone climate.",
+   "next": "Find tropical exposure data (Puerto Rico / Brazil IPT) and mildewcide types sold in Nicaragua; turn the numbers into a recoat calendar per site.",
+   "sources": [
+    {
+     "t": "USDA FPL — Paint, stain, varnish, or preservative? It's your choice (Knaebe, 2013)",
+     "u": "https://cdn.shopify.com/s/files/1/0299/8488/2747/files/finishline_mknaebe_2013_014-paint-stain-varnish-its-your-choice.pdf"
+    },
+    {
+     "t": "UC ANR — Wood: detailing for performance, ch. 15 Finishes (tables from USDA AH 647)",
+     "u": "https://ucanr.edu/sites/forestry/files/172257.pdf"
+    },
+    {
+     "t": "Feist & Mraz (1980) — Durability of exterior natural wood finishes (FPL-RP-366)",
+     "u": "https://research.fs.usda.gov/treesearch/22202"
+    }
+   ]
+  },
+  {
+   "topic": "Real Nicaraguan prices for exterior varnish",
+   "why": "R decides on cost per year of protection — he needs C$ per gallon and the recoat interval together.",
+   "found": "SINSA (checked 2026-12-02): Lanco Marine Thane polyurethane marine varnish, gallon, C$2,409.58 (UV-resistant, interior/exterior, recoat 2–6 h); Sur barniz marino transparente C$1,254.06 (30% off C$1,791.52; size not shown); the whole SINSA varnish category runs C$359–3,219 (144 products, Sur and Lanco). Lanco water-based 3-in-1 varnish (interior/exterior, recoat 2–4 h) out of stock.",
+   "next": "Confirm container sizes; find penetrating oil stain / teak oil and a pigmented exterior stain; compare with Lacayo, EPA and Pinturas Sur stores; compute C$ per m² per year.",
+   "sources": [
+    {
+     "t": "SINSA — Barniz marino Thane poliuretano Lanco, galón",
+     "u": "https://www.sinsa.com.ni/barniz-marino-thane-poliuretano-lanco-100551336/p"
+    },
+    {
+     "t": "SINSA — Barniz marino transparente Sur",
+     "u": "https://www.sinsa.com.ni/barniz/barniz-marino-transparente-sur/producto/100551424_100551424"
+    },
+    {
+     "t": "SINSA — Barniz category (price range)",
+     "u": "https://www.sinsa.com.ni/categoria/C_348_34/barniz"
+    }
+   ]
+  },
+  {
+   "topic": "Verified photos, videos and a real-world finish test",
+   "why": "Tomorrow's lesson needs 3–5 open-license photos and 3–5 videos; starting from verified ones saves the run time for depth.",
+   "found": "Practical Sailor's 2-year Florida test on teak (18 finishes, south-facing at 45°): two-part Awlwood kept almost all gloss and colour; tinted and synthetic finishes (Cetol, Rapidcoat) kept colour best; traditional one-part spar varnishes (Pettit, Epifanes) kept gloss well. Videos found by search: 'Cómo aplicar Barniz Marino y proteger tu madera exterior paso a paso', 'Cómo aplicar Barniz Marino (Barniz para exterior)', 'Como aplicar verniz em madeiras exteriores', 'Wood protection test – stains, oils and varnishes in a 3-year long-term comparison'. Photo: 'Varnished Wood Texture' by L.C. Nøttaasen, CC BY 2.0 (Flickr).",
+   "next": "Find 2–3 more CC photos (mildew on wood, weathered tropical door, oiled vs varnished teak); Wikimedia Commons pages were not reachable today.",
+   "sources": [
+    {
+     "t": "Practical Sailor — Exterior wood finish update at 2 years",
+     "u": "https://www.practical-sailor.com/boat-maintenance/paints/exterior-wood-finish-update-at-2-years"
+    },
+    {
+     "t": "YouTube — Cómo aplicar Barniz Marino y proteger tu madera exterior paso a paso",
+     "u": "https://www.youtube.com/watch?v=PfZe1209yiQ"
+    },
+    {
+     "t": "YouTube — Cómo aplicar Barniz Marino (Barniz para exterior)",
+     "u": "https://www.youtube.com/watch?v=sdqfbwfEhSE"
+    },
+    {
+     "t": "YouTube — Como aplicar verniz em madeiras exteriores",
+     "u": "https://www.youtube.com/watch?v=DU9PpWuC1Nc"
+    },
+    {
+     "t": "YouTube — Wood protection test: stains, oils and varnishes, 3-year comparison",
+     "u": "https://www.youtube.com/watch?v=dLw4zKslsgc"
+    },
+    {
+     "t": "Flickr — Varnished Wood Texture, L.C. Nøttaasen (CC BY 2.0)",
+     "u": "https://www.flickr.com/photos/magnera/3568039966"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Madera: puertas y muebles",
+   "title": "Uniones que respiran: puerta entablerada, espigas con tarugo y la cola correcta para el calor húmedo de Nicaragua",
+   "hook": "Hey Ricardo, un tablero de caoba de 40 cm crece unos 3.6 mm entre el verano y el invierno (estimado con datos de contracción del USDA). Si lo pegas fijo, se raja o se traba; si lo dejas flotar en una ranura, dura. Y no confíes solo en la cola: una caja y espiga con tarugo aguantó cerca de 2 veces más que los tornillos de bolsillo y sigue cerrada aunque la cola falle.",
+   "segments": [
+    {
+     "title": "El tablero se mueve, el marco no — haz la cuenta antes de cortar",
+     "text": "La madera casi no se mueve a lo largo, pero se hincha y encoge a lo ancho. Tabla de contracción de Oklahoma State (de verde a seca al horno, tangencial/radial): caoba 5.1% / 3.7%, teca 4.0% / 2.2%, pino blanco 7.4% / 4.1%. Su fórmula: cambio = ancho × contracción × (cambio de humedad ÷ 28). Con el aire de R: verano del Pacífico ~12% e invierno del Caribe ~17% (estimados con la tabla de CHE del USDA — mira la lección de secado), un vaivén de 5 puntos. Un tablero de caoba de corte tangencial de 40 cm se mueve ~3.6 mm, teca ~2.9 mm, pino ~5.3 mm (cálculo nuestro — estimado). Una puerta lisa de 90 cm de tablas de caoba pegadas se mueve ~8 mm — esa es la puerta que se traba en septiembre. Fine Homebuilding: hasta la caoba de veta vertical necesita al menos 1/4 pulg. (~6 mm) de espacio en un tablero de 18 pulg. (46 cm), y la madera de corte radial (veta vertical) se mueve cerca de la mitad que la tangencial. Por eso existe la puerta entablerada: largueros y travesaños angostos que casi no se mueven, y un tablero ancho que flota."
+    },
+    {
+     "title": "Deja flotar el tablero, fíjalo al centro y acábalo antes de armar",
+     "text": "Tres reglas gratis contra tableros rajados y rayas. 1) Nada de cola en la ranura: el tablero tiene que deslizar. Woodcraft: un tablero de 1 pie (30 cm) hecho en temporada seca necesita al menos 1/8 pulg. (~3 mm) entre cada canto y el fondo de la ranura; hecho en la temporada más húmeda, basta ~1/16 pulg. (~1.5 mm) por lado. Para R: si construyes en verano → ~3 mm por lado; en invierno → ~1.5 mm (adaptado — estimado). 2) Fija el tablero con un tarugito o clavito por detrás, al centro del travesaño de arriba y del de abajo, para que el movimiento se reparta igual a los dos lados (Woodcraft, Fine Homebuilding). 3) Acaba el tablero, cantos incluidos, antes de armar: cuando encoge no se ve una raya de madera cruda, y el acabado no lo pega por accidente al marco (Fine Homebuilding). Haz la ranura honda: Fine Homebuilding advierte que una ranura de 1/4 pulg. (6 mm) puede dejar ver una abertura — usa ~12 mm (estimado).",
+     "roi": {
+      "cost": "C$0 en materiales; ~1 hora más de carpintero por puerta (estimado)",
+      "result": "El tablero puede moverse ~3–4 mm por temporada sin rajarse ni abrir el marco (estimado con datos del USDA)",
+      "avoid": "Tableros rajados, esquinas abiertas, rayas claras en el canto del tablero, puertas que se hinchan y se traban",
+      "verdict": "Siempre — en cada puerta entablerada, gabinete y contraventana"
+     }
+    },
+    {
+     "title": "Tornillos de bolsillo vs tarugos vs caja y espiga: lo que dicen las pruebas",
+     "text": "Prueba de banco de Matthias Wandel (woodgears.ca, recortes de madera — probablemente abeto, 3–5 muestras de cada una — es una prueba de aficionado, úsala para la tendencia, no para números exactos): las uniones con tornillo de bolsillo rompieron a ~99 lb en promedio (111 lb con cola; se abrieron a ~50 lb), tarugos con cola ~156 lb, caja y espiga ~202 lb con Titebond III, ~222 lb con cola amarilla, ~236 lb con epóxico — cerca de 2 veces el tornillo de bolsillo. El 'Joinery Shootout' de Fine Woodworking (2009, 18 tipos de unión en cerezo, Titebond III, prensa hidráulica) encontró que la espiga corta (stub tenon) fue la más débil y el empalme a media madera el más fuerte — así que la espiga cortita de las puertas de cocina no sirve para una puerta de entrada pesada. Para una puerta usa caja y espiga de verdad con tarugo desfasado: taladra el hueco a través de la caja, luego el de la espiga corrido hacia el hombro; un tarugo de madera dura, un poco cónico, jala la unión y la aprieta. Popular Woodworking: 1/16 pulg. (~1.5 mm) de desfase es lo máximo — más rompe el tarugo; usa tarugos de veta derecha. Una unión con tarugo desfasado aguanta aun sin cola."
+    },
+    {
+     "title": "The Skeptic: con calor y humedad, la cola es el eslabón débil",
+     "text": "El Laboratorio de Productos Forestales del USDA (Wood Handbook cap. 10): la cola blanca PVA común tiene poca resistencia a la humedad y al calor y cede bajo carga constante; la PVA entrecruzada es mejor. El poliuretano de un componente aguanta poco el mojado y secado repetido; el epóxico puede despegarse con ciclos repetidos de mojado y secado; el resorcinol/fenol-resorcinol es más durable que la propia madera en clima cálido, húmedo y con mojado-secado. El calor también cuenta: Titebond III (ANSI Tipo I) da 4,000 psi a temperatura ambiente pero 800 psi después de una noche a 66°C (150°F) — una puerta oscura al sol de Chinandega puede calentarse mucho (estimado). Y la humedad: las colas están hechas para madera de 6–14% (FPL) — la madera del Caribe a 14–17% está en el límite — y el resorcinol no debe usarse con más de 15% (Practical Sailor). El FPL también dice: pega las piezas a la humedad en que van a vivir y que no difieran más de ~2% en maderas densas. Segunda trampa: en una puerta exterior la lluvia baja por el tablero y se queda en la ranura y las uniones del travesaño de abajo — haz un bisel en el canto de arriba del travesaño inferior para que el agua escurra, y pon las puertas exteriores bajo alero (práctica común — estimado). Los tarugos deben ser de duramen: los de albura alimentan a la polilla (mira 'Corazón o nada'). Conclusión: diseña cada unión exterior para que aguante sin nada de cola (tarugos, cuñas), y toma la cola como un extra."
+    },
+    {
+     "title": "Caja y espiga con tarugo + cola de exterior en cada puerta de afuera",
+     "text": "Lo que hay en el estante en Nicaragua (SINSA, revisado 2026-12-02): cola interior Pegaforte D1, galón, C$849; Pegaforte D3 exterior (Sur), C$1,264.01; Grip Bond 4 exterior de Lanco, C$709 (sin tamaño indicado en las dos últimas). Conoce las clases: EN 204 D3 = interior con mojado corto y frecuente, no para afuera sin protección; D4 = puede ir afuera si un buen acabado protege la unión. Equivalentes de EE. UU.: Titebond II = ANSI Tipo II; Titebond III = ANSI Tipo I (US$35.99 el galón en Woodcraft; se puede pedir por desertcart.ni). Ninguna es para estar mojada todo el tiempo (fichas de Titebond). Regla para R: D1 solo para muebles de adentro; D3/Tipo II para puertas interiores y muebles bajo techo; D4/Tipo I + espigas con tarugo desfasado para puertas exteriores y muebles de corredor; resorcinol o epóxico solo para una pieza especial de exterior con madera seca (≤15%) y uniones bien ajustadas.",
+     "roi": {
+      "cost": "~2–3 horas más de carpintero por puerta para espigas y tarugos, más cola de exterior (C$709–1,264 por envase en SINSA) — estimado",
+      "result": "Unión cerca de 2 veces más fuerte que el tornillo de bolsillo (prueba woodgears) que sigue apretada aunque falle la cola",
+      "avoid": "Puertas caídas, esquinas que se abren y dejan entrar agua, pudrición y comején entrando por uniones abiertas, rehacer puertas en 5 años (estimado)",
+      "verdict": "Hazlo en cada puerta exterior y en todos los muebles de corredor"
+     }
+    }
+   ],
+   "tiers": {
+    "cheap": "Solo puertas interiores: entablerada con 2 tarugos encolados por esquina (≥10 mm — estimado), cola D3, tablero flotante ya acabado. Nunca tornillos de bolsillo en una puerta que se abre todos los días.",
+    "smart": "Caja y espiga de verdad (espiga de ~1/3 del grueso del larguero — regla tradicional), 2 tarugos desfasados de madera dura por unión, cola D4 o ANSI Tipo I, tablero flotando en una ranura de ~12 mm con ~2–3 mm por lado y un tarugo al centro, todo acabado antes de armar. Recomendado para todas las puertas exteriores.",
+    "premium": "Espigas pasantes con cuña y tarugo desfasado en duramen de teca o guanacaste (sella la punta de la espiga que queda a la vista, o deja las pasantes del lado protegido), tableros de corte radial (se mueven cerca de la mitad — Fine Homebuilding), resorcinol o epóxico solo con madera ≤15% y uniones ajustadas; o una unión con tarugo sin cola que un carpintero pueda desarmar y reparar en 30 años."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Caja y espiga con tarugo desfasado y cola D4/Tipo I funciona bien. Construye puertas cerca de 12–15% de humedad; si construyes en verano deja la holgura mayor (~3 mm por lado — estimado). El sol fuerte calienta las puertas oscuras y ablanda la cola PVA (Titebond III baja a 800 psi después de 66°C) — los tarugos cargan el peso; mejor acabados claros. Aire salino: tarugos de madera en vez de acero donde se pueda; tornillos inoxidables para los herrajes."
+    },
+    "caribbean": {
+     "why": "La madera vive a ~14–17%, en el tope del rango de las colas (6–14%, FPL): pega las piezas a la humedad en que van a vivir, que no difieran más de ~2%, y nunca confíes solo en la cola — tarugo desfasado o cuña en cada unión exterior. Solo puertas entableradas (nada de puertas lisas de tablas pegadas: ~8 mm de movimiento en 90 cm — estimado). Ranuras hondas, acabado en todas las caras y puertas exteriores bajo un alero profundo; el resorcinol no sirve si la madera pasa de 15%."
+    }
+   },
+   "safety": "Terremotos: una puerta exterior es una salida de emergencia — deja las holguras de temporada para que no se trabe por hinchazón, y usa uniones que resistan el descuadre (caja y espiga con tarugo) para que un sacudón no tuerza el marco y la trabe. Huracanes (Caribe): una puerta es tan fuerte como sus uniones, bisagras y el anclaje del marco — usa 3 bisagras con tornillos largos que lleguen a la estructura del muro, más pasadores arriba y abajo (práctica común — estimado); para puertas que deban resistir la presión de un huracán, consulta a un ingeniero o usa un producto probado. Seguridad con colas: los endurecedores de epóxico y el resorcinol-formaldehído pueden irritar y sensibilizar piel y pulmones — guantes, buena ventilación, no comer en el taller. Usa mascarilla al aserrar madera tratada con borato o con moho.",
+   "steps": [
+    "Mide cada tabla (medidor): construye a la meta del sitio (Pacífico ~12–15%, Caribe ~14–17% — estimados); las piezas de una misma puerta con no más de ~2% de diferencia (FPL).",
+    "Cepilla largueros y travesaños; haz cajas de ~1/3 del grueso de la pieza (regla práctica) y espigas largas, no espigas cortas.",
+    "Saca una ranura de ~12 mm de hondo (estimado) en los cantos de adentro; mide el tablero con ~3 mm por lado si construyes en verano, ~1.5 mm en invierno (adaptado de Woodcraft — estimado).",
+    "Acaba el tablero, cantos incluidos, y pon borato a cualquier albura antes del acabado.",
+    "Arma en seco y taladra el tarugo desfasado: hueco a través de la caja, hueco de la espiga corrido ~1–1.5 mm hacia el hombro (Popular Woodworking: máximo 1/16 pulg.).",
+    "Cola solo en las espigas (D4/Tipo I para exterior), nunca en el tablero; mete tarugos de duramen de veta derecha, un poco cónicos; bisela el canto de arriba del travesaño de abajo para que escurra la lluvia; fija el tablero al centro de los travesaños de arriba y abajo.",
+    "Revisa que la puerta quede en escuadra (diagonales iguales), recorta, sella las puntas de arriba y abajo, cuélgala con 3 bisagras."
+   ],
+   "materials": [
+    {
+     "name": "Cola de exterior para madera, D4 / ANSI Tipo I (ej. Grip Bond 4, Titebond III)",
+     "cost": "C$709 Grip Bond 4 en SINSA (sin tamaño indicado); Titebond III US$35.99/galón en EE. UU.",
+     "life": "Resistente al agua, no para mojado continuo (Titebond); la vida de la unión depende del acabado que la protege (estimado)",
+     "use": "Espigas de puertas exteriores y muebles de corredor"
+    },
+    {
+     "name": "Cola de exterior para madera, D3 (Pegaforte D3, Sur)",
+     "cost": "C$1,264.01 en SINSA (sin tamaño indicado)",
+     "life": "Interior con mojado corto; afuera solo bajo protección (EN 204)",
+     "use": "Puertas interiores, muebles bajo techo"
+    },
+    {
+     "name": "Cola blanca PVA interior D1 (Pegaforte D1, Resistol 850)",
+     "cost": "C$849 el galón de Pegaforte D1 en SINSA",
+     "life": "Poca resistencia a humedad y calor; cede con el tiempo (FPL)",
+     "use": "Solo muebles de adentro"
+    },
+    {
+     "name": "Tarugos de madera dura (recortes de veta derecha, ~10 mm)",
+     "cost": "Recortes — casi gratis (estimado)",
+     "life": "Lo mismo que el marco si son de duramen y se mantienen secos (estimado)",
+     "use": "Tarugos desfasados, tarugo central del tablero"
+    },
+    {
+     "name": "Resorcinol o epóxico marino",
+     "cost": "Precio local por confirmar (estimado)",
+     "life": "Resorcinol: más durable que la madera (FPL); el epóxico puede despegarse con mojado-secado repetido (FPL)",
+     "use": "Piezas especiales de exterior, solo madera seca (≤15%) y uniones ajustadas"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Una unión de caja y espiga: los hombros de la espiga cargan el descuadre, por eso le gana a tornillos y tarugos en una puerta pesada."
+    },
+    {
+     "caption": "Uniones con tornillo de bolsillo en una cabecera: rápidas y buenas para muebles livianos, pero en pruebas aguantan cerca de la mitad que una caja y espiga — no para puertas."
+    },
+    {
+     "caption": "Casas coloniales en Granada, Nicaragua: la tradición local de puertas y contraventanas altas de madera — la carpintería que esta lección te enseña a hacer para que dure."
+    },
+    {
+     "caption": "Herramientas de carpintero de 1812 — formones, serrucho de costilla, escuadra, falsa escuadra y gramil: una caja y espiga solo necesita herramientas de mano que una cuadrilla nicaragüense ya tiene."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Cómo armar una puerta de madera entablerada"
+    },
+    {
+     "t": "Ensamble caja y espiga — aprende a hacerlo, JM Carpintería"
+    },
+    {
+     "t": "Espiga con cuña para puerta, ventana y vitral (en portugués)"
+    },
+    {
+     "t": "Cómo hacer ventanas y puertas de madera con tableros macizos (en portugués)"
+    },
+    {
+     "t": "Caja y espiga con tarugo desfasado — tutorial (en inglés)"
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Evidencia: cuánto dura de verdad cada acabado exterior",
+     "why": "La lección de mañana (acabados para madera tropical) necesita números de laboratorio, no promesas de ferretería.",
+     "found": "USDA FPL (Knaebe 2013): pintura 7+ años, tinte sólido 3–7, tinte semitransparente 3–8, barniz transparente solo 1–2 años a pleno sol, preservante repelente al agua 1–2, repelente al agua 6–12 meses; los filtros UV quizás solo duplican la vida de un acabado transparente; los pigmentos alargan mucho la vida del antimoho. Tabla del USDA AH 647 (vía UC ANR): aceite de linaza solo = 0% de efectividad contra la humedad (igual que madera desnuda), aceite de tung 2%. Estudio de campo del FPL (Feist y Mraz 1980): los tintes penetrantes semitransparentes duraron más que los repelentes; ≥6 años posibles en clima con moho.",
+     "next": "Buscar datos de exposición en el trópico (Puerto Rico / IPT Brasil) y qué antimoho se vende en Nicaragua; convertir los números en un calendario de mantenimiento por sitio."
+    },
+    {
+     "topic": "Precios reales en Nicaragua de barniz exterior",
+     "why": "R decide por costo por año de protección — necesita C$ por galón y el intervalo de mantenimiento juntos.",
+     "found": "SINSA (revisado 2026-12-02): barniz marino poliuretano Marine Thane de Lanco, galón, C$2,409.58 (resistente a UV, interior/exterior, repinte 2–6 h); barniz marino transparente Sur C$1,254.06 (30% de descuento sobre C$1,791.52; sin tamaño indicado); toda la categoría de barnices de SINSA va de C$359 a C$3,219 (144 productos, Sur y Lanco). Barniz base agua 3 en 1 de Lanco (interior/exterior, repinte 2–4 h) agotado.",
+     "next": "Confirmar tamaños de envase; buscar tinte penetrante al aceite / aceite de teca y un tinte pigmentado de exterior; comparar con Lacayo, EPA y tiendas Pinturas Sur; calcular C$ por m² por año."
+    },
+    {
+     "topic": "Fotos y videos verificados y una prueba real de acabados",
+     "why": "La lección de mañana necesita 3–5 fotos con licencia abierta y 3–5 videos; empezar con material ya verificado deja el tiempo para profundizar.",
+     "found": "Prueba de 2 años de Practical Sailor en Florida sobre teca (18 acabados, al sur a 45°): Awlwood de dos componentes conservó casi todo el brillo y color; los acabados con tinte y sintéticos (Cetol, Rapidcoat) conservaron mejor el color; los barnices marinos tradicionales de un componente (Pettit, Epifanes) conservaron bien el brillo. Videos encontrados: 'Cómo aplicar Barniz Marino y proteger tu madera exterior paso a paso', 'Cómo aplicar Barniz Marino (Barniz para exterior)', 'Como aplicar verniz em madeiras exteriores' (en portugués), 'Wood protection test – 3 años' (en inglés). Foto: 'Varnished Wood Texture' de L.C. Nøttaasen, CC BY 2.0 (Flickr).",
+     "next": "Buscar 2–3 fotos CC más (moho en madera, puerta tropical gastada, teca con aceite vs barnizada); las páginas de Wikimedia Commons no se pudieron abrir hoy."
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"9\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"17\" fill=\"#ecebe4\" font-size=\"11.5\" font-weight=\"700\">Puerta que respira: tablero flotante + tarugos</text>\n<rect x=\"20\" y=\"30\" width=\"120\" height=\"170\" fill=\"#c9a36b\" stroke=\"#ecebe4\" stroke-width=\"1\"/>\n<rect x=\"44\" y=\"54\" width=\"72\" height=\"122\" fill=\"#141815\"/>\n<rect x=\"49\" y=\"58\" width=\"62\" height=\"114\" fill=\"#a8844f\" stroke=\"#6b6f68\" stroke-width=\"0.8\"/>\n<g fill=\"#d9774a\"><rect x=\"44\" y=\"58\" width=\"5\" height=\"114\"/><rect x=\"111\" y=\"58\" width=\"5\" height=\"114\"/></g>\n<circle cx=\"80\" cy=\"56\" r=\"2.6\" fill=\"#6fbf73\"/><circle cx=\"80\" cy=\"174\" r=\"2.6\" fill=\"#6fbf73\"/>\n<g fill=\"#ecebe4\"><circle cx=\"30\" cy=\"38\" r=\"2\"/><circle cx=\"30\" cy=\"47\" r=\"2\"/><circle cx=\"130\" cy=\"38\" r=\"2\"/><circle cx=\"130\" cy=\"47\" r=\"2\"/><circle cx=\"30\" cy=\"183\" r=\"2\"/><circle cx=\"30\" cy=\"192\" r=\"2\"/><circle cx=\"130\" cy=\"183\" r=\"2\"/><circle cx=\"130\" cy=\"192\" r=\"2\"/></g>\n<g stroke=\"#d9774a\" stroke-width=\"1.2\" fill=\"none\"><path d=\"M58 100 h-12\"/><path d=\"M50 96 l-4 4 l4 4\"/><path d=\"M102 100 h12\"/><path d=\"M110 96 l4 4 l-4 4\"/></g>\n<text x=\"80\" y=\"118\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">tablero flota</text>\n<text x=\"80\" y=\"128\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">(sin cola en la ranura)</text>\n<text x=\"146\" y=\"62\" fill=\"#d9774a\" font-size=\"8.5\" font-weight=\"700\">holgura por lado</text>\n<text x=\"146\" y=\"72\" fill=\"#d9774a\" font-size=\"8\">~2–3 mm (estimado)</text>\n<text x=\"146\" y=\"92\" fill=\"#6fbf73\" font-size=\"8.5\" font-weight=\"700\">tarugo arriba+abajo</text>\n<text x=\"146\" y=\"102\" fill=\"#6fbf73\" font-size=\"8\">solo al centro</text>\n<text x=\"146\" y=\"122\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"700\">2 tarugos por unión</text>\n<text x=\"146\" y=\"132\" fill=\"#ecebe4\" font-size=\"8\">caja y espiga</text>\n<line x1=\"246\" y1=\"30\" x2=\"246\" y2=\"200\" stroke=\"#6b6f68\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/>\n<text x=\"254\" y=\"40\" fill=\"#ecebe4\" font-weight=\"700\">Tarugo desfasado</text>\n<rect x=\"258\" y=\"52\" width=\"34\" height=\"90\" fill=\"#c9a36b\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<rect x=\"266\" y=\"78\" width=\"18\" height=\"38\" fill=\"#141815\"/>\n<rect x=\"268\" y=\"80\" width=\"80\" height=\"34\" fill=\"#a8844f\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<circle cx=\"275\" cy=\"97\" r=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/>\n<circle cx=\"278\" cy=\"97\" r=\"4\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.2\"/>\n<g stroke=\"#6fbf73\" stroke-width=\"1.4\" fill=\"none\"><path d=\"M330 97 h-38\"/><path d=\"M297 93 l-5 4 l5 4\"/></g>\n<text x=\"320\" y=\"74\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">jala y aprieta</text>\n<text x=\"254\" y=\"160\" fill=\"#d9774a\" font-size=\"8\">desfase ≤1.5 mm</text>\n<text x=\"254\" y=\"172\" fill=\"#ecebe4\" font-size=\"8\">tarugo de madera dura</text>\n<text x=\"254\" y=\"184\" fill=\"#ecebe4\" font-size=\"8\">aguanta sin cola</text>\n<text x=\"10\" y=\"214\" fill=\"#9aa3a8\" font-size=\"7.5\">Tablero de caoba 40 cm: ~3.6 mm por temporada, 12→17% (estimado, USDA)</text>\n</svg>"
+  },
+  "pt": {
+   "theme": "Madeira: portas e móveis",
+   "title": "Juntas que respiram: porta almofadada, espigas cavilhadas e a cola certa para o calor úmido da Nicarágua",
+   "hook": "Hey Ricardo, uma almofada de mogno de 40 cm cresce cerca de 3,6 mm entre a seca e as chuvas (estimativa com dados de retração do USDA). Cole fixo e ela racha ou emperra; deixe flutuar num canal e ela dura. E não confie só na cola: furo e espiga cavilhado aguentou cerca de 2× mais que parafuso de bolso e continua fechado mesmo quando a cola cede.",
+   "segments": [
+    {
+     "title": "A almofada se move, o quadro não — faça a conta antes de cortar",
+     "text": "A madeira quase não se move no comprimento, mas incha e retrai na largura. Tabela de retração da Oklahoma State (de verde a seca em estufa, tangencial/radial): mogno 5,1% / 3,7%, teca 4,0% / 2,2%, pinho branco 7,4% / 4,1%. A fórmula: variação = largura × retração × (variação de umidade ÷ 28). Com o ar do R: seca no Pacífico ~12% e chuvas no Caribe ~17% (estimativas pela tabela de umidade de equilíbrio do USDA — veja a lição de secagem), uma oscilação de 5 pontos. Uma almofada de mogno de corte tangencial de 40 cm move ~3,6 mm, teca ~2,9 mm, pinho ~5,3 mm (nosso cálculo — estimativa). Uma porta lisa de 90 cm de tábuas de mogno coladas move ~8 mm — essa é a porta que emperra em setembro. Fine Homebuilding: até o mogno de veio vertical precisa de pelo menos 1/4 pol. (~6 mm) de folga numa almofada de 18 pol. (46 cm), e a madeira de corte radial (veio vertical) se move cerca da metade da tangencial. Por isso existe a porta almofadada: montantes e travessas estreitos que quase não se movem, e uma almofada larga que flutua."
+    },
+    {
+     "title": "Deixe a almofada flutuar, fixe no centro e dê acabamento antes de montar",
+     "text": "Três regras grátis contra almofadas rachadas e listras. 1) Nada de cola no canal: a almofada precisa deslizar. Woodcraft: uma almofada de 1 pé (30 cm) feita na estação seca precisa de pelo menos 1/8 pol. (~3 mm) entre cada borda e o fundo do canal; feita na estação mais úmida, ~1/16 pol. (~1,5 mm) por lado basta. Para o R: construindo na seca → ~3 mm por lado; nas chuvas → ~1,5 mm (adaptado — estimativa). 2) Fixe a almofada com um pino ou preguinho por trás, no centro da travessa de cima e da de baixo, para o movimento se dividir igual dos dois lados (Woodcraft, Fine Homebuilding). 3) Dê acabamento na almofada, bordas incluídas, antes de montar: quando ela retrai não aparece listra de madeira crua, e o acabamento não a cola sem querer no quadro (Fine Homebuilding). Faça o canal fundo: Fine Homebuilding avisa que um canal de 1/4 pol. (6 mm) pode mostrar fresta — use ~12 mm (estimativa).",
+     "roi": {
+      "cost": "C$0 em materiais; ~1 hora a mais de marceneiro por porta (estimativa)",
+      "result": "A almofada pode se mover ~3–4 mm por estação sem rachar nem abrir o quadro (estimativa com dados do USDA)",
+      "avoid": "Almofadas rachadas, cantos abertos, listras claras na borda da almofada, portas que incham e emperram",
+      "verdict": "Sempre — em toda porta almofadada, armário e veneziana"
+     }
+    },
+    {
+     "title": "Parafuso de bolso vs cavilha vs furo e espiga: o que os testes mostram",
+     "text": "Teste de bancada de Matthias Wandel (woodgears.ca, sobras de madeira — provavelmente espruce, 3–5 amostras de cada — teste amador, use para a tendência, não para números exatos): juntas com parafuso de bolso romperam a ~99 lb em média (111 lb com cola; abriram fresta a ~50 lb), cavilhas coladas ~156 lb, furo e espiga ~202 lb com Titebond III, ~222 lb com cola amarela, ~236 lb com epóxi — cerca de 2× o parafuso de bolso. O 'Joinery Shootout' da Fine Woodworking (2009, 18 tipos de junta em cerejeira, Titebond III, prensa hidráulica) achou a espiga curta (stub tenon) a mais fraca e a meia-madeira a mais forte — então a espiga curtinha de porta de armário de cozinha não serve para uma porta de entrada pesada. Para porta, use furo e espiga de verdade com cavilha desencontrada (drawbore): fure atravessando o furo da espiga, depois fure a espiga deslocado em direção ao ombro; uma cavilha de madeira dura levemente cônica puxa e aperta a junta. Popular Woodworking: 1/16 pol. (~1,5 mm) de desvio é o máximo — mais que isso quebra a cavilha; use cavilhas de veio reto. Junta com cavilha desencontrada segura mesmo sem cola."
+    },
+    {
+     "title": "The Skeptic: no calor úmido, a cola é o elo fraco",
+     "text": "O Laboratório de Produtos Florestais do USDA (Wood Handbook cap. 10): a cola branca PVA comum tem pouca resistência à umidade e ao calor e cede sob carga constante; a PVA reticulada é melhor. O poliuretano monocomponente resiste pouco a molhar e secar repetidamente; o epóxi pode descolar com ciclos repetidos de molhagem e secagem; resorcinol/fenol-resorcinol é mais durável que a própria madeira em clima quente, úmido e com molha-seca. O calor também conta: Titebond III (ANSI Tipo I) dá 4.000 psi em temperatura ambiente mas 800 psi depois de uma noite a 66°C (150°F) — uma porta escura no sol de Chinandega pode esquentar muito (estimativa). E a umidade: colas são feitas para madeira de 6–14% (FPL) — a madeira do Caribe a 14–17% está no limite — e o resorcinol não deve ser usado acima de 15% (Practical Sailor). O FPL também diz: cole as peças na umidade em que vão viver e com no máximo ~2% de diferença entre elas em madeiras densas. Segunda armadilha: numa porta externa a chuva desce pela almofada e para no canal e nas juntas da travessa de baixo — chanfre a borda de cima da travessa inferior para a água escorrer, e mantenha portas externas sob beiral (prática comum — estimativa). Cavilhas devem ser de cerne: as de alburno alimentam o caruncho (veja 'Cerne ou nada'). Conclusão: projete cada junta externa para segurar sem cola nenhuma (cavilhas, cunhas) e trate a cola como bônus."
+    },
+    {
+     "title": "Furo e espiga cavilhado + cola de exterior em toda porta externa",
+     "text": "O que tem na prateleira na Nicarágua (SINSA, conferido em 2026-12-02): cola interior Pegaforte D1, galão, C$849; Pegaforte D3 exterior (Sur), C$1.264,01; Grip Bond 4 exterior da Lanco, C$709 (sem tamanho informado nas duas últimas). Conheça as classes: EN 204 D3 = interior com molhagem curta e frequente, não para externo sem proteção; D4 = pode ir para fora se um bom acabamento proteger a junta. Equivalentes nos EUA: Titebond II = ANSI Tipo II; Titebond III = ANSI Tipo I (US$35,99 o galão na Woodcraft; dá para pedir pelo desertcart.ni). Nenhuma é para ficar molhada o tempo todo (fichas da Titebond). Regra para o R: D1 só para móveis internos; D3/Tipo II para portas internas e móveis cobertos; D4/Tipo I + espigas com cavilha desencontrada para portas externas e móveis de varanda; resorcinol ou epóxi só para uma peça externa especial com madeira seca (≤15%) e juntas bem justas.",
+     "roi": {
+      "cost": "~2–3 horas a mais de marceneiro por porta para espigas e cavilhas, mais cola de exterior (C$709–1.264 por embalagem na SINSA) — estimativa",
+      "result": "Junta cerca de 2× mais forte que parafuso de bolso (teste woodgears) que continua apertada mesmo se a cola falhar",
+      "avoid": "Portas caídas, cantos que abrem e deixam a água entrar, podridão e cupim entrando por juntas abertas, refazer portas em 5 anos (estimativa)",
+      "verdict": "Faça em toda porta externa e em todos os móveis de varanda"
+     }
+    }
+   ],
+   "tiers": {
+    "cheap": "Só portas internas: almofadada com 2 cavilhas coladas por canto (≥10 mm — estimativa), cola D3, almofada flutuante já com acabamento. Nunca parafuso de bolso numa porta que abre todo dia.",
+    "smart": "Furo e espiga de verdade (espiga com ~1/3 da espessura do montante — regra tradicional), 2 cavilhas desencontradas de madeira dura por junta, cola D4 ou ANSI Tipo I, almofada flutuando num canal de ~12 mm com ~2–3 mm por lado e um pino central, tudo com acabamento antes de montar. Recomendado para todas as portas externas.",
+    "premium": "Espigas passantes com cunha e cavilha desencontrada em cerne de teca ou guanacaste (sele o topo da espiga que fica exposto, ou deixe as passantes do lado protegido), almofadas de corte radial (movem cerca da metade — Fine Homebuilding), resorcinol ou epóxi só com madeira ≤15% e juntas justas; ou uma junta cavilhada sem cola que um marceneiro possa desmontar e consertar em 30 anos."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Furo e espiga com cavilha desencontrada e cola D4/Tipo I funciona bem. Construa portas perto de 12–15% de umidade; se construir na seca deixe a folga maior (~3 mm por lado — estimativa). Sol forte esquenta portas escuras e amolece a cola PVA (Titebond III cai para 800 psi depois de 66°C) — as cavilhas carregam o peso; prefira acabamentos claros. Maresia: cavilhas de madeira em vez de aço onde der; parafusos inox nas ferragens."
+    },
+    "caribbean": {
+     "why": "A madeira vive a ~14–17%, no topo da faixa das colas (6–14%, FPL): cole as peças na umidade em que vão viver, com no máximo ~2% de diferença, e nunca confie só na cola — cavilha desencontrada ou cunha em toda junta externa. Só portas almofadadas (nada de porta lisa de tábuas coladas: ~8 mm de movimento em 90 cm — estimativa). Canais fundos, acabamento em todas as faces e portas externas sob beiral profundo; resorcinol não serve se a madeira passar de 15%."
+    }
+   },
+   "safety": "Terremotos: uma porta externa é rota de fuga — deixe as folgas de estação para ela não emperrar inchada, e use juntas que resistam ao desesquadro (furo e espiga cavilhado) para um tranco não torcer o quadro e travá-la. Furacões (Caribe): uma porta é tão forte quanto suas juntas, dobradiças e a ancoragem do batente — use 3 dobradiças com parafusos longos que cheguem à estrutura da parede, mais ferrolhos em cima e embaixo (prática comum — estimativa); para portas que precisem resistir à pressão de furacão, consulte um engenheiro ou use um produto testado. Segurança com colas: endurecedores de epóxi e resorcinol-formaldeído podem irritar e sensibilizar pele e pulmões — luvas, boa ventilação, nada de comer na oficina. Use máscara ao serrar madeira tratada com borato ou com mofo.",
+   "steps": [
+    "Meça cada tábua (medidor): construa na meta do local (Pacífico ~12–15%, Caribe ~14–17% — estimativas); peças da mesma porta com no máximo ~2% de diferença (FPL).",
+    "Aparelhe montantes e travessas; abra furos com ~1/3 da espessura da peça (regra prática) e espigas longas, não espigas curtas.",
+    "Abra um canal de ~12 mm de fundo (estimativa) nas bordas internas; dimensione a almofada com ~3 mm por lado se construir na seca, ~1,5 mm nas chuvas (adaptado da Woodcraft — estimativa).",
+    "Dê acabamento na almofada, bordas incluídas, e aplique borato em qualquer alburno antes do acabamento.",
+    "Monte a seco e fure a cavilha desencontrada: furo atravessando o furo da espiga, furo da espiga deslocado ~1–1,5 mm em direção ao ombro (Popular Woodworking: máximo 1/16 pol.).",
+    "Cola só nas espigas (D4/Tipo I para externo), nunca na almofada; bata cavilhas de cerne de veio reto, levemente cônicas; chanfre a borda de cima da travessa de baixo para a chuva escorrer; fixe a almofada no centro das travessas de cima e de baixo.",
+    "Confira se a porta está no esquadro (diagonais iguais), ajuste, sele os topos de cima e de baixo, pendure com 3 dobradiças."
+   ],
+   "materials": [
+    {
+     "name": "Cola de exterior para madeira, D4 / ANSI Tipo I (ex. Grip Bond 4, Titebond III)",
+     "cost": "C$709 Grip Bond 4 na SINSA (sem tamanho informado); Titebond III US$35,99/galão nos EUA",
+     "life": "Resistente à água, não para molhagem contínua (Titebond); a vida da junta depende do acabamento que a protege (estimativa)",
+     "use": "Espigas de portas externas e móveis de varanda"
+    },
+    {
+     "name": "Cola de exterior para madeira, D3 (Pegaforte D3, Sur)",
+     "cost": "C$1.264,01 na SINSA (sem tamanho informado)",
+     "life": "Interior com molhagem curta; externo só sob proteção (EN 204)",
+     "use": "Portas internas, móveis cobertos"
+    },
+    {
+     "name": "Cola branca PVA interior D1 (Pegaforte D1, Resistol 850)",
+     "cost": "C$849 o galão de Pegaforte D1 na SINSA",
+     "life": "Pouca resistência a umidade e calor; cede com o tempo (FPL)",
+     "use": "Só móveis internos"
+    },
+    {
+     "name": "Cavilhas de madeira dura (sobras de veio reto, ~10 mm)",
+     "cost": "Sobras — quase de graça (estimativa)",
+     "life": "O mesmo que o quadro se forem de cerne e ficarem secas (estimativa)",
+     "use": "Cavilhas desencontradas, pino central da almofada"
+    },
+    {
+     "name": "Resorcinol ou epóxi marítimo",
+     "cost": "Preço local a confirmar (estimativa)",
+     "life": "Resorcinol: mais durável que a madeira (FPL); epóxi pode descolar com molha-seca repetido (FPL)",
+     "use": "Peças externas especiais, só madeira seca (≤15%) e juntas justas"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Uma junta de furo e espiga: os ombros da espiga seguram o desesquadro, por isso ela vence parafusos e cavilhas numa porta pesada."
+    },
+    {
+     "caption": "Juntas com parafuso de bolso numa cabeceira: rápidas e boas para móveis leves, mas nos testes aguentam cerca da metade de um furo e espiga — não para portas."
+    },
+    {
+     "caption": "Casas coloniais em Granada, Nicarágua: a tradição local de portas e venezianas altas de madeira — a marcenaria que esta lição ensina a fazer para durar."
+    },
+    {
+     "caption": "Ferramentas de marceneiro de 1812 — formões, serrote de costas, esquadro, suta e graminho: furo e espiga só precisa de ferramentas manuais que uma equipe nicaraguense já tem."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Como montar uma porta de madeira almofadada (em espanhol)"
+    },
+    {
+     "t": "Encaixe furo e espiga — aprenda a fazer, JM Carpintería (em espanhol)"
+    },
+    {
+     "t": "Encaixe espiga com cunha para porta, janela e vitrô"
+    },
+    {
+     "t": "Como fazer janelas e portas de madeira de almofadas maciças"
+    },
+    {
+     "t": "Furo e espiga com cavilha desencontrada — tutorial (em inglês)"
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Evidência: quanto dura de verdade cada acabamento externo",
+     "why": "A lição de amanhã (acabamentos para madeira tropical) precisa de números de laboratório, não de promessa de loja.",
+     "found": "USDA FPL (Knaebe 2013): tinta 7+ anos, stain sólido 3–7, stain semitransparente 3–8, verniz transparente só 1–2 anos em sol pleno, preservativo hidrorrepelente 1–2, hidrorrepelente 6–12 meses; filtros UV talvez só dobrem a vida de um acabamento transparente; pigmentos prolongam muito a vida do antimofo. Tabela do USDA AH 647 (via UC ANR): óleo de linhaça puro = 0% de eficácia contra umidade (igual madeira nua), óleo de tungue 2%. Estudo de campo do FPL (Feist e Mraz 1980): stains penetrantes semitransparentes duraram mais que hidrorrepelentes; ≥6 anos possíveis em clima com mofo.",
+     "next": "Buscar dados de exposição nos trópicos (Porto Rico / IPT Brasil) e quais antimofos se vendem na Nicarágua; transformar os números num calendário de manutenção por local."
+    },
+    {
+     "topic": "Preços reais na Nicarágua de verniz externo",
+     "why": "R decide por custo por ano de proteção — precisa de C$ por galão e do intervalo de manutenção juntos.",
+     "found": "SINSA (conferido em 2026-12-02): verniz marítimo poliuretano Marine Thane da Lanco, galão, C$2.409,58 (resistente a UV, interno/externo, repintura 2–6 h); verniz marítimo transparente Sur C$1.254,06 (30% de desconto sobre C$1.791,52; sem tamanho informado); toda a categoria de vernizes da SINSA vai de C$359 a C$3.219 (144 produtos, Sur e Lanco). Verniz à base d'água 3 em 1 da Lanco (interno/externo, repintura 2–4 h) esgotado.",
+     "next": "Confirmar tamanhos das embalagens; achar stain penetrante a óleo / óleo de teca e um stain pigmentado externo; comparar com Lacayo, EPA e lojas Pinturas Sur; calcular C$ por m² por ano."
+    },
+    {
+     "topic": "Fotos e vídeos verificados e um teste real de acabamentos",
+     "why": "A lição de amanhã precisa de 3–5 fotos com licença aberta e 3–5 vídeos; começar com material já verificado libera tempo para aprofundar.",
+     "found": "Teste de 2 anos da Practical Sailor na Flórida sobre teca (18 acabamentos, face sul a 45°): Awlwood bicomponente manteve quase todo o brilho e cor; acabamentos tingidos e sintéticos (Cetol, Rapidcoat) mantiveram melhor a cor; vernizes marítimos tradicionais monocomponentes (Pettit, Epifanes) mantiveram bem o brilho. Vídeos achados: 'Cómo aplicar Barniz Marino y proteger tu madera exterior paso a paso' (em espanhol), 'Cómo aplicar Barniz Marino (Barniz para exterior)' (em espanhol), 'Como aplicar verniz em madeiras exteriores', 'Wood protection test – 3 anos' (em inglês). Foto: 'Varnished Wood Texture' de L.C. Nøttaasen, CC BY 2.0 (Flickr).",
+     "next": "Buscar mais 2–3 fotos CC (mofo na madeira, porta tropical desgastada, teca com óleo vs envernizada); as páginas do Wikimedia Commons não abriram hoje."
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"9\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"17\" fill=\"#ecebe4\" font-size=\"11.5\" font-weight=\"700\">Porta que respira: almofada flutuante + cavilhas</text>\n<rect x=\"20\" y=\"30\" width=\"120\" height=\"170\" fill=\"#c9a36b\" stroke=\"#ecebe4\" stroke-width=\"1\"/>\n<rect x=\"44\" y=\"54\" width=\"72\" height=\"122\" fill=\"#141815\"/>\n<rect x=\"49\" y=\"58\" width=\"62\" height=\"114\" fill=\"#a8844f\" stroke=\"#6b6f68\" stroke-width=\"0.8\"/>\n<g fill=\"#d9774a\"><rect x=\"44\" y=\"58\" width=\"5\" height=\"114\"/><rect x=\"111\" y=\"58\" width=\"5\" height=\"114\"/></g>\n<circle cx=\"80\" cy=\"56\" r=\"2.6\" fill=\"#6fbf73\"/><circle cx=\"80\" cy=\"174\" r=\"2.6\" fill=\"#6fbf73\"/>\n<g fill=\"#ecebe4\"><circle cx=\"30\" cy=\"38\" r=\"2\"/><circle cx=\"30\" cy=\"47\" r=\"2\"/><circle cx=\"130\" cy=\"38\" r=\"2\"/><circle cx=\"130\" cy=\"47\" r=\"2\"/><circle cx=\"30\" cy=\"183\" r=\"2\"/><circle cx=\"30\" cy=\"192\" r=\"2\"/><circle cx=\"130\" cy=\"183\" r=\"2\"/><circle cx=\"130\" cy=\"192\" r=\"2\"/></g>\n<g stroke=\"#d9774a\" stroke-width=\"1.2\" fill=\"none\"><path d=\"M58 100 h-12\"/><path d=\"M50 96 l-4 4 l4 4\"/><path d=\"M102 100 h12\"/><path d=\"M110 96 l4 4 l-4 4\"/></g>\n<text x=\"80\" y=\"118\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">almofada flutua</text>\n<text x=\"80\" y=\"128\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">(sem cola no canal)</text>\n<text x=\"146\" y=\"62\" fill=\"#d9774a\" font-size=\"8.5\" font-weight=\"700\">folga por lado</text>\n<text x=\"146\" y=\"72\" fill=\"#d9774a\" font-size=\"8\">~2–3 mm (estimativa)</text>\n<text x=\"146\" y=\"92\" fill=\"#6fbf73\" font-size=\"8.5\" font-weight=\"700\">pino em cima+baixo</text>\n<text x=\"146\" y=\"102\" fill=\"#6fbf73\" font-size=\"8\">só no centro</text>\n<text x=\"146\" y=\"122\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"700\">2 cavilhas por junta</text>\n<text x=\"146\" y=\"132\" fill=\"#ecebe4\" font-size=\"8\">furo e espiga</text>\n<line x1=\"246\" y1=\"30\" x2=\"246\" y2=\"200\" stroke=\"#6b6f68\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/>\n<text x=\"254\" y=\"40\" fill=\"#ecebe4\" font-weight=\"700\">Cavilha deslocada</text>\n<rect x=\"258\" y=\"52\" width=\"34\" height=\"90\" fill=\"#c9a36b\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<rect x=\"266\" y=\"78\" width=\"18\" height=\"38\" fill=\"#141815\"/>\n<rect x=\"268\" y=\"80\" width=\"80\" height=\"34\" fill=\"#a8844f\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<circle cx=\"275\" cy=\"97\" r=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/>\n<circle cx=\"278\" cy=\"97\" r=\"4\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.2\"/>\n<g stroke=\"#6fbf73\" stroke-width=\"1.4\" fill=\"none\"><path d=\"M330 97 h-38\"/><path d=\"M297 93 l-5 4 l5 4\"/></g>\n<text x=\"320\" y=\"74\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">puxa e aperta</text>\n<text x=\"254\" y=\"160\" fill=\"#d9774a\" font-size=\"8\">desvio ≤1,5 mm</text>\n<text x=\"254\" y=\"172\" fill=\"#ecebe4\" font-size=\"8\">cavilha de madeira dura</text>\n<text x=\"254\" y=\"184\" fill=\"#ecebe4\" font-size=\"8\">segura sem cola</text>\n<text x=\"10\" y=\"214\" fill=\"#9aa3a8\" font-size=\"7.5\">Almofada de mogno 40 cm: ~3,6 mm por estação, 12→17% (estimativa, USDA)</text>\n</svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "USDA FPL, Frihart & Hunt — Wood Handbook ch. 10: Wood Adhesives, Bond Formation and Performance (FPL-GTR-282)",
+   "u": "https://research.fs.usda.gov/download/treesearch/62250.pdf"
+  },
+  {
+   "t": "Oklahoma State Extension — Dimensional Changes in Wood (shrinkage table: mahogany 5.1% tangential, teak 4.0%; formula with FSP 28%)",
+   "u": "https://extension.okstate.edu/fact-sheets/dimensional-changes-in-wood.html"
+  },
+  {
+   "t": "Fine Homebuilding (1997) — Moisture movement in paneled doors",
+   "u": "https://finehomebuilding.com/1997/03/01/moisture-movement-in-paneled-doors"
+  },
+  {
+   "t": "Woodcraft — Frame-and-panel finesse: looks and longevity are in the details",
+   "u": "https://www.woodcraft.com/blogs/cabinetry-furniture-making/frame-and-panel-finesse-looks-and-longevity-are-in-the-details"
+  },
+  {
+   "t": "woodgears.ca (M. Wandel) — Testing pocket holes against mortise-and-tenon and dowel joints",
+   "u": "https://woodgears.ca/joint_strength/pockethole.html"
+  },
+  {
+   "t": "Fine Woodworking (2009) — Joinery Shootout: 18 joint types tested to failure",
+   "u": "https://www.finewoodworking.com/2009/01/01/joinery-shootout"
+  },
+  {
+   "t": "Popular Woodworking — Drawbore with Andy Rawls (max 1/16 in offset, straight-grained pins)",
+   "u": "https://popularwoodworking.com/woodworking-blogs/drawbore-with-andy-rawls/"
+  },
+  {
+   "t": "Instructables — How to draw-bore a mortise and tenon joint (holds without glue)",
+   "u": "https://www.instructables.com/How-to-Draw-Bore-a-Mortise-and-Tenon-Joint"
+  },
+  {
+   "t": "Titebond III Ultimate Wood Glue — technical data (ANSI/HPVA Type I, 4,000 psi; 800 psi after 150°F)",
+   "u": "https://titebond.com/product/glues/e8d40b45-0ab3-49f7-8a9c-b53970f736af"
+  },
+  {
+   "t": "Titebond II Premium Wood Glue — technical data (ANSI Type II)",
+   "u": "https://titebond.com/product/glues/2ef3e95d-48d2-43bc-8e1b-217a38930fa2"
+  },
+  {
+   "t": "Practical Sailor — Adhesives: making a successful selection (resorcinol: ≥70°F, wood ≤15% MC, thin glue line)",
+   "u": "https://www.practical-sailor.com/belowdecks-amenities/adhesives-making-a-successful-selection/"
+  },
+  {
+   "t": "IVK (German adhesives association) — Interpretation of DIN EN 204/205 durability classes D3/D4",
+   "u": "https://www.klebstoffe.com/wp-content/uploads/2020/04/Interpretation_DIN_EN_204-205_EN.pdf"
+  },
+  {
+   "t": "SINSA — Adhesivo madera interior Pegaforte D1, galón (C$849.00)",
+   "u": "https://www.sinsa.com.ni/adhesivo-para-madera-interior-pegaforte-d1-blanco-100513217/p"
+  },
+  {
+   "t": "SINSA — Adhesivo madera exterior Pegaforte D3 amarillo, Sur (C$1,264.01)",
+   "u": "https://www.sinsa.com.ni/adhesivo-para-madera-exterior-pegaforte-d3-amarillo-100698258/p"
+  },
+  {
+   "t": "SINSA — Pegamento madera exterior Grip Bond 4, Lanco (C$709.00)",
+   "u": "https://www.sinsa.com.ni/pegamento/pegamento-para-madera-exterio-grip-bond4-amarillo-lanco/producto/101053056_101053056"
+  },
+  {
+   "t": "Woodcraft — Titebond III prices (1 gallon US$35.99)",
+   "u": "https://www.woodcraft.com/products/titebond-iii-waterproof-glue-16-oz"
+  },
+  {
+   "t": "desertcart Nicaragua — Titebond III 1 gallon (orderable to Nicaragua)",
+   "u": "https://www.desertcart.ni/products/959036"
+  },
+  {
+   "t": "Purdue Extension FNR-403-W — EMC table from the USDA Wood Handbook",
+   "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+  }
+ ],
+ "inspected": true
+}
