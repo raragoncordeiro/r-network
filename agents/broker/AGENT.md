@@ -34,5 +34,6 @@ Max 5 deals. Quality over quantity — reject likely duplicates/typos (absurd m�
 4. Prepend `{date, hook, tr:{es:{hook},pt:{hook}}, n_deals}` to `data/agents/broker/index.json` → `days`.
 5. **Learning**: add 2–4 market observations to `KNOWLEDGE.md` (patterns that keep showing up: which barrios rise, how fast fincas sell, typical negotiation gaps, seasonality). Correct older notes that proved wrong. Append a row to `LOG.md`.
 6. **Mondays**: also research macro (bank mortgage rates, C$/US$ rate, remittances, BCN data) with web search and add a "macro" item to `market`.
+6b. **Photo check for listings that left**: R wants every sold/removed listing to keep at least one photo. Each run, count listings with `a != 1` that left in the last 7 days and how many still have `img`. Try to load 3 of their photo URLs (photoPrefix + img); if the request is allowed and they return errors, Encuentra24 deletes photos after removal → say so. Add one line to `market`: "Photos of exits: X/Y kept". If coverage drops below 90%, put it first in `watch` so The Chief tells R.
 7. Spawn a subagent "The Inspector" to double-check every deal's math against the data and that URLs are well-formed. Fix issues.
 8. Commit `agents/broker/` + `data/agents/broker/` (`Broker: <date>`), pull --rebase, push.
