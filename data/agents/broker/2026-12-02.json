@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "hook": "Hey R, best house today: Las Colinas, 4 bd / 300 m² built, $230k — 27% below same-size houses in the barrio (n=35), new on my radar today; 3 deals pass my stricter test, all at $190k–230k. Orphanage: 100 manzanas facing Lake Nicaragua next to Granada, $600k — lake water + a city, but 2× the price per manzana of big fincas.",
+ "hook": "Hey R, you asked for fincas with irrigation already working: only 3 of 207 unique fincas for sale prove it in the ad. Cheapest per irrigated manzana: La Paz Centro, 176 mz with drip fertigation on ~80% (≈141 mz) and 3 wells, $1.474M ≈ $10.4k per irrigated mz. Small entry: Santa Teresa (Carazo), 25.4 mz, $270k, drip on 3 mz + well + 2 houses.",
  "deals": [
   {
    "id": "32427559",
@@ -107,47 +107,71 @@
  ],
  "fincas": [
   {
-   "id": "25592439",
-   "title": "Cattle finca with planted pasture (\"ganadera empastada\"), Nagarote — 86.2 mz (602,000 m²)",
+   "id": "32776728",
+   "title": "Banana/grain farm \"Agro Verde\", La Paz Centro — 176 mz, drip fertigation on 80%, 3 wells",
    "cat": "fincas",
-   "loc": "Nagarote, León",
-   "price": 223600,
-   "metric": "$2,595 per manzana; only 1 other Nagarote finca of this size (32357751, $3,969/mz) → municipio test impossible (n<5). Vs national 100+ mz median $2,904 only ~11% below",
-   "value": "Productive value ≈ $2.5–3.5k/mz (estimate: ~1 head/mz on improved pasture, ~150 kg gain/yr at ~$1.8/kg live, 8% return) · ask sits at the low end",
-   "why": "Already a cattle farm with planted pasture, 40–50 km from Managua on the León highway side. Seller says \"OPORTUNIDAD\" (motivated keyword). Cheapest pasture finca of its size near Managua.",
-   "bear": "Old listing (25M-series ID) — may be stale or sold. Nagarote is dry-corridor land: \"empastada\" means little without a well; no water word in the ad. The 74% gap I first saw vs the 20–100 mz band was a band-edge artifact.",
-   "risk": 4,
+   "loc": "Km 53 Carretera Managua–La Paz Centro (León)",
+   "price": 1474000,
+   "metric": "$8,359/mz overall (1,232,000 m² = 176.3 mz) — 3.2× the 100+ mz median ($2,620, n=30 deduped); but ≈$10,449 per IRRIGATED mz (80% ≈ 141 mz)",
+   "value": "Band comps: 100+ mz dry land ≈ $462k (176.3 × $2,620) → the ask carries ≈$1.0M for wells, drip and fencing · per irrigated mz it costs about the same as Santa Teresa's whole-farm $/mz (estimate)",
+   "why": "The only big finca whose ad says irrigation covers most of the land: \"Drip fertirrigation system in 80% of the land\", 3 wells, 290 m² of storage, fully fenced, 800 m frontage on a new road; peanuts and sorghum in production now. In the dry León plain, water is what makes dairy pasture work in summer.",
+   "bear": "Price is 3.2× the big-finca median and the ad gives no well depth, flow or pump data — \"80% drip\" could be old tape. Crop farm, no corrales or house mentioned; turning it into a dairy needs barns, milking and cattle (extra capital). Local dry-land comps: Nagarote 86 mz of planted pasture for $223.6k ($2,595/mz, 25592439) — 176 mz of dry pasture nearby would cost ≈$460k.",
+   "risk": 3,
    "verify": [
-    "Call: still available and price current?",
-    "Well or water source and dry-season carrying capacity",
-    "Distance to paved road (León highway)"
+    "Well depth, flow (gal/min) and ANA water-use permit for each well",
+    "Run the drip system on a visit: pumps, filters, mainlines, % of the land really covered",
+    "Escritura + libertad de gravamen; why 'closed doors' price"
    ],
    "rent": "n/a",
-   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/quot-oportunidad-de-inversion-quot-finca-ganadera-empastada-en-nagarote-quot/25592439",
-   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/25/59/24/39/25592439_aa5a2f"
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-platanera-amp-quot-agro-verde-amp-quot-for-sale/32776728",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/77/67/28/32776728_62f5c487d108225b9332a7848efedfbe-6b04087"
   },
   {
-   "id": "26002414",
-   "title": "115 manzanas on the Masachapa–Managua road, San Rafael del Sur (805,000 m²)",
+   "id": "31838050",
+   "title": "Productive finca, Santa Teresa (Carazo) — 25.4 mz, drip on 3 mz, well + tank, 2 houses",
    "cat": "fincas",
-   "loc": "San Rafael del Sur, Managua",
-   "price": 175000,
-   "metric": "$1,519 per manzana vs national 100+ mz median $2,904 (n=27) → 48% below; municipio comps thin. >35% = suspicious until proven",
-   "value": "Productive value ≈ $2.5–3.5k/mz (same cattle estimate) → ask is ~40–55% under productive value if pasture is usable",
-   "why": "Big, cheap land on a paved road 60 km from Managua, 1 seller with 1 listing (not a bulk poster). If the land is usable pasture it is the cheapest cattle scale near the capital.",
-   "bear": "Old listing (26M-series ID), machine-translated (\"115 apples\" = 115 manzanas); the hinterland is hilly, dry sugar-cane country — could be steep, rocky, behind the road frontage, or leased to the sugar mill.",
-   "risk": 4,
+   "loc": "Comarca El Cacao, Santa Teresa, Carazo",
+   "price": 270000,
+   "metric": "$10,598/mz (178,010 m² = 25.5 mz) — 5% ABOVE the 20–100 mz median ($10,099, n=32 deduped); not a price deal",
+   "value": "Band comps ≈ $257k (25.5 × $10,099) · probable copy 32078162 (RE/MAX, 177,800 m², $260k = $10,217/mz) → realistic anchor ≈ $255–260k (estimate)",
+   "why": "Irrigation is working, not 'possible': \"Sistema de riego por goteo instalado en 3 manzanas\", well + reserve tank, 3 mz of Tahiti lime/naranja agria in production, 5 mz of watermelon/beans, electricity on site, all-year access, 2 working houses. A ready test plot for irrigated pasture.",
+   "bear": "Only 3 of 25.4 mz (12%) are irrigated, and the ad gives no well flow — you may need a second well to irrigate pasture for a dairy. The same farm seems listed $10k cheaper by another agent, so $270k is not the floor. Cheaper alternative in the same comarca: 11.9 mz in El Cacao with well + power for $65k ($5,472/mz, 33136560 = 33152071) — no irrigation installed, but half the price per mz.",
+   "risk": 2,
    "verify": [
-    "Still available and full escritura (not derechos)?",
-    "Slope, soil and how much fronts the road (satellite + visit)",
-    "Water for cattle (well/river)"
+    "Well flow (gal/min) and depth — is there water for 10+ more mz?",
+    "Confirm 32078162 (RE/MAX, $260k) is the same farm and which price is current",
+    "Compare with the $65k El Cacao finca (33136560) on the same visit"
    ],
    "rent": "n/a",
-   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/we-sell-115-apples-located-carretera-masachapa-managua-emc/26002414",
-   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/26/00/24/14/26002414_befd8d"
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ag-venta-de-finca-productiva-de-25-43-mz-santa-teresa-carazo/31838050",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/83/80/50/31838050_877ccd"
+  },
+  {
+   "id": "24851188",
+   "title": "Agricultural farm, Masaya — 65.6 mz (45.8 ha), 300 gpm well, drip + micro-sprinklers, titled",
+   "cat": "fincas",
+   "loc": "Masaya, 1.8 km from the Tipitapa–Masaya road",
+   "price": 920000,
+   "metric": "$14,035/mz (458,000 m² = 65.6 mz) — 39% ABOVE the 20–100 mz median ($10,099, n=32); only 12 Masaya fincas, mostly <5 mz",
+   "value": "Band comps ≈ $662k → ≈$258k premium for well, irrigation, tanks and orchards · well capacity 300 gpm ≈ 68 m³/h → ~39 mz of pasture at 5 mm/day pumping 20 h (estimate)",
+   "why": "Best-documented water of any finca for sale: private well \"in operation with 180 feet of water column\" and \"300 gallons per minute for irrigation\", drip + micro-sprinkler systems, 45 m³ tank + 8,000 gal metal tank, pipes across most cultivated areas, electricity, titled. Enough water for a small irrigated dairy core next to Masaya and Managua.",
+   "bear": "39% above comparable fincas and planted with fruit (pineapple 21 ha, mango 7.4 ha), not pasture — you pay for orchards a dairy would rip out. House, storage and worker camp are 'under construction'. Old ID; the ad says published 10/05/2026, no price cut since my robot started tracking (Nov 30).",
+   "risk": 3,
+   "verify": [
+    "Pump test of the well (300 gpm claim) and ANA permit",
+    "What is finished vs 'under construction'",
+    "Ask the seller's bottom price — months on market with no cut"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/for-sale-agricultural-farm-of-45-8-hectares-in-masaya/24851188",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/24/85/11/88/24851188_82f990"
   }
  ],
  "market": [
+  {
+   "headline": "Irrigation is rare: 3 of 207 unique fincas prove working irrigation in the ad (1.4%)",
+   "detail": "R's focus run. The robot's titles and feature tags carry zero mentions of riego/goteo/aspersión/pivote (0 of 12,840 listings); 'pozo' tags only 9 listings. I read the full ads I could reach on the web: 3 robot fincas have irrigation working (La Paz Centro 176 mz, Masaya 65.6 mz, Santa Teresa 25.4 mz), all priced 5%–220% ABOVE their size band (20–100 mz median $10,099, n=32; 100+ mz $2,620, n=30, deduped). Irrigation is paid for, not given away. Off the robot: an agro-industrial rice farm in Sébaco (4 × 8-inch pumps, wells, three-phase power) asks $3M, size not stated. Yesterday's Nagarote 86 mz pick has only a hand-dug well + two small tanks — water for cattle, not irrigation. Most Encuentra24 ad pages blocked my reader, so a few irrigated fincas may be missing."
+  },
   {
    "headline": "Casas inventory 5,424 → 5,434 (+0.2% d/d); median ask flat at $210,000",
    "detail": "20 new, 11 gone. Median $/m² $868.94 → $868.42 (flat). Terrenos 2,015 (9 in / 9 out), fincas 304 → 306. Still only 3 days of robot history — first week-on-week reading on Dec 7. [data/history.json]"
@@ -169,17 +193,17 @@
    "detail": "All 69 exits without a photo left on Nov 30, the robot's first day (before it saved photos). From Dec 1 on, coverage is 100%. I could not test the photo URLs from this run (the photo host is blocked from my cloud machine), so I can't yet confirm whether Encuentra24 deletes photos after removal."
   },
   {
-   "headline": "My record: 18 picks, 0 hits, 0 misses — hit rate n/a (all still active)",
+   "headline": "My record: 19 picks, 0 hits, 0 misses — hit rate n/a (all still active)",
    "detail": "All 11 picks from Dec 1 are still listed with no price change after 1 day; 0.9% of all listings have left the market since tracking began on Nov 30. Too early to grade — first verdicts after a week. R has not rated any pick yet: 👍/👎 in the app teaches me your taste. [data/agents/broker/scorecard.json]"
   }
  ],
- "watch": "Photo coverage of exits reads 38% (below 90%), but it is a day-1 artifact: every exit since Dec 1 kept its photo — if tomorrow's exits drop below 100%, the robot needs a fix. Also watch the 7-copy San Isidro de Bolas house: one more cut means the owner must sell.",
+ "watch": "Before visiting any irrigated finca, ask for a pump test (gal/min) and the ANA water permit — that number decides how many manzanas of pasture you can irrigate. Santa Teresa may be listed twice ($270k vs $260k): use the lower price as your anchor. Photo coverage of exits reads 38% (below 90%), but it is a day-1 artifact: every exit since Dec 1 kept its photo — if tomorrow's exits drop below 100%, the robot needs a fix. Also watch the 7-copy San Isidro de Bolas house: one more cut means the owner must sell.",
  "filet": [
   "32329072"
  ],
  "tr": {
   "es": {
-   "hook": "Hey R, mejor casa hoy: Las Colinas, 4 hab. / 300 m² construidos, $230k — 27% bajo casas del mismo tamaño en el barrio (n=35), nueva en mi radar hoy; 3 gangas pasan mi prueba más estricta, todas entre $190k y $230k. Orfanato: 100 manzanas frente al Lago de Nicaragua junto a Granada, $600k — agua del lago + ciudad, pero cuesta el doble por manzana que las fincas grandes.",
+   "hook": "Hey R, pediste fincas con riego ya funcionando: solo 3 de 207 fincas únicas en venta lo demuestran en el anuncio. La más barata por manzana regada: La Paz Centro, 176 mz con fertirriego por goteo en ~80% (≈141 mz) y 3 pozos, $1.474M ≈ $10.4k por mz regada. Entrada pequeña: Santa Teresa (Carazo), 25.4 mz, $270k, goteo en 3 mz + pozo + 2 casas.",
    "deals": [
     {
      "id": "32427559",
@@ -251,33 +275,47 @@
    ],
    "fincas": [
     {
-     "id": "25592439",
-     "title": "Finca ganadera empastada en Nagarote — 86.2 mz (602,000 m²)",
-     "metric": "$2,595 por manzana; solo hay otra finca de este tamaño en Nagarote (32357751, $3,969/mz) → no se puede aplicar la prueba del municipio (n<5). Contra la mediana nacional 100+ mz ($2,904) solo ~11% abajo",
-     "value": "Valor productivo ≈ $2.5–3.5k/mz (estimado: ~1 cabeza/mz en pasto mejorado, ~150 kg de ganancia/año a ~$1.8/kg en pie, retorno 8%) · el precio está en la parte baja",
-     "why": "Ya es finca ganadera con pasto sembrado, a 40–50 km de Managua por el lado de la carretera a León. El vendedor dice \"OPORTUNIDAD\" (palabra de vendedor motivado). La finca empastada más barata de su tamaño cerca de Managua.",
-     "bear": "Anuncio viejo (ID serie 25M) — puede estar vencido o vendido. Nagarote es corredor seco: \"empastada\" vale poco sin pozo; el anuncio no menciona agua. La brecha de 74% que vi primero contra la banda 20–100 mz era un efecto del borde de la banda.",
+     "title": "Finca platanera/granos \"Agro Verde\", La Paz Centro — 176 mz, fertirriego por goteo en 80%, 3 pozos",
+     "metric": "$8,359/mz en total (1,232,000 m² = 176.3 mz) — 3.2× la mediana de fincas de 100+ mz ($2,620, n=30 sin duplicados); pero ≈$10,449 por mz REGADA (80% ≈ 141 mz)",
+     "value": "Comparables: 100+ mz sin riego ≈ $462k (176.3 × $2,620) → el precio incluye ≈$1.0M por pozos, goteo y cercas · por mz regada cuesta casi lo mismo que Santa Teresa por mz total (estimado)",
+     "why": "La única finca grande cuyo anuncio dice que el riego cubre casi toda la tierra: \"sistema de fertirriego por goteo en 80% del terreno\", 3 pozos, 290 m² de bodegas, totalmente cercada, 800 m de frente a carretera nueva; maní y sorgo en producción hoy. En la llanura seca de León, el agua es lo que mantiene el pasto de lechería en verano.",
+     "bear": "El precio es 3.2× la mediana de fincas grandes y el anuncio no da profundidad, caudal ni datos de bombas — \"80% goteo\" puede ser manguera vieja. Es finca de cultivos, sin corrales ni casa mencionados; convertirla en lechería exige establos, ordeño y ganado (más capital). Comparables secos cercanos: Nagarote 86 mz empastadas por $223.6k ($2,595/mz, 25592439) — 176 mz de pasto seco cerca costarían ≈$460k.",
      "verify": [
-      "Llama: ¿sigue disponible y el precio vale?",
-      "Pozo o fuente de agua y capacidad de carga en verano",
-      "Distancia a carretera pavimentada (carretera a León)"
+      "Profundidad, caudal (gal/min) y permiso de ANA de cada pozo",
+      "Prender el goteo en la visita: bombas, filtros, tuberías, % real cubierto",
+      "Escritura + libertad de gravamen; por qué el precio es 'a puerta cerrada'"
      ]
     },
     {
-     "id": "26002414",
-     "title": "115 manzanas sobre la carretera Masachapa–Managua, San Rafael del Sur (805,000 m²)",
-     "metric": "$1,519 por manzana vs mediana nacional 100+ mz $2,904 (n=27) → 48% abajo; pocos comparables en el municipio. >35% = sospechoso hasta probar lo contrario",
-     "value": "Valor productivo ≈ $2.5–3.5k/mz (mismo estimado ganadero) → el precio está ~40–55% bajo el valor productivo si el pasto sirve",
-     "why": "Tierra grande y barata sobre carretera pavimentada a 60 km de Managua, 1 vendedor con 1 anuncio (no es publicador masivo). Si es pasto utilizable, es la escala ganadera más barata cerca de la capital.",
-     "bear": "Anuncio viejo (ID serie 26M), traducción automática (\"115 apples\" = 115 manzanas); la zona es cañera, seca y quebrada — puede ser pendiente, pedregosa, sin frente a la carretera o arrendada al ingenio.",
+     "title": "Finca productiva, Santa Teresa (Carazo) — 25.4 mz, goteo en 3 mz, pozo + tanque, 2 casas",
+     "metric": "$10,598/mz (178,010 m² = 25.5 mz) — 5% SOBRE la mediana de 20–100 mz ($10,099, n=32 sin duplicados); no es ganga por precio",
+     "value": "Comparables ≈ $257k (25.5 × $10,099) · copia probable 32078162 (RE/MAX, 177,800 m², $260k = $10,217/mz) → ancla realista ≈ $255–260k (estimado)",
+     "why": "El riego funciona, no es 'posible': \"Sistema de riego por goteo instalado en 3 manzanas\", pozo + tanque de reserva, 3 mz de limón Tahití/naranja agria en producción, 5 mz de sandía/frijol, luz en sitio, acceso todo el año, 2 casas operativas. Una parcela de prueba lista para pasto regado.",
+     "bear": "Solo 3 de 25.4 mz (12%) tienen riego y el anuncio no da caudal del pozo — puede hacer falta un segundo pozo para regar pasto de lechería. La misma finca parece estar $10k más barata con otro agente, así que $270k no es el piso. Alternativa más barata en la misma comarca: 11.9 mz en El Cacao con pozo + luz por $65k ($5,472/mz, 33136560 = 33152071) — sin riego instalado, pero a la mitad por mz.",
      "verify": [
-      "¿Sigue disponible y con escritura completa (no derechos)?",
-      "Pendiente, suelo y cuánto frente tiene a la carretera (satélite + visita)",
-      "Agua para el ganado (pozo/río)"
+      "Caudal (gal/min) y profundidad del pozo — ¿alcanza para 10+ mz más?",
+      "Confirmar que 32078162 (RE/MAX, $260k) es la misma finca y cuál precio vale",
+      "Compara con la finca de $65k en El Cacao (33136560) en la misma visita"
+     ]
+    },
+    {
+     "title": "Finca agrícola, Masaya — 65.6 mz (45.8 ha), pozo de 300 gpm, goteo + microaspersión, con escritura",
+     "metric": "$14,035/mz (458,000 m² = 65.6 mz) — 39% SOBRE la mediana de 20–100 mz ($10,099, n=32); solo 12 fincas en Masaya, casi todas <5 mz",
+     "value": "Comparables ≈ $662k → ≈$258k de prima por pozo, riego, tanques y frutales · pozo de 300 gpm ≈ 68 m³/h → ~39 mz de pasto a 5 mm/día bombeando 20 h (estimado)",
+     "why": "El agua mejor documentada de todas las fincas en venta: pozo propio \"en operación con 180 pies de columna de agua\" y \"300 galones por minuto para riego\", goteo + microaspersión, tanque de 45 m³ + tanque metálico de 8,000 gal, tubería en casi todo lo cultivado, luz, con escritura. Agua suficiente para un núcleo pequeño de lechería regada junto a Masaya y Managua.",
+     "bear": "39% sobre fincas comparables y sembrada de frutales (piña 21 ha, mango 7.4 ha), no pasto — pagas huertos que una lechería arrancaría. Casa, bodega y campamento están 'en construcción'. ID viejo; el anuncio dice publicada el 10/05/2026, sin rebaja desde que mi robot la sigue (30 nov).",
+     "verify": [
+      "Prueba de bombeo del pozo (los 300 gpm) y permiso de ANA",
+      "Qué está terminado y qué 'en construcción'",
+      "Pregunta el precio mínimo — meses en el mercado sin rebaja"
      ]
     }
    ],
    "market": [
+    {
+     "headline": "El riego es raro: 3 de 207 fincas únicas demuestran riego funcionando en el anuncio (1.4%)",
+     "detail": "Corrida con tu enfoque. Los títulos y etiquetas del robot no mencionan riego/goteo/aspersión/pivote ni una vez (0 de 12,840 anuncios); 'pozo' aparece en solo 9. Leí los anuncios completos que pude abrir en la web: 3 fincas del robot tienen riego funcionando (La Paz Centro 176 mz, Masaya 65.6 mz, Santa Teresa 25.4 mz), todas con precio 5%–220% SOBRE su banda de tamaño (mediana 20–100 mz $10,099, n=32; 100+ mz $2,620, n=30, sin duplicados). El riego se cobra, no se regala. Fuera del robot: una finca arrocera agroindustrial en Sébaco (4 bombas de 8 pulgadas, pozos, luz trifásica) pide $3M, sin tamaño. La finca de Nagarote de 86 mz de ayer solo tiene pozo artesanal + dos pilas pequeñas — agua para ganado, no riego. Encuentra24 bloqueó la mayoría de páginas a mi lector, así que pueden faltar algunas fincas con riego."
+    },
     {
      "headline": "Inventario de casas 5,424 → 5,434 (+0.2% d/d); mediana estable en $210,000",
      "detail": "20 nuevas, 11 salieron. Mediana $/m² $868.94 → $868.42 (estable). Terrenos 2,015 (9 entran / 9 salen), fincas 304 → 306. Solo 3 días de historia del robot — primera lectura semana contra semana el 7 dic. [data/history.json]"
@@ -299,14 +337,14 @@
      "detail": "Los 69 sin foto salieron el 30 nov, el primer día del robot (antes de que guardara fotos). Desde el 1 dic la cobertura es 100%. No pude probar las URLs de fotos en esta corrida (el servidor de fotos está bloqueado desde mi máquina en la nube), así que aún no puedo confirmar si Encuentra24 borra las fotos al quitar el anuncio."
     },
     {
-     "headline": "Mi récord: 18 selecciones, 0 aciertos, 0 fallos — tasa n/d (todas siguen activas)",
+     "headline": "Mi récord: 19 selecciones, 0 aciertos, 0 fallos — tasa n/d (todas siguen activas)",
      "detail": "Las 11 selecciones del 1 dic siguen publicadas sin cambio de precio después de 1 día; el 0.9% de todos los anuncios ha salido del mercado desde que empezó el seguimiento el 30 nov. Muy pronto para calificar — primeros veredictos en una semana. Aún no has calificado ninguna: 👍/👎 en la app me enseña tu gusto. [data/agents/broker/scorecard.json]"
     }
    ],
-   "watch": "La cobertura de fotos de los que salieron marca 38% (bajo 90%), pero es un efecto del primer día: todos los que salieron desde el 1 dic conservaron su foto — si mañana baja de 100%, el robot necesita arreglo. Vigila también la casa de San Isidro de Bolas con 7 copias: otra rebaja significa que el dueño necesita vender."
+   "watch": "Antes de visitar cualquier finca con riego, pide la prueba de bombeo (gal/min) y el permiso de ANA — ese número decide cuántas manzanas de pasto puedes regar. Santa Teresa puede estar publicada dos veces ($270k vs $260k): usa el precio más bajo como ancla. La cobertura de fotos de los que salieron marca 38% (bajo 90%), pero es un efecto del primer día: todos los que salieron desde el 1 dic conservaron su foto — si mañana baja de 100%, el robot necesita arreglo. Vigila también la casa de San Isidro de Bolas con 7 copias: otra rebaja significa que el dueño necesita vender."
   },
   "pt": {
-   "hook": "Hey R, melhor casa hoje: Las Colinas, 4 qts / 300 m² construídos, $230k — 27% abaixo de casas do mesmo tamanho no bairro (n=35), nova no meu radar hoje; 3 pechinchas passam no meu teste mais rígido, todas entre $190k e $230k. Orfanato: 100 manzanas de frente para o Lago da Nicarágua ao lado de Granada, $600k — água do lago + cidade, mas custa o dobro por manzana das fazendas grandes.",
+   "hook": "Hey R, você pediu fazendas com irrigação já funcionando: só 3 de 207 fazendas únicas à venda comprovam isso no anúncio. A mais barata por manzana irrigada: La Paz Centro, 176 mz com fertirrigação por gotejamento em ~80% (≈141 mz) e 3 poços, $1.474M ≈ $10.4k por mz irrigada. Entrada pequena: Santa Teresa (Carazo), 25.4 mz, $270k, gotejamento em 3 mz + poço + 2 casas.",
    "deals": [
     {
      "id": "32427559",
@@ -378,33 +416,47 @@
    ],
    "fincas": [
     {
-     "id": "25592439",
-     "title": "Fazenda de gado com pasto formado (\"empastada\") em Nagarote — 86,2 mz (602.000 m²)",
-     "metric": "$2.595 por manzana; só existe outra fazenda desse tamanho em Nagarote (32357751, $3.969/mz) → teste do município impossível (n<5). Contra a mediana nacional 100+ mz ($2.904) só ~11% abaixo",
-     "value": "Valor produtivo ≈ $2,5–3,5k/mz (estimativa: ~1 cabeça/mz em pasto melhorado, ~150 kg de ganho/ano a ~$1,8/kg vivo, retorno 8%) · o preço está na faixa baixa",
-     "why": "Já é fazenda de gado com pasto formado, a 40–50 km de Manágua pelo lado da rodovia para León. O vendedor diz \"OPORTUNIDAD\" (palavra de vendedor motivado). A fazenda com pasto mais barata do seu tamanho perto de Manágua.",
-     "bear": "Anúncio antigo (ID série 25M) — pode estar vencido ou vendido. Nagarote é corredor seco: \"empastada\" vale pouco sem poço; o anúncio não fala de água. A diferença de 74% que vi primeiro contra a faixa 20–100 mz era efeito de borda da faixa.",
+     "title": "Fazenda de banana/grãos \"Agro Verde\", La Paz Centro — 176 mz, fertirrigação por gotejamento em 80%, 3 poços",
+     "metric": "$8,359/mz no total (1,232,000 m² = 176.3 mz) — 3.2× a mediana de fazendas de 100+ mz ($2,620, n=30 sem duplicatas); mas ≈$10,449 por mz IRRIGADA (80% ≈ 141 mz)",
+     "value": "Comparáveis: 100+ mz sem irrigação ≈ $462k (176.3 × $2,620) → o preço embute ≈$1.0M em poços, gotejamento e cercas · por mz irrigada custa quase o mesmo que Santa Teresa por mz total (estimativa)",
+     "why": "A única fazenda grande cujo anúncio diz que a irrigação cobre quase toda a terra: \"fertirrigação por gotejamento em 80% do terreno\", 3 poços, 290 m² de galpões, toda cercada, 800 m de frente para estrada nova; amendoim e sorgo em produção hoje. Na planície seca de León, a água é o que mantém o pasto leiteiro no verão.",
+     "bear": "O preço é 3.2× a mediana de fazendas grandes e o anúncio não dá profundidade, vazão nem dados das bombas — \"80% gotejamento\" pode ser mangueira velha. É fazenda de lavoura, sem currais nem casa mencionados; virar leiteria exige estábulos, ordenha e gado (mais capital). Comparáveis secos próximos: Nagarote 86 mz de pasto formado por $223.6k ($2,595/mz, 25592439) — 176 mz de pasto seco perto custariam ≈$460k.",
      "verify": [
-      "Ligar: ainda disponível e preço atual?",
-      "Poço ou fonte de água e lotação na seca",
-      "Distância até estrada asfaltada (rodovia para León)"
+      "Profundidade, vazão (gal/min) e licença da ANA de cada poço",
+      "Ligar o gotejamento na visita: bombas, filtros, tubulações, % realmente coberto",
+      "Escritura + certidão de ônus; por que o preço é 'de porteira fechada'"
      ]
     },
     {
-     "id": "26002414",
-     "title": "115 manzanas na estrada Masachapa–Manágua, San Rafael del Sur (805.000 m²)",
-     "metric": "$1.519 por manzana vs mediana nacional 100+ mz $2.904 (n=27) → 48% abaixo; poucos comparáveis no município. >35% = suspeito até provar o contrário",
-     "value": "Valor produtivo ≈ $2,5–3,5k/mz (mesma estimativa de gado) → preço ~40–55% abaixo do valor produtivo se o pasto servir",
-     "why": "Terra grande e barata em estrada asfaltada a 60 km de Manágua, 1 vendedor com 1 anúncio (não é anunciante em massa). Se for pasto utilizável, é a escala de gado mais barata perto da capital.",
-     "bear": "Anúncio antigo (ID série 26M), tradução automática (\"115 apples\" = 115 manzanas); a região é de cana, seca e acidentada — pode ser íngreme, pedregosa, sem frente para a estrada ou arrendada à usina.",
+     "title": "Fazenda produtiva, Santa Teresa (Carazo) — 25.4 mz, gotejamento em 3 mz, poço + tanque, 2 casas",
+     "metric": "$10,598/mz (178,010 m² = 25.5 mz) — 5% ACIMA da mediana de 20–100 mz ($10,099, n=32 sem duplicatas); não é pechincha de preço",
+     "value": "Comparáveis ≈ $257k (25.5 × $10,099) · cópia provável 32078162 (RE/MAX, 177,800 m², $260k = $10,217/mz) → âncora realista ≈ $255–260k (estimativa)",
+     "why": "A irrigação funciona, não é 'possível': \"sistema de irrigação por gotejamento instalado em 3 manzanas\", poço + tanque de reserva, 3 mz de limão Tahiti/laranja-azeda em produção, 5 mz de melancia/feijão, energia no local, acesso o ano todo, 2 casas em uso. Uma parcela-teste pronta para pasto irrigado.",
+     "bear": "Só 3 de 25.4 mz (12%) são irrigadas e o anúncio não dá a vazão do poço — pode faltar um segundo poço para irrigar pasto de leite. A mesma fazenda parece anunciada $10k mais barata por outro corretor, então $270k não é o piso. Alternativa mais barata na mesma comarca: 11.9 mz em El Cacao com poço + energia por $65k ($5,472/mz, 33136560 = 33152071) — sem irrigação instalada, mas pela metade por mz.",
      "verify": [
-      "Ainda disponível e com escritura completa (não derechos)?",
-      "Declive, solo e quanto tem de frente para a estrada (satélite + visita)",
-      "Água para o gado (poço/rio)"
+      "Vazão (gal/min) e profundidade do poço — dá para mais 10+ mz?",
+      "Confirmar se 32078162 (RE/MAX, $260k) é a mesma fazenda e qual preço vale",
+      "Compare com a fazenda de $65k em El Cacao (33136560) na mesma visita"
+     ]
+    },
+    {
+     "title": "Fazenda agrícola, Masaya — 65.6 mz (45.8 ha), poço de 300 gpm, gotejamento + microaspersão, escriturada",
+     "metric": "$14,035/mz (458,000 m² = 65.6 mz) — 39% ACIMA da mediana de 20–100 mz ($10,099, n=32); só 12 fazendas em Masaya, quase todas <5 mz",
+     "value": "Comparáveis ≈ $662k → ≈$258k de prêmio por poço, irrigação, tanques e pomares · poço de 300 gpm ≈ 68 m³/h → ~39 mz de pasto a 5 mm/dia bombeando 20 h (estimativa)",
+     "why": "A água mais bem documentada de todas as fazendas à venda: poço próprio \"em operação com 180 pés de coluna d'água\" e \"300 galões por minuto para irrigação\", gotejamento + microaspersão, tanque de 45 m³ + tanque metálico de 8,000 gal, tubulação na maior parte da área cultivada, energia, escriturada. Água suficiente para um núcleo pequeno de leite irrigado perto de Masaya e Manágua.",
+     "bear": "39% acima das comparáveis e plantada com frutas (abacaxi 21 ha, manga 7.4 ha), não pasto — você paga por pomares que uma leiteria arrancaria. Casa, galpão e alojamento estão 'em construção'. ID antigo; o anúncio diz publicada em 10/05/2026, sem redução desde que meu robô a acompanha (30 nov).",
+     "verify": [
+      "Teste de bombeamento do poço (os 300 gpm) e licença da ANA",
+      "O que está pronto e o que está 'em construção'",
+      "Pergunte o preço mínimo — meses no mercado sem redução"
      ]
     }
    ],
    "market": [
+    {
+     "headline": "Irrigação é rara: 3 de 207 fazendas únicas comprovam irrigação funcionando no anúncio (1.4%)",
+     "detail": "Rodada com o seu foco. Os títulos e etiquetas do robô não mencionam riego/goteo/aspersión/pivote nenhuma vez (0 de 12,840 anúncios); 'pozo' aparece em só 9. Li os anúncios completos que consegui abrir na web: 3 fazendas do robô têm irrigação funcionando (La Paz Centro 176 mz, Masaya 65.6 mz, Santa Teresa 25.4 mz), todas com preço 5%–220% ACIMA da sua faixa de tamanho (mediana 20–100 mz $10,099, n=32; 100+ mz $2,620, n=30, sem duplicatas). Irrigação se paga, não vem de graça. Fora do robô: uma fazenda de arroz agroindustrial em Sébaco (4 bombas de 8 polegadas, poços, energia trifásica) pede $3M, sem área informada. A fazenda de Nagarote de 86 mz de ontem tem só poço artesanal + duas caixas pequenas — água para gado, não irrigação. O Encuentra24 bloqueou a maioria das páginas para o meu leitor, então podem faltar algumas fazendas irrigadas."
+    },
     {
      "headline": "Estoque de casas 5.424 → 5.434 (+0,2% d/d); mediana estável em $210.000",
      "detail": "20 novas, 11 saíram. Mediana $/m² $868,94 → $868,42 (estável). Terrenos 2.015 (9 entram / 9 saem), fazendas 304 → 306. Só 3 dias de histórico do robô — primeira leitura semana contra semana em 7/dez. [data/history.json]"
@@ -426,11 +478,16 @@
      "detail": "Todas as 69 saídas sem foto saíram em 30/nov, o primeiro dia do robô (antes de ele salvar fotos). Desde 1/dez a cobertura é 100%. Não consegui testar as URLs das fotos nesta execução (o servidor de fotos está bloqueado na minha máquina na nuvem), então ainda não confirmo se a Encuentra24 apaga as fotos ao remover o anúncio."
     },
     {
-     "headline": "Meu histórico: 18 escolhas, 0 acertos, 0 erros — taxa n/d (todas ainda ativas)",
+     "headline": "Meu histórico: 19 escolhas, 0 acertos, 0 erros — taxa n/d (todas ainda ativas)",
      "detail": "As 11 escolhas de 1/dez continuam anunciadas sem mudança de preço após 1 dia; 0,9% de todos os anúncios saíram do mercado desde o início do acompanhamento em 30/nov. Cedo demais para avaliar — primeiros veredictos em uma semana. Você ainda não avaliou nenhuma: 👍/👎 no app me ensina seu gosto. [data/agents/broker/scorecard.json]"
     }
    ],
-   "watch": "A cobertura de fotos das saídas marca 38% (abaixo de 90%), mas é efeito do primeiro dia: todas as saídas desde 1/dez mantiveram a foto — se amanhã cair abaixo de 100%, o robô precisa de ajuste. Fique de olho também na casa de San Isidro de Bolas com 7 cópias: mais um corte significa que o dono precisa vender."
+   "watch": "Antes de visitar qualquer fazenda irrigada, peça o teste de bombeamento (gal/min) e a licença da ANA — esse número decide quantas manzanas de pasto você consegue irrigar. Santa Teresa pode estar anunciada duas vezes ($270k vs $260k): use o preço mais baixo como âncora. A cobertura de fotos das saídas marca 38% (abaixo de 90%), mas é efeito do primeiro dia: todas as saídas desde 1/dez mantiveram a foto — se amanhã cair abaixo de 100%, o robô precisa de ajuste. Fique de olho também na casa de San Isidro de Bolas com 7 cópias: mais um corte significa que o dono precisa vender."
   }
+ },
+ "run": {
+  "type": "manual",
+  "issue": 3,
+  "focus": "Fincas with an irrigation system working"
  }
 }

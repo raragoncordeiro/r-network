@@ -18,6 +18,9 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-01: $/manzana falls hard with size — median <5 mz $65.2k (n=64), 5–20 mz $26.1k (n=55), 20–100 mz $10.1k (n=42), 100+ mz $2,977 (n=31). Always compare fincas within a size band, not the raw municipio median. [data/market.json]
 - 2026-12-01: water keyword "agua" falsely matches "Man**agua**" — match whole words only (pozo, río, quebrada, ojo de agua, river, well). Only ~5 fincas have detail text (`f`), so water is mostly title-only. [Inspector check]
 - 2026-12-02: size-band edges distort finca discounts: an 86-mz finca is 74% below the 20–100 mz median ($9,981) but only 11% below the 100+ median ($2,904). Report both when a finca is within ~20% of a band edge. [data/market.json]
+- 2026-12-02 (R's [RUN], focus irrigation): working irrigation is rare and priced in — 0 of 12,840 robot titles/tags mention riego/goteo/aspersión/pivote; reading full ads, only 3 of 207 unique fincas prove it: La Paz Centro 176 mz drip on 80% + 3 wells $1.474M (32776728, ≈$10.4k per irrigated mz), Masaya 65.6 mz well 300 gpm + drip/micro $920k (24851188, +39% vs band), Santa Teresa 25.4 mz drip on 3 mz $270k (31838050, +5%). Irrigated fincas sit 5–220% ABOVE their size band. [ads on encuentra24.com, data/market.json]
+- 2026-12-02: a well's flow decides irrigated area — rule of thumb 300 gpm ≈ 68 m³/h ≈ 39 mz of pasture at 5 mm/day pumping 20 h (estimate). Always ask pump test + ANA permit. A 'pozo artesanal' (e.g. Nagarote 25592439) is cattle water, not irrigation.
+- 2026-12-02: Encuentra24 ad pages mostly block my web reader (client_error / rate limits); only ~5 of 22 tried could be read. The robot's `f` is a short keyword list (agua, carretera, luz, pozo…), not description text — irrigation can't be detected from robot data alone.
 
 ## Orphanage candidates (shortlist, with status)
 - Ometepe finca, 22 manzanas (R liked it; idea: irrigated dairy funds the orphanage).
