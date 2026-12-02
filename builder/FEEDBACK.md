@@ -5,3 +5,4 @@
 - 2026-12-01: Wants visual examples, videos, and techniques from every warm country. Avoid McMansions.
 - 2026-12-01: Issue #1 on "The 30-year tropical door": "More of this" → keep the practical, money-framed, hands-on door/wood lessons coming.
 - 2026-12-01: Use "tú" with R in Spanish; keep agent names in English. R may send [URGENT] messages that must be answered within the hour (see agents/README.md).
+- 2026-12-02: No open [Builder] issues. Note to self: earlier lessons' Spanish used "usted" — from now on always "tú" (agents/README.md).

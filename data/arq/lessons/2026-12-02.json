@@ -1,0 +1,580 @@
+{
+ "id": "2026-12-02",
+ "date": "2026-12-02",
+ "week": 1,
+ "theme": "Wood: doors & furniture",
+ "title": "Dry it to Nicaragua's air, not to a US spec: the moisture target that stops doors from jamming",
+ "hook": "Hey Ricardo, wood keeps trading water with the air until it matches it. In Chinandega's air that's roughly 14–15% moisture, in the Caribbean about 17% (estimates from the USDA table) — not the 6–8% a US furniture shop targets. Build at the wrong number and the door gaps in April and jams in September. A C$2,465 meter tells you the number before you cut.",
+ "hotspots": [
+  "door-ext",
+  "door-int",
+  "termites-mold"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "Your air sets the moisture of every board",
+   "text": "Wood gains or loses water until it reaches 'equilibrium moisture content' (EMC) with the air around it. The USDA Wood Handbook table (via Purdue): at 80°F (27°C), 75% relative humidity gives about 14% EMC, 80% RH gives 15.7%, 85% RH 17.7%, 90% RH 20.2%. Chinandega's mean humidity is about 77%; Bluefields averages about 84% (modelled data, 73% in March up to 90% in October). Puerto Rico's outdoor EMC is 12.5–13.9% (UPR Mayagüez, citing USDA). So an open, breezy Nicaraguan house lives around 14–15% on the Pacific side and ~17% on the Caribbean side (estimate from these tables). US guides target 6–8% for furniture because US houses are heated and dry — copy that and your boards swell after you hang them.",
+   "sources": [
+    {
+     "t": "Purdue Extension FNR-403-W — Controlling Moisture Content in Stored Lumber (EMC table from the Wood Handbook)",
+     "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+    },
+    {
+     "t": "Datosmundial — Clima en Chinandega (humedad media 77%)",
+     "u": "https://www.datosmundial.com/america/nicaragua/clima-chinandega.php"
+    },
+    {
+     "t": "Climate-Zone — Bluefields monthly relative humidity (NASA POWER model, 1991–2020)",
+     "u": "https://www.climate-zone.com/climate/ni/bluefields/"
+    },
+    {
+     "t": "UPR Mayagüez — Mejores prácticas para el secado de madera: horno solar (EMC San Juan 12.5–13.9%)",
+     "u": "https://www.uprm.edu/labsilvicultura/wp-content/uploads/sites/119/2024/08/Mejores-Practicas-para-el-Secado-de-Madera.pdf"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "A moisture meter before every cut",
+   "text": "A pin-type meter is the ranch scale of the wood shop: you don't buy a steer without weighing it. Rule for doors and furniture: measure at least 3 boards per batch (rule of thumb — estimate), in the middle of the board (not the end). Pacific: build at about 12–15%; Caribbean: about 14–17% (estimates from EMC tables). Anything above ~20% goes back on the stack. Two warnings from Oregon State: meters are unreliable above ~30% (fibre saturation) and need species and temperature corrections — so use it to compare boards and track drying, and check it once against an oven-dried sample board.",
+   "roi": {
+    "cost": "C$2,465 (~US$67 at the app's 36.62 rate — estimate) delivered for a pin meter (desertcart.ni)",
+    "result": "Every door and table built within a few points of the air it will live in → minimal shrink/swell (OSU)",
+    "avoid": "Doors that jam in the rains, open joints and cracked panels in the dry season, rebuilding work",
+    "standout": 3,
+    "verdict": "Always do it — buy it before you buy wood"
+   },
+   "sources": [
+    {
+     "t": "desertcart Nicaragua — Proster pin-type wood moisture meter (C$2,465, duties incl.)",
+     "u": "https://www.desertcart.ni/products/94537132-proster-wood-moisture-meter-digital-moisture-detector-moisture-tester-pin"
+    },
+    {
+     "t": "Oregon State Extension EM 8612 — Air- and shed-drying lumber",
+     "u": "https://extension.oregonstate.edu/catalog/pub/em-8612-air-shed-drying-lumber"
+    },
+    {
+     "t": "Purdue Extension FNR-403-W — Controlling Moisture Content in Stored Lumber (EMC table from the Wood Handbook)",
+     "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+    }
+   ]
+  },
+  {
+   "type": "showme",
+   "title": "The air-drying stack that Central America already proved",
+   "text": "A Honduras/Guatemala design (ROCAP/AID program): piers 35 cm high on a 60 × 60 cm grid, 2 × 2 cm stickers on the pier lines, 13 cm vertical air channels, a zinc roof against sun and rain — one pile 1.8 m wide × 3 m long × 1.8 m high holds about 1,700 board feet. US extension rules agree: first layer at least 30 cm (12 in) off the ground, supports no more than 60 cm apart, stickers stacked in straight vertical columns and flush with the board ends, roof overhang (Missouri says 60 cm), weight on top (~40 lb/ft²). Coat the board ends with wax emulsion the same day you saw them — ends dry several times faster than faces and crack. Stickers must be dry: wet stickers transfer mold.",
+   "sources": [
+    {
+     "t": "IDEAS / ROCAP — Secador de madera al aire libre (Honduras, Guatemala)",
+     "u": "https://www.ideassonline.org/tecnologias/E017.Secador%20de%20madera%20al%20aire%20libre.Honduras.Guatemala.pdf"
+    },
+    {
+     "t": "University of Missouri Extension G5550 — Air-drying hardwood lumber",
+     "u": "https://extension.missouri.edu/g5550"
+    },
+    {
+     "t": "Oklahoma State Extension — Practicalities in Air-Drying Lumber",
+     "u": "https://extension.okstate.edu/fact-sheets/practicalities-in-air-drying-lumber.html"
+    },
+    {
+     "t": "Oregon State Extension EM 8612 — Air- and shed-drying lumber",
+     "u": "https://extension.oregonstate.edu/catalog/pub/em-8612-air-shed-drying-lumber"
+    },
+    {
+     "t": "Bond, Espinoza & Araman (USDA FS, 2011) — Solar-Heated Dry Kiln for Tropical Latitudes (GTR SRS-134, via UPR Mayagüez)",
+     "u": "https://www.uprm.edu/labsilvicultura/wp-content/uploads/sites/119/2024/08/Bond-Kiln-in-the-tropics.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Fast in theory, slow in a wet climate",
+   "text": "Air-drying is cheap but slow and limited by the air. Missouri: 1-inch red oak stacked in August reached 20% in ~60 days; 2-inch took ~320 days. Oregon State: 2-inch takes 3–4× longer than 1-inch. And the floor is the air: in a Caribbean wet season the stack stalls near 17–20% (estimate from the EMC table at 85–90% RH). The Skeptic adds the big trap: dry wood is still food. Drywood termites and powder-post beetles (Lyctus) attack dry sapwood, and at ~84% humidity surface mold grows on boards even when the inside is safe (Missouri: below 20% MC no decay or sap stain inside). So: heartwood only for exteriors (see the lesson 'Heartwood or nothing'), borate the sapwood, and never stack on bare soil or wooden blocks.",
+   "sources": [
+    {
+     "t": "University of Missouri Extension G5550 — Air-drying hardwood lumber",
+     "u": "https://extension.missouri.edu/g5550"
+    },
+    {
+     "t": "Oregon State Extension EM 8612 — Air- and shed-drying lumber",
+     "u": "https://extension.oregonstate.edu/catalog/pub/em-8612-air-shed-drying-lumber"
+    },
+    {
+     "t": "Purdue Extension FNR-403-W — Controlling Moisture Content in Stored Lumber (EMC table from the Wood Handbook)",
+     "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "A solar kiln for the doors of 10+ houses",
+   "text": "The USDA tropical solar kiln (Bond et al. 2011): 500–800 board feet per load, ~1 month per load of 1-inch lumber in moderately sunny weather, 2-inch takes ~2.5× longer. Sizing rule: 1 ft² of clear collector roof per 10 board feet of 1-inch lumber; the tropical drawings use a 17° roof (collector slope ≈ latitude; Nicaragua is ~12–13°N). Fans on a timer, off at night and on rainy days (humidistat). It reaches what air can't: Oklahoma State says solar kilns take green lumber to 6–10%. Costs found: homemade 150–250 bf kiln ~US$600–700 (Oklahoma State); Virginia Tech kiln materials US$1,866 in 2005 dollars; Fine Woodworking 2024 build ~US$2,500 for ~450 bf, 4–5 weeks to 8% for 5/4 wood. Then let the wood re-balance to your house air before final machining.",
+   "roi": {
+    "cost": "~US$700–2,500 in materials (US prices, 2005–2024 sources; Nicaraguan cost to confirm — estimate)",
+    "result": "~500–800 bf of door/furniture wood per month, dry enough for any room (6–10% possible), no months of waiting",
+    "avoid": "Buying 'seco' wood that isn't, months of stack time, beetle and mold losses during slow drying",
+    "standout": 2,
+    "verdict": "Worth it at the Pacific site once the workshop runs; Caribbean only with a clear north wall + fans"
+   },
+   "sources": [
+    {
+     "t": "Bond, Espinoza & Araman (USDA FS, 2011) — Solar-Heated Dry Kiln for Tropical Latitudes (GTR SRS-134, via UPR Mayagüez)",
+     "u": "https://www.uprm.edu/labsilvicultura/wp-content/uploads/sites/119/2024/08/Bond-Kiln-in-the-tropics.pdf"
+    },
+    {
+     "t": "Oklahoma State Extension — Basics of Solar Lumber Drying",
+     "u": "https://extension.okstate.edu/fact-sheets/basics-of-solar-lumber-drying.html"
+    },
+    {
+     "t": "Virginia Tech 420-030 — Design and Operation of a Solar-Heated Dry Kiln",
+     "u": "https://pubs.ext.vt.edu/420/420-030/420-030.html"
+    },
+    {
+     "t": "Fine Woodworking (2024) — How to build a solar kiln",
+     "u": "https://www.finewoodworking.com/2024/04/04/how-to-build-a-solar-kiln"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Buy sawn boards, stack them yourself under a zinc roof on concrete or stone piers, stickers every 30–45 cm (USDA: 12–18 in), ends waxed; check with a C$2,465 meter and only build when boards hit your site's target (Pacific ~12–15%, Caribbean ~14–17% — estimates).",
+  "smart": "Same stack, plus borate on sapwood before stacking, plus a meter log per batch (date, board, %). Rough-cut parts oversize, let them sit 2–3 weeks inside the workshop (estimate), then final-cut. Recommended.",
+  "premium": "Solar kiln (USDA tropical design, 500–800 bf/load) at the Pacific site feeding R's workshop and all doors for the worker houses; kiln-dry, then condition in the workshop to the house EMC before machining."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Strong sun, dry season, ~77% mean humidity: air-drying works well and a solar kiln performs best here. Watch the swing: build doors near 12–15% and leave seasonal clearance — the dry season pulls wood lower, the rains push it up (estimate). Salt air: galvanized or stainless fasteners in the kiln and stacks."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "At ~84% humidity (88–90% from June to November, modelled) air-drying stalls near 17–20% and mold grows on surfaces. Dry at the Pacific site (or in a kiln) and bring boards over; build at ~14–17% so doors don't swell shut; seal all 6 sides; keep stacks well ventilated and roofed, wider spacing between piles to fight stain and mold."
+  }
+ },
+ "safety": "Stacks are heavy: a 1.8 m pile of hardwood weighs tonnes — build on level concrete or stone piers, keep piles no higher than head height (Missouri), and brace them so an earthquake can't topple them onto people. Tie down stack roofs and the kiln against hurricane winds (Caribbean). An empty solar kiln can exceed 90°C (USDA) — fans and wiring must be rated for heat and humidity; turn off and inspect after storms. Use a dust mask when cutting moldy or borate-treated boards.",
+ "steps": [
+  "Buy the meter first. Measure at least 3 boards (in the middle of each board) per batch; write it down.",
+  "Choose a dry, well-drained spot; pour or set concrete/stone piers 35 cm high on a 60 × 60 cm grid; no soil, grass or wooden blocks under the pile.",
+  "Same day as sawing: wax the board ends; borate-treat any sapwood.",
+  "Stack: dry stickers ~2 cm thick every 30–45 cm (USDA), in straight vertical columns, flush with board ends; 2.5–5 cm (1–2 in) between boards in a layer (Missouri).",
+  "Zinc roof with ~60 cm overhang and ~15 cm air gap (Missouri: 24 in, 6 in); weight on top; piles parallel to the wind, with space between piles.",
+  "Check every 2 weeks with the meter (routine — estimate; USDA says monitor tropical species closely); restack anything with mold.",
+  "When boards reach the target (Pacific ~12–15%, Caribbean ~14–17%, estimate), move them inside the workshop for 2–3 weeks (estimate), then make the final cuts.",
+  "For more volume or lower moisture, build the solar kiln at the Pacific site."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"9\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"17\" fill=\"#ecebe4\" font-size=\"11.5\" font-weight=\"700\">Dry to the air the door will live in</text>\n<polygon points=\"14,46 196,38 196,44 14,52\" fill=\"#9aa3a8\"/>\n<text x=\"20\" y=\"34\" fill=\"#ecebe4\">zinc roof + overhang</text>\n<g fill=\"#c9a36b\">\n<rect x=\"30\" y=\"62\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"77\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"92\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"107\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"122\" width=\"150\" height=\"9\"/>\n</g>\n<g fill=\"#6fbf73\">\n<rect x=\"32\" y=\"71\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"71\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"71\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"86\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"86\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"86\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"101\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"101\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"101\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"116\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"116\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"116\" width=\"8\" height=\"6\"/>\n</g>\n<rect x=\"30\" y=\"131\" width=\"150\" height=\"6\" fill=\"#6b6f68\"/>\n<g fill=\"#9aa3a8\"><rect x=\"32\" y=\"137\" width=\"10\" height=\"26\"/><rect x=\"100\" y=\"137\" width=\"10\" height=\"26\"/><rect x=\"168\" y=\"137\" width=\"10\" height=\"26\"/></g>\n<line x1=\"8\" y1=\"163\" x2=\"200\" y2=\"163\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/>\n<rect x=\"180\" y=\"62\" width=\"4\" height=\"69\" fill=\"#d9774a\"/>\n<text x=\"10\" y=\"180\" fill=\"#ecebe4\">piers 35 cm, grid 60 cm</text>\n<text x=\"10\" y=\"192\" fill=\"#6fbf73\">stickers in columns</text>\n<text x=\"10\" y=\"204\" fill=\"#d9774a\">wax the ends</text>\n<g stroke=\"#d9774a\" stroke-width=\"1.2\" fill=\"none\"><path d=\"M12 148 h30\"/><path d=\"M38 144 l5 4 l-5 4\"/></g>\n<text x=\"12\" y=\"143\" fill=\"#d9774a\" font-size=\"8\">air</text>\n<text x=\"214\" y=\"34\" fill=\"#ecebe4\" font-weight=\"700\">Moisture content (%)</text>\n<rect x=\"222\" y=\"40\" width=\"12\" height=\"160\" fill=\"#2a302b\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<rect x=\"222\" y=\"40\" width=\"12\" height=\"40\" fill=\"#5a7fa8\"/>\n<text x=\"238\" y=\"52\" fill=\"#ecebe4\" font-size=\"8\">green wood (>30%)</text>\n<line x1=\"218\" y1=\"120\" x2=\"238\" y2=\"120\" stroke=\"#ecebe4\"/><text x=\"240\" y=\"123\" fill=\"#ecebe4\" font-size=\"8\">20%: no decay inside</text>\n<line x1=\"218\" y1=\"132\" x2=\"238\" y2=\"132\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" fill=\"#d9774a\" font-size=\"8.5\" font-weight=\"700\">Caribbean ~17%</text>\n<line x1=\"218\" y1=\"144\" x2=\"238\" y2=\"144\" stroke=\"#6fbf73\" stroke-width=\"2\"/><text x=\"240\" y=\"147\" fill=\"#6fbf73\" font-size=\"8.5\" font-weight=\"700\">Pacific ~14%</text>\n<rect x=\"222\" y=\"168\" width=\"12\" height=\"8\" fill=\"#9aa3a8\"/><text x=\"240\" y=\"175\" fill=\"#9aa3a8\" font-size=\"8\">US spec 6–8%</text>\n<text x=\"214\" y=\"212\" fill=\"#9aa3a8\" font-size=\"7.5\">EMC estimates from USDA table</text>\n</svg>",
+ "videos": [
+  {
+   "t": "Técnicas y procedimiento de apilado de madera — SENA (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=yfb3Gs6-WPI"
+  },
+  {
+   "t": "Madera huayruro en proceso de secado al aire (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=bTWci486I-A"
+  },
+  {
+   "t": "Air Drying Your Own Lumber — Matthew Cremona",
+   "u": "https://www.youtube.com/watch?v=xA81Ko0qZgg"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Bond, Espinoza & Araman (USDA FS, 2011) — Solar-Heated Dry Kiln for Tropical Latitudes (GTR SRS-134, via UPR Mayagüez)",
+   "u": "https://www.uprm.edu/labsilvicultura/wp-content/uploads/sites/119/2024/08/Bond-Kiln-in-the-tropics.pdf"
+  },
+  {
+   "t": "IDEAS / ROCAP — Secador de madera al aire libre (Honduras, Guatemala)",
+   "u": "https://www.ideassonline.org/tecnologias/E017.Secador%20de%20madera%20al%20aire%20libre.Honduras.Guatemala.pdf"
+  },
+  {
+   "t": "Purdue Extension FNR-403-W — Controlling Moisture Content in Stored Lumber (EMC table from the Wood Handbook)",
+   "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+  }
+ ],
+ "crew_es": [
+  "Antes de cortar, mide la tabla con el medidor de humedad. Anota el número.",
+  "Si marca más de 20%, la tabla está verde: regrésala a la pila.",
+  "El mismo día que se asierra: cera en las puntas de cada tabla.",
+  "La pila va sobre bases de concreto o piedra de 35 cm. Nunca sobre la tierra ni sobre trozos de madera.",
+  "Separadores secos de 2 cm, en columnas derechitas, al ras de las puntas.",
+  "Techo de zinc encima, con alero. Peso arriba para que no se tuerza.",
+  "Cada 15 días (rutina del taller): revisa moho y mide. Si hay moho, se desarma y se limpia.",
+  "Lista para trabajar (meta estimada): Pacífico 12–15%, Caribe 14–17%."
+ ],
+ "materials": [
+  {
+   "name": "Pin-type wood moisture meter",
+   "cost": "C$2,465 delivered (desertcart.ni, Proster)",
+   "life": "Years; replace battery and check against an oven-dried sample (estimate)",
+   "use": "Accept/reject boards; track drying; decide when to build"
+  },
+  {
+   "name": "Wax emulsion end sealer (e.g. Anchorseal) or rubber-based sealer",
+   "cost": "Local price to confirm (estimate)",
+   "life": "One drying cycle",
+   "use": "Board ends immediately after sawing to stop end checks"
+  },
+  {
+   "name": "Stickers (dry wood strips ~2 × 2–3 cm)",
+   "cost": "Offcuts from your own sawing (estimate)",
+   "life": "Reusable for years if kept dry",
+   "use": "Separate layers so air flows through the stack"
+  },
+  {
+   "name": "Zinc roofing sheets + concrete/stone piers",
+   "cost": "Local price to confirm (see COSTS.md)",
+   "life": "Zinc 10–20+ yrs near salt with paint (estimate)",
+   "use": "Roof and foundation for air-drying piles"
+  },
+  {
+   "name": "Solar kiln (clear roof collector, plywood box, 3 fans)",
+   "cost": "US$600–2,500 materials in US sources (estimate for Nicaragua)",
+   "life": "Many years with maintenance (estimate)",
+   "use": "Drying door and furniture wood to any target in ~1 month"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/65535/51211070379_f5da8c623b_b.jpg",
+   "page": "https://www.flickr.com/photos/stitchingbushwalker/51211070379/",
+   "author": "RuthP (stitchingbushwalker)",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Stacked planks at the Cecil Plains sawmill, inland Queensland (Australia): air-dried wood needs ventilation between boards and a roof over the pile."
+  },
+  {
+   "src": "https://live.staticflickr.com/65535/51210310021_435262ec5c_b.jpg",
+   "page": "https://www.flickr.com/photos/stitchingbushwalker/51210310021",
+   "author": "RuthP (stitchingbushwalker)",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "A second view of the same yard: the pile must sit on solid, level supports — any sag becomes a bowed board."
+  },
+  {
+   "src": "https://live.staticflickr.com/2898/14597004318_f5f3ec4dd0_b.jpg",
+   "page": "https://www.flickr.com/photos/internetarchivebookimages/14597004318/",
+   "author": "Internet Archive Book Images (from H. D. Tiemann, The Kiln Drying of Lumber, 1917)",
+   "license": "CC0 1.0 (public domain)",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "caption": "A 1917 plate of kiln drying conditions (temperatures and humidities): professional drying is a recipe of temperature and humidity, not luck — your meter is the simple version."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Técnicas y procedimiento de apilado de madera — SENA (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=yfb3Gs6-WPI"
+  },
+  {
+   "t": "Madera huayruro en proceso de secado al aire (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=bTWci486I-A"
+  },
+  {
+   "t": "PROCESSO 1 — Secagem da Madeira, Moldurarte (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=EiaLVTCcQ0k"
+  },
+  {
+   "t": "Air Drying Your Own Lumber — Matthew Cremona",
+   "u": "https://www.youtube.com/watch?v=xA81Ko0qZgg"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Madera: puertas y muebles",
+   "title": "Sécala al aire de Nicaragua, no a una norma gringa: la humedad que evita puertas trabadas",
+   "hook": "Hey Ricardo, la madera intercambia agua con el aire hasta igualarlo. Con el aire de Chinandega eso es más o menos 14–15% de humedad, en el Caribe cerca de 17% (estimados con la tabla del USDA) — no el 6–8% que usa un taller de muebles en EE. UU. Si construyes con el número equivocado, la puerta se abre en abril y se traba en septiembre. Un medidor de C$2,465 te da el número antes de cortar.",
+   "segments": [
+    {
+     "title": "Tu aire decide la humedad de cada tabla",
+     "text": "La madera gana o pierde agua hasta llegar al 'contenido de humedad de equilibrio' (CHE) con el aire que la rodea. La tabla del Wood Handbook del USDA (vía Purdue): a 27°C (80°F), 75% de humedad relativa da cerca de 14% de CHE, 80% da 15.7%, 85% da 17.7%, 90% da 20.2%. La humedad media de Chinandega es cerca de 77%; Bluefields promedia cerca de 84% (datos modelados, 73% en marzo hasta 90% en octubre). El CHE exterior en Puerto Rico es 12.5–13.9% (UPR Mayagüez, citando al USDA). Así que una casa nicaragüense abierta y ventilada vive cerca de 14–15% en el Pacífico y ~17% en el Caribe (estimado con estas tablas). Las guías de EE. UU. piden 6–8% para muebles porque allá las casas tienen calefacción y aire seco — si copias eso, tus tablas se hinchan después de colgarlas."
+    },
+    {
+     "title": "Un medidor de humedad antes de cada corte",
+     "text": "El medidor de agujas es la báscula del taller: no compras un novillo sin pesarlo. Regla para puertas y muebles: mide al menos 3 tablas por lote (regla práctica — estimado), en el centro de la tabla (no en la punta). Pacífico: construye a 12–15%; Caribe: 14–17% (estimados con tablas de CHE). Todo lo que pase de ~20% regresa a la pila. Dos advertencias de Oregon State: los medidores no son confiables arriba de ~30% (saturación de la fibra) y necesitan corrección por especie y temperatura — úsalo para comparar tablas y seguir el secado, y compáralo una vez con una muestra secada al horno.",
+     "roi": {
+      "cost": "C$2,465 (~US$67 a la tasa de 36.62 de la app — estimado) puesto en Nicaragua por un medidor de agujas (desertcart.ni)",
+      "result": "Cada puerta y mesa hecha a pocos puntos del aire donde va a vivir → mínima contracción e hinchazón (OSU)",
+      "avoid": "Puertas que se traban en invierno, juntas abiertas y paneles rajados en verano, trabajo rehecho",
+      "verdict": "Siempre — cómpralo antes de comprar la madera"
+     }
+    },
+    {
+     "title": "La pila de secado al aire que Centroamérica ya probó",
+     "text": "Un diseño de Honduras/Guatemala (programa ROCAP/AID): bases de 35 cm de alto en cuadrícula de 60 × 60 cm, separadores de 2 × 2 cm sobre las líneas de bases, canales verticales de aire de 13 cm, techo de zinc contra sol y lluvia — una pila de 1.8 m de ancho × 3 m de largo × 1.8 m de alto guarda cerca de 1,700 pies tablares. Las reglas de extensión de EE. UU. coinciden: primera capa al menos 30 cm sobre el suelo, apoyos a no más de 60 cm, separadores en columnas verticales derechas y al ras de las puntas, alero del techo (Missouri dice 60 cm), peso arriba (~40 lb/pie²). Pon cera en las puntas el mismo día que se asierra — las puntas secan varias veces más rápido que las caras y se rajan. Los separadores deben estar secos: los mojados pasan moho."
+    },
+    {
+     "title": "Rápido en teoría, lento en clima húmedo",
+     "text": "Secar al aire es barato pero lento y limitado por el aire. Missouri: roble rojo de 1 pulgada apilado en agosto llegó a 20% en ~60 días; el de 2 pulgadas tardó ~320 días. Oregon State: 2 pulgadas tarda 3–4 veces más que 1 pulgada. Y el piso lo pone el aire: en el invierno del Caribe la pila se estanca cerca de 17–20% (estimado con la tabla de CHE a 85–90% HR). The Skeptic agrega la gran trampa: la madera seca sigue siendo comida. El comején de madera seca y la polilla (Lyctus) atacan la albura seca, y con ~84% de humedad el moho crece en la superficie aunque por dentro esté sana (Missouri: abajo de 20% no hay pudrición ni mancha interna). Entonces: solo duramen para exteriores (mira la lección 'Corazón o nada'), borato en la albura, y nunca apilar sobre tierra ni sobre tacos de madera."
+    },
+    {
+     "title": "Un horno solar para las puertas de 10+ casas",
+     "text": "El horno solar tropical del USDA (Bond y otros, 2011): 500–800 pies tablares por carga, ~1 mes por carga de madera de 1 pulgada con sol moderado; 2 pulgadas tarda ~2.5 veces más. Regla de tamaño: 1 pie² de techo colector transparente por cada 10 pies tablares de madera de 1 pulgada; los planos tropicales usan techo de 17° (inclinación del colector ≈ latitud; Nicaragua está a ~12–13°N). Ventiladores con temporizador, apagados de noche y en días de lluvia (humidistato). Llega a donde el aire no llega: Oklahoma State dice que el horno solar lleva madera verde a 6–10%. Costos encontrados: horno casero de 150–250 pt ~US$600–700 (Oklahoma State); materiales del horno de Virginia Tech US$1,866 en dólares de 2005; Fine Woodworking 2024 ~US$2,500 para ~450 pt, 4–5 semanas a 8% en madera de 5/4. Después deja que la madera se equilibre con el aire de tu casa antes del maquinado final.",
+     "roi": {
+      "cost": "~US$700–2,500 en materiales (precios de EE. UU., fuentes 2005–2024; costo en Nicaragua por confirmar — estimado)",
+      "result": "~500–800 pt de madera para puertas y muebles por mes, tan seca como cualquier cuarto necesite (6–10% posible), sin meses de espera",
+      "avoid": "Comprar madera 'seca' que no lo está, meses de pila, pérdidas por polilla y moho durante un secado lento",
+      "verdict": "Vale la pena en el Pacífico cuando el taller arranque; en el Caribe solo con pared norte transparente + ventiladores"
+     }
+    }
+   ],
+   "tiers": {
+    "cheap": "Compra tablas aserradas, apílalas tú mismo bajo techo de zinc sobre bases de concreto o piedra, separadores cada 30–45 cm (USDA: 12–18 pulg.), puntas con cera; mide con un medidor de C$2,465 y construye solo cuando las tablas lleguen a la meta de tu sitio (Pacífico ~12–15%, Caribe ~14–17% — estimados).",
+    "smart": "La misma pila, más borato en la albura antes de apilar, más un registro del medidor por lote (fecha, tabla, %). Corta las piezas en bruto con sobremedida, déjalas 2–3 semanas dentro del taller (estimado) y luego haz el corte final. Recomendado.",
+    "premium": "Horno solar (diseño tropical del USDA, 500–800 pt por carga) en el Pacífico, para el taller de R y todas las puertas de las casas de trabajadores; secar en horno y luego acondicionar en el taller al CHE de la casa antes de maquinar."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Sol fuerte, verano marcado, ~77% de humedad media: el secado al aire funciona bien y el horno solar rinde mejor aquí. Ojo con el vaivén: construye puertas cerca de 12–15% y deja holgura — el verano baja la humedad de la madera y el invierno la sube (estimado). Aire salino: clavos y tornillos galvanizados o inoxidables en el horno y las pilas."
+    },
+    "caribbean": {
+     "why": "Con ~84% de humedad (88–90% de junio a noviembre, modelado) el secado al aire se estanca cerca de 17–20% y el moho crece en la superficie. Seca en el Pacífico (o en horno) y lleva las tablas; construye a ~14–17% para que las puertas no se hinchen y traben; sella los 6 lados; pilas bien ventiladas y techadas, con más espacio entre pilas contra manchas y moho."
+    }
+   },
+   "safety": "Las pilas pesan mucho: una pila de madera dura de 1.8 m pesa toneladas — constrúyela sobre bases niveladas de concreto o piedra, no más alta que la cabeza (Missouri), y arriostrada para que un terremoto no la tumbe sobre la gente. Amarra los techos de las pilas y el horno contra huracanes (Caribe). Un horno solar vacío puede pasar de 90°C (USDA) — ventiladores y cables deben aguantar calor y humedad; apaga y revisa después de tormentas. Usa mascarilla al cortar tablas con moho o tratadas con borato.",
+   "steps": [
+    "Compra primero el medidor. Mide al menos 3 tablas por lote, en el centro de cada tabla; anótalo.",
+    "Escoge un lugar seco y con buen drenaje; pon bases de concreto o piedra de 35 cm en cuadrícula de 60 × 60 cm; nada de tierra, monte ni tacos de madera bajo la pila.",
+    "El mismo día que se asierra: cera en las puntas; borato en toda la albura.",
+    "Apila: separadores secos de ~2 cm cada 30–45 cm (USDA), en columnas verticales derechas, al ras de las puntas; 2.5–5 cm (1–2 pulg.) entre tablas de la misma capa (Missouri).",
+    "Techo de zinc con ~60 cm de alero y ~15 cm de espacio de aire (Missouri: 24 y 6 pulg.); peso arriba; pilas paralelas al viento, con espacio entre ellas.",
+    "Revisa cada 2 semanas con el medidor (rutina — estimado; el USDA pide vigilar de cerca las especies tropicales); vuelve a apilar lo que tenga moho.",
+    "Cuando las tablas lleguen a la meta (Pacífico ~12–15%, Caribe ~14–17%, estimado), pásalas al taller 2–3 semanas (estimado) y luego haz los cortes finales.",
+    "Para más volumen o menos humedad, construye el horno solar en el Pacífico."
+   ],
+   "materials": [
+    {
+     "name": "Medidor de humedad de agujas",
+     "cost": "C$2,465 puesto (desertcart.ni, Proster)",
+     "life": "Años; cambiar batería y comparar con muestra secada al horno (estimado)",
+     "use": "Aceptar/rechazar tablas; seguir el secado; decidir cuándo construir"
+    },
+    {
+     "name": "Sellador de puntas a base de cera (ej. Anchorseal) o de caucho",
+     "cost": "Precio local por confirmar (estimado)",
+     "life": "Un ciclo de secado",
+     "use": "Puntas de las tablas justo después de aserrar para evitar rajaduras"
+    },
+    {
+     "name": "Separadores (reglas de madera seca ~2 × 2–3 cm)",
+     "cost": "Recortes de tu propio aserrío (estimado)",
+     "life": "Reutilizables por años si se guardan secos",
+     "use": "Separar capas para que el aire pase por la pila"
+    },
+    {
+     "name": "Láminas de zinc + bases de concreto/piedra",
+     "cost": "Precio local por confirmar (ver COSTS.md)",
+     "life": "Zinc 10–20+ años cerca del mar con pintura (estimado)",
+     "use": "Techo y cimiento de las pilas de secado al aire"
+    },
+    {
+     "name": "Horno solar (techo colector transparente, caja de plywood, 3 ventiladores)",
+     "cost": "US$600–2,500 en materiales según fuentes de EE. UU. (estimado para Nicaragua)",
+     "life": "Muchos años con mantenimiento (estimado)",
+     "use": "Secar madera de puertas y muebles a cualquier meta en ~1 mes"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Tablas apiladas en el aserradero de Cecil Plains, interior de Queensland (Australia): la madera secada al aire necesita ventilación entre tablas y techo sobre la pila."
+    },
+    {
+     "caption": "Otra vista del mismo patio: la pila debe ir sobre apoyos firmes y nivelados — cualquier hundimiento se vuelve una tabla torcida."
+    },
+    {
+     "caption": "Una lámina de 1917 con condiciones de secado en horno (temperaturas y humedades): el secado profesional es una receta de temperatura y humedad, no suerte — tu medidor es la versión sencilla."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Técnicas y procedimiento de apilado de madera — SENA"
+    },
+    {
+     "t": "Madera huayruro en proceso de secado al aire"
+    },
+    {
+     "t": "PROCESSO 1 — Secagem da Madeira, Moldurarte (en portugués)"
+    },
+    {
+     "t": "Air Drying Your Own Lumber — Matthew Cremona (en inglés)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"9\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"17\" fill=\"#ecebe4\" font-size=\"11.5\" font-weight=\"700\">Seca al aire donde vivirá la puerta</text>\n<polygon points=\"14,46 196,38 196,44 14,52\" fill=\"#9aa3a8\"/>\n<text x=\"20\" y=\"34\" fill=\"#ecebe4\">techo de zinc + alero</text>\n<g fill=\"#c9a36b\">\n<rect x=\"30\" y=\"62\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"77\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"92\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"107\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"122\" width=\"150\" height=\"9\"/>\n</g>\n<g fill=\"#6fbf73\">\n<rect x=\"32\" y=\"71\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"71\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"71\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"86\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"86\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"86\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"101\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"101\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"101\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"116\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"116\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"116\" width=\"8\" height=\"6\"/>\n</g>\n<rect x=\"30\" y=\"131\" width=\"150\" height=\"6\" fill=\"#6b6f68\"/>\n<g fill=\"#9aa3a8\"><rect x=\"32\" y=\"137\" width=\"10\" height=\"26\"/><rect x=\"100\" y=\"137\" width=\"10\" height=\"26\"/><rect x=\"168\" y=\"137\" width=\"10\" height=\"26\"/></g>\n<line x1=\"8\" y1=\"163\" x2=\"200\" y2=\"163\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/>\n<rect x=\"180\" y=\"62\" width=\"4\" height=\"69\" fill=\"#d9774a\"/>\n<text x=\"10\" y=\"180\" fill=\"#ecebe4\">bases 35 cm, cada 60 cm</text>\n<text x=\"10\" y=\"192\" fill=\"#6fbf73\">separadores en columna</text>\n<text x=\"10\" y=\"204\" fill=\"#d9774a\">cera en puntas</text>\n<g stroke=\"#d9774a\" stroke-width=\"1.2\" fill=\"none\"><path d=\"M12 148 h30\"/><path d=\"M38 144 l5 4 l-5 4\"/></g>\n<text x=\"12\" y=\"143\" fill=\"#d9774a\" font-size=\"8\">aire</text>\n<text x=\"214\" y=\"34\" fill=\"#ecebe4\" font-weight=\"700\">Contenido de humedad (%)</text>\n<rect x=\"222\" y=\"40\" width=\"12\" height=\"160\" fill=\"#2a302b\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<rect x=\"222\" y=\"40\" width=\"12\" height=\"40\" fill=\"#5a7fa8\"/>\n<text x=\"238\" y=\"52\" fill=\"#ecebe4\" font-size=\"8\">madera verde (>30%)</text>\n<line x1=\"218\" y1=\"120\" x2=\"238\" y2=\"120\" stroke=\"#ecebe4\"/><text x=\"240\" y=\"123\" fill=\"#ecebe4\" font-size=\"8\">20%: sin pudrición interna</text>\n<line x1=\"218\" y1=\"132\" x2=\"238\" y2=\"132\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" fill=\"#d9774a\" font-size=\"8.5\" font-weight=\"700\">Caribe ~17%</text>\n<line x1=\"218\" y1=\"144\" x2=\"238\" y2=\"144\" stroke=\"#6fbf73\" stroke-width=\"2\"/><text x=\"240\" y=\"147\" fill=\"#6fbf73\" font-size=\"8.5\" font-weight=\"700\">Pacífico ~14%</text>\n<rect x=\"222\" y=\"168\" width=\"12\" height=\"8\" fill=\"#9aa3a8\"/><text x=\"240\" y=\"175\" fill=\"#9aa3a8\" font-size=\"8\">norma EE.UU. 6–8%</text>\n<text x=\"214\" y=\"212\" fill=\"#9aa3a8\" font-size=\"7.5\">CHE estimado con tabla del USDA</text>\n</svg>"
+  },
+  "pt": {
+   "theme": "Madeira: portas e móveis",
+   "title": "Seque no ar da Nicarágua, não numa norma americana: a umidade que evita portas emperradas",
+   "hook": "Hey Ricardo, a madeira troca água com o ar até ficar igual a ele. No ar de Chinandega isso dá uns 14–15% de umidade, no Caribe cerca de 17% (estimativas pela tabela do USDA) — não os 6–8% de uma marcenaria nos EUA. Construa no número errado e a porta abre fresta em abril e emperra em setembro. Um medidor de C$2.465 te dá o número antes do corte.",
+   "segments": [
+    {
+     "title": "O seu ar decide a umidade de cada tábua",
+     "text": "A madeira ganha ou perde água até chegar à 'umidade de equilíbrio' (UE) com o ar em volta. A tabela do Wood Handbook do USDA (via Purdue): a 27°C (80°F), 75% de umidade relativa dá cerca de 14% de UE, 80% dá 15,7%, 85% dá 17,7%, 90% dá 20,2%. A umidade média de Chinandega é cerca de 77%; Bluefields tem média de cerca de 84% (dados modelados, 73% em março até 90% em outubro). A UE ao ar livre em Porto Rico é 12,5–13,9% (UPR Mayagüez, citando o USDA). Então uma casa nicaraguense aberta e ventilada vive perto de 14–15% no Pacífico e ~17% no Caribe (estimativa por essas tabelas). Os guias dos EUA pedem 6–8% para móveis porque lá as casas são aquecidas e secas — copie isso e suas tábuas incham depois de instaladas."
+    },
+    {
+     "title": "Um medidor de umidade antes de cada corte",
+     "text": "O medidor de pinos é a balança da marcenaria: você não compra um novilho sem pesar. Regra para portas e móveis: meça pelo menos 3 tábuas por lote (regra prática — estimativa), no meio da tábua (não na ponta). Pacífico: construa a 12–15%; Caribe: 14–17% (estimativas pelas tabelas de UE). Acima de ~20% volta para a pilha. Dois avisos da Oregon State: medidores não são confiáveis acima de ~30% (saturação das fibras) e precisam de correção por espécie e temperatura — use para comparar tábuas e acompanhar a secagem, e confira uma vez contra uma amostra seca em estufa.",
+     "roi": {
+      "cost": "C$2.465 (~US$67 à taxa de 36,62 do app — estimativa) entregue por um medidor de pinos (desertcart.ni)",
+      "result": "Cada porta e mesa feita a poucos pontos do ar onde vai viver → mínima contração e inchaço (OSU)",
+      "avoid": "Portas que emperram nas chuvas, juntas abertas e painéis rachados na seca, retrabalho",
+      "verdict": "Sempre — compre antes de comprar a madeira"
+     }
+    },
+    {
+     "title": "A pilha de secagem ao ar que a América Central já provou",
+     "text": "Um projeto de Honduras/Guatemala (programa ROCAP/AID): pilares de 35 cm de altura numa grade de 60 × 60 cm, tabiques de 2 × 2 cm sobre as linhas dos pilares, canais verticais de ar de 13 cm, telhado de zinco contra sol e chuva — uma pilha de 1,8 m de largura × 3 m de comprimento × 1,8 m de altura guarda cerca de 1.700 pés-tábua. As regras de extensão dos EUA concordam: primeira camada a pelo menos 30 cm do chão, apoios a no máximo 60 cm, tabiques em colunas verticais retas e rentes às pontas, beiral (Missouri diz 60 cm), peso em cima (~40 lb/pé²). Passe cera nas pontas no mesmo dia do corte — as pontas secam várias vezes mais rápido que as faces e racham. Os tabiques devem estar secos: tabiques úmidos passam mofo."
+    },
+    {
+     "title": "Rápido na teoria, lento no clima úmido",
+     "text": "Secar ao ar é barato mas lento e limitado pelo ar. Missouri: carvalho vermelho de 1 polegada empilhado em agosto chegou a 20% em ~60 dias; o de 2 polegadas levou ~320 dias. Oregon State: 2 polegadas leva 3–4 vezes mais que 1 polegada. E o piso é o ar: na estação chuvosa do Caribe a pilha trava perto de 17–20% (estimativa pela tabela de UE a 85–90% UR). The Skeptic aponta a grande armadilha: madeira seca continua sendo comida. Cupim-de-madeira-seca e caruncho (Lyctus) atacam o alburno seco, e com ~84% de umidade o mofo cresce na superfície mesmo com o miolo são (Missouri: abaixo de 20% não há podridão nem mancha interna). Então: só cerne para exteriores (veja a lição 'Cerne ou nada'), borato no alburno, e nunca empilhar sobre terra nem sobre tocos de madeira."
+    },
+    {
+     "title": "Uma estufa solar para as portas de 10+ casas",
+     "text": "A estufa solar tropical do USDA (Bond e outros, 2011): 500–800 pés-tábua por carga, ~1 mês por carga de madeira de 1 polegada com sol moderado; 2 polegadas leva ~2,5 vezes mais. Regra de tamanho: 1 pé² de telhado coletor transparente para cada 10 pés-tábua de madeira de 1 polegada; os desenhos tropicais usam telhado de 17° (inclinação do coletor ≈ latitude; a Nicarágua está a ~12–13°N). Ventiladores com timer, desligados à noite e em dias de chuva (umidostato). Chega aonde o ar não chega: a Oklahoma State diz que a estufa solar leva madeira verde a 6–10%. Custos encontrados: estufa caseira de 150–250 pt ~US$600–700 (Oklahoma State); materiais da estufa da Virginia Tech US$1.866 em dólares de 2005; Fine Woodworking 2024 ~US$2.500 para ~450 pt, 4–5 semanas até 8% em madeira de 5/4. Depois deixe a madeira se equilibrar com o ar da casa antes da usinagem final.",
+     "roi": {
+      "cost": "~US$700–2.500 em materiais (preços dos EUA, fontes 2005–2024; custo na Nicarágua a confirmar — estimativa)",
+      "result": "~500–800 pt de madeira para portas e móveis por mês, seca para qualquer cômodo (6–10% possível), sem meses de espera",
+      "avoid": "Comprar madeira 'seca' que não está, meses de pilha, perdas por caruncho e mofo numa secagem lenta",
+      "verdict": "Vale a pena no Pacífico quando a oficina funcionar; no Caribe só com parede norte transparente + ventiladores"
+     }
+    }
+   ],
+   "tiers": {
+    "cheap": "Compre tábuas serradas, empilhe você mesmo sob telhado de zinco sobre pilares de concreto ou pedra, tabiques a cada 30–45 cm (USDA: 12–18 pol.), pontas com cera; meça com um medidor de C$2.465 e só construa quando as tábuas chegarem à meta do seu terreno (Pacífico ~12–15%, Caribe ~14–17% — estimativas).",
+    "smart": "A mesma pilha, mais borato no alburno antes de empilhar, mais um registro do medidor por lote (data, tábua, %). Corte as peças brutas com sobremedida, deixe 2–3 semanas dentro da oficina (estimativa) e depois faça o corte final. Recomendado.",
+    "premium": "Estufa solar (projeto tropical do USDA, 500–800 pt por carga) no Pacífico, abastecendo a oficina do R e todas as portas das casas dos trabalhadores; secar na estufa e depois condicionar na oficina até a UE da casa antes de usinar."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Sol forte, seca marcada, ~77% de umidade média: a secagem ao ar funciona bem e a estufa solar rende melhor aqui. Atenção à oscilação: construa portas perto de 12–15% e deixe folga — a seca baixa a umidade da madeira e as chuvas sobem (estimativa). Maresia: pregos e parafusos galvanizados ou inox na estufa e nas pilhas."
+    },
+    "caribbean": {
+     "why": "Com ~84% de umidade (88–90% de junho a novembro, modelado) a secagem ao ar trava perto de 17–20% e o mofo cresce na superfície. Seque no Pacífico (ou em estufa) e leve as tábuas; construa a ~14–17% para as portas não incharem e emperrarem; vede os 6 lados; pilhas bem ventiladas e cobertas, com mais espaço entre pilhas contra manchas e mofo."
+    }
+   },
+   "safety": "Pilhas pesam muito: uma pilha de madeira dura de 1,8 m pesa toneladas — construa sobre pilares nivelados de concreto ou pedra, não mais alta que a cabeça (Missouri), e travada para que um terremoto não a derrube sobre pessoas. Amarre os telhados das pilhas e a estufa contra furacões (Caribe). Uma estufa solar vazia pode passar de 90°C (USDA) — ventiladores e fiação devem aguentar calor e umidade; desligue e inspecione depois de tempestades. Use máscara ao cortar tábuas com mofo ou tratadas com borato.",
+   "steps": [
+    "Compre primeiro o medidor. Meça pelo menos 3 tábuas por lote, no meio de cada tábua; anote.",
+    "Escolha um lugar seco e bem drenado; faça pilares de concreto ou pedra de 35 cm numa grade de 60 × 60 cm; nada de terra, mato ou tocos de madeira sob a pilha.",
+    "No mesmo dia do corte: cera nas pontas; borato em todo o alburno.",
+    "Empilhe: tabiques secos de ~2 cm a cada 30–45 cm (USDA), em colunas verticais retas, rentes às pontas; 2,5–5 cm (1–2 pol.) entre tábuas da mesma camada (Missouri).",
+    "Telhado de zinco com ~60 cm de beiral e ~15 cm de espaço de ar (Missouri: 24 e 6 pol.); peso em cima; pilhas paralelas ao vento, com espaço entre elas.",
+    "Confira a cada 2 semanas com o medidor (rotina — estimativa; o USDA pede acompanhar de perto as espécies tropicais); reempilhe o que tiver mofo.",
+    "Quando as tábuas chegarem à meta (Pacífico ~12–15%, Caribe ~14–17%, estimativa), leve-as para dentro da oficina por 2–3 semanas (estimativa) e depois faça os cortes finais.",
+    "Para mais volume ou menos umidade, construa a estufa solar no Pacífico."
+   ],
+   "materials": [
+    {
+     "name": "Medidor de umidade de pinos",
+     "cost": "C$2.465 entregue (desertcart.ni, Proster)",
+     "life": "Anos; trocar bateria e conferir com amostra seca em estufa (estimativa)",
+     "use": "Aceitar/rejeitar tábuas; acompanhar a secagem; decidir quando construir"
+    },
+    {
+     "name": "Selador de pontas à base de cera (ex. Anchorseal) ou de borracha",
+     "cost": "Preço local a confirmar (estimativa)",
+     "life": "Um ciclo de secagem",
+     "use": "Pontas das tábuas logo após serrar, para evitar rachaduras"
+    },
+    {
+     "name": "Tabiques (ripas de madeira seca ~2 × 2–3 cm)",
+     "cost": "Sobras da sua própria serraria (estimativa)",
+     "life": "Reutilizáveis por anos se guardados secos",
+     "use": "Separar camadas para o ar passar pela pilha"
+    },
+    {
+     "name": "Telhas de zinco + pilares de concreto/pedra",
+     "cost": "Preço local a confirmar (ver COSTS.md)",
+     "life": "Zinco 10–20+ anos perto do mar com pintura (estimativa)",
+     "use": "Telhado e base das pilhas de secagem ao ar"
+    },
+    {
+     "name": "Estufa solar (telhado coletor transparente, caixa de compensado, 3 ventiladores)",
+     "cost": "US$600–2.500 em materiais segundo fontes dos EUA (estimativa para a Nicarágua)",
+     "life": "Muitos anos com manutenção (estimativa)",
+     "use": "Secar madeira de portas e móveis a qualquer meta em ~1 mês"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Tábuas empilhadas na serraria de Cecil Plains, interior de Queensland (Austrália): madeira seca ao ar precisa de ventilação entre tábuas e telhado sobre a pilha."
+    },
+    {
+     "caption": "Outra vista do mesmo pátio: a pilha deve ficar sobre apoios firmes e nivelados — qualquer afundamento vira tábua empenada."
+    },
+    {
+     "caption": "Uma prancha de 1917 com condições de secagem em estufa (temperaturas e umidades): secagem profissional é uma receita de temperatura e umidade, não sorte — seu medidor é a versão simples."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Técnicas y procedimiento de apilado de madera — SENA (em espanhol)"
+    },
+    {
+     "t": "Madera huayruro en proceso de secado al aire (em espanhol)"
+    },
+    {
+     "t": "PROCESSO 1 — Secagem da Madeira, Moldurarte"
+    },
+    {
+     "t": "Air Drying Your Own Lumber — Matthew Cremona (em inglês)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"9\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"17\" fill=\"#ecebe4\" font-size=\"11.5\" font-weight=\"700\">Seque para o ar onde a porta vai viver</text>\n<polygon points=\"14,46 196,38 196,44 14,52\" fill=\"#9aa3a8\"/>\n<text x=\"20\" y=\"34\" fill=\"#ecebe4\">telhado de zinco + beiral</text>\n<g fill=\"#c9a36b\">\n<rect x=\"30\" y=\"62\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"77\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"92\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"107\" width=\"150\" height=\"9\"/><rect x=\"30\" y=\"122\" width=\"150\" height=\"9\"/>\n</g>\n<g fill=\"#6fbf73\">\n<rect x=\"32\" y=\"71\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"71\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"71\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"86\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"86\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"86\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"101\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"101\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"101\" width=\"8\" height=\"6\"/>\n<rect x=\"32\" y=\"116\" width=\"8\" height=\"6\"/><rect x=\"101\" y=\"116\" width=\"8\" height=\"6\"/><rect x=\"170\" y=\"116\" width=\"8\" height=\"6\"/>\n</g>\n<rect x=\"30\" y=\"131\" width=\"150\" height=\"6\" fill=\"#6b6f68\"/>\n<g fill=\"#9aa3a8\"><rect x=\"32\" y=\"137\" width=\"10\" height=\"26\"/><rect x=\"100\" y=\"137\" width=\"10\" height=\"26\"/><rect x=\"168\" y=\"137\" width=\"10\" height=\"26\"/></g>\n<line x1=\"8\" y1=\"163\" x2=\"200\" y2=\"163\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/>\n<rect x=\"180\" y=\"62\" width=\"4\" height=\"69\" fill=\"#d9774a\"/>\n<text x=\"10\" y=\"180\" fill=\"#ecebe4\">pilares 35 cm, a cada 60 cm</text>\n<text x=\"10\" y=\"192\" fill=\"#6fbf73\">tabiques em coluna</text>\n<text x=\"10\" y=\"204\" fill=\"#d9774a\">cera nas pontas</text>\n<g stroke=\"#d9774a\" stroke-width=\"1.2\" fill=\"none\"><path d=\"M12 148 h30\"/><path d=\"M38 144 l5 4 l-5 4\"/></g>\n<text x=\"12\" y=\"143\" fill=\"#d9774a\" font-size=\"8\">ar</text>\n<text x=\"214\" y=\"34\" fill=\"#ecebe4\" font-weight=\"700\">Teor de umidade (%)</text>\n<rect x=\"222\" y=\"40\" width=\"12\" height=\"160\" fill=\"#2a302b\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/>\n<rect x=\"222\" y=\"40\" width=\"12\" height=\"40\" fill=\"#5a7fa8\"/>\n<text x=\"238\" y=\"52\" fill=\"#ecebe4\" font-size=\"8\">madeira verde (>30%)</text>\n<line x1=\"218\" y1=\"120\" x2=\"238\" y2=\"120\" stroke=\"#ecebe4\"/><text x=\"240\" y=\"123\" fill=\"#ecebe4\" font-size=\"8\">20%: sem podridão interna</text>\n<line x1=\"218\" y1=\"132\" x2=\"238\" y2=\"132\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" fill=\"#d9774a\" font-size=\"8.5\" font-weight=\"700\">Caribe ~17%</text>\n<line x1=\"218\" y1=\"144\" x2=\"238\" y2=\"144\" stroke=\"#6fbf73\" stroke-width=\"2\"/><text x=\"240\" y=\"147\" fill=\"#6fbf73\" font-size=\"8.5\" font-weight=\"700\">Pacífico ~14%</text>\n<rect x=\"222\" y=\"168\" width=\"12\" height=\"8\" fill=\"#9aa3a8\"/><text x=\"240\" y=\"175\" fill=\"#9aa3a8\" font-size=\"8\">norma EUA 6–8%</text>\n<text x=\"214\" y=\"212\" fill=\"#9aa3a8\" font-size=\"7.5\">UE estimada pela tabela do USDA</text>\n</svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "Purdue Extension FNR-403-W — Controlling Moisture Content in Stored Lumber (EMC table from the Wood Handbook)",
+   "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+  },
+  {
+   "t": "Oregon State Extension EM 8612 — Air- and shed-drying lumber",
+   "u": "https://extension.oregonstate.edu/catalog/pub/em-8612-air-shed-drying-lumber"
+  },
+  {
+   "t": "University of Missouri Extension G5550 — Air-drying hardwood lumber",
+   "u": "https://extension.missouri.edu/g5550"
+  },
+  {
+   "t": "Oklahoma State Extension — Practicalities in Air-Drying Lumber",
+   "u": "https://extension.okstate.edu/fact-sheets/practicalities-in-air-drying-lumber.html"
+  },
+  {
+   "t": "Virginia Tech 420-030 — Design and Operation of a Solar-Heated Dry Kiln",
+   "u": "https://pubs.ext.vt.edu/420/420-030/420-030.html"
+  },
+  {
+   "t": "Bond, Espinoza & Araman (USDA FS, 2011) — Solar-Heated Dry Kiln for Tropical Latitudes (GTR SRS-134, via UPR Mayagüez)",
+   "u": "https://www.uprm.edu/labsilvicultura/wp-content/uploads/sites/119/2024/08/Bond-Kiln-in-the-tropics.pdf"
+  },
+  {
+   "t": "UPR Mayagüez — Mejores prácticas para el secado de madera: horno solar (EMC San Juan 12.5–13.9%)",
+   "u": "https://www.uprm.edu/labsilvicultura/wp-content/uploads/sites/119/2024/08/Mejores-Practicas-para-el-Secado-de-Madera.pdf"
+  },
+  {
+   "t": "IDEAS / ROCAP — Secador de madera al aire libre (Honduras, Guatemala)",
+   "u": "https://www.ideassonline.org/tecnologias/E017.Secador%20de%20madera%20al%20aire%20libre.Honduras.Guatemala.pdf"
+  },
+  {
+   "t": "Oklahoma State Extension — Basics of Solar Lumber Drying",
+   "u": "https://extension.okstate.edu/fact-sheets/basics-of-solar-lumber-drying.html"
+  },
+  {
+   "t": "Fine Woodworking (2024) — How to build a solar kiln",
+   "u": "https://www.finewoodworking.com/2024/04/04/how-to-build-a-solar-kiln"
+  },
+  {
+   "t": "Climate-Zone — Bluefields monthly relative humidity (NASA POWER model, 1991–2020)",
+   "u": "https://www.climate-zone.com/climate/ni/bluefields/"
+  },
+  {
+   "t": "Datosmundial — Clima en Chinandega (humedad media 77%)",
+   "u": "https://www.datosmundial.com/america/nicaragua/clima-chinandega.php"
+  },
+  {
+   "t": "desertcart Nicaragua — Proster pin-type wood moisture meter (C$2,465, duties incl.)",
+   "u": "https://www.desertcart.ni/products/94537132-proster-wood-moisture-meter-digital-moisture-detector-moisture-tester-pin"
+  }
+ ],
+ "inspected": true
+}
