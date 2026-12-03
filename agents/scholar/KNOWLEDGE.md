@@ -12,6 +12,10 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - Tick threshold: tag 10 young animals at La Cruz, count ticks on one side every 4 weeks + weigh; treat only above ~30 (one side ×2); record acaricide, cost and whether counts drop (resistance check) (Castañeda 2021).
 - Heifer target weight: weigh replacement heifers 30 d before breeding + vet check for corpus luteum; record weight vs cycling vs pregnancy to find R's own cut-off (Saporitti 2016).
 
+- Sorghum silage at Aposentillo: 1 ha forage sorghum with the first rains, ensile in bags/ring silos; replace ~30% of concentrate on half the milking cows for 6 weeks; record milk/cow and concentrate kg; cost per liter (Arguedas Arce 2025).
+- Drought early weaning: in a dry year wean at ~90–100 d the calves of the 20 thinnest cows vs 20 similar normal pairs; monthly BCS/tape, pregnancy at palpation, calf weight at normal weaning age vs ration cost (Waterman 2012).
+- Genetic fraction book: record ½, ¾, 5/8… for every cow + weekly liters for a full lactation + calving interval; compare liters per day of calving interval by group (Facó 2008).
+
 ## Best numbers so far (highest ROI for R)
 | Practice | Result | Cost | Evidence |
 |---|---|---|---|
@@ -20,6 +24,8 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | Angus terminal sire on adapted crossbred cows | +8% herd efficiency (weaning wt vs cow wt) | Bull/semen choice only | 3-yr trial, 576 cows, SA — Pyoos 2020 (model prediction) |
 | AI only on cows seen in heat + clean-up bulls (Brahman-type cows) | 64.1% vs 28.1% pregnancy per AI; final ~88% with bulls | Heat patches/paint (estimate: few $/cow) | D, 6,503 cows, Florida — Martins 2022 |
 | Mineral only in rains, protein 0.2% BW in dry season (growing Nelore) | Same ADG; NPV R$252 vs R$157/head | Saves ~R$150/head supplement | C, 54 steers, BR Cerrado — Bicalho 2014 |
+| Sorghum silage replacing 30% of concentrate (milking cows, dry season) | Same milk (8.6 vs 9.0 kg/d NS); diet US$6.43 → 5.89/cow/d (−8%); fat +0.6 pt | ~US$978/ha sorghum; silage ~US$0.10/kg fresh | C/low, 9 cows, Pacific Costa Rica — Arguedas Arce 2025 |
+| F1 Holstein×Gyr / rotation instead of inter-se Girolando | Heterosis +830 kg milk/305 d; −60 d calving interval | Semen choice (F1 heifers cost more) | D, 4,805 lactations, Brazil — Facó 2008 |
 | Trough with float valve instead of direct pond access | +0.10 kg/day ADG (0.44 vs 0.34, ~+29%), +8.8 kg in 90 d | Estimate US$150–400/watering point | C, 48 steers, S Brazil — Bica 2021 |
 | Urea ~90 kg N/ha on Brachiaria (rains) + more stocking | Gain/ha 514 → 769 kg; ≈2.8 kg LW/kg N (derived) | Estimate US$110–150/ha urea | A (descriptive SR, 34 studies) — da Silva 2026 |
 | Intensive silvopastoral fattening (100 m²/animal/day + supplement) | ~US$209 net/steer/cycle, 16.32% profitability | ~US$1.19/animal/day (supplement ~65%) | Budget model, Costa Rica — Paniagua 2017 |
@@ -32,6 +38,8 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - N 0 → 270–300 kg/ha on Brachiaria → stocking +157.7%, gain/ha +189.4%, ADG +31.0%; Panicum: SR +195.4%, gain/ha +77.2%, ADG +1.6%; Delevatti 2019 Marandu 0→90 kg N: 514 → 769 kg/ha, 3.37 → 4.64 AU/ha; recommend 100–150 kg N/ha/yr (Panicum), split 20–60 kg/ha · 34 studies, 31 Brazil · medium (group means, SR/GPA % not reproducible by The Inspector; no costs) · [da Silva et al. 2026, Agric Ecosyst Environ](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1187650/1/Effects-nitrogen-fertilization-forage-2026.pdf)
 ## Pasture & grazing systems
 ## Forages & silage
+- Current best answer (1 paper, evidence C; BMR meta-analysis seen as abstract only): in the Pacific dry tropics, sorghum silage can replace ~30% of a concentrate-based milking ration without losing milk and cuts diet cost ~8%; only pays if the cows already eat concentrate.
+- Sorghum (cv. Sureño) silage + 2% urea + 4% molasses replacing 0/15/30% of a concentrate-based ration → milk 8.98 / 8.59 / 8.61 kg/cow/d (NS), fat 2.9 → 3.4/3.5% (p<0.01), protein 3.06 → 2.97/2.92%; diet US$6.43 → 5.95 → 5.89/cow/d; sorghum US$978/ha, ~57 t fresh/ha; silage US$0.08/kg fresh making-only (~US$0.10 with crop, Inspector calc), DM 29% · Jicaral, Pacific Costa Rica, dry season 2024, 9 dual-purpose cows, 3×3 crossover · low (thesis; its US$/kg-milk figures don't reconcile) · [Arguedas Arce & León Sánchez 2025, UNA](https://repositorio.una.ac.cr/bitstreams/f8ecced1-b308-4814-b28d-faa02dd56bd5/download)
 ## Supplementation & minerals
 - Current best answer (1 paper, evidence C): for growing steers, supplement money pays best in the dry season; in the rains mineral salt alone gave the same ADG and better NPV.
 - Rainy-season 0.5% BW supplement vs mineral only (Nelore, Marandu) → no ADG difference (lifetime 0.479–0.546 kg/d, P>0.05); best plan 0.2% BW dry + mineral rains + feedlot finish: cash R$349, NPV R$252.10, IRR 2.45%/mo vs NPV R$157 with rains supplement (+~R$150/head) · DF Brazil tropical 1,000 m, 54 calves, 3–10/trt · low-medium · [Bicalho et al. 2014, Arq Bras Med Vet Zootec](https://www.repositorio.unb.br/bitstream/10482/29182/1/ARTIGO_DesempenhoAnaliseEconomica.pdf)
@@ -46,11 +54,15 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 ## Calf rearing
 - Early weaning at ~2 months (~75 d with dam) → calves averaged 72 kg (birth 32 kg); creep 100→300 g/d 2 weeks before · Corrientes · low (descriptive) · [Saporitti 2016](https://repositorio.unne.edu.ar/bitstreams/c62170be-a276-45a6-903f-e0d7493a2866/download)
 ## Dairy yield & milk quality
+- Current best answer (1 paper, evidence D): in Holstein×Gyr, milk = Holstein genes + heterosis; F1 keeps full heterosis (+830 kg/305 d), inter-se Girolando loses part (recombination −548 kg). In harsh/hot conditions stay ~½–5/8 Holstein.
+- PL305: additive Holstein vs Gyr +2,574.78 kg; dominance +829.79 ± 162.55 kg; recombination −548.48 kg; calving interval dominance −59.67 d; age at first calving dominance −189.33 d, additive −235.66 d · Brazilian Girolando registry, 4,805 lactations, calvings 1993–2003 · low-medium (observational, G×E) · [Facó et al. 2008, R Bras Zootec](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/533815/1/APIEfeitosgeneticosaditivosenaoaditivosparacaracteristicasprodutivas.pdf)
 ## Intensification (incl. cold climates)
 ## Health & parasites
 - Current best answer (1 paper, evidence D; no open tick meta-analysis found yet): each semi-engorged R. microplus tick ≈ −34 g gain per 28 d in taurus×indicus young stock; >60 ticks costs ~3.9 kg/month vs ≤30. Treat by counts, focus hot/wet months; resistance is common (ivermectin resistance in GIN already reported in Campeche, Encalada-Mena 2008 — not read in full).
 - Tick count vs gain, no acaricide: −0.03442 kg/tick/28 d (P<0.05, r=−0.67); 61+ ticks 9.82 kg/28 d vs 31–60 12.70 vs 0–30 13.69 kg; peak July 62.9 ticks; control Apr–Jul · Veracruz, Mexico, 31 animals, Aug 2014–Oct 2015 · low-medium (observational) · [Castañeda Arriola et al. 2021, Rev Mex Cienc Pecu](https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/5392/4514/17491)
 ## Drought management
+- Current best answer (1 paper, evidence B): early weaning (~80 d) is a reliable way to protect cow body condition (+44–59 kg, +1 BCS) but improved pregnancy in only 1 of 3 herds; use it as a targeted drought tool (thin cows/first-calvers), cost the calf ration first.
+- Wean ~80 d vs ~210 d → cows +0.13 vs −0.27 to −0.51 kg/d; at NW 597 vs 538 kg (Exp1), 556 vs 512 kg (Exp2); BCS +1.0/+1.3; ~+40 kg at next calving; overall pregnancy NS (94.1 vs 92.4; 96.7 vs 93.5%); Judith Gap AI pregnancy 65.3 vs 53.3% (P=0.03), 3.8 d earlier; calves on 17.5% CP pen ration; no cost · Montana, Angus×Hereford/Angus×Simmental, 1,017 cows, 2005–06 · medium (cow condition) / low-medium (fertility) · [Waterman et al. 2012, Livest Sci 148:26](https://ars.usda.gov/ARSUserFiles/30300500/Publications/Uploaded1272012/2012%20Livestock%20Science%20148%2026-35%20(2017_04_03%2022_19_10%20UTC).pdf)
 ## Silvopastoral systems
 - Intensive SSP fattening, 25 steers, 150 timber trees/ha in 2 strips (≤15% of area), ~100 m² pasture/animal/day, 1-day occupation, supplement for 1 kg/day target → net ₡113,130 (~US$209)/steer/cycle, 16.32% profitability, break-even 20.75 of 25 head · humid N. Costa Rica (San Carlos) · low-medium (budget model, 2017 prices) · [Paniagua et al. 2017, TEC/UCR](https://www.kerwa.ucr.ac.cr/bitstreams/5272e06f-48cc-4d2e-9cb6-696a82d5166f/download)
 ## Economics
@@ -64,12 +76,13 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | Argentina | 1 |
 | Brazil – South | 1 |
 | Brazil – tropical | 1 (systematic review, 31 BR studies) |
+| Brazil – national registry | 1 |
 | Brazil – semi-arid / Cerrado | 2 |
 | South Africa | 1 |
 | Namibia | 0 |
 | Mexico | 1 |
-| Central America (Nicaragua, Costa Rica) | 1 |
+| Central America (Nicaragua, Costa Rica) | 2 (1 Pacific dry tropics) |
 | Texas | 0 |
-| Montana | 0 |
+| Montana | 1 |
 | Florida | 1 |
 | Cold-climate intensification | 0 |

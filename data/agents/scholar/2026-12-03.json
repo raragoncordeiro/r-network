@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-03",
+ "hook": "Hey R, on a Pacific dry-season farm in Costa Rica (Jicaral — like Aposentillo), swapping 30% of the cows' concentrate for sorghum silage kept milk at ~8.6–9 kg/cow/day, raised fat from 2.9% to 3.5% and cut the diet from US$6.43 to 5.89/cow/day (−8%). Small trial (9 cows) — worth one test hectare of sorghum this rainy season.",
+ "papers": [
+  {
+   "title": "Propuesta técnica-económica para la optimización del proceso de ensilaje de sorgo (Sorghum bicolor L. Moench cv. Sureño) como alternativa de alimentación en bovinos doble propósito en Jicaral, Puntarenas",
+   "authors": "Arguedas Arce, V.M. & León Sánchez, Y.",
+   "year": 2025,
+   "journal": "Tesis de licenciatura, Escuela de Ciencias Agrarias, Universidad Nacional (UNA), Costa Rica",
+   "lang": "es",
+   "url": "https://repositorio.una.ac.cr/bitstreams/f8ecced1-b308-4814-b28d-faa02dd56bd5/download",
+   "open_access": true,
+   "region": "Central America – Costa Rica Pacific (Jicaral, Puntarenas)",
+   "climate": "tropical",
+   "topic": "forages",
+   "finding": "Dry-season trial (Mar–Jun 2024) on a dual-purpose farm in Jicaral, Costa Rica's Pacific coast. Nine Girolando/Brown Swiss/Gyr-cross cows rotated through three diets (3×3 crossover, 63 days): the usual concentrate-based ration, or 15% / 30% of it replaced by sorghum (cv. Sureño) silage made with 2% urea + 4% molasses in ring silos. Milk did not change (8.98 vs 8.59 vs 8.61 kg/cow/day, no significant difference), milk fat rose from 2.9% to 3.4–3.5% (p<0.01), protein dropped slightly (3.06 → 2.92%). The 30% diet cost US$5.89 vs 6.43/cow/day.",
+   "impact": {
+    "input": "Replace 15–30% of the cows' concentrate-based ration with urea-treated sorghum silage in the dry season",
+    "result": "Same milk (8.6–9.0 kg/cow/day, NS); fat +0.5–0.6 points (2.9 → 3.4–3.5%); protein −0.09 to −0.14 points; diet ~US$0.54/cow/day cheaper (−8%) at 30%",
+    "cost": "Sorghum establishment US$978/ha (~57 t fresh/ha, 2025 prices); silage-making alone ~US$0.08/kg fresh (~US$0.26/kg DM) — including the crop cost ~US$0.10/kg fresh, ~US$0.32/kg DM (The Inspector's calc). Diet cost per kg milk ≈ US$0.72 → 0.68 (derived from the thesis tables; the thesis's own 0.83/0.80 figures don't reconcile)",
+    "confidence": "low — real crossover on a Pacific dry-tropics farm, but only 9 cows, one season, undergraduate thesis (not peer-reviewed), no P-value for milk, cost tables have internal errors"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "This is the closest match yet to Aposentillo: same Pacific dry season, same kind of crossbred dual-purpose cows, sorghum that tolerates drought. Grow sorghum with the first rains, ensile it (ring silos or bags are cheap), and feed it to cut concentrate in the dry months. At La Cruz silage is less needed (grass all year) and harder to make in constant rain."
+   },
+   "evidence": "C",
+   "caveat": "Nine cows and one season: 'no difference in milk' may just mean the trial was too small to see a ~0.4 kg/day drop. The saving only exists if you already feed concentrate — on grazing-only cows silage is a new cost. Chopping, plastic and 10–20% storage losses are not fully counted; silage had 2% urea and DM below target (29%).",
+   "transfer": "high",
+   "trial": "Next dry season at Aposentillo: plant 1 ha of forage sorghum with the rains, ensile in 4–5 bags or ring silos; feed it to half the milking cows replacing ~30% of their concentrate for 6 weeks. Record milk per cow at each milking and concentrate kg used; compare cost per liter."
+  },
+  {
+   "title": "Early weaning in Northern Great Plains beef cattle production systems: I. Performance and reproductive response in range beef cows",
+   "authors": "Waterman, R.C., Geary, T.W., Paterson, J.A. & Lipsey, R.J.",
+   "year": 2012,
+   "journal": "Livestock Science 148:26–35 (doi:10.1016/j.livsci.2012.05.004)",
+   "lang": "en",
+   "url": "https://ars.usda.gov/ARSUserFiles/30300500/Publications/Uploaded1272012/2012%20Livestock%20Science%20148%2026-35%20(2017_04_03%2022_19_10%20UTC).pdf",
+   "open_access": true,
+   "region": "Montana",
+   "climate": "semi-arid",
+   "topic": "drought",
+   "finding": "Three experiments (2005–2006, USDA-ARS Fort Keogh and a commercial herd at Judith Gap, ~1,000 cows) weaned calves at ~80 days instead of ~210 days. Early-weaned cows gained ~0.13 kg/day while normally weaned cows lost 0.27–0.51 kg/day, so at normal weaning they were 44–59 kg heavier with 1.0–1.3 more body-condition points, and still ~40 kg heavier at the next calving. Overall pregnancy did not improve in the research herd (94.1 vs 92.4%; 96.7 vs 93.5%, NS), but in the commercial herd AI pregnancy rose from 53.3% to 65.3% (P=0.03) and cows conceived ~4 days earlier. Early-weaned calves were fed a 17.5% CP ration in pens.",
+   "impact": {
+    "input": "Wean calves at ~80 days (instead of ~210) and feed them a 17.5% CP ration in pens",
+    "result": "Cows +44 to +59 kg and +1.0 to +1.3 BCS at normal weaning; ~+40 kg at next calving; AI pregnancy +12 points in 1 of 3 herds (53.3 → 65.3%), overall pregnancy unchanged",
+    "cost": "Not reported. Estimate: the calf ration for ~130 days (concentrate-heavy, 33:67 forage:concentrate) is the main cost; it saves the cow's grass and supplement for the dry season",
+    "confidence": "medium for 'cows hold condition' (3 experiments, ~1,000 cows, consistent); low-medium for 'more pregnancies/profit' (only 1 of 3 herds, no costs)"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "A drought tool, not a routine: at Aposentillo, when the dry season is long and cows are losing condition, weaning the calves early protects the cow (≈50 kg and a full BCS point) so she rebreeds. Requires a pen, water, and a good calf ration — budget it against the cost of supplementing thin cows. At La Cruz there is rarely a reason to do it."
+   },
+   "evidence": "B",
+   "caveat": "The real payoff — more pregnancies — did not show in 2 of 3 herds, and the calves' 17.5% CP ration for ~130 days has no cost reported; in Chinandega's dry season that feed may cost more than the cow condition saved. Temperate Angus-cross cows; Brahman calves weaned at 80 days often eat poorly and get sick. Best as a targeted tool for thin first-calvers.",
+   "transfer": "medium",
+   "trial": "In a dry year at Aposentillo, early-wean (~90–100 days) the calves of the thinnest 20 cows; keep 20 similar pairs normal. Score BCS and weigh/tape cows monthly; record pregnancy at palpation and calf weight at the usual weaning age vs feed cost."
+  },
+  {
+   "title": "Efeitos genéticos aditivos e não-aditivos para características produtivas e reprodutivas em vacas mestiças Holandês × Gir",
+   "authors": "Facó, O., Lôbo, R.N.B. et al.",
+   "year": 2008,
+   "journal": "Revista Brasileira de Zootecnia 37(1):48–53",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/533815/1/APIEfeitosgeneticosaditivosenaoaditivosparacaracteristicasprodutivas.pdf",
+   "open_access": true,
+   "region": "Brazil – Girolando registry (national)",
+   "climate": "tropical",
+   "topic": "dairy",
+   "finding": "4,805 lactations of Holstein×Gyr cows from the Brazilian Girolando breeders' association (calvings 1993–2003, 6,276 animals in the pedigree). Going from pure Gyr to pure Holstein genes adds 2,575 kg milk per 305-day lactation; heterosis (dominance) adds another 830 kg/305 d — biggest in the F1 (½ Holstein) — but recombination loss costs −548 kg when crossbreds are bred among themselves. Heterosis also shortens the calving interval (−60 days) and the age at first calving (−189 days).",
+   "impact": {
+    "input": "Use F1 (½ Holstein × ½ Gyr) or keep heterozygosity high (rotate Holstein and Gyr bulls) instead of breeding crossbreds among themselves",
+    "result": "Heterosis +830 kg milk/305 d (F1 full effect), −60 d calving interval, −189 d age at first calving; recombination loss −548 kg/305 d in inter-se crossbreds",
+    "cost": "Not reported. Estimate: F1 heifers cost more to buy or produce (Gyr cows + Holstein semen), but semen choice in a rotation is nearly free",
+    "confidence": "low-medium — large registry dataset with SEs (dominance 830 ± 163 kg), but observational, well-managed registered herds; genotype × environment can shrink the Holstein edge"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Key for R's dairy plan: the milk comes from both Holstein genes AND heterosis. In Aposentillo's heat, ½–5/8 Holstein crosses are the safe band; don't breed F1 × F1 or Girolando × Girolando without a plan — you lose part of the heterosis (≈−550 kg/lactation). A simple rotation (Gyr bull on ¾ cows, Holstein on ¼–½ cows) keeps most of it. La Cruz: heat and parasites favour the more Gyr side."
+   },
+   "evidence": "D",
+   "caveat": "Genotype × environment: the +2,575 kg Holstein effect comes from well-fed registered Brazilian herds; on harsh dry-season pasture or in the hot, wet Caribbean with ticks, high-Holstein cows lose much of it. A rotation keeps only ~2/3 of F1 heterosis and needs AI or bought heifers. Keep cows at ~½–5/8 Holstein, especially at La Cruz.",
+   "transfer": "medium",
+   "trial": "Write the genetic fraction (½, ¾, 5/8…) of every cow in the milking book and record liters/day once a week for a full lactation plus calving interval; after one year compare liters per day of calving interval by group to choose bulls."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hey R, en una finca del verano del Pacífico de Costa Rica (Jicaral — como Aposentillo), cambiar 30% del concentrado de las vacas por ensilaje de sorgo mantuvo la leche en ~8,6–9 kg/vaca/día, subió la grasa de 2,9% a 3,5% y bajó la dieta de US$6,43 a 5,89/vaca/día (−8%). Ensayo chico (9 vacas) — vale una hectárea de prueba de sorgo este invierno.",
+   "papers": [
+    {
+     "finding": "Ensayo de verano (mar–jun 2024) en una finca doble propósito en Jicaral, Pacífico de Costa Rica. Nueve vacas Girolando/Pardo Suizo/Gyr cruzadas rotaron por tres dietas (cuadrado cruzado 3×3, 63 días): la ración habitual a base de concentrado, o reemplazando 15% / 30% por ensilaje de sorgo (cv. Sureño) hecho con 2% de urea + 4% de melaza en silos de anillo. La leche no cambió (8,98 vs 8,59 vs 8,61 kg/vaca/día, sin diferencia significativa), la grasa subió de 2,9% a 3,4–3,5% (p<0,01) y la proteína bajó un poco (3,06 → 2,92%). La dieta con 30% costó US$5,89 vs 6,43/vaca/día.",
+     "impact": {
+      "input": "Reemplazar 15–30% de la ración a base de concentrado por ensilaje de sorgo con urea en el verano",
+      "result": "Misma leche (8,6–9,0 kg/vaca/día, NS); grasa +0,5–0,6 puntos (2,9 → 3,4–3,5%); proteína −0,09 a −0,14 puntos; dieta ~US$0,54/vaca/día más barata (−8%) con 30%",
+      "cost": "Establecer el sorgo US$978/ha (~57 t verde/ha, precios 2025); solo hacer el ensilaje ~US$0,08/kg verde (~US$0,26/kg MS) — sumando el cultivo ~US$0,10/kg verde, ~US$0,32/kg MS (cálculo de The Inspector). Costo de dieta por kg de leche ≈ US$0,72 → 0,68 (derivado de las tablas; los 0,83/0,80 de la tesis no cuadran)",
+      "confidence": "baja — cruzado real en finca del trópico seco del Pacífico, pero solo 9 vacas, una temporada, tesis de licenciatura (sin revisión de pares), sin valor P para la leche, tablas de costos con errores internos"
+     },
+     "nicaragua": {
+      "why": "Es lo más parecido a Aposentillo que hemos leído: mismo verano del Pacífico, mismo tipo de vacas doble propósito cruzadas, sorgo que aguanta sequía. Siembra sorgo con las primeras lluvias, ensílalo (silos de anillo o bolsas son baratos) y dalo en los meses secos para bajar concentrado. En La Cruz el ensilaje hace menos falta (hay pasto todo el año) y cuesta más hacerlo con lluvia constante."
+     },
+     "caveat": "Nueve vacas y una temporada: 'sin diferencia en leche' puede ser solo que el ensayo era muy chico para ver una caída de ~0,4 kg/día. El ahorro solo existe si ya das concentrado — en vacas solo a pasto el ensilaje es un costo nuevo. Picado, plástico y 10–20% de pérdidas no están bien contados; el ensilaje llevaba 2% de urea y MS bajo la meta (29%).",
+     "trial": "Próximo verano en Aposentillo: siembra 1 ha de sorgo forrajero con las lluvias, ensílalo en 4–5 bolsas o silos de anillo; dáselo a la mitad de las vacas en ordeño reemplazando ~30% del concentrado durante 6 semanas. Anota leche por vaca en cada ordeño y kg de concentrado usado; compara costo por litro."
+    },
+    {
+     "finding": "Tres experimentos (2005–2006, USDA-ARS Fort Keogh y un hato comercial en Judith Gap, ~1.000 vacas) destetaron los terneros a ~80 días en vez de ~210. Las vacas con destete precoz ganaron ~0,13 kg/día mientras las de destete normal perdieron 0,27–0,51 kg/día; al destete normal pesaban 44–59 kg más, con 1,0–1,3 puntos más de condición corporal, y seguían ~40 kg más pesadas al siguiente parto. La preñez total no mejoró en el hato de investigación (94,1 vs 92,4%; 96,7 vs 93,5%, NS), pero en el hato comercial la preñez por IA subió de 53,3% a 65,3% (P=0,03) y las vacas se preñaron ~4 días antes. Los terneros destetados temprano comieron una ración de 17,5% PC en corrales.",
+     "impact": {
+      "input": "Destetar los terneros a ~80 días (en vez de ~210) y darles una ración de 17,5% PC en corral",
+      "result": "Vacas +44 a +59 kg y +1,0 a +1,3 de condición corporal al destete normal; ~+40 kg al siguiente parto; preñez por IA +12 puntos en 1 de 3 hatos (53,3 → 65,3%), preñez total sin cambio",
+      "cost": "No reportado. Estimado: la ración del ternero por ~130 días (alta en concentrado, 33:67 forraje:concentrado) es el costo principal; ahorra pasto y suplemento de la vaca para el verano",
+      "confidence": "media para 'la vaca mantiene condición' (3 experimentos, ~1.000 vacas, consistente); baja-media para 'más preñez/ganancia' (solo 1 de 3 hatos, sin costos)"
+     },
+     "nicaragua": {
+      "why": "Es una herramienta para sequía, no una rutina: en Aposentillo, cuando el verano se alarga y las vacas pierden condición, destetar temprano protege a la vaca (≈50 kg y un punto de condición) para que vuelva a preñarse. Necesita corral, agua y buena ración para el ternero — compáralo con el costo de suplementar vacas flacas. En La Cruz casi nunca hace falta."
+     },
+     "caveat": "El beneficio real — más preñez — no apareció en 2 de 3 hatos, y la ración del ternero (17,5% PC por ~130 días) no tiene costo reportado; en el verano de Chinandega esa comida puede costar más que la condición que ahorra. Vacas Angus cruzadas de clima templado; terneros Brahman destetados a 80 días suelen comer mal y enfermarse. Mejor como herramienta dirigida a vacas de primer parto flacas.",
+     "trial": "En un año seco en Aposentillo, desteta temprano (~90–100 días) los terneros de las 20 vacas más flacas; deja 20 pares parecidos normal. Mide condición y peso (o cinta) de las vacas cada mes; anota preñez a la palpación y peso del ternero a la edad normal de destete vs costo de la ración."
+    },
+    {
+     "finding": "4.805 lactancias de vacas Holandés×Gyr de la asociación brasileña de criadores de Girolando (partos 1993–2003, 6.276 animales en el pedigrí). Pasar de genes Gyr puros a Holandés puros suma 2.575 kg de leche por lactancia de 305 días; la heterosis (dominancia) suma otros 830 kg/305 d — máxima en la F1 (½ Holandés) — pero la pérdida por recombinación cuesta −548 kg cuando se cruzan mestizos entre sí. La heterosis también acorta el intervalo entre partos (−60 días) y la edad al primer parto (−189 días).",
+     "impact": {
+      "input": "Usar F1 (½ Holandés × ½ Gyr) o mantener alta la heterocigosis (rotar toros Holandés y Gyr) en vez de cruzar mestizos entre sí",
+      "result": "Heterosis +830 kg leche/305 d (efecto completo en F1), −60 d de intervalo entre partos, −189 d de edad al primer parto; pérdida por recombinación −548 kg/305 d en mestizos cruzados entre sí",
+      "cost": "No reportado. Estimado: las novillas F1 cuestan más (vacas Gyr + semen Holandés), pero elegir el semen en una rotación casi no cuesta",
+      "confidence": "baja-media — base grande con errores estándar (dominancia 830 ± 163 kg), pero observacional, en hatos registrados bien manejados; la interacción genotipo × ambiente puede achicar la ventaja Holandés"
+     },
+     "nicaragua": {
+      "why": "Clave para tu plan lechero: la leche viene de los genes Holandés Y de la heterosis. Con el calor de Aposentillo, cruces de ½ a 5/8 Holandés son la franja segura; no cruces F1 × F1 ni Girolando × Girolando sin plan — pierdes parte de la heterosis (≈−550 kg/lactancia). Una rotación simple (toro Gyr sobre vacas ¾, Holandés sobre vacas ¼–½) conserva la mayor parte. En La Cruz el calor y los parásitos favorecen el lado más Gyr."
+     },
+     "caveat": "Genotipo × ambiente: los +2.575 kg del Holandés vienen de hatos registrados de Brasil bien alimentados; con pasto seco duro o en el Caribe caliente y húmedo con garrapatas, las vacas muy Holandés pierden buena parte. Una rotación conserva solo ~2/3 de la heterosis de la F1 y necesita IA o comprar novillas. Mantén las vacas en ~½–5/8 Holandés, sobre todo en La Cruz.",
+     "trial": "Anota la fracción genética (½, ¾, 5/8…) de cada vaca en el libro de ordeño y registra litros/día una vez por semana durante una lactancia completa más el intervalo entre partos; al año compara litros por día de intervalo entre partos por grupo para elegir toros."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Pastoreo — Voisin / pastoreo rotacional (PRV)",
+     "why": "Nunca cubierto. El pasto es tu comida más barata; el pastoreo rotacional define la carga en ambas fincas, y en La Cruz, con pasto todo el año, es donde más paga.",
+     "found": "Candidatos encontrados, aún sin abrir: artículo de la Revista de Política Agrícola (Embrapa) sobre economía del PRV; estudio de finca PRV en la Revista Brasileira de Agroecologia (UnB). Buscar primero un metaanálisis de rotacional vs continuo para anclar los números.",
+     "next": "Mañana: abrir ambos, quedarme solo con datos de kg PV/ha, carga o costo/ha; comparar con un metaanálisis rotacional vs continuo."
+    },
+    {
+     "topic": "Crianza de terneros — terneros lecheros/doble propósito en el trópico (ganancia, mortalidad, costo)",
+     "why": "Solo un dato descriptivo hasta ahora (destete precoz, Argentina). Tu plan lechero depende de criar novillas de reemplazo barato; la mortalidad y la ganancia de terneros es donde las fincas chicas pierden plata.",
+     "found": "Candidatos encontrados, aún sin abrir: Agronomía Mesoamericana 31(3) (Costa Rica, PDF abierto) sobre crianza de terneros; Agrociencia 43(6) (México) — ambos en español, Centroamérica/México.",
+     "next": "Mañana: ver cuál tiene ganancia/mortalidad medida con costo por ternero; preferir un ensayo controlado (cantidad de leche o sustituto vs leche entera)."
+    },
+    {
+     "topic": "Namibia — embastecimiento (arbustos), pastizal y capacidad de carga",
+     "why": "Namibia tiene 0 papers en la tabla de regiones. El arbusto invasor quita capacidad de pastoreo, igual que el charral/tacotal en potreros de Nicaragua; costo de limpiar vs pasto extra es una pregunta insumo → resultado.",
+     "found": "Candidatos encontrados, aún sin abrir: Scientific Reports 2022 (s41598-022-26639-4) y fichas del proyecto NamTip (Univ. Potsdam) sobre pastizales de Namibia.",
+     "next": "Mañana: abrir el paper de Sci Rep; quedármelo solo si da producción de pasto o capacidad de carga (ha/UA) antes/después de raleo de arbustos, idealmente con costo."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, numa fazenda da seca do Pacífico da Costa Rica (Jicaral — como Aposentillo), trocar 30% do concentrado das vacas por silagem de sorgo manteve o leite em ~8,6–9 kg/vaca/dia, subiu a gordura de 2,9% para 3,5% e baixou a dieta de US$6,43 para 5,89/vaca/dia (−8%). Ensaio pequeno (9 vacas) — vale um hectare de teste de sorgo nessas chuvas.",
+   "papers": [
+    {
+     "finding": "Ensaio de seca (mar–jun 2024) numa fazenda de dupla aptidão em Jicaral, Pacífico da Costa Rica. Nove vacas Girolando/Pardo Suíço/mestiças Gir passaram por três dietas (cross-over 3×3, 63 dias): a ração habitual à base de concentrado, ou substituindo 15% / 30% por silagem de sorgo (cv. Sureño) feita com 2% de ureia + 4% de melaço em silos de anel. O leite não mudou (8,98 vs 8,59 vs 8,61 kg/vaca/dia, sem diferença significativa), a gordura subiu de 2,9% para 3,4–3,5% (p<0,01) e a proteína caiu um pouco (3,06 → 2,92%). A dieta com 30% custou US$5,89 vs 6,43/vaca/dia.",
+     "impact": {
+      "input": "Substituir 15–30% da ração à base de concentrado por silagem de sorgo com ureia na seca",
+      "result": "Mesmo leite (8,6–9,0 kg/vaca/dia, NS); gordura +0,5–0,6 pontos (2,9 → 3,4–3,5%); proteína −0,09 a −0,14 pontos; dieta ~US$0,54/vaca/dia mais barata (−8%) com 30%",
+      "cost": "Implantação do sorgo US$978/ha (~57 t verde/ha, preços 2025); só a ensilagem ~US$0,08/kg verde (~US$0,26/kg MS) — somando a lavoura ~US$0,10/kg verde, ~US$0,32/kg MS (cálculo de The Inspector). Custo da dieta por kg de leite ≈ US$0,72 → 0,68 (derivado das tabelas; os 0,83/0,80 da tese não batem)",
+      "confidence": "baixa — cross-over real numa fazenda do trópico seco do Pacífico, mas só 9 vacas, uma estação, TCC (sem revisão por pares), sem valor P para o leite, tabelas de custo com erros internos"
+     },
+     "nicaragua": {
+      "why": "É o mais parecido com Aposentillo que já lemos: mesma seca do Pacífico, mesmo tipo de vaca mestiça de dupla aptidão, sorgo que aguenta seca. Plante sorgo com as primeiras chuvas, ensile (silos de anel ou bolsas são baratos) e forneça nos meses secos para cortar concentrado. Em La Cruz a silagem faz menos falta (pasto o ano todo) e é mais difícil de fazer com chuva constante."
+     },
+     "caveat": "Nove vacas e uma estação: 'sem diferença no leite' pode ser só um ensaio pequeno demais para ver uma queda de ~0,4 kg/dia. A economia só existe se você já dá concentrado — em vacas só a pasto a silagem é custo novo. Picagem, plástico e 10–20% de perdas não estão bem contados; a silagem levava 2% de ureia e MS abaixo da meta (29%).",
+     "trial": "Na próxima seca em Aposentillo: plante 1 ha de sorgo forrageiro com as chuvas, ensile em 4–5 bolsas ou silos de anel; forneça à metade das vacas em lactação substituindo ~30% do concentrado por 6 semanas. Anote leite por vaca em cada ordenha e kg de concentrado usado; compare custo por litro."
+    },
+    {
+     "finding": "Três experimentos (2005–2006, USDA-ARS Fort Keogh e um rebanho comercial em Judith Gap, ~1.000 vacas) desmamaram os bezerros com ~80 dias em vez de ~210. As vacas com desmame precoce ganharam ~0,13 kg/dia enquanto as de desmame normal perderam 0,27–0,51 kg/dia; no desmame normal pesavam 44–59 kg a mais, com 1,0–1,3 ponto a mais de escore corporal, e ainda ~40 kg a mais no parto seguinte. A prenhez total não melhorou no rebanho de pesquisa (94,1 vs 92,4%; 96,7 vs 93,5%, NS), mas no rebanho comercial a prenhez à IA subiu de 53,3% para 65,3% (P=0,03) e as vacas emprenharam ~4 dias antes. Os bezerros desmamados cedo comeram ração com 17,5% PB em baias.",
+     "impact": {
+      "input": "Desmamar os bezerros com ~80 dias (em vez de ~210) e dar ração com 17,5% PB em baia",
+      "result": "Vacas +44 a +59 kg e +1,0 a +1,3 de escore no desmame normal; ~+40 kg no parto seguinte; prenhez à IA +12 pontos em 1 de 3 rebanhos (53,3 → 65,3%), prenhez total sem mudança",
+      "cost": "Não informado. Estimativa: a ração do bezerro por ~130 dias (rica em concentrado, 33:67 volumoso:concentrado) é o custo principal; poupa pasto e suplemento da vaca para a seca",
+      "confidence": "média para 'a vaca mantém escore' (3 experimentos, ~1.000 vacas, consistente); baixa-média para 'mais prenhez/lucro' (só 1 de 3 rebanhos, sem custos)"
+     },
+     "nicaragua": {
+      "why": "É ferramenta de seca, não rotina: em Aposentillo, quando a seca se estende e as vacas perdem escore, desmamar cedo protege a vaca (≈50 kg e um ponto de escore) para ela voltar a emprenhar. Precisa de baia, água e boa ração para o bezerro — compare com o custo de suplementar vacas magras. Em La Cruz quase nunca é necessário."
+     },
+     "caveat": "O ganho real — mais prenhez — não apareceu em 2 de 3 rebanhos, e a ração do bezerro (17,5% PB por ~130 dias) não tem custo informado; na seca de Chinandega essa comida pode custar mais que o escore poupado. Vacas Angus mestiças de clima temperado; bezerros Brahman desmamados com 80 dias costumam comer mal e adoecer. Melhor como ferramenta dirigida a primíparas magras.",
+     "trial": "Num ano seco em Aposentillo, desmame cedo (~90–100 dias) os bezerros das 20 vacas mais magras; deixe 20 pares parecidos no normal. Meça escore e peso (ou fita) das vacas todo mês; anote prenhez no toque e peso do bezerro na idade normal de desmame vs custo da ração."
+    },
+    {
+     "finding": "4.805 lactações de vacas Holandês×Gir da Associação Brasileira dos Criadores de Girolando (partos 1993–2003, 6.276 animais no pedigree). Passar de genes Gir puros para Holandês puros soma 2.575 kg de leite por lactação de 305 dias; a heterose (dominância) soma mais 830 kg/305 d — máxima na F1 (½ Holandês) — mas a perda por recombinação custa −548 kg quando mestiços são acasalados entre si. A heterose também encurta o intervalo de partos (−60 dias) e a idade ao primeiro parto (−189 dias).",
+     "impact": {
+      "input": "Usar F1 (½ Holandês × ½ Gir) ou manter alta a heterozigose (rodar touros Holandês e Gir) em vez de acasalar mestiços entre si",
+      "result": "Heterose +830 kg leite/305 d (efeito pleno na F1), −60 d de intervalo de partos, −189 d de idade ao primeiro parto; perda por recombinação −548 kg/305 d em mestiços acasalados entre si",
+      "cost": "Não informado. Estimativa: novilhas F1 custam mais (vacas Gir + sêmen Holandês), mas escolher o sêmen numa rotação quase não custa",
+      "confidence": "baixa-média — base grande com erros-padrão (dominância 830 ± 163 kg), mas observacional, em rebanhos registrados bem manejados; a interação genótipo × ambiente pode reduzir a vantagem Holandês"
+     },
+     "nicaragua": {
+      "why": "Chave para seu plano de leite: o leite vem dos genes Holandês E da heterose. No calor de Aposentillo, mestiças de ½ a 5/8 Holandês são a faixa segura; não acasale F1 × F1 nem Girolando × Girolando sem plano — você perde parte da heterose (≈−550 kg/lactação). Uma rotação simples (touro Gir em vacas ¾, Holandês em vacas ¼–½) mantém a maior parte. Em La Cruz o calor e os parasitas favorecem o lado mais Gir."
+     },
+     "caveat": "Genótipo × ambiente: os +2.575 kg do Holandês vêm de rebanhos registrados do Brasil bem alimentados; em pasto seco duro ou no Caribe quente e úmido com carrapatos, vacas muito Holandês perdem boa parte. Uma rotação mantém só ~2/3 da heterose da F1 e exige IA ou compra de novilhas. Mantenha as vacas em ~½–5/8 Holandês, sobretudo em La Cruz.",
+     "trial": "Anote a fração genética (½, ¾, 5/8…) de cada vaca no livro de ordenha e registre litros/dia uma vez por semana por uma lactação completa mais o intervalo de partos; após um ano compare litros por dia de intervalo de partos por grupo para escolher touros."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Pastejo — Voisin / pastoreio rotacionado (PRV)",
+     "why": "Nunca coberto. O pasto é sua comida mais barata; o pastejo rotacionado define a lotação nas duas fazendas, e em La Cruz, com pasto o ano todo, é onde mais compensa.",
+     "found": "Candidatos encontrados, ainda não abertos: artigo da Revista de Política Agrícola (Embrapa) sobre economia do PRV; estudo de fazenda PRV na Revista Brasileira de Agroecologia (UnB). Buscar antes uma meta-análise de rotacionado vs contínuo para ancorar os números.",
+     "next": "Amanhã: abrir os dois, ficar só com dados de kg PV/ha, lotação ou custo/ha; comparar com meta-análise rotacionado vs contínuo."
+    },
+    {
+     "topic": "Cria de bezerros — bezerros leiteiros/dupla aptidão nos trópicos (ganho, mortalidade, custo)",
+     "why": "Só um dado descritivo até agora (desmame precoce, Argentina). Seu plano de leite depende de criar novilhas de reposição barato; mortalidade e ganho de bezerros é onde fazendas pequenas perdem dinheiro.",
+     "found": "Candidatos encontrados, ainda não abertos: Agronomía Mesoamericana 31(3) (Costa Rica, PDF aberto) sobre cria de bezerros; Agrociencia 43(6) (México) — ambos em espanhol.",
+     "next": "Amanhã: ver qual tem ganho/mortalidade medidos com custo por bezerro; preferir ensaio controlado (quantidade de leite ou sucedâneo vs leite integral)."
+    },
+    {
+     "topic": "Namíbia — adensamento de arbustos, pastagem nativa e capacidade de suporte",
+     "why": "Namíbia tem 0 papers na tabela de regiões. Arbusto invasor tira capacidade de pastejo, como o 'charral'/'tacotal' nos pastos da Nicarágua; custo de limpar vs pasto extra é pergunta insumo → resultado.",
+     "found": "Candidatos encontrados, ainda não abertos: Scientific Reports 2022 (s41598-022-26639-4) e fichas do projeto NamTip (Univ. Potsdam) sobre pastagens da Namíbia.",
+     "next": "Amanhã: abrir o paper da Sci Rep; manter só se der produção de pasto ou capacidade de suporte (ha/UA) antes/depois do raleamento de arbustos, idealmente com custo."
+    }
+   ]
+  }
+ },
+ "prep": [
+  {
+   "topic": "Pasture & grazing systems — Voisin / rotational grazing (PRV)",
+   "why": "Never covered yet. R's grass is his cheapest feed; rotational grazing decides stocking rate at both farms, and La Cruz's year-round growth is where it pays most.",
+   "found": "Candidates found, not yet opened: Embrapa Revista de Política Agrícola article on PRV economics; a Revista Brasileira de Agroecologia PRV farm study (UnB). Look first for a meta-analysis on rotational vs continuous grazing (e.g., Briske/Hawkins) to anchor the numbers.",
+   "next": "Tomorrow: open both, keep only data with kg LW/ha, stocking rate or cost/ha; compare with a rotational-vs-continuous meta-analysis.",
+   "sources": [
+    {
+     "t": "Revista de Política Agrícola (Embrapa) — PRV article",
+     "u": "https://rpa.sede.embrapa.br/RPA/article/download/409/360/901"
+    },
+    {
+     "t": "Revista Brasileira de Agroecologia — PRV study",
+     "u": "https://periodicos.unb.br/index.php/rbagroecologia/article/download/49024/37233/158474"
+    }
+   ]
+  },
+  {
+   "topic": "Calf rearing — dairy/dual-purpose calves in the tropics (gain, mortality, cost)",
+   "why": "Only one descriptive item so far (early weaning, Argentina). R's dairy plan lives or dies on raising replacement heifers cheaply; calf mortality and gain are where small farms lose money.",
+   "found": "Candidates found, not yet opened: Agronomía Mesoamericana 31(3) (Costa Rica, open PDF) on calf rearing; Agrociencia 43(6) (Mexico) — both Spanish, Central America/Mexico.",
+   "next": "Tomorrow: check which has measured ADG/mortality with cost per calf; prefer a controlled trial (milk amount or replacer vs whole milk).",
+   "sources": [
+    {
+     "t": "Agronomía Mesoamericana v31n3 — calf rearing article (PDF)",
+     "u": "https://www.scielo.sa.cr/pdf/am/v31n3/2215-3608-am-31-03-00790.pdf"
+    },
+    {
+     "t": "Agrociencia v43n6 — calf article (PDF)",
+     "u": "https://www.scielo.org.mx/pdf/agro/v43n6/v43n6a4.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Namibia — bush encroachment, rangeland and carrying capacity",
+   "why": "Namibia has 0 papers in the region table. Bush encroachment = woody weeds eating grazing capacity, the same problem as 'charral'/'tacotal' on Nicaraguan pastures; clearing costs vs extra grass is an input → result question.",
+   "found": "Candidates found, not yet opened: Scientific Reports 2022 (s41598-022-26639-4) and NamTip project factsheets (Univ. Potsdam) on Namibian rangelands.",
+   "next": "Tomorrow: open the Sci Rep paper; keep it only if it gives grass yield or carrying capacity (ha/LSU) before/after bush thinning, ideally with cost.",
+   "sources": [
+    {
+     "t": "Scientific Reports 2022 — Namibian rangeland study",
+     "u": "https://www.nature.com/articles/s41598-022-26639-4"
+    },
+    {
+     "t": "NamTip Factsheet 5 (Univ. Potsdam)",
+     "u": "https://uni-potsdam.de/fileadmin/projects/namtip/documents/Factsheets/NamTip_Factsheet__5.pdf"
+    }
+   ]
+  }
+ ]
+}
