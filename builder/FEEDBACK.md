@@ -7,3 +7,4 @@
 - 2026-12-01: Use "tú" with R in Spanish; keep agent names in English. R may send [URGENT] messages that must be answered within the hour (see agents/README.md).
 - 2026-12-02: No open [Builder] issues. Note to self: earlier lessons' Spanish used "usted" — from now on always "tú" (agents/README.md).
 - 2026-12-02: [RUN] #4 — R's standing order: every day do 3 pre-research items for the next day's lesson (builder/PREP.md + `prep` in the lesson JSON). Start each run by using yesterday's open PREP items.
+- 2026-12-03: No open [Builder] issues. Note: Wikimedia Commons and SINSA category/search pages unreachable from the run; used CC BY Flickr photos (license read on each page) and SINSA product pages found via search.

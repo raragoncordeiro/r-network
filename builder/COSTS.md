@@ -15,6 +15,11 @@
 | Marine PU varnish Marine Thane (Lanco) | 1 gal | C$2,409.58 | sinsa.com.ni | 2026-12-02 |
 | Barniz marino transparente (Sur) | size not shown | C$1,254.06 (sale, was C$1,791.52) | sinsa.com.ni | 2026-12-02 |
 | Varnish category range (Sur, Lanco; 144 items) | various | C$359–3,219 | sinsa.com.ni | 2026-12-02 |
+| Marine varnish Value transparente (Lanco) | 1 gal | C$1,669.00 | sinsa.com.ni | 2026-12-03 |
+| Exterior wood stain Duro Tint (Sur), black matte | size not shown | C$869.00 | sinsa.com.ni | 2026-12-03 |
+| Exterior wood finish Laro Max (Sur), satin | size not shown | C$3,218.02 (sale, was C$4,049.00) | sinsa.com.ni | 2026-12-03 |
+| Lanco wood stain coverage (brochure, PR) | per gal | 650 ft² 1st coat / 850 ft² 2nd (~60 / ~79 m²) | lancopaints.com brochure | 2026-12-03 |
+| Stainless ball-bearing hinge 4"×4" (Best Value), grade not stated | 2 pcs | C$529.00 | sinsa.com.ni | 2026-12-03 |
 | Exchange rate (app setting) | C$ per US$ | 36.62 | R∞ app default | 2026-12-01 |
 
 To find (searched 2026-12-01, no reliable public price found yet): heartwood teak vs cedro per pulgada, guanacaste/cenízaro slabs; also cement bag, zinc roofing sheet, cedro/laurel per board-foot (pulgada), lime bag, clay roof tile, day labor (albañil, ayudante, carpintero) — Chinandega and Caribbean side.

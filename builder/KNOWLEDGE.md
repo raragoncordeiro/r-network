@@ -40,7 +40,16 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 ## Layout & house form
 
 ## Finishes
-- Exterior finish service life (USDA FPL, Knaebe 2013): paint 7+ yrs, solid stain 3–7, semitransparent stain 3–8, clear varnish 1–2 yrs in full sun, water-repellent preservative 1–2, water repellent 6–12 months. UV absorbers may only double a clear finish's life; pigments greatly extend mildewcide life. Plain linseed oil excludes 0% of moisture (AH 647 table). [FPL FinishLine; UC ANR ch. 15] (prep for 2026-12-03)
+- Exterior finish service life (USDA FPL, Knaebe 2013): paint 7+ yrs, solid stain 3–7, semitransparent stain 3–8, clear varnish 1–2 yrs in full sun, water-repellent preservative 1–2, water repellent 6–12 months. UV absorbers may only double a clear finish's life; pigments greatly extend mildewcide life. Plain linseed oil excludes 0% of moisture (AH 647 table). [FPL FinishLine; UC ANR ch. 15]
+- Clear coatings fail because UV + visible light pass the film and degrade lignin in the wood surface beneath it → film delaminates on dead fibres, then water and staining fungi enter. Most clears fail <2 yrs in temperate climates; "failure within a year frequently occurs in tropical climates". Tropical trials: Brazil clear PU failed on window joints in 10 months; Paraná pine 3-coat PU 60–70% damaged at 12 months; India (Bangalore) 2-coat PU on rubberwood failed at 6 months; Malaysia kempas poor adhesion at 18 months. Film thickness 51–152 µm made little difference (silicone clear). Clears not recommended outdoors "unless regular and costly maintenance is carried out". [Evans et al. 2015, Coatings 5:830]
+- Chile 17-finish trial: clear varnishes failed fastest, below pigmented stains and opaque films → outdoors, pigment = UV shield. Penetrating stains fade instead of peeling, so recoating needs no stripping. [Evans et al. 2015; FPL Knaebe 2013]
+- Mildew needs moisture first, then warmth: ideal ~20–30°C (= Nicaragua year-round); feeds on starches, sugars, proteins and some oils in paint systems. Latex generally more mildew-resistant than alkyd; zinc oxide is mildew-static. Kill mildew before refinishing or it grows through the new coat: 3 qt water + 1 qt bleach + ≤¼ cup ammonia-free detergent, 10–15 min, scrub, rinse; no TSP (phosphate feeds mildew); never mix bleach with ammonia. [J. Coatings Technology, Mar 1999]
+- Practical Sailor 2-yr Florida teak test (18 finishes, south 45°): 2-part Awlwood kept most gloss/colour; tinted/synthetic (Cetol) best colour; 1-part spar (Pettit, Epifanes) good gloss → if varnish is a must, use 2-part or tinted, under shade, recoat at first dulling. [Practical Sailor]
+- Oil-based stain/varnish/oil rags release heat as they dry and can self-ignite in a pile: dry flat outdoors, or store in a closed metal can covered with water + detergent. [Mass.gov]
+
+## Metals & fasteners
+- Salt spray in air drops drastically between ~90 and 900 m (300–3,000 ft) from the shoreline (Simpson Strong-Tie); corrosion is highest within 400–600 m and rises exponentially within the closest 50–200 m (IMOA). Type 316 stainless beats 304 in coastal, high-chloride air; stainless costs 5–10× galvanized. [seblog.strongtie.com; imoa.info] (prep for 2026-12-04)
+- Timber pH 3.5–7.0; <4.0 can attack iron, steel, zinc (oak 3.4–3.9, western red cedar 3.5). Below ~18% MC metal corrosion very limited, >20% risk rises sharply. Copper-treated timber (ACQ) ≈4× mild-steel corrosion vs CCA. [BRANZ — Why timber eats metal] (prep for 2026-12-04)
 
 ## Regional techniques (by country)
 | Country / region | Technique | Why it works | Fit for Nicaragua |
@@ -49,6 +58,7 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 | Puerto Rico (USDA / UPR Mayagüez) | Small solar kiln sized 1 ft² collector per 10 bf | Sun heat + fans dry beyond what humid air allows | Adapt — Pacific first; Caribbean needs more collector/fans |
 | Australia (tropical Qld) | Specify timber by durability class (AS 5604), heartwood only | Turns "good wood" into a number of years per exposure | Build — use the class table when choosing species per job |
 | Europe / colonial Latin America (traditional joinery) | Drawbored (pegged) mortise-and-tenon with floating frame-and-panel doors | Mechanical lock doesn't depend on glue; panel moves freely with the seasons | Build — ideal for both sites; pegs must be heartwood |
+| Brazil / India / Malaysia / Chile (clear-coat field trials) | Outdoors: pigmented stains/opaque films instead of clear varnish | Pigment blocks UV at the surface; clears failed in 6–18 months in these trials | Build — both sites; varnish only under deep shade |
 
 ## Open questions to research next
 - Seasonal EMC swing at each site: measured monthly RH for Chinandega (INETER) → dry-season vs rainy-season EMC, and how much clearance a 90 cm door needs.
@@ -61,4 +71,6 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Legal sourcing of guanacaste/cenízaro in Nicaragua (INAFOR permits) and typical slab prices.
 - Container sizes + test class (EN 204 D3/D4?) of SINSA glues Pegaforte D3 and Grip Bond 4; is resorcinol (e.g. Cascophen) or marine epoxy sold in Nicaragua, and at what price?
 - Measured surface temperature of dark vs light wooden doors in Chinandega sun (does it reach the 60°C+ where PVA glue softens?).
-- Tropical exterior-finish exposure data (Puerto Rico, IPT Brazil, Australia) — does varnish last <1 yr at 12°N? Mildewcides sold in Nicaragua.
+- Which Nicaraguan exterior stains contain a mildewcide/fungicide and pigment (Sur Duro Tint, Laro Max: base, container size, TDS)? Container size of Duro Tint for C$/m².
+- Recoat interval of pigmented stain measured in the tropics (Puerto Rico, Costa Rica, Brazil IPT) — is the USDA 3–8 yrs really 2–3 at 12°N?
+- pH of teak, caoba, cedro, guanacaste (fastener corrosion); 316 vs 201 stainless hinges sold in Nicaragua.
