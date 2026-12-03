@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-03",
+ "hook": "Hey R, no clean house deal today: the 197 'exits' are mostly two agents pulling 140 listings, not sales. Best honest price: Loma de Santo Domingo, 4 bd on 350 m² with a 900 m² lot, $290k (28% under same-size $/m², inside the $207–305k cost to rebuild). For the orphanage, call the Veracruz 6 bd / 4.5 ba at $180k (22% under same-size Veracruz).",
+ "deals": [
+  {
+   "id": "33328208",
+   "title": "House in Loma de Santo Domingo — 4 bd / 4 ba, 350 m² on a 900 m² lot",
+   "cat": "casas",
+   "loc": "Loma de Santo Domingo, Managua",
+   "price": 290000,
+   "metric": "27.7% below same-size Santo Domingo houses ($829/m² vs median $1,146, n=80 at 280–437 m²); 27.5% below the ½–2× band ($1,143, n=193)",
+   "value": "Comps (same-size IQR $943–1,469/m²) $330k–514k, median $401k · land+build $207k–305k (land $89.8/m² × 900 + $450–800/m² × 350 × 0.8 — estimate)",
+   "why": "New since Dec 1, one seller, no copy found in Santo Domingo. Built area and lot are given separately and the ask sits inside replacement cost — the most honest Santo Domingo price I see today.",
+   "bear": "$290k sits at the low end of the same-size 4-bd cluster (mostly $289–330k, floor $260k; two \"Estancia de Santo Domingo\" 352 m² posts ask $289k), so it is a fair price and a negotiation anchor, not a steal. The seller is a bulk poster (74 listings); he posted a 240 m² house at the same $290k the same day.",
+   "risk": 3,
+   "verify": [
+    "Exact residencial and address — is it the $289k Estancia house (32116413 / 32518614) under another name?",
+    "Confirm 350 m² is built area and 900 m² the lot (m², not varas²)",
+    "Escritura + libertad de gravamen"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/house-for-sale-in-loma-de-santo-domingo/33328208",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/32/82/08/33328208_cc9e8e"
+  }
+ ],
+ "orphanage": [
+  {
+   "id": "31745882",
+   "title": "\"Huge house in Veracruz\" — 6 bd / 4.5 ba, 317.8 m²",
+   "cat": "casas",
+   "loc": "Veracruz (Carretera a Masaya), Managua",
+   "price": 180000,
+   "metric": "Priced ≤$180k, so compared by price (R's rule): 21.6% below same-size Veracruz houses (median price $229.5k, n=14 at 254–397 m², deduped); by $/m² it is ~18% below ($566 vs $693/m²)",
+   "value": "$30k per bedroom · comps ≈ $229.5k · rent by m² ($6.48 × 318 ≈ $2,060/mo, 1.1%) vs 4-bd rent ($1,500, 0.83%) → yellow",
+   "why": "Six bedrooms and 4.5 baths for $180k in a gated-residential zone 15 min from Managua: room for 10–14 kids plus staff without building. Single private seller, ad says \"GANGA\".",
+   "bear": "Listed for months (31.7M id) with no price cut, and 6 bedrooms in 318 m² means small rooms. A near-identical RE/MAX house in Dolores, Carazo (32940094: 318 m², 6 bd, $184.6k) may be a coincidence — compare photos.",
+   "risk": 2,
+   "verify": [
+    "Built vs lot m², age and repairs needed",
+    "Rule out a cross-post with Dolores 32940094",
+    "Title, and flood/cauce exposure in the residencial"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-enorme-en-veracruz-en-ganga/31745882",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/74/58/82/31745882_aa2fc3"
+  },
+  {
+   "id": "32230726",
+   "title": "Quinta at km 11 Carretera a Masaya — 11 bd / 8 ba per this ad (6 bd / 5 ba per other copies)",
+   "cat": "casas",
+   "loc": "Km 11 Carretera a Masaya",
+   "price": 190000,
+   "metric": "≥6-bd houses in Carretera a Masaya + Veracruz: median $250k (n=11) → 24% below; $17.3k per bedroom if 11 bd, $31.7k if 6 bd",
+   "value": "No m² on any of 5 copies — value cannot be checked by $/m² · land+build: unknown until lot size is known",
+   "why": "A quinta (house with grounds) at km 11 is the classic orphanage layout: rooms, yard and road access between Managua and Masaya, for less than a standard 4-bd in Santo Domingo.",
+   "bear": "The same quinta is posted 5 times at $190k by one brokerage (AP-/NO-/DG-/MZ- prefixes): 2 copies say 11 bd/8 ba, 3 say 6 bd/5 ba; no size anywhere, and this brokerage keeps \"sold\" ads active. It may be smaller, or already sold.",
+   "risk": 4,
+   "verify": [
+    "Real bedrooms/baths, built m² and lot m²",
+    "Is it still available?",
+    "Escritura (not derechos/posesión)"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/ap-selling-fifth-in-masaya-road-km-11/32230726",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/23/07/26/32230726_b343b704dbaf49fb2bdac30acde9f8a4-9c50d64"
+  }
+ ],
+ "fincas": [
+  {
+   "id": "31662439",
+   "title": "Finca in Villa El Carmen — 50.1 mz",
+   "cat": "fincas",
+   "loc": "Villa El Carmen (Villa Carlos Fonseca), Managua",
+   "price": 200000,
+   "metric": "$3,993/mz (350,000 m² = 50.1 mz). In line with local big fincas: Nagarote 62.5 mz $3,969, Mateare 107 mz $3,261, Mateare 650 mz $3,144, Nagarote 86 mz $2,595/mz. The national 20–100 mz band ($10,099, n=32) is Pacific/Carazo-weighted — not a discount",
+   "value": "Local comps $2.6k–4.0k/mz → $130k–200k for 50 mz · productive value: unknown until water is known",
+   "why": "Fair-priced cattle-size block ~40 km from Managua, the same price per manzana as Nagarote/Mateare but closer to the city market for milk.",
+   "bear": "The ad title says nothing about water, road or pasture, and the id is months old. In the dry Pacific plain, a finca without a well is a rainy-season-only pasture.",
+   "risk": 3,
+   "verify": [
+    "Water source (well with flow test, river) and rainy-season road",
+    "Escritura, not reforma-agraria land",
+    "Map: distance to the paved road, slope"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-en-villa-el-carmen/31662439",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/66/24/39/31662439_5e99a8"
+  },
+  {
+   "id": "31038521",
+   "title": "Finca in Juigalpa, Chontales — 21.2 mz",
+   "cat": "fincas",
+   "loc": "Juigalpa, Chontales",
+   "price": 168000,
+   "metric": "$7,928/mz (148,052 m² = 21.2 mz); 21% below the national 20–100 mz band ($10,099, n=32) — but 0 independent Chontales comps in the data",
+   "value": "Band comps ≈ $214k · local Chontales comps: none — to research (prep item)",
+   "why": "Chontales is Nicaragua's cattle and dairy heartland (Juigalpa = milk and cheese hub); a small finca near the city is the cheapest way to test the dairy idea close to buyers.",
+   "bear": "The only \"comp\" is its own copy in terrenos (32900851, 21.0 mz, $166,640). Chontales land is usually cheaper than the Pacific, so the 21% \"discount\" may be zero. \"0511\" is a reference code, not a feature.",
+   "risk": 3,
+   "verify": [
+    "Local $/mz from Chontales agents before any offer",
+    "Water (río, quebrada, pozo) and all-season road",
+    "Survey area (148,052 vs 146,838 m² between copies) + escritura"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/sell-finca-in-juigalpa-chontales-0511/31038521",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/03/85/21/31038521_b69fa4"
+  }
+ ],
+ "market": [
+  {
+   "headline": "197 listings left today — 140 of them (71%) were two agents pulling their portfolios, not sales",
+   "detail": "Exits by category: casas 65, house rentals 64, terrenos 20, apartment rentals 17, locales 14. Carlos Ramos (95: 44 house rentals, 34 casas, 17 other) and INVERNIC (45: 17 casas, 12 terrenos, 16 other) account for 140 of the 197; only 3 of their listings are still active → an agent leaving the portal. Real exits ≈ 57. Casas 5,434 → 5,410 (−0.4% d/d), 41 new; median ask flat at $210,000, $868.68/m². House rentals 2,541 → 2,504. Fincas 306 → 305, 0 new fincas today (3 on Dec 2). [data/history.json, data/market.json]"
+  },
+  {
+   "headline": "Price moves: San Juan del Sur Bosques del Mar house $219k → $189k (−13.7%); Altamira cut 3 days running",
+   "detail": "The 229 m² 4-bd house in Bosques del Mar (near Playa Marsella) is listed at $219k by 3 agents (30927482, 32524831, 32926368) and reappeared at $189k in 2 new posts (33339585, 33335069) — a real cut on a long-listed house, not the \"38% below\" the barrio median suggests (SJDS medians are inflated by ocean-view villas). Altamira 4-bd 33324883: $235k → $230k → $215k (−8.5%, tag \"Opportunity\"), still above Altamira same-size median $193.5k (n=8). Carretera Norte $73k → $71.5k on 3 copies = 1 house. Up: Santo Domingo pre-construction 31168169 $230k → $270k (+17%). Rentals: El Mirador $1,100 → $850, Mercado Oriental local $10,000 → $6,900."
+  },
+  {
+   "headline": "Lesson: a Santo Domingo \"1,762.5 m² lot\" for $315k is probably varas²",
+   "detail": "33334526 (400 m², 4 bd, $315k) looked 30% below same-size $/m², but it is one house posted ~10 times at $315k (Gabanic ×8, Jelka 31692810) for months, possibly also BMD 22676662 at $300k. Only the new copy claims 1,762.5 m² of lot — that land alone would be worth ~$158k at $89.8/m². In varas² it is 1,231 m² (1 vara² ≈ 0.6987 m²). Dropped as a deal; if you like it, open at $300k."
+  },
+  {
+   "headline": "Income play to watch: Bosques de Altamira house + 3 independent apartments, $160k → $155k",
+   "detail": "33332971, 207 m² on 212 m², tag \"motivado\", cut $5k in a day. 3 small units at $350–450/mo ≈ $1,050–1,350/mo → 0.68–0.87% gross (yellow; Managua 1-bd median rent $550, n=55). Priced ≤$180k, so compared by price (R's rule): 20% below Altamira same-size median price $193.5k (n=8) but only 12% below the ½–2× median $176k (n=20) → fails my both-bands deal test (by $/m² it would pass: ~23–24% below)."
+  },
+  {
+   "headline": "Photos of exits: 196/197 kept today (99.5%); 7-day 238/308 (77%)",
+   "detail": "69 of the 70 missing photos are from the Nov 30 first-day exits (robot artifact); only 1 exit since Dec 1 lost its photo. The photo host is blocked from my run, so I could not test whether Encuentra24 deletes photos of removed ads."
+  },
+  {
+   "headline": "My record: 24 picks, 1 hit, 0 misses — hit rate 100% (only 1 pick has exited; R has rated 0 so far)",
+   "detail": "Only pick that left: Villa Fontana $185k (32454725), flagged Dec 1, gone within 2 days. All 18 others active, no price changes. Rate picks 👍/👎 in the app so I learn your taste."
+  }
+ ],
+ "watch": "Tomorrow: do the 140 Carlos Ramos / INVERNIC listings come back under new ids? If they do, 'new listings' will spike for no reason — I will dedupe against data/agents/broker/pulled.json. Also: if the Bosques del Mar house drops below $180k, it becomes a real beach-town deal (4-bd neighbours asked $299–319k). Before visiting any house, confirm the lot is in m², not varas².",
+ "filet": [],
+ "prep": [
+  {
+   "topic": "Varas² vs m²: catch lot sizes and prices in the wrong unit",
+   "why": "Today's Santo Domingo \"1,762.5 m² lot\" was probably varas²; a unit error can fake a 30% discount.",
+   "found": "1 manzana = 10,000 varas² ≈ 6,987 m², so 1 vara² ≈ 0.6987 m² (Wikipedia: Manzana; Nicaraguan units). Agents quote land per vara² (e.g. Nindirí land at $15.96/vara² on Encuentra24). The robot converts some correctly (32064897: 149,310 vr² → 104,329 m²), but that same listing shows $5,225,855 for 14.9 mz = $350k/mz — almost surely córdobas (≈ $142.7k, $9.6k/mz).",
+   "next": "Tomorrow: flag every lot/m² that is ≥1.3× the barrio norm and test ×0.6987; flag fincas/terrenos > $100k/mz outside Managua as possible C$.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manzana_(unit)",
+    "https://en.wikipedia.org/wiki/Nicaraguan_units_of_measurement",
+    "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-lotes-y-terrenos/terreno-en-nindiri-a-15-96-la-vara/32798780"
+   ]
+  },
+  {
+   "topic": "Bosques del Mar (SJDS) benchmark for the $189k house",
+   "why": "The $219k → $189k cut is the best beach-town price move this week; I need the development's own comps, HOA and water.",
+   "found": "Search shows another Bosques del Mar 4-bd listed at \"USD 319,000 reduced to USD 299,000\" (Encuentra24 32349867, not in today's robot data) and a \"Villas Marsella in Bosques del Mar\" project (NicaraguaMLS, Aurora Beachfront PDF). So 4-bd houses there asked $299–319k vs this one at $189k (smaller, 229 m²).",
+   "next": "Tomorrow: pull every robot listing mentioning Bosques del Mar / Sea Forests / Marsella, compute $/m², and note HOA/water if any ad states it.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/beautiful-four-bedroom-property-in-bosques-del-mar-san-juan-del-sur-usd-319-000-reduced-to-usd-299-000/32349867",
+    "https://www.nicaraguamls.com/?p=53147",
+    "https://www.aurorabeachfront.com/nicaraguarealestate/property/files/villa-marsella-at-bosques-del-mar.pdf"
+   ]
+  },
+  {
+   "topic": "Pulled portfolios: will Carlos Ramos / INVERNIC listings come back?",
+   "why": "140 exits in one day from 2 agents would distort exit counts and \"days to sell\"; if they return under new ids, the robot will count them as new.",
+   "found": "Saved the 140 ids in data/agents/broker/pulled.json (last seen 2026-12-02). Only 3 of their listings remain active. Chontales $/mz benchmark (for the Juigalpa finca) not found yet: web search gives only listing pages (discovernica.com Chontales fincas) without prices in the snippet.",
+   "next": "Tomorrow: match new listings vs pulled ids by title+price+m²; exclude these 140 from exit-rate stats; keep hunting a Chontales $/mz source (agents, MAG/IICA).",
+   "sources": [
+    "data/agents/broker/pulled.json",
+    "https://en.discovernica.com/real-estate-nicaragua-sale-of-se-vende-finca-productiva-en-el-departamento-de-chontales--in-chontales-id-14775.html"
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hey R, hoy no hay una oportunidad limpia en casas: las 197 'salidas' son sobre todo dos agentes retirando 140 anuncios, no ventas. El precio más honesto: Loma de Santo Domingo, 4 hab. en 350 m² con lote de 900 m², $290k (28% bajo el $/m² del mismo tamaño, dentro del costo de reconstruir de $207–305k). Para el orfanato, llama por la casa de Veracruz de 6 hab. / 4.5 baños a $180k (22% bajo Veracruz del mismo tamaño).",
+   "deals": [
+    {
+     "id": "33328208",
+     "title": "Casa en Loma de Santo Domingo — 4 hab. / 4 baños, 350 m² en lote de 900 m²",
+     "metric": "27.7% bajo casas del mismo tamaño en Santo Domingo ($829/m² vs mediana $1,146, n=80 de 280–437 m²); 27.5% bajo la banda ½–2× ($1,143, n=193)",
+     "value": "Comparables (rango intercuartil mismo tamaño $943–1,469/m²) $330k–514k, mediana $401k · terreno+construcción $207k–305k (terreno $89.8/m² × 900 + $450–800/m² × 350 × 0.8 — estimado)",
+     "why": "Nueva desde el 1 de diciembre, un solo vendedor, sin copias en Santo Domingo. Trae m² construidos y lote por separado y el precio cae dentro del costo de reposición — el precio más honesto que veo hoy en Santo Domingo.",
+     "bear": "$290k está en la parte baja del grupo de casas de 4 hab. del mismo tamaño (casi todas $289–330k, piso $260k; dos anuncios de 352 m² en \"Estancia de Santo Domingo\" piden $289k), así que es precio justo y ancla para negociar, no una ganga. El vendedor publica en masa (74 anuncios); el mismo día subió una casa de 240 m² al mismo $290k.",
+     "verify": [
+      "Residencial y dirección exacta — ¿es la casa de Estancia a $289k (32116413 / 32518614) con otro nombre?",
+      "Confirma que 350 m² son construidos y 900 m² el lote (m², no varas²)",
+      "Escritura + libertad de gravamen"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "31745882",
+     "title": "\"Casa enorme en Veracruz\" — 6 hab. / 4.5 baños, 317.8 m²",
+     "metric": "Cuesta ≤$180k, así que se compara por precio (tu regla): 21.6% bajo casas del mismo tamaño en Veracruz (precio mediano $229.5k, n=14 de 254–397 m², sin duplicados); por $/m² queda ~18% abajo ($566 vs $693/m²)",
+     "value": "$30k por habitación · comparables ≈ $229.5k · renta por m² ($6.48 × 318 ≈ $2,060/mes, 1.1%) vs renta de 4 hab. ($1,500, 0.83%) → amarillo",
+     "why": "Seis habitaciones y 4.5 baños por $180k en zona de residenciales a 15 min de Managua: espacio para 10–14 niños más personal sin construir. Vendedor particular, el anuncio dice \"GANGA\".",
+     "bear": "Lleva meses publicada (ID 31.7M) sin rebaja, y 6 habitaciones en 318 m² son cuartos pequeños. Hay una casa casi idéntica de RE/MAX en Dolores, Carazo (32940094: 318 m², 6 hab., $184.6k) — puede ser coincidencia, compara fotos.",
+     "verify": [
+      "m² construidos vs lote, antigüedad y reparaciones",
+      "Descartar que sea la misma de Dolores 32940094",
+      "Escritura y riesgo de inundación/cauce en el residencial"
+     ]
+    },
+    {
+     "id": "32230726",
+     "title": "Quinta en km 11 Carretera a Masaya — 11 hab. / 8 baños según este anuncio (6 hab. / 5 baños según otras copias)",
+     "metric": "Casas de ≥6 hab. en Carretera a Masaya + Veracruz: mediana $250k (n=11) → 24% abajo; $17.3k por habitación si son 11, $31.7k si son 6",
+     "value": "Ninguna de las 5 copias trae m² — no se puede valorar por $/m² · terreno+construcción: desconocido hasta saber el lote",
+     "why": "Una quinta en el km 11 es el formato clásico de orfanato: cuartos, patio y acceso entre Managua y Masaya, por menos que una casa normal de 4 hab. en Santo Domingo.",
+     "bear": "La misma quinta aparece 5 veces a $190k de una sola agencia (prefijos AP-/NO-/DG-/MZ-): 2 copias dicen 11 hab./8 baños, 3 dicen 6 hab./5 baños; ninguna trae tamaño y esa agencia deja activos anuncios \"vendidos\". Puede ser más pequeña o estar vendida.",
+     "verify": [
+      "Habitaciones/baños reales, m² construidos y del lote",
+      "¿Sigue disponible?",
+      "Escritura (no derechos/posesión)"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "31662439",
+     "title": "Finca en Villa El Carmen — 50.1 mz",
+     "metric": "$3,993/mz (350,000 m² = 50.1 mz). En línea con fincas grandes locales: Nagarote 62.5 mz $3,969, Mateare 107 mz $3,261, Mateare 650 mz $3,144, Nagarote 86 mz $2,595/mz. La banda nacional de 20–100 mz ($10,099, n=32) la suben el Pacífico y Carazo — no es descuento",
+     "value": "Comparables locales $2.6k–4.0k/mz → $130k–200k por 50 mz · valor productivo: desconocido hasta saber del agua",
+     "why": "Bloque de tamaño ganadero a precio justo, a ~40 km de Managua: mismo precio por manzana que Nagarote/Mateare pero más cerca del mercado de leche de la ciudad.",
+     "bear": "El título no dice nada de agua, camino ni pastos, y el ID tiene meses. En la llanura seca del Pacífico, una finca sin pozo es pasto solo de invierno.",
+     "verify": [
+      "Fuente de agua (pozo con prueba de caudal, río) y camino en invierno",
+      "Escritura, que no sea tierra de reforma agraria",
+      "Mapa: distancia a la carretera pavimentada, pendiente"
+     ]
+    },
+    {
+     "id": "31038521",
+     "title": "Finca en Juigalpa, Chontales — 21.2 mz",
+     "metric": "$7,928/mz (148,052 m² = 21.2 mz); 21% bajo la banda nacional de 20–100 mz ($10,099, n=32) — pero 0 comparables independientes de Chontales en los datos",
+     "value": "Comparables de banda ≈ $214k · comparables locales de Chontales: ninguno — a investigar (pre-investigación)",
+     "why": "Chontales es la cuna ganadera y lechera de Nicaragua (Juigalpa = centro de leche y queso); una finca pequeña cerca de la ciudad es la forma más barata de probar la idea de lechería cerca de compradores.",
+     "bear": "El único \"comparable\" es su propia copia en terrenos (32900851, 21.0 mz, $166,640). La tierra en Chontales suele ser más barata que en el Pacífico, así que el \"descuento\" de 21% puede ser cero. \"0511\" es un código de referencia, no una característica.",
+     "verify": [
+      "$/mz local con agentes de Chontales antes de ofertar",
+      "Agua (río, quebrada, pozo) y camino todo el año",
+      "Área medida (148,052 vs 146,838 m² entre copias) + escritura"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Hoy salieron 197 anuncios — 140 (71%) fueron dos agentes retirando su cartera, no ventas",
+     "detail": "Salidas por categoría: casas 65, casas en renta 64, terrenos 20, aptos en renta 17, locales 14. Carlos Ramos (95: 44 casas en renta, 34 casas, 17 otros) e INVERNIC (45: 17 casas, 12 terrenos, 16 otros) suman 140 de 197; solo 3 de sus anuncios siguen activos → un agente que dejó el portal. Salidas reales ≈ 57. Casas 5,434 → 5,410 (−0.4% d/d), 41 nuevas; mediana plana en $210,000, $868.68/m². Casas en renta 2,541 → 2,504. Fincas 306 → 305, 0 fincas nuevas hoy (3 el 2 dic). [data/history.json, data/market.json]"
+    },
+    {
+     "headline": "Movimientos de precio: casa en Bosques del Mar (San Juan del Sur) $219k → $189k (−13.7%); Altamira rebaja 3 días seguidos",
+     "detail": "La casa de 229 m² y 4 hab. en Bosques del Mar (cerca de Playa Marsella) la publican 3 agentes a $219k (30927482, 32524831, 32926368) y apareció a $189k en 2 anuncios nuevos (33339585, 33335069) — rebaja real en una casa con mucho tiempo en venta, no el \"38% bajo\" que sugiere la mediana del barrio (las medianas de SJDS las inflan villas con vista al mar). Altamira 4 hab. 33324883: $235k → $230k → $215k (−8.5%, etiqueta \"Opportunity\"), aún sobre la mediana de Altamira mismo tamaño $193.5k (n=8). Carretera Norte $73k → $71.5k en 3 copias = 1 casa. Subió: preventa en Santo Domingo 31168169 $230k → $270k (+17%). Rentas: El Mirador $1,100 → $850, local en el Mercado Oriental $10,000 → $6,900."
+    },
+    {
+     "headline": "Lección: un \"lote de 1,762.5 m²\" en Santo Domingo por $315k probablemente son varas²",
+     "detail": "33334526 (400 m², 4 hab., $315k) parecía 30% bajo el $/m² del mismo tamaño, pero es una casa publicada ~10 veces a $315k (Gabanic ×8, Jelka 31692810) desde hace meses, quizá también BMD 22676662 a $300k. Solo la copia nueva dice 1,762.5 m² de lote — ese terreno solo valdría ~$158k a $89.8/m². En varas² son 1,231 m² (1 vara² ≈ 0.6987 m²). La saqué de oportunidades; si te gusta, abre en $300k."
+    },
+    {
+     "headline": "Jugada de renta a vigilar: casa + 3 apartamentos independientes en Bosques de Altamira, $160k → $155k",
+     "detail": "33332971, 207 m² en 212 m², etiqueta \"motivado\", bajó $5k en un día. 3 unidades pequeñas a $350–450/mes ≈ $1,050–1,350/mes → 0.68–0.87% bruto (amarillo; renta mediana de 1 hab. en Managua $550, n=55). Cuesta ≤$180k, así que se compara por precio (tu regla): 20% bajo el precio mediano de Altamira del mismo tamaño $193.5k (n=8) pero solo 12% bajo la mediana ½–2× $176k (n=20) → no pasa mi prueba de las dos bandas (por $/m² sí pasaría: ~23–24% abajo)."
+    },
+    {
+     "headline": "Fotos de salidas: 196/197 conservadas hoy (99.5%); 7 días 238/308 (77%)",
+     "detail": "69 de las 70 fotos que faltan son de las salidas del primer día (30 nov, artefacto del robot); solo 1 salida desde el 1 dic perdió su foto. El servidor de fotos está bloqueado desde mi corrida, así que no pude probar si Encuentra24 borra fotos de anuncios retirados."
+    },
+    {
+     "headline": "Mi récord: 24 picks, 1 acierto, 0 fallos — tasa 100% (solo 1 pick ha salido; R aún no ha calificado ninguno)",
+     "detail": "Único pick que salió: Villa Fontana $185k (32454725), marcado el 1 dic, se fue en 2 días. Los otros 18 siguen activos, sin cambios de precio. Califica los picks 👍/👎 en la app para que aprenda tu gusto."
+    }
+   ],
+   "watch": "Mañana: ¿vuelven los 140 anuncios de Carlos Ramos / INVERNIC con IDs nuevos? Si vuelven, los 'nuevos anuncios' se dispararán sin razón — los voy a deduplicar contra data/agents/broker/pulled.json. También: si la casa de Bosques del Mar baja de $180k, se vuelve una oportunidad real de playa (vecinas de 4 hab. pedían $299–319k). Antes de visitar cualquier casa, confirma que el lote está en m², no en varas².",
+   "prep": [
+    {
+     "topic": "Varas² vs m²: detectar lotes y precios en la unidad equivocada",
+     "why": "El \"lote de 1,762.5 m²\" de hoy en Santo Domingo probablemente eran varas²; un error de unidad puede fingir un 30% de descuento.",
+     "found": "1 manzana = 10,000 varas² ≈ 6,987 m², así que 1 vara² ≈ 0.6987 m² (Wikipedia: Manzana; unidades de Nicaragua). Los agentes cotizan terreno por vara² (p. ej. terreno en Nindirí a $15.96/vara² en Encuentra24). El robot convierte bien algunos (32064897: 149,310 vr² → 104,329 m²), pero ese mismo anuncio muestra $5,225,855 por 14.9 mz = $350k/mz — casi seguro córdobas (≈ $142.7k, $9.6k/mz).",
+     "next": "Mañana: marcar todo lote/m² ≥1.3× la norma del barrio y probar ×0.6987; marcar fincas/terrenos > $100k/mz fuera de Managua como posibles C$."
+    },
+    {
+     "topic": "Referencia de Bosques del Mar (SJDS) para la casa de $189k",
+     "why": "La rebaja $219k → $189k es el mejor movimiento de precio de playa esta semana; necesito comparables del propio proyecto, cuota de mantenimiento y agua.",
+     "found": "La búsqueda muestra otra casa de 4 hab. en Bosques del Mar a \"USD 319,000 rebajada a USD 299,000\" (Encuentra24 32349867, no está en los datos del robot hoy) y un proyecto \"Villas Marsella en Bosques del Mar\" (NicaraguaMLS, PDF de Aurora Beachfront). O sea, casas de 4 hab. ahí pedían $299–319k vs esta a $189k (más pequeña, 229 m²).",
+     "next": "Mañana: sacar todo anuncio del robot que mencione Bosques del Mar / Sea Forests / Marsella, calcular $/m² y anotar cuota y agua si algún anuncio lo dice."
+    },
+    {
+     "topic": "Carteras retiradas: ¿volverán los anuncios de Carlos Ramos / INVERNIC?",
+     "why": "140 salidas en un día de 2 agentes distorsionan el conteo de salidas y los \"días para vender\"; si vuelven con IDs nuevos, el robot los contará como nuevos.",
+     "found": "Guardé los 140 IDs en data/agents/broker/pulled.json (vistos por última vez el 2026-12-02). Solo 3 de sus anuncios siguen activos. Referencia de $/mz en Chontales (para la finca de Juigalpa) aún no encontrada: la búsqueda solo da páginas de anuncios (fincas en Chontales de discovernica.com) sin precio en el extracto.",
+     "next": "Mañana: cruzar anuncios nuevos con los IDs retirados por título+precio+m²; excluir estos 140 de la tasa de salida; seguir buscando una fuente de $/mz en Chontales (agentes, MAG/IICA)."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, hoje não há oportunidade limpa em casas: as 197 'saídas' são quase todas dois corretores retirando 140 anúncios, não vendas. O preço mais honesto: Loma de Santo Domingo, 4 quartos em 350 m² com lote de 900 m², $290k (28% abaixo do $/m² do mesmo tamanho, dentro do custo de reconstruir de $207–305k). Para o orfanato, ligue pela casa de Veracruz com 6 quartos / 4,5 banheiros a $180k (22% abaixo de Veracruz do mesmo tamanho).",
+   "deals": [
+    {
+     "id": "33328208",
+     "title": "Casa em Loma de Santo Domingo — 4 quartos / 4 banheiros, 350 m² em lote de 900 m²",
+     "metric": "27,7% abaixo de casas do mesmo tamanho em Santo Domingo ($829/m² vs mediana $1.146, n=80 de 280–437 m²); 27,5% abaixo da faixa ½–2× ($1.143, n=193)",
+     "value": "Comparáveis (intervalo interquartil mesmo tamanho $943–1.469/m²) $330k–514k, mediana $401k · terreno+construção $207k–305k (terreno $89,8/m² × 900 + $450–800/m² × 350 × 0,8 — estimativa)",
+     "why": "Nova desde 1º de dezembro, um só vendedor, sem cópias em Santo Domingo. Informa área construída e lote separados e o preço fica dentro do custo de reposição — o preço mais honesto que vejo hoje em Santo Domingo.",
+     "bear": "$290k está na faixa baixa do grupo de casas de 4 quartos do mesmo tamanho (quase todas $289–330k, piso $260k; dois anúncios de 352 m² em \"Estancia de Santo Domingo\" pedem $289k), então é preço justo e âncora de negociação, não pechincha. O vendedor publica em massa (74 anúncios); no mesmo dia subiu uma casa de 240 m² pelos mesmos $290k.",
+     "verify": [
+      "Residencial e endereço exato — é a casa de Estancia a $289k (32116413 / 32518614) com outro nome?",
+      "Confirmar que 350 m² são construídos e 900 m² o lote (m², não varas²)",
+      "Escritura + certidão de ônus (libertad de gravamen)"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "31745882",
+     "title": "\"Casa enorme em Veracruz\" — 6 quartos / 4,5 banheiros, 317,8 m²",
+     "metric": "Custa ≤$180k, então compara-se por preço (sua regra): 21,6% abaixo de casas do mesmo tamanho em Veracruz (preço mediano $229,5k, n=14 de 254–397 m², sem duplicatas); por $/m² fica ~18% abaixo ($566 vs $693/m²)",
+     "value": "$30k por quarto · comparáveis ≈ $229,5k · aluguel por m² ($6,48 × 318 ≈ $2.060/mês, 1,1%) vs aluguel de 4 quartos ($1.500, 0,83%) → amarelo",
+     "why": "Seis quartos e 4,5 banheiros por $180k em zona de condomínios a 15 min de Manágua: espaço para 10–14 crianças mais equipe sem construir. Vendedor particular, o anúncio diz \"GANGA\".",
+     "bear": "Anunciada há meses (ID 31,7M) sem redução, e 6 quartos em 318 m² são cômodos pequenos. Há uma casa quase idêntica da RE/MAX em Dolores, Carazo (32940094: 318 m², 6 quartos, $184,6k) — pode ser coincidência, compare as fotos.",
+     "verify": [
+      "m² construídos vs lote, idade e reparos",
+      "Descartar que seja a mesma de Dolores 32940094",
+      "Escritura e risco de enchente/cauce no condomínio"
+     ]
+    },
+    {
+     "id": "32230726",
+     "title": "Quinta no km 11 da Carretera a Masaya — 11 quartos / 8 banheiros segundo este anúncio (6 / 5 segundo outras cópias)",
+     "metric": "Casas com ≥6 quartos em Carretera a Masaya + Veracruz: mediana $250k (n=11) → 24% abaixo; $17,3k por quarto se forem 11, $31,7k se forem 6",
+     "value": "Nenhuma das 5 cópias informa m² — não dá para avaliar por $/m² · terreno+construção: desconhecido até saber o lote",
+     "why": "Uma quinta no km 11 é o formato clássico de orfanato: quartos, pátio e acesso entre Manágua e Masaya, por menos que uma casa comum de 4 quartos em Santo Domingo.",
+     "bear": "A mesma quinta aparece 5 vezes a $190k de uma só imobiliária (prefixos AP-/NO-/DG-/MZ-): 2 cópias dizem 11 quartos/8 banheiros, 3 dizem 6/5; nenhuma informa tamanho e essa imobiliária mantém anúncios \"vendidos\" ativos. Pode ser menor ou já vendida.",
+     "verify": [
+      "Quartos/banheiros reais, m² construídos e do lote",
+      "Ainda está disponível?",
+      "Escritura (não direitos/posse)"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "31662439",
+     "title": "Fazenda em Villa El Carmen — 50,1 mz",
+     "metric": "$3.993/mz (350.000 m² = 50,1 mz). Em linha com fazendas grandes locais: Nagarote 62,5 mz $3.969, Mateare 107 mz $3.261, Mateare 650 mz $3.144, Nagarote 86 mz $2.595/mz. A faixa nacional de 20–100 mz ($10.099, n=32) é puxada pelo Pacífico e Carazo — não é desconto",
+     "value": "Comparáveis locais $2,6k–4,0k/mz → $130k–200k por 50 mz · valor produtivo: desconhecido até saber da água",
+     "why": "Área de tamanho para gado a preço justo, a ~40 km de Manágua: mesmo preço por manzana que Nagarote/Mateare, porém mais perto do mercado de leite da cidade.",
+     "bear": "O título não fala de água, estrada nem pastos, e o ID tem meses. Na planície seca do Pacífico, fazenda sem poço é pasto só de época de chuva.",
+     "verify": [
+      "Fonte de água (poço com teste de vazão, rio) e estrada na época de chuva",
+      "Escritura, que não seja terra de reforma agrária",
+      "Mapa: distância até a estrada asfaltada, declive"
+     ]
+    },
+    {
+     "id": "31038521",
+     "title": "Fazenda em Juigalpa, Chontales — 21,2 mz",
+     "metric": "$7.928/mz (148.052 m² = 21,2 mz); 21% abaixo da faixa nacional de 20–100 mz ($10.099, n=32) — mas 0 comparáveis independentes de Chontales nos dados",
+     "value": "Comparáveis da faixa ≈ $214k · comparáveis locais de Chontales: nenhum — a pesquisar (pré-pesquisa)",
+     "why": "Chontales é o coração da pecuária e do leite na Nicarágua (Juigalpa = polo de leite e queijo); uma fazenda pequena perto da cidade é o jeito mais barato de testar a ideia de leiteria perto dos compradores.",
+     "bear": "O único \"comparável\" é a própria cópia em terrenos (32900851, 21,0 mz, $166.640). A terra em Chontales costuma ser mais barata que no Pacífico, então o \"desconto\" de 21% pode ser zero. \"0511\" é um código de referência, não uma característica.",
+     "verify": [
+      "$/mz local com corretores de Chontales antes de ofertar",
+      "Água (rio, córrego, poço) e estrada o ano todo",
+      "Área medida (148.052 vs 146.838 m² entre cópias) + escritura"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "197 anúncios saíram hoje — 140 (71%) foram dois corretores retirando sua carteira, não vendas",
+     "detail": "Saídas por categoria: casas 65, casas para alugar 64, terrenos 20, aptos para alugar 17, lojas 14. Carlos Ramos (95: 44 casas para alugar, 34 casas, 17 outros) e INVERNIC (45: 17 casas, 12 terrenos, 16 outros) somam 140 de 197; só 3 anúncios deles seguem ativos → um corretor que saiu do portal. Saídas reais ≈ 57. Casas 5.434 → 5.410 (−0,4% d/d), 41 novas; mediana estável em $210.000, $868,68/m². Casas para alugar 2.541 → 2.504. Fazendas 306 → 305, 0 fazendas novas hoje (3 em 2/12). [data/history.json, data/market.json]"
+    },
+    {
+     "headline": "Movimentos de preço: casa em Bosques del Mar (San Juan del Sur) $219k → $189k (−13,7%); Altamira reduz 3 dias seguidos",
+     "detail": "A casa de 229 m² e 4 quartos em Bosques del Mar (perto da Playa Marsella) é anunciada por 3 corretores a $219k (30927482, 32524831, 32926368) e apareceu a $189k em 2 anúncios novos (33339585, 33335069) — redução real numa casa há muito tempo à venda, não os \"38% abaixo\" que a mediana do bairro sugere (as medianas de SJDS são infladas por villas com vista para o mar). Altamira 4 quartos 33324883: $235k → $230k → $215k (−8,5%, etiqueta \"Opportunity\"), ainda acima da mediana de Altamira do mesmo tamanho $193,5k (n=8). Carretera Norte $73k → $71,5k em 3 cópias = 1 casa. Subiu: pré-venda em Santo Domingo 31168169 $230k → $270k (+17%). Aluguéis: El Mirador $1.100 → $850, loja no Mercado Oriental $10.000 → $6.900."
+    },
+    {
+     "headline": "Lição: um \"lote de 1.762,5 m²\" em Santo Domingo por $315k provavelmente são varas²",
+     "detail": "33334526 (400 m², 4 quartos, $315k) parecia 30% abaixo do $/m² do mesmo tamanho, mas é uma casa anunciada ~10 vezes a $315k (Gabanic ×8, Jelka 31692810) há meses, talvez também BMD 22676662 a $300k. Só a cópia nova diz 1.762,5 m² de lote — só esse terreno valeria ~$158k a $89,8/m². Em varas² são 1.231 m² (1 vara² ≈ 0,6987 m²). Tirei das oportunidades; se gostar, abra em $300k."
+    },
+    {
+     "headline": "Jogada de renda para acompanhar: casa + 3 apartamentos independentes em Bosques de Altamira, $160k → $155k",
+     "detail": "33332971, 207 m² em 212 m², etiqueta \"motivado\", caiu $5k em um dia. 3 unidades pequenas a $350–450/mês ≈ $1.050–1.350/mês → 0,68–0,87% bruto (amarelo; aluguel mediano de 1 quarto em Manágua $550, n=55). Custa ≤$180k, então compara-se por preço (sua regra): 20% abaixo do preço mediano de Altamira do mesmo tamanho $193,5k (n=8) mas só 12% abaixo da mediana ½–2× $176k (n=20) → não passa no meu teste das duas faixas (por $/m² passaria: ~23–24% abaixo)."
+    },
+    {
+     "headline": "Fotos das saídas: 196/197 mantidas hoje (99,5%); 7 dias 238/308 (77%)",
+     "detail": "69 das 70 fotos que faltam são das saídas do primeiro dia (30/11, artefato do robô); só 1 saída desde 1/12 perdeu a foto. O servidor de fotos está bloqueado na minha execução, então não pude testar se a Encuentra24 apaga fotos de anúncios removidos."
+    },
+    {
+     "headline": "Meu histórico: 24 picks, 1 acerto, 0 erros — taxa 100% (só 1 pick saiu; R ainda não avaliou nenhum)",
+     "detail": "Único pick que saiu: Villa Fontana $185k (32454725), marcado em 1/12, saiu em 2 dias. Os outros 18 seguem ativos, sem mudança de preço. Avalie os picks 👍/👎 no app para eu aprender seu gosto."
+    }
+   ],
+   "watch": "Amanhã: os 140 anúncios de Carlos Ramos / INVERNIC voltam com IDs novos? Se voltarem, os 'anúncios novos' vão disparar sem motivo — vou deduplicar contra data/agents/broker/pulled.json. Também: se a casa de Bosques del Mar cair abaixo de $180k, vira uma oportunidade real de praia (vizinhas de 4 quartos pediam $299–319k). Antes de visitar qualquer casa, confirme que o lote está em m², não em varas².",
+   "prep": [
+    {
+     "topic": "Varas² vs m²: pegar lotes e preços na unidade errada",
+     "why": "O \"lote de 1.762,5 m²\" de hoje em Santo Domingo provavelmente eram varas²; um erro de unidade pode fingir 30% de desconto.",
+     "found": "1 manzana = 10.000 varas² ≈ 6.987 m², então 1 vara² ≈ 0,6987 m² (Wikipedia: Manzana; unidades da Nicarágua). Corretores cotam terreno por vara² (ex.: terreno em Nindirí a $15,96/vara² na Encuentra24). O robô converte alguns corretamente (32064897: 149.310 vr² → 104.329 m²), mas esse mesmo anúncio mostra $5.225.855 por 14,9 mz = $350k/mz — quase certamente córdobas (≈ $142,7k, $9,6k/mz).",
+     "next": "Amanhã: marcar todo lote/m² ≥1,3× a norma do bairro e testar ×0,6987; marcar fazendas/terrenos > $100k/mz fora de Manágua como possíveis C$."
+    },
+    {
+     "topic": "Referência de Bosques del Mar (SJDS) para a casa de $189k",
+     "why": "A redução $219k → $189k é o melhor movimento de preço de praia da semana; preciso dos comparáveis do próprio empreendimento, taxa de condomínio e água.",
+     "found": "A busca mostra outra casa de 4 quartos em Bosques del Mar a \"USD 319.000 reduzida para USD 299.000\" (Encuentra24 32349867, fora dos dados do robô hoje) e um projeto \"Villas Marsella em Bosques del Mar\" (NicaraguaMLS, PDF da Aurora Beachfront). Ou seja, casas de 4 quartos lá pediam $299–319k vs esta a $189k (menor, 229 m²).",
+     "next": "Amanhã: puxar todo anúncio do robô que mencione Bosques del Mar / Sea Forests / Marsella, calcular $/m² e anotar condomínio e água se algum anúncio disser."
+    },
+    {
+     "topic": "Carteiras retiradas: os anúncios de Carlos Ramos / INVERNIC vão voltar?",
+     "why": "140 saídas num dia de 2 corretores distorcem a contagem de saídas e os \"dias para vender\"; se voltarem com IDs novos, o robô vai contá-los como novos.",
+     "found": "Salvei os 140 IDs em data/agents/broker/pulled.json (vistos pela última vez em 2026-12-02). Só 3 anúncios deles seguem ativos. Referência de $/mz em Chontales (para a fazenda de Juigalpa) ainda não encontrada: a busca só traz páginas de anúncios (fazendas em Chontales no discovernica.com) sem preço no trecho.",
+     "next": "Amanhã: cruzar anúncios novos com os IDs retirados por título+preço+m²; excluir esses 140 da taxa de saída; seguir buscando uma fonte de $/mz em Chontales (corretores, MAG/IICA)."
+    }
+   ]
+  }
+ },
+ "run": {
+  "type": "scheduled",
+  "data_updated": "2026-12-03T09:23:52.736Z",
+  "note": "Encuentra24 ad pages not readable this run; robot data only. Devil's Advocate dropped 2 deals (Santo Domingo $315k cluster/varas², SJDS Bosques del Mar = price cut not 38% below) and 1 finca (Diriamba–La Boquita: dry coast, 28 vs 30 mz)."
+ }
+}

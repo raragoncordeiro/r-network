@@ -1,31 +1,31 @@
 {
  "date": "2026-12-02",
- "market_updated": "2026-12-02T09:23:03.740Z",
+ "market_updated": "2026-12-03T09:23:52.736Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "casas": {
-   "with_m2": 4774,
-   "clusters": 703,
-   "extra_copies": 2181,
+   "with_m2": 4751,
+   "clusters": 701,
+   "extra_copies": 2170,
    "dup_share_pct": 45.7
   },
   "renta_casas": {
-   "with_m2": 1391,
-   "clusters": 153,
-   "extra_copies": 1103,
-   "dup_share_pct": 79.3
+   "with_m2": 1356,
+   "clusters": 149,
+   "extra_copies": 1070,
+   "dup_share_pct": 78.9
   },
   "terrenos": {
-   "with_m2": 1818,
-   "clusters": 205,
-   "extra_copies": 460,
-   "dup_share_pct": 25.3
+   "with_m2": 1809,
+   "clusters": 204,
+   "extra_copies": 462,
+   "dup_share_pct": 25.5
   },
   "playa": {
-   "with_m2": 148,
+   "with_m2": 147,
    "clusters": 16,
    "extra_copies": 28,
-   "dup_share_pct": 18.9
+   "dup_share_pct": 19.0
   },
   "edificios": {
    "with_m2": 95,
@@ -34,21 +34,21 @@
    "dup_share_pct": 3.2
   },
   "renta_local": {
-   "with_m2": 814,
-   "clusters": 141,
-   "extra_copies": 380,
-   "dup_share_pct": 46.7
+   "with_m2": 808,
+   "clusters": 138,
+   "extra_copies": 379,
+   "dup_share_pct": 46.9
   },
   "fincas": {
-   "with_m2": 247,
+   "with_m2": 246,
    "clusters": 19,
    "extra_copies": 38,
    "dup_share_pct": 15.4
   },
   "comercial": {
-   "with_m2": 340,
+   "with_m2": 334,
    "clusters": 32,
-   "extra_copies": 48,
+   "extra_copies": 47,
    "dup_share_pct": 14.1
   },
   "islas": {
@@ -58,16 +58,16 @@
    "dup_share_pct": 5.9
   },
   "apartamentos": {
-   "with_m2": 126,
+   "with_m2": 124,
    "clusters": 14,
    "extra_copies": 26,
-   "dup_share_pct": 20.6
+   "dup_share_pct": 21.0
   },
   "renta_ofic": {
-   "with_m2": 317,
-   "clusters": 51,
-   "extra_copies": 130,
-   "dup_share_pct": 41.0
+   "with_m2": 320,
+   "clusters": 53,
+   "extra_copies": 134,
+   "dup_share_pct": 41.9
   },
   "negocios": {
    "with_m2": 40,
@@ -76,16 +76,16 @@
    "dup_share_pct": 5.0
   },
   "oficinas": {
-   "with_m2": 48,
+   "with_m2": 47,
    "clusters": 5,
    "extra_copies": 5,
-   "dup_share_pct": 10.4
+   "dup_share_pct": 10.6
   },
   "renta_aptos": {
-   "with_m2": 203,
+   "with_m2": 192,
    "clusters": 26,
-   "extra_copies": 139,
-   "dup_share_pct": 68.5
+   "extra_copies": 131,
+   "dup_share_pct": 68.2
   }
  },
  "picks": [
