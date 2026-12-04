@@ -15,5 +15,6 @@
 - Nicaragua grain seasons: primera (May–Aug), postrera (Sep–Dec), apante (Dec–Mar). Prices usually soften after harvests — verify with data.
 
 ## Cattle auctions — sin datos recientes (2026-12-04)
-- La Chontaleña (Juigalpa, sales Thursdays), Nandaime, Camoapa, Muy Muy, Matiguás, Nueva Guinea, Rivas, El Rama, Boaco, Chinandega: no online results ≤21 days. They publish on Facebook (blocked to fetch). Bolsagro price page: redirect loop. hatopro.com: blocked.
+- La Chontaleña (Juigalpa, sales Thursdays), Nandaime, Camoapa, Muy Muy, Matiguás, Nueva Guinea, Rivas, El Rama, Boaco, Chinandega: no online results ≤21 days. They publish on Facebook (blocked to fetch). hatopro.com: blocked.
+- ✅ 2026-12-04: **Bolsagro works via WebFetch** and is R's chosen reference — https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html posts La Chontaleña weekly ranges (Thursday sale; 26 nov 2026 loaded). Unit not written → C$/kg live weight by price level. Bolsagro also posts daily image tables: 59-precios-agropecuarios.html (mayorista/minorista/pecuarios) and 60-insumos-agropecuarios.html (insumos, 3 dic 2026).
 - Context 2026: El Niño drought Sep–Nov pushed thin/cull cows to auctions (Corredor Seco 1,700–1,800 head vs ~1,000); beef export price ~US$7.20/kg Jan–Sep (+12.5%).

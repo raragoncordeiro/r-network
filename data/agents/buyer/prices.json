@@ -126,7 +126,7 @@
   }
  ],
  "cattle": [],
- "cattle_hook": "No encontré resultados de ninguna subasta de Nicaragua publicados en línea en los últimos 21 días (La Chontaleña y las demás publican en Facebook, que no pude leer). Contexto: en septiembre, por la sequía, un ganadero reportó que le bajaron C$10–12/kg y las subastas del Corredor Seco recibían 1,700–1,800 reses, cuando lo normal es ~1,000 (Confidencial). En cambio, la carne exportada sube a ~US$7.20/kg.",
+ "cattle_hook": "La Chontaleña (26 nov): el ternero es lo que mejor paga (C$110–161/kg); novillo de repaso 200–300 kg C$90–118, novillo gordo 351+ kg C$81–90 y vaca C$63–81. Primer dato de la serie: la tendencia sale desde la próxima semana.",
  "cattle_context": [
   {
    "date": "2026-09-25",
@@ -277,9 +277,9 @@
  ],
  "commodities_hook": "Lo que más te importa esta semana: la carne nica de exportación se paga a ~US$7.20/kg (+12.5% en el año), mientras los granos siguen baratos en el mundo (maíz ~US$4.60/bu) y el Brent (~US$93) está lejos del pico del año. Buen margen para engordar con concentrado.",
  "gaps": [
-  "Sin resultados de subastas nicas en línea en ≤21 días",
   "Sin precios 2026 de sorgo, harina de soya, semolina, afrecho, urea, DCP/MCP, melaza en Nicaragua",
-  "Leche al productor en Nicaragua: último dato verificable es feb-2024 (C$16.50–18/L), no se usó"
+  "Leche al productor en Nicaragua: último dato verificable es feb-2024 (C$16.50–18/L), no se usó",
+  "Solo La Chontaleña tiene datos (vía Bolsagro); faltan las demás subastas y los precios de mataderos"
  ],
  "tips": [
   "Pide cotización por WhatsApp a GuiagroNicaragua (8379-4267) para maíz, sorgo y harina de soya: es el único proveedor de granos y harinas que encontré con contacto público.",
@@ -294,7 +294,7 @@
     "El frijol a C$2,700/qq es demasiado caro para concentrado; si quieres usarlo, busca frijol de desecho.",
     "La cosecha de postrera (sep–dic) suele bajar el maíz y el sorgo local en diciembre–enero, pero la sequía puede cortar esa baja. Verifícalo antes de comprar volumen."
    ],
-   "cattle_hook": "No encontré resultados de ninguna subasta de Nicaragua publicados en línea en los últimos 21 días (La Chontaleña y las demás publican en Facebook, que no pude leer). Contexto: en septiembre, por la sequía, un ganadero reportó que le bajaron C$10–12/kg y las subastas del Corredor Seco recibían 1,700–1,800 reses, cuando lo normal es ~1,000 (Confidencial). En cambio, la carne exportada sube a ~US$7.20/kg.",
+   "cattle_hook": "La Chontaleña (26 nov): el ternero es lo que mejor paga (C$110–161/kg); novillo de repaso 200–300 kg C$90–118, novillo gordo 351+ kg C$81–90 y vaca C$63–81. Primer dato de la serie: la tendencia sale desde la próxima semana.",
    "commodities_hook": "Lo que más te importa esta semana: la carne nica de exportación se paga a ~US$7.20/kg (+12.5% en el año), mientras los granos siguen baratos en el mundo (maíz ~US$4.60/bu) y el Brent (~US$93) está lejos del pico del año. Buen margen para engordar con concentrado."
   },
   "pt": {
@@ -304,8 +304,86 @@
     "O feijão a C$2.700/qq é caro demais para concentrado; se quiser usá-lo, procure feijão de descarte.",
     "A colheita de postrera (set–dez) costuma baixar o milho e o sorgo locais em dezembro–janeiro, mas a seca pode cortar essa queda. Verifique antes de comprar volume."
    ],
-   "cattle_hook": "Não encontrei resultados de nenhum leilão da Nicarágua publicados online nos últimos 21 dias. Contexto: em setembro, por causa da seca, um pecuarista relatou corte de C$10–12/kg e os leilões do Corredor Seco recebiam 1.700–1.800 cabeças, quando o normal é ~1.000. Já a carne exportada sobe para ~US$7,20/kg.",
+   "cattle_hook": "La Chontaleña (26 nov): o bezerro é o que melhor paga (C$110–161/kg); novilho de recria 200–300 kg C$90–118, novilho gordo 351+ kg C$81–90 e vaca C$63–81. Primeiro dado da série: a tendência aparece a partir da próxima semana.",
    "commodities_hook": "O que mais importa esta semana: a carne nicaraguense de exportação está a ~US$7,20/kg (+12,5% no ano), enquanto os grãos seguem baratos no mundo (milho ~US$4,60/bu) e o Brent (~US$93) está longe do pico do ano. Boa margem para engordar com concentrado."
   }
- }
+ },
+ "auctions": [
+  {
+   "id": "chontalena",
+   "name": "Subasta Ganadera La Chontaleña",
+   "where": "Chontales",
+   "date": "2026-11-26",
+   "unit": "C$/kg",
+   "source": "Bolsagro (Bolsa Agropecuaria de Nicaragua)",
+   "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html",
+   "conf": "media",
+   "rows": [
+    {
+     "cat": "Novillos",
+     "kg": "351+ kg",
+     "min": 81,
+     "max": 90,
+     "prev_min": null,
+     "prev_max": null
+    },
+    {
+     "cat": "Novillos de repaso",
+     "kg": "301–350 kg",
+     "min": 84,
+     "max": 108,
+     "prev_min": null,
+     "prev_max": null
+    },
+    {
+     "cat": "Novillos de repaso",
+     "kg": "200–300 kg",
+     "min": 90,
+     "max": 118,
+     "prev_min": null,
+     "prev_max": null
+    },
+    {
+     "cat": "Terneros",
+     "kg": "",
+     "min": 110,
+     "max": 161,
+     "prev_min": null,
+     "prev_max": null
+    },
+    {
+     "cat": "Vaquillas",
+     "kg": "",
+     "min": 70,
+     "max": 115,
+     "prev_min": null,
+     "prev_max": null
+    },
+    {
+     "cat": "Vacas",
+     "kg": "",
+     "min": 63,
+     "max": 81,
+     "prev_min": null,
+     "prev_max": null
+    }
+   ],
+   "equinos": [
+    {
+     "cat": "Caballos",
+     "price": 26000
+    },
+    {
+     "cat": "Mula",
+     "price": 20000
+    },
+    {
+     "cat": "Yegua",
+     "price": 10000
+    }
+   ],
+   "note": "Rangos del jueves 26 nov 2026. Bolsagro no escribe la unidad; por el nivel de precio es C$ por kg en pie (C$90/kg ≈ US$1.11/lb). Equinos: C$ por cabeza."
+  }
+ ],
+ "mataderos": []
 }

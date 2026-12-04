@@ -238,6 +238,42 @@ body:not(.feed) #feedApp{display:none!important}
 .f-bp .sp{padding:5px 0 5px 8px;border-left:2px solid var(--line);margin-top:5px}
 .f-use{padding:4px 9px;font-size:11px;border-radius:7px}
 .f-up{color:var(--late)}.f-dn{color:var(--ok)}
+/* ===== R∞ PRECIOS (The Buyer) ===== */
+body.buy #netNav,body.buy .view,body.buy #saveTag,body.buy #upd{display:none!important}
+body:not(.buy) #buyApp{display:none!important}
+#buyApp{padding:0 12px 40px}
+.b-top{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0 6px;margin:0 -2px}
+.b-tabs{display:flex;gap:6px}.b-tabs button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:12px;padding:8px 4px;font-size:12px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.b-tabs button b{font-size:18px}.b-tabs button.on{color:var(--txt);border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,var(--card));font-weight:700}
+.b-meta{font-size:11px;color:var(--mut);margin-top:6px;text-align:center}
+.b-hook{border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:12px;padding:10px 12px;background:var(--card);margin:8px 0 10px}
+.b-hook small{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.6px}.b-hook p{margin:4px 0 0;font-size:14px;line-height:1.45}
+.b-seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:10px}.b-seg button{flex:1;background:var(--card);border:none;color:var(--mut);padding:7px 2px;font-size:12px}.b-seg button.on{background:var(--acc);color:#fff;font-weight:700}
+.b-chips{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px}.b-chips button{white-space:nowrap;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:16px;padding:6px 11px;font-size:12px}.b-chips button.on{border-color:var(--acc);color:var(--acc);font-weight:700}
+.b-auc,.b-card{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px;margin-bottom:12px}
+.b-card h3{margin:0 0 8px;font-size:15px}
+.b-ah{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}.b-ah b{font-size:13px;letter-spacing:.4px}.b-ah small{display:block;font-size:11px;color:var(--mut)}
+.b-conf{font-size:10px;padding:2px 7px;border-radius:8px;background:var(--line);color:var(--mut);text-transform:uppercase}.b-conf.alta{color:var(--ok)}.b-conf.baja{color:var(--late)}
+.b-sub{font-size:12px;color:var(--mut);margin:4px 0 8px}.b-sub i{font-style:normal;color:var(--acc)}
+.b-tb{width:100%;border-collapse:collapse;font-size:13px}.b-tb th{font-size:10px;color:var(--mut);text-transform:uppercase;text-align:left;font-weight:600;padding:4px 4px;border-bottom:1px solid var(--line)}
+.b-tb td{padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:middle}.b-tb tr:last-child td{border-bottom:none}
+.b-tb td small{display:block;font-size:10.5px;color:var(--mut);font-weight:400;line-height:1.35}.b-tb td small a{color:var(--mut)}
+.b-num{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.b-bar{position:relative;height:8px;background:var(--line);border-radius:4px;min-width:60px;margin-bottom:3px}.b-bar i{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,var(--acc),var(--late));border-radius:4px}
+.b-ch{font-size:11px;font-weight:700;white-space:nowrap}.b-ch.up{color:var(--ok)}.b-ch.dn{color:#ef5350}.b-m{color:var(--mut);font-size:11px}
+.b-eq{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;font-size:12px}.b-eq span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:4px 8px}.b-eq small{color:var(--mut);font-size:11px}
+.b-ft{font-size:11px;color:var(--mut);margin-top:8px;line-height:1.4}.b-ft a{color:var(--acc)}
+.b-empty{color:var(--mut);font-size:13px;padding:8px 0}
+.b-li{font-size:13px;line-height:1.45;margin-bottom:6px}.b-li small{color:var(--mut)}.b-li a{color:var(--mut)}
+.b-it{padding:8px 0;border-bottom:1px solid var(--line)}.b-it:last-of-type{border-bottom:none}.b-ih{display:flex;justify-content:space-between;gap:8px;font-size:13.5px}.b-ih small{color:var(--mut);font-weight:400}
+.b-it>small{display:block;font-size:11px;color:var(--mut);line-height:1.4;margin-top:2px}.b-it a{color:var(--mut)}
+.b-it details{font-size:12px;margin-top:4px}.b-it summary{color:var(--acc);cursor:pointer}.b-sp{padding:5px 0 5px 8px;border-left:2px solid var(--line);margin-top:5px}
+.b-in{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:9px;padding:8px;font-size:16px;margin-bottom:8px;box-sizing:border-box}
+.b-row{display:flex;gap:8px}.b-row label{flex:1;font-size:11px;color:var(--mut)}.b-row .b-btn{flex:1}
+.b-tiles{display:flex;gap:6px;margin-bottom:6px}.b-tiles div{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px}.b-tiles small{display:block;font-size:10px;color:var(--mut);text-transform:uppercase}.b-tiles b{font-size:15px;font-variant-numeric:tabular-nums}
+.b-ta{width:100%;height:76px;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:9px;font-size:16px;font-family:inherit;box-sizing:border-box}
+.b-urg{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut);margin:6px 0 8px}.b-urg input{width:18px;height:18px;accent-color:#ef5350}
+.b-btn{width:100%;background:var(--acc);color:#fff;border:none;border-radius:10px;padding:11px;font-size:14px;font-weight:700;margin-top:6px}.b-btn.gh{background:none;border:1px solid var(--acc);color:var(--acc)}
 /* ===== MIS IDEAS ===== */
 body.ideas #netNav,body.ideas .view,body.ideas #saveTag,body.ideas #upd{display:none!important}
 body:not(.ideas) #ideasApp{display:none!important}
@@ -596,11 +632,13 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <div id="feedApp"></div>
 <div id="fSheet" style="position:fixed;inset:0;z-index:2100;display:none;background:rgba(0,0,0,.65)"><div class="g-sh" id="fSh"></div></div>
 <div id="ideasApp"></div>
+<div id="buyApp"></div>
 <div id="goalsApp"></div>
 <div id="gSheet"><div class="g-sh" id="gSh"></div></div>
 <div id="drawer"><div class="dim"></div><div class="pane">
   <h2>R∞ WAR ROOM</h2>
   <button class="item" data-sec="feed">🧪 <span>Formulador<small>Exigencia BR-CORTE → mezcla mineral · costo</small></span></button>
+  <button class="item" data-sec="buy">🛒 <span>Precios<small>The Buyer · subastas, mataderos, mercados, insumos</small></span></button>
   <button class="item" data-sec="goals">🎯 <span>Goals 2027<small>Tus metas del año · progreso</small></span></button>
   <button class="item" data-sec="cmd">🧭 <span>Mi Equipo<small>The Chief · Broker · Scholar · Builder</small></span></button>
   <button class="item" data-sec="ideas">💡 <span>Mis ideas<small>Escribe lo que se te ocurra · ordénalas · mándalas al equipo</small></span></button>
@@ -773,7 +811,6 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
   <button data-c="hoy" class="on"><b>🧭</b>Hoy</button>
   <button data-c="broker"><b>📈</b>Broker</button>
   <button data-c="scholar"><b>📚</b>Papers</button>
-  <button data-c="buyer"><b>🛒</b>Precios</button>
   <button data-c="scout"><b>🔎</b>Talento</button>
 </nav>
 <nav id="arqNav">
@@ -787,7 +824,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-04-6';
+  const APP_VER = '2026-12-04-7';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1317,7 +1354,7 @@ const AG = {
  builder:{e:'🏗️', n:'The Builder', job:['Arquitectura tropical','Tropical architecture','Arquitetura tropical'], when:'10:55 AM', kb:'builder/KNOWLEDGE.md', idx:'data/arq/index.json', list:'lessons', sec:'arq'},
  broker:{e:'📈', n:'The Broker', job:['Bienes raíces Nicaragua','Nicaragua real estate','Imóveis Nicarágua'], when:'7:10 AM', kb:'agents/broker/KNOWLEDGE.md', idx:'data/agents/broker/index.json', list:'days', tab:'broker'},
  scholar:{e:'📚', n:'The Scholar', job:['Papers de ganadería','Cattle research papers','Artigos de pecuária'], when:'7:40 AM', kb:'agents/scholar/KNOWLEDGE.md', idx:'data/agents/scholar/index.json', list:'days', tab:'scholar'},
- buyer:{e:'🛒', n:'The Buyer', job:['Precios: ganado, materia prima, commodities','Prices: cattle, feed, commodities','Preços: gado, matéria-prima, commodities'], when:'Lun/Jue 8:22 AM', kb:'agents/buyer/KNOWLEDGE.md', tab:'buyer'},
+ buyer:{e:'🛒', n:'The Buyer', job:['Precios: ganado, materia prima, commodities','Prices: cattle, feed, commodities','Preços: gado, matéria-prima, commodities'], when:'Lun/Jue 8:22 AM', kb:'agents/buyer/KNOWLEDGE.md', sec:'buy'},
  scout:{e:'🔎', n:'The Scout', job:['Talento para la ganadería','Talent for the ranch','Talentos para a pecuária'], when:'Mar/Vie 8:47 AM', kb:'agents/scout/KNOWLEDGE.md', tab:'scout'},
  chief:{e:'🧭', n:'The Chief', job:['Jefe de gabinete','Chief of staff','Chefe de gabinete'], when:'12:10 PM', kb:'agents/chief/LOG.md', idx:'data/agents/chief/index.json', list:'days', tab:'hoy'}
 };
@@ -1329,7 +1366,7 @@ function dayChips(el, list, cur, fn){ el.innerHTML = chipRow(list.slice(0, 7).ma
 function askBox(prefix, ph){ return '<div class="ac"><h3>' + (prefix === 'Chief' ? t('ask') : t('reqPaper')) + '</h3>' + (prefix === 'Chief' ? '<div style="font-size:12px;color:var(--amut)">' + t('askTxt') + '</div>' : '') +
   '<textarea class="atext" id="ask' + prefix + '" placeholder="' + esc(ph) + '"></textarea>' + urgBox('urg' + prefix) + '<button class="abtn full" id="send' + prefix + '">' + t('send') + '</button></div>'; }
 function bindAsk(prefix){ const b = $('send' + prefix); if (b) b.onclick = () => { const q = $('ask' + prefix).value.trim(); if (!q) return; const u = $('urg' + prefix) && $('urg' + prefix).checked; issue(urgTitle(prefix, q, u), q); }; }
-function goTo(go){ if (go === 'arq') { if (window.setSection) window.setSection('arq'); } else if (go === 'broker' || go === 'scholar') { cView = go; sv('cmd.view', go); window.cmdRender(); } }
+function goTo(go){ if (go === 'arq' || go === 'buy') { if (window.setSection) window.setSection(go); } else if (go === 'broker' || go === 'scholar') { cView = go; sv('cmd.view', go); window.cmdRender(); } }
 
 async function renderHoy(){
   const I = await idx('chief'); const box = $('cHoy');
@@ -1609,8 +1646,8 @@ async function loadInfo(){
       if (a === 'chief') { info[a].says = X.hello; info[a].items = (X.top || []).map(z => z.title + ' — ' + z.text); info[a].top = X.top || []; info[a].team = X.team || []; }
     } catch(e) {}
   }
-  try { const P = await getJ('data/agents/buyer/prices.json'); const B = info.buyer; B.stats = {days:P.date ? 1 : 0, dates:P.date ? [P.date] : [], n:(P.items||[]).length + (P.cattle||[]).length + (P.commodities||[]).length};
-    if (P.date) { B.date = P.date; B.says = P.hook || P.cattle_hook || P.commodities_hook; B.items = [].concat((P.cattle||[]).slice(0,1).map(c => '🐂 ' + c.cat + ' · C$' + c.nio_lb + '/lb · ' + c.auction), (P.commodities||[]).slice(0,1).map(c => '🌎 ' + c.n + ' · ' + c.price + ' ' + (c.unit||'')), (P.items||[]).slice(0,1).map(x => '🌾 ' + x.n + (x.nio ? ' · C$' + Math.round(x.nio) + '/qq' : ''))); } } catch(e) { info.buyer.stats = {days:0, dates:[], n:0}; }
+  try { const P = await getJ('data/agents/buyer/prices.json'); const B = info.buyer; B.stats = {days:P.date ? 1 : 0, dates:P.date ? [P.date] : [], n:(P.items||[]).length + (P.cattle||[]).length + (P.auctions||[]).reduce((s, a) => s + (a.rows||[]).length, 0) + (P.commodities||[]).length};
+    if (P.date) { B.date = P.date; B.says = P.hook || P.cattle_hook || P.commodities_hook; B.items = [].concat((P.auctions||[]).slice(0,1).flatMap(a => (a.rows||[]).slice(0,1).map(r => '🐂 ' + r.cat + (r.kg ? ' ' + r.kg : '') + ' · C$' + r.min + '–' + r.max + '/kg · ' + a.name)), (P.cattle||[]).slice(0,1).map(c => '🐂 ' + c.cat + ' · C$' + c.nio_lb + '/lb · ' + c.auction), (P.commodities||[]).slice(0,1).map(c => '🌎 ' + c.n + ' · ' + c.price + ' ' + (c.unit||'')), (P.items||[]).slice(0,1).map(x => '🌾 ' + x.n + (x.nio ? ' · C$' + Math.round(x.nio) + '/qq' : ''))); } } catch(e) { info.buyer.stats = {days:0, dates:[], n:0}; }
   try { const C = await getJ('data/agents/scout/candidates.json'); const S = info.scout, L = C.candidates || []; S.stats = {days:C.date ? 1 : 0, dates:C.date ? [C.date] : [], n:L.length};
     if (C.date) { S.date = C.date; S.says = C.hook; S.items = L.slice().sort((a,b) => (b.score||0) - (a.score||0)).slice(0,3).map(c => c.name + (c.title ? ' · ' + c.title : '') + (c.where ? ' · ' + c.where : '')); } } catch(e) { info.scout.stats = {days:0, dates:[], n:0}; }
   const kb = {builder:'builder/KNOWLEDGE.md', broker:'agents/broker/KNOWLEDGE.md', scholar:'agents/scholar/KNOWLEDGE.md', chief:'agents/chief/LOG.md', buyer:'agents/buyer/KNOWLEDGE.md', scout:'agents/scout/KNOWLEDGE.md'};
@@ -1799,7 +1836,7 @@ async function renderTeam(){
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { oTab = b.dataset.t; renderTeam(); });
   $('oMeet').onclick = startMeeting;
   $('oAuto').onchange = e => sv('cmd.autoMeet', e.target.checked);
-  $('oOpen').onclick = () => { if (A.sec) goTo('arq'); else { cView = A.tab; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); } };
+  $('oOpen').onclick = () => { if (A.sec) goTo(A.sec); else { cView = A.tab; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); } };
   $('oSend').onclick = () => { const q = $('oAsk').value.trim(); if (!q) return; const tag = {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar', buyer:'Buyer', scout:'Scout'}[sel]; delete CHAT[sel]; issue(urgTitle(tag, q, $('oUrg').checked), q); };
   // refresco en vivo cada 20 s mientras la oficina esté abierta
   clearInterval(pollT);
@@ -1810,6 +1847,7 @@ async function renderTeam(){
 }
 window.cmdRender = async function(force){
   if (force) IDX = {};
+  if (cView === 'buyer') { cView = 'team'; sv('cmd.view', cView); }
   document.querySelectorAll('#cmdNav button').forEach(b => { const e = b.querySelector('b').outerHTML; b.innerHTML = e + t(b.dataset.c); b.classList.toggle('on', b.dataset.c === cView); });
   document.querySelectorAll('.cview').forEach(v => v.classList.toggle('on', v.id === 'c-' + cView));
   document.querySelectorAll('#langSel button').forEach(b => b.classList.toggle('on', b.dataset.l === lang()));
@@ -3387,11 +3425,12 @@ function setSection(sec){
   document.body.classList.toggle('goals', sec === 'goals');
   document.body.classList.toggle('feed', sec === 'feed');
   document.body.classList.toggle('ideas', sec === 'ideas');
+  document.body.classList.toggle('buy', sec === 'buy');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (typeof window.render === 'function') window.render();
 }
 window.setSection = setSection;
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
@@ -3400,7 +3439,7 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' ? v : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' ? v : 'net'; } catch(e) { return 'net'; } })());
 })();
 </script>
 <script>
@@ -4203,6 +4242,133 @@ if (document.body.classList.contains('feed')) render();
 /*FEED-END*/
 </script>
 <script>
+/* ===== R∞ PRECIOS — sección propia de The Buyer (estilo Bolsagro: subastas y mataderos, mercados, insumos) ===== */
+(function(){
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const REPO = 'raragoncordeiro/r-network', LB = 2.20462;
+const ld = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch(e) { return d; } };
+const sv = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
+const lang = () => { const l = ld('arq.lang', 'es'); return ['es','en','pt'].includes(l) ? l : 'es'; };
+const getJ = async p => { const r = await fetch(p + '?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) throw 0; return r.json(); };
+const n2 = (v, d = 2) => (v == null || v === '' || isNaN(v)) ? '—' : (+v).toLocaleString('en-US', {minimumFractionDigits:d, maximumFractionDigits:d});
+const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'], DIA = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+const fD = d => { if (!d) return ''; const x = new Date(d + 'T12:00:00'); return isNaN(x) ? d : DIA[x.getDay()] + ' ' + x.getDate() + ' ' + MES[x.getMonth()] + ' ' + x.getFullYear(); };
+const age = d => { if (!d) return ''; const n = Math.round((Date.now() - new Date(d + 'T12:00:00')) / 864e5); return n <= 0 ? 'hoy' : n === 1 ? 'hace 1 día' : 'hace ' + n + ' días'; };
+const chg = (v, inv) => v == null || isNaN(v) || !isFinite(v) ? '' : `<span class="b-ch ${(v >= 0) !== !!inv ? 'up' : 'dn'}">${v >= 0 ? '▲' : '▼'}${Math.abs(v).toFixed(1)}%</span>`;
+const issue = (title, body) => window.open('https://github.com/' + REPO + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank');
+const src = x => x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source || x.auction || 'fuente')} ↗</a>` : esc(x.source || '');
+
+let P = null, H = [], tab = ld('buy.tab', 'ganado'), unit = ld('buy.unit', 'nio_kg'), auc = ld('buy.auc', 'all'), loaded = false;
+const UNITS = [['nio_kg','C$/kg'],['nio_lb','C$/lb'],['usd_kg','US$/kg'],['usd_lb','US$/lb']];
+// convierte un precio de subasta (en su unidad publicada) a la unidad que R escoge
+function conv(v, from){ if (v == null) return null; const fx = (P && P.fx) || 36.6243;
+  const kg = from === 'C$/lb' ? v * LB : from === 'US$/kg' ? v * fx : from === 'US$/lb' ? v * LB * fx : v; // → C$/kg
+  return unit === 'nio_kg' ? kg : unit === 'nio_lb' ? kg / LB : unit === 'usd_kg' ? kg / fx : kg / LB / fx; }
+const uLbl = () => UNITS.find(u => u[0] === unit)[1], uDec = () => unit.startsWith('usd') ? 2 : unit === 'nio_lb' ? 1 : 0;
+
+// subastas: formato nuevo (P.auctions, como Bolsagro) + formato viejo (P.cattle, una fila por categoría)
+function auctions(){
+  const A = ((P && P.auctions) || []).map(a => Object.assign({}, a));
+  ((P && P.cattle) || []).forEach(c => { const id = (c.auction || 'otra').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    let a = A.find(x => x.id === id); if (!a) { a = {id, name:c.auction, where:c.where, date:c.date, unit:'C$/lb', url:c.url, source:c.auction, rows:[], conf:c.conf}; A.push(a); }
+    a.rows.push({cat:c.cat, kg:'', min:c.min ?? c.nio_lb, max:c.max ?? c.nio_lb, heads:c.heads, prev_avg:c.prev_nio_lb, note:c.note}); });
+  return A.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+}
+const histOf = (a, r) => H.filter(h => h.auction === a.id && h.cat === r.cat && (h.kg || '') === (r.kg || '')).sort((x, y) => x.date.localeCompare(y.date));
+function spark(pts){ if (pts.length < 2) return ''; const v = pts.map(p => (p.min + p.max) / 2), lo = Math.min(...v), hi = Math.max(...v), w = 54, h = 16;
+  const d = v.map((y, i) => (i ? 'L' : 'M') + (i * w / (v.length - 1)).toFixed(1) + ',' + (hi === lo ? h / 2 : h - (y - lo) / (hi - lo) * h).toFixed(1)).join('');
+  return `<svg width="${w}" height="${h}" viewBox="-1 -1 ${w + 2} ${h + 2}"><path d="${d}" fill="none" stroke="var(--acc)" stroke-width="1.6"/></svg>`; }
+
+function auctionCard(a){
+  const rows = a.rows || [], all = rows.flatMap(r => [conv(r.min, a.unit), conv(r.max, a.unit)]).filter(v => v != null);
+  const lo = Math.min(...all), hi = Math.max(...all), sp = hi - lo || 1, d = uDec();
+  let h = `<div class="b-auc"><div class="b-ah"><div><b>${esc((a.name || '').toUpperCase())}</b><small>${esc(a.where || '')}</small></div><span class="b-conf ${esc(a.conf || '')}">${esc(a.conf || '')}</span></div>
+    <div class="b-sub">Rangos de precios del ${esc(fD(a.date))} · <i>${esc(age(a.date))}</i></div>
+    <table class="b-tb"><thead><tr><th>Categoría</th><th>${esc(uLbl())}</th><th>Rango</th><th>vs ant.</th></tr></thead><tbody>`;
+  rows.forEach(r => { const mn = conv(r.min, a.unit), mx = conv(r.max, a.unit), hs = histOf(a, r), prev = hs.length > 1 ? hs[hs.length - 2] : null;
+    const avg = (r.min + r.max) / 2, pAvg = prev ? (prev.min + prev.max) / 2 : r.prev_avg ?? (r.prev_min != null && r.prev_max != null ? (r.prev_min + r.prev_max) / 2 : null);
+    h += `<tr><td><b>${esc(r.cat)}</b>${r.kg ? `<small>${esc(r.kg)}</small>` : ''}${r.heads ? `<small>${r.heads} cabezas</small>` : ''}</td>
+      <td class="b-num">${mn === mx ? n2(mn, d) : n2(mn, d) + '–' + n2(mx, d)}<small>prom ${n2(conv(avg, a.unit), d)}</small></td>
+      <td><div class="b-bar"><i style="left:${((mn - lo) / sp * 100).toFixed(1)}%;width:${Math.max(3, (mx - mn) / sp * 100).toFixed(1)}%"></i></div>${spark(hs)}</td>
+      <td>${pAvg ? chg((avg - pAvg) / pAvg * 100) : '<small class="b-m">nuevo</small>'}</td></tr>`; });
+  h += `</tbody></table>`;
+  if ((a.equinos || []).length) h += `<div class="b-eq">${a.equinos.map(q => `<span>🐴 ${esc(q.cat)} <b>C$${n2(q.price, 0)}</b></span>`).join('')}<small>por cabeza</small></div>`;
+  h += `<div class="b-ft">${a.note ? esc(a.note) + '<br>' : ''}Fuente: ${src(a)}</div></div>`;
+  return h;
+}
+
+function lotCalc(A){
+  const opts = A.flatMap(a => (a.rows || []).map((r, i) => ({k:a.id + '|' + i, l:(a.name || '').replace('Subasta Ganadera ', '') + ' · ' + r.cat + (r.kg ? ' ' + r.kg : ''), a, r})));
+  if (!opts.length) return '';
+  const st = ld('buy.lot', {k:opts[0].k, kg:320, n:20}); const o = opts.find(x => x.k === st.k) || opts[0];
+  return `<div class="b-card"><h3>🧮 ¿Cuánto vale mi lote?</h3><select id="bLotK" class="b-in">${opts.map(x => `<option value="${esc(x.k)}" ${x.k === o.k ? 'selected' : ''}>${esc(x.l)}</option>`).join('')}</select>
+    <div class="b-row"><label>kg por cabeza<input id="bLotKg" class="b-in" inputmode="numeric" value="${esc(st.kg)}"></label><label>Cabezas<input id="bLotN" class="b-in" inputmode="numeric" value="${esc(st.n)}"></label></div><div id="bLotOut"></div></div>`;
+}
+function lotOut(){
+  const A = auctions(), k = $('bLotK') && $('bLotK').value; if (!k) return; const [id, i] = k.split('|'), a = A.find(x => x.id === id), r = a && a.rows[+i]; if (!r) return;
+  const kg = +$('bLotKg').value || 0, n = +$('bLotN').value || 0, fx = (P && P.fx) || 36.6243; sv('buy.lot', {k, kg, n});
+  const toKg = v => a.unit === 'C$/lb' ? v * LB : v; const mn = toKg(r.min) * kg * n, mx = toKg(r.max) * kg * n;
+  $('bLotOut').innerHTML = `<div class="b-tiles"><div><small>Total C$</small><b>${n2(mn, 0)}–${n2(mx, 0)}</b></div><div><small>Total US$</small><b>${n2(mn / fx, 0)}–${n2(mx / fx, 0)}</b></div><div><small>US$ por cabeza</small><b>${n2(mn / fx / (n || 1), 0)}–${n2(mx / fx / (n || 1), 0)}</b></div></div>
+    <small class="b-m">${n} × ${kg} kg = ${n2(kg * n, 0)} kg en pie · precio de ${esc(fD(a.date))} · antes de comisión de subasta, flete y guía</small>`;
+}
+
+function tabGanado(){
+  const A = auctions(), ids = A.map(a => a.id); if (auc !== 'all' && !ids.includes(auc)) auc = 'all';
+  let h = `<div class="b-hook"><small>🐂 Ganado · subastas y mataderos</small><p>${esc((P && ((P.tr && P.tr[lang()] && P.tr[lang()].cattle_hook) || P.cattle_hook)) || 'The Buyer trae cada semana los rangos de precio de las subastas de Nicaragua y de los mataderos, con Bolsagro como fuente principal.')}</p></div>`;
+  h += `<div class="b-seg">${UNITS.map(u => `<button data-u="${u[0]}" class="${u[0] === unit ? 'on' : ''}">${u[1]}</button>`).join('')}</div>`;
+  if (A.length > 1) h += `<div class="b-chips"><button data-au="all" class="${auc === 'all' ? 'on' : ''}">Todas (${A.length})</button>${A.map(a => `<button data-au="${esc(a.id)}" class="${a.id === auc ? 'on' : ''}">${esc((a.name || '').replace('Subasta Ganadera ', ''))}</button>`).join('')}</div>`;
+  h += A.length ? A.filter(a => auc === 'all' || a.id === auc).map(auctionCard).join('') : '<div class="b-empty">Sin datos de subastas todavía.</div>';
+  const M = (P && P.mataderos) || [];
+  h += `<div class="b-card"><h3>🏭 Mataderos (precio en pie)</h3>` + (M.length ? `<table class="b-tb"><thead><tr><th>Planta</th><th>Categoría</th><th>${esc(uLbl())}</th></tr></thead><tbody>${M.map(m => `<tr><td><b>${esc(m.plant)}</b><small>${esc(m.date || '')}</small></td><td>${esc(m.cat || '')}</td><td class="b-num">${m.min === m.max || m.max == null ? n2(conv(m.min, m.unit || 'C$/kg'), uDec()) : n2(conv(m.min, m.unit || 'C$/kg'), uDec()) + '–' + n2(conv(m.max, m.unit || 'C$/kg'), uDec())}<small>${m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">fuente ↗</a>` : ''}</small></td></tr>`).join('')}</tbody></table>`
+    : '<div class="b-empty">Todavía sin precios de mataderos publicados. The Buyer los busca en cada corrida (Bolsagro, plantas, CANICARNE, prensa).</div>') + '</div>';
+  h += lotCalc(A);
+  const C = (P && P.cattle_context) || []; if (C.length) h += `<div class="b-card"><h3>📰 Contexto</h3>${C.map(c => `<div class="b-li">• ${esc(c.text)} <small>${esc(c.date || '')}${c.url ? ` · <a href="${esc(c.url)}" target="_blank" rel="noopener">fuente ↗</a>` : ''}</small></div>`).join('')}</div>`;
+  return h;
+}
+function tabMercados(){
+  const CO = (P && P.commodities) || [];
+  let h = `<div class="b-hook"><small>🌎 Commodities</small><p>${esc((P && ((P.tr && P.tr[lang()] && P.tr[lang()].commodities_hook) || P.commodities_hook)) || 'Maíz, soya, ganado en Chicago, leche, urea, Brent y tipo de cambio.')}</p></div>`;
+  h += `<div class="b-card">` + (CO.length ? `<table class="b-tb"><thead><tr><th>Commodity</th><th>Precio</th><th>Semana</th><th>1 año</th></tr></thead><tbody>${CO.map(c => `<tr><td><b>${esc(c.n)}</b><small>${esc(c.date || '')} · ${src(c)}</small>${c.why ? `<small>${esc(c.why)}</small>` : ''}</td><td class="b-num">${esc(c.price)}<small>${esc(c.unit || '')}</small></td><td>${chg(c.chg_w)}</td><td>${chg(c.chg_y)}</td></tr>`).join('')}</tbody></table>` : '<div class="b-empty">Sin datos todavía.</div>') + '</div>';
+  if (P && P.fx) h += `<div class="b-card"><h3>💱 Tipo de cambio BCN</h3><div class="b-tiles"><div><small>C$ por US$</small><b>${n2(P.fx, 4)}</b></div></div>${P.fx_src ? `<small class="b-m"><a href="${esc(P.fx_src)}" target="_blank" rel="noopener">BCN ↗</a></small>` : ''}</div>`;
+  return h;
+}
+function tabInsumos(){
+  const IT = (P && P.items) || [];
+  let h = `<div class="b-card"><h3>🌾 Materia prima para concentrado</h3>` + (IT.length ? IT.map(x => `<div class="b-it"><div class="b-ih"><b>${esc(x.n)}</b><b>${x.unit === 'qq' && x.nio ? 'C$' + Math.round(x.nio).toLocaleString('en-US') + '/qq' : ''} <small>$${n2(x.usd_kg, 3)}/kg</small> ${x.prev_usd_kg ? chg((x.usd_kg - x.prev_usd_kg) / x.prev_usd_kg * 100, true) : ''}</b></div>
+      <small>${esc(x.type || '')}${x.conf ? ' · confianza ' + esc(x.conf) : ''}${x.date ? ' · ' + esc(x.date) : ''} · ${src(x)}${x.note ? '<br>' + esc(x.note) : ''}</small>
+      ${(x.suppliers || []).length ? `<details><summary>¿Dónde comprar? (${x.suppliers.length})</summary>${x.suppliers.map(sp => `<div class="b-sp"><b>${esc(sp.name)}</b>${sp.where ? ' · ' + esc(sp.where) : ''}${sp.contact ? '<br>' + esc(sp.contact) : ''}${sp.url ? `<br><a href="${esc(sp.url)}" target="_blank" rel="noopener">${esc(sp.url.replace(/^https?:\/\//, '').slice(0, 40))}</a>` : ''}${sp.note ? '<br>' + esc(sp.note) : ''}</div>`).join('')}</details>` : ''}</div>`).join('') : '<div class="b-empty">Sin datos todavía.</div>') +
+    `<button class="b-btn" id="bFeed">🧪 Usar estos precios en el Formulador</button></div>`;
+  const tips = (P && ((P.tr && P.tr[lang()] && P.tr[lang()].tips) || P.tips)) || [];
+  if (tips.length) h += `<div class="b-card"><h3>💡 Para comprar mejor</h3>${tips.map(x => `<div class="b-li">• ${esc(x)}</div>`).join('')}</div>`;
+  if (P && (P.gaps || []).length) h += `<div class="b-card"><h3>🕳️ Lo que falta</h3>${P.gaps.map(x => `<div class="b-li">• ${esc(x)}</div>`).join('')}</div>`;
+  return h;
+}
+
+async function render(){
+  const box = $('buyApp'); if (!box) return;
+  if (!loaded) { box.innerHTML = '<div class="b-empty">Cargando precios…</div>'; try { P = await getJ('data/agents/buyer/prices.json'); } catch(e) { P = null; } try { H = await getJ('data/agents/buyer/cattle_history.json'); } catch(e) { H = []; } loaded = true; }
+  const TABS = [['ganado','🐂','Ganado'],['mercados','🌎','Mercados'],['insumos','🌾','Insumos']];
+  let h = `<div class="b-top"><div class="b-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div>
+    <div class="b-meta">🛒 The Buyer${P && P.date ? ' · actualizado ' + esc(fD(P.date)) : ''} · lun y jue 8:22 AM</div></div>`;
+  h += tab === 'mercados' ? tabMercados() : tab === 'insumos' ? tabInsumos() : tabGanado();
+  h += `<div class="b-card"><h3>Pedirle algo a The Buyer</h3><textarea class="b-ta" id="bAsk" placeholder="Ej: precio del novillo en la subasta de Nandaime esta semana, o dónde comprar harina de soya en Chinandega"></textarea>
+    <label class="b-urg"><input type="checkbox" id="bUrg"> Urgente (lo investiga en la próxima hora)</label>
+    <div class="b-row"><button class="b-btn" id="bSend">Enviar a The Buyer</button><button class="b-btn gh" id="bRun">🚀 Buscar ya</button></div></div>`;
+  box.innerHTML = h;
+  box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; sv('buy.tab', tab); window.scrollTo(0, 0); render(); });
+  box.querySelectorAll('[data-u]').forEach(b => b.onclick = () => { unit = b.dataset.u; sv('buy.unit', unit); render(); });
+  box.querySelectorAll('[data-au]').forEach(b => b.onclick = () => { auc = b.dataset.au; sv('buy.auc', auc); render(); });
+  if ($('bLotK')) { ['bLotK','bLotKg','bLotN'].forEach(id => $(id).oninput = lotOut); lotOut(); }
+  if ($('bFeed')) $('bFeed').onclick = () => { try { const st = JSON.parse(localStorage.getItem('feed.v2')); if (st) { st.scr = 'min'; localStorage.setItem('feed.v2', JSON.stringify(st)); } } catch(x) {} window.setSection('feed'); };
+  $('bSend').onclick = () => { const q = $('bAsk').value.trim(); if (!q) return; issue(($('bUrg').checked ? '[URGENT]' : '') + '[Buyer] ' + q.slice(0, 80), q); };
+  $('bRun').onclick = () => { const q = $('bAsk').value.trim(); issue('[RUN] buyer' + (q ? ' — ' + q.slice(0, 60) : ''), 'Orden desde la app (sección Precios).' + (q ? '\n\nFocus from R: ' + q : '')); };
+}
+window.buyRender = () => { loaded = false; return render(); };
+if (document.body.classList.contains('buy')) window.buyRender();
+})();
+</script>
+<script>
 /* ===== MIS IDEAS — libreta de ideas de R (se guardan en este teléfono) ===== */
 (function(){
 const $ = id => document.getElementById(id);
@@ -4598,6 +4764,17 @@ Object.assign(I18N_EXACT, {'Mis ideas':['My ideas','Minhas ideias'],'R∞ Mis id
 I18N_PHRASE.push(['ideas','ideas','ideias'],['activas','active','ativas'],['con ⭐','with ⭐','com ⭐'],['las importantes,','the important ones,','as importantes,'],['las que hay que investigar,','the ones to research,','as que precisa pesquisar,'],['las que vas a hacer. Y si quieres, se las mandas a The Chief para que el equipo las investigue.','the ones you will do. And if you want, send them to The Chief so the team researches them.','as que vai fazer. E se quiser, mande para The Chief para a equipe pesquisar.']);
 Object.assign(I18N_EXACT, {'Buscar en mis ideas':['Search my ideas','Buscar nas minhas ideias']});
 I18N_RX.push([/(\d+) con ⭐/u, '$1 with ⭐', '$1 com ⭐']);
+// ---- R∞ Precios (The Buyer, sección propia)
+Object.assign(I18N_EXACT, {'R∞ Precios':['R∞ Prices','R∞ Preços'],'Precios':['Prices','Preços'],'The Buyer · subastas, mataderos, mercados, insumos':['The Buyer · auctions, slaughterhouses, markets, inputs','The Buyer · leilões, frigoríficos, mercados, insumos'],
+'Mercados':['Markets','Mercados'],'Insumos':['Inputs','Insumos'],'Rango':['Range','Faixa'],'vs ant.':['vs prev.','vs ant.'],'Cabezas':['Head','Cabeças'],'kg por cabeza':['kg per head','kg por cabeça'],
+'¿Cuánto vale mi lote?':['What is my lot worth?','Quanto vale meu lote?'],'Total C$':['Total C$','Total C$'],'Total US$':['Total US$','Total US$'],'US$ por cabeza':['US$ per head','US$ por cabeça'],
+'Mataderos (precio en pie)':['Slaughterhouses (live weight price)','Frigoríficos (preço em pé)'],'Contexto':['Context','Contexto'],'Semana':['Week','Semana'],'1 año':['1 year','1 ano'],
+'Tipo de cambio BCN':['BCN exchange rate','Câmbio BCN'],'C$ por US$':['C$ per US$','C$ por US$'],'Lo que falta':['What is missing','O que falta'],'por cabeza':['per head','por cabeça'],
+'Cargando precios…':['Loading prices…','Carregando preços…'],'Ganado · subastas y mataderos':['Cattle · auctions and slaughterhouses','Gado · leilões e frigoríficos'],
+'Urgente (lo investiga en la próxima hora)':['Urgent (researched within the hour)','Urgente (pesquisa na próxima hora)'],'Fuente:':['Source:','Fonte:'],'Commodity':['Commodity','Commodity'],
+'Todavía sin precios de mataderos publicados. The Buyer los busca en cada corrida (Bolsagro, plantas, CANICARNE, prensa).':['No slaughterhouse prices published yet. The Buyer looks for them every run (Bolsagro, plants, CANICARNE, press).','Ainda sem preços de frigoríficos publicados. The Buyer procura em cada rodada (Bolsagro, plantas, CANICARNE, imprensa).'],
+'Sin datos de subastas todavía.':['No auction data yet.','Sem dados de leilões ainda.']});
+I18N_PHRASE.push(['Rangos de precios del','Price ranges for','Faixas de preço de'],['actualizado','updated','atualizado'],['lun y jue','Mon & Thu','seg e qui'],['prom','avg','méd'],['cabezas','head','cabeças'],['kg en pie','kg live weight','kg em pé'],['precio de','price from','preço de'],['antes de comisión de subasta, flete y guía','before auction fee, freight and permit','antes da comissão do leilão, frete e guia'],['confianza','confidence','confiança']);
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */

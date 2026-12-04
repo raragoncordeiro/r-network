@@ -30,15 +30,27 @@ For every item below (and anything new you find that is sold in Nicaragua and us
 | premix | Premezcla de minerales traza | |
 | + ideas | DDGS, harina de coquito/palmiste, cascarilla de soya, gallinaza, harina de pescado, banano de rechazo, cáscara de café… | include `v` nutrients so R can add them |
 
-## 🐂 Cattle prices — every auction in Nicaragua (R asked: "el precio del novillo, igual que la subasta chontaleña, de toda Nicaragua")
-Each run also collect the latest **auction (subasta) results** from every livestock auction you can find in Nicaragua — e.g. Subasta Ganadera de Chontales (Juigalpa), Nandaime, Camoapa, Muy Muy/Matiguás, Nueva Guinea, Rivas, Chinandega/León, El Rama, Boaco and any other — plus **slaughterhouse (matadero) live-weight prices** (export plants, published by plants, MAG, CANICARNE, CONAGAN or the press). Sources: the auctions' own Facebook/web posts of weekly results, CONAGAN/MAG reports, La Prensa/El Nuevo Diario/agro press.
-For each: auction, place, date of the sale, category (novillo de engorde, novillo gordo/destace, toro, vaca de descarte, vaquilla, ternero, ternera, vaca parida…), price in **C$/lb live weight** (as auctions publish it) → also US$/kg (`usd_kg = nio_lb / fx * 2.2046`), head count if published, min/max/avg if published, URL. Compare with previous run and note the trend.
-Add to the JSON:
+## 🐂 Cattle prices — every auction + slaughterhouse in Nicaragua (R: "el precio del novillo, igual que la subasta chontaleña, de toda Nicaragua")
+R's app now has its own **🛒 Precios** section (☰ menu) modelled on Bolsagro. **Primary reference = Bolsagro** (R chose it):
+https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html
+- It posts the weekly price ranges of **Subasta Ganadera La Chontaleña** (sale on Thursdays): Novillos 351+ kg, Novillos de repaso 301–350 kg and 200–300 kg, Terneros, Vaquillas, Vacas (min–max), plus Caballos/Mula/Yegua (C$ per head). Open it first every run (WebFetch works; if it fails, retry once, then try the same URL with `?tmpl=component` or the "Precios Nacionales" list page).
+- The page does not write the unit. The level (C$81–161) is **C$ per kg live weight** (C$90/kg ≈ US$1.11/lb). Keep `unit:"C$/kg"` unless Bolsagro says otherwise; if it ever says per lb, use `"C$/lb"` — the app converts both.
+- Also check Bolsagro's other national price pages, updated daily as **images** (open/read the image): `59-precios-agropecuarios.html` (mayorista, minorista, **pecuarios**, hortalizas, frutas) and `60-insumos-agropecuarios.html` (insumos). Use them for grains and inputs in `items` too (`type:"oficial"`, source "Bolsagro").
+Then add every other auction you can find (Nandaime, Camoapa, Muy Muy/Matiguás, Nueva Guinea, Rivas, El Rama, Boaco, Chinandega/León…) and **slaughterhouse (matadero) live-weight prices** (export plants, MAG, CANICARNE, CONAGAN, press).
+
+Write them in the Bolsagro shape (one object per auction, one row per category — keep Bolsagro's category names and weight bands):
 ```json
-"cattle":[{"auction":"Subasta Ganadera de Chontales","where":"Juigalpa","date":"YYYY-MM-DD","cat":"Novillo de engorde","nio_lb":0,"min":null,"max":null,"usd_kg":0,"prev_nio_lb":null,"heads":null,"url":"https://…","conf":"alta|media|baja","note":"…"}],
-"cattle_hook":"1–2 sentences: where the novillo is paying best this week and the trend"
+"auctions":[{"id":"chontalena","name":"Subasta Ganadera La Chontaleña","where":"Chontales","date":"YYYY-MM-DD (sale day)","unit":"C$/kg",
+  "source":"Bolsagro (Bolsa Agropecuaria de Nicaragua)","url":"https://…","conf":"alta|media|baja",
+  "rows":[{"cat":"Novillos","kg":"351+ kg","min":81,"max":90,"prev_min":null,"prev_max":null,"heads":null}],
+  "equinos":[{"cat":"Caballos","price":26000}],"note":"…"}],
+"mataderos":[{"plant":"…","cat":"Novillo","date":"YYYY-MM-DD","unit":"C$/kg","min":0,"max":0,"url":"https://…"}],
+"cattle_hook":"1–2 sentences: which category pays best this week and the trend vs last week"
 ```
-Never invent a result: if an auction published nothing recent (≤ 21 days), leave it out and list it in KNOWLEDGE.md as "sin datos recientes".
+- `id` stays the same every week (chontalena, nandaime, camoapa…) so the app can draw the trend.
+- **History:** append each auction × category of a new sale date to `data/agents/buyer/cattle_history.json` (`{"date","auction","name","cat","kg","min","max","unit","url"}`), never duplicate a (date, auction, cat, kg). The app uses it for ▲▼ vs previous week and the sparkline. Fill `prev_min/prev_max` from it.
+- The old flat `cattle:[…]` list still works in the app (C$/lb), but use `auctions` from now on.
+- Never invent a result: if an auction published nothing recent (≤ 21 days), leave it out and list it in KNOWLEDGE.md as "sin datos recientes".
 
 ## 🌎 Commodities (R: "comodities generales") — every run
 Latest price, weekly % change and 1-year % change, with source/date, for the commodities that move R's costs and income:
@@ -81,7 +93,7 @@ Never invent: if a number is not found with a source and date, leave that commod
  "tr":{"es":{"hook":"…","tips":["…"]},"pt":{"hook":"…","tips":["…"]}}}
 ```
    `v` only for items not in the app library (ids not in the table above) — use published feed tables (NRC/Feedipedia), cite in note. Text fields in Spanish (R's language), `tr.pt` for hook/tips.
-6. Spawn a separate subagent **"The Inspector"**: open every URL, check the price, date and unit match what you wrote, check the qq→kg and C$→US$ math (`usd_kg = usd / 45.36` for qq), JSON valid. Fix or drop.
+6. Spawn a separate subagent **"The Inspector"**: open every URL, check the price, date and unit match what you wrote (auction rows vs Bolsagro row by row), check the qq→kg and C$→US$ math (`usd_kg = usd / 45.36` for qq), JSON valid. Fix or drop.
 7. Learning: in `KNOWLEDGE.md` keep (a) the best sources per item and how often they update, (b) the supplier directory, (c) seasonal patterns. Append a row to `LOG.md`.
-8. Commit only `agents/buyer/` and `data/agents/buyer/` (`Buyer: <today>`), `git pull --rebase`, push (retry once). Never edit index.html.
+8. Commit only `agents/buyer/` and `data/agents/buyer/` (prices.json, <today>.json, cattle_history.json) (`Buyer: <today>`), `git pull --rebase`, push (retry once). Never edit index.html.
 9. Finish with the hook in Spanish for R's notification.
