@@ -30,10 +30,20 @@ For every item below (and anything new you find that is sold in Nicaragua and us
 | premix | Premezcla de minerales traza | |
 | + ideas | DDGS, harina de coquito/palmiste, cascarilla de soya, gallinaza, harina de pescado, banano de rechazo, cáscara de café… | include `v` nutrients so R can add them |
 
+## 🐂 Cattle prices — every auction in Nicaragua (R asked: "el precio del novillo, igual que la subasta chontaleña, de toda Nicaragua")
+Each run also collect the latest **auction (subasta) results** from every livestock auction you can find in Nicaragua — e.g. Subasta Ganadera de Chontales (Juigalpa), Nandaime, Camoapa, Muy Muy/Matiguás, Nueva Guinea, Rivas, Chinandega/León, El Rama, Boaco and any other — plus **slaughterhouse (matadero) live-weight prices** (export plants, published by plants, MAG, CANICARNE, CONAGAN or the press). Sources: the auctions' own Facebook/web posts of weekly results, CONAGAN/MAG reports, La Prensa/El Nuevo Diario/agro press.
+For each: auction, place, date of the sale, category (novillo de engorde, novillo gordo/destace, toro, vaca de descarte, vaquilla, ternero, ternera, vaca parida…), price in **C$/lb live weight** (as auctions publish it) → also US$/kg (`usd_kg = nio_lb / fx * 2.2046`), head count if published, min/max/avg if published, URL. Compare with previous run and note the trend.
+Add to the JSON:
+```json
+"cattle":[{"auction":"Subasta Ganadera de Chontales","where":"Juigalpa","date":"YYYY-MM-DD","cat":"Novillo de engorde","nio_lb":0,"min":null,"max":null,"usd_kg":0,"prev_nio_lb":null,"heads":null,"url":"https://…","conf":"alta|media|baja","note":"…"}],
+"cattle_hook":"1–2 sentences: where the novillo is paying best this week and the trend"
+```
+Never invent a result: if an auction published nothing recent (≤ 21 days), leave it out and list it in KNOWLEDGE.md as "sin datos recientes".
+
 ## Run
 1. `git pull`. Read `agents/README.md` (Voice, Live status, Conversations), this file, `KNOWLEDGE.md` (best sources + suppliers found before — reuse and re-check them first), `LOG.md`, `FEEDBACK.md`, and open GitHub issues titled `[Buyer]` (R's requests first).
 2. Live status: `python3 agents/status.py buyer working "Buscando precio del maíz" 10` … update as you go … last action `done`.
-3. Research with web search/fetch. Spanish queries work best: "precio quintal maíz Nicaragua", "precios mayoristas granos básicos MAG", "BAGSA precios", "harina de soya Nicaragua distribuidor", "fosfato dicálcico Nicaragua", "melaza precio Nicaragua ingenio", "agroservicio Chinandega", etc. Try at least 2 sources per core item. Prefer the most recent price (≤ 30 days); if older, say so in `note` and lower `conf`.
+3. Research with web search/fetch (feed ingredients AND the cattle auction prices above). Spanish queries work best: "precio quintal maíz Nicaragua", "precios mayoristas granos básicos MAG", "BAGSA precios", "harina de soya Nicaragua distribuidor", "fosfato dicálcico Nicaragua", "melaza precio Nicaragua ingenio", "agroservicio Chinandega", etc. Try at least 2 sources per core item. Prefer the most recent price (≤ 30 days); if older, say so in `note` and lower `conf`.
 4. Compare with your previous file: put last price in `prev_usd_kg` and explain big moves (>10%) in `note`.
 5. Write `data/agents/buyer/prices.json` (overwrite = latest) **and** `data/agents/buyer/<today>.json` (same content, history):
 ```json

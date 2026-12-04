@@ -661,11 +661,13 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <section id="c-broker" class="cview"><div id="cBDays" class="achips"></div><div id="cBroker"></div></section>
 <section id="c-scholar" class="cview"><div id="cSDays" class="achips"></div><div id="cScholar"></div></section>
 <section id="c-team" class="cview"><div id="cTeam"></div></section>
+<section id="c-scout" class="cview"><div id="cScout"></div></section>
 <nav id="cmdNav">
   <button data-c="team"><b>🏢</b>Oficina</button>
   <button data-c="hoy" class="on"><b>🧭</b>Hoy</button>
   <button data-c="broker"><b>📈</b>Broker</button>
   <button data-c="scholar"><b>📚</b>Papers</button>
+  <button data-c="scout"><b>🔎</b>Talento</button>
 </nav>
 <nav id="arqNav">
   <button data-a="casa" class="on"><b>🏡</b>Casa</button>
@@ -678,7 +680,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-03-4';
+  const APP_VER = '2026-12-03-5';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1174,7 +1176,7 @@ const REPO = 'raragoncordeiro/r-network';
 const L3 = ['es','en','pt'];
 const lang = () => { const l = ld('arq.lang', 'es'); return L3.includes(l) ? l : 'es'; };
 const T = {
- hoy:['Hoy','Today','Hoje'], broker:['Broker','Broker','Broker'], scholar:['Papers','Papers','Papers'], team:['Oficina','Office','Escritório'],
+ hoy:['Hoy','Today','Hoje'], broker:['Broker','Broker','Broker'], scholar:['Papers','Papers','Papers'], scout:['Talento','Talent','Talentos'], team:['Oficina','Office','Escritório'],
  chiefSays:['🧭 The Chief','🧭 The Chief','🧭 The Chief'], top:['Lo más importante hoy','Top things today','O mais importante hoje'],
  answers:['💬 Respuestas a tus preguntas','💬 Answers to your questions','💬 Respostas às suas perguntas'], tomorrow:['Mañana','Tomorrow','Amanhã'],
  ask:['💬 Hablar con The Chief','💬 Talk to The Chief','💬 Falar com The Chief'],
@@ -1248,13 +1250,13 @@ const RT = {up:['👍 Ganga real','👍 Real deal','👍 Oportunidade real'], do
   score:['📊 Récord de The Broker','📊 The Broker\u2019s track record','📊 Histórico do The Broker'], picks:['picks','picks','picks'], hits:['aciertos','hits','acertos'], misses:['fallos','misses','erros'],
   hr:['tasa de acierto','hit rate','taxa de acerto'], rated:['calificadas por ti','rated by you','avaliadas por você'], sales:['precios reales','real prices','preços reais'], pend:['El récord se llena a medida que las propiedades se venden y tú calificas.','The record fills in as properties sell and you rate them.','O histórico se preenche conforme os imóveis vendem e você avalia.'],
   evidence:['Evidencia','Evidence','Evidência'], caveat:['🧐 El escéptico','🧐 The skeptic','🧐 O cético'], trial:['🧪 Prueba en tu finca','🧪 Test on your farm','🧪 Teste na sua fazenda']};
-const rt = k => RT[k][L3.indexOf(lang())];
+const rt = k => RT[k] ? RT[k][L3.indexOf(lang())] : k;
 function rateRow(store, key, kind){
   if (kind === 'paper') { const R = ld(store, {}), cur = R[key] && R[key].r;
     const b = (v, l, cls) => '<button class="' + (cls || '') + (cur === v ? ' on' : '') + '" data-v="' + v + '">' + rt(l) + '</button>';
     return '<div class="impq">' + rt('impQ') + '</div><div class="rate imp" data-store="' + store + '" data-key="' + esc(key) + '">' +
       b('impressed','imp5') + b('interesting','imp4') + b('soso','imp3') + b('not_much','imp2') + b('not_impressed','imp1') + b('common','common','wide') + b('why','why','wide') + '</div>'; }
-  const R = ld(store, {}), cur = R[key] && R[key].r, ks = kind === 'paper' ? [['up','pup'],['down','pdown'],['why','why']] : [['up','up'],['down','down'],['why','why']];
+  const R = ld(store, {}), cur = R[key] && R[key].r, ks = kind === 'paper' ? [['up','pup'],['down','pdown'],['why','why']] : kind === 'person' ? [['up','👍 Me interesa'],['down','👎 No me sirve'],['why','🤔 ¿Por qué?']] : [['up','up'],['down','down'],['why','why']];
   return '<div class="rate" data-store="' + store + '" data-key="' + esc(key) + '">' + ks.map(([v,l]) => '<button class="' + (cur === v ? 'on' : '') + '" data-v="' + v + '">' + rt(l) + '</button>').join('') + '</div>';
 }
 function bindRates(root, after){
@@ -1342,6 +1344,32 @@ async function renderBroker(){
   box.innerHTML = h;
   bindRates(box, renderBroker); bindSend('Broker', 'brk.ratings', 'brk.sales');
   if ($('fmMore')) $('fmMore').onclick = () => { filetAll = !filetAll; renderBroker(); };
+}
+const SROLES = [['agronomo','🌱','Agrónomo (agua/bebederos)'],['hidraulico','💧','Ing. hidráulico'],['agricola','🚜','Ing. agrícola'],['riego','🌧️','Riego'],['veterinario','🩺','Veterinario'],['embriones','🧬','Embriones'],['reproduccion','🐂','Reproducción']];
+let scRole = 'all';
+async function renderScout(){
+  const box = $('cScout'); let D;
+  try { D = await getJ('data/agents/scout/candidates.json'); } catch(e) { D = {candidates:[]}; }
+  const C = (D.candidates || []).slice().sort((a,b) => (b.score||0) - (a.score||0) || String(b.first_seen||'').localeCompare(String(a.first_seen||'')));
+  const R = ld('sct.ratings', {}), cnt = r => C.filter(c => c.role === r).length;
+  let h = '<div class="hook"><small>🔎 The Scout' + (D.date ? ' · ' + esc(fmtD(D.date)) : '') + '</small><p>' + esc((D.tr && D.tr[lang()] && D.tr[lang()].hook) || D.hook || 'Busco gente calificada en Nicaragua para tu ganadería: agrónomo (agua/bebederos), ing. hidráulico, ing. agrícola, riego, veterinario, embriones y reproducción. Martes y viernes. Dale 👍/👎 a cada candidato para que aprenda qué perfil buscas.') + '</p></div>';
+  h += '<div class="achips" style="margin-top:10px"><button class="achip' + (scRole === 'all' ? ' on' : '') + '" data-r="all">Todos ' + C.length + '</button>' + SROLES.map(r => '<button class="achip' + (scRole === r[0] ? ' on' : '') + '" data-r="' + r[0] + '">' + r[1] + ' ' + r[2] + ' ' + cnt(r[0]) + '</button>').join('') + '</div>';
+  const list = C.filter(c => scRole === 'all' || c.role === scRole), RL = Object.fromEntries(SROLES.map(r => [r[0], r]));
+  h += list.length ? list.map(c => { const r = RL[c.role] || ['', '👤', c.role];
+    return '<div class="ac"><div style="display:flex;justify-content:space-between;gap:8px"><div><div style="font-size:16px;font-weight:700">' + esc(c.name) + '</div><div style="font-size:12px;color:var(--amut)">' + esc([c.title, c.org].filter(Boolean).join(' · ')) + '</div></div><div style="text-align:right;white-space:nowrap;font-size:12px">' + '★'.repeat(c.score || 0) + '<div style="color:var(--amut);font-size:11px">' + r[1] + ' ' + esc(r[2]) + '</div></div></div>' +
+      '<div style="font-size:12px;color:var(--amut);margin-top:4px">📍 ' + esc(c.where || '—') + (c.type ? ' · ' + esc(c.type) : '') + (c.first_seen ? ' · desde ' + esc(c.first_seen) : '') + '</div>' +
+      (c.fit ? '<div style="font-size:14px;margin-top:8px"><b>Por qué:</b> ' + esc(c.fit) + '</div>' : '') +
+      (c.evidence ? '<div style="font-size:13px;margin-top:4px;color:var(--amut)">' + esc(c.evidence) + '</div>' : '') +
+      '<div style="font-size:12px;margin-top:6px;line-height:1.6">' + (c.contact ? '📞 ' + esc(c.contact) + '<br>' : '') + (c.contact_url ? '<a href="' + esc(c.contact_url) + '" target="_blank" rel="noopener" style="color:var(--terra)">Perfil profesional ↗</a> ' : '') + (c.source && c.source !== c.contact_url ? ' · <a href="' + esc(c.source) + '" target="_blank" rel="noopener" style="color:var(--amut)">fuente ↗</a>' : '') + '</div>' +
+      rateRow('sct.ratings', c.id, 'person') + '</div>'; }).join('') : '<div class="aempty">' + (C.length ? 'Nadie todavía en esta profesión.' : 'The Scout todavía no ha hecho su primera búsqueda.') + '</div>';
+  if ((D.channels || []).length) h += '<div class="ac"><h3>Dónde publicar una vacante</h3>' + D.channels.map(x => '<div style="font-size:13px;margin-bottom:6px">' + (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener" style="color:var(--terra)">' + esc(x.n) + ' ↗</a>' : esc(x.n)) + '<div style="color:var(--amut);font-size:12px">' + esc(x.how || '') + '</div></div>').join('') + '</div>';
+  h += '<div class="ac"><h3>Pedirle un perfil</h3><textarea class="atext" id="scAsk" placeholder="Ej: veterinario con experiencia en IATF en Chinandega, que pueda ir 2 veces al mes"></textarea>' + urgBox('scUrg') + '<div style="display:flex;gap:8px"><button class="abtn full" id="scSend">Enviar a The Scout</button><button class="abtn" id="scRun" style="flex:none">🚀 Buscar ya</button></div></div>';
+  h += sendBox('Scout', 'sct.ratings');
+  box.innerHTML = h;
+  box.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { scRole = b.dataset.r; renderScout(); });
+  bindRates(box, renderScout); bindSend('Scout', 'sct.ratings', null, renderScout);
+  $('scSend').onclick = () => { const q = $('scAsk').value.trim(); if (!q) return; issue(urgTitle('Scout', q, $('scUrg') && $('scUrg').checked), q); };
+  $('scRun').onclick = () => { const q = $('scAsk').value.trim(); issue('[RUN] scout' + (q ? ' — ' + q.slice(0, 60) : ''), 'Orden desde la app.' + (q ? '\n\nFocus from R: ' + q : '')); };
 }
 async function renderScholar(){
   const I = await idx('scholar'); const box = $('cScholar');
@@ -1638,7 +1666,7 @@ window.cmdRender = async function(force){
   document.querySelectorAll('#cmdNav button').forEach(b => { const e = b.querySelector('b').outerHTML; b.innerHTML = e + t(b.dataset.c); b.classList.toggle('on', b.dataset.c === cView); });
   document.querySelectorAll('.cview').forEach(v => v.classList.toggle('on', v.id === 'c-' + cView));
   document.querySelectorAll('#langSel button').forEach(b => b.classList.toggle('on', b.dataset.l === lang()));
-  await ({hoy:renderHoy, broker:renderBroker, scholar:renderScholar, team:renderTeam})[cView]();
+  await ({hoy:renderHoy, broker:renderBroker, scholar:renderScholar, team:renderTeam, scout:renderScout})[cView]();
   maybeAutoMeet();
 };
 async function maybeAutoMeet(){
@@ -3414,7 +3442,13 @@ function buyBox(){
   if (!items.length) return `<div class="f-box">${head}<div style="font-size:13px;color:var(--mut);line-height:1.5">The Buyer todavía no ha traído precios. Investiga lunes y jueves (precio por quintal, fuente y quién vende). Toca 🚀 para mandarlo ya.</div></div>`;
   const diff = items.filter(x => x.usd_kg && I[x.id] && Math.abs(I[x.id].pr - x.usd_kg) > 0.005);
   const list = buyOpen ? items : items.filter(x => f.rows[x.id]).concat(items.filter(x => !f.rows[x.id])).slice(0, 6);
-  return `<div class="f-box">${head}
+  const CT = BUY.cattle || [];
+  const cattle = CT.length ? `<div class="f-box"><div class="f-h"><span>🐂 Precio del ganado · subastas Nicaragua</span></div>
+    ${BUY.cattle_hook ? `<div style="font-size:13px;margin-bottom:6px">${esc(BUY.cattle_hook)}</div>` : ''}
+    ${CT.map(c => { const ch = c.prev_nio_lb ? (c.nio_lb - c.prev_nio_lb) / c.prev_nio_lb * 100 : null;
+      return `<div class="f-bp"><div class="r1"><b>${esc(c.cat)}</b><div class="pz">C$${(+c.nio_lb || 0).toFixed(2)}/lb<small>$${(+c.usd_kg || 0).toFixed(2)}/kg${ch != null && Math.abs(ch) >= 1 ? ` <span class="${ch > 0 ? 'f-dn' : 'f-up'}">${ch > 0 ? '▲' : '▼'}${Math.abs(ch).toFixed(0)}%</span>` : ''}</small></div></div>
+      <div class="r2">${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.auction)}</a>` : esc(c.auction)}${c.where ? ' · ' + esc(c.where) : ''}${c.date ? ' · ' + esc(c.date) : ''}${c.min != null && c.max != null ? ' · rango C$' + c.min + '–' + c.max : ''}${c.heads ? ' · ' + c.heads + ' cabezas' : ''}${c.note ? '<br>' + esc(c.note) : ''}</div></div>`; }).join('')}</div>` : '';
+  return cattle + `<div class="f-box">${head}
     ${BUY.hook ? `<div style="font-size:13px;margin-bottom:6px">${esc(BUY.hook)}</div>` : ''}
     <div style="font-size:11px;color:var(--mut)">Actualizado ${esc(BUY.date || '')}${BUY.fx ? ' · C$' + BUY.fx + ' por US$' : ''}</div>
     ${diff.length ? `<button class="g-btn" id="fBuyAll" style="width:100%;margin:8px 0;font-size:13px">Usar los ${diff.length} precios de The Buyer en mis ingredientes</button>` : ''}
