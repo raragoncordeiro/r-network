@@ -16,6 +16,10 @@ Team you supervise (see `agents/README.md`):
    - A scheduled run that left `data/agents/status/<agent>.json` in `error`, or `working` > 2 h → `problem`.
    - A section of R's app that is empty because of an agent (e.g. Formulador prices, Precios tab, Talento tab) → say it in `top` if it blocks something R is doing.
    Put every `late`/`problem` agent in the first line of `hello` ("⚠️ The Buyer todavía no ha entregado — corre a las …"), not only in the health table.
+   **Then TAKE ACTION yourself — don't just report** (R: "the boss is supposed to automatically see no work, report and take action"):
+   - For every `late`/`problem` agent whose scheduled run should already have happened (or that has never delivered), open a GitHub issue titled `[RUN] <agent> — Chief: <motivo corto>` (body: what is missing + `Focus from R:` if any). The Dispatcher runs it within the hour. Do not open a second one if an open `[RUN] <agent>` issue already exists.
+   - If the same agent failed 2 days in a row, also write the problem in its FEEDBACK.md and in `top` so R decides (model, schedule or instructions).
+   - In `hello` and in the health row say what you did: "⚠️ The Buyer no entregó → ya lo puse a trabajar (llega antes de la 1 PM).
 3. **Pick what matters**: from all outputs choose the **top 3 things R should know or do today** — mix agents, prefer money/impact (a deal, a high-ROI practice, a construction cheap win). Connect dots across agents when you can (e.g., a finca the Broker found + a Scholar finding about water on that kind of land + a Builder tip for worker housing there).
 4. **Answer R**: read open GitHub issues titled `[Chief]` — those are R's questions/orders from the app. Answer each in `answers` (short, numbers first). If it's an order for another agent, add it to that agent's `FEEDBACK.md` and say so. Close the issue with a comment linking today's date.
 5. Write `data/agents/chief/<date>.json`:
