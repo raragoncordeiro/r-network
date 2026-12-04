@@ -136,25 +136,42 @@ function renderMin(R, X){
     : `CÓMO SALE LA META: el animal necesita PB ${fx(o.pb, 0)} g y NDT ${fx(o.ndt)} kg/día. El pasto (${fx(X.G53)} kg MS, ver sección 3) da PB ${fx(X.AC53 * 1000, 0)} g y NDT ${fx(X.AD53)} kg. Faltan PB ${fx(Math.max(0, o.pb / 1000 - X.AC53) * 1000, 0)} g y NDT ${fx(Math.max(0, o.ndt - X.AD53))} kg, que vienen de los ${fx(X.F38 / 1000)} kg de mezcla/día → meta = falta ÷ kg de mezcla × 100.`;
   const pc = v => isN(v) ? fx(v * 100, 1) + '%' : '—';
   const near = (v, meta) => !isN(v) || !isN(meta) || meta <= 0 ? '' : Math.abs(v / meta - 1) <= 0.1 ? 'ok' : 'bad';
-  const rows = m.rows.map((r, j) => { const x = X.rows.find(q => q.n === r.n) || {}, bp = buyPrice(r.n), f = F[r.n];
-    return `<div class="x-row ${r.lock ? 'lk' : ''}">
-      <div class="x-r1"><button class="x-name" data-pick="${j}">${esc(r.n || 'Escoger ingrediente…')}${f ? '' : r.n ? ' <span class="f-bad">⚠ no está en la base</span>' : ''}</button><button class="x-del" data-del="${j}">✕</button></div>
-      <div class="x-r2"><label>Precio $/kg<input inputmode="decimal" data-rp="${j}" value="${r.price ?? ''}"></label><label>KG<input inputmode="decimal" data-rk="${j}" value="${r.kg ?? ''}"></label>
-        <button class="f-lk ${r.lock ? 'on' : ''}" data-lk="${j}" title="candado">${r.lock ? '🔒' : '🔓'}</button><span class="x-tipo t-${(x.tipo || '').slice(0,3)}">${esc(x.tipo || '')}</span></div>
-      <div class="x-r3">MS ${pc(x.ms)} · PB ${pc(x.pb)} · NDT ${x.ndt ? pc(x.ndt) : '<span class="f-bad">sin NDT</span>'} → PB ${fx(x.H)} kg · NDT ${fx(x.I)} kg · costo $${fx(x.custo)}${isN(x.pcCusto) ? ' · ' + fx(x.pcCusto * 100, 0) + '% del costo' : ''}</div>
-      ${bp && Math.abs(bp.usd_kg - (r.price || 0)) > 0.0005 ? `<button class="x-mini" data-bp="${j}">🛒 The Buyer: $${fx(bp.usd_kg, 3)}/kg en Nicaragua (${esc(bp.date || BUY.date || '')}) — usar</button>` : ''}
-    </div>`; }).join('');
+  const NR = Math.max(12, m.rows.length + 1);
+  while (m.rows.length < NR) m.rows.push({n:'', kg:null, price:null});
+  const cell = (v, d, cls) => `<td class="n ${cls || ''}">${isN(v) && v !== 0 ? fx(v, d) : isN(v) ? fx(0, d) : ''}</td>`;
+  const rows = m.rows.map((r, j) => { const x = r.n ? (X.rows.find(q => q.n === r.n) || {}) : {}, bp = r.n ? buyPrice(r.n) : null, f = F[r.n], bad = r.n && !f;
+    return `<tr class="${r.lock ? 'lk' : ''}"><td class="i">${j + 1}</td>
+      <td class="in"><input inputmode="decimal" data-rp="${j}" value="${r.n ? (r.price ?? '') : ''}" ${r.n ? '' : 'disabled'}>${bp && Math.abs(bp.usd_kg - (r.price || 0)) > 0.0005 ? `<button class="x-bp" data-bp="${j}" title="The Buyer: $${fx(bp.usd_kg, 3)}/kg">🛒</button>` : ''}</td>
+      <td class="nm ${bad ? 'bad' : ''}"><input list="xFoods" data-rn="${j}" value="${esc(r.n || '')}" placeholder="—" autocomplete="off"></td>
+      ${r.n ? cell(x.ms * 100, 0, '') + cell(x.pb * 100, 1, '') + (x.ndt ? cell(x.ndt * 100, 0, '') : '<td class="n warn">s/NDT</td>') : '<td></td><td></td><td></td>'}
+      <td class="in kg"><input inputmode="decimal" data-rk="${j}" value="${r.n ? (r.kg ?? '') : ''}" ${r.n ? '' : 'disabled'}></td>
+      ${r.n ? cell(x.H, 2) + cell(x.I, 2) + `<td class="t t-${(x.tipo || '').slice(0,3)}">${esc(x.tipo || '')}</td>` + cell(x.custo, 2) + cell(isN(x.pcCusto) ? x.pcCusto * 100 : null, 0) : '<td></td><td></td><td></td><td></td><td></td>'}
+      <td class="c">${r.n ? `<button class="x-lk ${r.lock ? 'on' : ''}" data-lk="${j}">${r.lock ? '🔒' : '🔓'}</button>` : ''}</td>
+      <td class="c">${r.n ? `<button class="x-dl" data-del="${j}">✕</button>` : ''}</td></tr>`; }).join('');
+  const nearC = (v, meta) => near(v, meta) === 'ok' ? 'ok' : near(v, meta) ? 'bad' : '';
+  const mixTable = `<div class="x-xl"><table class="xl"><thead><tr><th>#</th><th>PRECIO $/kg</th><th class="nm">INGREDIENTE</th><th>MS %</th><th>PB %</th><th>NDT %</th><th>KG</th><th>PB kg</th><th>NDT kg</th><th>TIPO</th><th>COSTO $</th><th>% COSTO</th><th>🔒</th><th></th></tr></thead>
+    <tbody>${rows}</tbody>
+    <tfoot><tr class="tot"><td></td><td></td><td class="nm">TOTAL</td><td></td><td></td><td></td>${cell(X.G24, 2)}${cell(X.H24, 2)}${cell(X.I24, 2)}<td></td>${cell(X.K24, 2)}<td class="n">${X.K24 ? '100' : ''}</td><td></td><td></td></tr>
+      <tr class="meta"><td></td><td></td><td class="nm">META por 100 kg (BR-CORTE)</td><td></td><td></td><td></td><td></td><td class="n">${isN(X.metaPB) ? fx(X.metaPB, 1) : '—'}</td><td class="n">${isN(X.metaNDT) ? fx(X.metaNDT, 1) : '—'}</td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr class="pct"><td></td><td></td><td class="nm">En la mezcla, % · costo por kg</td><td></td><td></td><td></td><td></td><td class="n ${nearC(X.pbPct, X.metaPB)}">${fx(X.pbPct, 1)}</td><td class="n ${nearC(X.ndtPct, X.metaNDT)}">${fx(X.ndtPct, 1)}</td><td></td><td class="n">${X.custoKg != null ? fx(X.custoKg, 3) : '—'}</td><td></td><td></td><td></td></tr></tfoot></table></div>
+    <datalist id="xFoods">${foods().slice().sort((a, b) => a.n.localeCompare(b.n)).map(f => `<option value="${esc(f.n)}">${esc(f.cat || '')}</option>`).join('')}</datalist>
+    <div class="x-note">Escribe en la celda INGREDIENTE y escoge de la lista (base ALIMENTOS, 250 alimentos). Desliza la tabla → para ver todas las columnas. 🛒 = precio de The Buyer en Nicaragua (tócalo para usarlo).</div>`;
   const rl = X.rules;
-  const bal = X.bal.map(b => { const sug = b.short && b.k !== 'i' ? B.suggest(foods(), b.k, isN(b.req) ? Math.max(0, b.req - b.tot) : 0, B.MIN.find(q => q[0] === b.k)[3], 12) : [];
-    return `<div class="x-bal ${b.short ? 'sh' : ''}"><div class="x-b1"><b>${b.sym}</b><span>${b.unit}/día</span><em class="${b.short ? 'f-bad' : b.st[0] === '✓' ? 'f-ok' : ''}">${esc(b.st)}</em></div>
-      <div class="x-b2"><span>Exig. <b>${isN(b.req) ? fx(b.req) : 's/ exig.'}</b></span><span>Pasto ${fx(b.past)}</span><span>Mezcla ${fx(b.mix)}</span><span>Total <b>${fx(b.tot)}</b></span><span>${isN(b.pct) ? fx(b.pct * 100, 0) + '%' : '—'}</span></div>
-      ${b.k !== 'i' ? `<div class="x-b3">Mezcla para cubrir: <b>${isN(b.need) ? fx(b.need, 0) + ' g/día' : esc(b.need ?? '—')}</b> · Fuente en la mezcla: ${esc(b.src || '—')}</div>` : ''}
-      ${sug.length ? `<details ${openSug === b.k ? 'open' : ''} data-sug="${b.k}"><summary>Sugerencias para cubrir ${b.sym} (${sug.length})</summary>${sug.map(s => `<div class="x-sug"><span>${esc(s.n)} <i>[${s.tag}]</i><small>${fx(s.per, s.per < 10 ? 2 : 0)} ${b.unit}/kg · ${isN(b.req) ? '≈ ' + fx(s.gDay, s.gDay < 10 ? 1 : 0) + ' g/día para cerrar la falta' : ''}</small></span><button class="x-mini" data-addf="${esc(s.n)}">+ a la mezcla</button></div>`).join('')}
-        <div class="x-note">[B] alimento base · [N] núcleo comercial · [S] sal mineral pura. "g/día" = cuánto de ese producto, solo, cerraría la falta.</div></details>` : ''}
-    </div>`; }).join('');
-  const past = m.pasture.map((p, j) => { const q = X.pasture.find(z => z.n === p.n) || {};
-    return `<div class="x-row"><div class="x-r1"><button class="x-name" data-ppick="${j}">${esc(p.n || 'Escoger pasto…')}</button><button class="x-del" data-pdel="${j}">✕</button></div>
-      <div class="x-r2"><label>Participación %<input inputmode="decimal" data-pp="${j}" value="${p.pct ?? ''}"></label><span class="x-r3">MS ${pc(q.ms)} · PB ${pc(q.pb)} · NDT ${pc(q.ndt)}<br>${esc(q.st || '')}</span></div></div>`; }).join('');
+  const balRows = X.bal.map(b => `<tr class="${b.short ? 'sh' : ''}"><td class="nm"><b>${b.sym}</b></td><td class="c">${b.unit}</td>${isN(b.req) ? cell(b.req, 2) : '<td class="n mu">s/ exig.</td>'}${cell(b.past, 2)}${cell(b.mix, 2)}${cell(b.tot, 2)}<td class="n">${isN(b.pct) ? fx(b.pct * 100, 0) + '%' : '—'}</td>
+      <td class="t ${b.short ? 'bad' : b.st[0] === '✓' ? 'ok' : ''}">${esc(b.st)}</td><td class="n">${b.k === 'i' ? '' : isN(b.need) ? fx(b.need, 0) : esc(b.need ?? '—')}</td><td class="t">${b.k === 'i' ? '' : esc(b.src || '—')}</td></tr>`).join('');
+  const sugs = X.bal.filter(b => b.short && b.k !== 'i').map(b => { const sug = B.suggest(foods(), b.k, isN(b.req) ? Math.max(0, b.req - b.tot) : 0, B.MIN.find(q => q[0] === b.k)[3], 12);
+    return sug.length ? `<details ${openSug === b.k ? 'open' : ''} data-sug="${b.k}" class="x-sgd"><summary>Sugerencias para cubrir ${b.sym} (${sug.length})</summary><div class="x-xl"><table class="xl"><thead><tr><th class="nm">PRODUCTO</th><th>TIPO</th><th>${b.unit}/kg</th><th>g/día para cerrar la falta</th><th></th></tr></thead><tbody>
+      ${sug.map(x => `<tr><td class="nm">${esc(x.n)}</td><td class="c">[${x.tag}]</td>${cell(x.per, x.per < 10 ? 2 : 0)}<td class="n">${isN(b.req) ? fx(x.gDay, x.gDay < 10 ? 1 : 0) : ''}</td><td class="c"><button class="x-mini" data-addf="${esc(x.n)}">+ mezcla</button></td></tr>`).join('')}</tbody></table></div></details>` : ''; }).join('');
+  const bal = `<div class="x-xl"><table class="xl"><thead><tr><th class="nm">MINERAL</th><th>UNID./DÍA</th><th>EXIGENCIA</th><th>PASTO</th><th>MEZCLA</th><th>TOTAL</th><th>%</th><th>SITUACIÓN</th><th>MEZCLA P/ CUBRIR (g/día)</th><th>FUENTE EN LA MEZCLA</th></tr></thead><tbody>${balRows}</tbody></table></div>
+    ${sugs}${sugs ? '<div class="x-note">[B] alimento base · [N] núcleo comercial · [S] sal mineral pura. "g/día" = cuánto de ese producto, solo, cerraría la falta.</div>' : ''}`;
+  while (m.pasture.length < 4) m.pasture.push({n:'', pct:null});
+  const pastRows = m.pasture.map((p, j) => { const q = p.n ? (X.pasture.find(z => z.n === p.n) || {}) : {}, bad = p.n && !F[p.n];
+    return `<tr><td class="i">${j + 1}</td><td class="nm ${bad ? 'bad' : ''}"><input list="xPast" data-pn="${j}" value="${esc(p.n || '')}" placeholder="—" autocomplete="off"></td>
+      <td class="in kg"><input inputmode="decimal" data-pp="${j}" value="${p.n ? (p.pct ?? '') : ''}" ${p.n ? '' : 'disabled'}></td>
+      ${p.n ? cell(q.ms * 100, 0) + cell(q.pb * 100, 1) + cell(q.ndt * 100, 0) + `<td class="t">${esc(q.st || '')}</td>` : '<td></td><td></td><td></td><td></td>'}</tr>`; }).join('');
+  const pastTable = `<div class="x-xl"><table class="xl"><thead><tr><th>#</th><th class="nm">PASTO</th><th>PARTICIPACIÓN %</th><th>MS %</th><th>PB %</th><th>NDT %</th><th>MINERALES EN LA BASE</th></tr></thead><tbody>${pastRows}</tbody>
+    <tfoot><tr class="tot"><td></td><td class="nm">PROMEDIO</td><td class="n">${fx(X.sumPct, 0)}</td>${cell(X.pastMS * 100, 0)}${cell(X.pastPB * 100, 1)}${cell(X.pastNDT * 100, 0)}<td class="t">${esc(X.pastNote)}</td></tr></tfoot></table></div>
+    <datalist id="xPast">${foods().filter(f => f.cat === 'Volumoso').sort((a, b) => a.n.localeCompare(b.n)).map(f => `<option value="${esc(f.n)}"></option>`).join('')}</datalist>`;
   const aa = AA_MIN.map(([k, n, sg]) => { const D = o.aa ? o.aa[k] : null, Fm = pnum(m.aa && m.aa[k]), H = isN(D) && D > 0 && isN(Fm) ? Fm / D : null;
     const st = !isN(Fm) ? 'llenar Mezcla' : !isN(D) ? '— sin exigencia —' : H < 0.95 ? `⚠ Falta ${fx(D - Fm, 1)} g` : H > 1.2 ? '⚠ exceso' : '✓ ok';
     return `<div class="x-aa"><div><b>${n}</b><small>${esc(sg)}</small></div><div>Exig. ${fx(D,1)} g</div><label>Mezcla g/día<input inputmode="decimal" data-aa="${k}" value="${m.aa && m.aa[k] != null ? m.aa[k] : ''}"></label><em class="${st[0] === '⚠' ? 'f-bad' : st[0] === '✓' ? 'f-ok' : ''}">${st}</em></div>`; }).join('');
@@ -166,12 +183,8 @@ function renderMin(R, X){
     <div class="x-sd">${R.ok ? `${CAT_L[S.inp.cat][0]} · PC ${fx(o.pc,0)} kg · CMS ${fx(o.cms)} kg/día · PB ${fx(o.pb,0)} g · NDT ${fx(o.ndt)} kg · Ca ${fx(o.ca,1)} g · P ${fx(o.p,1)} g` : '⚠ ' + esc(R.err)}</div></div>
 
   <div class="x-step"><div class="x-sh">2 · MEZCLA (concentrado / proteinado + núcleo mineral) — batida</div>
-    ${rows}
-    <div class="g-row"><button class="g-btn gh" id="xAddRow" style="flex:1">+ Ingrediente</button><button class="g-btn gh" id="xMyFood">✎ Mi alimento (laboratorio)</button></div>
-    <table class="x-tot"><tr><th></th><th>KG</th><th>PB</th><th>NDT</th><th>Costo</th></tr>
-      <tr><td>TOTAL</td><td>${fx(X.G24)}</td><td>${fx(X.H24)}</td><td>${fx(X.I24)}</td><td>${X.K24 != null ? '$' + fx(X.K24) : '—'}</td></tr>
-      <tr><td>META por 100 kg (BR-CORTE)</td><td></td><td>${isN(X.metaPB) ? fx(X.metaPB, 1) : '—'}</td><td>${isN(X.metaNDT) ? fx(X.metaNDT, 1) : '—'}</td><td></td></tr>
-      <tr><td>En la mezcla, % · costo por kg</td><td></td><td class="${near(X.pbPct, X.metaPB) === 'ok' ? 'f-ok' : near(X.pbPct, X.metaPB) ? 'f-bad' : ''}">${fx(X.pbPct, 1)}</td><td class="${near(X.ndtPct, X.metaNDT) === 'ok' ? 'f-ok' : near(X.ndtPct, X.metaNDT) ? 'f-bad' : ''}">${fx(X.ndtPct, 1)}</td><td>${X.custoKg != null ? '$' + fx(X.custoKg, 3) : '—'}</td></tr></table>
+    ${mixTable}
+    <div class="g-row"><button class="g-btn gh" id="xAddRow" style="flex:1">🔍 Buscar ingrediente</button><button class="g-btn gh" id="xMyFood">✎ Mi alimento (laboratorio)</button></div>
     <div class="x-f"><label>Modo de la meta</label><div class="x-ch">${[['pasto','Complemento del pasto'],['total','Dieta total (% MS)']].map(([v, l]) => `<button class="x-c ${m.mode === v ? 'on' : ''}" data-mode="${v}">${m.mode === v ? '◉' : '○'} ${l}</button>`).join('')}</div></div>
     <div class="x-note">${esc(metaTxt)}</div>
     <div class="x-opt"><button class="g-btn f-opt" id="xOpt">⚡ Optimizar — la mezcla más barata que cumple</button>
@@ -189,8 +202,7 @@ function renderMin(R, X){
 
   <div class="x-step"><div class="x-sh">3 · PASTO — el animal pastorea todo el día y el pasto COMPLETA el consumo</div>
     <div class="x-sd">Solo escoges el pasto — no hace falta decir cuánto come cada cabeza. El animal come la CMS del BR-CORTE; la mezcla entra con su parte; el pasto completa el resto. ¿Más de un pasto? Pon la participación (%) de cada uno.</div>
-    ${past}${m.pasture.length < 4 ? '<button class="g-btn gh" id="xAddPast" style="width:100%">+ Pasto</button>' : ''}
-    <div class="x-sd" style="margin-top:6px">Promedio del pasto: MS ${pc(X.pastMS)} · PB ${pc(X.pastPB)} · NDT ${pc(X.pastNDT)} — ${esc(X.pastNote)}</div>
+    ${pastTable}
     <table class="x-tot"><tr><td>El animal come (CMS del BR-CORTE)</td><td>${fx(o.cms)} kg MS/día</td></tr><tr><td>(−) la mezcla entra con</td><td>${fx(X.N53)} kg MS/día<br><small>= ${fx(X.F38, 0)} g de mezcla (${fx(m.pctPV)}% del PV)</small></td></tr>
       <tr><td><b>(=) el PASTO COMPLETA</b></td><td><b>${fx(X.G53)} kg MS/día</b>${isN(o.cms) && o.cms - X.N53 <= 0 ? '<br><span class="f-bad">⚠ la mezcla sola ya pasa la CMS — baja el % del PV</span>' : isN(X.pastFresh) ? `<br><small>≈ ${fx(X.pastFresh, 1)} kg de pasto verde por cabeza/día</small>` : ''}</td></tr></table>
   </div>
@@ -263,6 +275,7 @@ function render(){
   if (!B) { $('feedApp').innerHTML = '<div class="x-sd">Cargando…</div>'; return; }
   const R = B.req(S.inp);
   if (S.scr === 'min' && !BASE.length) { $('feedApp').innerHTML = '<div class="x-sd">Cargando la base de alimentos…</div>'; return; }
+  S.mix.rows = S.mix.rows.filter(r => r.n); S.mix.pasture = S.mix.pasture.filter(p => p.n);
   const X = BASE.length ? B.mix(R, S.mix, foods()) : null;
   $('feedApp').innerHTML = `<div class="x-tabs"><button class="x-tab ${S.scr === 'req' ? 'on' : ''}" data-scr="req">1 · Exigencia</button><button class="x-tab ${S.scr === 'min' ? 'on' : ''}" data-scr="min">2 · Mineral</button></div>` +
     (S.scr === 'req' ? renderReq(R) : renderMin(R, X));
@@ -282,21 +295,25 @@ function bind(R, X){
   app.querySelectorAll('[data-rp]').forEach(i => i.onchange = () => { rows[+i.dataset.rp].price = pnum(i.value); optMsg = null; save(); render(); });
   app.querySelectorAll('[data-rk]').forEach(i => i.onchange = () => { rows[+i.dataset.rk].kg = pnum(i.value) ?? 0; optMsg = null; save(); render(); });
   app.querySelectorAll('[data-lk]').forEach(b => b.onclick = () => { const r = rows[+b.dataset.lk]; r.lock = !r.lock; save(); render(); });
-  app.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { rows.splice(+b.dataset.del, 1); save(); render(); });
-  app.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => picker(n => { rows[+b.dataset.pick].n = n; const bp = buyPrice(n); if (bp && rows[+b.dataset.pick].price == null) rows[+b.dataset.pick].price = Math.round(bp.usd_kg * 1000) / 1000; save(); }));
+  app.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { rows.splice(+b.dataset.del, 1); S.mix.rows = S.mix.rows.filter(r => r.n); save(); render(); });
+  const clean = () => { S.mix.rows = S.mix.rows.filter(r => r.n); S.mix.pasture = S.mix.pasture.filter(p => p.n); };
+  app.querySelectorAll('[data-rn]').forEach(i => i.onchange = () => { const j = +i.dataset.rn, n = i.value.trim(), r = rows[j];
+    if (!n) { rows.splice(j, 1); } else { const was = r.n; r.n = n; if (!was) { r.kg = r.kg ?? 0; } const bp = buyPrice(n); if (bp && r.price == null) r.price = Math.round(bp.usd_kg * 1000) / 1000; }
+    optMsg = null; clean(); save(); render(); });
+  app.querySelectorAll('[data-pn]').forEach(i => i.onchange = () => { const j = +i.dataset.pn, n = i.value.trim(), p = S.mix.pasture[j];
+    if (!n) S.mix.pasture.splice(j, 1); else { const was = p.n; p.n = n; if (!was) p.pct = S.mix.pasture.filter(q => q.n).length === 1 ? 100 : 0; }
+    clean(); save(); render(); });
   app.querySelectorAll('[data-bp]').forEach(b => b.onclick = () => { const r = rows[+b.dataset.bp], bp = buyPrice(r.n); if (bp) r.price = Math.round(bp.usd_kg * 1000) / 1000; save(); render(); });
-  $('xAddRow').onclick = () => picker(n => { const bp = buyPrice(n); rows.push({n, kg:0, price:bp ? Math.round(bp.usd_kg * 1000) / 1000 : null}); save(); });
+  $('xAddRow').onclick = () => picker(n => { S.mix.rows = S.mix.rows.filter(r => r.n); const bp = buyPrice(n); S.mix.rows.push({n, kg:0, price:bp ? Math.round(bp.usd_kg * 1000) / 1000 : null}); save(); });
   $('xMyFood').onclick = myFood;
   app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { S.mix.mode = b.dataset.mode; save(); render(); });
   app.querySelectorAll('[data-ok]').forEach(b => b.onclick = () => { S.opt[b.dataset.ok] = !S.opt[b.dataset.ok]; save(); render(); });
   $('xPV').onchange = e => { S.mix.pctPV = pnum(e.target.value) ?? 0; save(); render(); };
   app.querySelectorAll('[data-pp]').forEach(i => i.onchange = () => { S.mix.pasture[+i.dataset.pp].pct = pnum(i.value) ?? 0; save(); render(); });
-  app.querySelectorAll('[data-pdel]').forEach(b => b.onclick = () => { S.mix.pasture.splice(+b.dataset.pdel, 1); save(); render(); });
-  app.querySelectorAll('[data-ppick]').forEach(b => b.onclick = () => picker(n => { S.mix.pasture[+b.dataset.ppick].n = n; save(); }, 'Volumoso'));
-  if ($('xAddPast')) $('xAddPast').onclick = () => picker(n => { S.mix.pasture.push({n, pct:S.mix.pasture.length ? 0 : 100}); save(); }, 'Volumoso');
+
   app.querySelectorAll('[data-aa]').forEach(i => i.onchange = () => { S.mix.aa = S.mix.aa || {}; S.mix.aa[i.dataset.aa] = pnum(i.value); save(); render(); });
   app.querySelectorAll('details[data-sug]').forEach(d => d.ontoggle = () => { if (d.open) openSug = d.dataset.sug; else if (openSug === d.dataset.sug) openSug = null; });
-  app.querySelectorAll('[data-addf]').forEach(b => b.onclick = () => { const n = b.dataset.addf; if (!rows.some(r => r.n === n)) { const bp = buyPrice(n); rows.push({n, kg:0, price:bp ? Math.round(bp.usd_kg * 1000) / 1000 : null}); }
+  app.querySelectorAll('[data-addf]').forEach(b => b.onclick = () => { const n = b.dataset.addf; S.mix.rows = S.mix.rows.filter(r => r.n); if (!S.mix.rows.some(r => r.n === n)) { const bp = buyPrice(n); S.mix.rows.push({n, kg:0, price:bp ? Math.round(bp.usd_kg * 1000) / 1000 : null}); }
     optMsg = {bad:false, t:`${esc(n)} agregado con 0 kg. Pon los kg o toca ⚡ Optimizar.`}; save(); render(); });
   $('xOpt').onclick = () => {
     const before = X.custoKg, o = B.optimize(R, S.mix, foods(), {rules:S.opt});
