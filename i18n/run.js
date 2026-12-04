@@ -8,7 +8,7 @@ const isL = ch => /[A-Za-zÀ-ÿ]/.test(ch);
 const PH = I18N_PHRASE.slice().sort((a, b) => b[0].length - a[0].length).map(p => { const e = p[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   return {re:new RegExp((isL(p[0][0]) ? '(^|[^' + LET + '])' : '()') + e + (isL(p[0].slice(-1)) ? '(?=$|[^' + LET + '])' : ''), 'g'), en:p[1], pt:p[2]}; });
 const RX = [[/^hace (.+)$/, '$1 ago', 'há $1']];
-const SKIP = 'script,style,#arqNav,.aview,#cmdNav,.cview,#langSel,svg,canvas,.ti,[data-notr],#globe,#net,.x-name,.x-pk b,.x-sug span>:first-child,textarea,#meet';
+const SKIP = 'script,style,#arqNav,.aview,#cmdNav,.cview:not(#c-buyer):not(#c-scout),#langSel,svg,canvas,.ti,[data-notr],#globe,#net,.x-name,.x-pk b,.x-sug span>:first-child,textarea,#meet';
 const split = s => { const m = s.match(/^([^A-Za-zÀ-ÿ¿¡]*)([\s\S]*?)([^A-Za-zÀ-ÿ0-9?!.)%²]*)$/); return m ? [m[1], m[2], m[3]] : ['', s, '']; };
 function tr(s, l){
   if (l === 'es' || !s || !/[A-Za-zÀ-ÿ]{2}/.test(s)) return s;

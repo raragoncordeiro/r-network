@@ -721,11 +721,13 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <section id="c-scholar" class="cview"><div id="cSDays" class="achips"></div><div id="cScholar"></div></section>
 <section id="c-team" class="cview"><div id="cTeam"></div></section>
 <section id="c-scout" class="cview"><div id="cScout"></div></section>
+<section id="c-buyer" class="cview"><div id="cBuyer"></div></section>
 <nav id="cmdNav">
   <button data-c="team"><b>🏢</b>Oficina</button>
   <button data-c="hoy" class="on"><b>🧭</b>Hoy</button>
   <button data-c="broker"><b>📈</b>Broker</button>
   <button data-c="scholar"><b>📚</b>Papers</button>
+  <button data-c="buyer"><b>🛒</b>Precios</button>
   <button data-c="scout"><b>🔎</b>Talento</button>
 </nav>
 <nav id="arqNav">
@@ -739,7 +741,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-04-3';
+  const APP_VER = '2026-12-04-4';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1235,7 +1237,7 @@ const REPO = 'raragoncordeiro/r-network';
 const L3 = ['es','en','pt'];
 const lang = () => { const l = ld('arq.lang', 'es'); return L3.includes(l) ? l : 'es'; };
 const T = {
- hoy:['Hoy','Today','Hoje'], broker:['Broker','Broker','Broker'], scholar:['Papers','Papers','Papers'], scout:['Talento','Talent','Talentos'], team:['Oficina','Office','Escritório'],
+ hoy:['Hoy','Today','Hoje'], broker:['Broker','Broker','Broker'], scholar:['Papers','Papers','Papers'], scout:['Talento','Talent','Talentos'], buyer:['Precios','Prices','Preços'], team:['Oficina','Office','Escritório'],
  chiefSays:['🧭 The Chief','🧭 The Chief','🧭 The Chief'], top:['Lo más importante hoy','Top things today','O mais importante hoje'],
  answers:['💬 Respuestas a tus preguntas','💬 Answers to your questions','💬 Respostas às suas perguntas'], tomorrow:['Mañana','Tomorrow','Amanhã'],
  ask:['💬 Hablar con The Chief','💬 Talk to The Chief','💬 Falar com The Chief'],
@@ -1269,6 +1271,8 @@ const AG = {
  builder:{e:'🏗️', n:'The Builder', job:['Arquitectura tropical','Tropical architecture','Arquitetura tropical'], when:'10:55 AM', kb:'builder/KNOWLEDGE.md', idx:'data/arq/index.json', list:'lessons', sec:'arq'},
  broker:{e:'📈', n:'The Broker', job:['Bienes raíces Nicaragua','Nicaragua real estate','Imóveis Nicarágua'], when:'7:10 AM', kb:'agents/broker/KNOWLEDGE.md', idx:'data/agents/broker/index.json', list:'days', tab:'broker'},
  scholar:{e:'📚', n:'The Scholar', job:['Papers de ganadería','Cattle research papers','Artigos de pecuária'], when:'7:40 AM', kb:'agents/scholar/KNOWLEDGE.md', idx:'data/agents/scholar/index.json', list:'days', tab:'scholar'},
+ buyer:{e:'🛒', n:'The Buyer', job:['Precios: ganado, materia prima, commodities','Prices: cattle, feed, commodities','Preços: gado, matéria-prima, commodities'], when:'Lun/Jue 8:22 AM', kb:'agents/buyer/KNOWLEDGE.md', tab:'buyer'},
+ scout:{e:'🔎', n:'The Scout', job:['Talento para la ganadería','Talent for the ranch','Talentos para a pecuária'], when:'Mar/Vie 8:47 AM', kb:'agents/scout/KNOWLEDGE.md', tab:'scout'},
  chief:{e:'🧭', n:'The Chief', job:['Jefe de gabinete','Chief of staff','Chefe de gabinete'], when:'12:10 PM', kb:'agents/chief/LOG.md', idx:'data/agents/chief/index.json', list:'days', tab:'hoy'}
 };
 let cView = ld('cmd.view', 'team'), IDX = {}, day = {broker:null, scholar:null, chief:null};
@@ -1430,6 +1434,30 @@ async function renderScout(){
   $('scSend').onclick = () => { const q = $('scAsk').value.trim(); if (!q) return; issue(urgTitle('Scout', q, $('scUrg') && $('scUrg').checked), q); };
   $('scRun').onclick = () => { const q = $('scAsk').value.trim(); issue('[RUN] scout' + (q ? ' — ' + q.slice(0, 60) : ''), 'Orden desde la app.' + (q ? '\n\nFocus from R: ' + q : '')); };
 }
+async function renderBuyer(){
+  const box = $('cBuyer'); let P = null; try { P = await getJ('data/agents/buyer/prices.json'); } catch(e) {}
+  const e = s => esc(s ?? ''), f2 = (v, d) => (v == null || v === '' || isNaN(v)) ? '—' : (+v).toLocaleString('en-US', {minimumFractionDigits:d ?? 2, maximumFractionDigits:d ?? 2});
+  const chg = v => v == null || isNaN(v) ? '' : `<span style="color:${v >= 0 ? 'var(--up,#26a69a)' : 'var(--dn,#ef5350)'}">${v >= 0 ? '▲' : '▼'}${Math.abs(v).toFixed(1)}%</span>`;
+  const src = x => x.url ? `<a href="${e(x.url)}" target="_blank" rel="noopener" style="color:var(--amut)">${e(x.source || x.auction || 'fuente')} ↗</a>` : e(x.source || '');
+  let h = `<div class="hook"><small>🛒 The Buyer${P && P.date ? ' · ' + e(fmtD(P.date)) : ''}</small><p>${e((P && ((P.tr && P.tr[lang()] && P.tr[lang()].hook) || P.hook)) || 'Precios del ganado en las subastas de Nicaragua, commodities (maíz, soya, urea, ganado en Chicago, leche) y materia prima para concentrado por quintal, con quién la vende. Lunes y jueves 8:22 AM; primer reporte hoy viernes 2:00 PM.')}</p></div>`;
+  const CT = (P && P.cattle) || [], CO = (P && P.commodities) || [], IT = (P && P.items) || [];
+  h += `<div class="ac"><h3>🐂 Ganado · subastas de Nicaragua</h3>${P && P.cattle_hook ? `<div style="font-size:13px;margin-bottom:8px">${e(P.cattle_hook)}</div>` : ''}` +
+    (CT.length ? CT.map(c => `<div class="zrow" style="cursor:default;display:block"><div style="display:flex;justify-content:space-between;gap:8px"><b>${e(c.cat)}</b><b>C$${f2(c.nio_lb)}/lb ${c.prev_nio_lb ? chg((c.nio_lb - c.prev_nio_lb) / c.prev_nio_lb * 100) : ''}</b></div>
+      <div style="font-size:11px;color:var(--amut)">${src(c)}${c.where ? ' · ' + e(c.where) : ''}${c.date ? ' · ' + e(c.date) : ''} · $${f2(c.usd_kg)}/kg${c.heads ? ' · ' + c.heads + ' cabezas' : ''}${c.min != null && c.max != null ? ' · rango C$' + c.min + '–' + c.max : ''}${c.note ? '<br>' + e(c.note) : ''}</div></div>`).join('') : '<div class="aempty">Sin datos todavía.</div>') + '</div>';
+  h += `<div class="ac"><h3>🌎 Commodities</h3>${P && P.commodities_hook ? `<div style="font-size:13px;margin-bottom:8px">${e(P.commodities_hook)}</div>` : ''}` +
+    (CO.length ? CO.map(c => `<div class="zrow" style="cursor:default;display:block"><div style="display:flex;justify-content:space-between;gap:8px"><b>${e(c.n)}</b><b>${e(c.price)} ${e(c.unit || '')} ${chg(c.chg_w)}</b></div>
+      <div style="font-size:11px;color:var(--amut)">${src(c)}${c.date ? ' · ' + e(c.date) : ''}${c.chg_y != null ? ' · 1 año ' + (c.chg_y >= 0 ? '+' : '') + f2(c.chg_y, 1) + '%' : ''}${c.why ? '<br>' + e(c.why) : ''}</div></div>`).join('') : '<div class="aempty">Sin datos todavía.</div>') + '</div>';
+  h += `<div class="ac"><h3>🌾 Materia prima para concentrado (Nicaragua)</h3>` + (IT.length ? IT.map(x => `<div class="zrow" style="cursor:default;display:block"><div style="display:flex;justify-content:space-between;gap:8px"><b>${e(x.n)}</b><b>${x.unit === 'qq' && x.nio ? 'C$' + Math.round(x.nio).toLocaleString('en-US') + '/qq' : ''} <small style="color:var(--amut)">$${f2(x.usd_kg, 3)}/kg</small></b></div>
+      <div style="font-size:11px;color:var(--amut)">${e(x.type || '')}${x.conf ? ' · confianza ' + e(x.conf) : ''}${x.date ? ' · ' + e(x.date) : ''} · ${src(x)}${x.note ? '<br>' + e(x.note) : ''}</div>
+      ${(x.suppliers || []).length ? `<details style="font-size:12px;margin-top:4px"><summary style="color:var(--terra)">¿Dónde comprar? (${x.suppliers.length})</summary>${x.suppliers.map(sp => `<div style="padding:4px 0 4px 8px;border-left:2px solid var(--aline);margin-top:4px"><b>${e(sp.name)}</b>${sp.where ? ' · ' + e(sp.where) : ''}${sp.contact ? '<br>' + e(sp.contact) : ''}${sp.url ? `<br><a href="${e(sp.url)}" target="_blank" rel="noopener" style="color:var(--amut)">${e(sp.url.replace(/^https?:\/\//, '').slice(0, 40))}</a>` : ''}</div>`).join('')}</details>` : ''}</div>`).join('') : '<div class="aempty">Sin datos todavía.</div>') +
+    `<button class="abtn full" id="byFeed" style="margin-top:8px">🧪 Usar estos precios en el Formulador</button></div>`;
+  if (P && (P.tips || []).length) h += `<div class="ac"><h3>💡 Para comprar mejor</h3>${P.tips.map(x => `<div style="font-size:13px;margin-bottom:6px">• ${e(x)}</div>`).join('')}</div>`;
+  h += `<div class="ac"><h3>Pedirle algo a The Buyer</h3><textarea class="atext" id="byAsk" placeholder="Ej: precio del novillo en la subasta de Nandaime esta semana, o dónde comprar harina de soya en Chinandega"></textarea>${urgBox('byUrg')}<div style="display:flex;gap:8px"><button class="abtn full" id="bySend">Enviar a The Buyer</button><button class="abtn" id="byRun" style="flex:none">🚀 Buscar ya</button></div></div>`;
+  box.innerHTML = h;
+  $('byFeed').onclick = () => { try { const st = JSON.parse(localStorage.getItem('feed.v2')); if (st) { st.scr = 'min'; localStorage.setItem('feed.v2', JSON.stringify(st)); } } catch(x) {} window.setSection('feed'); };
+  $('bySend').onclick = () => { const q = $('byAsk').value.trim(); if (!q) return; issue(urgTitle('Buyer', q, $('byUrg') && $('byUrg').checked), q); };
+  $('byRun').onclick = () => { const q = $('byAsk').value.trim(); issue('[RUN] buyer' + (q ? ' — ' + q.slice(0, 60) : ''), 'Orden desde la app.' + (q ? '\n\nFocus from R: ' + q : '')); };
+}
 async function renderScholar(){
   const I = await idx('scholar'); const box = $('cScholar');
   if (!I.days.length) { $('cSDays').innerHTML = ''; box.innerHTML = '<div class="aempty">' + t('snone') + '</div>' + askBox('Scholar', t('reqPh')); bindAsk('Scholar'); return; }
@@ -1493,7 +1521,7 @@ function scQuiz(p){
 }
 // ---------- OFICINA 3D + estado en vivo + niveles + reunión + chats ----------
 const OT = {
-  dept:{chief:['Dirección','Leadership','Direção'], builder:['Arquitectura','Architecture','Arquitetura'], broker:['Bienes raíces','Real estate','Imóveis'], scholar:['Investigación','Research','Pesquisa']},
+  dept:{buyer:['Compras y precios','Purchasing & prices','Compras e preços'], scout:['Talento','Talent','Talentos'], chief:['Dirección','Leadership','Direção'], builder:['Arquitectura','Architecture','Arquitetura'], broker:['Bienes raíces','Real estate','Imóveis'], scholar:['Investigación','Research','Pesquisa']},
   says:['💬 Lo que dice hoy','💬 What it says today','💬 O que diz hoje'], latest:['Lo último que trabajó','Latest work','Último trabalho'],
   openArea:['Abrir su área →','Open its area →','Abrir a área →'], talk:['💬 Enviar (GitHub → Submit)','💬 Send (GitHub → Submit)','💬 Enviar (GitHub → Submit)'],
   talkPh:['Escribe una pregunta u orden para este agente…','Write a question or order for this agent…','Escreva uma pergunta ou ordem para este agente…'],
@@ -1510,7 +1538,7 @@ const OT = {
 const oL = () => L3.indexOf(lang());
 const ot = k => OT[k][oL()];
 const STATUS = {}; let INFO = null, CHAT = {}, oTab = 'today', pollT = null;
-async function loadStatus(){ await Promise.all(['chief','builder','broker','scholar'].map(async a => { try { STATUS[a] = await getJ('data/agents/status/' + a + '.json'); } catch(e) { STATUS[a] = null; } })); }
+async function loadStatus(){ await Promise.all(['chief','builder','broker','scholar','buyer','scout'].map(async a => { try { STATUS[a] = await getJ('data/agents/status/' + a + '.json'); } catch(e) { STATUS[a] = null; } })); }
 function liveState(a){
   const S = STATUS[a]; if (!S) return {k:'idle', pct:0, step:''};
   const age = (Date.now() - new Date(S.updated)) / 36e5;
@@ -1522,7 +1550,7 @@ function streak(dates){ const ds = [...new Set(dates)].sort().reverse(); if (!ds
   for (let i = 1; i < ds.length; i++) { const a = new Date(ds[i-1] + 'T12:00'), b = new Date(ds[i] + 'T12:00'); if ((a - b) / 864e5 <= 1.01) n++; else break; } return n; }
 function levelOf(xp){ let lvl = 1, need = 200, rest = xp; while (rest >= need) { rest -= need; lvl++; need = Math.round(need * 1.35); } return {lvl, rest, need}; }
 async function loadInfo(){
-  const info = {builder:{items:[]}, broker:{items:[]}, scholar:{items:[]}, chief:{items:[]}};
+  const info = {builder:{items:[]}, broker:{items:[]}, scholar:{items:[]}, chief:{items:[]}, buyer:{items:[]}, scout:{items:[]}};
   let A = {lessons:[], weeklies:[]}; try { A = await getJ('data/arq/index.json'); } catch(e) {}
   const l = A.lessons[0]; if (l) { const x = loc(l); info.builder = {date:l.date, says:x.hook, items:A.lessons.slice(0,3).map(z => loc(z).title)}; }
   info.builder.stats = {lessons:A.lessons.length, weeklies:(A.weeklies||[]).length, dates:A.lessons.map(z => z.date)};
@@ -1535,7 +1563,11 @@ async function loadInfo(){
       if (a === 'chief') { info[a].says = X.hello; info[a].items = (X.top || []).map(z => z.title + ' — ' + z.text); info[a].top = X.top || []; info[a].team = X.team || []; }
     } catch(e) {}
   }
-  const kb = {builder:'builder/KNOWLEDGE.md', broker:'agents/broker/KNOWLEDGE.md', scholar:'agents/scholar/KNOWLEDGE.md', chief:'agents/chief/LOG.md'};
+  try { const P = await getJ('data/agents/buyer/prices.json'); const B = info.buyer; B.stats = {days:P.date ? 1 : 0, dates:P.date ? [P.date] : [], n:(P.items||[]).length + (P.cattle||[]).length + (P.commodities||[]).length};
+    if (P.date) { B.date = P.date; B.says = P.hook || P.cattle_hook || P.commodities_hook; B.items = [].concat((P.cattle||[]).slice(0,1).map(c => '🐂 ' + c.cat + ' · C$' + c.nio_lb + '/lb · ' + c.auction), (P.commodities||[]).slice(0,1).map(c => '🌎 ' + c.n + ' · ' + c.price + ' ' + (c.unit||'')), (P.items||[]).slice(0,1).map(x => '🌾 ' + x.n + (x.nio ? ' · C$' + Math.round(x.nio) + '/qq' : ''))); } } catch(e) { info.buyer.stats = {days:0, dates:[], n:0}; }
+  try { const C = await getJ('data/agents/scout/candidates.json'); const S = info.scout, L = C.candidates || []; S.stats = {days:C.date ? 1 : 0, dates:C.date ? [C.date] : [], n:L.length};
+    if (C.date) { S.date = C.date; S.says = C.hook; S.items = L.slice().sort((a,b) => (b.score||0) - (a.score||0)).slice(0,3).map(c => c.name + (c.title ? ' · ' + c.title : '') + (c.where ? ' · ' + c.where : '')); } } catch(e) { info.scout.stats = {days:0, dates:[], n:0}; }
+  const kb = {builder:'builder/KNOWLEDGE.md', broker:'agents/broker/KNOWLEDGE.md', scholar:'agents/scholar/KNOWLEDGE.md', chief:'agents/chief/LOG.md', buyer:'agents/buyer/KNOWLEDGE.md', scout:'agents/scout/KNOWLEDGE.md'};
   await Promise.all(Object.keys(kb).map(async a => { info[a].stats.kb = await kbLines(kb[a]); }));
   // XP y logros
   const S = a => info[a].stats;
@@ -1543,7 +1575,9 @@ async function loadInfo(){
     builder: S('builder').lessons * 100 + S('builder').weeklies * 250 + S('builder').kb * 10,
     broker: S('broker').days * 80 + S('broker').deals * 15 + S('broker').kb * 10,
     scholar: S('scholar').days * 60 + (S('scholar').papers || 0) * 40 + S('scholar').kb * 10,
-    chief: S('chief').days * 90 + S('chief').kb * 10
+    chief: S('chief').days * 90 + S('chief').kb * 10,
+    buyer: S('buyer').days * 80 + S('buyer').n * 8 + S('buyer').kb * 10,
+    scout: S('scout').days * 60 + S('scout').n * 30 + S('scout').kb * 10
   };
   const B = (ok, e, t3) => ({ok, e, t:t3[oL()]});
   Object.keys(info).forEach(a => {
@@ -1573,9 +1607,11 @@ const ROOMS = {
   chief:  {x0:0, y0:0, x1:8, y1:8, floor:'#3a2a20', tint:'#d9774a', desk:[2.6,3,5.6,4.6], who:[4.1,2.2], screen:'#d9774a'},
   scholar:{x0:10, y0:0, x1:17, y1:7, floor:'#2a3328', tint:'#e3b341', desk:[12,2.6,15,3.8], who:[13.5,1.9], screen:'#e3b341'},
   builder:{x0:0, y0:10, x1:7, y1:17, floor:'#33301f', tint:'#6fbf73', desk:[2,12.6,5,13.8], who:[3.5,11.9], screen:'#6fbf73'},
-  broker: {x0:10, y0:10, x1:17, y1:17, floor:'#232a33', tint:'#7fb2c8', desk:[12,12.6,15,13.8], who:[13.5,11.9], screen:'#7fb2c8'}
+  broker: {x0:10, y0:10, x1:17, y1:17, floor:'#232a33', tint:'#7fb2c8', desk:[12,12.6,15,13.8], who:[13.5,11.9], screen:'#7fb2c8'},
+  buyer:  {x0:19, y0:0, x1:26, y1:7, floor:'#30291b', tint:'#f0a030', desk:[21,2.6,24,3.8], who:[22.5,1.9], screen:'#f0a030'},
+  scout:  {x0:19, y0:10, x1:26, y1:17, floor:'#2a2433', tint:'#b48ef0', desk:[21,12.6,24,13.8], who:[22.5,11.9], screen:'#b48ef0'}
 };
-const LOOK = {chief:{shirt:'#1d2b3a', acc:'#e3b341'}, builder:{shirt:'#9a6434', acc:'#f2c230'}, broker:{shirt:'#2b2f3a', acc:'#d93b3b'}, scholar:{shirt:'#3e5a44', acc:'#ecebe4'}};
+const LOOK = {buyer:{shirt:'#4a5a2a', acc:'#f0a030'}, scout:{shirt:'#3b2f4f', acc:'#b48ef0'}, chief:{shirt:'#1d2b3a', acc:'#e3b341'}, builder:{shirt:'#9a6434', acc:'#f2c230'}, broker:{shirt:'#2b2f3a', acc:'#d93b3b'}, scholar:{shirt:'#3e5a44', acc:'#ecebe4'}};
 function sprite(a, s){ // personaje plano, origen = pies
   const P = LOOK[a]; let g = `<g transform="scale(${s})">`;
   g += `<path d="M-14,0 Q-14,-20 0,-22 Q14,-20 14,0 Z" fill="${P.shirt}"/>`;
@@ -1601,6 +1637,10 @@ function roomSVG(a, sel){
   if (a === 'builder') { s += obox(R.x0+4.6, R.y0+4.2, R.x0+6.6, R.y0+6.4, 0, 1.0, ['#7fa7c9','#5a7d9a','#486a85']); s += `<path d="M${OP(R.x0+5,R.y0+4.6,1.01).join(',')} L${OP(R.x0+6.2,R.y0+4.6,1.01).join(',')} L${OP(R.x0+6.2,R.y0+6,1.01).join(',')}" stroke="#fff" stroke-width=".8" fill="none" opacity=".8"/>`; const c = OP(R.x0+1,R.y0+5.8); s += `<path d="M${c[0]-4},${c[1]} L${c[0]},${c[1]-11} L${c[0]+4},${c[1]} Z" fill="#f28c28"/>`; }
   if (a === 'broker') { s += opoly([[R.x0+0.05,R.y0+1.5,1.2],[R.x0+0.05,R.y0+5.5,1.2],[R.x0+0.05,R.y0+5.5,2.7],[R.x0+0.05,R.y0+1.5,2.7]], '#0d1117', 'stroke="#334"');
     const pts = [[1.8,1.6],[2.4,2.0],[3.0,1.8],[3.6,2.3],[4.2,2.1],[4.9,2.6]].map(p => OP(R.x0+0.05, R.y0+p[0], p[1]).join(',')).join(' '); s += `<polyline points="${pts}" fill="none" stroke="#2ecc71" stroke-width="1.3"/>`; }
+  if (a === 'buyer') { [[R.x0+0.6,R.y0+4.6],[R.x0+1.7,R.y0+4.6],[R.x0+0.6,R.y0+5.8]].forEach(([x,y],i) => s += obox(x, y, x+1, y+1, 0, 0.8, ['#c9a36b','#a8834e','#8d6c3f'])); s += obox(R.x0+1.1, R.y0+5.1, R.x0+2.1, R.y0+6.1, 0.8, 1.6, ['#c9a36b','#a8834e','#8d6c3f']);
+    s += opoly([[R.x0+0.05,R.y0+1.5,1.2],[R.x0+0.05,R.y0+5.5,1.2],[R.x0+0.05,R.y0+5.5,2.7],[R.x0+0.05,R.y0+1.5,2.7]], '#0d1117', 'stroke="#334"'); const pts = [[1.8,2.4],[2.4,1.9],[3.0,2.2],[3.6,1.7],[4.2,2.0],[4.9,1.6]].map(p => OP(R.x0+0.05, R.y0+p[0], p[1]).join(',')).join(' '); s += `<polyline points="${pts}" fill="none" stroke="#f0a030" stroke-width="1.3"/>`; }
+  if (a === 'scout') { s += opoly([[R.x0+1.5,R.y0+0.05,1.2],[R.x0+5.5,R.y0+0.05,1.2],[R.x0+5.5,R.y0+0.05,2.6],[R.x0+1.5,R.y0+0.05,2.6]], '#8a6a45', 'stroke="#5a4530"');
+    [[2,2.2,'#ecebe4'],[3,1.7,'#e3b341'],[4,2.3,'#7fb2c8'],[4.8,1.6,'#ecebe4'],[2.6,1.5,'#6fbf73']].forEach(([x,z,c]) => { const q = OP(R.x0+x, R.y0+0.06, z); s += `<rect x="${(q[0]-3).toFixed(1)}" y="${(q[1]-3).toFixed(1)}" width="6" height="5" fill="${c}"/><circle cx="${q[0].toFixed(1)}" cy="${(q[1]-3).toFixed(1)}" r="1" fill="#d93b3b"/>`; }); }
   if (a === 'chief') { s += opoly([[R.x0+1.5,R.y0+5,0.01],[R.x0+6.5,R.y0+5,0.01],[R.x0+6.5,R.y0+7.5,0.01],[R.x0+1.5,R.y0+7.5,0.01]], '#6e2f18', 'fill-opacity=".7"'); const p = OP(R.x0+7,R.y0+1); s += `<rect x="${p[0]-3}" y="${p[1]-14}" width="6" height="14" fill="#5a3d22"/><circle cx="${p[0]}" cy="${p[1]-20}" r="9" fill="#2f6b3a"/><circle cx="${p[0]-5}" cy="${p[1]-25}" r="6" fill="#3f8a4a"/>`; }
   // silla + persona detrás del escritorio
   const [dx0,dy0,dx1,dy1] = R.desk, w = OP(R.who[0], R.who[1], 0.2);
@@ -1621,26 +1661,28 @@ function roomSVG(a, sel){
   s += `<circle cx="17" cy="-8" r="3.6" fill="${col}" stroke="#0f1210"/>`;
   if (I.lv) s += `<g transform="translate(-24,-8)"><rect x="-9" y="-6" width="18" height="11" rx="3" fill="#0f1210" stroke="#e3b341" stroke-width=".8"/><text x="0" y="2" font-size="6.5" text-anchor="middle" fill="#e3b341" font-weight="800">Lv${I.lv.lvl}</text></g>`;
   s += `</g>`;
-  // etiqueta de departamento
-  const lb = a === 'chief' ? OP(R.x0, R.y0, 3) : OP(R.x1, R.y1, 0); s += `<text x="${(lb[0]).toFixed(1)}" y="${(lb[1] + (a === 'chief' ? -6 : 12)).toFixed(1)}" font-size="8" text-anchor="middle" fill="${on ? 'var(--terra)' : 'var(--amut)'}" font-weight="800" letter-spacing=".5">${OT.dept[a][oL()].toUpperCase()}</text>`;
   if (on) s += opoly([[R.x0,R.y0,0],[R.x1,R.y0,0],[R.x1,R.y1,0],[R.x0,R.y1,0]], 'none', 'stroke="var(--terra)" stroke-width="2" stroke-dasharray="5 3"');
   return s + '</g>';
 }
 function officeSVG(sel){
-  let s = `<svg viewBox="-198 -56 396 266" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Helvetica,sans-serif" style="width:100%;display:block">`;
-  s += `<rect x="-198" y="-56" width="396" height="266" fill="#0d110f"/>`;
-  s += opoly([[-1,-1,0],[18,-1,0],[18,18,0],[-1,18,0]], '#141a16');
-  s += opoly([[-1,18,0],[18,18,0],[18,18,-0.7],[-1,18,-0.7]], '#0a0d0b') + opoly([[18,-1,0],[18,18,0],[18,18,-0.7],[18,-1,-0.7]], '#080a09');
+  const X0 = OP(-1,18)[0] - 14, X1 = OP(27,-1)[0] + 14, Y0 = -62, Y1 = OP(27,18)[1] + 18;
+  let s = `<svg viewBox="${X0.toFixed(0)} ${Y0} ${(X1 - X0).toFixed(0)} ${(Y1 - Y0).toFixed(0)}" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Helvetica,sans-serif" style="width:100%;display:block">`;
+  s += `<rect x="${X0.toFixed(0)}" y="${Y0}" width="${(X1 - X0).toFixed(0)}" height="${(Y1 - Y0).toFixed(0)}" fill="#0d110f"/>`;
+  s += opoly([[-1,-1,0],[27,-1,0],[27,18,0],[-1,18,0]], '#141a16');
+  s += opoly([[-1,18,0],[27,18,0],[27,18,-0.7],[-1,18,-0.7]], '#0a0d0b') + opoly([[27,-1,0],[27,18,0],[27,18,-0.7],[27,-1,-0.7]], '#080a09');
+  s += opoly([[17,8,0.01],[19,8,0.01],[19,10,0.01],[17,10,0.01]], '#6e2f18', 'fill-opacity=".35"') + opoly([[19,8,0.01],[26,8,0.01],[26,10,0.01],[19,10,0.01]], '#6e2f18', 'fill-opacity=".25"');
   // pasillo con alfombra que conecta al jefe
   s += opoly([[8,8,0.01],[10,8,0.01],[10,10,0.01],[8,10,0.01]], '#6e2f18', 'fill-opacity=".6"');
   s += opoly([[8,3,0.01],[10,3,0.01],[10,8,0.01],[8,8,0.01]], '#6e2f18', 'fill-opacity=".35"') + opoly([[3,8,0.01],[8,8,0.01],[8,10,0.01],[3,10,0.01]], '#6e2f18', 'fill-opacity=".35"');
-  ['chief','scholar','builder','broker'].forEach(a => s += roomSVG(a, sel));
+  ['chief','scholar','builder','broker','buyer','scout'].forEach(a => s += roomSVG(a, sel));
+  ['chief','scholar','builder','broker','buyer','scout'].forEach(a => { const R = ROOMS[a], lb = a === 'chief' ? OP(R.x0, R.y0, 3) : OP(R.x1, R.y1, 0), y = lb[1] + (a === 'chief' ? -6 : 12), tx = OT.dept[a][oL()].toUpperCase();
+    s += `<rect x="${(lb[0] - tx.length * 2.6 - 4).toFixed(1)}" y="${(y - 7.5).toFixed(1)}" width="${(tx.length * 5.2 + 8).toFixed(1)}" height="10" rx="3" fill="#0d110f" fill-opacity=".85"/><text x="${lb[0].toFixed(1)}" y="${y.toFixed(1)}" font-size="8" text-anchor="middle" fill="${a === sel ? 'var(--terra)' : 'var(--amut)'}" font-weight="800" letter-spacing=".5">${tx}</text>`; });
   return s + '</svg>';
 }
 // ---- chat desde GitHub issues ----
 async function loadChat(a){
   if (CHAT[a] && Date.now() - CHAT[a].t < 3e5) return CHAT[a].v;
-  const tag = '[' + {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar'}[a] + ']';
+  const tag = '[' + {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar', buyer:'Buyer', scout:'Scout'}[a] + ']';
   const r = await fetch('https://api.github.com/repos/' + REPO + '/issues?state=all&per_page=100', {headers:{Accept:'application/vnd.github+json'}});
   if (!r.ok) throw new Error('GitHub ' + r.status);
   const all = (await r.json()).filter(i => !i.pull_request && i.title.startsWith(tag)).slice(0, 10).reverse();
@@ -1656,7 +1698,7 @@ function chatHTML(list){
 // ---- reunión de la mañana (stories) ----
 function bigAvatar(a){ return `<svg viewBox="-40 -60 80 66" style="width:150px;height:124px"><ellipse cx="0" cy="3" rx="30" ry="5" fill="#000" opacity=".35"/>${sprite(a, 1.45)}</svg>`; }
 function startMeeting(){
-  const order = ['chief','broker','scholar','builder','end'];
+  const order = ['chief','broker','scholar','builder'].concat(['buyer','scout'].filter(a => INFO[a] && INFO[a].says), ['end']);
   const slides = order.map(a => {
     if (a === 'end') { const C = INFO.chief; return {a:'chief', title:ot('meetEnd'), text:ot('close'), items:(C.top||[]).map((x,i) => (i+1) + '. ' + x.title)}; }
     const I = INFO[a]; return {a, title:AG[a].e + ' ' + AG[a].n + ' · ' + OT.dept[a][oL()], text:I.says || ot('silent'), items:a === 'chief' ? [] : (I.items || []).slice(0,3)};
@@ -1691,7 +1733,7 @@ async function renderTeam(){
   let h = `<button class="abtn full" id="oMeet" style="margin-top:10px;font-size:15px;padding:12px">${ot('meeting')}</button>
     <label class="urg" style="justify-content:center"><input type="checkbox" id="oAuto" ${auto ? 'checked' : ''}> ${['Abrir la reunión sola cuando hay briefing nuevo','Open the meeting automatically when there is a new briefing','Abrir a reunião sozinha quando houver briefing novo'][oL()]}</label>`;
   h += `<div style="border-radius:14px;overflow:hidden;border:1px solid var(--aline);margin-top:10px">${officeSVG(sel)}</div>`;
-  h += `<div class="achips" id="oPick">${['chief','broker','scholar','builder'].map(a => `<button class="achip ${a === sel ? 'on' : ''}" data-a="${a}">${AG[a].e} ${AG[a].n.replace('The ','')} · Lv${INFO[a].lv.lvl}</button>`).join('')}</div>`;
+  h += `<div class="achips" id="oPick">${['chief','broker','scholar','builder','buyer','scout'].map(a => `<button class="achip ${a === sel ? 'on' : ''}" data-a="${a}">${AG[a].e} ${AG[a].n.replace('The ','')} · Lv${INFO[a].lv.lvl}</button>`).join('')}</div>`;
   h += `<div class="ac"><h3>${A.e} ${esc(A.n)} · ${esc(OT.dept[sel][oL()])} <span>${stTxt}</span></h3>`;
   if (L.k === 'working' || L.k === 'stuck' || L.k === 'error') h += `<div class="live"><div class="lbar"><i style="width:${L.pct||0}%"></i></div><div>${esc(L.step || '')} · ${L.pct||0}%</div></div>`;
   else if (L.step) h += `<div style="font-size:12px;color:var(--amut);margin-bottom:6px">✔ ${esc(L.step)}</div>`;
@@ -1712,7 +1754,7 @@ async function renderTeam(){
   $('oMeet').onclick = startMeeting;
   $('oAuto').onchange = e => sv('cmd.autoMeet', e.target.checked);
   $('oOpen').onclick = () => { if (A.sec) goTo('arq'); else { cView = A.tab; sv('cmd.view', cView); window.scrollTo(0,0); window.cmdRender(); } };
-  $('oSend').onclick = () => { const q = $('oAsk').value.trim(); if (!q) return; const tag = {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar'}[sel]; delete CHAT[sel]; issue(urgTitle(tag, q, $('oUrg').checked), q); };
+  $('oSend').onclick = () => { const q = $('oAsk').value.trim(); if (!q) return; const tag = {chief:'Chief', builder:'Builder', broker:'Broker', scholar:'Scholar', buyer:'Buyer', scout:'Scout'}[sel]; delete CHAT[sel]; issue(urgTitle(tag, q, $('oUrg').checked), q); };
   // refresco en vivo cada 20 s mientras la oficina esté abierta
   clearInterval(pollT);
   pollT = setInterval(async () => {
@@ -1725,7 +1767,7 @@ window.cmdRender = async function(force){
   document.querySelectorAll('#cmdNav button').forEach(b => { const e = b.querySelector('b').outerHTML; b.innerHTML = e + t(b.dataset.c); b.classList.toggle('on', b.dataset.c === cView); });
   document.querySelectorAll('.cview').forEach(v => v.classList.toggle('on', v.id === 'c-' + cView));
   document.querySelectorAll('#langSel button').forEach(b => b.classList.toggle('on', b.dataset.l === lang()));
-  await ({hoy:renderHoy, broker:renderBroker, scholar:renderScholar, team:renderTeam, scout:renderScout})[cView]();
+  await ({hoy:renderHoy, broker:renderBroker, scholar:renderScholar, team:renderTeam, scout:renderScout, buyer:renderBuyer})[cView]();
   maybeAutoMeet();
 };
 async function maybeAutoMeet(){
@@ -4388,6 +4430,19 @@ Object.assign(I18N_EXACT, {'Volumoso':['Forage','Volumoso'],'Precio US':['Price 
 I18N_PHRASE.push(['casas','houses','casas'],['vendidas','sold','vendidas'],['prom.','avg.','méd.'],['obra','build','obra'],['aportado:','supplied:','fornecido:'],['vacancia','vacancy','vacância'],['gastos','expenses','gastos'],['Nuevo valor','New value','Novo valor'],['mismo cap','same cap','mesmo cap'],
 ['marcar estas','mark these','marcar estas'],['como revisadas','as reviewed','como revisadas'],['Regla','Rule','Regra']);
 I18N_PHRASE.push(['Entraron / salieron','In / out','Entraram / saíram']);
+Object.assign(I18N_EXACT, {
+'Precios del ganado en las subastas de Nicaragua, commodities (maíz, soya, urea, ganado en Chicago, leche) y materia prima para concentrado por quintal, con quién la vende. Lunes y jueves 8:22 AM; primer reporte hoy viernes 2:00 PM.':['Cattle prices at Nicaragua auctions, commodities (corn, soy, urea, Chicago cattle, milk) and feed raw materials per quintal, with who sells them. Monday and Thursday 8:22 AM; first report today Friday 2:00 PM.','Preço do gado nos leilões da Nicarágua, commodities (milho, soja, ureia, boi em Chicago, leite) e matéria-prima para concentrado por quintal, com quem vende. Segunda e quinta 8:22; primeiro relatório hoje sexta 14:00.'],
+'Ganado · subastas de Nicaragua':['Cattle · Nicaragua auctions','Gado · leilões da Nicarágua'],'Commodities':['Commodities','Commodities'],'Materia prima para concentrado (Nicaragua)':['Feed raw materials (Nicaragua)','Matéria-prima para concentrado (Nicarágua)'],
+'Sin datos todavía.':['No data yet.','Sem dados ainda.'],'Usar estos precios en el Formulador':['Use these prices in the Formulator','Usar estes preços no Formulador'],'Para comprar mejor':['To buy better','Para comprar melhor'],
+'Pedirle algo a The Buyer':['Ask The Buyer for something','Pedir algo ao The Buyer'],'Enviar a The Buyer':['Send to The Buyer','Enviar ao The Buyer'],'Buscar ya':['Search now','Buscar já'],
+'Ej: precio del novillo en la subasta de Nandaime esta semana, o dónde comprar harina de soya en Chinandega':['E.g. steer price at the Nandaime auction this week, or where to buy soybean meal in Chinandega','Ex: preço do novilho no leilão de Nandaime esta semana, ou onde comprar farelo de soja em Chinandega'],
+'Pedirle un perfil':['Ask for a profile','Pedir um perfil'],'Enviar a The Scout':['Send to The Scout','Enviar ao The Scout'],'Dónde publicar una vacante':['Where to post a job','Onde publicar uma vaga'],'Perfil profesional':['Professional profile','Perfil profissional'],
+'Me interesa':['Interested','Tenho interesse'],'No me sirve':['Not useful','Não serve'],'Por qué:':['Why:','Por quê:'],'The Scout todavía no ha hecho su primera búsqueda.':['The Scout has not done its first search yet.','The Scout ainda não fez a primeira busca.'],
+'Nadie todavía en esta profesión.':['Nobody in this profession yet.','Ninguém nesta profissão ainda.'],'Agrónomo (agua/bebederos)':['Agronomist (water/troughs)','Agrônomo (água/bebedouros)'],'Ing. hidráulico':['Hydraulic eng.','Eng. hidráulico'],'Ing. agrícola':['Agricultural eng.','Eng. agrícola'],
+'Riego':['Irrigation','Irrigação'],'Veterinario':['Veterinarian','Veterinário'],'Embriones':['Embryos','Embriões'],'Reproducción':['Reproduction','Reprodução'],
+'Ej: veterinario con experiencia en IATF en Chinandega, que pueda ir 2 veces al mes':['E.g. vet with FTAI experience in Chinandega who can come twice a month','Ex: veterinário com experiência em IATF em Chinandega, que possa ir 2 vezes por mês'],
+});
+I18N_PHRASE.push(['¿Dónde comprar?','Where to buy?','Onde comprar?'],['confianza','confidence','confiança'],['rango','range','faixa'],['1 año','1 year','1 ano'],['desde','since','desde']);
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -4399,7 +4454,7 @@ const isL = ch => /[A-Za-zÀ-ÿ]/.test(ch);
 const PH = I18N_PHRASE.slice().sort((a, b) => b[0].length - a[0].length).map(p => { const e = p[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   return {re:new RegExp((isL(p[0][0]) ? '(^|[^' + LET + '])' : '()') + e + (isL(p[0].slice(-1)) ? '(?=$|[^' + LET + '])' : ''), 'g'), en:p[1], pt:p[2]}; });
 const RX = [[/^hace (.+)$/, '$1 ago', 'há $1']];
-const SKIP = 'script,style,#arqNav,.aview,#cmdNav,.cview,#langSel,svg,canvas,.ti,[data-notr],#globe,#net,.x-name,.x-pk b,.x-sug span>:first-child,textarea,#meet';
+const SKIP = 'script,style,#arqNav,.aview,#cmdNav,.cview:not(#c-buyer):not(#c-scout),#langSel,svg,canvas,.ti,[data-notr],#globe,#net,.x-name,.x-pk b,.x-sug span>:first-child,textarea,#meet';
 const split = s => { const m = s.match(/^([^A-Za-zÀ-ÿ¿¡]*)([\s\S]*?)([^A-Za-zÀ-ÿ0-9?!.)%²]*)$/); return m ? [m[1], m[2], m[3]] : ['', s, '']; };
 function tr(s, l){
   if (l === 'es' || !s || !/[A-Za-zÀ-ÿ]{2}/.test(s)) return s;

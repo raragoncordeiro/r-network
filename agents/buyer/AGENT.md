@@ -40,10 +40,33 @@ Add to the JSON:
 ```
 Never invent a result: if an auction published nothing recent (≤ 21 days), leave it out and list it in KNOWLEDGE.md as "sin datos recientes".
 
+## 🌎 Commodities (R: "comodities generales") — every run
+Latest price, weekly % change and 1-year % change, with source/date, for the commodities that move R's costs and income:
+| id | commodity | typical source |
+|---|---|---|
+| corn | Maíz — CBOT front month (US$/bu) | CME/Barchart/Investing/USDA |
+| soy | Soya — CBOT (US$/bu) | same |
+| soymeal | Harina de soya — CBOT (US$/short ton) | same |
+| wheat | Trigo — CBOT (US$/bu) | same |
+| livecattle | Ganado gordo — CME Live Cattle (US¢/lb) | CME |
+| feeder | Novillo de engorde — CME Feeder Cattle (US¢/lb) | CME |
+| milk | Leche — CME Class III (US$/cwt) | CME/USDA |
+| urea | Urea granular (US$/t, NOLA or Middle East FOB) | World Bank Pink Sheet, DTN, Argus/press |
+| brent | Petróleo Brent (US$/bbl) — drives freight and fertilizer | EIA/ICE |
+| beefexp | Carne exportada de Nicaragua (US$/kg FOB or monthly export value) | CETREX, BCN, CANICARNE, press |
+| milkni | Precio de leche al productor en Nicaragua (C$/litro) | MAG, CANISLAC, press |
+| fx | Tipo de cambio oficial BCN (C$ per US$) | BCN |
+Add to the JSON:
+```json
+"commodities":[{"id":"corn","n":"Maíz CBOT","price":"4.35","unit":"US$/bu","chg_w":-1.2,"chg_y":5.0,"date":"YYYY-MM-DD","source":"…","url":"https://…","why":"1 line: what it means for R (feed cost, cattle price, milk)"}],
+"commodities_hook":"1–2 sentences: the move that matters most for R this week"
+```
+Never invent: if a number is not found with a source and date, leave that commodity out.
+
 ## Run
 1. `git pull`. Read `agents/README.md` (Voice, Live status, Conversations), this file, `KNOWLEDGE.md` (best sources + suppliers found before — reuse and re-check them first), `LOG.md`, `FEEDBACK.md`, and open GitHub issues titled `[Buyer]` (R's requests first).
 2. Live status: `python3 agents/status.py buyer working "Buscando precio del maíz" 10` … update as you go … last action `done`.
-3. Research with web search/fetch (feed ingredients AND the cattle auction prices above). Spanish queries work best: "precio quintal maíz Nicaragua", "precios mayoristas granos básicos MAG", "BAGSA precios", "harina de soya Nicaragua distribuidor", "fosfato dicálcico Nicaragua", "melaza precio Nicaragua ingenio", "agroservicio Chinandega", etc. Try at least 2 sources per core item. Prefer the most recent price (≤ 30 days); if older, say so in `note` and lower `conf`.
+3. Research with web search/fetch: feed ingredients, cattle auction prices AND commodities (all three, every run). Spanish queries work best: "precio quintal maíz Nicaragua", "precios mayoristas granos básicos MAG", "BAGSA precios", "harina de soya Nicaragua distribuidor", "fosfato dicálcico Nicaragua", "melaza precio Nicaragua ingenio", "agroservicio Chinandega", etc. Try at least 2 sources per core item. Prefer the most recent price (≤ 30 days); if older, say so in `note` and lower `conf`.
 4. Compare with your previous file: put last price in `prev_usd_kg` and explain big moves (>10%) in `note`.
 5. Write `data/agents/buyer/prices.json` (overwrite = latest) **and** `data/agents/buyer/<today>.json` (same content, history):
 ```json
