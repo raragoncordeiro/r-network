@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-04",
+ "fx": 36.6243,
+ "fx_src": "https://www.bcn.gob.ni/node/10376",
+ "hook": "Hey R: no encontré resultados de subastas de Nicaragua publicados en línea en los últimos 21 días. La señal más fuerte es que la carne exportada se paga a ~US$7.20/kg (+12.5% vs 2025), mientras la sequía empuja vacas flacas a las subastas con descuento. En granos, el maíz CBOT sigue barato (~US$4.60/bu); el frijol local está caro (C$2,700/qq en septiembre).",
+ "items": [
+  {
+   "id": "maiz",
+   "n": "Maíz (mercado, Nicaragua)",
+   "unit": "qq",
+   "nio": 1400,
+   "usd": 38.23,
+   "usd_kg": 0.843,
+   "prev_usd_kg": null,
+   "range": [
+    0.843,
+    0.843
+   ],
+   "date": "2026-06-01",
+   "type": "anuncio",
+   "conf": "baja",
+   "source": "VosTV (nota de mercado)",
+   "url": "https://www.vostv.com.ni/economia/49544-suben-los-precios-del-frijol-queso-y-otros-product/",
+   "note": "Precio de junio 2026 (más de 30 días). Al detalle se vende a C$15/lb. Desde entonces la sequía de El Niño golpeó el maíz, así que es probable que hoy esté más alto. Confírmalo con proveedor.",
+   "suppliers": [
+    {
+     "name": "GuiagroNicaragua",
+     "where": "Ciudad Sandino, Managua",
+     "contact": "WhatsApp (505) 8379-4267 · ventas@guiagronicaragua.com",
+     "url": "https://guiagronicaragua.com/ventas-de-granos-y-harinas/",
+     "note": "Granos y harinas: maíz blanco/amarillo, sorgo, soya, harina de soya, maní. No publica precios."
+    }
+   ]
+  },
+  {
+   "id": "frijol",
+   "n": "Frijol rojo (primera)",
+   "unit": "qq",
+   "nio": 2700,
+   "usd": 73.72,
+   "usd_kg": 1.625,
+   "prev_usd_kg": null,
+   "range": [
+    1.204,
+    1.625
+   ],
+   "date": "2026-09-15",
+   "type": "mayorista",
+   "conf": "media",
+   "source": "Infobae (citando 100% Noticias), Mercado Alfredo Lazo, Estelí",
+   "url": "https://www.infobae.com/nicaragua/2026/09/15/nicaragua-el-frijol-sube-en-esteli-en-medio-de-menor-ingreso-y-sequia-regional/",
+   "note": "Precio de septiembre 2026 (más de 30 días); subió ~C$500/qq. En finca se pagaba C$2,000–2,500/qq en agosto (Wiwilí/Jalapa, despacho505.com). Está demasiado caro como alimento para ganado; solo el frijol de desecho tendría sentido (no encontré su precio).",
+   "suppliers": [
+    {
+     "name": "GuiagroNicaragua",
+     "where": "Ciudad Sandino, Managua",
+     "contact": "WhatsApp (505) 8379-4267",
+     "url": "https://guiagronicaragua.com/ventas-de-granos-y-harinas/",
+     "note": "Vende frijol rojo."
+    }
+   ]
+  },
+  {
+   "id": "sal",
+   "n": "Sal mineralizada / sal para ganado",
+   "unit": "qq",
+   "nio": null,
+   "usd": null,
+   "usd_kg": null,
+   "prev_usd_kg": null,
+   "range": null,
+   "date": null,
+   "type": "proveedor",
+   "conf": "baja",
+   "source": "Proveedores (sin precio publicado)",
+   "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+   "note": "No encontré precio publicado. Hay proveedores listados para pedir cotización.",
+   "suppliers": [
+    {
+     "name": "Disagro Nicaragua",
+     "where": "Managua",
+     "contact": "Tel. +505 2249-1640",
+     "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+     "note": "Sal mineralizada 4%, 6% y 8% para carne y doble propósito."
+    },
+    {
+     "name": "Sal Industrial El Porvenir",
+     "where": "Km 63 carretera vieja León–Managua",
+     "contact": "Tel./WhatsApp +505 7825-7200 · info@salelporvenir.com",
+     "url": "https://salelporvenir.com/",
+     "note": "Sal molida o yodada en sacos de 100 lb; tiene un catálogo de precios 2026 en PDF."
+    },
+    {
+     "name": "Sal El Bendecido",
+     "where": "Costa del Pacífico (El Tamarindo)",
+     "contact": "Tel./WhatsApp +505 8959-8501",
+     "url": "https://salelbendecido.com/",
+     "note": "Sal fina para alimento animal, sacos de 50 y 100 lb."
+    }
+   ]
+  },
+  {
+   "id": "melaza",
+   "n": "Melaza de caña",
+   "unit": "barril",
+   "nio": null,
+   "usd": null,
+   "usd_kg": null,
+   "prev_usd_kg": null,
+   "range": null,
+   "date": null,
+   "type": "proveedor",
+   "conf": "baja",
+   "source": "Ingenio (sin precio publicado)",
+   "url": "https://www.casur.com.ni/",
+   "note": "Sin precio publicado. Los ganaderos la compran en agroservicios en barriles de 200 kg.",
+   "suppliers": [
+    {
+     "name": "CASUR (Compañía Azucarera del Sur)",
+     "where": "Km 103 Panamericana, Potosí, Rivas",
+     "contact": "Comercial +505 2563-7010 ext. 186 · contacto@casur.com.ni",
+     "url": "https://www.casur.com.ni/",
+     "note": "Produce melaza; confirma si vende a terceros."
+    }
+   ]
+  }
+ ],
+ "cattle": [],
+ "cattle_hook": "No encontré resultados de ninguna subasta de Nicaragua publicados en línea en los últimos 21 días (La Chontaleña y las demás publican en Facebook, que no pude leer). Contexto: en septiembre, por la sequía, un ganadero reportó que le bajaron C$10–12/kg y las subastas del Corredor Seco recibían 1,700–1,800 reses, cuando lo normal es ~1,000 (Confidencial). En cambio, la carne exportada sube a ~US$7.20/kg.",
+ "cattle_context": [
+  {
+   "date": "2026-09-25",
+   "text": "Un ganadero del norte reporta que le bajaron C$10–12 por kilo; las subastas del Corredor Seco recibían 1,700–1,800 reses vs ~1,000 normal (muchas vacas flacas y de descarte).",
+   "url": "https://confidencial.digital/analisis/ganaderos-del-corredor-seco-venden-sus-reses-por-el-nino/",
+   "conf": "media"
+  },
+  {
+   "date": "2026-11-20",
+   "text": "Precio promedio de la carne exportada sube de US$6,400 a US$7,200/t (ene–sep 2026 vs 2025); preocupa el sacrificio de vacas reproductoras.",
+   "url": "https://www.infobae.com/nicaragua/2026/11/20/el-sacrificio-de-vacas-reproductoras-amenaza-la-produccion-nicaraguense-de-carne-y-leche-en-los-proximos-dos-anos/",
+   "conf": "alta"
+  }
+ ],
+ "commodities": [
+  {
+   "id": "corn",
+   "n": "Maíz CBOT (mar-27)",
+   "price": "4.605",
+   "unit": "US$/bu",
+   "chg_w": null,
+   "chg_y": null,
+   "date": "2026-12-01",
+   "source": "Brownfield / CME",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026/",
+   "why": "Maíz barato en el mundo: el concentrado importado sigue accesible."
+  },
+  {
+   "id": "soy",
+   "n": "Soya CBOT (ene)",
+   "price": "12.71",
+   "unit": "US$/bu",
+   "chg_w": null,
+   "chg_y": null,
+   "date": "2026-12-01",
+   "source": "Brownfield",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026/",
+   "why": "Subió 10¢ en el día; si sigue subiendo, encarece la harina de soya."
+  },
+  {
+   "id": "soymeal",
+   "n": "Harina de soya CBOT (ene)",
+   "price": "363.40",
+   "unit": "US$/short ton",
+   "chg_w": null,
+   "chg_y": null,
+   "date": "2026-12-01",
+   "source": "Brownfield",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026/",
+   "why": "Proteína un poco más cara (+US$2.70 en el día)."
+  },
+  {
+   "id": "wheat",
+   "n": "Trigo CBOT (mar)",
+   "price": "5.9175",
+   "unit": "US$/bu",
+   "chg_w": null,
+   "chg_y": null,
+   "date": "2026-12-01",
+   "source": "Brownfield / CME",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026/",
+   "why": "Trigo bajo: el afrecho/mogolla debería seguir barato."
+  },
+  {
+   "id": "livecattle",
+   "n": "Ganado gordo CME",
+   "price": "220.88",
+   "unit": "US¢/lb",
+   "chg_w": null,
+   "chg_y": -0.26,
+   "date": "2026-12-03",
+   "source": "Trading Economics (serie continua)",
+   "url": "https://tradingeconomics.com/commodity/live-cattle",
+   "why": "Muy alto pero plano en el año: sostiene el precio de exportación de la carne nica."
+  },
+  {
+   "id": "feeder",
+   "n": "Novillo de engorde CME",
+   "price": "327.93",
+   "unit": "US¢/lb",
+   "chg_w": null,
+   "chg_y": -2.57,
+   "date": "2026-12-03",
+   "source": "Trading Economics (serie continua)",
+   "url": "https://tradingeconomics.com/commodity/live-cattle",
+   "why": "Novillo de engorde en EE.UU. cerca de máximos, pero frenó (−2.6% en un año)."
+  },
+  {
+   "id": "milk",
+   "n": "Leche Clase III CME (ene)",
+   "price": "17.11",
+   "unit": "US$/cwt",
+   "chg_w": null,
+   "chg_y": null,
+   "date": "2026-12-01",
+   "source": "Brownfield",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026/",
+   "why": "Leche débil en el mundo (~US$17/cwt), lo que presiona el precio de la leche en Nicaragua."
+  },
+  {
+   "id": "urea",
+   "n": "Urea (minorista EE.UU., proxy)",
+   "price": "657",
+   "unit": "US$/short ton",
+   "chg_w": null,
+   "chg_y": 11.0,
+   "date": "2026-11-20",
+   "source": "DTN (promedio minorista EE.UU.)",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/11/25/fertilizer-prices-remain-mixed-5-8",
+   "why": "Fertilizar pasto cuesta +11% que hace un año. Es un precio minorista de EE.UU., no FOB."
+  },
+  {
+   "id": "brent",
+   "n": "Petróleo Brent (feb)",
+   "price": "92.94",
+   "unit": "US$/bbl",
+   "chg_w": null,
+   "chg_y": null,
+   "date": "2026-12-03",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/world/40074244",
+   "why": "Lejos del pico de ~US$115 de este año: da algo de alivio en diésel y flete."
+  },
+  {
+   "id": "beefexp",
+   "n": "Carne exportada de Nicaragua (precio promedio)",
+   "price": "7.20",
+   "unit": "US$/kg",
+   "chg_w": null,
+   "chg_y": 12.5,
+   "date": "2026-11-20",
+   "source": "Infobae / Agrolatam (ene–sep 2026)",
+   "url": "https://www.infobae.com/nicaragua/2026/11/20/el-sacrificio-de-vacas-reproductoras-amenaza-la-produccion-nicaraguense-de-carne-y-leche-en-los-proximos-dos-anos/",
+   "why": "Exportadores pagan mejor la carne: hay espacio para negociar el novillo gordo."
+  },
+  {
+   "id": "fx",
+   "n": "Tipo de cambio oficial BCN",
+   "price": "36.6243",
+   "unit": "C$/US$",
+   "chg_w": null,
+   "chg_y": 0,
+   "date": "2026-12-04",
+   "source": "BCN",
+   "url": "https://www.bcn.gob.ni/node/10376",
+   "why": "Fijo durante todo 2026: sin ganancia cambiaria al exportar."
+  }
+ ],
+ "commodities_hook": "Lo que más te importa esta semana: la carne nica de exportación se paga a ~US$7.20/kg (+12.5% en el año), mientras los granos siguen baratos en el mundo (maíz ~US$4.60/bu) y el Brent (~US$93) está lejos del pico del año. Buen margen para engordar con concentrado.",
+ "gaps": [
+  "Sin resultados de subastas nicas en línea en ≤21 días",
+  "Sin precios 2026 de sorgo, harina de soya, semolina, afrecho, urea, DCP/MCP, melaza en Nicaragua",
+  "Leche al productor en Nicaragua: último dato verificable es feb-2024 (C$16.50–18/L), no se usó"
+ ],
+ "tips": [
+  "Pide cotización por WhatsApp a GuiagroNicaragua (8379-4267) para maíz, sorgo y harina de soya: es el único proveedor de granos y harinas que encontré con contacto público.",
+  "El frijol a C$2,700/qq es demasiado caro para concentrado; si quieres usarlo, busca frijol de desecho.",
+  "La cosecha de postrera (sep–dic) suele bajar el maíz y el sorgo local en diciembre–enero, pero la sequía puede cortar esa baja. Verifícalo antes de comprar volumen."
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hey R: no encontré resultados de subastas de Nicaragua publicados en línea en los últimos 21 días. La señal más fuerte es que la carne exportada se paga a ~US$7.20/kg (+12.5% vs 2025), mientras la sequía empuja vacas flacas a las subastas con descuento. En granos, el maíz CBOT sigue barato (~US$4.60/bu); el frijol local está caro (C$2,700/qq en septiembre).",
+   "tips": [
+    "Pide cotización por WhatsApp a GuiagroNicaragua (8379-4267) para maíz, sorgo y harina de soya: es el único proveedor de granos y harinas que encontré con contacto público.",
+    "El frijol a C$2,700/qq es demasiado caro para concentrado; si quieres usarlo, busca frijol de desecho.",
+    "La cosecha de postrera (sep–dic) suele bajar el maíz y el sorgo local en diciembre–enero, pero la sequía puede cortar esa baja. Verifícalo antes de comprar volumen."
+   ],
+   "cattle_hook": "No encontré resultados de ninguna subasta de Nicaragua publicados en línea en los últimos 21 días (La Chontaleña y las demás publican en Facebook, que no pude leer). Contexto: en septiembre, por la sequía, un ganadero reportó que le bajaron C$10–12/kg y las subastas del Corredor Seco recibían 1,700–1,800 reses, cuando lo normal es ~1,000 (Confidencial). En cambio, la carne exportada sube a ~US$7.20/kg.",
+   "commodities_hook": "Lo que más te importa esta semana: la carne nica de exportación se paga a ~US$7.20/kg (+12.5% en el año), mientras los granos siguen baratos en el mundo (maíz ~US$4.60/bu) y el Brent (~US$93) está lejos del pico del año. Buen margen para engordar con concentrado."
+  },
+  "pt": {
+   "hook": "Ei R: não encontrei resultados de leilões da Nicarágua publicados online nos últimos 21 dias. O sinal mais forte é que a carne exportada é paga a ~US$7,20/kg (+12,5% vs 2025), enquanto a seca empurra vacas magras para os leilões com desconto. Nos grãos, o milho CBOT segue barato (~US$4,60/bu); o feijão local está caro (C$2.700/qq em setembro).",
+   "tips": [
+    "Peça cotação por WhatsApp à GuiagroNicaragua (8379-4267) para milho, sorgo e farelo de soja: é o único fornecedor de grãos e farelos que encontrei com contato público.",
+    "O feijão a C$2.700/qq é caro demais para concentrado; se quiser usá-lo, procure feijão de descarte.",
+    "A colheita de postrera (set–dez) costuma baixar o milho e o sorgo locais em dezembro–janeiro, mas a seca pode cortar essa queda. Verifique antes de comprar volume."
+   ],
+   "cattle_hook": "Não encontrei resultados de nenhum leilão da Nicarágua publicados online nos últimos 21 dias. Contexto: em setembro, por causa da seca, um pecuarista relatou corte de C$10–12/kg e os leilões do Corredor Seco recebiam 1.700–1.800 cabeças, quando o normal é ~1.000. Já a carne exportada sobe para ~US$7,20/kg.",
+   "commodities_hook": "O que mais importa esta semana: a carne nicaraguense de exportação está a ~US$7,20/kg (+12,5% no ano), enquanto os grãos seguem baratos no mundo (milho ~US$4,60/bu) e o Brent (~US$93) está longe do pico do ano. Boa margem para engordar com concentrado."
+  }
+ }
+}
