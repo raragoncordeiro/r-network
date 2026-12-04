@@ -238,6 +238,22 @@ body:not(.feed) #feedApp{display:none!important}
 .f-bp .sp{padding:5px 0 5px 8px;border-left:2px solid var(--line);margin-top:5px}
 .f-use{padding:4px 9px;font-size:11px;border-radius:7px}
 .f-up{color:var(--late)}.f-dn{color:var(--ok)}
+/* ===== MIS IDEAS ===== */
+body.ideas #netNav,body.ideas .view,body.ideas #saveTag,body.ideas #upd{display:none!important}
+body:not(.ideas) #ideasApp{display:none!important}
+#ideasApp{padding:4px 14px 40px}
+.i-new{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--card);margin-bottom:12px}
+.i-new textarea{width:100%;height:84px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font-size:16px;padding:10px;font-family:inherit;resize:vertical}
+.i-card{border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px;background:var(--card)}
+.i-card.star{border-color:#e3b341}.i-card.done{opacity:.6}
+.i-txt{font-size:15px;line-height:1.45;white-space:pre-wrap;cursor:pointer}
+.i-m{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;font-size:11px;color:var(--mut);align-items:center}
+.i-m span{border:1px solid var(--line);border-radius:10px;padding:2px 8px}
+.i-act{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.i-act button{padding:5px 10px;font-size:12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--txt)}
+.i-act button.on{border-color:var(--acc);color:var(--acc)}
+.i-sea{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font-size:15px;padding:9px;margin-bottom:8px}
+.i-notes{width:100%;min-height:70px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font-size:14px;padding:8px;margin-top:8px;font-family:inherit}
 #drawer{position:fixed;inset:0;z-index:2000;display:none}
 #drawer .dim{position:absolute;inset:0;background:rgba(0,0,0,.6)}
 #drawer .pane{position:absolute;top:0;bottom:0;left:0;width:78%;max-width:300px;background:var(--card);padding:calc(20px + env(safe-area-inset-top)) 16px 20px;border-right:1px solid var(--line)}
@@ -579,6 +595,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <!-- ===== R∞ REAL ESTATE: vistas ===== -->
 <div id="feedApp"></div>
 <div id="fSheet" style="position:fixed;inset:0;z-index:2100;display:none;background:rgba(0,0,0,.65)"><div class="g-sh" id="fSh"></div></div>
+<div id="ideasApp"></div>
 <div id="goalsApp"></div>
 <div id="gSheet"><div class="g-sh" id="gSh"></div></div>
 <div id="drawer"><div class="dim"></div><div class="pane">
@@ -586,6 +603,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
   <button class="item" data-sec="feed">🧪 <span>Formulador<small>Exigencia BR-CORTE → mezcla mineral · costo</small></span></button>
   <button class="item" data-sec="goals">🎯 <span>Goals 2027<small>Tus metas del año · progreso</small></span></button>
   <button class="item" data-sec="cmd">🧭 <span>Mi Equipo<small>The Chief · Broker · Scholar · Builder</small></span></button>
+  <button class="item" data-sec="ideas">💡 <span>Mis ideas<small>Escribe lo que se te ocurra · ordénalas · mándalas al equipo</small></span></button>
   <button class="item" data-sec="net">🤝 <span>Networking<small>Contactos, red, tareas</small></span></button>
   <button class="item" data-sec="re">🏘️ <span>Real Estate Nicaragua<small>Encuentra24 · índices, gangas, mapa</small></span></button>
   <button class="item" data-sec="arq">🏡 <span>Arquitectura<small>The Builder · casa, lecciones, reportes</small></span></button>
@@ -769,7 +787,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-04-5';
+  const APP_VER = '2026-12-04-6';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -3368,11 +3386,12 @@ function setSection(sec){
   document.body.classList.toggle('cmd', sec === 'cmd');
   document.body.classList.toggle('goals', sec === 'goals');
   document.body.classList.toggle('feed', sec === 'feed');
+  document.body.classList.toggle('ideas', sec === 'ideas');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (typeof window.render === 'function') window.render();
 }
 window.setSection = setSection;
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
@@ -3381,7 +3400,7 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' ? v : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' ? v : 'net'; } catch(e) { return 'net'; } })());
 })();
 </script>
 <script>
@@ -4184,6 +4203,81 @@ if (document.body.classList.contains('feed')) render();
 /*FEED-END*/
 </script>
 <script>
+/* ===== MIS IDEAS — libreta de ideas de R (se guardan en este teléfono) ===== */
+(function(){
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const KEY = 'ideas.v1';
+const AREAS = [['negocio','💼','Negocio'],['finca','🐄','Finca y ganado'],['leche','🥛','Lechería'],['casa','🏘️','Real Estate'],['app','🤖','App y agentes'],['dinero','💰','Dinero'],['aprender','🧠','Aprender'],['personal','🙏','Personal'],['otro','✨','Otra']];
+const ST = [['nueva','💡','Nueva'],['investigar','🔍','Investigar'],['hacer','🚀','Hacer'],['hecha','✅','Hecha'],['archivo','🗄️','Archivada']];
+const AR = Object.fromEntries(AREAS.map(a => [a[0], a])), SR = Object.fromEntries(ST.map(x => [x[0], x]));
+let D = (() => { try { const v = JSON.parse(localStorage.getItem(KEY)); return v && Array.isArray(v.ideas) ? v : {ideas:[]}; } catch(e) { return {ideas:[]}; } })();
+let fSt = 'activas', fAr = 'all', q = '', newArea = 'negocio', openId = null;
+const save = () => { D.saved = new Date().toISOString(); try { localStorage.setItem(KEY, JSON.stringify(D)); } catch(e) { alert('No se pudo guardar en este teléfono.'); } };
+const fmt = d => new Date(d).toLocaleDateString('es', {day:'numeric', month:'short', year:'2-digit'});
+function render(){
+  const all = D.ideas, cnt = k => all.filter(i => k === 'activas' ? !['hecha','archivo'].includes(i.st) : k === 'star' ? i.star : i.st === k).length;
+  let list = all.filter(i => fSt === 'todas' ? true : fSt === 'activas' ? !['hecha','archivo'].includes(i.st) : fSt === 'star' ? i.star : i.st === fSt)
+    .filter(i => fAr === 'all' || i.area === fAr).filter(i => !q || (i.t + ' ' + (i.notes || '')).toLowerCase().includes(q.toLowerCase()));
+  list.sort((a, b) => (b.star ? 1 : 0) - (a.star ? 1 : 0) || String(b.at).localeCompare(String(a.at)));
+  $('ideasApp').innerHTML = `
+  <div class="g-hero" style="margin-bottom:10px"><h2 style="font-size:24px">💡 MIS <span>IDEAS</span></h2><p>${all.length} ideas · ${cnt('activas')} activas · ${cnt('star')} con ⭐</p></div>
+  <div class="i-new"><textarea id="iNew" placeholder="Escribe tu idea… (lo que sea: un negocio, algo para la finca, una mejora del app)"></textarea>
+    <div class="g-chips" style="margin-top:6px">${AREAS.map(a => `<button class="g-chip ${newArea === a[0] ? 'on' : ''}" data-na="${a[0]}">${a[1]} ${a[2]}</button>`).join('')}</div>
+    <button class="g-btn" id="iAdd" style="width:100%;margin-top:4px">+ Guardar idea</button></div>
+  ${all.length ? `<input class="i-sea" id="iQ" placeholder="🔍 Buscar en mis ideas…" value="${esc(q)}">
+  <div class="g-chips">${[['activas','Activas'],['star','⭐ Importantes'],...ST.map(x => [x[0], x[1] + ' ' + x[2]]),['todas','Todas']].map(([k, l]) => `<button class="g-chip ${fSt === k ? 'on' : ''}" data-fs="${k}">${l} <small>${k === 'todas' ? all.length : cnt(k)}</small></button>`).join('')}</div>
+  <div class="g-chips"><button class="g-chip ${fAr === 'all' ? 'on' : ''}" data-fa="all">Todas las áreas</button>${AREAS.filter(a => all.some(i => i.area === a[0])).map(a => `<button class="g-chip ${fAr === a[0] ? 'on' : ''}" data-fa="${a[0]}">${a[1]} ${a[2]}</button>`).join('')}</div>` : ''}
+  ${!all.length ? '<div class="g-empty">💡 Aquí van tus ideas.<br>Escríbelas como te lleguen. Después las ordenas: ⭐ las importantes, 🔍 las que hay que investigar, 🚀 las que vas a hacer. Y si quieres, se las mandas a The Chief para que el equipo las investigue.</div>' : !list.length ? '<div class="g-empty">Ninguna idea con estos filtros.</div>' : ''}
+  ${list.map(card).join('')}
+  ${all.length ? `<div class="g-foot"><button class="g-btn gh" id="iExp">⬇️ Copia de seguridad</button><button class="g-btn gh" id="iImp">⬆️ Restaurar</button></div>
+  <p style="font-size:11px;color:var(--mut);text-align:center;margin-top:8px">Se guardan solo en este teléfono${D.saved ? ' · último cambio ' + new Date(D.saved).toLocaleString('es', {day:'numeric', month:'short', hour:'numeric', minute:'2-digit'}) : ''}. Haz una copia de vez en cuando.</p>` : ''}`;
+  bind();
+}
+function card(i){
+  const a = AR[i.area] || AREAS[8], st = SR[i.st] || ST[0], open = openId === i.id;
+  return `<div class="i-card ${i.star ? 'star' : ''} ${i.st === 'hecha' || i.st === 'archivo' ? 'done' : ''}">
+    <div class="i-txt" data-open="${i.id}">${i.star ? '⭐ ' : ''}${esc(i.t)}</div>
+    <div class="i-m"><span>${a[1]} ${a[2]}</span><span>${st[1]} ${st[2]}</span><span>${fmt(i.at)}</span>${i.sent ? '<span>📨 enviada al equipo</span>' : ''}${i.notes && !open ? '<span>📝 notas</span>' : ''}</div>
+    ${open ? `<textarea class="i-notes" data-nt="${i.id}" placeholder="Notas, próximos pasos, números…">${esc(i.notes || '')}</textarea>
+      <div class="i-act">${ST.map(x => `<button class="${i.st === x[0] ? 'on' : ''}" data-st="${i.id}" data-v="${x[0]}">${x[1]} ${x[2]}</button>`).join('')}</div>
+      <div class="i-act"><button class="${i.star ? 'on' : ''}" data-star="${i.id}">⭐ Importante</button><button data-edit="${i.id}">✏️ Editar texto</button><button data-send="${i.id}">📨 Mandar a The Chief</button><button data-del="${i.id}" style="color:var(--late)">Borrar</button></div>
+      <div class="i-act">${AREAS.map(x => `<button class="${i.area === x[0] ? 'on' : ''}" data-ar="${i.id}" data-v="${x[0]}">${x[1]}</button>`).join('')}</div>` : ''}
+  </div>`;
+}
+const find = id => D.ideas.find(i => i.id === id);
+function bind(){
+  const A = $('ideasApp');
+  A.querySelectorAll('[data-na]').forEach(b => b.onclick = () => { newArea = b.dataset.na; const t = $('iNew').value; render(); $('iNew').value = t; });
+  $('iAdd').onclick = () => { const t = $('iNew').value.trim(); if (!t) return $('iNew').focus();
+    D.ideas.unshift({id:Date.now().toString(36) + Math.random().toString(36).slice(2,5), t, area:newArea, st:'nueva', at:new Date().toISOString()}); save(); fSt = 'activas'; render(); };
+  if ($('iQ')) $('iQ').oninput = e => { q = e.target.value; const p = e.target.selectionStart; render(); const el = $('iQ'); el.focus(); el.setSelectionRange(p, p); };
+  A.querySelectorAll('[data-fs]').forEach(b => b.onclick = () => { fSt = b.dataset.fs; render(); });
+  A.querySelectorAll('[data-fa]').forEach(b => b.onclick = () => { fAr = b.dataset.fa; render(); });
+  A.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { openId = openId === b.dataset.open ? null : b.dataset.open; render(); });
+  A.querySelectorAll('[data-nt]').forEach(t => t.onchange = () => { find(t.dataset.nt).notes = t.value; save(); });
+  A.querySelectorAll('[data-st]').forEach(b => b.onclick = () => { find(b.dataset.st).st = b.dataset.v; save(); render(); });
+  A.querySelectorAll('[data-ar]').forEach(b => b.onclick = () => { find(b.dataset.ar).area = b.dataset.v; save(); render(); });
+  A.querySelectorAll('[data-star]').forEach(b => b.onclick = () => { const i = find(b.dataset.star); i.star = !i.star; save(); render(); });
+  A.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => { const i = find(b.dataset.edit), t = prompt('Tu idea', i.t); if (t && t.trim()) { i.t = t.trim(); save(); render(); } });
+  A.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (confirm('¿Borrar esta idea?')) { D.ideas = D.ideas.filter(i => i.id !== b.dataset.del); save(); render(); } });
+  A.querySelectorAll('[data-send]').forEach(b => b.onclick = () => { const i = find(b.dataset.send);
+    if (!confirm('Se crea un mensaje para The Chief en GitHub (el repo es público, cualquiera lo puede leer). ¿Mandarla?')) return;
+    const body = 'Idea de R (' + (AR[i.area] || AREAS[8])[2] + '):\n\n' + i.t + (i.notes ? '\n\nNotas:\n' + i.notes : '') + '\n\nPedido: investígala y dime si vale la pena, cuánto costaría, qué riesgos tiene y el primer paso concreto. Si le toca a otro agente, pásasela.';
+    window.open('https://github.com/raragoncordeiro/r-network/issues/new?title=' + encodeURIComponent('[Chief] Idea: ' + i.t.slice(0, 70)) + '&body=' + encodeURIComponent(body), '_blank');
+    i.sent = new Date().toISOString(); if (i.st === 'nueva') i.st = 'investigar'; save(); render(); });
+  if ($('iExp')) $('iExp').onclick = async () => { const txt = JSON.stringify(D, null, 1), name = 'ideas-' + new Date().toISOString().slice(0,10) + '.json';
+    try { const f = new File([txt], name, {type:'application/json'}); if (navigator.canShare && navigator.canShare({files:[f]})) { await navigator.share({files:[f], title:'Mis ideas'}); return; } } catch(e) { if (e.name === 'AbortError') return; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], {type:'application/json'})); a.download = name; a.click(); };
+  if ($('iImp')) $('iImp').onclick = () => { const i = document.createElement('input'); i.type = 'file'; i.accept = '.json,application/json';
+    i.onchange = async () => { try { const v = JSON.parse(await i.files[0].text()); if (!v || !Array.isArray(v.ideas)) throw 0;
+      if (confirm('Restaurar ' + v.ideas.length + ' ideas de la copia? Reemplaza lo que hay ahora.')) { D = v; save(); render(); } } catch(e) { alert('Ese archivo no es una copia de Mis ideas.'); } }; i.click(); };
+}
+window.ideasRender = render;
+if (document.body.classList.contains('ideas')) render();
+})();
+</script>
+<script>
 /*I18N-START — generated by i18n/build.py; edit i18n/dict.js and i18n/run.js */
 /* R∞ i18n — Spanish UI text → [English, Portuguese]. Exact matches first; PHRASES fill composed strings (numbers, barrios). */
 const I18N_EXACT = {
@@ -4494,6 +4588,16 @@ Object.assign(I18N_EXACT, {'PRECIO $/kg':['PRICE $/kg','PREÇO $/kg'],'INGREDIEN
 'Buscar ingrediente':['Search ingredient','Buscar ingrediente'],'TOTAL':['TOTAL','TOTAL'],'META por 100 kg (BR-CORTE)':['GOAL per 100 kg (BR-CORTE)','META por 100 kg (BR-CORTE)'],
 'Escribe en la celda INGREDIENTE y escoge de la lista (base ALIMENTOS, 250 alimentos). Desliza la tabla → para ver todas las columnas.':['Type in the INGREDIENT cell and pick from the list (ALIMENTOS base, 250 feeds). Swipe the table → to see all columns.','Digite na célula INGREDIENTE e escolha da lista (base ALIMENTOS, 250 alimentos). Deslize a tabela → para ver todas as colunas.']});
 I18N_PHRASE.push(['= precio de The Buyer en Nicaragua (tócalo para usarlo).','= The Buyer price in Nicaragua (tap to use it).','= preço do The Buyer na Nicarágua (toque para usar).']);
+Object.assign(I18N_EXACT, {'Mis ideas':['My ideas','Minhas ideias'],'R∞ Mis ideas':['R∞ My ideas','R∞ Minhas ideias'],'Escribe lo que se te ocurra · ordénalas · mándalas al equipo':['Write whatever comes to mind · sort them · send them to the team','Escreva o que vier à cabeça · organize · mande para a equipe'],
+'MIS':['MY','MINHAS'],'IDEAS':['IDEAS','IDEIAS'],'Escribe tu idea… (lo que sea: un negocio, algo para la finca, una mejora del app)':['Write your idea… (anything: a business, something for the farm, an app improvement)','Escreva sua ideia… (qualquer coisa: um negócio, algo para a fazenda, uma melhoria do app)'],
+'Negocio':['Business','Negócio'],'Finca y ganado':['Farm & cattle','Fazenda e gado'],'App y agentes':['App & agents','App e agentes'],'Dinero':['Money','Dinheiro'],'Personal':['Personal','Pessoal'],'Otra':['Other','Outra'],
+'Guardar idea':['Save idea','Salvar ideia'],'Buscar en mis ideas…':['Search my ideas…','Buscar nas minhas ideias…'],'Activas':['Active','Ativas'],'Importantes':['Important','Importantes'],'Nueva':['New','Nova'],'Investigar':['Research','Pesquisar'],'Hacer':['Do it','Fazer'],'Hecha':['Done','Feita'],'Archivada':['Archived','Arquivada'],
+'Todas las áreas':['All areas','Todas as áreas'],'Ninguna idea con estos filtros.':['No ideas with these filters.','Nenhuma ideia com estes filtros.'],'Aquí van tus ideas.':['Your ideas go here.','Aqui ficam suas ideias.'],
+'Escríbelas como te lleguen. Después las ordenas:':['Write them as they come. Then sort them:','Escreva quando vierem. Depois organize:'],'Importante':['Important','Importante'],'Editar texto':['Edit text','Editar texto'],'Mandar a The Chief':['Send to The Chief','Mandar para The Chief'],
+'Notas, próximos pasos, números…':['Notes, next steps, numbers…','Notas, próximos passos, números…'],'enviada al equipo':['sent to the team','enviada para a equipe'],'notas':['notes','notas']});
+I18N_PHRASE.push(['ideas','ideas','ideias'],['activas','active','ativas'],['con ⭐','with ⭐','com ⭐'],['las importantes,','the important ones,','as importantes,'],['las que hay que investigar,','the ones to research,','as que precisa pesquisar,'],['las que vas a hacer. Y si quieres, se las mandas a The Chief para que el equipo las investigue.','the ones you will do. And if you want, send them to The Chief so the team researches them.','as que vai fazer. E se quiser, mande para The Chief para a equipe pesquisar.']);
+Object.assign(I18N_EXACT, {'Buscar en mis ideas':['Search my ideas','Buscar nas minhas ideias']});
+I18N_RX.push([/(\d+) con ⭐/u, '$1 with ⭐', '$1 com ⭐']);
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
