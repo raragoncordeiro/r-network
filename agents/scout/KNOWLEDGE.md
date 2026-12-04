@@ -1,7 +1,27 @@
 # The Scout — knowledge
+## Roles
+- Base roles in AGENT.md + **quimico** (Ingeniero químico / alimentos for the future dairy plant: BPM/HACCP, calidad de leche, efluentes) — added by R in issue #11 (2026-12-04).
+
 ## Best sources per role
-(empty)
+- **agronomo (bebederos/agua):** CATIE news pages (Cosecha de Agua project, GAMMA unit); solar-pumping firms (TECNOSOL, Comcast Energy) for off-grid troughs. LinkedIn/Facebook can't be read by our fetcher.
+- **hidraulico:** well-drilling firms' own sites (nicadrilling.com, hydrosoluciones.com, hydrologica.com) — they publish business contacts.
+- **riego:** irrigal.com (BAUER rep); UNI thesis repository RIBUNI (ribuni.uni.edu.ni) — search "riego pasto" to find tutors with livestock cases (e.g., Chinandega pasto estrella).
+- **agricola:** RIBUNI Ingeniería Agrícola theses (corral de ordeño); machinery dealers (AIMSA/New Holland, sucursal Chinandega).
+- **veterinario:** UNAN-León (nearest to Chinandega), UNA repositorio (repositorio.una.edu.ni, cenida.una.edu.ni), IPSA lab tariff PDF. No Colegio de Veterinarios web presence found.
+- **embriones:** INBRA (FIV/TE; Radio Corporación 2021: US$150 por embrión transferido, garantía mínima 30% preñez, mínimo 3 donadoras + 25 receptoras — https://radio-corporacion.com/blog/archivos/101010/inbra-fertilizacion-in-vitro/). UNA Camoapa theses on TE.
+- **reproduccion:** semen distributors (Embrio Export/Select Sires — evidence 2014, confirm), UNA diplomado materials.
+- **quimico:** CPmL-N (producción más limpia, manual lácteo con CATIE 2021), UNI-FIQ theses on dairy BPM, Buskeros professional profiles.
+
+## Privacy lessons (Inspector)
+- Do NOT name students just because they authored a thesis (PDFs also carry carnets/dedications) — reach them via the tutor or faculty.
+- Don't claim affiliation (e.g., "works at INBRA") unless the page says it; one-time news quotes ≠ track record.
+
 ## What R likes (from ratings)
-(empty)
+(no ratings yet)
+
 ## Hiring channels
-(empty)
+Tecoloco.com.ni (job board), UNI Ingeniería Agrícola + RIBUNI, UNA Ciencia Animal + Sede Camoapa, UNAN-León Veterinaria, FAGANIC (TE project 2021), CATIE Nicaragua.
+
+## Typical rates (sourced)
+- IPSA lab: antibiotics in milk LC-MS/MS US$150, avermectins in milk US$80 (IPSA residue lab services PDF, 2025).
+- INBRA TE: US$150/embrión transferido (2021, see above).
