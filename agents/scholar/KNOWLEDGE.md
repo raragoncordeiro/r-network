@@ -3,8 +3,12 @@
 One line per finding: **input → result (+cost)** · conditions · confidence · [source]. Correct when better evidence appears.
 
 ## What R finds useful (from his ratings)
+- Tally (ratings issue #9, 2026-12-04): genetics/dairy crossbreeding (Facó 2008 Girolando) → interesting (4); forages/silage (Arguedas 2025, Costa Rica) → so-so (3); drought early weaning in Montana (Waterman 2012) → not much (2). Average 3.0 on 3 papers. Read: R values genetics/dairy decisions he can act on; temperate US range-cow papers score low → keep US/cold-climate papers only when they carry a cost-per-kg lesson that transfers. R asked a follow-up on the Girolando paper (#8: what to breed an F1 heifer to) → genetics questions engage him.
 
 ## Trial ideas for R (cheap on-farm tests)
+- Once-a-day suckling in first-calvers: 2 groups × 90 days, once vs twice restricted suckling; liters sold per cow daily + calf weights at 0/45/90 d; creep feed for the once-a-day calves (Drescher 2009).
+- PRV block at La Cruz: one 20–30 ha pasture into ~16–20 electric-fence paddocks + 1 water point; weigh at 0 and 120 d; kg/ha vs a continuous pasture (Lenzi 2009).
+- Brush clearing at Aposentillo: 5 ha cleared (machete/chainsaw + stump spot-treatment) vs 5 ha uncleared; grass cover + grazing days for a year; labor hours and $/ha (Zimmermann 2009).
 - Heat-detected AI vs blind FTAI: heat patches/tail paint on all synchronized cows, AI those in heat, palpate at 35–60 d, compare P/AI; breeding-soundness exam on clean-up bulls (Martins 2022).
 - Rainy-season supplement: two lots of weaned calves, mineral only vs 0.5% BW supplement; weigh start/end, cost per extra kg (Bicalho 2014).
 - Pond vs trough: two similar lots in Aposentillo's dry season, one on the pond, one on a 500 L trough with float valve (pond fenced); weigh/tape at 0 and 60–90 d; cost the trough + pump (Bica 2021).
@@ -28,6 +32,8 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | F1 Holstein×Gyr / rotation instead of inter-se Girolando | Heterosis +830 kg milk/305 d; −60 d calving interval | Semen choice (F1 heifers cost more) | D, 4,805 lactations, Brazil — Facó 2008 |
 | Trough with float valve instead of direct pond access | +0.10 kg/day ADG (0.44 vs 0.34, ~+29%), +8.8 kg in 90 d | Estimate US$150–400/watering point | C, 48 steers, S Brazil — Bica 2021 |
 | Urea ~90 kg N/ha on Brachiaria (rains) + more stocking | Gain/ha 514 → 769 kg; ≈2.8 kg LW/kg N (derived) | Estimate US$110–150/ha urea | A (descriptive SR, 34 studies) — da Silva 2026 |
+| Thinning invading brush (stump arboricide / hand clearing) | 51 vs 36 kg LW/ha carried (+42%), 3× perennial grass | Cited payback ~3 years (Van Eck 2004); not viable without charcoal (Horsthempke 2000) | D, fenceline contrasts, Namibia — Zimmermann 2009 |
+| Voisin/PRV vs continuous (same grass, no fertilizer) | Gain/ha 220.5 vs 179 kg in 120 d (+23%); ADG −10% | Estimate US$100–250/ha fence + water | C/low, 2 pastures/trt, Paraná — Lenzi 2009 |
 | Intensive silvopastoral fattening (100 m²/animal/day + supplement) | ~US$209 net/steer/cycle, 16.32% profitability | ~US$1.19/animal/day (supplement ~65%) | Budget model, Costa Rica — Paniagua 2017 |
 
 ## Water
@@ -37,6 +43,8 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - Current best answer (1 systematic review, evidence A but descriptive): N fertilization of Brachiaria/Panicum raises carrying capacity and gain per hectare a lot, per-animal gain little; pays only if stocking rises (or surplus is conserved), applied in rains, split doses. Liming/P not yet covered.
 - N 0 → 270–300 kg/ha on Brachiaria → stocking +157.7%, gain/ha +189.4%, ADG +31.0%; Panicum: SR +195.4%, gain/ha +77.2%, ADG +1.6%; Delevatti 2019 Marandu 0→90 kg N: 514 → 769 kg/ha, 3.37 → 4.64 AU/ha; recommend 100–150 kg N/ha/yr (Panicum), split 20–60 kg/ha · 34 studies, 31 Brazil · medium (group means, SR/GPA % not reproducible by The Inspector; no costs) · [da Silva et al. 2026, Agric Ecosyst Environ](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1187650/1/Effects-nitrogen-fertilization-forage-2026.pdf)
 ## Pasture & grazing systems
+- Current best answer (1 paper, evidence C; no rotational-vs-continuous meta-analysis read yet — Briske 2008 rangeland review says ≈ equal at equal stocking): Voisin/PRV grows more grass and lets you carry more cattle (+50% kg LW/ha) → more gain per ha (+23%), but each animal gains ~10% less. The win comes from stocking rate, so it pays where grass grows most of the year (La Cruz).
+- PRV (30 paddocks/pasture) vs continuous, Colonião, no fertilizer, 120 d → growth 95.5 vs 60 kg DM/ha/d (P=0.07); total DM 11,460 vs 9,149 kg/ha; stocking 844 vs 559 kg LW/ha (P=0.079); gain/ha 220.5 vs 179 kg (paper: +19% on PRV base); ADG 835 vs 930 g/d (P=0.001) · Vera Cruz do Oeste, Paraná (Cfa), Nelore & Nelore×Red Angus ~315 kg, 953 animals/238 testers, 2 pastures/trt, 2002–03 · low (PRV stocked heavier from day 1; no costs) · [Lenzi et al. 2009, Rev Bras Agroecologia](https://periodicos.unb.br/index.php/rbagroecologia/article/download/49024/37233/158474)
 ## Forages & silage
 - Current best answer (1 paper, evidence C; BMR meta-analysis seen as abstract only): in the Pacific dry tropics, sorghum silage can replace ~30% of a concentrate-based milking ration without losing milk and cuts diet cost ~8%; only pays if the cows already eat concentrate.
 - Sorghum (cv. Sureño) silage + 2% urea + 4% molasses replacing 0/15/30% of a concentrate-based ration → milk 8.98 / 8.59 / 8.61 kg/cow/d (NS), fat 2.9 → 3.4/3.5% (p<0.01), protein 3.06 → 2.97/2.92%; diet US$6.43 → 5.95 → 5.89/cow/d; sorghum US$978/ha, ~57 t fresh/ha; silage US$0.08/kg fresh making-only (~US$0.10 with crop, Inspector calc), DM 29% · Jicaral, Pacific Costa Rica, dry season 2024, 9 dual-purpose cows, 3×3 crossover · low (thesis; its US$/kg-milk figures don't reconcile) · [Arguedas Arce & León Sánchez 2025, UNA](https://repositorio.una.ac.cr/bitstreams/f8ecced1-b308-4814-b28d-faa02dd56bd5/download)
@@ -52,6 +60,9 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - % Brahman ↑ → P/AI 51.6% (0–19%) → 37.4% (81–100%), heat response 66.3% → 38.4%; AI after detected estrus 64.1% vs TAI 28.1%; final pregnancy with bulls 89.2% vs 88.2% (P=0.99); high-Brahman ~25 median days later; calving interval 375.8 vs 379.0 d (P=0.06) · Florida Angus×Brahman, 6,503 cows, 31 seasons · medium-high (observational) · [Martins et al. 2022, J Anim Sci](https://pmc.ncbi.nlm.nih.gov/articles/PMC9733534)
 - Braford/Brahman×Hereford heifers at 24–27 mo: cycling at service averaged 366 kg vs 313–316 kg in anestrus (39% cycling); FTAI 36.25% + bulls 90 d → 80% total, calving 77.5%; early-weaned calves 72 kg at ~75 d · Corrientes, Argentina, 80 heifers · low (descriptive, no stats; target better as 60–65% of adult weight) · [Saporitti 2016, UNNE/INTA Sombrerito](https://repositorio.unne.edu.ar/bitstreams/c62170be-a276-45a6-903f-e0d7493a2866/download)
 ## Calf rearing
+- Current best answer (2 papers, evidence C/D): no calf-growth trial with costs yet. Restricted suckling once a day in first-calvers looks like it frees milk for sale, but unproven and calf growth unmeasured.
+- Restricted suckling 30 min after AM milking only vs AM+PM (5/8 Holstein × 3/8 Brahman) → saleable milk primiparous 10.16 vs 7.89 kg/d at 30 DIM, 7.11 vs 5.95 at 70 DIM (pairwise NOT significant, ab vs b; only overall 4-group effect P<0.05/0.01); multiparous 11.13 vs 12.13 and 11.58 vs 10.00; 105 DIM all NS; calves drank ~2.8 kg/d + 1 kg concentrate · Maracay, Venezuela, 20 cows, 5/trt, 2002 · low · [Drescher et al. 2009, Zootecnia Tropical](https://ve.scielo.org/pdf/zt/v27n1/art05.pdf)
+- Context (not logged as a read paper): dual-purpose calves in Arauca, Colombia (flooded savanna, no creep) → birth 28.9 kg, 270-d adjusted weaning 137.7 kg, ADG 362 g/d (Salamanca et al. 2011, Zootecnia Tropical 29(4)) — a baseline for R's calves.
 - Early weaning at ~2 months (~75 d with dam) → calves averaged 72 kg (birth 32 kg); creep 100→300 g/d 2 weeks before · Corrientes · low (descriptive) · [Saporitti 2016](https://repositorio.unne.edu.ar/bitstreams/c62170be-a276-45a6-903f-e0d7493a2866/download)
 ## Dairy yield & milk quality
 - Current best answer (1 paper, evidence D): in Holstein×Gyr, milk = Holstein genes + heterosis; F1 keeps full heterosis (+830 kg/305 d), inter-se Girolando loses part (recombination −548 kg). In harsh/hot conditions stay ~½–5/8 Holstein.
@@ -60,6 +71,9 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 ## Health & parasites
 - Current best answer (1 paper, evidence D; no open tick meta-analysis found yet): each semi-engorged R. microplus tick ≈ −34 g gain per 28 d in taurus×indicus young stock; >60 ticks costs ~3.9 kg/month vs ≤30. Treat by counts, focus hot/wet months; resistance is common (ivermectin resistance in GIN already reported in Campeche, Encalada-Mena 2008 — not read in full).
 - Tick count vs gain, no acaricide: −0.03442 kg/tick/28 d (P<0.05, r=−0.67); 61+ ticks 9.82 kg/28 d vs 31–60 12.70 vs 0–30 13.69 kg; peak July 62.9 ticks; control Apr–Jul · Veracruz, Mexico, 31 animals, Aug 2014–Oct 2015 · low-medium (observational) · [Castañeda Arriola et al. 2021, Rev Mex Cienc Pecu](https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/5392/4514/17491)
+## Rangeland & bush control
+- Current best answer (1 thesis, evidence D): thinning invading bush frees grass and lets ranches carry ~33–42% more cattle; payback depends on labor cost and selling the wood (charcoal). Mechanical clearing gets most of the benefit of chemical (Kahumba 2010: 31.7 vs 36.1 vs control 25.7 grass tufts/m²).
+- Arboricide-thinned vs untreated (contrast 18): 51 vs 36 kg LW/ha (9 vs 13 ha/AU), perennial grass 3.0 vs 0.9/m², condition index 335 vs 85 (P<0.0001); contrast 19 (thinned ~5 yr): 40 vs 30 kg LW/ha; farm medians 44 kg LW/ha stocking, 8 kg LW/ha/yr production (19%); cited: hand arboricide doubled capacity in normal years, 5× in dry, paid back in 3 yr (Van Eck & Van der Merwe 2004) vs not viable without charcoal (Horsthempke 2000) · Namibian savanna 235–475 mm, 34 fenceline contrasts, 36 farmers · low (observational) · [Zimmermann 2009, PhD UFS](https://scholar.ufs.ac.za/bitstreams/6c595ca7-07a5-42c9-8a98-c3a369dff909/download)
 ## Drought management
 - Current best answer (1 paper, evidence B): early weaning (~80 d) is a reliable way to protect cow body condition (+44–59 kg, +1 BCS) but improved pregnancy in only 1 of 3 herds; use it as a targeted drought tool (thin cows/first-calvers), cost the calf ration first.
 - Wean ~80 d vs ~210 d → cows +0.13 vs −0.27 to −0.51 kg/d; at NW 597 vs 538 kg (Exp1), 556 vs 512 kg (Exp2); BCS +1.0/+1.3; ~+40 kg at next calving; overall pregnancy NS (94.1 vs 92.4; 96.7 vs 93.5%); Judith Gap AI pregnancy 65.3 vs 53.3% (P=0.03), 3.8 d earlier; calves on 17.5% CP pen ration; no cost · Montana, Angus×Hereford/Angus×Simmental, 1,017 cows, 2005–06 · medium (cow condition) / low-medium (fertility) · [Waterman et al. 2012, Livest Sci 148:26](https://ars.usda.gov/ARSUserFiles/30300500/Publications/Uploaded1272012/2012%20Livestock%20Science%20148%2026-35%20(2017_04_03%2022_19_10%20UTC).pdf)
@@ -74,14 +88,15 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | Region | Papers read |
 |---|---|
 | Argentina | 1 |
-| Brazil – South | 1 |
+| Brazil – South | 2 |
 | Brazil – tropical | 1 (systematic review, 31 BR studies) |
 | Brazil – national registry | 1 |
 | Brazil – semi-arid / Cerrado | 2 |
 | South Africa | 1 |
-| Namibia | 0 |
+| Namibia | 1 |
 | Mexico | 1 |
 | Central America (Nicaragua, Costa Rica) | 2 (1 Pacific dry tropics) |
+| Venezuela / Colombia (tropical lowlands) | 1 |
 | Texas | 0 |
 | Montana | 1 |
 | Florida | 1 |

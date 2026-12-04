@@ -12,3 +12,5 @@
   5. `"links"`: 1–2 lines on where this paper agrees or clashes with an earlier one in KNOWLEDGE.md.
   6. `"quiz"`: 2–3 questions `{"q":"…","options":["…","…","…"],"a":index}`; at least one quantifies impact (kg milk/cow/day, $/cow/day) and one ties it to a farm or plant decision.
   7. One idea per paper, short. Translate `simple`, `analogy`, `apply`, `links`, `quiz` and chart `title`/`labels` in `tr.es` / `tr.pt`.
+- 2026-12-04: Ratings (#9): Girolando heterosis (Facó 2008) interesting; Costa Rica sorghum silage so-so; Montana early weaning not much → favor actionable genetics/dairy; temperate US papers only if the lesson transfers.
+- 2026-12-04: R asked (#8, PT): 'se me nasce uma bezerra F1, com que eu cruzo ela?' → answered in the issue (options: Holandês → 3/4, Gir → 1/4 / rotational criss-cross, or keep F1 as terminal-cross cow + buy/produce F1 replacements; inter se F2 loses the most).

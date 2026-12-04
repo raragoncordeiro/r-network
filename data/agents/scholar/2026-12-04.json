@@ -1,0 +1,745 @@
+{
+ "date": "2026-12-04",
+ "hook": "Hey R, on Namibian ranches the side of the fence where invading thornbush was thinned carried 51 vs 36 kg of cattle per hectare (+42%) with 3× more perennial grass — and a cited cost study found hand clearing paid back in ~3 years. Observational, but it is exactly Aposentillo's brush problem: clear one 5 ha test block this dry season and count grazing days.",
+ "papers": [
+  {
+   "title": "Evaluación de la cantidad de leche vendible y total bajo diferentes modalidades de amamantamiento restringido en vacas doble propósito",
+   "authors": "Drescher K, Saddy J, Uzcátegui W",
+   "year": 2009,
+   "journal": "Zootecnia Tropical 27(1):39–47",
+   "lang": "es",
+   "url": "https://ve.scielo.org/pdf/zt/v27n1/art05.pdf",
+   "open_access": true,
+   "region": "Venezuela – Aragua (tropical lowland)",
+   "climate": "tropical",
+   "topic": "calf rearing",
+   "finding": "20 dual-purpose cows (5/8 Holstein × 3/8 Brahman) in Maracay, Venezuela, split 2×2: first-calvers vs older cows × calf allowed to suckle 30 min after the morning milking only vs after both milkings (5 cows/group, measured at 30, 70 and 105 days in milk). In first-calvers, one suckling a day left more milk to sell: 10.16 vs 7.89 kg/day at 30 d and 7.11 vs 5.95 at 70 d — numerically higher, but the pairwise difference was NOT statistically significant (letters ab vs b; only the overall 4-group effect was); in older cows there was no consistent difference, and by day 105 all groups were similar. Calves drank ~2.8 kg milk/day on average and got 1 kg concentrate + cut grass.",
+   "simple": "First-calf cows: letting the calf suckle once a day (after the morning milking) instead of twice left ~2.3 kg more milk to sell per cow per day in the first month (10.2 vs 7.9 kg). Older cows: no clear difference. A lead, not proof (5 cows/group).",
+   "analogy": "Like a young employee doing two jobs: give her one, and she delivers more on the job that pays.",
+   "chart": {
+    "type": "bars",
+    "title": "Saleable milk in first-calf cows, by suckling routine",
+    "labels": [
+     "Once a day, 30 d",
+     "Twice a day, 30 d",
+     "Once a day, 70 d",
+     "Twice a day, 70 d"
+    ],
+    "values": [
+     10.16,
+     7.89,
+     7.11,
+     5.95
+    ],
+    "unit": "kg/cow/day",
+    "highlight": 0,
+    "note": "Drescher 2009, Cuadro 4 (LVT, T1 vs T2)"
+   },
+   "apply": {
+    "finca": "In the dual-purpose herd, let first-calvers' calves suckle only after the morning milking; keep older cows as they are.",
+    "dairy": "≈ +2 kg milk/day per first-calver in early lactation sent to the plant — no extra cost if calves get creep feed.",
+    "broker": "",
+    "msc": "Clean 2×2 design but n=5/cell — a good example of a promising result that needs replication."
+   },
+   "links": [
+    "Fits Facó 2008 (Girolando): first-calvers are the weak link of crossbred dairy — protect them.",
+    "No calf ADG measured — compare with Saporitti 2016 (calves 72 kg at ~75 d) before cutting the calf's milk."
+   ],
+   "quiz": [
+    {
+     "q": "First-calf cows suckled once vs twice a day: how much more saleable milk at 30 days?",
+     "options": [
+      "~0.5 kg/day",
+      "~2.3 kg/day",
+      "~6 kg/day"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which cows benefited from once-a-day suckling?",
+     "options": [
+      "Older multiparous cows",
+      "First-calf cows",
+      "All cows equally"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What must R check before applying it to the whole first-calver group?",
+     "options": [
+      "Calf weight gain (weigh calves monthly)",
+      "Grass height",
+      "Bull fertility"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Restricted suckling once a day (30 min after AM milking) instead of twice, in first-calf dual-purpose cows",
+    "result": "+2.27 kg saleable milk/cow/day at 30 d (10.16 vs 7.89, +29%) and +1.16 kg at 70 d (+19%); no difference by 105 d; no consistent effect in older cows",
+    "cost": "≈ US$0 in labor; value ≈ US$0.9–1.0/cow/day early lactation at ~US$0.40–0.45/kg milk (estimate); calves may need more concentrate (paper fed 1 kg/day)",
+    "confidence": "low — controlled 2×2 trial but only 5 cows per group, first-calver once-vs-twice difference not significant pairwise, one season, calf growth not measured, oxytocin used at milking"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Same genetics (5/8 Holstein × Brahman) and climate as R's dual-purpose cows. Test at the dairy herd first-calvers in both farms; must weigh calves — if calf gain falls, the milk sold is just milk taken from the calf."
+   },
+   "evidence": "C",
+   "caveat": "The first-calver difference (10.16 vs 7.89) is not significant pairwise; only 5 cows per group and calf growth was never measured: the extra milk sold may just come out of an underfed calf. Older cows showed no consistent gain.",
+   "transfer": "medium",
+   "trial": "Split first-calvers into two groups for 90 days: once vs twice-a-day suckling; record liters sold per cow daily and weigh calves at 0, 45 and 90 days; give the once-a-day calves creep feed."
+  },
+  {
+   "title": "Desempenho animal e produção de forragem sob pastejo contínuo ou pastoreio racional Voisin",
+   "authors": "Lenzi A, Pinheiro Machado LC, Quadros FLF et al.",
+   "year": 2009,
+   "journal": "Revista Brasileira de Agroecologia 4(3):29–35",
+   "lang": "pt",
+   "url": "https://periodicos.unb.br/index.php/rbagroecologia/article/download/49024/37233/158474",
+   "open_access": true,
+   "region": "Brazil – South (Paraná)",
+   "climate": "temperate",
+   "topic": "pasture & grazing",
+   "finding": "On a farm in Vera Cruz do Oeste, Paraná (subtropical humid, ~500 m), Colonião grass (Panicum maximum) with no fertilizer was grazed for 120 days (Oct 2002–Feb 2003) either continuously (2 pastures of ~15.5 ha) or with Voisin rational grazing (PRV; 2 pastures of 30 paddocks each). 953 Nelore and Nelore×Red Angus steers (~315 kg), 238 weighed testers. PRV grew more grass (95.5 vs 60 kg DM/ha/day; 11,460 vs 9,149 kg DM/ha total), carried more cattle (844 vs 559 kg LW/ha) and produced more gain per hectare (220.5 vs 179 kg/ha in 120 d), but each steer gained less (835 vs 930 g/day, P=0.001). Differences per hectare were only at P≈0.07–0.08.",
+   "simple": "Same grass, no fertilizer: Voisin paddocks grew ~60% more grass per day, held ~50% more kilos of cattle and gave +41 kg gain per hectare in 120 days (220 vs 179). Each steer gained 10% less.",
+   "analogy": "Like a restaurant that seats more customers per table: each eats a bit less, but the house sells more meals.",
+   "chart": {
+    "type": "bars",
+    "title": "Live-weight gain per hectare in 120 days",
+    "labels": [
+     "Continuous grazing",
+     "Voisin (PRV)"
+    ],
+    "values": [
+     179,
+     220.5
+    ],
+    "unit": "kg/ha",
+    "highlight": 1,
+    "note": "Lenzi 2009, Table 3"
+   },
+   "apply": {
+    "finca": "At La Cruz (grass grows all year) split the main pasture into many paddocks with electric fence and water; manage by rest period, raise stocking only as grass allows.",
+    "dairy": "",
+    "broker": "A farm already divided into paddocks with water can carry more cattle per ha — worth more per ha.",
+    "msc": "Shows the classic trade-off: per-animal gain down, per-hectare output up; stocking rate confounds the comparison."
+   },
+   "links": [
+    "Same logic as da Silva 2026 (N fertilizer): the gain per hectare comes from carrying more animals, not from each animal gaining more.",
+    "No meta-analysis yet in the notebook; global reviews (Briske 2008) find rotational ≈ continuous at equal stocking — so the PRV win here is mostly the higher stocking it allowed."
+   ],
+   "quiz": [
+    {
+     "q": "How much more live-weight gain per hectare did PRV give in 120 days?",
+     "options": [
+      "~+5 kg/ha",
+      "~+41 kg/ha",
+      "~+200 kg/ha"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What happened to gain per steer under PRV?",
+     "options": [
+      "Up 10%",
+      "Down ~10% (835 vs 930 g/day)",
+      "No change"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where would R try PRV first?",
+     "options": [
+      "La Cruz, where grass grows all year",
+      "Aposentillo in the dry season",
+      "The feed store"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Voisin rational grazing (30 paddocks per pasture) instead of continuous grazing, same unfertilized Colonião grass",
+    "result": "Gain/ha 220.5 vs 179 kg in 120 d (+23%; the paper says 19%, computed on the PRV base); stocking 844 vs 559 kg LW/ha (+51%); grass growth 95.5 vs 60 kg DM/ha/day; ADG 835 vs 930 g/day (−10%)",
+    "cost": "Not reported. Estimate: electric fence + water points ~US$100–250/ha; +41 kg/ha × US$1.5–2/kg LW ≈ US$60–80/ha per 120-day rainy season (estimate)",
+    "confidence": "low — real farm and many animals, but only 2 pastures per system, one season, P≈0.07–0.08, and PRV was stocked heavier from the start"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz (wet, grass grows most of the year) is where PRV can pay; at Aposentillo it only helps in the rainy months — the 5–6-month dry season is not tested. Start with one block of paddocks, not the whole farm."
+   },
+   "evidence": "C",
+   "caveat": "Two pastures per system, one rainy season in a subtropical climate; PRV started at a higher stocking rate, so 'system' and 'stocking' are mixed up; no fence/water cost reported.",
+   "transfer": "medium",
+   "trial": "At La Cruz, divide one 20–30 ha pasture into ~16–20 paddocks with electric fence and one water point; graze by rest period for one rainy season; compare kg gained per ha (weigh at 0 and 120 d) against a similar continuous pasture."
+  },
+  {
+   "title": "Causes and consequences of fenceline contrasts in Namibian rangeland",
+   "authors": "Zimmermann I",
+   "year": 2009,
+   "journal": "PhD thesis, University of the Free State (BIOTA Southern Africa)",
+   "lang": "en",
+   "url": "https://scholar.ufs.ac.za/bitstreams/6c595ca7-07a5-42c9-8a98-c3a369dff909/download",
+   "open_access": true,
+   "region": "Namibia",
+   "climate": "semi-arid",
+   "topic": "rangeland & bush control",
+   "finding": "34 fenceline contrasts across Namibian savannas (235–475 mm rain), 100 sample points on each side, plus 36 farmer interviews. In the Thornbush savanna, the side thinned with arboricide carried more cattle and had more perennial grass: contrast 18 stocked 51 vs 36 kg LW/ha (9 vs 13 ha/AU) with 3.0 vs 0.9 perennial grass tufts/m² and a condition index of 335 vs 85; contrast 19 (thinned ~5 years earlier) 40 vs 30 kg LW/ha. Typical farms produced only 8 kg LW/ha/year (19% of stocking). Cited work: hand arboricide doubled grazing capacity in normal years (5× in dry years) and repaid its cost in ~3 years; another study found it pays only if charcoal is sold.",
+   "simple": "Namibian ranches that thinned invading thornbush carried ~40% more cattle per hectare (51 vs 36 kg/ha) and had 3× more perennial grass than the uncleared side of the same fence.",
+   "analogy": "Like clearing junk out of a warehouse: same building, more room for what earns money.",
+   "chart": {
+    "type": "bars",
+    "title": "Cattle carried per hectare, uncleared vs bush-thinned (same fenceline)",
+    "labels": [
+     "Uncleared (18a)",
+     "Thinned (18b)",
+     "No control (19a)",
+     "Thinned ~5 yr ago (19b)"
+    ],
+    "values": [
+     36,
+     51,
+     30,
+     40
+    ],
+    "unit": "kg live weight/ha",
+    "highlight": 1,
+    "note": "Zimmermann 2009, section 5.5 (contrasts 18–19)"
+   },
+   "apply": {
+    "finca": "At Aposentillo, map paddocks invaded by brush (charral, espino); clear one test block by machete/chainsaw + stump spot-treatment, keep a fence-line control, and count grass and grazing days.",
+    "dairy": "Keep herbicides away from milking-cow paddocks (residue risk for the plant).",
+    "broker": "Brush-invaded pasture is cheaper land, but price in the clearing cost.",
+    "msc": "Fenceline contrasts are a cheap, smart design — but observational: the thinning farmer may also be the better manager."
+   },
+   "links": [
+    "Same lesson as Lenzi 2009 and da Silva 2026: more forage → more cattle per ha, not more gain per animal.",
+    "Companion trial (Kahumba 2010, UNAM): chemical stump treatment 36.1 vs mechanical 31.7 vs control 25.7 grass tufts/m² — mechanical clearing gets most of the benefit."
+   ],
+   "quiz": [
+    {
+     "q": "On the thinned side of contrast 18, how much more cattle weight per hectare was carried?",
+     "options": [
+      "~+5%",
+      "~+40% (51 vs 36 kg/ha)",
+      "~+300%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did the cited cost study say about hand arboricide?",
+     "options": [
+      "Never pays",
+      "Paid back in ~3 years",
+      "Paid back in 20 years"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the main risk of herbicide clearing on a dairy farm?",
+     "options": [
+      "Residues near milking cows",
+      "More ticks",
+      "Less rain"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Thinning invading thornbush (arboricide on stumps / hand clearing)",
+    "result": "Stocking 51 vs 36 kg LW/ha (+42%, 9 vs 13 ha/AU) and 3.0 vs 0.9 perennial grass tufts/m² (contrast 18); 40 vs 30 kg LW/ha (+33%, contrast 19)",
+    "cost": "Not measured in the thesis. Cited: cost recovered in ~3 years (Van Eck & Van der Merwe 2004); not viable without charcoal sales (Horsthempke 2000)",
+    "confidence": "low — observational fenceline pairs, stocking set by farmers, few thinning contrasts, very different ecosystem"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo's dry-forest pastures get invaded by brush like Namibian thornveld — clearing frees grass. Use mechanical clearing + spot stump treatment on a test block; La Cruz's problem is different (wet weeds), so skip there."
+   },
+   "evidence": "D",
+   "caveat": "Observational fenceline pairs: farms that thinned may simply be better managed; 235–475 mm Namibian savanna is far from Chinandega's dry forest; the payback numbers come from other studies and one says it does not pay without charcoal.",
+   "transfer": "low",
+   "trial": "Clear brush on one 5 ha block at Aposentillo (machete/chainsaw, treat stumps of resprouters), leave an equal block uncleared; count grass cover and grazing days per block over a full year; record labor hours and cost per ha."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Health & milk quality — subclinical mastitis in tropical dual-purpose herds (milk lost per SCC level, cost)",
+   "why": "Never covered and decisive for R's dairy plant: somatic cell count sets milk quality and price, and subclinical mastitis is invisible milk loss.",
+   "found": "Candidates found (not yet opened): UADY Yucatán mastitis paper; Redalyc tropical SCC paper; INIFAP Veracruz poster. Look first for a meta-analysis of milk loss per SCC step.",
+   "next": "Open, keep only kg milk lost per SCC class or prevalence + cost; prefer dual-purpose/tropical herds.",
+   "sources": [
+    {
+     "t": "UADY — mastitis in dual-purpose herds (2007)",
+     "u": "https://pagosccba.uady.mx/publicaciones/journal/2007-2/178-mastitis.pdf"
+    },
+    {
+     "t": "Redalyc — subclinical mastitis / SCC paper",
+     "u": "https://www.redalyc.org/pdf/636/63624404007.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Texas (0 papers) — Brahman-cross (F1) cow productivity: calf weaned per cow exposed",
+   "why": "Texas is an uncovered region and Brahman F1 cows are the closest US model to R's herd; R rated the Girolando heterosis paper 'interesting'.",
+   "found": "Candidates found (not yet opened): Texas A&M Overton article on Brahman crosses; core.ac.uk Brahman × Hereford heterosis thesis; PMC paper on Bos indicus crossbreds.",
+   "next": "Read for kg calf weaned per cow exposed, longevity, heterosis retention; compare with Pyoos 2020 and Facó 2008.",
+   "sources": [
+    {
+     "t": "Texas A&M AgriLife Overton — Brahman-cross article",
+     "u": "https://overton.tamu.edu/files/2022/07/article2220.pdf"
+    },
+    {
+     "t": "core.ac.uk — Brahman × Hereford crossbred cows",
+     "u": "https://core.ac.uk/download/147124245.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Intensification — cold-climate feedlot (Canada): weather stress → feed per kg gain, and what it teaches for heat",
+   "why": "Cold-climate intensification has 0 papers; the cost-per-kg lesson (stress raises maintenance cost) transfers to R's heat problem. Lower priority than the other two because R rated the Montana paper 'not much'.",
+   "found": "Candidates found (not yet opened): Agriculture and Agri-Food Canada publication; Alberta 'Reducing winter cold stress increases feedlot production efficiency'.",
+   "next": "Use only if it gives kg feed/kg gain or $/head; otherwise swap for a tropical semi-confinement trial.",
+   "sources": [
+    {
+     "t": "Agriculture and Agri-Food Canada — A58-4-242",
+     "u": "https://publications.gc.ca/collections/collection_2023/aac-aafc/A58-4-242-eng.pdf"
+    },
+    {
+     "t": "Alberta Agriculture — reducing winter cold stress in feedlots",
+     "u": "https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/beef3982"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hey R, en fincas de Namibia, el lado de la cerca donde ralearon el monte invasor cargaba 51 vs 36 kg de ganado por hectárea (+42%) con 3× más pasto perenne — y un estudio de costos citado encontró que la limpieza manual se pagó en ~3 años. Es observacional, pero es justo el problema del charral en Aposentillo: limpia un bloque de prueba de 5 ha este verano y cuenta los días de pastoreo.",
+   "papers": [
+    {
+     "finding": "20 vacas doble propósito (5/8 Holstein × 3/8 Brahman) en Maracay, Venezuela, en un diseño 2×2: primíparas vs multíparas × becerro mamando 30 min solo después del ordeño de la mañana vs después de ambos ordeños (5 vacas/grupo, medido a los 30, 70 y 105 días de lactancia). En primíparas, mamar una vez al día dejó más leche para vender: 10,16 vs 7,89 kg/día a los 30 d y 7,11 vs 5,95 a los 70 d — más alto en números, pero la diferencia entre esos dos grupos NO fue estadísticamente significativa (solo el efecto global de los 4 grupos); en multíparas no hubo diferencia consistente, y al día 105 todos los grupos eran similares. Los becerros tomaron ~2,8 kg de leche/día en promedio y recibieron 1 kg de concentrado + pasto de corte.",
+     "simple": "Vacas primerizas: dejar mamar al becerro una vez al día (tras el ordeño de la mañana) en vez de dos dejó ~2,3 kg más de leche para vender por vaca al día en el primer mes (10,2 vs 7,9 kg). Vacas mayores: sin diferencia clara. Una pista, no una prueba (5 vacas/grupo).",
+     "analogy": "Como una empleada joven con dos trabajos: dale uno solo y rinde más en el que paga.",
+     "chart": {
+      "title": "Leche vendible en vacas primerizas, según el manejo del amamantamiento",
+      "labels": [
+       "Una vez/día, 30 d",
+       "Dos veces/día, 30 d",
+       "Una vez/día, 70 d",
+       "Dos veces/día, 70 d"
+      ]
+     },
+     "apply": {
+      "finca": "En el hato doble propósito, deja que los becerros de las primerizas mamen solo tras el ordeño de la mañana; las vacas mayores, igual que ahora.",
+      "dairy": "≈ +2 kg leche/día por primeriza al inicio de la lactancia hacia la planta — sin costo extra si los becerros reciben concentrado.",
+      "broker": "",
+      "msc": "Diseño 2×2 limpio pero con n=5 por celda — buen ejemplo de un resultado prometedor que hay que replicar."
+     },
+     "links": [
+      "Cuadra con Facó 2008 (Girolando): las primerizas son el eslabón débil del ganado cruzado de leche — protégelas.",
+      "No se midió la ganancia del becerro — compara con Saporitti 2016 (terneros de 72 kg a ~75 d) antes de quitarle leche al becerro."
+     ],
+     "quiz": [
+      {
+       "q": "Primerizas mamando una vs dos veces al día: ¿cuánta más leche vendible a los 30 días?",
+       "options": [
+        "~0,5 kg/día",
+        "~2,3 kg/día",
+        "~6 kg/día"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué vacas se beneficiaron del amamantamiento una vez al día?",
+       "options": [
+        "Las multíparas mayores",
+        "Las primerizas",
+        "Todas por igual"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué debe revisar R antes de aplicarlo a todas las primerizas?",
+       "options": [
+        "La ganancia de peso del becerro (pesarlos cada mes)",
+        "La altura del pasto",
+        "La fertilidad del toro"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Amamantamiento restringido una vez al día (30 min tras el ordeño de la mañana) en vez de dos, en vacas primerizas doble propósito",
+      "result": "+2,27 kg leche vendible/vaca/día a los 30 d (10,16 vs 7,89; +29%) y +1,16 kg a los 70 d (+19%); sin diferencia a los 105 d; sin efecto consistente en vacas mayores",
+      "cost": "≈ US$0 en mano de obra; valor ≈ US$0,9–1,0/vaca/día al inicio de la lactancia a ~US$0,40–0,45/kg de leche (estimado); los becerros pueden necesitar más concentrado (el ensayo dio 1 kg/día)",
+      "confidence": "baja — ensayo controlado 2×2 pero solo 5 vacas por grupo, la diferencia una vs dos mamadas en primerizas no fue significativa, una temporada, no midieron la ganancia del becerro y usaron oxitocina en el ordeño"
+     },
+     "nicaragua": {
+      "why": "Misma genética (5/8 Holstein × Brahman) y clima que las vacas doble propósito de R. Pruébalo con las primerizas en ambas fincas; hay que pesar los becerros — si baja su ganancia, la leche vendida es solo leche quitada al becerro."
+     },
+     "caveat": "La diferencia en primerizas (10,16 vs 7,89) no es significativa entre pares; solo 5 vacas por grupo y nunca midieron el crecimiento del becerro: la leche extra vendida puede salir de un becerro mal alimentado. Las vacas mayores no mostraron ganancia consistente.",
+     "trial": "Divide las primerizas en dos grupos por 90 días: una vs dos mamadas al día; anota los litros vendidos por vaca cada día y pesa los becerros a los 0, 45 y 90 días; dales concentrado a los becerros de una sola mamada."
+    },
+    {
+     "finding": "En una finca de Vera Cruz do Oeste, Paraná (subtropical húmedo, ~500 m), pasto Colonião (Panicum maximum) sin fertilizante se pastoreó 120 días (oct 2002–feb 2003) de forma continua (2 potreros de ~15,5 ha) o con Pastoreo Racional Voisin (PRV; 2 áreas de 30 apartos cada una). 953 novillos Nelore y Nelore×Red Angus (~315 kg), 238 pesados como testigos. El PRV produjo más pasto (95,5 vs 60 kg MS/ha/día; 11.460 vs 9.149 kg MS/ha en total), cargó más ganado (844 vs 559 kg PV/ha) y dio más ganancia por hectárea (220,5 vs 179 kg/ha en 120 d), pero cada novillo ganó menos (835 vs 930 g/día, P=0,001). Las diferencias por hectárea fueron solo a P≈0,07–0,08.",
+     "simple": "Mismo pasto, sin abono: los apartos Voisin crecieron ~60% más pasto por día, cargaron ~50% más kilos de ganado y dieron +41 kg de ganancia por hectárea en 120 días (220 vs 179). Cada novillo ganó 10% menos.",
+     "analogy": "Como un restaurante que sienta más clientes por mesa: cada uno come un poco menos, pero la casa vende más platos.",
+     "chart": {
+      "title": "Ganancia de peso vivo por hectárea en 120 días",
+      "labels": [
+       "Pastoreo continuo",
+       "Voisin (PRV)"
+      ]
+     },
+     "apply": {
+      "finca": "En La Cruz (el pasto crece todo el año) divide el potrero principal en muchos apartos con cerca eléctrica y agua; maneja por días de descanso y sube la carga solo si el pasto lo permite.",
+      "dairy": "",
+      "broker": "Una finca ya dividida en apartos con agua carga más ganado por ha — vale más por ha.",
+      "msc": "Muestra el clásico intercambio: baja la ganancia por animal, sube la producción por hectárea; la carga animal confunde la comparación."
+     },
+     "links": [
+      "Misma lógica que da Silva 2026 (nitrógeno): la ganancia por hectárea viene de cargar más animales, no de que cada uno gane más.",
+      "Aún no hay metaanálisis en el cuaderno; las revisiones globales (Briske 2008) ven rotacional ≈ continuo a igual carga — así que la ventaja del PRV aquí es sobre todo la mayor carga que permitió."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta más ganancia de peso por hectárea dio el PRV en 120 días?",
+       "options": [
+        "~+5 kg/ha",
+        "~+41 kg/ha",
+        "~+200 kg/ha"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué pasó con la ganancia por novillo en PRV?",
+       "options": [
+        "Subió 10%",
+        "Bajó ~10% (835 vs 930 g/día)",
+        "Igual"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Dónde probaría R el PRV primero?",
+       "options": [
+        "La Cruz, donde el pasto crece todo el año",
+        "Aposentillo en pleno verano",
+        "En la agropecuaria"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Pastoreo Racional Voisin (30 apartos por área) en vez de pastoreo continuo, mismo pasto Colonião sin abono",
+      "result": "Ganancia/ha 220,5 vs 179 kg en 120 d (+23%; el paper dice 19%, calculado sobre la base del PRV); carga 844 vs 559 kg PV/ha (+51%); crecimiento del pasto 95,5 vs 60 kg MS/ha/día; GDP 835 vs 930 g/día (−10%)",
+      "cost": "No reportado. Estimado: cerca eléctrica + bebederos ~US$100–250/ha; +41 kg/ha × US$1,5–2/kg PV ≈ US$60–80/ha por invierno de 120 días (estimado)",
+      "confidence": "baja — finca real y muchos animales, pero solo 2 áreas por sistema, una temporada, P≈0,07–0,08, y el PRV arrancó con más carga"
+     },
+     "nicaragua": {
+      "why": "La Cruz (húmeda, el pasto crece casi todo el año) es donde el PRV puede pagar; en Aposentillo solo ayuda en los meses de lluvia — los 5–6 meses de verano no se probaron. Empieza con un bloque de apartos, no con toda la finca."
+     },
+     "caveat": "Dos áreas por sistema, un solo invierno en clima subtropical; el PRV empezó con más carga, así que 'sistema' y 'carga' están mezclados; no reportan el costo de cercas y agua.",
+     "trial": "En La Cruz, divide un potrero de 20–30 ha en ~16–20 apartos con cerca eléctrica y un bebedero; pastorea por días de descanso un invierno; compara kg ganados por ha (pesando a los 0 y 120 d) contra un potrero continuo parecido."
+    },
+    {
+     "finding": "34 contrastes de cerca (fenceline) en sabanas de Namibia (235–475 mm de lluvia), 100 puntos de muestreo en cada lado, más 36 entrevistas a productores. En la sabana de espinos, el lado raleado con arboricida cargaba más ganado y tenía más pasto perenne: el contraste 18 cargaba 51 vs 36 kg PV/ha (9 vs 13 ha/UA) con 3,0 vs 0,9 macollas de pasto perenne/m² y un índice de condición de 335 vs 85; el contraste 19 (raleado ~5 años antes) 40 vs 30 kg PV/ha. Las fincas típicas producían solo 8 kg PV/ha/año (19% de la carga). Trabajos citados: el arboricida manual duplicó la capacidad de carga en años normales (5× en años secos) y recuperó su costo en ~3 años; otro estudio encontró que solo paga si se vende carbón.",
+     "simple": "Fincas de Namibia que ralearon el monte invasor cargaron ~40% más ganado por hectárea (51 vs 36 kg/ha) y tenían 3× más pasto perenne que el lado sin limpiar de la misma cerca.",
+     "analogy": "Como sacar cachivaches de una bodega: el mismo edificio, más espacio para lo que da plata.",
+     "chart": {
+      "title": "Ganado por hectárea, sin limpiar vs monte raleado (misma cerca)",
+      "labels": [
+       "Sin limpiar (18a)",
+       "Raleado (18b)",
+       "Sin control (19a)",
+       "Raleado hace ~5 años (19b)"
+      ]
+     },
+     "apply": {
+      "finca": "En Aposentillo, mapea los potreros invadidos por charral y espinos; limpia un bloque de prueba con machete/motosierra + tratamiento puntual de tocones, deja un testigo al otro lado de la cerca y cuenta pasto y días de pastoreo.",
+      "dairy": "Mantén los herbicidas lejos de los potreros de vacas en ordeño (riesgo de residuos para la planta).",
+      "broker": "El potrero enmontado es tierra más barata, pero suma el costo de limpieza al precio.",
+      "msc": "Los contrastes de cerca son un diseño barato e inteligente — pero observacional: el que ralea puede ser también el mejor administrador."
+     },
+     "links": [
+      "Misma lección que Lenzi 2009 y da Silva 2026: más forraje → más ganado por ha, no más ganancia por animal.",
+      "Ensayo compañero (Kahumba 2010, UNAM): tocón con químico 36,1 vs mecánico 31,7 vs testigo 25,7 macollas/m² — la limpieza mecánica da casi todo el beneficio."
+     ],
+     "quiz": [
+      {
+       "q": "En el lado raleado del contraste 18, ¿cuánto más peso de ganado por hectárea se cargaba?",
+       "options": [
+        "~+5%",
+        "~+40% (51 vs 36 kg/ha)",
+        "~+300%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué dijo el estudio de costos citado sobre el arboricida manual?",
+       "options": [
+        "Nunca paga",
+        "Se pagó en ~3 años",
+        "Se pagó en 20 años"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuál es el principal riesgo de limpiar con herbicida en una finca lechera?",
+       "options": [
+        "Residuos cerca de las vacas en ordeño",
+        "Más garrapatas",
+        "Menos lluvia"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Ralear el monte invasor (arboricida en tocones / limpieza manual)",
+      "result": "Carga 51 vs 36 kg PV/ha (+42%; 9 vs 13 ha/UA) y 3,0 vs 0,9 macollas de pasto perenne/m² (contraste 18); 40 vs 30 kg PV/ha (+33%, contraste 19)",
+      "cost": "No medido en la tesis. Citado: costo recuperado en ~3 años (Van Eck & Van der Merwe 2004); no rentable sin venta de carbón (Horsthempke 2000)",
+      "confidence": "baja — pares observacionales de cerca, la carga la fija el productor, pocos contrastes de raleo, ecosistema muy distinto"
+     },
+     "nicaragua": {
+      "why": "Los potreros de bosque seco de Aposentillo se enmontan como la sabana de espinos de Namibia — limpiar libera pasto. Usa limpieza mecánica + tratamiento puntual de tocones en un bloque de prueba; el problema de La Cruz es otro (malezas de clima húmedo), así que allí no aplica."
+     },
+     "caveat": "Pares observacionales: las fincas que ralearon pueden ser simplemente mejor manejadas; la sabana namibia de 235–475 mm está lejos del bosque seco de Chinandega; los números de recuperación vienen de otros estudios y uno dice que no paga sin carbón.",
+     "trial": "Limpia el charral en un bloque de 5 ha en Aposentillo (machete/motosierra, trata los tocones que rebrotan), deja un bloque igual sin limpiar; cuenta cobertura de pasto y días de pastoreo por bloque durante un año completo; anota horas de trabajo y costo por ha."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Salud y calidad de leche — mastitis subclínica en hatos doble propósito del trópico (leche perdida por nivel de CCS, costo)",
+     "why": "Nunca cubierto y decisivo para la planta de R: el conteo de células somáticas define calidad y precio, y la mastitis subclínica es leche perdida que no se ve.",
+     "found": "Candidatos encontrados (aún sin abrir): artículo de mastitis de la UADY (Yucatán); artículo de CCS en Redalyc; cartel del INIFAP Veracruz. Buscar primero un metaanálisis de leche perdida por escalón de CCS.",
+     "next": "Abrir y quedarse solo con kg de leche perdida por clase de CCS o prevalencia + costo; preferir hatos doble propósito/trópico."
+    },
+    {
+     "topic": "Texas (0 papers) — productividad de vacas cruzadas Brahman (F1): kg de ternero destetado por vaca expuesta",
+     "why": "Texas es una región sin cubrir y las vacas F1 Brahman son el modelo de EE. UU. más parecido al hato de R; R calificó como 'interesante' el paper de heterosis Girolando.",
+     "found": "Candidatos encontrados (aún sin abrir): artículo de Texas A&M Overton sobre cruces Brahman; tesis de heterosis Brahman × Hereford (core.ac.uk); paper en PMC sobre cruzados Bos indicus.",
+     "next": "Leer buscando kg destetados por vaca expuesta, longevidad y retención de heterosis; comparar con Pyoos 2020 y Facó 2008."
+    },
+    {
+     "topic": "Intensificación — engorde en clima frío (Canadá): estrés climático → alimento por kg ganado, y qué enseña para el calor",
+     "why": "La intensificación en clima frío tiene 0 papers; la lección de costo por kg (el estrés sube el costo de mantenimiento) se aplica al calor de R. Menor prioridad porque R calificó el paper de Montana 'no mucho'.",
+     "found": "Candidatos encontrados (aún sin abrir): publicación de Agriculture and Agri-Food Canada; 'Reducing winter cold stress increases feedlot production efficiency' de Alberta.",
+     "next": "Usar solo si da kg alimento/kg ganado o $/cabeza; si no, cambiar por un ensayo de semiestabulación tropical."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, em fazendas da Namíbia, o lado da cerca onde ralearam o mato invasor tinha 51 vs 36 kg de gado por hectare (+42%) com 3× mais capim perene — e um estudo de custos citado achou que a limpeza manual se pagou em ~3 anos. É observacional, mas é exatamente o problema da juquira em Aposentillo: limpe um bloco de teste de 5 ha nesta seca e conte os dias de pastejo.",
+   "papers": [
+    {
+     "finding": "20 vacas de dupla aptidão (5/8 Holandês × 3/8 Brahman) em Maracay, Venezuela, num desenho 2×2: primíparas vs multíparas × bezerro mamando 30 min só depois da ordenha da manhã vs depois das duas ordenhas (5 vacas/grupo, medido aos 30, 70 e 105 dias de lactação). Nas primíparas, mamar uma vez por dia deixou mais leite para vender: 10,16 vs 7,89 kg/dia aos 30 d e 7,11 vs 5,95 aos 70 d — maior em números, mas a diferença entre esses dois grupos NÃO foi estatisticamente significativa (só o efeito global dos 4 grupos); nas multíparas não houve diferença consistente, e no dia 105 todos os grupos eram parecidos. Os bezerros mamaram ~2,8 kg de leite/dia em média e receberam 1 kg de concentrado + capim picado.",
+     "simple": "Vacas de primeira cria: deixar o bezerro mamar uma vez por dia (depois da ordenha da manhã) em vez de duas deixou ~2,3 kg a mais de leite para vender por vaca por dia no primeiro mês (10,2 vs 7,9 kg). Vacas mais velhas: sem diferença clara. Uma pista, não uma prova (5 vacas/grupo).",
+     "analogy": "Como uma funcionária jovem com dois empregos: deixe só um e ela rende mais no que paga.",
+     "chart": {
+      "title": "Leite vendável em vacas de primeira cria, por manejo da mamada",
+      "labels": [
+       "Uma vez/dia, 30 d",
+       "Duas vezes/dia, 30 d",
+       "Uma vez/dia, 70 d",
+       "Duas vezes/dia, 70 d"
+      ]
+     },
+     "apply": {
+      "finca": "No rebanho de dupla aptidão, deixe os bezerros das primíparas mamarem só depois da ordenha da manhã; as vacas mais velhas, como agora.",
+      "dairy": "≈ +2 kg de leite/dia por primípara no início da lactação para o laticínio — sem custo extra se os bezerros recebem concentrado.",
+      "broker": "",
+      "msc": "Desenho 2×2 limpo mas com n=5 por célula — bom exemplo de resultado promissor que precisa ser replicado."
+     },
+     "links": [
+      "Bate com Facó 2008 (Girolando): as primíparas são o elo fraco do gado leiteiro mestiço — proteja-as.",
+      "Não mediram o ganho do bezerro — compare com Saporitti 2016 (bezerros de 72 kg aos ~75 d) antes de tirar leite do bezerro."
+     ],
+     "quiz": [
+      {
+       "q": "Primíparas mamando uma vs duas vezes por dia: quanto leite vendável a mais aos 30 dias?",
+       "options": [
+        "~0,5 kg/dia",
+        "~2,3 kg/dia",
+        "~6 kg/dia"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Quais vacas se beneficiaram da mamada uma vez por dia?",
+       "options": [
+        "As multíparas mais velhas",
+        "As de primeira cria",
+        "Todas igualmente"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O que R deve checar antes de aplicar em todas as primíparas?",
+       "options": [
+        "O ganho de peso do bezerro (pesar todo mês)",
+        "A altura do capim",
+        "A fertilidade do touro"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Mamada controlada uma vez por dia (30 min após a ordenha da manhã) em vez de duas, em vacas primíparas de dupla aptidão",
+      "result": "+2,27 kg de leite vendável/vaca/dia aos 30 d (10,16 vs 7,89; +29%) e +1,16 kg aos 70 d (+19%); sem diferença aos 105 d; sem efeito consistente nas vacas mais velhas",
+      "cost": "≈ US$0 em mão de obra; valor ≈ US$0,9–1,0/vaca/dia no início da lactação a ~US$0,40–0,45/kg de leite (estimativa); os bezerros podem precisar de mais concentrado (o ensaio deu 1 kg/dia)",
+      "confidence": "baixa — ensaio controlado 2×2 mas só 5 vacas por grupo, a diferença uma vs duas mamadas nas primíparas não foi significativa, uma estação, ganho do bezerro não medido e ocitocina usada na ordenha"
+     },
+     "nicaragua": {
+      "why": "Mesma genética (5/8 Holandês × Brahman) e clima das vacas de dupla aptidão de R. Teste com as primíparas nas duas fazendas; é preciso pesar os bezerros — se o ganho deles cair, o leite vendido é só leite tirado do bezerro."
+     },
+     "caveat": "A diferença nas primíparas (10,16 vs 7,89) não é significativa entre pares; só 5 vacas por grupo e nunca mediram o crescimento do bezerro: o leite extra vendido pode sair de um bezerro mal alimentado. As vacas mais velhas não mostraram ganho consistente.",
+     "trial": "Divida as primíparas em dois grupos por 90 dias: uma vs duas mamadas por dia; anote os litros vendidos por vaca todo dia e pese os bezerros aos 0, 45 e 90 dias; dê concentrado aos bezerros de uma só mamada."
+    },
+    {
+     "finding": "Numa fazenda em Vera Cruz do Oeste, Paraná (subtropical úmido, ~500 m), capim Colonião (Panicum maximum) sem adubo foi pastejado por 120 dias (out 2002–fev 2003) em pastejo contínuo (2 pastos de ~15,5 ha) ou em Pastoreio Racional Voisin (PRV; 2 áreas de 30 piquetes cada). 953 novilhos Nelore e Nelore×Red Angus (~315 kg), 238 pesados como testadores. O PRV produziu mais capim (95,5 vs 60 kg MS/ha/dia; 11.460 vs 9.149 kg MS/ha no total), suportou mais gado (844 vs 559 kg PV/ha) e deu mais ganho por hectare (220,5 vs 179 kg/ha em 120 d), mas cada novilho ganhou menos (835 vs 930 g/dia, P=0,001). As diferenças por hectare foram só a P≈0,07–0,08.",
+     "simple": "Mesmo capim, sem adubo: os piquetes Voisin cresceram ~60% mais capim por dia, suportaram ~50% mais quilos de gado e deram +41 kg de ganho por hectare em 120 dias (220 vs 179). Cada novilho ganhou 10% menos.",
+     "analogy": "Como um restaurante que senta mais clientes por mesa: cada um come um pouco menos, mas a casa vende mais pratos.",
+     "chart": {
+      "title": "Ganho de peso vivo por hectare em 120 dias",
+      "labels": [
+       "Pastejo contínuo",
+       "Voisin (PRV)"
+      ]
+     },
+     "apply": {
+      "finca": "Em La Cruz (o capim cresce o ano todo) divida o pasto principal em muitos piquetes com cerca elétrica e água; maneje pelo período de descanso e aumente a lotação só se o capim permitir.",
+      "dairy": "",
+      "broker": "Uma fazenda já dividida em piquetes com água suporta mais gado por ha — vale mais por ha.",
+      "msc": "Mostra a troca clássica: cai o ganho por animal, sobe a produção por hectare; a lotação confunde a comparação."
+     },
+     "links": [
+      "Mesma lógica de da Silva 2026 (nitrogênio): o ganho por hectare vem de mais animais, não de cada animal ganhar mais.",
+      "Ainda não há meta-análise no caderno; revisões globais (Briske 2008) acham rotacionado ≈ contínuo com a mesma lotação — então a vantagem do PRV aqui é sobretudo a lotação maior que permitiu."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto ganho de peso a mais por hectare o PRV deu em 120 dias?",
+       "options": [
+        "~+5 kg/ha",
+        "~+41 kg/ha",
+        "~+200 kg/ha"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O que aconteceu com o ganho por novilho no PRV?",
+       "options": [
+        "Subiu 10%",
+        "Caiu ~10% (835 vs 930 g/dia)",
+        "Igual"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Onde R testaria o PRV primeiro?",
+       "options": [
+        "La Cruz, onde o capim cresce o ano todo",
+        "Aposentillo no auge da seca",
+        "Na loja agropecuária"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Pastoreio Racional Voisin (30 piquetes por área) em vez de pastejo contínuo, mesmo capim Colonião sem adubo",
+      "result": "Ganho/ha 220,5 vs 179 kg em 120 d (+23%; o artigo diz 19%, calculado sobre a base do PRV); lotação 844 vs 559 kg PV/ha (+51%); crescimento do capim 95,5 vs 60 kg MS/ha/dia; GMD 835 vs 930 g/dia (−10%)",
+      "cost": "Não informado. Estimativa: cerca elétrica + bebedouros ~US$100–250/ha; +41 kg/ha × US$1,5–2/kg PV ≈ US$60–80/ha por estação chuvosa de 120 dias (estimativa)",
+      "confidence": "baixa — fazenda real e muitos animais, mas só 2 áreas por sistema, uma estação, P≈0,07–0,08, e o PRV começou com mais lotação"
+     },
+     "nicaragua": {
+      "why": "La Cruz (úmida, o capim cresce quase o ano todo) é onde o PRV pode pagar; em Aposentillo só ajuda nos meses de chuva — os 5–6 meses de seca não foram testados. Comece com um bloco de piquetes, não com a fazenda inteira."
+     },
+     "caveat": "Duas áreas por sistema, uma só estação chuvosa em clima subtropical; o PRV começou com mais lotação, então 'sistema' e 'lotação' estão misturados; não informam o custo de cercas e água.",
+     "trial": "Em La Cruz, divida um pasto de 20–30 ha em ~16–20 piquetes com cerca elétrica e um bebedouro; paste por período de descanso durante uma estação de chuvas; compare kg ganhos por ha (pesando aos 0 e 120 d) com um pasto contínuo parecido."
+    },
+    {
+     "finding": "34 contrastes de cerca (fenceline) em savanas da Namíbia (235–475 mm de chuva), 100 pontos de amostragem por lado, mais 36 entrevistas com produtores. Na savana de espinheiros, o lado raleado com arboricida tinha mais gado e mais capim perene: o contraste 18 tinha 51 vs 36 kg PV/ha (9 vs 13 ha/UA) com 3,0 vs 0,9 touceiras de capim perene/m² e índice de condição 335 vs 85; o contraste 19 (raleado ~5 anos antes) 40 vs 30 kg PV/ha. As fazendas típicas produziam só 8 kg PV/ha/ano (19% da lotação). Trabalhos citados: arboricida manual dobrou a capacidade de suporte em anos normais (5× em anos secos) e pagou o custo em ~3 anos; outro estudo achou que só paga se vender carvão.",
+     "simple": "Fazendas da Namíbia que ralearam o mato invasor suportaram ~40% mais gado por hectare (51 vs 36 kg/ha) e tinham 3× mais capim perene que o lado sem limpeza da mesma cerca.",
+     "analogy": "Como tirar tralha de um galpão: o mesmo prédio, mais espaço para o que dá dinheiro.",
+     "chart": {
+      "title": "Gado por hectare, sem limpeza vs mato raleado (mesma cerca)",
+      "labels": [
+       "Sem limpeza (18a)",
+       "Raleado (18b)",
+       "Sem controle (19a)",
+       "Raleado há ~5 anos (19b)"
+      ]
+     },
+     "apply": {
+      "finca": "Em Aposentillo, mapeie os pastos invadidos por juquira/espinheiro; limpe um bloco de teste com facão/motosserra + tratamento pontual dos tocos, deixe um controle do outro lado da cerca e conte capim e dias de pastejo.",
+      "dairy": "Mantenha herbicidas longe dos pastos das vacas em lactação (risco de resíduo para o laticínio).",
+      "broker": "Pasto sujo é terra mais barata, mas some o custo da limpeza ao preço.",
+      "msc": "Contrastes de cerca são um desenho barato e esperto — mas observacional: quem raleia pode ser também o melhor gestor."
+     },
+     "links": [
+      "Mesma lição de Lenzi 2009 e da Silva 2026: mais forragem → mais gado por ha, não mais ganho por animal.",
+      "Ensaio companheiro (Kahumba 2010, UNAM): toco com químico 36,1 vs mecânico 31,7 vs controle 25,7 touceiras/m² — a limpeza mecânica traz quase todo o benefício."
+     ],
+     "quiz": [
+      {
+       "q": "No lado raleado do contraste 18, quanto peso de gado a mais por hectare havia?",
+       "options": [
+        "~+5%",
+        "~+40% (51 vs 36 kg/ha)",
+        "~+300%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O que disse o estudo de custos citado sobre arboricida manual?",
+       "options": [
+        "Nunca paga",
+        "Pagou em ~3 anos",
+        "Pagou em 20 anos"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Qual o principal risco de limpar com herbicida numa fazenda leiteira?",
+       "options": [
+        "Resíduos perto das vacas em lactação",
+        "Mais carrapato",
+        "Menos chuva"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Ralear o mato invasor (arboricida nos tocos / limpeza manual)",
+      "result": "Lotação 51 vs 36 kg PV/ha (+42%; 9 vs 13 ha/UA) e 3,0 vs 0,9 touceiras de capim perene/m² (contraste 18); 40 vs 30 kg PV/ha (+33%, contraste 19)",
+      "cost": "Não medido na tese. Citado: custo recuperado em ~3 anos (Van Eck & Van der Merwe 2004); inviável sem venda de carvão (Horsthempke 2000)",
+      "confidence": "baixa — pares observacionais de cerca, lotação definida pelo produtor, poucos contrastes de raleio, ecossistema muito diferente"
+     },
+     "nicaragua": {
+      "why": "Os pastos de mata seca de Aposentillo sujam como a savana de espinheiros da Namíbia — limpar libera capim. Use limpeza mecânica + tratamento pontual de tocos num bloco de teste; o problema de La Cruz é outro (plantas daninhas de clima úmido), então lá não se aplica."
+     },
+     "caveat": "Pares observacionais: as fazendas que ralearam podem simplesmente ser mais bem manejadas; a savana namibiana de 235–475 mm está longe da mata seca de Chinandega; os números de retorno vêm de outros estudos e um diz que não paga sem carvão.",
+     "trial": "Limpe a juquira num bloco de 5 ha em Aposentillo (facão/motosserra, trate os tocos que rebrotam), deixe um bloco igual sem limpeza; conte cobertura de capim e dias de pastejo por bloco durante um ano inteiro; anote horas de trabalho e custo por ha."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Saúde e qualidade do leite — mastite subclínica em rebanhos de dupla aptidão nos trópicos (leite perdido por nível de CCS, custo)",
+     "why": "Nunca coberto e decisivo para o laticínio de R: a contagem de células somáticas define qualidade e preço, e a mastite subclínica é leite perdido que não se vê.",
+     "found": "Candidatos encontrados (ainda não abertos): artigo de mastite da UADY (Yucatán); artigo de CCS na Redalyc; pôster do INIFAP Veracruz. Procurar antes uma meta-análise de leite perdido por degrau de CCS.",
+     "next": "Abrir e ficar só com kg de leite perdido por classe de CCS ou prevalência + custo; preferir rebanhos de dupla aptidão/trópico."
+    },
+    {
+     "topic": "Texas (0 artigos) — produtividade de vacas cruzadas Brahman (F1): kg de bezerro desmamado por vaca exposta",
+     "why": "Texas é uma região não coberta e as vacas F1 Brahman são o modelo americano mais parecido com o rebanho de R; R avaliou como 'interessante' o artigo de heterose Girolando.",
+     "found": "Candidatos encontrados (ainda não abertos): artigo da Texas A&M Overton sobre cruzamentos Brahman; tese de heterose Brahman × Hereford (core.ac.uk); artigo no PMC sobre cruzados Bos indicus.",
+     "next": "Ler buscando kg desmamados por vaca exposta, longevidade e retenção de heterose; comparar com Pyoos 2020 e Facó 2008."
+    },
+    {
+     "topic": "Intensificação — confinamento em clima frio (Canadá): estresse climático → alimento por kg ganho, e o que ensina para o calor",
+     "why": "Intensificação em clima frio tem 0 artigos; a lição de custo por kg (o estresse aumenta o custo de mantença) vale para o calor de R. Prioridade menor porque R avaliou o artigo de Montana como 'pouco'.",
+     "found": "Candidatos encontrados (ainda não abertos): publicação da Agriculture and Agri-Food Canada; 'Reducing winter cold stress increases feedlot production efficiency' de Alberta.",
+     "next": "Usar só se der kg de alimento/kg ganho ou $/cabeça; senão, trocar por um ensaio de semiconfinamento tropical."
+    }
+   ]
+  }
+ }
+}
