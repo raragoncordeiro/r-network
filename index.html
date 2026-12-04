@@ -827,7 +827,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-04-8';
+  const APP_VER = '2026-12-04-9';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -4262,7 +4262,7 @@ const chg = (v, inv) => v == null || isNaN(v) || !isFinite(v) ? '' : `<span clas
 const issue = (title, body) => window.open('https://github.com/' + REPO + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank');
 const src = x => x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source || x.auction || 'fuente')} ↗</a>` : esc(x.source || '');
 
-let P = null, H = [], BG = null, RAW = null, tab = ld('buy.tab', 'ganado'), unit = ld('buy.unit', 'nio_kg'), auc = ld('buy.auc', 'all'), loaded = false;
+let P = null, H = [], BG = null, BCN = null, RAW = null, tab = ld('buy.tab', 'ganado'), unit = ld('buy.unit', 'nio_kg'), auc = ld('buy.auc', 'all'), loaded = false;
 const UNITS = [['nio_kg','C$/kg'],['nio_lb','C$/lb'],['usd_kg','US$/kg'],['usd_lb','US$/lb']];
 // convierte un precio de subasta (en su unidad publicada) a la unidad que R escoge
 function conv(v, from){ if (v == null) return null; const fx = (P && P.fx) || 36.6243;
@@ -4351,8 +4351,9 @@ function tabInsumos(){
 // ---- 📊 Bolsagro: todo el sitio (lo que The Buyer transcribió + las tablas originales que baja el robot) ----
 function imgUrl(x){ if (!x) return ''; if (/^https?:/.test(x)) { const f = RAW && RAW.pages && RAW.pages.flatMap(p => (p.images || []).concat(...(p.articles || []).map(a => a.images || []))).find(i => i.src === x && i.file); return f ? f.file : x; } return x; }
 function tabBolsagro(){
-  const S = (BG && BG.sections) || [], take = (BG && ((BG.tr && BG.tr[lang()] && BG.tr[lang()].take) || BG.take)) || [];
-  let h = `<div class="b-hook"><small>📊 Bolsagro · Bolsa Agropecuaria de Nicaragua</small><p>Todo lo que publica Bolsagro (precios nacionales e internacionales, estadísticas, exportaciones, noticias, clima, USDA), transcrito por The Buyer y convertido en decisiones para la finca.</p></div>`;
+  const tk = X => (X && ((X.tr && X.tr[lang()] && X.tr[lang()].take) || X.take)) || [];
+  const S = ((BG && BG.sections) || []).concat((BCN && BCN.sections) || []), take = tk(BG).concat(tk(BCN));
+  let h = `<div class="b-hook"><small>📊 Bolsagro + BCN · fuentes oficiales de Nicaragua</small><p>Todo lo que publican Bolsagro (precios, estadísticas, exportaciones, noticias, clima, USDA) y el Banco Central (exportaciones de carne y queso, leche, matanza, tipo de cambio, plan de producción), transcrito por The Buyer y convertido en decisiones para la finca.</p></div>`;
   if (take.length) h += `<div class="b-card b-take"><h3>🎯 Lo que significa para ti</h3>${take.map(x => `<div class="b-li">• ${esc(x)}</div>`).join('')}</div>`;
   const seen = new Set(S.map(x => x.id)), groups = [];
   S.forEach(x => { if (!groups.includes(x.group)) groups.push(x.group); });
@@ -4368,17 +4369,17 @@ function tabBolsagro(){
         ${x.summary ? `<div class="b-m" style="margin:6px 0">${esc(x.summary)}</div>` : ''}
         ${R.length ? `<table class="b-tb"><thead><tr><th>Producto</th><th>Precio</th><th>vs ant.</th></tr></thead><tbody>${R.map(r => `<tr><td><b>${esc(r.item)}</b><small>${esc([r.unit, r.market].filter(Boolean).join(' · '))}${r.note ? ' · ' + esc(r.note) : ''}</small></td><td class="b-num">${num(r.price)}${r.prev != null ? `<small>ant. ${num(r.prev)}</small>` : ''}</td><td>${r.chg != null ? chg(r.chg) : ''}</td></tr>`).join('')}</tbody></table>` : ''}
         ${(x.img || []).length ? `<div class="b-imgs">${x.img.map(i => `<a href="${esc(imgUrl(i))}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(imgUrl(i))}" alt="${esc(x.title)}"></a>`).join('')}</div>` : ''}
-        <div class="b-ft">${x.doc ? `<a href="${esc(x.doc)}" target="_blank" rel="noopener">📥 Excel</a> · ` : ''}<a href="${esc(x.url)}" target="_blank" rel="noopener">Bolsagro ↗</a></div></details>`; }); });
-  const N = (BG && BG.news) || []; if (N.length) h += `<div class="b-grp">Noticias</div><div class="b-card">${N.map(n => `<div class="b-li"><b>${esc(n.title)}</b> <small>${esc(n.date || '')}${n.url ? ` · <a href="${esc(n.url)}" target="_blank" rel="noopener">↗</a>` : ''}</small><br>${esc(n.summary || '')}${n.why ? `<br><small>👉 ${esc(n.why)}</small>` : ''}</div>`).join('')}</div>`;
-  if (BG && (BG.gaps || []).length) h += `<div class="b-card"><h3>🕳️ Lo que falta</h3>${BG.gaps.map(x => `<div class="b-li">• ${esc(x)}</div>`).join('')}</div>`;
+        <div class="b-ft">${x.doc ? `<a href="${esc(x.doc)}" target="_blank" rel="noopener">📥 Excel</a> · ` : ''}<a href="${esc(x.url)}" target="_blank" rel="noopener">${/bcn\.gob/.test(x.url || '') ? 'BCN' : /bolsagro/.test(x.url || '') ? 'Bolsagro' : 'fuente'} ↗</a></div></details>`; }); });
+  const N = ((BG && BG.news) || []).concat((BCN && BCN.news) || []); if (N.length) h += `<div class="b-grp">Noticias</div><div class="b-card">${N.map(n => `<div class="b-li"><b>${esc(n.title)}</b> <small>${esc(n.date || '')}${n.url ? ` · <a href="${esc(n.url)}" target="_blank" rel="noopener">↗</a>` : ''}</small><br>${esc(n.summary || '')}${n.why ? `<br><small>👉 ${esc(n.why)}</small>` : ''}</div>`).join('')}</div>`;
+  const GP = ((BG && BG.gaps) || []).concat((BCN && BCN.gaps) || []); if (GP.length) h += `<div class="b-card"><h3>🕳️ Lo que falta</h3>${GP.map(x => `<div class="b-li">• ${esc(x)}</div>`).join('')}</div>`;
   h += `<div class="b-meta">${RAW && RAW.pulled ? 'Robot Bolsagro: ' + esc(RAW.pulled.slice(0, 10)) + ' · ' : ''}The Buyer: ${esc((BG && BG.date) || '—')}</div>`;
   return h;
 }
 
 async function render(){
   const box = $('buyApp'); if (!box) return;
-  if (!loaded) { box.innerHTML = '<div class="b-empty">Cargando precios…</div>'; try { P = await getJ('data/agents/buyer/prices.json'); } catch(e) { P = null; } try { H = await getJ('data/agents/buyer/cattle_history.json'); } catch(e) { H = []; } try { BG = await getJ('data/agents/buyer/bolsagro.json'); } catch(e) { BG = null; } try { RAW = await getJ('data/agents/buyer/bolsagro/raw.json'); } catch(e) { RAW = null; } loaded = true; }
-  const TABS = [['ganado','🐂','Ganado'],['mercados','🌎','Mercados'],['insumos','🌾','Insumos'],['bolsagro','📊','Bolsagro']];
+  if (!loaded) { box.innerHTML = '<div class="b-empty">Cargando precios…</div>'; try { P = await getJ('data/agents/buyer/prices.json'); } catch(e) { P = null; } try { H = await getJ('data/agents/buyer/cattle_history.json'); } catch(e) { H = []; } try { BG = await getJ('data/agents/buyer/bolsagro.json'); } catch(e) { BG = null; } try { BCN = await getJ('data/agents/buyer/bcn.json'); } catch(e) { BCN = null; } try { RAW = await getJ('data/agents/buyer/bolsagro/raw.json'); } catch(e) { RAW = null; } loaded = true; }
+  const TABS = [['ganado','🐂','Ganado'],['mercados','🌎','Mercados'],['insumos','🌾','Insumos'],['bolsagro','📊','Bolsagro · BCN']];
   let h = `<div class="b-top"><div class="b-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div>
     <div class="b-meta">🛒 The Buyer${P && P.date ? ' · actualizado ' + esc(fD(P.date)) : ''} · lun y jue 8:22 AM</div></div>`;
   h += tab === 'bolsagro' ? tabBolsagro() : tab === 'mercados' ? tabMercados() : tab === 'insumos' ? tabInsumos() : tabGanado();

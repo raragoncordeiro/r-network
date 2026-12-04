@@ -74,6 +74,20 @@ A GitHub robot (`.github/workflows/bolsagro.yml` → `agents/buyer/bolsagro_pull
    - The run's `hook` must quote at least one Bolsagro number when there is a new one.
 5. The Inspector checks Bolsagro rows against the images row by row (exact numbers, units, dates).
 
+## 🏦 BCN — Banco Central de Nicaragua (R: "busca en BCN y sus informaciones")
+The same robot also downloads BCN Excel files into `data/agents/buyer/bcn/` (`raw.json` + `files/`): monthly FOB exports by main product (value `6-7`, volume `6-8`, **unit value = export price `6-9`**), agro `6-4`, manufactured `6-6` (beef, dairy), 2026 by product/destination (`4`, `5`, `5_volumen`), plus the text and file links of the tipo de cambio, sector real, IMAE, importaciones, precios and hidrocarburos pages. Open the .xls with python (`pip install xlrd openpyxl`); if a file is missing, WebFetch https://www.bcn.gob.ni/exportaciones or the page and look for the link.
+Each run, write `data/agents/buyer/bcn.json` (same shape as `bolsagro.json`: `date`, `take`, `sections[{id,group:"BCN · …",title,date,url,summary,rows[{item,unit,market,price,prev,chg,note}]}]`, `news`, `gaps`, `tr`) with at least:
+| section | what | why R cares |
+|---|---|---|
+| exp_carne | Carne bovina: value, volume (kg) and **US$/kg FOB by month**, last 12 months | the direction of the export price → where the novillo price is going |
+| exp_ganado | Ganado bovino en pie: head/value | live export demand |
+| exp_lacteos | Queso + leche/lácteos: value, volume, US$/kg, top destinations (El Salvador, EE.UU.) | R's dairy plant plan |
+| exp_granos | Frijol, maní, maíz, sorgo (exports) and imports of maíz amarillo, soya/harina de soya, trigo, fertilizantes/urea | feed and input costs |
+| pecuario | Matanza industrial y municipal (cabezas), **peso promedio en canal/pie**, acopio de leche (galones) — from sector real / IMAE / anuario / press releases | supply: drought → more cull cows, lighter animals, less milk |
+| macro | Tipo de cambio oficial + deslizamiento, IPC (inflación), precios de hidrocarburos (diésel), IMAE pecuario | costs in C$ vs US$ |
+| pnpcc | Plan Nacional de Producción 2026–2027 projections (carne, leche, queso, maíz; exports by product) | the official target to compare against actuals |
+Use it the same way as Bolsagro: BCN numbers go into `commodities` (beefexp, milkni, fx…), `take`, `tips` and the run's `hook`. BCN press releases and the president's speeches (bcn.gob.ni/sites/default/files/noticias/…) go to `news` with a 1-line "why it matters to R". Commit `bcn.json` with your other files (never the robot's `bcn/` folder).
+
 ## 🌎 Commodities (R: "comodities generales") — every run
 Latest price, weekly % change and 1-year % change, with source/date, for the commodities that move R's costs and income:
 | id | commodity | typical source |
@@ -117,5 +131,5 @@ Never invent: if a number is not found with a source and date, leave that commod
    `v` only for items not in the app library (ids not in the table above) — use published feed tables (NRC/Feedipedia), cite in note. Text fields in Spanish (R's language), `tr.pt` for hook/tips.
 6. Spawn a separate subagent **"The Inspector"**: open every URL, check the price, date and unit match what you wrote (auction rows vs Bolsagro row by row), check the qq→kg and C$→US$ math (`usd_kg = usd / 45.36` for qq), JSON valid. Fix or drop.
 7. Learning: in `KNOWLEDGE.md` keep (a) the best sources per item and how often they update, (b) the supplier directory, (c) seasonal patterns. Append a row to `LOG.md`.
-8. Commit only `agents/buyer/` and `data/agents/buyer/` (prices.json, <today>.json, cattle_history.json, bolsagro.json, bolsagro_history.json — never the robot's `bolsagro/` folder) (`Buyer: <today>`), `git pull --rebase`, push (retry once). Never edit index.html.
+8. Commit only `agents/buyer/` and `data/agents/buyer/` (prices.json, <today>.json, cattle_history.json, bolsagro.json, bolsagro_history.json, bcn.json — never the robot's `bolsagro/` or `bcn/` folders) (`Buyer: <today>`), `git pull --rebase`, push (retry once). Never edit index.html.
 9. Finish with the hook in Spanish for R's notification.

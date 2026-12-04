@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-04",
+ "take": [
+  "Leche acopiada ene–may 2026: 72.73M galones, −4.8% vs 2025 (sequía): menos leche en el país → buen momento para planear tu lechería, la oferta está corta.",
+  "Reses de matadero industrial pesan ~10.2 kg menos que en 2025 y se matan más (~381,300 vs ~338,500 ene–may, dato de prensa): sale ganado flaco/descarte → el novillo gordo bien terminado escasea.",
+  "Plan oficial 2026: exportar US$1,075.7M en carne bovina y US$223M en queso — el gobierno apuesta a carne y queso, los dos negocios de la Fazenda.",
+  "Queso exportado 1er trimestre 2026: 13.87M kg, ~12M kg a El Salvador y ~2M kg a EE.UU.: El Salvador es el cliente #1 de tu futura planta.",
+  "Tipo de cambio fijo C$36.6243/US$ y deslizamiento 0% también en 2027: tus precios en C$ y US$ no se mueven por el cambio."
+ ],
+ "sections": [
+  {
+   "id": "macro",
+   "group": "BCN · Macro",
+   "title": "Tipo de cambio oficial",
+   "date": "2026-11-18",
+   "url": "https://www.bcn.gob.ni/",
+   "summary": "El BCN mantiene el deslizamiento del córdoba en 0% anual para 2027 (anuncio del 26 nov 2026).",
+   "rows": [
+    {
+     "item": "Tipo de cambio oficial",
+     "unit": "C$ por US$",
+     "market": "BCN",
+     "price": 36.6243,
+     "prev": null,
+     "chg": null
+    }
+   ]
+  },
+  {
+   "id": "pecuario",
+   "group": "BCN · Pecuario",
+   "title": "Leche, matanza y peso del ganado · ene–may 2026",
+   "date": "2026-05-31",
+   "url": "https://www.agrolatam.com/actualidad-latam/sequia-nicaragua-muerte-ganado-caida-leche-carne/",
+   "summary": "Datos del BCN citados por Agrolatam (la matanza es dato de prensa, conf. media). The Buyer debe confirmarlos en las tablas del BCN.",
+   "rows": [
+    {
+     "item": "Leche acopiada",
+     "unit": "millones de galones",
+     "market": "plantas industriales y artesanales",
+     "price": 72.73,
+     "prev": 76.43,
+     "chg": -4.8
+    },
+    {
+     "item": "Peso promedio res sacrificada (industrial)",
+     "unit": "kg vs 2025",
+     "market": "mataderos industriales",
+     "price": -10.2,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "Matanza bovina",
+     "unit": "cabezas",
+     "market": "ene–may",
+     "price": 381300,
+     "prev": 338500,
+     "chg": 12.6,
+     "note": "dato de prensa"
+    }
+   ]
+  },
+  {
+   "id": "pnpcc",
+   "group": "BCN · Plan 2026–2027",
+   "title": "Plan Nacional de Producción 2026–2027 (proyecciones)",
+   "date": "2026-05-07",
+   "url": "https://www.bcn.gob.ni/sites/default/files/noticias/notas_prensa/2026/np_ORR_PNPCyC_26_27.pdf",
+   "summary": "Proyecciones oficiales presentadas por el BCN a la Asamblea (7 may 2026).",
+   "rows": [
+    {
+     "item": "Carne bovina (producción)",
+     "unit": "millones de lb",
+     "market": "+4.2%",
+     "price": 433.9,
+     "prev": null,
+     "chg": 4.2
+    },
+    {
+     "item": "Leche (producción)",
+     "unit": "millones de galones",
+     "market": "−2.0%",
+     "price": 362.7,
+     "prev": null,
+     "chg": -2.0
+    },
+    {
+     "item": "Queso (producción)",
+     "unit": "millones de lb",
+     "market": "+0.8%",
+     "price": 253,
+     "prev": null,
+     "chg": 0.8
+    },
+    {
+     "item": "Maíz (producción)",
+     "unit": "millones de qq",
+     "market": "+5.5%",
+     "price": 6.6,
+     "prev": null,
+     "chg": 5.5
+    },
+    {
+     "item": "Exportación carne bovina 2026",
+     "unit": "US$ millones",
+     "market": "proyección",
+     "price": 1075.7,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "Exportación café 2026",
+     "unit": "US$ millones",
+     "market": "proyección",
+     "price": 1026.3,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "Exportación queso 2026",
+     "unit": "US$ millones",
+     "market": "proyección",
+     "price": 223,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "Exportación frijol 2026",
+     "unit": "US$ millones",
+     "market": "proyección",
+     "price": 122.6,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "Exportación azúcar 2026",
+     "unit": "US$ millones",
+     "market": "proyección",
+     "price": 160.8,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "Total alimentos y forestales 2026",
+     "unit": "US$ millones",
+     "market": "proyección",
+     "price": 3595.7,
+     "prev": null,
+     "chg": null
+    }
+   ]
+  },
+  {
+   "id": "exp_lacteos",
+   "group": "BCN · Exportaciones",
+   "title": "Queso exportado · 1er trimestre 2026",
+   "date": "2026-03-31",
+   "url": "https://www.laprensani.com/2026/06/12/economia/3714803-queso-nica-exportado-a-el-salvador-o-ee-uu-es-18-cordobas-mas-barato-que-en-nicaragua",
+   "summary": "Cifras del BCN citadas por La Prensa. Exportaciones totales Q1 (con zona franca): US$2,768.2M, +33.5%.",
+   "rows": [
+    {
+     "item": "Queso exportado",
+     "unit": "millones de kg",
+     "market": "total",
+     "price": 13.87,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "→ El Salvador",
+     "unit": "millones de kg",
+     "market": "destino",
+     "price": 12,
+     "prev": null,
+     "chg": null,
+     "note": "aprox."
+    },
+    {
+     "item": "→ EE.UU.",
+     "unit": "millones de kg",
+     "market": "destino",
+     "price": 2,
+     "prev": null,
+     "chg": null,
+     "note": "aprox."
+    }
+   ]
+  },
+  {
+   "id": "files",
+   "group": "BCN · Archivos",
+   "title": "Tablas del BCN que The Buyer abre en cada corrida",
+   "date": null,
+   "url": "https://www.bcn.gob.ni/exportaciones",
+   "summary": "Exportaciones FOB mensuales por producto: valor (6-7), volumen (6-8) y precio unitario (6-9) — carne bovina, ganado en pie, queso, frijol, maní. Las baja el robot y The Buyer saca la tendencia del precio de exportación de la carne.",
+   "rows": []
+  }
+ ],
+ "news": [
+  {
+   "title": "Deslizamiento del córdoba se mantiene en 0% en 2027",
+   "date": "2026-11-26",
+   "url": "https://www.bcn.gob.ni/",
+   "summary": "El BCN anunció que el tipo de cambio sigue fijo frente al dólar.",
+   "why": "Tus costos en C$ y precios de venta en US$ no cambian por el tipo de cambio en 2027."
+  },
+  {
+   "title": "Plan Nacional de Producción, Consumo y Comercio 2026–2027",
+   "date": "2026-05-07",
+   "url": "https://www.bcn.gob.ni/sites/default/files/noticias/notas_prensa/2026/np_ORR_PNPCyC_26_27.pdf",
+   "summary": "Proyecciones de producción y exportaciones (carne +4.2%, leche −2.0%, queso +0.8%).",
+   "why": "Leche a la baja = oferta corta para la industria láctea."
+  }
+ ],
+ "gaps": [
+  "Sector real del BCN (matanza, acopio de leche, peso promedio) no abrió con WebFetch: The Buyer debe sacarlo de las tablas del robot o del Anuario/IMAE",
+  "Precio unitario de exportación de carne (6-9.xls) sin leer todavía: llega con el robot"
+ ],
+ "tr": {}
+}

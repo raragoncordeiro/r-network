@@ -1,4 +1,4 @@
-"""Robot Bolsagro — baja TODO lo de Estadísticas + Noticias de bolsagro.com.ni (texto, imágenes de tablas, Excel)
+"""Robot Bolsagro + BCN — baja TODO lo de Estadísticas + Noticias de bolsagro.com.ni (texto, imágenes de tablas, Excel)
 y lo guarda en el repo para que The Buyer lo lea (las tablas son imágenes: The Buyer las abre con Read y las transcribe).
 Salida: data/agents/buyer/bolsagro/raw.json  +  data/agents/buyer/bolsagro/files/<archivo>
 Corre en GitHub Actions (.github/workflows/bolsagro.yml). Uso local: python3 agents/buyer/bolsagro_pull.py"""
@@ -89,6 +89,37 @@ def page(pid, group, title, rel, depth=0):
         out['articles'] = subs
     return out
 
+BCN = 'https://www.bcn.gob.ni'
+BCN_OUT = 'data/agents/buyer/bcn'
+BCN_FILES = [  # (id, título, url) — Excel del BCN que The Buyer abre con python (xlrd/openpyxl)
+ ('exp_valor','Exportaciones FOB principales productos (valor, mensual)', BCN + '/sites/default/files/estadisticas/sector_externo/comercio_exterior/exportaciones/6-7.xls'),
+ ('exp_volumen','Exportaciones FOB principales productos (volumen)', BCN + '/sites/default/files/estadisticas/sector_externo/comercio_exterior/exportaciones/6-8.xls'),
+ ('exp_precio','Exportaciones FOB principales productos (valor unitario = precio)', BCN + '/sites/default/files/estadisticas/sector_externo/comercio_exterior/exportaciones/6-9.xls'),
+ ('exp_agro','Exportaciones FOB productos agropecuarios', BCN + '/sites/default/files/estadisticas/sector_externo/comercio_exterior/exportaciones/6-4.xls'),
+ ('exp_manuf','Exportaciones FOB productos manufacturados (carne, lácteos)', BCN + '/sites/default/files/estadisticas/sector_externo/comercio_exterior/exportaciones/6-6.xls'),
+ ('exp_2026','Exportaciones FOB por producto y actividad 2026', BCN + '/sites/default/files/comercio_exterior/exportaciones/2026/4.xls'),
+ ('exp_destino_2026','Exportaciones 2026 por destino, 20 productos (valor)', BCN + '/sites/default/files/comercio_exterior/exportaciones/2026/5.xls'),
+ ('exp_destino_vol_2026','Exportaciones 2026 por destino, 20 productos (volumen)', BCN + '/sites/default/files/comercio_exterior/exportaciones/2026/5_volumen.xls'),
+]
+BCN_PAGES = [('home', BCN + '/'), ('tipo_cambio', BCN + '/tipo-de-cambio'), ('sector_real', BCN + '/sector-real'), ('imae', BCN + '/indice-mensual-de-actividad-economica-imae'),
+             ('importaciones', BCN + '/importaciones'), ('precios', BCN + '/precios'), ('hidrocarburos', BCN + '/precios-de-hidrocarburos')]
+
+def bcn():
+    os.makedirs(BCN_OUT + '/files', exist_ok=True); res = {'source': BCN, 'pulled': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ'), 'files': [], 'pages': []}
+    for fid, t, u in BCN_FILES:
+        try:
+            r = get(u); f = f'{BCN_OUT}/files/{fid}' + os.path.splitext(u)[1]; open(f, 'wb').write(r.content)
+            res['files'].append({'id': fid, 'title': t, 'url': u, 'file': f, 'bytes': len(r.content)})
+        except Exception as e: res['files'].append({'id': fid, 'title': t, 'url': u, 'error': str(e)})
+    for pid, u in BCN_PAGES:
+        try:
+            soup = BeautifulSoup(get(u).text, 'html.parser'); main = soup.select_one('main') or soup.body
+            links = [{'title': a.get_text(' ', strip=True), 'url': urllib.parse.urljoin(u, a['href'])} for a in main.find_all('a', href=True) if DOC.search(a['href'])]
+            res['pages'].append({'id': pid, 'url': u, 'text': main.get_text('\n', strip=True)[:8000], 'docs': links[:60]})
+        except Exception as e: res['pages'].append({'id': pid, 'url': u, 'error': str(e)})
+    json.dump(res, open(BCN_OUT + '/raw.json', 'w'), ensure_ascii=False, indent=1)
+    print('BCN', sum(1 for f in res['files'] if 'file' in f), 'archivos')
+
 def main():
     os.makedirs(FILES, exist_ok=True)
     res = {'source': BASE, 'pulled': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ'), 'pages': []}
@@ -103,6 +134,8 @@ def main():
     json.dump(res, open(OUT + '/raw.json', 'w'), ensure_ascii=False, indent=1)
     ok = sum(1 for p in res['pages'] if 'error' not in p)
     print(f'{ok}/{len(PAGES)} páginas, {len(used)} archivos')
+    try: bcn()
+    except Exception as e: print('BCN ERR', e)
     if ok == 0: sys.exit(1)
 
 if __name__ == '__main__': main()
