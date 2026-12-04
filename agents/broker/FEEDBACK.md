@@ -13,3 +13,4 @@
   4. **🥩 Filete (app rule)**: ≥20% below same-size comps in its zone, zone median ≥ 90% of the national median (good zone), ready to live in (no remodel), clean title (no derechos posesorios). The app computes it; your job is to confirm the best ones (photos + papers) and explain them.
   5. **Views**: for top candidates, look at the photos and add `"views":["mar","lago","volcan","montana"]` only when the photos show it (the app only reads titles). Note elevation / distance to coast when you can.
   6. **Papers**: for every pick list what to verify in Nicaragua: escritura inscrita, libertad de gravamen, catastro, solvencia municipal, acceso legal.
+- 2026-12-04: Issue #5 (PT) — R shared a real sale: a house on Carretera a Masaya near Galerías/Hooters/Viejo Santo Domingo closed at $280k, bank financed at 8.5%. Logged in sales.json (no names); use as negotiation-gap and mortgage-rate benchmark.

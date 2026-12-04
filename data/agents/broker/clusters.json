@@ -1,25 +1,25 @@
 {
- "date": "2026-12-02",
- "market_updated": "2026-12-03T09:23:52.736Z",
+ "date": "2026-12-03",
+ "market_updated": "2026-12-04T09:23:38.934Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "casas": {
-   "with_m2": 4751,
-   "clusters": 701,
-   "extra_copies": 2170,
-   "dup_share_pct": 45.7
+   "with_m2": 4714,
+   "clusters": 686,
+   "extra_copies": 2179,
+   "dup_share_pct": 46.2
   },
   "renta_casas": {
-   "with_m2": 1356,
-   "clusters": 149,
-   "extra_copies": 1070,
-   "dup_share_pct": 78.9
+   "with_m2": 1415,
+   "clusters": 151,
+   "extra_copies": 1131,
+   "dup_share_pct": 79.9
   },
   "terrenos": {
-   "with_m2": 1809,
+   "with_m2": 1785,
    "clusters": 204,
-   "extra_copies": 462,
-   "dup_share_pct": 25.5
+   "extra_copies": 466,
+   "dup_share_pct": 26.1
   },
   "playa": {
    "with_m2": 147,
@@ -28,46 +28,46 @@
    "dup_share_pct": 19.0
   },
   "edificios": {
-   "with_m2": 95,
+   "with_m2": 94,
    "clusters": 3,
    "extra_copies": 3,
    "dup_share_pct": 3.2
   },
   "renta_local": {
-   "with_m2": 808,
-   "clusters": 138,
-   "extra_copies": 379,
-   "dup_share_pct": 46.9
+   "with_m2": 772,
+   "clusters": 137,
+   "extra_copies": 364,
+   "dup_share_pct": 47.2
   },
   "fincas": {
-   "with_m2": 246,
+   "with_m2": 240,
    "clusters": 19,
    "extra_copies": 38,
-   "dup_share_pct": 15.4
+   "dup_share_pct": 15.8
   },
   "comercial": {
-   "with_m2": 334,
-   "clusters": 32,
-   "extra_copies": 47,
+   "with_m2": 327,
+   "clusters": 30,
+   "extra_copies": 46,
    "dup_share_pct": 14.1
   },
   "islas": {
-   "with_m2": 17,
+   "with_m2": 16,
    "clusters": 1,
    "extra_copies": 1,
-   "dup_share_pct": 5.9
+   "dup_share_pct": 6.2
   },
   "apartamentos": {
-   "with_m2": 124,
+   "with_m2": 122,
    "clusters": 14,
-   "extra_copies": 26,
-   "dup_share_pct": 21.0
+   "extra_copies": 25,
+   "dup_share_pct": 20.5
   },
   "renta_ofic": {
-   "with_m2": 320,
+   "with_m2": 314,
    "clusters": 53,
    "extra_copies": 134,
-   "dup_share_pct": 41.9
+   "dup_share_pct": 42.7
   },
   "negocios": {
    "with_m2": 40,
@@ -76,193 +76,79 @@
    "dup_share_pct": 5.0
   },
   "oficinas": {
-   "with_m2": 47,
-   "clusters": 5,
-   "extra_copies": 5,
-   "dup_share_pct": 10.6
+   "with_m2": 43,
+   "clusters": 4,
+   "extra_copies": 4,
+   "dup_share_pct": 9.3
   },
   "renta_aptos": {
-   "with_m2": 192,
-   "clusters": 26,
-   "extra_copies": 131,
-   "dup_share_pct": 68.2
+   "with_m2": 199,
+   "clusters": 27,
+   "extra_copies": 139,
+   "dup_share_pct": 69.8
   }
  },
  "picks": [
   {
-   "id": "32427559",
+   "id": "33328208",
    "section": "deals",
-   "loc": "Las Colinas",
-   "price": 230000,
-   "m2": 300,
+   "loc": "Santo Domingo",
+   "price": 290000,
+   "m2": 350,
    "bd": 4,
    "ba": 4,
-   "sel": "Santa Lucía Real Estate",
+   "sel": "Pablo A. Cuadra",
    "exact_copies": [],
    "near_same_loc": [
     {
-     "id": "32160055",
-     "price": 258000,
-     "m2": 300,
+     "id": "32518614",
+     "price": 289000,
+     "m2": 352,
      "bd": 4,
      "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "Solórzano Bienes Raíces",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32256016",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "QuieroCasa Bienes Raíces",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32578898",
-     "price": 250000,
-     "m2": 300,
-     "bd": null,
-     "ba": null,
-     "loc": "Las Colinas",
-     "sel": "Edmundo Delgadillo",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32590758",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "QuieroCasa Bienes Raíces",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32730245",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "QuieroCasa Bienes Raíces",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32736038",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "QuieroCasa Bienes Raíces",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32750642",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "QuieroCasa Bienes Raíces",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32764466",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "QuieroCasa Bienes Raíces",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32928269",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "jaquicela aburto",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32949372",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "jaquicela aburto",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "33053957",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "jaquicela aburto",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "33118498",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "jaquicela aburto",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "33310596",
-     "price": 258000,
-     "m2": 300,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Las Colinas",
-     "sel": "jaquicela aburto",
+     "loc": "Santo Domingo",
+     "sel": "Santa Lucía Real Estate",
      "same_loc": true,
      "fs": "2026-11-30"
     }
    ],
-   "near_other_loc": 21,
+   "near_other_loc": 14,
    "cluster_price_range": [
-    230000,
-    258000
+    289000,
+    290000
+   ],
+   "is_cheapest_copy": false
+  },
+  {
+   "id": "31745882",
+   "section": "orphanage",
+   "loc": "Carretera a Masaya",
+   "price": 180000,
+   "m2": 317.76,
+   "bd": 6,
+   "ba": 4.5,
+   "sel": "Emilio Vargas Mantica",
+   "exact_copies": [],
+   "near_same_loc": [],
+   "near_other_loc": 2,
+   "cluster_price_range": [
+    180000,
+    180000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "32750178",
-   "section": "deals",
-   "loc": "Las Colinas",
+   "id": "32230726",
+   "section": "orphanage",
+   "loc": "Carretera a Masaya",
    "price": 190000,
-   "m2": 240,
-   "bd": 5,
-   "ba": 4,
-   "sel": "Catalina Toruño C.",
+   "m2": null,
+   "bd": 11,
+   "ba": 8,
+   "sel": "Ana Pérez",
    "exact_copies": [],
    "near_same_loc": [],
-   "near_other_loc": 7,
+   "near_other_loc": 0,
    "cluster_price_range": [
     190000,
     190000
@@ -270,160 +156,38 @@
    "is_cheapest_copy": true
   },
   {
-   "id": "32261090",
-   "section": "deals",
-   "loc": "Villa Fontana",
-   "price": 215000,
-   "m2": 278.5,
-   "bd": 5,
-   "ba": 3,
-   "sel": "Cora Valdivia by Keller Williams",
-   "exact_copies": [],
-   "near_same_loc": [],
-   "near_other_loc": 6,
-   "cluster_price_range": [
-    215000,
-    215000
-   ],
-   "is_cheapest_copy": true
-  },
-  {
-   "id": "32329072",
-   "section": "orphanage",
-   "loc": "Granada",
-   "price": 600000,
-   "m2": 704225,
-   "bd": null,
-   "ba": null,
-   "sel": "Edmundo Delgadillo",
-   "exact_copies": [
-    "32416663",
-    "32836171",
-    "33133839"
-   ],
-   "near_same_loc": [
-    {
-     "id": "32416663",
-     "price": 600000,
-     "m2": 704225,
-     "bd": null,
-     "ba": null,
-     "loc": "Granada",
-     "sel": "Edmundo Delgadillo",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "32836171",
-     "price": 600000,
-     "m2": 704225,
-     "bd": null,
-     "ba": null,
-     "loc": "Granada",
-     "sel": "Edmundo Delgadillo",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "33133839",
-     "price": 600000,
-     "m2": 704225,
-     "bd": null,
-     "ba": null,
-     "loc": "Granada",
-     "sel": "Edmundo Delgadillo",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    }
-   ],
-   "near_other_loc": 0,
-   "cluster_price_range": [
-    600000,
-    600000
-   ],
-   "is_cheapest_copy": true
-  },
-  {
-   "id": "33328703",
-   "section": "orphanage",
-   "loc": "Nindirí",
-   "price": 237500,
-   "m2": 445,
-   "bd": 5,
-   "ba": 5,
-   "sel": "SOVINIC",
-   "exact_copies": [],
-   "near_same_loc": [],
-   "near_other_loc": 3,
-   "cluster_price_range": [
-    237500,
-    237500
-   ],
-   "is_cheapest_copy": true
-  },
-  {
-   "id": "32776728",
+   "id": "31662439",
    "section": "fincas",
-   "loc": "La Paz Centro",
-   "price": 1474000,
-   "m2": 1232000,
+   "loc": "Villa Carlos Fonseca",
+   "price": 200000,
+   "m2": 350000,
    "bd": null,
    "ba": null,
-   "sel": "Meybell Diaz",
+   "sel": "RE/MAX NICARAGUA",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    1474000,
-    1474000
+    200000,
+    200000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "31838050",
+   "id": "31038521",
    "section": "fincas",
-   "loc": "Santa Teresa",
-   "price": 270000,
-   "m2": 178010,
+   "loc": "Juigalpa",
+   "price": 168000,
+   "m2": 148052.58,
    "bd": null,
    "ba": null,
-   "sel": "Angela Gutiérrez Zarruk",
-   "exact_copies": [],
-   "near_same_loc": [
-    {
-     "id": "32078162",
-     "price": 260000,
-     "m2": 177800,
-     "bd": null,
-     "ba": null,
-     "loc": "Santa Teresa",
-     "sel": "RE/MAX NICARAGUA",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    }
-   ],
-   "near_other_loc": 0,
-   "cluster_price_range": [
-    260000,
-    270000
-   ],
-   "is_cheapest_copy": false
-  },
-  {
-   "id": "24851188",
-   "section": "fincas",
-   "loc": "Masaya",
-   "price": 920000,
-   "m2": 458000,
-   "bd": null,
-   "ba": null,
-   "sel": "Luis Castro",
+   "sel": "Maria Isabel Maltez Huezo",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    920000,
-    920000
+    168000,
+    168000
    ],
    "is_cheapest_copy": true
   }

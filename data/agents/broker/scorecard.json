@@ -1,28 +1,134 @@
 {
  "summary": {
-  "updated": "2026-12-03",
-  "picks": 24,
+  "updated": "2026-12-04",
+  "picks": 30,
   "exited": 1,
-  "active": 23,
+  "active": 29,
   "hits": 1,
   "misses": 0,
   "hit_rate": 100,
   "r_up_rate": null,
   "r_rated": 0,
-  "sales_logged": 0,
-  "pick_exit_rate": 4,
-  "market_exit_rate": 2.4,
+  "sales_logged": 1,
+  "pick_exit_rate": 3,
+  "market_exit_rate": 4.3,
   "market_median_days_to_exit": {
-   "casas": 3,
-   "terrenos": 2.0,
-   "comercial": 3,
-   "playa": 1.0,
-   "renta_casas": 3.0,
-   "renta_local": 3,
-   "renta_aptos": 3.0
+   "casas": 4,
+   "terrenos": 3,
+   "comercial": 4.0,
+   "playa": 1,
+   "renta_casas": 4,
+   "renta_local": 4.0,
+   "renta_ofic": 4,
+   "renta_aptos": 3,
+   "oficinas": 4.0,
+   "apartamentos": 3,
+   "fincas": 4.0
   }
  },
  "picks": [
+  {
+   "id": "33343014",
+   "flagged": "2026-12-04",
+   "section": "deals",
+   "title": "Corner house in Altos de Santo Domingo — 5 bd / 4–4.5 ba, pool, 520 m²",
+   "cat": "casas",
+   "loc": "Altos de Santo Domingo, Managua",
+   "price_flag": 389000,
+   "metric": "$748/m²: 30.7% below same-size Santo Domingo houses (median $1,080/m², n=37 at 416–650 m², deduped); 33.2% below the ½–2× band ($1,119, n=158)",
+   "risk": 3,
+   "times": 1,
+   "price_now": 389000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "32524831",
+   "flagged": "2026-12-04",
+   "section": "deals",
+   "title": "Bosques del Mar (Sea Forests), Playa Marsella — 4 bd / 2.5 ba, 229 m², furnished",
+   "cat": "casas",
+   "loc": "Bosques del Mar, San Juan del Sur",
+   "price_flag": 189000,
+   "metric": "Price cut today $219k → $189k (−13.7%); $825/m² = 27% below same-size SJDS houses ($1,130/m², n=23 at 183–286 m²); inside the development: 3-bd 120 m² $165k ($1,375/m²), 2-bd 90 m² $95k ($1,056/m²), another 4-bd $299k",
+   "risk": 3,
+   "times": 1,
+   "price_now": 189000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "32598830",
+   "flagged": "2026-12-04",
+   "section": "orphanage",
+   "title": "Colonia Centroamérica — 10 bd / 3 ba, 314.9 m²",
+   "cat": "casas",
+   "loc": "Colonia Centroamérica, Managua",
+   "price_flag": 120000,
+   "metric": "$12k per bedroom; $381/m² vs Colonia Centroamérica median ~$715/m² (n=14 with m²) — 47% below, which is >35% = suspicious until verified. By price (R's rule ≤$180k): 7% above the barrio median ask $112k (n=19, deduped)",
+   "risk": 4,
+   "times": 1,
+   "price_now": 120000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "33188836",
+   "flagged": "2026-12-04",
+   "section": "orphanage",
+   "title": "Colonia Centroamérica, 50 m from the main street — 6 bd / 4 ba, 193.87 m²",
+   "cat": "casas",
+   "loc": "Colonia Centroamérica, Managua",
+   "price_flag": 90000,
+   "metric": "Price cut today $115k → $90k (−21.7%); 20% below the barrio median ask $112k (n=19, deduped); $15k per bedroom",
+   "risk": 3,
+   "times": 1,
+   "price_now": 90000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "29421673",
+   "flagged": "2026-12-04",
+   "section": "fincas",
+   "title": "Coffee finca in Las Esquinas, Carazo — 114.5 mz",
+   "cat": "fincas",
+   "loc": "Las Esquinas, Carazo (robot loc: Carretera Sur)",
+   "price_flag": 216000,
+   "metric": "$1,886/mz (800,000 m² = 114.5 mz): 28% below the national 100+ mz band ($2,620, n=30) and 24% below the 3 other 100+ mz fincas under the same robot loc",
+   "risk": 4,
+   "times": 1,
+   "price_now": 216000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "22387409",
+   "flagged": "2026-12-04",
+   "section": "fincas",
+   "title": "Cattle finca 20 min from Acoyapa, Chontales — 500.9 mz at US$2,000/mz",
+   "cat": "fincas",
+   "loc": "Acoyapa, Chontales",
+   "price_flag": 1001800,
+   "metric": "$2,000/mz (the robot shows $2,000 because the ad prices per manzana; 3,500,000 m² = 500.9 mz → ≈$1.0M total): 24% below the 100+ mz band ($2,620) and 37% below Muy Muy's 1,000 mz on the Río Grande ($3,194/mz)",
+   "risk": 4,
+   "times": 1,
+   "price_now": 2000,
+   "price_change_pct": -99.8,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
   {
    "id": "33328208",
    "flagged": "2026-12-03",
@@ -37,7 +143,7 @@
    "price_now": 290000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -48,13 +154,13 @@
    "cat": "casas",
    "loc": "Veracruz (Carretera a Masaya), Managua",
    "price_flag": 180000,
-   "metric": "21.6% below same-size Veracruz houses (median $229.5k, n=14 at 254–397 m², deduped); 13% below same-size Carretera a Masaya (median $207.5k, n=38)",
+   "metric": "Priced ≤$180k, so compared by price (R's rule): 21.6% below same-size Veracruz houses (median price $229.5k, n=14 at 254–397 m², deduped); by $/m² it is ~18% below ($566 vs $693/m²)",
    "risk": 2,
    "times": 1,
    "price_now": 180000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -71,7 +177,7 @@
    "price_now": 190000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -88,7 +194,7 @@
    "price_now": 200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -105,7 +211,7 @@
    "price_now": 168000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -122,7 +228,7 @@
    "price_now": 230000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -139,7 +245,7 @@
    "price_now": 190000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -156,7 +262,7 @@
    "price_now": 215000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -173,7 +279,7 @@
    "price_now": 600000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -190,7 +296,7 @@
    "price_now": 237500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -207,7 +313,7 @@
    "price_now": 1474000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -224,7 +330,7 @@
    "price_now": 270000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -241,7 +347,7 @@
    "price_now": 920000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -260,7 +366,7 @@
    "status": "exited",
    "exit_date": "2026-12-03",
    "days_to_exit": 2,
-   "vs_market_days": -1,
+   "vs_market_days": -2,
    "verdict": "hit"
   },
   {
@@ -277,7 +383,7 @@
    "price_now": 194000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -294,7 +400,7 @@
    "price_now": 193000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -311,7 +417,7 @@
    "price_now": 235000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -328,7 +434,7 @@
    "price_now": 195000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -345,7 +451,7 @@
    "price_now": 550000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -362,7 +468,7 @@
    "price_now": 950000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -379,7 +485,7 @@
    "price_now": 290000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -396,7 +502,7 @@
    "price_now": 65000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -413,7 +519,7 @@
    "price_now": 437500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -430,7 +536,7 @@
    "price_now": 3200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   }
  ]

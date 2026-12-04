@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-04",
+ "hook": "Hey R, I reviewed 93 new listings; 2 passed Filete. 353 listings left, but 315 were two agents pulling their stock at once (Solórzano 302, Cristopher Valle 13) — not sales; yesterday's Carlos Ramos pull already came back. Best price: Altos de Santo Domingo, 5 bd with pool, 520 m², $389k \"GANGA\" (31% under same-size Santo Domingo $/m²). Your $280k sale near Galerías is the top of what that area asks ($145k–280k, median $225k).",
+ "deals": [
+  {
+   "id": "33343014",
+   "title": "Corner house in Altos de Santo Domingo — 5 bd / 4–4.5 ba, pool, 520 m²",
+   "cat": "casas",
+   "loc": "Altos de Santo Domingo, Managua",
+   "price": 389000,
+   "metric": "$748/m² built (lot 659 m²): 30.7% below same-size Santo Domingo houses (median $1,080/m², n=37 at 416–650 m², deduped); 33.2% below the ½–2× band ($1,119, n=158). The robot files it under 'Ciudad Managua' (same-size median $729/m², n=81 → 2.6% above) — I compare it with Santo Domingo because the title places it in Altos de Santo Domingo",
+   "value": "Comps (same-size IQR $980–1,201/m²) $510k–625k · land+build $246k–392k (land $89.8/m² × 659 + $450–800/m² × 520 × 0.8 — estimate) · Century 21 in Altos de Santo Domingo: $469k for 431 m² built ($1,088/m²), presale $295k for 209 m² ($1,411/m²)",
+   "why": "New copy today with \"¡GANGA!\" in the title; the search-engine copy of listing 32778181's address still reads \"us-399-000\" while today's says $389k → probably cut from $399k before Nov 30 (two other copies still ask $399k). 520 m² built on a 659 m² lot, with pool, at the top of replacement cost but far under Santo Domingo comps.",
+   "bear": "One house posted 4 times ($389k ×2, $399k ×2, three agencies) since at least Nov 30 without selling. At $389k it sits at the high end of land+build ($246k–392k), so the 'discount' is versus inflated Santo Domingo asks, not versus what it costs to build.",
+   "risk": 3,
+   "verify": [
+    "Confirm 520 m² built / 659 m² lot (m², not varas²) and age",
+    "Escritura inscrita + libertad de gravamen + solvencia municipal",
+    "Ask the 3 agencies: will the owner take an offer under $389k?"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/kc-ganga-residencia-esquinera-en-venta-en-altos-de-santo-domingo/33343014",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/34/30/14/33343014_f17aedf",
+   "source": "encuentra24 + century21global.com (comps)"
+  },
+  {
+   "id": "32524831",
+   "title": "Bosques del Mar (Sea Forests), Playa Marsella — 4 bd / 2.5 ba, 229 m², furnished",
+   "cat": "casas",
+   "loc": "Bosques del Mar, San Juan del Sur",
+   "price": 189000,
+   "metric": "Price cut today on this copy $219k → $189k (−13.7%); $825/m² = 27% below same-size SJDS houses ($1,130/m², n=23 at 183–286 m²); inside the development: 3-bd 120 m² $165k ($1,375/m²), 3-bd $190k, another 4-bd $299k",
+   "value": "Development comp $1,375/m² → $315k · 4-bd neighbour $299k · lot ~527–557 m² (from the 'playa' copies)",
+   "why": "$189k is now on 3 of 5 copies (two newer posts since Dec 2–3, and this one cut today), so it is the owner's price, not one agent's typo. A furnished 4-bd near Playa Marsella for about the price of the development's 3-bds.",
+   "bear": "Long-term rents in SJDS are thin and low (3-bd $400–750/mo) → about 0.4% a month = red on the 1% rule; it only works as a holiday rental or to live in. Two copies still say $219k — the owner may be testing a lower price, and the house has sat for months.",
+   "risk": 3,
+   "verify": [
+    "HOA fee and water source (well/ENACAL) of Bosques del Mar",
+    "Escritura inscrita + catastro (not derechos), legal road access",
+    "Which of the 5 agents has the listing directly, and is $189k final?"
+   ],
+   "rent": "red",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/large-house-for-sale-in-sea-forests-cc/32524831",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/52/48/31/32524831_e629f7a",
+   "views": [],
+   "source": "encuentra24"
+  }
+ ],
+ "orphanage": [
+  {
+   "id": "32598830",
+   "title": "Colonia Centroamérica — 10 bd / 3 ba, 314.9 m²",
+   "cat": "casas",
+   "loc": "Colonia Centroamérica, Managua",
+   "price": 120000,
+   "metric": "$12k per bedroom; $381/m² vs Colonia Centroamérica median ~$715/m² (n=16 with m²) — 47% below, which is >35% = suspicious until verified. By price (R's rule ≤$180k): 12% above the barrio median ask $107k (n=19, deduped)",
+   "value": "10 bedrooms in a central, established barrio (near Rotonda Centroamérica/Metrocentro) for the price of a 2-bd · a 315 m² 10-bd/6-ba house in the same colony asks $290k (31379152, 'main house + 3 apartments')",
+   "why": "Ten bedrooms in a central middle-class barrio means no construction to house 15–20 kids plus staff, close to schools, hospitals and buses.",
+   "bear": "Only 3 baths for 10 bedrooms (a rooming house layout), and the same-size 10-bd twin at $290k suggests either a typo ($120k vs $290k) or a run-down property. Old-style Managua houses can need roof and plumbing work.",
+   "risk": 4,
+   "verify": [
+    "Is it the same house as 31379152 ($290k)? Ask both agents",
+    "Condition: roof, wiring, plumbing; built vs lot m²",
+    "Escritura inscrita + libertad de gravamen + catastro"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-en-colonia-centroamerica/32598830",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/59/88/30/32598830_bc9b9f6",
+   "source": "encuentra24"
+  },
+  {
+   "id": "33188836",
+   "title": "Colonia Centroamérica, 50 m from the main street — 6 bd / 4 ba, 193.87 m²",
+   "cat": "casas",
+   "loc": "Colonia Centroamérica, Managua",
+   "price": 90000,
+   "metric": "Price cut today $115k → $90k (−21.7%); 16% below the barrio median ask $107k (n=19, deduped); $15k per bedroom",
+   "value": "Same house posted by Valentina (33195491) still at $115k as 4 bd/2 ba · barrio IQR $90k–121k",
+   "why": "A real cut today in a central barrio; 6 bedrooms and 4 baths is a usable small-home layout (8–10 kids + 1 caregiver) for under $100k.",
+   "bear": "6 bedrooms in 194 m² means small rooms; the other copy says 4 bd/2 ba, so the 6/4 count may include converted rooms. 50 m from a main street = traffic noise.",
+   "risk": 3,
+   "verify": [
+    "Real bedroom/bath count (6/4 or 4/2) and built m²",
+    "Escritura + solvencia municipal",
+    "Visit: street noise and drainage in rainy season"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/en-venta-propiedad-en-colonia-centroamerica-a-50mt-de-calle-principal/33188836",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/18/88/36/33188836_492e0d1",
+   "source": "encuentra24"
+  }
+ ],
+ "fincas": [
+  {
+   "id": "29421673",
+   "title": "Coffee finca in Las Esquinas, Carazo — 114.5 mz",
+   "cat": "fincas",
+   "loc": "Las Esquinas, Carazo (robot loc: Carretera Sur)",
+   "price": 216000,
+   "metric": "$1,886/mz (800,000 m² = 114.5 mz): 38% below the national 100+ mz band ($3,060/mz, n=30, after re-reading 5 ads priced per manzana; $2,620 raw) and 24% below the 3 other 100+ mz fincas under the same robot loc",
+   "value": "Band comps ≈ $350k · productive value: unknown (coffee yield and shade state not in the ad)",
+   "why": "A big block in the cooler Carazo uplands, 1 hour from Managua, at a cattle-plain price; coffee + pasture land near the Meseta is rarely this cheap per manzana.",
+   "bear": "29.4M id = a listing several years old from a coded agency post (Aurora), with no water, road or altitude in the title; old coffee under rust (roya) is often worth only the land.",
+   "risk": 4,
+   "verify": [
+    "Is it still for sale? (years-old id)",
+    "Water source, rainy-season road, slope",
+    "Escritura (not reforma agraria) + catastro"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-de-cafe-en-las-esquina-carazo/29421673",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/29/42/16/73/29421673_df0741",
+   "source": "encuentra24"
+  },
+  {
+   "id": "22387409",
+   "title": "Cattle finca 20 min from Acoyapa, Chontales — 500.9 mz at US$2,000/mz",
+   "cat": "fincas",
+   "loc": "Acoyapa, Chontales",
+   "price": 1001800,
+   "metric": "$2,000/mz (the robot shows $2,000 because the ad prices per manzana; 3,500,000 m² = 500.9 mz → ≈$1.0M total): 35% below the corrected 100+ mz band ($3,060) and 37% below Muy Muy's 1,000 mz on the Río Grande ($3,194/mz)",
+   "value": "First real Chontales $/mz benchmark: big cattle land ≈ $2,000/mz vs $7,928/mz for the 21-mz Juigalpa finca I showed you yesterday",
+   "why": "Chontales is the cattle heartland; at $2,000/mz this is what a large dairy/beef base costs there, and it re-prices yesterday's Juigalpa pick as expensive.",
+   "bear": "22.4M id = probably 5+ years old; the price may be outdated. $1M is far above an orphanage budget — use it as a benchmark, or ask if they sell a 50–100 mz piece.",
+   "risk": 4,
+   "verify": [
+    "Still available and current $/mz",
+    "Water (rivers/quebradas), road in rainy season",
+    "Escritura + no invasion/precarios"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-for-sale-only-20-min-from-acoyapa-to-u-2000-00-mz-dmm/22387409",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/22/38/74/09/22387409_7f72dc",
+   "source": "encuentra24"
+  }
+ ],
+ "market": [
+  {
+   "headline": "353 listings left — 315 (89%) were two agents leaving the portal, not sales",
+   "detail": "Solórzano Bienes Raíces removed 302 listings (108 house rentals, 80 casas, 53 locales, 25 terrenos; 1 still active) and Cristopher Valle 13 (4 fincas, 6 terrenos, 3 casas, 1 Matagalpa building; 0 left). Real exits ≈38. Correction: yesterday's Carlos Ramos 'pull' was temporary — 98 of his listings are back today under the same ids (only INVERNIC's 45 are still gone), so a one-day mass exit is 'pending' until day 2. Casas 5,410 → 5,369 (−0.8%), 24 new; median ask $210k → $205k is a mix effect of the pull, not a price drop ($/m² $868.68 → $865.38, −0.4%). Fincas 305 → 299. [data/history.json, data/market.json]"
+  },
+  {
+   "headline": "Your sale data point: $280k near Galerías / Viejo Santo Domingo, bank at 8.5%",
+   "detail": "13 houses mentioning Galerías / Viejo Santo Domingo ask $145k–280k (median $225k). A 231 m² furnished house near Galerías is posted 3 times (3 bd on 2 copies, 2 bd on 33327006) at $275–280k (32879139, 33164708, 33327006) — if that is the house, it closed at ask ($1,212/m²). At 8.5%, 20 years, 20% down ($224k loan) the payment is ≈$1,944/mo vs a median Santo Domingo 3-bd rent of $1,800 (n=226) → buying ≈ renting. Bank rates are falling for most credits (La Prensa, Nov 26 2026); I could not read the exact mortgage figure yet. Payment = estimate."
+  },
+  {
+   "headline": "Price moves: SJDS TreeCasa 4-bd $330k → $239k (−27.6%); Colonia Centroamérica 6-bd $115k → $90k",
+   "detail": "TreeCasa home 33095712 (170 m²) now $1,406/m² — 1.2% under the SJDS same-size median ($1,423, n=18): fair now, not cheap; its development asks $327k for a 141 m² presale. Bosques del Mar 4-bd now $189k on 3 of 5 copies. Up: Planes de Altamira 33321638 $155k → $350k (522 m², likely fixing a typo). Rentals: Edmundo Delgadillo cut a Carretera Sur house $1,700 → $850 and a Las Colinas apartment $1,000 → $575 (−50% / −43%: probably corrections)."
+  },
+  {
+   "headline": "Another source: Century 21 lists Altos de Santo Domingo at $1,088–1,411 per built m²",
+   "detail": "Century 21 Global: 4-bd 431 m² built / 663 m² lot $469k (MLS 29785, 2016, updated Feb 2025) and presale 4-bd 209 m² / 425 m² lot $295k (MLS 29634, updated Jun 2025). Both are older than our robot data — used only as a range for the Altos pick."
+  },
+  {
+   "headline": "Photos of exits: 494/495 kept since Dec 1 (353/353 today)",
+   "detail": "All-time 495/565 (87.6%) — 69 of the 70 gaps are the robot's Nov 30 first-day exits, not a new problem. The photo host is still blocked from my run (3 test loads refused), so I cannot test whether Encuentra24 deletes photos after removal."
+  },
+  {
+   "headline": "Lesson: the córdoba test needs a size floor",
+   "detail": "Flagging fincas >$100k/mz outside Managua caught 53, mostly small quintas (<5 mz) near Managua/Masaya that really are that expensive. Apply it only to fincas ≥5 mz: that leaves 4 suspects (Carretera Sur 17.6 mz $4.375M, Carretera Norte 10 mz $2.2M, Veracruz 5.1 mz $1M, Jinotega 8 mz $948k — the last is the 79-mz coffee finca with a wrong m²)."
+  },
+  {
+   "headline": "My record: 30 picks, 1 hit, 0 misses — hit rate 100% (only 1 pick has exited)",
+   "detail": "Only Villa Fontana $185k (32454725) left the market; 29 picks still active, 1 real sale logged (yours, issue #5), 0 ratings yet. Pick exit rate 3% vs market 4.3% — too early to grade."
+  }
+ ],
+ "watch": "Photos are fine (99.8% of exits since Dec 1 keep one). This week: do the 3 Galerías posts ($275–280k, 231 m²) disappear? If yes, your contact's $280k closing = asking price → our first negotiation-gap data point (0%). And does Solórzano come back under new ids — I will match against pulled.json.",
+ "filet": [],
+ "scan": {
+  "reviewed": 93,
+  "new": 93,
+  "filete": 2,
+  "sources": [
+   "encuentra24",
+   "century21global.com"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "Mortgage rates: confirm R's 8.5%",
+   "why": "R reports a bank financing a $280k house at 8.5%; the buy-vs-rent math depends on it.",
+   "found": "La Prensa (Nov 26 2026): rates are falling for most bank credit lines; the article and BCN rate PDF could not be read from my run. BAC Credomatic publishes mortgage conditions (Jan 2025 PDF). At 8.5%/20 yrs/20% down, $280k = ≈$1,944/mo.",
+   "next": "Read BCN 'tasa particulares vigente' / SIBOIF tables for the USD housing rate by bank; compare BAC, Banpro, LAFISE, Ficohsa.",
+   "sources": [
+    "https://www.laprensani.com/2026/11/26/economia/3816754-se-abaratan-las-tasas-de-interes-de-la-gran-mayoria-de-los-creditos-de-los-bancos-en-nicaragua",
+    "https://www.bcn.gob.ni/sites/default/files/tasa_particulares_vigente.pdf",
+    "https://www.baccredomatic.com/sites/default/files/2025-02/NI_Condiciones_de_Financiamiento_Hipoteca_31_enero_2025.pdf"
+   ]
+  },
+  {
+   "topic": "Colonia Centroamérica 10-bd: $120k vs $290k twin",
+   "why": "The orphanage pick 32598830 may be the same 315 m² house as 31379152 at $290k.",
+   "found": "Both 314.9–315 m², 10 bd; $120k has 3 baths (REAL ESTATE AGENT Bienes Raices), $290k has 6 baths + '3 apartments' (Elio Antonio Perez Molina).",
+   "next": "Compare titles/fields again tomorrow, watch for price edits, and list questions for the agents.",
+   "sources": [
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "Galerías cluster = R's sale?",
+   "why": "A real closing price vs ask is the gold data the playbook asks for.",
+   "found": "3 posts of a 231 m² furnished house near Galerías at $275–280k (3 bd ×2, 2 bd ×1) (32879139, 33164708, 33327006); area asks $145–280k (median $225k, n=13).",
+   "next": "Check daily if these 3 exit together; if yes, log as a 0% gap in KNOWLEDGE (price/date/source only).",
+   "sources": [
+    "data/market.json"
+   ]
+  }
+ ],
+ "run": {
+  "type": "scheduled",
+  "data_updated": "2026-12-04T09:23:38.934Z",
+  "note": "Robot data + web search (Century 21, La Prensa). Issue #5 (R's sale data) answered. Nothing new qualified for Filé Mignon today."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, revisé 93 nuevos, 2 pasaron Filete. Salieron 353 anuncios, pero 315 fueron dos agentes retirando todo su inventario (Solórzano 302, Cristopher Valle 13) — no ventas; el retiro de Carlos Ramos de ayer ya volvió. Mejor precio: Altos de Santo Domingo, 5 hab. con piscina, 520 m², $389k \"GANGA\" (31% bajo el $/m² de Santo Domingo del mismo tamaño). Tu venta de $280k cerca de Galerías es el tope de lo que pide esa zona ($145k–280k, mediana $225k).",
+   "deals": [
+    {
+     "id": "33343014",
+     "title": "Casa esquinera en Altos de Santo Domingo — 5 hab. / 4–4.5 baños, piscina, 520 m²",
+     "metric": "$748/m² construido (lote 659 m²): 30.7% bajo casas del mismo tamaño en Santo Domingo (mediana $1,080/m², n=37 de 416–650 m², sin duplicados); 33.2% bajo la banda ½–2× ($1,119, n=158). El robot la clasifica en 'Ciudad Managua' (mediana mismo tamaño $729/m², n=81 → 2.6% arriba) — la comparo con Santo Domingo porque el título la ubica en Altos de Santo Domingo",
+     "value": "Comparables (rango intercuartil $980–1,201/m²) $510k–625k · terreno+construcción $246k–392k (terreno $89.8/m² × 659 + $450–800/m² × 520 × 0.8 — estimado) · Century 21 en Altos de Santo Domingo: $469k por 431 m² construidos ($1,088/m²), preventa $295k por 209 m² ($1,411/m²)",
+     "why": "Copia nueva hoy con \"¡GANGA!\" en el título; la copia del buscador de la dirección del anuncio 32778181 aún dice \"us-399-000\" y hoy dice $389k → probablemente rebajó de $399k antes del 30 de nov (otras dos copias siguen en $399k). 520 m² construidos en lote de 659 m², con piscina, en el tope del costo de reposición pero muy por debajo de los comparables de Santo Domingo.",
+     "bear": "Una sola casa publicada 4 veces ($389k ×2, $399k ×2, tres agencias) desde al menos el 30 de nov sin venderse. A $389k está en la parte alta de terreno+construcción ($246k–392k), así que el 'descuento' es frente a precios pedidos inflados de Santo Domingo, no frente a lo que cuesta construirla.",
+     "verify": [
+      "Confirma 520 m² construidos / 659 m² de lote (m², no varas²) y antigüedad",
+      "Escritura inscrita + libertad de gravamen + solvencia municipal",
+      "Pregunta a las 3 agencias: ¿acepta el dueño una oferta bajo $389k?"
+     ]
+    },
+    {
+     "id": "32524831",
+     "title": "Bosques del Mar (Sea Forests), Playa Marsella — 4 hab. / 2.5 baños, 229 m², amueblada",
+     "metric": "Rebaja hoy en esta copia $219k → $189k (−13.7%); $825/m² = 27% bajo casas del mismo tamaño en SJDS ($1,130/m², n=23 de 183–286 m²); dentro del desarrollo: 3 hab. 120 m² $165k ($1,375/m²), 3 hab. $190k, otra de 4 hab. $299k",
+     "value": "Comparable del desarrollo $1,375/m² → $315k · vecina de 4 hab. $299k · lote ~527–557 m² (según las copias en 'playa')",
+     "why": "$189k ya está en 3 de 5 copias (dos publicaciones nuevas desde el 2–3 de dic y esta rebajada hoy), así que es el precio del dueño, no un error de un agente. Una casa amueblada de 4 hab. cerca de Playa Marsella por lo que cuestan las de 3 hab. del desarrollo.",
+     "bear": "Las rentas de largo plazo en SJDS son pocas y bajas (3 hab. $400–750/mes) → ~0.4% al mes = rojo en la regla del 1%; solo funciona como renta vacacional o para vivir. Dos copias siguen en $219k — el dueño puede estar probando un precio más bajo, y la casa lleva meses publicada.",
+     "verify": [
+      "Cuota de HOA y fuente de agua (pozo/ENACAL) de Bosques del Mar",
+      "Escritura inscrita + catastro (no derechos), acceso legal",
+      "¿Cuál de los 5 agentes tiene la exclusiva y es $189k el precio final?"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "32598830",
+     "title": "Colonia Centroamérica — 10 hab. / 3 baños, 314.9 m²",
+     "metric": "$12k por habitación; $381/m² vs mediana de Colonia Centroamérica ~$715/m² (n=16 con m²) — 47% abajo, que es >35% = sospechoso hasta verificar. Por precio (tu regla ≤$180k): 12% sobre la mediana del barrio $107k (n=19, sin duplicados)",
+     "value": "10 habitaciones en un barrio céntrico y consolidado (cerca de la Rotonda Centroamérica/Metrocentro) al precio de una casa de 2 hab. · una casa de 315 m² y 10 hab./6 baños en la misma colonia pide $290k (31379152, 'casa principal + 3 apartamentos')",
+     "why": "Diez habitaciones en un barrio céntrico de clase media: sin construir, cabe un hogar para 15–20 niños más personal, cerca de escuelas, hospitales y buses.",
+     "bear": "Solo 3 baños para 10 habitaciones (formato de cuartería), y la gemela de 10 hab. a $290k sugiere un error de precio ($120k vs $290k) o una casa deteriorada. Las casas viejas de Managua suelen necesitar techo y tuberías.",
+     "verify": [
+      "¿Es la misma casa que 31379152 ($290k)? Pregunta a ambos agentes",
+      "Estado: techo, cableado, tuberías; m² construidos vs lote",
+      "Escritura inscrita + libertad de gravamen + catastro"
+     ]
+    },
+    {
+     "id": "33188836",
+     "title": "Colonia Centroamérica, a 50 m de la calle principal — 6 hab. / 4 baños, 193.87 m²",
+     "metric": "Rebaja hoy $115k → $90k (−21.7%); 16% bajo la mediana del barrio $107k (n=19, sin duplicados); $15k por habitación",
+     "value": "La misma casa publicada por Valentina (33195491) sigue en $115k como 4 hab./2 baños · rango intercuartil del barrio $90k–121k",
+     "why": "Una rebaja real hoy en un barrio céntrico; 6 habitaciones y 4 baños es un formato usable para un hogar pequeño (8–10 niños + 1 cuidadora) por menos de $100k.",
+     "bear": "6 habitaciones en 194 m² son cuartos pequeños; la otra copia dice 4 hab./2 baños, así que el 6/4 puede incluir cuartos adaptados. A 50 m de una calle principal = ruido de tráfico.",
+     "verify": [
+      "Número real de habitaciones/baños (6/4 o 4/2) y m² construidos",
+      "Escritura + solvencia municipal",
+      "Visita: ruido de la calle y drenaje en invierno"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "29421673",
+     "title": "Finca de café en Las Esquinas, Carazo — 114.5 mz",
+     "metric": "$1,886/mz (800,000 m² = 114.5 mz): 38% bajo la banda nacional de 100+ mz ($3,060/mz, n=30, tras corregir 5 anuncios con precio por manzana; $2,620 sin corregir) y 24% bajo las otras 3 fincas de 100+ mz con la misma ubicación en el robot",
+     "value": "Comparables de la banda ≈ $350k · valor productivo: desconocido (rendimiento del café y estado de la sombra no están en el anuncio)",
+     "why": "Un bloque grande en la parte fresca de Carazo, a 1 hora de Managua, a precio de llano ganadero; tierra de café + pasto cerca de la Meseta rara vez está tan barata por manzana.",
+     "bear": "ID 29.4M = anuncio de hace varios años, con código de agencia (Aurora), sin agua, camino ni altura en el título; el café viejo con roya muchas veces solo vale la tierra.",
+     "verify": [
+      "¿Sigue en venta? (ID de hace años)",
+      "Fuente de agua, camino en invierno, pendiente",
+      "Escritura (no reforma agraria) + catastro"
+     ]
+    },
+    {
+     "id": "22387409",
+     "title": "Finca ganadera a 20 min de Acoyapa, Chontales — 500.9 mz a US$2,000/mz",
+     "metric": "$2,000/mz (el robot muestra $2,000 porque el anuncio da el precio por manzana; 3,500,000 m² = 500.9 mz → ≈$1.0M total): 35% bajo la banda corregida de 100+ mz ($3,060) y 37% bajo las 1,000 mz de Muy Muy sobre el Río Grande ($3,194/mz)",
+     "value": "Primer referente real de $/mz en Chontales: tierra ganadera grande ≈ $2,000/mz vs $7,928/mz de la finca de 21 mz en Juigalpa que te mostré ayer",
+     "why": "Chontales es el corazón ganadero; a $2,000/mz esto es lo que cuesta allá una base grande de leche/carne, y deja la finca de Juigalpa de ayer como cara.",
+     "bear": "ID 22.4M = probablemente de hace 5+ años; el precio puede estar desactualizado. $1M está muy por encima del presupuesto del orfanato — úsala como referente, o pregunta si venden una parte de 50–100 mz.",
+     "verify": [
+      "¿Sigue disponible y a qué $/mz?",
+      "Agua (ríos/quebradas), camino en invierno",
+      "Escritura + sin invasiones/precaristas"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Salieron 353 anuncios — 315 (89%) fueron dos agentes dejando el portal, no ventas",
+     "detail": "Solórzano Bienes Raíces retiró 302 anuncios (108 casas en renta, 80 casas, 53 locales, 25 terrenos; le queda 1 activo) y Cristopher Valle 13 (4 fincas, 6 terrenos, 3 casas, 1 edificio en Matagalpa; le quedan 0). Salidas reales ≈38. Corrección: el 'retiro' de Carlos Ramos de ayer fue temporal — 98 de sus anuncios volvieron hoy con los mismos IDs (solo siguen fuera los 45 de INVERNIC), así que una salida masiva de un día queda 'pendiente' hasta el día 2. Casas 5,410 → 5,369 (−0.8%), 24 nuevas; la mediana de $210k → $205k es efecto de mezcla del retiro, no una baja de precio ($/m² $868.68 → $865.38, −0.4%). Fincas 305 → 299. [data/history.json, data/market.json]"
+    },
+    {
+     "headline": "Tu dato de venta: $280k cerca de Galerías / Viejo Santo Domingo, banco al 8.5%",
+     "detail": "13 casas que mencionan Galerías / Viejo Santo Domingo piden $145k–280k (mediana $225k). Una casa amueblada de 231 m² cerca de Galerías está publicada 3 veces (3 hab. en 2 copias, 2 hab. en 33327006) a $275–280k (32879139, 33164708, 33327006) — si es esa casa, cerró al precio pedido ($1,212/m²). Al 8.5%, 20 años, 20% de prima (préstamo $224k) la cuota es ≈$1,944/mes vs una renta mediana de 3 hab. en Santo Domingo de $1,800 (n=226) → comprar ≈ rentar. Las tasas bancarias bajan para la mayoría de créditos (La Prensa, 26 nov 2026); todavía no pude leer la cifra exacta de hipotecas. Cuota = estimado."
+    },
+    {
+     "headline": "Movimientos: TreeCasa en SJDS 4 hab. $330k → $239k (−27.6%); Colonia Centroamérica 6 hab. $115k → $90k",
+     "detail": "La casa TreeCasa 33095712 (170 m²) queda en $1,406/m² — 1.2% bajo la mediana de SJDS del mismo tamaño ($1,423, n=18): justa ahora, no barata; su desarrollo pide $327k por una preventa de 141 m². Bosques del Mar 4 hab. ya en $189k en 3 de 5 copias. Al alza: Planes de Altamira 33321638 $155k → $350k (522 m², probablemente corrigiendo un error). Rentas: Edmundo Delgadillo bajó una casa en Carretera Sur $1,700 → $850 y un apartamento en Las Colinas $1,000 → $575 (−50% / −43%: probablemente correcciones)."
+    },
+    {
+     "headline": "Otra fuente: Century 21 lista Altos de Santo Domingo a $1,088–1,411 por m² construido",
+     "detail": "Century 21 Global: 4 hab. 431 m² construidos / 663 m² de lote $469k (MLS 29785, 2016, actualizado feb 2025) y preventa 4 hab. 209 m² / 425 m² de lote $295k (MLS 29634, actualizado jun 2025). Ambos son más viejos que los datos del robot — solo los uso como rango para la casa de Altos."
+    },
+    {
+     "headline": "Fotos de las salidas: 494/495 conservadas desde el 1 de dic (353/353 hoy)",
+     "detail": "Total histórico 495/565 (87.6%) — 69 de los 70 faltantes son salidas del primer día del robot (30 nov), no un problema nuevo. El servidor de fotos sigue bloqueado para mí (3 pruebas rechazadas), así que no puedo comprobar si Encuentra24 borra las fotos al retirar el anuncio."
+    },
+    {
+     "headline": "Lección: la prueba de córdobas necesita un tamaño mínimo",
+     "detail": "Marcar fincas >$100k/mz fuera de Managua atrapó 53, casi todas quintas pequeñas (<5 mz) cerca de Managua/Masaya que de verdad cuestan eso. Aplícala solo a fincas ≥5 mz: quedan 4 sospechosas (Carretera Sur 17.6 mz $4.375M, Carretera Norte 10 mz $2.2M, Veracruz 5.1 mz $1M, Jinotega 8 mz $948k — esta última es la finca de café de 79 mz con m² equivocados)."
+    },
+    {
+     "headline": "Mi récord: 30 picks, 1 acierto, 0 fallos — 100% (solo 1 pick ha salido)",
+     "detail": "Solo la de Villa Fontana a $185k (32454725) salió del mercado; 29 picks siguen activos, 1 venta real registrada (la tuya, issue #5), 0 calificaciones todavía. Salida de mis picks 3% vs mercado 4.3% — muy pronto para calificar."
+    }
+   ],
+   "watch": "Las fotos están bien (99.8% de las salidas desde el 1 de dic conservan una). Esta semana: ¿desaparecen las 3 publicaciones de Galerías ($275–280k, 231 m²)? Si sí, el cierre de $280k de tu conocido = precio pedido → nuestro primer dato de margen de negociación (0%). Y ¿vuelve Solórzano con IDs nuevos? — lo compararé con pulled.json.",
+   "prep": [
+    {
+     "topic": "Tasas hipotecarias: confirmar tu 8.5%",
+     "why": "Me dices que un banco financió una casa de $280k al 8.5%; la cuenta de comprar vs rentar depende de eso.",
+     "found": "La Prensa (26 nov 2026): bajan las tasas de la mayoría de créditos bancarios; no pude leer el artículo ni el PDF de tasas del BCN desde mi corrida. BAC Credomatic publica condiciones de hipoteca (PDF ene 2025). Al 8.5%/20 años/20% de prima, $280k = ≈$1,944/mes.",
+     "next": "Leer 'tasa particulares vigente' del BCN / tablas de SIBOIF para la tasa de vivienda en US$ por banco; comparar BAC, Banpro, LAFISE, Ficohsa."
+    },
+    {
+     "topic": "Colonia Centroamérica 10 hab.: $120k vs gemela de $290k",
+     "why": "La opción de orfanato 32598830 puede ser la misma casa de 315 m² que 31379152 a $290k.",
+     "found": "Ambas de 314.9–315 m² y 10 hab.; la de $120k tiene 3 baños (REAL ESTATE AGENT Bienes Raices), la de $290k 6 baños + '3 apartamentos' (Elio Antonio Perez Molina).",
+     "next": "Comparar títulos/campos mañana, vigilar cambios de precio y preparar preguntas para los agentes."
+    },
+    {
+     "topic": "¿El grupo de Galerías = tu venta?",
+     "why": "Un precio real de cierre vs el pedido es el dato de oro que pide el manual.",
+     "found": "3 publicaciones de una casa amueblada de 231 m² cerca de Galerías a $275–280k (3 hab. ×2, 2 hab. ×1) (32879139, 33164708, 33327006); la zona pide $145–280k (mediana $225k, n=13).",
+     "next": "Revisar cada día si las 3 salen juntas; si sí, registrar un margen de 0% en KNOWLEDGE (solo precio/fecha/fuente)."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, revisei 93 novos, 2 passaram no Filete. Saíram 353 anúncios, mas 315 foram dois corretores retirando todo o estoque (Solórzano 302, Cristopher Valle 13) — não vendas; a retirada de Carlos Ramos de ontem já voltou. Melhor preço: Altos de Santo Domingo, 5 quartos com piscina, 520 m², $389k \"GANGA\" (31% abaixo do $/m² de Santo Domingo do mesmo tamanho). Sua venda de $280k perto da Galerías é o topo do que essa região pede ($145k–280k, mediana $225k).",
+   "deals": [
+    {
+     "id": "33343014",
+     "title": "Casa de esquina em Altos de Santo Domingo — 5 quartos / 4–4,5 banheiros, piscina, 520 m²",
+     "metric": "$748/m² construído (lote 659 m²): 30,7% abaixo de casas do mesmo tamanho em Santo Domingo (mediana $1.080/m², n=37 de 416–650 m², sem duplicatas); 33,2% abaixo da faixa ½–2× ($1.119, n=158). O robô a classifica em 'Ciudad Managua' (mediana mesmo tamanho $729/m², n=81 → 2,6% acima) — comparo com Santo Domingo porque o título a coloca em Altos de Santo Domingo",
+     "value": "Comparáveis (intervalo interquartil $980–1.201/m²) $510k–625k · terreno+construção $246k–392k (terreno $89,8/m² × 659 + $450–800/m² × 520 × 0,8 — estimativa) · Century 21 em Altos de Santo Domingo: $469k por 431 m² construídos ($1.088/m²), pré-venda $295k por 209 m² ($1.411/m²)",
+     "why": "Cópia nova hoje com \"¡GANGA!\" no título; a cópia do buscador do endereço do anúncio 32778181 ainda diz \"us-399-000\" e hoje diz $389k → provavelmente baixou de $399k antes de 30 de nov (outras duas cópias seguem a $399k). 520 m² construídos em lote de 659 m², com piscina, no topo do custo de reposição mas bem abaixo dos comparáveis de Santo Domingo.",
+     "bear": "Uma só casa anunciada 4 vezes ($389k ×2, $399k ×2, três imobiliárias) desde pelo menos 30 de nov sem vender. A $389k está na parte alta de terreno+construção ($246k–392k), então o 'desconto' é frente a preços pedidos inflados de Santo Domingo, não frente ao custo de construir.",
+     "verify": [
+      "Confirme 520 m² construídos / 659 m² de lote (m², não varas²) e idade",
+      "Escritura inscrita + libertad de gravamen + solvencia municipal",
+      "Pergunte às 3 imobiliárias: o dono aceita oferta abaixo de $389k?"
+     ]
+    },
+    {
+     "id": "32524831",
+     "title": "Bosques del Mar (Sea Forests), Playa Marsella — 4 quartos / 2,5 banheiros, 229 m², mobiliada",
+     "metric": "Redução hoje nesta cópia $219k → $189k (−13,7%); $825/m² = 27% abaixo de casas do mesmo tamanho em SJDS ($1.130/m², n=23 de 183–286 m²); dentro do condomínio: 3 quartos 120 m² $165k ($1.375/m²), 3 quartos $190k, outra de 4 quartos $299k",
+     "value": "Comparável do condomínio $1.375/m² → $315k · vizinha de 4 quartos $299k · lote ~527–557 m² (pelas cópias em 'playa')",
+     "why": "$189k já está em 3 de 5 cópias (dois anúncios novos desde 2–3 de dez e este reduzido hoje), então é o preço do dono, não erro de um corretor. Uma casa mobiliada de 4 quartos perto da Playa Marsella pelo preço das de 3 quartos do condomínio.",
+     "bear": "Aluguéis de longo prazo em SJDS são poucos e baixos (3 quartos $400–750/mês) → ~0,4% ao mês = vermelho na regra de 1%; só funciona como aluguel de temporada ou para morar. Duas cópias seguem a $219k — o dono pode estar testando um preço menor, e a casa está anunciada há meses.",
+     "verify": [
+      "Taxa de condomínio (HOA) e fonte de água (poço/ENACAL) de Bosques del Mar",
+      "Escritura inscrita + catastro (não direitos), acesso legal",
+      "Qual dos 5 corretores tem a exclusividade e $189k é o preço final?"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "32598830",
+     "title": "Colonia Centroamérica — 10 quartos / 3 banheiros, 314,9 m²",
+     "metric": "$12k por quarto; $381/m² vs mediana da Colonia Centroamérica ~$715/m² (n=16 com m²) — 47% abaixo, ou seja >35% = suspeito até verificar. Por preço (sua regra ≤$180k): 12% acima da mediana do bairro $107k (n=19, sem duplicatas)",
+     "value": "10 quartos num bairro central e consolidado (perto da Rotonda Centroamérica/Metrocentro) pelo preço de uma casa de 2 quartos · uma casa de 315 m² e 10 quartos/6 banheiros na mesma colônia pede $290k (31379152, 'casa principal + 3 apartamentos')",
+     "why": "Dez quartos num bairro central de classe média: sem construir, cabe um lar para 15–20 crianças mais equipe, perto de escolas, hospitais e ônibus.",
+     "bear": "Só 3 banheiros para 10 quartos (formato de pensão), e a gêmea de 10 quartos a $290k sugere erro de preço ($120k vs $290k) ou casa deteriorada. Casas antigas de Manágua costumam precisar de telhado e encanamento.",
+     "verify": [
+      "É a mesma casa que 31379152 ($290k)? Pergunte aos dois corretores",
+      "Estado: telhado, fiação, encanamento; m² construídos vs lote",
+      "Escritura inscrita + libertad de gravamen + catastro"
+     ]
+    },
+    {
+     "id": "33188836",
+     "title": "Colonia Centroamérica, a 50 m da rua principal — 6 quartos / 4 banheiros, 193,87 m²",
+     "metric": "Redução hoje $115k → $90k (−21,7%); 16% abaixo da mediana do bairro $107k (n=19, sem duplicatas); $15k por quarto",
+     "value": "A mesma casa anunciada pela Valentina (33195491) segue a $115k como 4 quartos/2 banheiros · intervalo interquartil do bairro $90k–121k",
+     "why": "Uma redução real hoje num bairro central; 6 quartos e 4 banheiros é um formato usável para um lar pequeno (8–10 crianças + 1 cuidadora) por menos de $100k.",
+     "bear": "6 quartos em 194 m² são quartos pequenos; a outra cópia diz 4 quartos/2 banheiros, então o 6/4 pode incluir cômodos adaptados. A 50 m de uma rua principal = barulho de trânsito.",
+     "verify": [
+      "Número real de quartos/banheiros (6/4 ou 4/2) e m² construídos",
+      "Escritura + solvencia municipal",
+      "Visita: barulho da rua e drenagem na época de chuva"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "29421673",
+     "title": "Fazenda de café em Las Esquinas, Carazo — 114,5 mz",
+     "metric": "$1.886/mz (800.000 m² = 114,5 mz): 38% abaixo da faixa nacional de 100+ mz ($3.060/mz, n=30, após corrigir 5 anúncios com preço por manzana; $2.620 sem corrigir) e 24% abaixo das outras 3 fazendas de 100+ mz com a mesma localização no robô",
+     "value": "Comparáveis da faixa ≈ $350k · valor produtivo: desconhecido (produtividade do café e estado da sombra não estão no anúncio)",
+     "why": "Um bloco grande na parte fresca de Carazo, a 1 hora de Manágua, a preço de planície de gado; terra de café + pasto perto da Meseta raramente é tão barata por manzana.",
+     "bear": "ID 29,4M = anúncio de vários anos atrás, com código de imobiliária (Aurora), sem água, estrada ou altitude no título; café velho com ferrugem (roya) muitas vezes só vale a terra.",
+     "verify": [
+      "Ainda está à venda? (ID de anos atrás)",
+      "Fonte de água, estrada na época de chuva, declive",
+      "Escritura (não reforma agrária) + catastro"
+     ]
+    },
+    {
+     "id": "22387409",
+     "title": "Fazenda de gado a 20 min de Acoyapa, Chontales — 500,9 mz a US$2.000/mz",
+     "metric": "$2.000/mz (o robô mostra $2.000 porque o anúncio dá o preço por manzana; 3.500.000 m² = 500,9 mz → ≈$1,0M total): 35% abaixo da faixa corrigida de 100+ mz ($3.060) e 37% abaixo das 1.000 mz de Muy Muy no Río Grande ($3.194/mz)",
+     "value": "Primeira referência real de $/mz em Chontales: terra de gado grande ≈ $2.000/mz vs $7.928/mz da fazenda de 21 mz em Juigalpa que te mostrei ontem",
+     "why": "Chontales é o coração da pecuária; a $2.000/mz isso é o que custa lá uma base grande de leite/corte, e mostra que a fazenda de Juigalpa de ontem é cara.",
+     "bear": "ID 22,4M = provavelmente de 5+ anos atrás; o preço pode estar desatualizado. $1M está muito acima do orçamento do orfanato — use como referência, ou pergunte se vendem uma parte de 50–100 mz.",
+     "verify": [
+      "Ainda disponível e a que $/mz?",
+      "Água (rios/córregos), estrada na época de chuva",
+      "Escritura + sem invasões"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Saíram 353 anúncios — 315 (89%) foram dois corretores deixando o portal, não vendas",
+     "detail": "Solórzano Bienes Raíces retirou 302 anúncios (108 casas para alugar, 80 casas, 53 lojas, 25 terrenos; resta 1 ativo) e Cristopher Valle 13 (4 fazendas, 6 terrenos, 3 casas, 1 prédio em Matagalpa; restam 0). Saídas reais ≈38. Correção: a 'retirada' de Carlos Ramos de ontem foi temporária — 98 anúncios dele voltaram hoje com os mesmos IDs (só os 45 da INVERNIC seguem fora), então uma saída em massa de um dia fica 'pendente' até o dia 2. Casas 5.410 → 5.369 (−0,8%), 24 novas; a mediana de $210k → $205k é efeito de composição da retirada, não queda de preço ($/m² $868,68 → $865,38, −0,4%). Fazendas 305 → 299. [data/history.json, data/market.json]"
+    },
+    {
+     "headline": "Seu dado de venda: $280k perto da Galerías / Viejo Santo Domingo, banco a 8,5%",
+     "detail": "13 casas que mencionam Galerías / Viejo Santo Domingo pedem $145k–280k (mediana $225k). Uma casa mobiliada de 231 m² perto da Galerías está anunciada 3 vezes (3 quartos em 2 cópias, 2 em 33327006) a $275–280k (32879139, 33164708, 33327006) — se for essa casa, fechou pelo preço pedido ($1.212/m²). A 8,5%, 20 anos, 20% de entrada (empréstimo $224k) a parcela é ≈$1.944/mês vs um aluguel mediano de 3 quartos em Santo Domingo de $1.800 (n=226) → comprar ≈ alugar. Os juros bancários estão caindo na maioria dos créditos (La Prensa, 26 nov 2026); ainda não consegui ler o número exato de hipoteca. Parcela = estimativa."
+    },
+    {
+     "headline": "Movimentos: TreeCasa em SJDS 4 quartos $330k → $239k (−27,6%); Colonia Centroamérica 6 quartos $115k → $90k",
+     "detail": "A casa TreeCasa 33095712 (170 m²) fica em $1.406/m² — 1,2% abaixo da mediana de SJDS do mesmo tamanho ($1.423, n=18): justa agora, não barata; o empreendimento pede $327k por uma pré-venda de 141 m². Bosques del Mar 4 quartos já a $189k em 3 de 5 cópias. Alta: Planes de Altamira 33321638 $155k → $350k (522 m², provavelmente corrigindo um erro). Aluguéis: Edmundo Delgadillo baixou uma casa na Carretera Sur $1.700 → $850 e um apartamento em Las Colinas $1.000 → $575 (−50% / −43%: provavelmente correções)."
+    },
+    {
+     "headline": "Outra fonte: Century 21 lista Altos de Santo Domingo a $1.088–1.411 por m² construído",
+     "detail": "Century 21 Global: 4 quartos 431 m² construídos / 663 m² de lote $469k (MLS 29785, 2016, atualizado fev 2025) e pré-venda 4 quartos 209 m² / 425 m² de lote $295k (MLS 29634, atualizado jun 2025). Ambos são mais antigos que os dados do robô — uso só como faixa para a casa de Altos."
+    },
+    {
+     "headline": "Fotos das saídas: 494/495 mantidas desde 1 de dez (353/353 hoje)",
+     "detail": "Total histórico 495/565 (87,6%) — 69 das 70 faltantes são saídas do primeiro dia do robô (30 nov), não um problema novo. O servidor de fotos continua bloqueado para mim (3 testes recusados), então não consigo verificar se a Encuentra24 apaga as fotos ao retirar o anúncio."
+    },
+    {
+     "headline": "Lição: o teste de córdobas precisa de tamanho mínimo",
+     "detail": "Marcar fazendas >$100k/mz fora de Manágua pegou 53, quase todas chácaras pequenas (<5 mz) perto de Manágua/Masaya que realmente custam isso. Aplique só a fazendas ≥5 mz: sobram 4 suspeitas (Carretera Sur 17,6 mz $4,375M, Carretera Norte 10 mz $2,2M, Veracruz 5,1 mz $1M, Jinotega 8 mz $948k — esta última é a fazenda de café de 79 mz com m² errado)."
+    },
+    {
+     "headline": "Meu placar: 30 picks, 1 acerto, 0 erros — 100% (só 1 pick saiu)",
+     "detail": "Só a de Villa Fontana a $185k (32454725) saiu do mercado; 29 picks seguem ativos, 1 venda real registrada (a sua, issue #5), 0 avaliações ainda. Saída dos meus picks 3% vs mercado 4,3% — cedo demais para avaliar."
+    }
+   ],
+   "watch": "As fotos estão bem (99,8% das saídas desde 1 de dez mantêm uma). Esta semana: os 3 anúncios da Galerías ($275–280k, 231 m²) somem? Se sim, o fechamento de $280k do seu conhecido = preço pedido → nosso primeiro dado de margem de negociação (0%). E a Solórzano volta com IDs novos? — vou comparar com pulled.json.",
+   "prep": [
+    {
+     "topic": "Juros de hipoteca: confirmar seus 8,5%",
+     "why": "Você diz que um banco financiou uma casa de $280k a 8,5%; a conta de comprar vs alugar depende disso.",
+     "found": "La Prensa (26 nov 2026): caem os juros da maioria dos créditos bancários; não consegui ler o artigo nem o PDF de taxas do BCN na minha execução. O BAC Credomatic publica condições de hipoteca (PDF jan 2025). A 8,5%/20 anos/20% de entrada, $280k = ≈$1.944/mês.",
+     "next": "Ler 'tasa particulares vigente' do BCN / tabelas da SIBOIF para a taxa de habitação em US$ por banco; comparar BAC, Banpro, LAFISE, Ficohsa."
+    },
+    {
+     "topic": "Colonia Centroamérica 10 quartos: $120k vs gêmea de $290k",
+     "why": "A opção de orfanato 32598830 pode ser a mesma casa de 315 m² que 31379152 a $290k.",
+     "found": "Ambas com 314,9–315 m² e 10 quartos; a de $120k tem 3 banheiros (REAL ESTATE AGENT Bienes Raices), a de $290k 6 banheiros + '3 apartamentos' (Elio Antonio Perez Molina).",
+     "next": "Comparar títulos/campos amanhã, acompanhar mudanças de preço e preparar perguntas para os corretores."
+    },
+    {
+     "topic": "O grupo da Galerías = sua venda?",
+     "why": "Um preço real de fechamento vs o pedido é o dado de ouro que o manual pede.",
+     "found": "3 anúncios de uma casa mobiliada de 231 m² perto da Galerías a $275–280k (3 quartos ×2, 2 ×1) (32879139, 33164708, 33327006); a região pede $145–280k (mediana $225k, n=13).",
+     "next": "Verificar todo dia se os 3 saem juntos; se sim, registrar margem de 0% no KNOWLEDGE (só preço/data/fonte)."
+    }
+   ]
+  }
+ }
+}
