@@ -827,7 +827,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-04-9';
+  const APP_VER = '2026-12-04-10';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -4316,6 +4316,22 @@ function lotOut(){
     <small class="b-m">${n} × ${kg} kg = ${n2(kg * n, 0)} kg en pie · precio de ${esc(fD(a.date))} · antes de comisión de subasta, flete y guía</small>`;
 }
 
+// ---- 🥛 Leche por región (pichinga de 40 L) ----
+const REG = ['Chontales','Boaco','Matagalpa','RACCS (Nueva Guinea, El Rama, La Cruz de Río Grande)','Río San Juan','Chinandega / León','Estelí / Nueva Segovia','Otra'];
+function milkCard(){
+  const M = (P && P.milk) || [], fx = (P && P.fx) || 36.6243;
+  let h = `<div class="b-card"><h3>🥛 Leche al productor · pichinga de 40 L</h3>${P && P.milk_hook ? `<div class="b-li">${esc(P.milk_hook)}</div>` : ''}`;
+  h += M.length ? `<table class="b-tb"><thead><tr><th>Región</th><th>C$/pichinga</th><th>C$/L · US$/L</th></tr></thead><tbody>${M.slice().sort((a, b) => (b.nio_pichinga || 0) - (a.nio_pichinga || 0)).map(m => { const l = m.nio_l || (m.nio_pichinga ? m.nio_pichinga / 40 : null);
+      return `<tr><td><b>${esc(m.region)}</b><small>${esc([m.where, m.buyer, m.season].filter(Boolean).join(' · '))}</small><small>${esc(m.date || '')} · ${m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.source || m.type || 'fuente')} ↗</a>` : esc(m.source || m.type || '')}${m.conf ? ' · ' + esc(m.conf) : ''}</small></td>
+        <td class="b-num">${n2(m.nio_pichinga, 0)}</td><td class="b-num">${n2(l, 2)}<small>$${n2(m.usd_l || (l ? l / fx : null), 3)}</small></td></tr>`; }).join('')}</tbody></table>`
+    : `<div class="b-empty">Todavía no hay un precio público reciente de la pichinga por región. The Buyer lo busca en cada corrida (Bolsagro, MAG, acopios, prensa). Si tú sabes el precio en una zona, repórtalo aquí abajo y The Buyer lo agrega.</div>`;
+  h += `<details style="margin-top:8px"><summary class="b-m" style="color:var(--acc);cursor:pointer">➕ Reportar un precio que yo sé</summary>
+    <select id="bMkR" class="b-in" style="margin-top:8px">${REG.map(r => `<option>${esc(r)}</option>`).join('')}</select>
+    <div class="b-row"><label>Lugar / acopio<input id="bMkW" class="b-in" placeholder="Ej: Camoapa, acopio de la ruta"></label><label>C$ por pichinga<input id="bMkP" class="b-in" inputmode="decimal" placeholder="Ej: 600"></label></div>
+    <div id="bMkO" class="b-m"></div><button class="b-btn" id="bMkS">Enviar a The Buyer</button></details></div>`;
+  return h;
+}
+
 function tabGanado(){
   const A = auctions(), ids = A.map(a => a.id); if (auc !== 'all' && !ids.includes(auc)) auc = 'all';
   let h = `<div class="b-hook"><small>🐂 Ganado · subastas y mataderos</small><p>${esc((P && ((P.tr && P.tr[lang()] && P.tr[lang()].cattle_hook) || P.cattle_hook)) || 'The Buyer trae cada semana los rangos de precio de las subastas de Nicaragua y de los mataderos, con Bolsagro como fuente principal.')}</p></div>`;
@@ -4325,6 +4341,7 @@ function tabGanado(){
   const M = (P && P.mataderos) || [];
   h += `<div class="b-card"><h3>🏭 Mataderos (precio en pie)</h3>` + (M.length ? `<table class="b-tb"><thead><tr><th>Planta</th><th>Categoría</th><th>${esc(uLbl())}</th></tr></thead><tbody>${M.map(m => `<tr><td><b>${esc(m.plant)}</b><small>${esc(m.date || '')}</small></td><td>${esc(m.cat || '')}</td><td class="b-num">${m.min === m.max || m.max == null ? n2(conv(m.min, m.unit || 'C$/kg'), uDec()) : n2(conv(m.min, m.unit || 'C$/kg'), uDec()) + '–' + n2(conv(m.max, m.unit || 'C$/kg'), uDec())}<small>${m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">fuente ↗</a>` : ''}</small></td></tr>`).join('')}</tbody></table>`
     : '<div class="b-empty">Todavía sin precios de mataderos publicados. The Buyer los busca en cada corrida (Bolsagro, plantas, CANICARNE, prensa).</div>') + '</div>';
+  h += milkCard();
   h += lotCalc(A);
   const C = (P && P.cattle_context) || []; if (C.length) h += `<div class="b-card"><h3>📰 Contexto</h3>${C.map(c => `<div class="b-li">• ${esc(c.text)} <small>${esc(c.date || '')}${c.url ? ` · <a href="${esc(c.url)}" target="_blank" rel="noopener">fuente ↗</a>` : ''}</small></div>`).join('')}</div>`;
   return h;
@@ -4390,6 +4407,8 @@ async function render(){
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; sv('buy.tab', tab); window.scrollTo(0, 0); render(); });
   box.querySelectorAll('[data-u]').forEach(b => b.onclick = () => { unit = b.dataset.u; sv('buy.unit', unit); render(); });
   box.querySelectorAll('[data-au]').forEach(b => b.onclick = () => { auc = b.dataset.au; sv('buy.auc', auc); render(); });
+  if ($('bMkP')) { const fx = (P && P.fx) || 36.6243; $('bMkP').oninput = () => { const v = +$('bMkP').value; $('bMkO').textContent = v ? `= C$${n2(v / 40, 2)}/L · US$${n2(v / 40 / fx, 3)}/L · C$${n2(v / 40 * 3.785, 1)}/galón` : ''; };
+    $('bMkS').onclick = () => { const v = +$('bMkP').value; if (!v) return; const r = $('bMkR').value, w = $('bMkW').value.trim(); issue('[Buyer] Leche ' + r + (w ? ' · ' + w : '') + ' C$' + v + '/pichinga', 'Reporte de R desde la app (sección Precios).\n\nRegión: ' + r + '\nLugar/acopio: ' + (w || '—') + '\nPrecio: C$' + v + ' por pichinga de 40 L (= C$' + (v / 40).toFixed(2) + '/L)\nFecha: ' + new Date().toISOString().slice(0, 10) + '\n\nAgrégalo a milk con type "reporte de R".'); }; }
   if ($('bLotK')) { ['bLotK','bLotKg','bLotN'].forEach(id => $(id).oninput = lotOut); lotOut(); }
   if ($('bFeed')) $('bFeed').onclick = () => { try { const st = JSON.parse(localStorage.getItem('feed.v2')); if (st) { st.scr = 'min'; localStorage.setItem('feed.v2', JSON.stringify(st)); } } catch(x) {} window.setSection('feed'); };
   $('bSend').onclick = () => { const q = $('bAsk').value.trim(); if (!q) return; issue(($('bUrg').checked ? '[URGENT]' : '') + '[Buyer] ' + q.slice(0, 80), q); };
@@ -4808,6 +4827,7 @@ Object.assign(I18N_EXACT, {'R∞ Precios':['R∞ Prices','R∞ Preços'],'Precio
 I18N_PHRASE.push(['Rangos de precios del','Price ranges for','Faixas de preço de'],['actualizado','updated','atualizado'],['lun y jue','Mon & Thu','seg e qui'],['prom','avg','méd'],['cabezas','head','cabeças'],['kg en pie','kg live weight','kg em pé'],['precio de','price from','preço de'],['antes de comisión de subasta, flete y guía','before auction fee, freight and permit','antes da comissão do leilão, frete e guia'],['confianza','confidence','confiança']);
 Object.assign(I18N_EXACT, {'Bolsagro':['Bolsagro','Bolsagro'],'Lo que significa para ti':['What it means for you','O que significa para você'],'Producto':['Product','Produto'],'Sin transcribir todavía.':['Not transcribed yet.','Ainda não transcrito.'],'Precios nacionales':['National prices','Preços nacionais'],'Precios internacionales':['International prices','Preços internacionais'],'Estadísticas':['Statistics','Estatísticas'],'Noticias':['News','Notícias']});
 I18N_PHRASE.push(['filas','rows','linhas'],['tablas','tables','tabelas'],['ant.','prev.','ant.']);
+Object.assign(I18N_EXACT, {'Leche al productor · pichinga de 40 L':['Farm-gate milk · 40 L pichinga (can)','Leite ao produtor · pichinga de 40 L'],'Región':['Region','Região'],'Reportar un precio que yo sé':['Report a price I know','Reportar um preço que eu sei'],'Lugar / acopio':['Place / collection center','Local / posto de coleta'],'C$ por pichinga':['C$ per pichinga','C$ por pichinga']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */

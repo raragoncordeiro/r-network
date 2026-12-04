@@ -88,6 +88,15 @@ Each run, write `data/agents/buyer/bcn.json` (same shape as `bolsagro.json`: `da
 | pnpcc | Plan Nacional de Producción 2026–2027 projections (carne, leche, queso, maíz; exports by product) | the official target to compare against actuals |
 Use it the same way as Bolsagro: BCN numbers go into `commodities` (beefexp, milkni, fx…), `take`, `tips` and the run's `hook`. BCN press releases and the president's speeches (bcn.gob.ni/sites/default/files/noticias/…) go to `news` with a 1-line "why it matters to R". Commit `bcn.json` with your other files (never the robot's `bcn/` folder).
 
+## 🥛 Leche al productor por región — precio de la pichinga de 40 L (R asked for it)
+Each run, find the farm-gate milk price **per pichinga (40 L)** by region: Chontales (Juigalpa, Santo Tomás, Acoyapa, Villa Sandino), Boaco (Camoapa, Teustepe), Matagalpa (Muy Muy, Matiguás, Río Blanco), RACCS (Nueva Guinea, El Rama, **La Cruz de Río Grande**), Río San Juan, Chinandega/León (**Aposentillo**), Estelí/Nueva Segovia. Sources: Bolsagro (pecuarios table + noticias), MAG, CANISLAC, plants/acopios (Centrolac, Parmalat/Lala, Eskimo, queseras salvadoreñas), press (La Prensa, Confidencial, 100% Noticias, Despacho 505, Canal 10/12), Facebook posts of acopios and cooperatives, and **R's own reports** (issues titled `[Buyer] Leche …` from the app's "Reportar precio" button → `type:"reporte de R"`, conf alta, never ask for names).
+Write it in prices.json:
+```json
+"milk":[{"region":"Chontales","where":"Juigalpa","date":"YYYY-MM-DD","nio_pichinga":0,"nio_l":0,"usd_l":0,"season":"verano|invierno","buyer":"acopio/planta/quesera","type":"oficial|prensa|acopio|reporte de R","source":"…","url":"…","conf":"alta|media|baja","note":"…"}],
+"milk_hook":"1–2 sentences: where the pichinga pays most this week, trend, verano/invierno effect"
+```
+Math: `nio_l = nio_pichinga / 40`, `usd_l = nio_l / fx`. If a source gives C$/galón, pichinga = galón × 10.567 (say so in note). Never invent: no recent price (≤ 45 days) → leave the region out and list it in `gaps`. Append every new price to `data/agents/buyer/milk_history.json` for the trend.
+
 ## 🌎 Commodities (R: "comodities generales") — every run
 Latest price, weekly % change and 1-year % change, with source/date, for the commodities that move R's costs and income:
 | id | commodity | typical source |
@@ -131,5 +140,5 @@ Never invent: if a number is not found with a source and date, leave that commod
    `v` only for items not in the app library (ids not in the table above) — use published feed tables (NRC/Feedipedia), cite in note. Text fields in Spanish (R's language), `tr.pt` for hook/tips.
 6. Spawn a separate subagent **"The Inspector"**: open every URL, check the price, date and unit match what you wrote (auction rows vs Bolsagro row by row), check the qq→kg and C$→US$ math (`usd_kg = usd / 45.36` for qq), JSON valid. Fix or drop.
 7. Learning: in `KNOWLEDGE.md` keep (a) the best sources per item and how often they update, (b) the supplier directory, (c) seasonal patterns. Append a row to `LOG.md`.
-8. Commit only `agents/buyer/` and `data/agents/buyer/` (prices.json, <today>.json, cattle_history.json, bolsagro.json, bolsagro_history.json, bcn.json — never the robot's `bolsagro/` or `bcn/` folders) (`Buyer: <today>`), `git pull --rebase`, push (retry once). Never edit index.html.
+8. Commit only `agents/buyer/` and `data/agents/buyer/` (prices.json, <today>.json, cattle_history.json, bolsagro.json, bolsagro_history.json, bcn.json, milk_history.json — never the robot's `bolsagro/` or `bcn/` folders) (`Buyer: <today>`), `git pull --rebase`, push (retry once). Never edit index.html.
 9. Finish with the hook in Spanish for R's notification.
