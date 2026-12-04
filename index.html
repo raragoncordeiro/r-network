@@ -569,7 +569,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
       <div><label>Plazo (años)</label><input class="rinput num" id="cfY" type="number" value="15"></div>
       <div><label>Gastos % de la renta</label><input class="rinput num" id="cfE" type="number" value="25"></div>
     </div>
-    <div id="cfOut"></div></div>
+    <div id="cfOut"></div><div id="cfExtra"></div></div>
   <div class="rc"><h3>🏗 Terreno + construir = ¿margen?</h3>
     <div class="grid2">
       <div><label>Costo construcción US$/m²</label><input class="rinput num" id="bCost" type="number"></div>
@@ -643,7 +643,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-03-1';
+  const APP_VER = '2026-12-03-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -2749,6 +2749,7 @@ function renderLoan(o){
     <div class="kv"><span>Retorno sobre tu prima</span><span class="num ${cls(coc)}">${pct(coc)} al año</span></div>
     <div class="kv"><span>Regla del 1% (renta ÷ precio)</span><span class="num">${(rent / offer * 100).toFixed(2)}% ${rent / offer >= 0.01 ? '✅' : ''}</span></div>
     ${extraBox(loan, cuota, cf)}`}
+    ${!rent || !ok ? (() => { const L0 = offer * (1 - cfg.minDown / 100), c0 = pmt(L0, cfg.rate, cfg.years); return extraBox(L0, c0, net - c0); })() : ''}
     ${rent ? loanMatrix(offer, net) : ''}
     <small class="mu">Estimado con precios pedidos y alquileres publicados en Encuentra24. No es asesoría financiera: confirma tasa, prima y renta real con el banco y un agente.</small></div>`;
   $('loanBox').querySelectorAll('[data-b]').forEach(b => b.onclick = () => { st.basis = b.dataset.b; renderLoan(o); });
@@ -2804,15 +2805,15 @@ function amort(L, rate, years, extra, lump){
   return {months: m, interest};
 }
 const ym = m => { const y = Math.floor(m / 12), r = m % 12; return (y ? y + (y === 1 ? ' año' : ' años') : '') + (y && r ? ' y ' : '') + (r ? r + (r === 1 ? ' mes' : ' meses') : '') || '0 meses'; };
-function extraBox(loan, cuota, cf){
+function extraBox(loan, cuota, cf, pre = 'ex'){
   if (!(loan > 0)) return '';
   const base = amort(loan, cfg.rate, cfg.years, 0, 0), x = amort(loan, cfg.rate, cfg.years, cfg.extra, cfg.lump);
   const savedM = base.months - x.months, savedI = base.interest - x.interest;
   const rows = [50, 100, 200, 300, 500].map(e => { const a = amort(loan, cfg.rate, cfg.years, e, cfg.lump);
     return `<tr><td>+${fmt$(e)}</td><td>${ym(a.months)}</td><td class="up">${fmt$(base.interest - a.interest)}</td><td class="${cf - e >= 0 ? '' : 'dn'}">${cf - e >= 0 ? '+' : '−'}${fmt$(Math.abs(cf - e))}</td></tr>`; }).join('');
   return `<div class="rc" style="margin-top:12px"><h3>⚡ Pagar un poco más</h3>
-    <div class="grid2"><div><label>Extra cada mes US$</label><input class="rinput num" id="exM" type="number" value="${cfg.extra}"></div>
-    <div><label>Abono único al inicio US$</label><input class="rinput num" id="exL" type="number" value="${cfg.lump}"></div></div>
+    <div class="grid2"><div><label>Extra cada mes US$</label><input class="rinput num" id="${pre}M" type="number" value="${cfg.extra}"></div>
+    <div><label>Abono único al inicio US$</label><input class="rinput num" id="${pre}L" type="number" value="${cfg.lump}"></div></div>
     <div class="kv"><span>Sin extra</span><span class="num">${ym(base.months)} · intereses ${fmt$(base.interest)}</span></div>
     <div class="kv"><span>Con extra</span><span class="num">${ym(x.months)} · intereses ${fmt$(x.interest)}</span></div>
     <div class="kv"><span><b>Terminas antes</b></span><span class="num up"><b>${ym(savedM)}</b></span></div>
@@ -3008,6 +3009,11 @@ function cashflow(){
     <div class="kv"><span><b>Cash flow mensual</b></span><span class="num big ${cf >= 0 ? 'up' : 'dn'}" style="font-size:20px;margin:0">${cf >= 0 ? '+' : '−'}${fmt$(Math.abs(cf))}</span></div>
     <div class="kv"><span>Retorno sobre tu prima (cash-on-cash)</span><span class="num ${cls(coc)}">${pct(coc)} al año</span></div>
     <div class="kv"><span>Regla del 1%</span><span class="num">${P ? (R / P * 100).toFixed(2) : '—'}% ${R / P >= 0.01 ? '✅' : ''}</span></div>`;
+  // ⚡ pagar extra al capital (principal) cada mes
+  const yrs = +$('cfY').value || cfg.years, rt0 = cfg.rate; cfg.rate = +$('cfI').value || rt0; const ycfg = cfg.years; cfg.years = yrs;
+  $('cfExtra').innerHTML = extraBox(loan, cuota, cf, 'tx'); cfg.rate = rt0; cfg.years = ycfg;
+  if ($('txM')) { $('txM').onchange = () => { cfg.extra = Math.max(0, +$('txM').value || 0); sv(RK.set, cfg); cashflow(); };
+    $('txL').onchange = () => { cfg.lump = Math.max(0, +$('txL').value || 0); sv(RK.set, cfg); cashflow(); }; }
 }
 ['cfP','cfR','cfD','cfI','cfY','cfE'].forEach(id => $(id).oninput = cashflow);
 function renderBuild(){
