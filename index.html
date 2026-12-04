@@ -119,6 +119,29 @@ body:not(.goals) #goalsApp{display:none!important}
 .g-q{display:flex;gap:6px}.g-q button{flex:1}
 .g-met{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
 input[type=range].g-rg{width:100%;accent-color:var(--acc)}
+/* ===== FORMULADOR (concentrados / núcleo) ===== */
+body.feed #netNav,body.feed .view,body.feed #saveTag,body.feed #upd{display:none!important}
+body:not(.feed) #feedApp{display:none!important}
+#feedApp{padding:4px 12px 40px}
+.f-box{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card);margin-bottom:12px}
+.f-h{font-size:12px;letter-spacing:1px;color:var(--mut);text-transform:uppercase;margin:0 0 8px;display:flex;justify-content:space-between;align-items:center}
+.f-ing{display:flex;align-items:center;gap:6px;padding:7px 0;border-bottom:1px solid var(--line)}
+.f-ing:last-child{border-bottom:none}
+.f-ing .nm{flex:1;min-width:0;font-size:14px;cursor:pointer}.f-ing .nm small{display:block;color:var(--mut);font-size:10px}
+.f-ing input{width:72px;padding:7px 6px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-size:15px;text-align:right}
+.f-ing.off{opacity:.45}.f-ing.lk input{border-color:var(--acc);font-weight:700}
+.f-lk,.f-on{flex:none;width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-size:15px;padding:0}
+.f-lk.on{background:var(--acc);border-color:var(--acc)}
+.f-pc{width:40px;text-align:right;font-size:11px;color:var(--mut)}
+.f-tg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:6px;align-items:center;font-size:13px;margin-bottom:6px}
+.f-tg input{width:100%;padding:7px 6px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-size:15px;text-align:right}
+.f-tg b{font-size:14px;text-align:right}.f-ok{color:var(--ok)}.f-bad{color:var(--late)}
+.f-big{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.f-big div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px;text-align:center}.f-big b{display:block;font-size:19px}.f-big span{font-size:10px;color:var(--mut)}
+.f-msg{font-size:13px;padding:9px 10px;border-radius:10px;margin-top:8px;border:1px solid var(--line);line-height:1.4}
+.f-msg.ok{border-color:var(--ok)}.f-msg.bad{border-color:var(--late)}
+.f-opt{width:100%;margin-top:4px;font-size:17px;padding:13px}
+.f-sum{font-size:12px;color:var(--mut);margin-top:6px;text-align:right}
 #drawer{position:fixed;inset:0;z-index:2000;display:none}
 #drawer .dim{position:absolute;inset:0;background:rgba(0,0,0,.6)}
 #drawer .pane{position:absolute;top:0;bottom:0;left:0;width:78%;max-width:300px;background:var(--card);padding:calc(20px + env(safe-area-inset-top)) 16px 20px;border-right:1px solid var(--line)}
@@ -458,10 +481,13 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 </nav>
 
 <!-- ===== R∞ REAL ESTATE: vistas ===== -->
+<div id="feedApp"></div>
+<div id="fSheet" style="position:fixed;inset:0;z-index:2100;display:none;background:rgba(0,0,0,.65)"><div class="g-sh" id="fSh"></div></div>
 <div id="goalsApp"></div>
 <div id="gSheet"><div class="g-sh" id="gSh"></div></div>
 <div id="drawer"><div class="dim"></div><div class="pane">
   <h2>R∞ WAR ROOM</h2>
+  <button class="item" data-sec="feed">🧪 <span>Formulador<small>Concentrado · núcleo · optimizador</small></span></button>
   <button class="item" data-sec="goals">🎯 <span>Goals 2027<small>Tus metas del año · progreso</small></span></button>
   <button class="item" data-sec="cmd">🧭 <span>Mi Equipo<small>The Chief · Broker · Scholar · Builder</small></span></button>
   <button class="item" data-sec="net">🤝 <span>Networking<small>Contactos, red, tareas</small></span></button>
@@ -643,7 +669,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-03-2';
+  const APP_VER = '2026-12-03-3';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -3175,11 +3201,12 @@ function setSection(sec){
   document.body.classList.toggle('arq', sec === 'arq');
   document.body.classList.toggle('cmd', sec === 'cmd');
   document.body.classList.toggle('goals', sec === 'goals');
+  document.body.classList.toggle('feed', sec === 'feed');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (typeof window.render === 'function') window.render();
 }
 window.setSection = setSection;
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
@@ -3188,7 +3215,7 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' ? v : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' ? v : 'net'; } catch(e) { return 'net'; } })());
 })();
 </script>
 <script>
@@ -3322,6 +3349,212 @@ function importG(){
 }
 window.goalsRender = render;
 if (document.body.classList.contains('goals')) render();
+})();
+</script>
+<script>
+/* ===== FORMULADOR — mezcla más barata que cumple la exigencia (programación lineal) ===== */
+(function(){
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const KEY = 'feed.v1';
+// nutrientes en % tal como se da (as fed). Valores de REFERENCIA: cámbialos por los tuyos.
+const NUT = [['pb','Proteína (PB)'],['ndt','Energía (NDT)'],['p','Fósforo (P)'],['ca','Calcio (Ca)']];
+const LIB = [
+  ['yuca','Yuca (harina/seca)',0.20,{pb:2.5,ndt:75,p:0.10,ca:0.15}],
+  ['maiz','Maíz molido',0.32,{pb:8.5,ndt:80,p:0.28,ca:0.03}],
+  ['semolina','Semolina de arroz',0.22,{pb:12,ndt:70,p:1.5,ca:0.10}],
+  ['trigo','Afrecho de trigo',0.28,{pb:15,ndt:68,p:1.0,ca:0.12}],
+  ['soya','Harina de soya 46%',0.58,{pb:46,ndt:81,p:0.65,ca:0.30}],
+  ['algodon','Harina de algodón',0.40,{pb:40,ndt:72,p:1.1,ca:0.18}],
+  ['melaza','Melaza',0.18,{pb:3,ndt:72,p:0.08,ca:0.80},0,10],
+  ['urea','Urea (46% N)',0.75,{pb:281,ndt:0,p:0,ca:0},0,1.5],
+  ['dcp','Fosfato dicálcico',1.10,{pb:0,ndt:0,p:18.5,ca:21}],
+  ['mcp','Fosfato monocálcico',1.30,{pb:0,ndt:0,p:21,ca:16}],
+  ['caco3','Carbonato de calcio',0.10,{pb:0,ndt:0,p:0,ca:38}],
+  ['sal','Sal blanca',0.15,{pb:0,ndt:0,p:0,ca:0}],
+  ['premix','Premezcla micro (Zn, Cu, Se, Co, I)',3.00,{pb:0,ndt:0,p:0,ca:0}]
+].map(([id,n,pr,v,mn,mx]) => ({id, n, pr, v, mn:mn ?? null, mx:mx ?? null}));
+// exigencia de referencia del concentrado según el animal (se ajusta al Excel de R)
+const ANIMALS = [
+  ['engorde','Novillo engorde',{pb:[12,null],ndt:[60,null]},1.0],
+  ['levante','Levante / desarrollo',{pb:[14,null],ndt:[62,null]},1.0],
+  ['lechera','Vaca lechera en producción',{pb:[16,null],ndt:[70,null]},3.0],
+  ['seca','Vaca seca / gestante',{pb:[12,null],ndt:[58,null]},1.0],
+  ['ternero','Ternero (creep feed)',{pb:[18,null],ndt:[72,null]},0.5],
+  ['nucleo','Núcleo mineral 12% P',{p:[12,null],ca:[null,null]},0.1],
+  ['libre','Libre (pongo yo los números)',{},1.0]
+];
+const AN = Object.fromEntries(ANIMALS.map(a => [a[0], a]));
+const newForm = (name, animal, on, kg, lock) => ({id:Date.now().toString(36) + Math.random().toString(36).slice(2,5), name, animal, batch:100, sack:45.4, intake:AN[animal][3], heads:100,
+  tg:JSON.parse(JSON.stringify(AN[animal][2])), rows:Object.fromEntries(on.map(id => [id, {kg:kg[id] || 0, lock:!!(lock && lock[id])}]))});
+function seed(){
+  const a = newForm('Concentrado engorde', 'engorde', ['yuca','maiz','semolina','soya','urea','melaza','sal','caco3'], {yuca:50}, {yuca:true});
+  const b = newForm('Núcleo mineral 12% P', 'nucleo', ['dcp','mcp','caco3','sal','premix'], {premix:2}, {premix:true});
+  return {ing:LIB, forms:[a,b], cur:a.id};
+}
+let S = (() => { try { const v = JSON.parse(localStorage.getItem(KEY)); return v && v.forms ? v : null; } catch(e) { return null; } })();
+const fresh = !S; if (!S) S = seed();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+const ING = () => Object.fromEntries(S.ing.map(i => [i.id, i]));
+const F = () => S.forms.find(f => f.id === S.cur) || S.forms[0];
+let msg = null, lastCost = null;
+
+// ---------- simplex de dos fases (mínimo costo) ----------
+function lp(c, A, b, t){
+  const m = A.length, n = c.length; A = A.map(r => r.slice()); b = b.slice(); t = t.slice();
+  for (let i = 0; i < m; i++) if (b[i] < 0) { A[i] = A[i].map(v => -v); b[i] = -b[i]; t[i] = t[i] === 'le' ? 'ge' : t[i] === 'ge' ? 'le' : 'eq'; }
+  let ns = 0, na = 0; t.forEach(x => { if (x !== 'eq') ns++; if (x !== 'le') na++; });
+  const N = n + ns + na, T = [], B = [], art = new Set(); let si = n, ai = n + ns;
+  for (let i = 0; i < m; i++) { const r = new Array(N + 1).fill(0); for (let j = 0; j < n; j++) r[j] = A[i][j]; r[N] = b[i];
+    if (t[i] === 'le') { r[si] = 1; B[i] = si++; } else { if (t[i] === 'ge') r[si++] = -1; r[ai] = 1; art.add(ai); B[i] = ai++; } T.push(r); }
+  const piv = (l, e) => { const p = T[l][e]; for (let k = 0; k <= N; k++) T[l][k] /= p; for (let i = 0; i < m; i++) if (i !== l) { const f = T[i][e]; if (Math.abs(f) > 1e-12) for (let k = 0; k <= N; k++) T[i][k] -= f * T[l][k]; } B[l] = e; };
+  const run = (C, ok) => { for (let it = 0; it < 5000; it++) { let e = -1;
+      for (let j = 0; j < N && e < 0; j++) { if (!ok(j) || B.includes(j)) continue; let r = C[j]; for (let i = 0; i < m; i++) r -= C[B[i]] * T[i][j]; if (r < -1e-9) e = j; }
+      if (e < 0) return true; let l = -1, best = Infinity;
+      for (let i = 0; i < m; i++) if (T[i][e] > 1e-9) { const q = T[i][N] / T[i][e]; if (q < best - 1e-10 || (Math.abs(q - best) <= 1e-10 && B[i] < B[l])) { best = q; l = i; } }
+      if (l < 0) return false; piv(l, e); } return false; };
+  const C1 = new Array(N).fill(0); art.forEach(j => C1[j] = 1); run(C1, () => true);
+  let inf = 0; for (let i = 0; i < m; i++) if (art.has(B[i])) inf += T[i][N];
+  if (inf > 1e-6) return null;
+  for (let i = 0; i < m; i++) if (art.has(B[i])) { for (let j = 0; j < N; j++) if (!art.has(j) && Math.abs(T[i][j]) > 1e-9) { piv(i, j); break; } }
+  const C2 = new Array(N).fill(0); c.forEach((v, j) => C2[j] = v);
+  if (!run(C2, j => !art.has(j))) return null;
+  const x = new Array(n).fill(0); for (let i = 0; i < m; i++) if (B[i] < n) x[B[i]] = Math.max(0, T[i][N]); return x;
+}
+function build(f, skip){
+  const I = ING(), ids = Object.keys(f.rows).filter(id => I[id] && !f.rows[id].off), Bt = +f.batch || 100;
+  const A = [], b = [], t = [], tag = [];
+  const row = (co, ty, val, tg) => { A.push(co); t.push(ty); b.push(val); tag.push(tg); };
+  row(ids.map(() => 1), 'eq', Bt, 'total');
+  ids.forEach((id, j) => { const r = f.rows[id], g = I[id], e = ids.map((_, k) => k === j ? 1 : 0);
+    if (r.lock) row(e, 'eq', +r.kg || 0, 'lock:' + id);
+    else { if (g.mn) row(e, 'ge', g.mn * Bt / 100, 'mn:' + id); if (g.mx != null && g.mx !== '') row(e, 'le', g.mx * Bt / 100, 'mx:' + id); } });
+  NUT.forEach(([k]) => { const [mn, mx] = (f.tg && f.tg[k]) || [];
+    if (mn != null && mn !== '' && skip !== k) row(ids.map(id => (I[id].v[k] || 0) / 100), 'ge', mn * Bt / 100, 'n:' + k);
+    if (mx != null && mx !== '' && skip !== k) row(ids.map(id => (I[id].v[k] || 0) / 100), 'le', mx * Bt / 100, 'n:' + k); });
+  return {ids, A, b, t, c:ids.map(id => +I[id].pr || 0)};
+}
+function optimize(){
+  const f = F(), I = ING(), Bt = +f.batch || 100, before = cost(f).tot;
+  const lockSum = Object.entries(f.rows).filter(([, r]) => r.lock && !r.off).reduce((s, [, r]) => s + (+r.kg || 0), 0);
+  if (lockSum > Bt + 1e-9) { msg = {bad:true, t:`Los ingredientes con 🔒 suman ${fx(lockSum)} kg y la tanda es de ${fx(Bt)} kg. Baja alguno con candado.`}; return render(); }
+  const P = build(f), x = lp(P.c, P.A, P.b, P.t);
+  if (!x) {
+    const culp = NUT.filter(([k]) => f.tg && f.tg[k] && (f.tg[k][0] != null && f.tg[k][0] !== '' || f.tg[k][1] != null && f.tg[k][1] !== ''))
+      .filter(([k]) => { const Q = build(f, k); return !!lp(Q.c, Q.A, Q.b, Q.t); }).map(n => n[1]);
+    msg = {bad:true, t:'❌ No se puede cumplir la exigencia con estos ingredientes' + (culp.length ? '. Lo que choca: <b>' + culp.join(', ') + '</b>.' : ' y candados.') + ' Prueba: quitar un candado, activar otro ingrediente (ej. soya para proteína, fosfato para fósforo) o revisar los límites máx.'};
+    return render();
+  }
+  P.ids.forEach((id, j) => f.rows[id].kg = Math.round(x[j] * 100) / 100);
+  save(); const after = cost(f).tot;
+  msg = {bad:false, t:`✅ Esta es la mezcla <b>más barata posible</b> que cumple tu exigencia con tus precios: <b>$${(after / Bt * 1000).toFixed(0)}/ton</b>` + (before > after + 0.005 && before > 0 ? ` · ahorras $${((before - after) / Bt * 1000).toFixed(0)}/ton vs lo que tenías.` : '.')};
+  render();
+}
+const fx = v => (Math.round(v * 100) / 100).toLocaleString('en-US');
+function cost(f){ const I = ING(); let tot = 0, kg = 0; const nut = {pb:0, ndt:0, p:0, ca:0};
+  Object.entries(f.rows).forEach(([id, r]) => { if (r.off || !I[id]) return; const k = +r.kg || 0; kg += k; tot += k * (+I[id].pr || 0); NUT.forEach(([n]) => nut[n] += k * (I[id].v[n] || 0) / 100); });
+  return {tot, kg, nut:Object.fromEntries(NUT.map(([n]) => [n, kg ? nut[n] / kg * 100 : 0]))}; }
+// mover un ingrediente a mano: los demás sin candado se ajustan para que la tanda siga cerrando
+function setKg(id, v){
+  const f = F(), Bt = +f.batch || 100, rows = f.rows;
+  const lockSum = Object.entries(rows).filter(([k, r]) => r.lock && !r.off && k !== id).reduce((s, [, r]) => s + (+r.kg || 0), 0);
+  if (rows[id].lock) { rows[id].kg = Math.max(0, v); save(); return render(); }
+  v = Math.max(0, Math.min(v, Bt - lockSum)); rows[id].kg = v;
+  const others = Object.keys(rows).filter(k => k !== id && !rows[k].lock && !rows[k].off), rem = Bt - lockSum - v;
+  const cur = others.reduce((s, k) => s + (+rows[k].kg || 0), 0);
+  others.forEach(k => rows[k].kg = Math.round((cur > 0 ? (+rows[k].kg || 0) / cur * rem : rem / (others.length || 1)) * 100) / 100);
+  msg = null; save(); render();
+}
+
+function render(){
+  const f = F(), I = ING(), Bt = +f.batch || 100, R = cost(f), a = AN[f.animal] || AN.libre;
+  const perKg = R.kg ? R.tot / R.kg : 0, rows = Object.entries(f.rows).filter(([id]) => I[id]);
+  rows.sort((x, y) => (x[1].off ? 1 : 0) - (y[1].off ? 1 : 0) || (+y[1].kg || 0) - (+x[1].kg || 0));
+  const st = k => { const [mn, mx] = (f.tg && f.tg[k]) || []; const v = R.nut[k];
+    if ((mn == null || mn === '') && (mx == null || mx === '')) return '';
+    return (mn !== '' && mn != null && v < mn - 0.005) || (mx !== '' && mx != null && v > +mx + 0.005) ? 'f-bad' : 'f-ok'; };
+  $('feedApp').innerHTML = `
+  ${fresh && !S.seen ? `<div class="f-msg" style="margin-bottom:10px">👋 Ingredientes, precios y exigencias son <b>de referencia</b>. Toca cualquier ingrediente para poner tus valores. Con tu Excel lo dejo igualito.</div>` : ''}
+  <div class="f-box">
+    <div class="f-h"><span>Fórmula</span><span><button class="g-btn gh" id="fNew" style="padding:5px 10px;font-size:12px">+ Nueva</button></span></div>
+    <select class="g-sel" id="fSel" style="width:100%">${S.forms.map(x => `<option value="${x.id}" ${x.id === f.id ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select>
+  </div>
+  <div class="f-box">
+    <div class="f-h"><span>1 · Animal y exigencia</span></div>
+    <select class="g-sel" id="fAn" style="width:100%;margin-bottom:10px">${ANIMALS.map(x => `<option value="${x[0]}" ${x[0] === f.animal ? 'selected' : ''}>${x[1]}</option>`).join('')}</select>
+    <div class="f-tg" style="color:var(--mut);font-size:10px"><span></span><span style="text-align:right">MÍN %</span><span style="text-align:right">MÁX %</span><span style="text-align:right">TIENE</span></div>
+    ${NUT.map(([k, n]) => { const [mn, mx] = (f.tg && f.tg[k]) || []; return `<div class="f-tg"><span>${n}</span><input inputmode="decimal" data-t="${k}" data-x="0" value="${mn ?? ''}" placeholder="–"><input inputmode="decimal" data-t="${k}" data-x="1" value="${mx ?? ''}" placeholder="–"><b class="${st(k)}">${R.nut[k].toFixed(k === 'ndt' || k === 'pb' ? 1 : 2)}</b></div>`; }).join('')}
+  </div>
+  <div class="f-box">
+    <div class="f-h"><span>2 · Ingredientes (kg en ${fx(Bt)} kg)</span><button class="g-btn gh" id="fAddI" style="padding:5px 10px;font-size:12px">+ Ingrediente</button></div>
+    ${rows.map(([id, r]) => { const g = I[id]; return `<div class="f-ing ${r.off ? 'off' : ''} ${r.lock ? 'lk' : ''}">
+      <button class="f-on" data-on="${id}" title="usar">${r.off ? '○' : '✓'}</button>
+      <div class="nm" data-ed="${id}">${esc(g.n)}<small>$${(+g.pr).toFixed(2)}/kg · PB ${g.v.pb || 0} · NDT ${g.v.ndt || 0} · P ${g.v.p || 0}${g.mx != null && g.mx !== '' ? ' · máx ' + g.mx + '%' : ''}</small></div>
+      <input inputmode="decimal" data-kg="${id}" value="${r.off ? '' : fx(+r.kg || 0)}" ${r.off ? 'disabled' : ''}>
+      <button class="f-lk ${r.lock ? 'on' : ''}" data-lk="${id}">${r.lock ? '🔒' : '🔓'}</button>
+      <span class="f-pc">${r.off || !R.kg ? '' : ((+r.kg || 0) / R.kg * 100).toFixed(0) + '%'}</span></div>`; }).join('')}
+    <div class="f-sum">Total ${fx(R.kg)} / ${fx(Bt)} kg ${Math.abs(R.kg - Bt) > 0.05 ? '<b class="f-bad">⚠️ no cierra</b>' : '✓'}</div>
+  </div>
+  <button class="g-btn f-opt" id="fOpt">⚡ Optimizar — la mezcla más barata</button>
+  ${msg ? `<div class="f-msg ${msg.bad ? 'bad' : 'ok'}">${msg.t}</div>` : ''}
+  <div class="f-box" style="margin-top:12px">
+    <div class="f-h"><span>3 · Costo</span></div>
+    <div class="f-big">
+      <div><b>$${(perKg * 1000).toFixed(0)}</b><span>por tonelada</span></div>
+      <div><b>$${(perKg * (+f.sack || 45.4)).toFixed(2)}</b><span>por saco de ${f.sack} kg</span></div>
+      <div><b>$${(perKg * (+f.intake || 0)).toFixed(3)}</b><span>por cabeza / día (${f.intake} kg)</span></div>
+      <div><b>$${(perKg * (+f.intake || 0) * (+f.heads || 0) * 30).toFixed(0)}</b><span>al mes · ${f.heads} cabezas</span></div>
+    </div>
+    <div class="f-tg" style="margin-top:10px;grid-template-columns:1fr 1fr 1fr 1fr"><span style="font-size:10px;color:var(--mut)">Tanda kg</span><span style="font-size:10px;color:var(--mut)">Saco kg</span><span style="font-size:10px;color:var(--mut)">kg/cab/día</span><span style="font-size:10px;color:var(--mut)">Cabezas</span></div>
+    <div class="f-tg" style="grid-template-columns:1fr 1fr 1fr 1fr"><input inputmode="decimal" data-p="batch" value="${f.batch}"><input inputmode="decimal" data-p="sack" value="${f.sack}"><input inputmode="decimal" data-p="intake" value="${f.intake}"><input inputmode="decimal" data-p="heads" value="${f.heads}"></div>
+  </div>
+  <div class="g-row"><button class="g-btn gh" id="fRen" style="flex:1">✏️ Renombrar</button><button class="g-btn gh" id="fDup" style="flex:1">⧉ Duplicar</button><button class="g-btn dn" id="fDel">Borrar</button></div>
+  <p style="font-size:11px;color:var(--mut);text-align:center;margin-top:10px">🔓 = el optimizador decide · 🔒 = cantidad fija · ✓/○ = usar o no el ingrediente. Valores % tal como se da.</p>`;
+  if (fresh && !S.seen) { S.seen = 1; save(); }
+  $('fSel').onchange = e => { S.cur = e.target.value; msg = null; save(); render(); };
+  $('fAn').onchange = e => { f.animal = e.target.value; const x = AN[f.animal]; if (f.animal !== 'libre') f.tg = JSON.parse(JSON.stringify(x[2])); f.intake = x[3]; msg = null; save(); render(); };
+  document.querySelectorAll('#feedApp [data-t]').forEach(i => i.onchange = () => { f.tg = f.tg || {}; const k = i.dataset.t; f.tg[k] = f.tg[k] || [null, null]; f.tg[k][+i.dataset.x] = i.value === '' ? null : +i.value; save(); render(); });
+  document.querySelectorAll('#feedApp [data-kg]').forEach(i => i.onchange = () => setKg(i.dataset.kg, +i.value || 0));
+  document.querySelectorAll('#feedApp [data-lk]').forEach(b => b.onclick = () => { const r = f.rows[b.dataset.lk]; r.lock = !r.lock; save(); render(); });
+  document.querySelectorAll('#feedApp [data-on]').forEach(b => b.onclick = () => { const r = f.rows[b.dataset.on]; r.off = !r.off; if (r.off) { r.kg = 0; r.lock = false; } save(); render(); });
+  document.querySelectorAll('#feedApp [data-ed]').forEach(d => d.onclick = () => editIng(d.dataset.ed));
+  document.querySelectorAll('#feedApp [data-p]').forEach(i => i.onchange = () => { f[i.dataset.p] = +i.value || 0; save(); render(); });
+  $('fOpt').onclick = optimize;
+  $('fAddI').onclick = () => pickIng();
+  $('fNew').onclick = () => { const n = prompt('Nombre de la fórmula', 'Fórmula ' + (S.forms.length + 1)); if (!n) return; const x = newForm(n, 'libre', [], {}); S.forms.push(x); S.cur = x.id; msg = null; save(); render(); pickIng(); };
+  $('fRen').onclick = () => { const n = prompt('Nombre', f.name); if (n) { f.name = n; save(); render(); } };
+  $('fDup').onclick = () => { const x = JSON.parse(JSON.stringify(f)); x.id = Date.now().toString(36); x.name = f.name + ' (copia)'; S.forms.push(x); S.cur = x.id; save(); render(); };
+  $('fDel').onclick = () => { if (S.forms.length < 2) return alert('Tiene que quedar al menos una fórmula.'); if (confirm('¿Borrar "' + f.name + '"?')) { S.forms = S.forms.filter(x => x.id !== f.id); S.cur = S.forms[0].id; save(); render(); } };
+}
+function sheet(html){ $('fSh').innerHTML = html; $('fSheet').style.display = 'block'; }
+const shut = () => { $('fSheet').style.display = 'none'; render(); };
+$('fSheet').onclick = e => { if (e.target.id === 'fSheet') shut(); };
+function pickIng(){
+  const f = F(), used = new Set(Object.keys(f.rows));
+  sheet(`<div style="display:flex;justify-content:space-between;align-items:center"><b>Agregar ingrediente</b><button class="g-btn gh" id="fX">Listo</button></div>
+    ${S.ing.filter(i => !used.has(i.id)).map(i => `<div class="f-ing"><div class="nm">${esc(i.n)}<small>$${(+i.pr).toFixed(2)}/kg · PB ${i.v.pb || 0} · NDT ${i.v.ndt || 0}</small></div><button class="g-btn" data-add="${i.id}" style="padding:6px 12px">+</button></div>`).join('') || '<p class="mu">Ya están todos en esta fórmula.</p>'}
+    <button class="g-btn gh" id="fNI" style="width:100%;margin-top:12px">＋ Crear ingrediente nuevo</button>`);
+  $('fX').onclick = shut;
+  document.querySelectorAll('#fSh [data-add]').forEach(b => b.onclick = () => { f.rows[b.dataset.add] = {kg:0, lock:false}; save(); b.closest('.f-ing').remove(); });
+  $('fNI').onclick = () => { const i = {id:'i' + Date.now().toString(36), n:'Nuevo ingrediente', pr:0, v:{pb:0, ndt:0, p:0, ca:0}, mn:null, mx:null}; S.ing.push(i); f.rows[i.id] = {kg:0, lock:false}; save(); editIng(i.id); };
+}
+function editIng(id){
+  const g = ING()[id], f = F(); if (!g) return;
+  const fld = (k, l, v) => `<label>${l}</label><input class="g-in" data-g="${k}" inputmode="decimal" value="${v ?? ''}">`;
+  sheet(`<div style="display:flex;justify-content:space-between;align-items:center"><b>Ingrediente</b><button class="g-btn gh" id="fX">Listo</button></div>
+    <label>Nombre</label><input class="g-in" data-g="n" value="${esc(g.n)}">
+    ${fld('pr', 'Precio $ por kg', g.pr)}
+    <div class="g-met">${NUT.map(([k, n]) => `<div><label>${n.split(' ')[0]} %</label><input class="g-in" data-v="${k}" inputmode="decimal" value="${g.v[k] ?? 0}"></div>`).join('')}</div>
+    <div class="g-met"><div>${fld('mn', 'Mín % en mezcla', g.mn)}</div><div>${fld('mx', 'Máx % en mezcla', g.mx)}</div></div>
+    <p style="font-size:11px;color:var(--mut)">El precio y los nutrientes se usan en todas tus fórmulas. Mín/Máx limitan cuánto puede poner el optimizador (ej. urea máx 1.5%).</p>
+    <div class="g-row" style="margin-top:14px"><button class="g-btn dn" id="fRm" style="flex:1">Quitar de esta fórmula</button></div>`);
+  document.querySelectorAll('#fSh [data-g]').forEach(i => i.onchange = () => { const k = i.dataset.g; g[k] = k === 'n' ? i.value : i.value === '' ? null : +i.value; save(); });
+  document.querySelectorAll('#fSh [data-v]').forEach(i => i.onchange = () => { g.v[i.dataset.v] = +i.value || 0; save(); });
+  $('fX').onclick = shut;
+  $('fRm').onclick = () => { delete f.rows[id]; save(); shut(); };
+}
+window.feedRender = () => { if (fresh && !S.opt0) { S.opt0 = 1; const c = S.cur; S.forms.forEach(x => { S.cur = x.id; optimize(); }); S.cur = c; msg = null; } render(); };
+if (document.body.classList.contains('feed')) window.feedRender();
 })();
 </script>
 </body>
