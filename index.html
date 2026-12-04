@@ -142,6 +142,15 @@ body:not(.feed) #feedApp{display:none!important}
 .f-msg.ok{border-color:var(--ok)}.f-msg.bad{border-color:var(--late)}
 .f-opt{width:100%;margin-top:4px;font-size:17px;padding:13px}
 .f-sum{font-size:12px;color:var(--mut);margin-top:6px;text-align:right}
+.f-bp{padding:9px 0;border-bottom:1px solid var(--line)}.f-bp:last-child{border-bottom:none}
+.f-bp .r1{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.f-bp .r1 b{font-size:14px}.f-bp .pz{text-align:right;font-size:14px;font-weight:700;white-space:nowrap}
+.f-bp .pz small{display:block;font-size:10px;color:var(--mut);font-weight:400}
+.f-bp .r2{font-size:11px;color:var(--mut);margin-top:3px;line-height:1.4}.f-bp .r2 a{color:var(--mut)}
+.f-bp details{font-size:12px;margin-top:4px}.f-bp summary{color:var(--acc);cursor:pointer}
+.f-bp .sp{padding:5px 0 5px 8px;border-left:2px solid var(--line);margin-top:5px}
+.f-use{padding:4px 9px;font-size:11px;border-radius:7px}
+.f-up{color:var(--late)}.f-dn{color:var(--ok)}
 #drawer{position:fixed;inset:0;z-index:2000;display:none}
 #drawer .dim{position:absolute;inset:0;background:rgba(0,0,0,.6)}
 #drawer .pane{position:absolute;top:0;bottom:0;left:0;width:78%;max-width:300px;background:var(--card);padding:calc(20px + env(safe-area-inset-top)) 16px 20px;border-right:1px solid var(--line)}
@@ -669,7 +678,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-03-3';
+  const APP_VER = '2026-12-03-4';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -3397,7 +3406,40 @@ const fresh = !S; if (!S) S = seed();
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
 const ING = () => Object.fromEntries(S.ing.map(i => [i.id, i]));
 const F = () => S.forms.find(f => f.id === S.cur) || S.forms[0];
-let msg = null, lastCost = null;
+let msg = null, lastCost = null, BUY = null, buyOpen = false;
+fetch('data/agents/buyer/prices.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(j => { BUY = j; if (document.body.classList.contains('feed')) render(); }).catch(() => {});
+function buyBox(){
+  const I = ING(), items = (BUY && BUY.items) || [], f = F();
+  const head = `<div class="f-h"><span>💲 Precios en Nicaragua · 🛒 The Buyer</span><button class="g-btn gh" id="fBuyRun" style="padding:5px 10px;font-size:12px">🚀 Investigar</button></div>`;
+  if (!items.length) return `<div class="f-box">${head}<div style="font-size:13px;color:var(--mut);line-height:1.5">The Buyer todavía no ha traído precios. Investiga lunes y jueves (precio por quintal, fuente y quién vende). Toca 🚀 para mandarlo ya.</div></div>`;
+  const diff = items.filter(x => x.usd_kg && I[x.id] && Math.abs(I[x.id].pr - x.usd_kg) > 0.005);
+  const list = buyOpen ? items : items.filter(x => f.rows[x.id]).concat(items.filter(x => !f.rows[x.id])).slice(0, 6);
+  return `<div class="f-box">${head}
+    ${BUY.hook ? `<div style="font-size:13px;margin-bottom:6px">${esc(BUY.hook)}</div>` : ''}
+    <div style="font-size:11px;color:var(--mut)">Actualizado ${esc(BUY.date || '')}${BUY.fx ? ' · C$' + BUY.fx + ' por US$' : ''}</div>
+    ${diff.length ? `<button class="g-btn" id="fBuyAll" style="width:100%;margin:8px 0;font-size:13px">Usar los ${diff.length} precios de The Buyer en mis ingredientes</button>` : ''}
+    ${list.map(x => { const mine = I[x.id], chg = x.prev_usd_kg ? (x.usd_kg - x.prev_usd_kg) / x.prev_usd_kg * 100 : null;
+      return `<div class="f-bp"><div class="r1"><b>${esc(x.n)}</b><div class="pz">${x.unit === 'qq' && x.nio ? 'C$' + Math.round(x.nio).toLocaleString('en-US') + '/qq' : x.usd ? '$' + (+x.usd).toFixed(2) + '/' + esc(x.unit || 'kg') : ''}<small>$${(+x.usd_kg || 0).toFixed(3)}/kg${chg != null && Math.abs(chg) >= 1 ? ` <span class="${chg > 0 ? 'f-up' : 'f-dn'}">${chg > 0 ? '▲' : '▼'}${Math.abs(chg).toFixed(0)}%</span>` : ''}</small></div></div>
+        <div class="r2">${esc(x.type || '')}${x.conf ? ' · confianza ' + esc(x.conf) : ''}${x.date ? ' · ' + esc(x.date) : ''} · ${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source || 'fuente')}</a>` : esc(x.source || '')}${x.note ? '<br>' + esc(x.note) : ''}</div>
+        <div class="g-row" style="margin-top:5px">${mine ? (Math.abs(mine.pr - x.usd_kg) > 0.005 ? `<button class="g-btn f-use" data-use="${esc(x.id)}">Usar $${(+x.usd_kg).toFixed(3)}/kg (tienes $${(+mine.pr).toFixed(3)})</button>` : '<span style="font-size:11px;color:var(--ok)">✓ ya usas este precio</span>') : `<button class="g-btn gh f-use" data-new="${esc(x.id)}">+ Agregar como ingrediente</button>`}</div>
+        ${(x.suppliers || []).length ? `<details><summary>¿Dónde comprar? (${x.suppliers.length})</summary>${x.suppliers.map(sp => `<div class="sp"><b>${esc(sp.name)}</b>${sp.where ? ' · ' + esc(sp.where) : ''}${sp.contact ? '<br>' + esc(sp.contact) : ''}${sp.url ? `<br><a href="${esc(sp.url)}" target="_blank" rel="noopener">${esc(sp.url.replace(/^https?:\/\//, '').slice(0, 40))}</a>` : ''}${sp.note ? '<br><span style="color:var(--mut)">' + esc(sp.note) + '</span>' : ''}</div>`).join('')}</details>` : ''}
+      </div>`; }).join('')}
+    ${items.length > 6 ? `<button class="g-btn gh" id="fBuyMore" style="width:100%;margin-top:8px;font-size:13px">${buyOpen ? 'Ver menos' : 'Ver los ' + items.length + ' productos'}</button>` : ''}
+    ${(BUY.tips || []).length ? `<div class="f-msg">💡 ${BUY.tips.map(esc).join('<br>💡 ')}</div>` : ''}
+  </div>`;
+}
+function bindBuy(){
+  const I = ING(), f = F(), by = Object.fromEntries(((BUY && BUY.items) || []).map(x => [x.id, x]));
+  const use = id => { if (I[id] && by[id] && by[id].usd_kg) I[id].pr = Math.round(by[id].usd_kg * 1000) / 1000; };
+  document.querySelectorAll('#feedApp [data-use]').forEach(b => b.onclick = () => { use(b.dataset.use); msg = {bad:false, t:'Precio actualizado. Toca ⚡ Optimizar para recalcular la mezcla más barata.'}; save(); render(); });
+  document.querySelectorAll('#feedApp [data-new]').forEach(b => b.onclick = () => { const x = by[b.dataset.new]; if (!x) return;
+    S.ing.push({id:x.id, n:x.n, pr:Math.round((+x.usd_kg || 0) * 1000) / 1000, v:Object.assign({pb:0, ndt:0, p:0, ca:0}, x.v || {}), mn:null, mx:null}); f.rows[x.id] = {kg:0, lock:false};
+    msg = {bad:false, t:`${esc(x.n)} agregado a esta fórmula. Revisa sus nutrientes tocándolo y luego ⚡ Optimizar.`}; save(); render(); });
+  if ($('fBuyAll')) $('fBuyAll').onclick = () => { Object.keys(by).forEach(use); msg = {bad:false, t:'Precios de The Buyer aplicados. Toca ⚡ Optimizar.'}; save(); render(); };
+  if ($('fBuyMore')) $('fBuyMore').onclick = () => { buyOpen = !buyOpen; render(); };
+  $('fBuyRun').onclick = () => { const q = prompt('¿Algo específico que quieres que The Buyer investigue? (opcional)', ''); if (q === null) return;
+    window.open('https://github.com/raragoncordeiro/r-network/issues/new?title=' + encodeURIComponent('[RUN] buyer' + (q ? ' — ' + q.slice(0, 60) : '')) + '&body=' + encodeURIComponent('Orden desde el Formulador.' + (q ? '\n\nFocus from R: ' + q : '')), '_blank'); };
+}
 
 // ---------- simplex de dos fases (mínimo costo) ----------
 function lp(c, A, b, t){
@@ -3495,6 +3537,7 @@ function render(){
       <span class="f-pc">${r.off || !R.kg ? '' : ((+r.kg || 0) / R.kg * 100).toFixed(0) + '%'}</span></div>`; }).join('')}
     <div class="f-sum">Total ${fx(R.kg)} / ${fx(Bt)} kg ${Math.abs(R.kg - Bt) > 0.05 ? '<b class="f-bad">⚠️ no cierra</b>' : '✓'}</div>
   </div>
+  ${buyBox()}
   <button class="g-btn f-opt" id="fOpt">⚡ Optimizar — la mezcla más barata</button>
   ${msg ? `<div class="f-msg ${msg.bad ? 'bad' : 'ok'}">${msg.t}</div>` : ''}
   <div class="f-box" style="margin-top:12px">
@@ -3520,6 +3563,7 @@ function render(){
   document.querySelectorAll('#feedApp [data-ed]').forEach(d => d.onclick = () => editIng(d.dataset.ed));
   document.querySelectorAll('#feedApp [data-p]').forEach(i => i.onchange = () => { f[i.dataset.p] = +i.value || 0; save(); render(); });
   $('fOpt').onclick = optimize;
+  bindBuy();
   $('fAddI').onclick = () => pickIng();
   $('fNew').onclick = () => { const n = prompt('Nombre de la fórmula', 'Fórmula ' + (S.forms.length + 1)); if (!n) return; const x = newForm(n, 'libre', [], {}); S.forms.push(x); S.cur = x.id; msg = null; save(); render(); pickIng(); };
   $('fRen').onclick = () => { const n = prompt('Nombre', f.name); if (n) { f.name = n; save(); render(); } };

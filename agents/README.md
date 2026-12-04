@@ -5,6 +5,7 @@
 | 🏗️ The Builder | `builder/` | Tropical architecture mentor | Daily 10:55 · Fri 6:25 report | `data/arq/` |
 | 📈 The Broker | `agents/broker/` | Nicaragua real estate: deals + market analysis | Daily 7:10 (after the nightly robot) | `data/agents/broker/` |
 | 📚 The Scholar | `agents/scholar/` | Reads cattle research papers (PT/ES/EN) worldwide | Daily 7:40 | `data/agents/scholar/` |
+| 🛒 The Buyer | `agents/buyer/` | Feed raw-material prices per quintal in Nicaragua + suppliers (feeds the 🧪 Formulador) | Mon & Thu 8:22 | `data/agents/buyer/` |
 | 🧭 The Chief | `agents/chief/` | Supervises the team; R talks to it; daily "here's what I have for you today" | Daily 12:10 | `data/agents/chief/` |
 
 Shared rules for every agent:
@@ -46,7 +47,7 @@ R can send an urgent message from the app: a GitHub issue whose title starts wit
 `index.html` has `APP_VER` and `version.json` has `{"v": ...}`. When you change index.html, bump BOTH to the same new value — phones see the new version and reload themselves. Agents never edit index.html.
 
 ## 🚀 Manual run orders from R ([RUN])
-From the app's ⟳ button R can order a run now: GitHub issue titled `[RUN] <all|chief|broker|scholar|builder>` (optionally `— focus`), body may contain "Focus from R: …". The hourly dispatcher (same task as urgent messages) executes it:
+From the app's ⟳ button R can order a run now: GitHub issue titled `[RUN] <all|chief|broker|scholar|builder|buyer>` (optionally `— focus`), body may contain "Focus from R: …". The hourly dispatcher (same task as urgent messages) executes it:
 - **broker**: re-run today's analysis with fresh data; overwrite today's file (keep yesterday's picks history for the scorecard); honor the focus.
 - **scholar**: read 3 MORE papers (honor the focus) and append them to today's file (`papers` list), update index hook if better.
 - **builder**: write an extra lesson with id `<today>-N` (or on the focus topic).
