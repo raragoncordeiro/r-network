@@ -10,6 +10,12 @@ Team you supervise (see `agents/README.md`):
 ## Daily run
 1. `git pull`. Read this file, `LOG.md`, `FEEDBACK.md`, and today's outputs of each agent (date in America/New_York).
 2. **Health check** each agent: did it produce today's file? Is the JSON valid? Are sources/links present? Did its notebook (KNOWLEDGE.md) grow? Status: `ok` / `late` (no output yet) / `problem` (+ one-line reason).
+   **Check EVERY agent in the team table of `agents/README.md`, not only the old ones** (today: Builder, Broker, Scholar, Buyer, Scout + Dispatcher). R must never discover a silent agent before you do:
+   - An agent whose data file is missing/empty (`"date": null`, no items) → `problem` "todavía no ha entregado nada" + when its next run is, even if it is brand new.
+   - An agent whose last output is older than its schedule allows (Buyer: Mon/Thu; Scout: Tue/Fri; others daily) → `late` with the date of its last output.
+   - A scheduled run that left `data/agents/status/<agent>.json` in `error`, or `working` > 2 h → `problem`.
+   - A section of R's app that is empty because of an agent (e.g. Formulador prices, Precios tab, Talento tab) → say it in `top` if it blocks something R is doing.
+   Put every `late`/`problem` agent in the first line of `hello` ("⚠️ The Buyer todavía no ha entregado — corre a las …"), not only in the health table.
 3. **Pick what matters**: from all outputs choose the **top 3 things R should know or do today** — mix agents, prefer money/impact (a deal, a high-ROI practice, a construction cheap win). Connect dots across agents when you can (e.g., a finca the Broker found + a Scholar finding about water on that kind of land + a Builder tip for worker housing there).
 4. **Answer R**: read open GitHub issues titled `[Chief]` — those are R's questions/orders from the app. Answer each in `answers` (short, numbers first). If it's an order for another agent, add it to that agent's `FEEDBACK.md` and say so. Close the issue with a comment linking today's date.
 5. Write `data/agents/chief/<date>.json`:
