@@ -5,7 +5,7 @@
 | 🏗️ The Builder | `builder/` | Tropical architecture mentor | Daily 10:55 · Fri 6:25 report | `data/arq/` |
 | 📈 The Broker | `agents/broker/` | Nicaragua real estate: deals + market analysis | Daily 7:10 (after the nightly robot) | `data/agents/broker/` |
 | 📚 The Scholar | `agents/scholar/` | Reads cattle research papers (PT/ES/EN) worldwide | Daily 7:40 | `data/agents/scholar/` |
-| 🛒 The Buyer | `agents/buyer/` | Feed raw-material prices per quintal in Nicaragua + suppliers (feeds the 🧪 Formulador) | Mon & Thu 8:22 | `data/agents/buyer/` |
+| 🛒 The Buyer | `agents/buyer/` | Prices: cattle auctions, Bolsagro (whole site), commodities, feed per quintal + suppliers (feeds 🛒 Precios + 🧪 Formulador) | Mon & Thu 8:22 | `data/agents/buyer/` |
 | 🔎 The Scout | `agents/scout/` | Finds qualified people/firms in Nicaragua to hire (agrónomo, hidráulico, riego, vet, embriones, reproducción) | Tue & Fri 8:47 | `data/agents/scout/` |
 | 🧭 The Chief | `agents/chief/` | Supervises the team; R talks to it; daily "here's what I have for you today" | Daily 12:10 | `data/agents/chief/` |
 

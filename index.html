@@ -274,6 +274,9 @@ body:not(.buy) #buyApp{display:none!important}
 .b-ta{width:100%;height:76px;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:9px;font-size:16px;font-family:inherit;box-sizing:border-box}
 .b-urg{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut);margin:6px 0 8px}.b-urg input{width:18px;height:18px;accent-color:#ef5350}
 .b-btn{width:100%;background:var(--acc);color:#fff;border:none;border-radius:10px;padding:11px;font-size:14px;font-weight:700;margin-top:6px}.b-btn.gh{background:none;border:1px solid var(--acc);color:var(--acc)}
+.b-take{border-color:var(--acc)}.b-grp{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.8px;margin:14px 2px 6px}
+.b-bs summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px}.b-bs summary::-webkit-details-marker{display:none}.b-bs summary small{font-size:11px;color:var(--mut)}
+.b-imgs{display:flex;gap:8px;overflow-x:auto;margin-top:8px}.b-imgs img{height:150px;border-radius:8px;border:1px solid var(--line);background:#fff}
 /* ===== MIS IDEAS ===== */
 body.ideas #netNav,body.ideas .view,body.ideas #saveTag,body.ideas #upd{display:none!important}
 body:not(.ideas) #ideasApp{display:none!important}
@@ -824,7 +827,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-04-7';
+  const APP_VER = '2026-12-04-8';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -4259,7 +4262,7 @@ const chg = (v, inv) => v == null || isNaN(v) || !isFinite(v) ? '' : `<span clas
 const issue = (title, body) => window.open('https://github.com/' + REPO + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank');
 const src = x => x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source || x.auction || 'fuente')} ↗</a>` : esc(x.source || '');
 
-let P = null, H = [], tab = ld('buy.tab', 'ganado'), unit = ld('buy.unit', 'nio_kg'), auc = ld('buy.auc', 'all'), loaded = false;
+let P = null, H = [], BG = null, RAW = null, tab = ld('buy.tab', 'ganado'), unit = ld('buy.unit', 'nio_kg'), auc = ld('buy.auc', 'all'), loaded = false;
 const UNITS = [['nio_kg','C$/kg'],['nio_lb','C$/lb'],['usd_kg','US$/kg'],['usd_lb','US$/lb']];
 // convierte un precio de subasta (en su unidad publicada) a la unidad que R escoge
 function conv(v, from){ if (v == null) return null; const fx = (P && P.fx) || 36.6243;
@@ -4345,13 +4348,40 @@ function tabInsumos(){
   return h;
 }
 
+// ---- 📊 Bolsagro: todo el sitio (lo que The Buyer transcribió + las tablas originales que baja el robot) ----
+function imgUrl(x){ if (!x) return ''; if (/^https?:/.test(x)) { const f = RAW && RAW.pages && RAW.pages.flatMap(p => (p.images || []).concat(...(p.articles || []).map(a => a.images || []))).find(i => i.src === x && i.file); return f ? f.file : x; } return x; }
+function tabBolsagro(){
+  const S = (BG && BG.sections) || [], take = (BG && ((BG.tr && BG.tr[lang()] && BG.tr[lang()].take) || BG.take)) || [];
+  let h = `<div class="b-hook"><small>📊 Bolsagro · Bolsa Agropecuaria de Nicaragua</small><p>Todo lo que publica Bolsagro (precios nacionales e internacionales, estadísticas, exportaciones, noticias, clima, USDA), transcrito por The Buyer y convertido en decisiones para la finca.</p></div>`;
+  if (take.length) h += `<div class="b-card b-take"><h3>🎯 Lo que significa para ti</h3>${take.map(x => `<div class="b-li">• ${esc(x)}</div>`).join('')}</div>`;
+  const seen = new Set(S.map(x => x.id)), groups = [];
+  S.forEach(x => { if (!groups.includes(x.group)) groups.push(x.group); });
+  // páginas que el robot bajó y The Buyer todavía no transcribió
+  const extra = ((RAW && RAW.pages) || []).filter(p => !p.error && !seen.has(p.id) && ((p.images || []).length || (p.docs || []).length || (p.articles || []).length))
+    .map(p => ({id:p.id, group:p.group, title:p.title, url:p.url, img:(p.images || []).map(i => i.file || i.src), summary:(p.articles || []).length ? (p.articles || []).slice(0, 4).map(a => '• ' + a.title).join('  ') : 'Sin transcribir todavía.', rows:[], doc:(p.docs || [])[0] && p.docs[0].url}));
+  extra.forEach(x => { if (!groups.includes(x.group)) groups.push(x.group); });
+  const all = S.concat(extra);
+  if (!all.length) return h + '<div class="b-empty">The Buyer todavía no trajo Bolsagro.</div>';
+  groups.forEach(g => { h += `<div class="b-grp">${esc(g)}</div>`;
+    all.filter(x => x.group === g).forEach(x => { const R = x.rows || [], num = v => typeof v === 'number' ? n2(v, v % 1 ? 1 : 0) : esc(v ?? '—');
+      h += `<details class="b-card b-bs" ${R.length ? 'open' : ''}><summary><b>${esc(x.title)}</b><small>${x.date ? esc(fD(x.date)) + ' · ' : ''}${R.length ? R.length + ' filas' : (x.img || []).length ? (x.img || []).length + ' tablas' : ''}</small></summary>
+        ${x.summary ? `<div class="b-m" style="margin:6px 0">${esc(x.summary)}</div>` : ''}
+        ${R.length ? `<table class="b-tb"><thead><tr><th>Producto</th><th>Precio</th><th>vs ant.</th></tr></thead><tbody>${R.map(r => `<tr><td><b>${esc(r.item)}</b><small>${esc([r.unit, r.market].filter(Boolean).join(' · '))}${r.note ? ' · ' + esc(r.note) : ''}</small></td><td class="b-num">${num(r.price)}${r.prev != null ? `<small>ant. ${num(r.prev)}</small>` : ''}</td><td>${r.chg != null ? chg(r.chg) : ''}</td></tr>`).join('')}</tbody></table>` : ''}
+        ${(x.img || []).length ? `<div class="b-imgs">${x.img.map(i => `<a href="${esc(imgUrl(i))}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(imgUrl(i))}" alt="${esc(x.title)}"></a>`).join('')}</div>` : ''}
+        <div class="b-ft">${x.doc ? `<a href="${esc(x.doc)}" target="_blank" rel="noopener">📥 Excel</a> · ` : ''}<a href="${esc(x.url)}" target="_blank" rel="noopener">Bolsagro ↗</a></div></details>`; }); });
+  const N = (BG && BG.news) || []; if (N.length) h += `<div class="b-grp">Noticias</div><div class="b-card">${N.map(n => `<div class="b-li"><b>${esc(n.title)}</b> <small>${esc(n.date || '')}${n.url ? ` · <a href="${esc(n.url)}" target="_blank" rel="noopener">↗</a>` : ''}</small><br>${esc(n.summary || '')}${n.why ? `<br><small>👉 ${esc(n.why)}</small>` : ''}</div>`).join('')}</div>`;
+  if (BG && (BG.gaps || []).length) h += `<div class="b-card"><h3>🕳️ Lo que falta</h3>${BG.gaps.map(x => `<div class="b-li">• ${esc(x)}</div>`).join('')}</div>`;
+  h += `<div class="b-meta">${RAW && RAW.pulled ? 'Robot Bolsagro: ' + esc(RAW.pulled.slice(0, 10)) + ' · ' : ''}The Buyer: ${esc((BG && BG.date) || '—')}</div>`;
+  return h;
+}
+
 async function render(){
   const box = $('buyApp'); if (!box) return;
-  if (!loaded) { box.innerHTML = '<div class="b-empty">Cargando precios…</div>'; try { P = await getJ('data/agents/buyer/prices.json'); } catch(e) { P = null; } try { H = await getJ('data/agents/buyer/cattle_history.json'); } catch(e) { H = []; } loaded = true; }
-  const TABS = [['ganado','🐂','Ganado'],['mercados','🌎','Mercados'],['insumos','🌾','Insumos']];
+  if (!loaded) { box.innerHTML = '<div class="b-empty">Cargando precios…</div>'; try { P = await getJ('data/agents/buyer/prices.json'); } catch(e) { P = null; } try { H = await getJ('data/agents/buyer/cattle_history.json'); } catch(e) { H = []; } try { BG = await getJ('data/agents/buyer/bolsagro.json'); } catch(e) { BG = null; } try { RAW = await getJ('data/agents/buyer/bolsagro/raw.json'); } catch(e) { RAW = null; } loaded = true; }
+  const TABS = [['ganado','🐂','Ganado'],['mercados','🌎','Mercados'],['insumos','🌾','Insumos'],['bolsagro','📊','Bolsagro']];
   let h = `<div class="b-top"><div class="b-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div>
     <div class="b-meta">🛒 The Buyer${P && P.date ? ' · actualizado ' + esc(fD(P.date)) : ''} · lun y jue 8:22 AM</div></div>`;
-  h += tab === 'mercados' ? tabMercados() : tab === 'insumos' ? tabInsumos() : tabGanado();
+  h += tab === 'bolsagro' ? tabBolsagro() : tab === 'mercados' ? tabMercados() : tab === 'insumos' ? tabInsumos() : tabGanado();
   h += `<div class="b-card"><h3>Pedirle algo a The Buyer</h3><textarea class="b-ta" id="bAsk" placeholder="Ej: precio del novillo en la subasta de Nandaime esta semana, o dónde comprar harina de soya en Chinandega"></textarea>
     <label class="b-urg"><input type="checkbox" id="bUrg"> Urgente (lo investiga en la próxima hora)</label>
     <div class="b-row"><button class="b-btn" id="bSend">Enviar a The Buyer</button><button class="b-btn gh" id="bRun">🚀 Buscar ya</button></div></div>`;
@@ -4775,6 +4805,8 @@ Object.assign(I18N_EXACT, {'R∞ Precios':['R∞ Prices','R∞ Preços'],'Precio
 'Todavía sin precios de mataderos publicados. The Buyer los busca en cada corrida (Bolsagro, plantas, CANICARNE, prensa).':['No slaughterhouse prices published yet. The Buyer looks for them every run (Bolsagro, plants, CANICARNE, press).','Ainda sem preços de frigoríficos publicados. The Buyer procura em cada rodada (Bolsagro, plantas, CANICARNE, imprensa).'],
 'Sin datos de subastas todavía.':['No auction data yet.','Sem dados de leilões ainda.']});
 I18N_PHRASE.push(['Rangos de precios del','Price ranges for','Faixas de preço de'],['actualizado','updated','atualizado'],['lun y jue','Mon & Thu','seg e qui'],['prom','avg','méd'],['cabezas','head','cabeças'],['kg en pie','kg live weight','kg em pé'],['precio de','price from','preço de'],['antes de comisión de subasta, flete y guía','before auction fee, freight and permit','antes da comissão do leilão, frete e guia'],['confianza','confidence','confiança']);
+Object.assign(I18N_EXACT, {'Bolsagro':['Bolsagro','Bolsagro'],'Lo que significa para ti':['What it means for you','O que significa para você'],'Producto':['Product','Produto'],'Sin transcribir todavía.':['Not transcribed yet.','Ainda não transcrito.'],'Precios nacionales':['National prices','Preços nacionais'],'Precios internacionales':['International prices','Preços internacionais'],'Estadísticas':['Statistics','Estatísticas'],'Noticias':['News','Notícias']});
+I18N_PHRASE.push(['filas','rows','linhas'],['tablas','tables','tabelas'],['ant.','prev.','ant.']);
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */

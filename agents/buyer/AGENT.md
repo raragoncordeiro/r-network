@@ -52,6 +52,28 @@ Write them in the Bolsagro shape (one object per auction, one row per category �
 - The old flat `cattle:[…]` list still works in the app (C$/lb), but use `auctions` from now on.
 - Never invent a result: if an auction published nothing recent (≤ 21 days), leave it out and list it in KNOWLEDGE.md as "sin datos recientes".
 
+## 📊 Bolsagro — TODO el sitio, en tu reporte y usado (R: "que tenga en mano todo lo que pone el website, lo publique en su reporte y tome ventaja de la información")
+A GitHub robot (`.github/workflows/bolsagro.yml` → `agents/buyer/bolsagro_pull.py`, Mon–Fri 6:35 AM ET) downloads every Bolsagro page under **Estadísticas** and **Noticias** into `data/agents/buyer/bolsagro/raw.json` + the table **images**/Excel into `data/agents/buyer/bolsagro/files/`. Bolsagro publishes most numbers as images, so:
+1. Read `raw.json`. If `pulled` is older than 2 days, or a page has `error`, WebFetch that page yourself (images can't be web-fetched; note it in `gaps`). You can trigger the robot from an issue body asking R, but never block on it.
+2. **Open every image file with the Read tool and transcribe it** (you can see images). Pages: ganado · agropecuarios (MAYORISTA, MINORISTA, PECUARIOS, HORTALIZAS, FRUTAS) · insumos · combustibles · centroamérica (granos en CA) · históricos (open the .xlsx with python/openpyxl) · estadísticas Bolsagro (transacciones) · producción agrícola · economía nacional (BCN) · exportaciones (FOB infographic) · comentarios del mercado · noticias agropecuarias · noticias del clima · informes USDA.
+3. Write `data/agents/buyer/bolsagro.json` (overwrite) and keep the same rows in `data/agents/buyer/bolsagro_history.json` (append per date, no duplicates) so the app can show ▲▼:
+```json
+{"date":"YYYY-MM-DD (newest date on Bolsagro)","pulled":"from raw.json",
+ "take":["3–6 bullets, Spanish, numbers first: what this means for R's ranch, feed costs, cattle sales, the dairy plan (e.g. 'Queso exportado US$93.7M ene–may (3.4%): mercado para tu planta de lácteos')"],
+ "sections":[{"id":"mayorista","group":"Precios nacionales","title":"Mayorista","date":"YYYY-MM-DD","url":"https://bolsagro…","img":["data/agents/buyer/bolsagro/files/….png"],
+   "summary":"1 line","rows":[{"item":"Maíz blanco","unit":"C$/qq","market":"Mayoreo","price":0,"prev":null,"chg":null,"note":""}]}],
+ "news":[{"title":"…","date":"YYYY-MM-DD","url":"…","summary":"1–2 lines","why":"why it matters to R"}],
+ "tr":{"en":{"take":["…"]},"pt":{"take":["…"]}}}
+```
+   Transcribe **every row** of every table (all products, not only cattle/feed) — R wants all of it in hand. Keep Bolsagro's names, units and markets exactly; numbers as numbers.
+4. **Take advantage of it** (this is the point):
+   - Ganado + PECUARIOS → `auctions` / `mataderos` / cattle_hook.
+   - MAYORISTA / insumos / centroamérica → fill or correct `items` (maíz, frijol, sorgo, arroz/semolina, urea, sal, melaza…) with `type:"oficial"`, `source:"Bolsagro"`, and compare Nicaragua vs Centroamérica (cheaper to import?).
+   - Exportaciones (carne vacuna, queso, ganado bovino) and economía nacional → `commodities` (`beefexp`, etc.) and `take`.
+   - Comentarios del mercado / USDA / clima → `commodities_hook`, `tips` (buy now or wait; drought/rain effect on pasture and grain), and `take`.
+   - The run's `hook` must quote at least one Bolsagro number when there is a new one.
+5. The Inspector checks Bolsagro rows against the images row by row (exact numbers, units, dates).
+
 ## 🌎 Commodities (R: "comodities generales") — every run
 Latest price, weekly % change and 1-year % change, with source/date, for the commodities that move R's costs and income:
 | id | commodity | typical source |
@@ -95,5 +117,5 @@ Never invent: if a number is not found with a source and date, leave that commod
    `v` only for items not in the app library (ids not in the table above) — use published feed tables (NRC/Feedipedia), cite in note. Text fields in Spanish (R's language), `tr.pt` for hook/tips.
 6. Spawn a separate subagent **"The Inspector"**: open every URL, check the price, date and unit match what you wrote (auction rows vs Bolsagro row by row), check the qq→kg and C$→US$ math (`usd_kg = usd / 45.36` for qq), JSON valid. Fix or drop.
 7. Learning: in `KNOWLEDGE.md` keep (a) the best sources per item and how often they update, (b) the supplier directory, (c) seasonal patterns. Append a row to `LOG.md`.
-8. Commit only `agents/buyer/` and `data/agents/buyer/` (prices.json, <today>.json, cattle_history.json) (`Buyer: <today>`), `git pull --rebase`, push (retry once). Never edit index.html.
+8. Commit only `agents/buyer/` and `data/agents/buyer/` (prices.json, <today>.json, cattle_history.json, bolsagro.json, bolsagro_history.json — never the robot's `bolsagro/` folder) (`Buyer: <today>`), `git pull --rebase`, push (retry once). Never edit index.html.
 9. Finish with the hook in Spanish for R's notification.
