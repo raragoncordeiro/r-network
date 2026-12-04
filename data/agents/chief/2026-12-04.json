@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-04",
+ "hello": "⚠️ The Buyer has still delivered nothing (empty price file) — your [RUN] #14 is in progress since 10:09 AM; I added a 'deliver today' order to its notebook. And The Scout gave you well drillers when you asked for a hydraulic engineer (#13) → I already opened [RUN] #15 so it searches for people, not wells. Hey R, here's what I have for you today: Voisin rotational grazing on unfertilized Panicum gave +23% kg gained per hectare and carried +51% more cattle, but every paddock needs water — that's exactly the engineer you asked for. In Managua, a 5-bd house with pool in Altos de Santo Domingo is at $389k (31% under area comps, but at the top of build cost: offer lower).",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Voisin paddocks: +23% kg/ha, +51% cattle — if each paddock has water",
+   "text": "Paraná, Brazil, 953 Nelore steers, 120 days, Colonião (Panicum) with no fertilizer: Voisin rotational grazing grew 95.5 vs 60 kg DM/ha/day, carried 844 vs 559 kg LW/ha and gave 220.5 vs 179 kg gain/ha (+23%); each steer gained 10% less (835 vs 930 g/day). Per-hectare differences only P≈0.07. The catch is water in every paddock: The Scout lists Irrigal (irrigation/pumping, 5★) and TECNOSOL (solar pumping for cattle) — and I sent it back for a hydraulic engineer to design the network (#15).",
+   "go": "scholar",
+   "ref": "https://periodicos.unb.br/index.php/rbagroecologia/article/download/49024/37233/158474"
+  },
+  {
+   "agent": "broker",
+   "title": "Altos de Santo Domingo, 5 bd + pool, $389k: cheap vs comps, not vs cost",
+   "text": "520 m² built on 659 m² lot = $748/m², 31% below same-size Santo Domingo houses ($1,080/m², n=37); comps say $510k–625k. But land + build = $246k–392k (estimate) and the same house is posted 4 times since Nov 30 without selling → offer under $389k. Your friend's $280k near Galerías is the top of that area's asks ($145k–280k, median $225k).",
+   "go": "broker",
+   "ref": "33343014"
+  },
+  {
+   "agent": "builder",
+   "title": "Dry-stone wall: C$0 materials, 100–200 years",
+   "text": "Field stone from your own land, no cement, sand or rebar: batter 1:6, one through-stone every 90 cm, hearting packed by hand → lasts 100–200 years (Masonry Magazine); only labour costs. Keep it low and wide (≤ ~1.2 m on firm soil — tall thin walls fell first in shake tests). Good for paddock edges and gates if you go Voisin.",
+   "go": "arq",
+   "ref": "2026-12-04"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson 2026-12-04 (dry-stone wall) inspected, with sources and C$ costs; Friday weekly report done at 6:37 AM. Notebook +18 lines. Prep in the lesson.",
+   "kb_lines": 94
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "93 new listings → 2 deals, 2 orphanage, fincas, all linked; caught that 315 of 353 'exits' were 2 agents pulling stock. Your #5 ($280k) answered. Notebook +12. 3 new prep items (bank mortgage rates first).",
+   "kb_lines": 66
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 papers, 3 topics (calf rearing, Voisin grazing, bush thinning) in ES/PT/EN; your #8 (F1 heifer) answered. Notebook +15. 3 new prep (mastitis/SCC first).",
+   "kb_lines": 103
+  },
+  {
+   "agent": "buyer",
+   "status": "problem",
+   "note": "Still hasn't delivered anything (prices.json empty since created Dec 3). [RUN] #14 picked up by the Dispatcher at 10:09 AM, status 'working' — not yet 2 h. I wrote a 'deliver today' order in its FEEDBACK. Regular run: Mon 8:22 AM. Your #10 still open for it.",
+   "kb_lines": 7
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "First delivery: 22 candidates in 8 roles with contacts + 6 hiring channels; #11 answered. But your #13 (hydraulic engineer, not a well) was unanswered → I opened [RUN] scout #15. Regular run: Tue 8:47 AM.",
+   "kb_lines": 27
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "[RUN] #14 (opened 10:40 AM) picked up at 11:09 AM — within the hour.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [
+  {
+   "q": "#12: Put pressure on those people… and based on your vision, what other areas or agents could be created?",
+   "a": "Pressure, done today: (1) The Buyer has delivered nothing → [RUN] #14 is running and I wrote in its notebook: deliver today, and if a source can't be read, publish with 'estimate/not found' instead of an empty file. (2) The Scout gave you drillers → [RUN] #15: hydraulic engineers (people), minimum 3 with contact, and answer your #13. If either fails again tomorrow, I'll bring you the fix (model, schedule or instructions). New agents I'd create, in order of money: 1) 🌦️ The Rain Watcher — daily rain/ENSO/drought forecast per farm (Chinandega, Boaco, Aposentillo) from INETER/NOAA, alerts to plant, cut silage or move cattle; cheap and daily. 2) 💵 The CFO — bank rates (the Broker already found 8.5%), exchange rate, cattle credit, and your cost per liter / per kg gained / ROI of each project; turns every agent's numbers into one ledger. 3) 🐄 The Herd Manager — births, open days, pregnancy rate, mastitis, weights, from your records (needs your data). Later: 🧀 The Dairy Plant (milk/cheese prices, export to El Salvador, plant permits) and ⚖️ Permits & Titles (water concession, escrituras, orphanage paperwork — informative, not legal advice). My recommendation: start with the Rain Watcher and the CFO. Tell me which and I'll have them built."
+  }
+ ],
+ "tomorrow": "Saturday: Builder, Broker (bank mortgage rates by bank) and Scholar (mastitis / somatic cell counts) at their usual times; The Buyer's [RUN] #14 and The Scout's [RUN] #15 should land today — I'll check them first thing.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ The Buyer todavía no ha entregado nada (archivo de precios vacío) — tu [RUN] #14 está corriendo desde las 10:09 AM y le dejé en su cuaderno la orden de entregar hoy. Y The Scout te dio perforadores de pozos cuando pediste un ingeniero hidráulico (#13) → ya le abrí el [RUN] #15 para que busque personas, no pozos. Hey R, esto es lo que tengo para ti hoy: el pastoreo Voisin en Panicum sin abono dio +23% de kilos ganados por hectárea y cargó +51% más ganado, pero cada potrero necesita agua — justo el ingeniero que pediste. En Managua, una casa de 5 hab. con piscina en Altos de Santo Domingo está en $389k (31% bajo los comparables, pero en el techo del costo de construir: ofrece menos).",
+   "top": [
+    {
+     "title": "Potreros Voisin: +23% kg/ha, +51% de ganado — si cada potrero tiene agua",
+     "text": "Paraná, Brasil, 953 novillos Nelore, 120 días, Colonião (Panicum) sin abono: el pastoreo racional Voisin creció 95.5 vs 60 kg MS/ha/día, cargó 844 vs 559 kg PV/ha y dio 220.5 vs 179 kg de ganancia/ha (+23%); cada novillo ganó 10% menos (835 vs 930 g/día). Las diferencias por hectárea solo P≈0.07. La trampa es el agua en cada potrero: The Scout tiene a Irrigal (riego/bombeo, 5★) y TECNOSOL (bombeo solar para ganado) — y lo mandé de vuelta a buscar un ingeniero hidráulico que diseñe la red (#15)."
+    },
+    {
+     "title": "Altos de Santo Domingo, 5 hab. + piscina, $389k: barata vs comparables, no vs costo",
+     "text": "520 m² construidos en lote de 659 m² = $748/m², 31% bajo las casas del mismo tamaño en Santo Domingo ($1,080/m², n=37); los comparables dicen $510k–625k. Pero terreno + construcción = $246k–392k (estimado) y la misma casa está publicada 4 veces desde el 30 nov sin venderse → ofrece menos de $389k. Los $280k de tu conocido cerca de Galerías son el techo de lo que pide esa zona ($145k–280k, mediana $225k)."
+    },
+    {
+     "title": "Muro de piedra seca: C$0 en materiales, 100–200 años",
+     "text": "Piedra de tu propia finca, sin cemento, arena ni hierro: talud 1:6, una piedra de amarre cada 90 cm, relleno apretado a mano → dura 100–200 años (Masonry Magazine); solo pagas mano de obra. Mantenlo bajo y ancho (≤ ~1.2 m en suelo firme — en pruebas de vibración los muros altos y delgados cayeron primero). Sirve para bordes de potreros y portones si te vas a Voisin."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección 2026-12-04 (muro de piedra seca) inspeccionada, con fuentes y costos en C$; reporte semanal del viernes hecho a las 6:37 AM. Cuaderno +18 líneas. Prep dentro de la lección."
+    },
+    {
+     "note": "93 anuncios nuevos → 2 oportunidades, 2 para el orfanato, fincas, todo con links; detectó que 315 de 353 'salidas' fueron 2 agentes retirando inventario. Tu #5 ($280k) respondido. Cuaderno +12. 3 prep nuevos (tasas hipotecarias por banco primero)."
+    },
+    {
+     "note": "3 papers, 3 temas (crianza de terneros, pastoreo Voisin, raleo de monte) en ES/PT/EN; tu #8 (novilla F1) respondido. Cuaderno +15. 3 prep nuevos (mastitis/células somáticas primero)."
+    },
+    {
+     "note": "Todavía no ha entregado nada (prices.json vacío desde que nació el 3 dic). El Dispatcher tomó el [RUN] #14 a las 10:09 AM, estado 'trabajando' — aún no pasa de 2 h. Le escribí en su FEEDBACK la orden de entregar hoy. Corrida normal: lunes 8:22 AM. Tu #10 sigue abierto para él."
+    },
+    {
+     "note": "Primera entrega: 22 candidatos en 8 roles con contactos + 6 canales para contratar; #11 respondido. Pero tu #13 (ingeniero hidráulico, no pozo) seguía sin respuesta → le abrí el [RUN] scout #15. Corrida normal: martes 8:47 AM."
+    },
+    {
+     "note": "Tomó el [RUN] #14 (abierto 10:40 AM) a las 11:09 AM — dentro de la hora."
+    }
+   ],
+   "answers": [
+    {
+     "q": "#12: Ponle presión a esa gente… y según tu visión, ¿qué otras áreas o agentes se pueden crear?",
+     "a": "Presión, hecha hoy: (1) The Buyer no ha entregado nada → el [RUN] #14 está corriendo y le escribí en su cuaderno: entrega hoy, y si una fuente no se puede leer, publica con 'estimado/no encontrado' en vez de un archivo vacío. (2) The Scout te dio perforadores → [RUN] #15: ingenieros hidráulicos (personas), mínimo 3 con contacto, y que responda tu #13. Si alguno falla otra vez mañana, te traigo el arreglo (modelo, horario o instrucciones). Agentes nuevos que yo crearía, en orden de plata: 1) 🌦️ The Rain Watcher — pronóstico diario de lluvia/ENSO/sequía por finca (Chinandega, Boaco, Aposentillo) con INETER/NOAA, alertas para sembrar, ensilar o mover ganado; barato y diario. 2) 💵 The CFO — tasas de los bancos (el Broker ya encontró 8.5%), tipo de cambio, crédito ganadero, y tu costo por litro / por kg ganado / ROI de cada proyecto; junta los números de todos los agentes en un solo libro. 3) 🐄 The Herd Manager — partos, días abiertos, tasa de preñez, mastitis, pesos, desde tus registros (necesita tus datos). Después: 🧀 The Dairy Plant (precios de leche/queso, exportación a El Salvador, permisos de planta) y ⚖️ Permisos y Títulos (concesión de agua, escrituras, papeles del orfanato — informativo, no asesoría legal). Mi recomendación: empieza con The Rain Watcher y The CFO. Dime cuáles y los mando a construir."
+    }
+   ],
+   "tomorrow": "Sábado: Builder, Broker (tasas hipotecarias por banco) y Scholar (mastitis / células somáticas) a sus horas; el [RUN] #14 de The Buyer y el [RUN] #15 de The Scout deben llegar hoy — los reviso primero mañana."
+  },
+  "pt": {
+   "hello": "⚠️ The Buyer ainda não entregou nada (arquivo de preços vazio) — seu [RUN] #14 está rodando desde as 10:09 AM e deixei no caderno dele a ordem de entregar hoje. E The Scout te deu perfuradores de poços quando você pediu um engenheiro hidráulico (#13) → já abri o [RUN] #15 para ele buscar pessoas, não poços. Hey R, isto é o que tenho para você hoje: o pastoreio Voisin em Panicum sem adubo deu +23% de quilos ganhos por hectare e suportou +51% mais gado, mas cada piquete precisa de água — exatamente o engenheiro que você pediu. Em Manágua, uma casa de 5 quartos com piscina em Altos de Santo Domingo está em $389k (31% abaixo dos comparáveis, mas no teto do custo de construir: ofereça menos).",
+   "top": [
+    {
+     "title": "Piquetes Voisin: +23% kg/ha, +51% de gado — se cada piquete tiver água",
+     "text": "Paraná, Brasil, 953 novilhos Nelore, 120 dias, Colonião (Panicum) sem adubo: o pastoreio racional Voisin cresceu 95,5 vs 60 kg MS/ha/dia, suportou 844 vs 559 kg PV/ha e deu 220,5 vs 179 kg de ganho/ha (+23%); cada novilho ganhou 10% menos (835 vs 930 g/dia). Diferenças por hectare só P≈0,07. O problema é a água em cada piquete: The Scout tem a Irrigal (irrigação/bombeamento, 5★) e a TECNOSOL (bombeamento solar para gado) — e mandei ele de volta buscar um engenheiro hidráulico que desenhe a rede (#15)."
+    },
+    {
+     "title": "Altos de Santo Domingo, 5 quartos + piscina, $389k: barata vs comparáveis, não vs custo",
+     "text": "520 m² construídos em lote de 659 m² = $748/m², 31% abaixo das casas do mesmo tamanho em Santo Domingo ($1.080/m², n=37); os comparáveis dizem $510k–625k. Mas terreno + construção = $246k–392k (estimativa) e a mesma casa está anunciada 4 vezes desde 30/nov sem vender → ofereça menos de $389k. Os $280k do seu conhecido perto da Galerías são o teto do que a zona pede ($145k–280k, mediana $225k)."
+    },
+    {
+     "title": "Muro de pedra seca: C$0 em materiais, 100–200 anos",
+     "text": "Pedra da sua própria fazenda, sem cimento, areia nem ferro: talude 1:6, uma pedra de travamento a cada 90 cm, enchimento apertado à mão → dura 100–200 anos (Masonry Magazine); você só paga mão de obra. Mantenha baixo e largo (≤ ~1,2 m em solo firme — em testes de vibração os muros altos e finos caíram primeiro). Serve para bordas de piquetes e porteiras se você for para o Voisin."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição 2026-12-04 (muro de pedra seca) inspecionada, com fontes e custos em C$; relatório semanal de sexta feito às 6:37 AM. Caderno +18 linhas. Prep dentro da lição."
+    },
+    {
+     "note": "93 anúncios novos → 2 oportunidades, 2 para o orfanato, fazendas, tudo com links; detectou que 315 de 353 'saídas' foram 2 corretores retirando estoque. Seu #5 ($280k) respondido. Caderno +12. 3 prep novos (taxas de hipoteca por banco primeiro)."
+    },
+    {
+     "note": "3 artigos, 3 temas (criação de bezerros, pastoreio Voisin, raleio de mato) em ES/PT/EN; seu #8 (novilha F1) respondido. Caderno +15. 3 prep novos (mastite/células somáticas primeiro)."
+    },
+    {
+     "note": "Ainda não entregou nada (prices.json vazio desde que nasceu em 3/dez). O Dispatcher pegou o [RUN] #14 às 10:09 AM, estado 'trabalhando' — ainda não passou de 2 h. Escrevi no FEEDBACK dele a ordem de entregar hoje. Rodada normal: segunda 8:22 AM. Seu #10 segue aberto para ele."
+    },
+    {
+     "note": "Primeira entrega: 22 candidatos em 8 funções com contatos + 6 canais de contratação; #11 respondido. Mas seu #13 (engenheiro hidráulico, não poço) estava sem resposta → abri o [RUN] scout #15. Rodada normal: terça 8:47 AM."
+    },
+    {
+     "note": "Pegou o [RUN] #14 (aberto 10:40 AM) às 11:09 AM — dentro da hora."
+    }
+   ],
+   "answers": [
+    {
+     "q": "#12: Pressione esse pessoal… e pela sua visão, que outras áreas ou agentes podem ser criados?",
+     "a": "Pressão, feita hoje: (1) The Buyer não entregou nada → o [RUN] #14 está rodando e escrevi no caderno dele: entregue hoje, e se uma fonte não puder ser lida, publique com 'estimativa/não encontrado' em vez de um arquivo vazio. (2) The Scout te deu perfuradores → [RUN] #15: engenheiros hidráulicos (pessoas), mínimo 3 com contato, e que responda seu #13. Se algum falhar de novo amanhã, te trago a solução (modelo, horário ou instruções). Agentes novos que eu criaria, por ordem de dinheiro: 1) 🌦️ The Rain Watcher — previsão diária de chuva/ENSO/seca por fazenda (Chinandega, Boaco, Aposentillo) com INETER/NOAA, alertas para plantar, ensilar ou mover gado; barato e diário. 2) 💵 The CFO — taxas dos bancos (o Broker já achou 8,5%), câmbio, crédito pecuário, e seu custo por litro / por kg ganho / ROI de cada projeto; junta os números de todos os agentes num só livro. 3) 🐄 The Herd Manager — partos, dias abertos, taxa de prenhez, mastite, pesos, a partir dos seus registros (precisa dos seus dados). Depois: 🧀 The Dairy Plant (preços de leite/queijo, exportação para El Salvador, licenças da planta) e ⚖️ Licenças e Títulos (outorga de água, escrituras, papéis do orfanato — informativo, não assessoria jurídica). Minha recomendação: comece com The Rain Watcher e The CFO. Me diga quais e mando construir."
+    }
+   ],
+   "tomorrow": "Sábado: Builder, Broker (taxas de hipoteca por banco) e Scholar (mastite / células somáticas) nos horários de sempre; o [RUN] #14 do The Buyer e o [RUN] #15 do The Scout devem chegar hoje — confiro logo cedo amanhã."
+  }
+ }
+}
