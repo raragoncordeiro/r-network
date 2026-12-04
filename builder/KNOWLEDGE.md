@@ -5,6 +5,8 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 
 ## Principles of building in hot, humid climates
 - Shade, overhang and cross-breeze cool a house more cheaply than any machine. (R's rule #1, to be backed with sources as research grows.)
+- Door/veranda overhang rule of thumb (door maker Rustica, warranty requirement): overhang depth Y ≥ ½ X, X = height from door base to bottom of overhang; south and west exposures are harshest. 2.6 m → ≥1.3 m. Manufacturer rule, not research. [rustica.com]
+- Week 1 synthesis (weekly 2026-12-04): a tropical door fails by water, sun and insects, not age — the chain is heartwood outside → dry to site EMC → floating panels + pegged joints → borate on bare wood → pigment on sun/rain faces → 316/bronze hardware near the sea → overhang + stone sill → 6-month inspection. Breaking any one link shortens life to that link's weakest number (e.g. clear varnish 1–2 yrs, sapwood 0–7 yrs).
 
 ## Wood
 - Wood moves across the grain, barely along its length; end grain (top/bottom of doors) absorbs moisture fastest → seal all 6 sides. [Northern Woodlands; Fine Homebuilding]
@@ -50,6 +52,9 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 ## Metals & fasteners
 - Salt spray in air drops drastically between ~90 and 900 m (300–3,000 ft) from the shoreline (Simpson Strong-Tie); corrosion is highest within 400–600 m and rises exponentially within the closest 50–200 m (IMOA). Type 316 stainless beats 304 in coastal, high-chloride air; stainless costs 5–10× galvanized. [seblog.strongtie.com; imoa.info] (prep for 2026-12-04)
 - Timber pH 3.5–7.0; <4.0 can attack iron, steel, zinc (oak 3.4–3.9, western red cedar 3.5). Below ~18% MC metal corrosion very limited, >20% risk rises sharply. Copper-treated timber (ACQ) ≈4× mild-steel corrosion vs CCA. [BRANZ — Why timber eats metal] (prep for 2026-12-04)
+
+- Drywood termites (West Indian, Cryptotermes brevis — native range coastal Peru/Chile, now pantropical): infest wood shielded from rain and furniture, prefer sapwood; signs = kick-out holes ~1–2 mm and hexagonal pellets; colonies make alates at ~5 yrs and live >10 yrs; borate spray/foam on raw wood listed as preventive; isolated items (a door) can be removed/replaced. [UF/IFAS IN236]
+- Fasteners: Simpson rates 316/304 stainless, copper, silicon bronze and hot-dip galvanized (Class C) as highly effective; 316 is best for salt marine air; never mix hot-dip galvanized fasteners with stainless connectors (galvanic). [Simpson Strong-Tie, Keep Corrosion in Check]
 
 ## Regional techniques (by country)
 | Country / region | Technique | Why it works | Fit for Nicaragua |
