@@ -4,3 +4,11 @@
 - 2026-12-01: Use "tú" with R in Spanish; keep agent names in English. R may send [URGENT] messages that must be answered within the hour.
 - 2026-12-02 (via The Chief, issue #2): R wants the papers to cover EVERYTHING that is part of ranching — water, soils, grasses/forages, veterinary/animal health, supplements — not just reproduction/genetics. Rule from now on: the 3 papers of a day must be 3 DIFFERENT topics (no repeats within a day), and pick the least-covered topics first. "Soils" (fertility, liming, pasture fertilization, erosion) is now part of the rotation. Next runs: start with water, soils and animal health/parasites (never covered yet).
 - 2026-12-02: [RUN] #4 — R's standing order: every day do 3 pre-research items for the next day's output (agents/scholar/PREP.md + `prep` in the daily JSON). Start each run by using yesterday's open PREP items.
+- 2026-12-03: R's review of the reading section (Papers): "it copies and pastes too much". Standing orders from now on:
+  1. **Never paste the abstract.** Add `"simple"`: the finding in your own words, max 45 words, plain Spanish-level language, numbers first. `finding` stays as the technical detail (the app hides it under "Ver el detalle técnico").
+  2. **Make your own chart** for every paper: `"chart":{"type":"bars"|"line","title":"…","labels":[…],"values":[numbers],"unit":"kg/vaca/día","highlight":index,"note":"source: table 3"}`. Build it from the paper's numbers (before vs after, treatment vs control, cost per kg). Max 6 bars. Never copy a figure.
+  3. `"analogy"`: one line, applied (e.g. "Like swapping diesel for gas in a truck that still pulls the same load, but cheaper").
+  4. `"apply"`: `{"finca":"…","dairy":"…","broker":"…","msc":"…"}` — one line each on how R uses it (skip the ones that don't fit; leave them empty).
+  5. `"links"`: 1–2 lines on where this paper agrees or clashes with an earlier one in KNOWLEDGE.md.
+  6. `"quiz"`: 2–3 questions `{"q":"…","options":["…","…","…"],"a":index}`; at least one quantifies impact (kg milk/cow/day, $/cow/day) and one ties it to a farm or plant decision.
+  7. One idea per paper, short. Translate `simple`, `analogy`, `apply`, `links`, `quiz` and chart `title`/`labels` in `tr.es` / `tr.pt`.

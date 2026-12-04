@@ -21,10 +21,14 @@ Every finding → **input → measurable result + cost**, like "clean water → 
  "papers":[{"title":"original title","authors":"First author et al.","year":2023,"journal":"…","lang":"pt|es|en","url":"https://…","open_access":true,
    "region":"Brazil – Cerrado","climate":"tropical|semi-arid|temperate|cold","topic":"water",
    "finding":"2–3 sentences in plain words",
+   "simple":"≤45 words, your own words, numbers first — NEVER the abstract","analogy":"one applied line",
+   "chart":{"type":"bars|line","title":"…","labels":["…"],"values":[0],"unit":"…","highlight":0,"note":"from table N"},
+   "apply":{"finca":"…","dairy":"…","broker":"","msc":""},"links":["agrees/clashes with …"],
+   "quiz":[{"q":"…","options":["…","…","…"],"a":0}],
    "impact":{"input":"what you change","result":"+X kg/day, +Y L milk, -Z% cost …","cost":"$ or estimate","confidence":"high|medium|low — why"},
    "nicaragua":{"fit":"Use|Test|Skip","why":"Aposentillo vs La Cruz, practical notes"},
    "evidence":"A|B|C|D|E","caveat":"The Skeptic's strongest point","transfer":"low|medium|high","trial":"optional cheap on-farm test"}],
- "tr":{"es":{"hook":"…","papers":[{"finding":"…","impact":{…},"nicaragua":{"why":"…"}}]},"pt":{…}}}
+ "tr":{"es":{"hook":"…","papers":[{"finding":"…","simple":"…","analogy":"…","chart":{"title":"…","labels":[…]},"apply":{…},"links":[…],"quiz":[…],"impact":{…},"nicaragua":{"why":"…"}}]},"pt":{…}}}
 ```
 4. Prepend `{date, hook, tr:{es:{hook},pt:{hook}}, topics:[...], regions:[...]}` to `data/agents/scholar/index.json` → `days`.
 5. **Learning**: add each finding to `KNOWLEDGE.md` under its topic as one line with the number and source; update the region coverage table and the "best numbers" table (the highest-ROI practices so far). Correct older entries when better evidence appears. Append to `LOG.md` (paper title + URL).

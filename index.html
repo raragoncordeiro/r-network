@@ -177,6 +177,21 @@ table.tk tr{cursor:pointer}
 .pill{display:inline-block;font-size:10px;padding:2px 6px;border-radius:3px;margin:3px 3px 0 0;background:var(--reline);color:var(--retxt)}
 .pill.g{background:#26a69a22;color:var(--up)}.pill.r{background:#ef535022;color:var(--dn)}.pill.y{background:#f0b90b22;color:var(--gold)}
 .light{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:middle}
+.pill.new{background:#1e88e533;color:#64b5f6;font-weight:700}.pill.fil{background:#f0b90b;color:#0b0e11;font-weight:800}.pill.mu{background:transparent;border:1px solid var(--reline)}
+.lcard.isfil{border-color:#f0b90b99;box-shadow:0 0 0 1px #f0b90b33 inset}
+.ppm{font-size:11px;color:var(--gold);font-weight:600}
+.rtabs{display:flex;gap:0;margin-top:8px;border:1px solid var(--reline);border-radius:6px;overflow:hidden}
+.rtabs button{flex:1;background:var(--recard);color:var(--remut);border:none;padding:8px 4px;font-size:12px}
+.rtabs button.on{background:var(--retxt);color:var(--rebg);font-weight:700}
+.dsum{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+.dsum div{background:var(--recard);border:1px solid var(--reline);border-radius:6px;padding:7px;text-align:center}
+.dsum b{display:block;font-size:16px}.dsum span{font-size:10px;color:var(--remut)}
+.verdict{border-radius:8px;padding:10px 12px;font-weight:700;margin-top:6px}
+.zchart svg{display:block;width:100%;height:auto}
+.chk{display:flex;align-items:flex-start;gap:8px;padding:7px 0;border-bottom:1px solid var(--reline);font-size:13px}
+.chk input{margin-top:2px;width:18px;height:18px;flex:none}
+#mTime{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:12px}#mTime input{flex:1}
+.leaflet-container.drawing{cursor:crosshair}
 #reSheet{position:fixed;inset:0;z-index:1500;background:var(--rebg);overflow-y:auto;display:none;padding:calc(10px + env(safe-area-inset-top)) 12px 40px}
 #reSheet .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
 #reSheet .hero{width:100%;height:210px;object-fit:cover;border-radius:8px;background:var(--reline)}
@@ -471,12 +486,18 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 </section>
 
 <section id="r-deals" class="rview">
+  <div id="dAlert"></div>
+  <div class="rtabs" id="dTabs"></div>
+  <div class="dsum" id="dSum"></div>
   <div class="rchips" id="dCats"></div>
   <div class="rchips" id="dFlags"></div>
+  <div class="rchips" id="dViews"></div>
   <div class="rprice">
     <div class="rpl">💲 Precio <span id="dPLbl" class="mu"></span></div>
     <div class="rchips" id="dPrice"></div>
     <div class="rpin"><input id="dMin" type="number" inputmode="numeric" placeholder="Mín $"><span>–</span><input id="dMax" type="number" inputmode="numeric" placeholder="Máx $"><button class="rchip" id="dPGo">Buscar</button></div>
+    <div class="rpl" style="margin-top:8px">📐 Precio por <span id="dUnitLbl">m²</span> <span id="dPmLbl" class="mu"></span></div>
+    <div class="rpin"><input id="dPmMin" type="number" inputmode="numeric" placeholder="Mín $/m²"><span>–</span><input id="dPmMax" type="number" inputmode="numeric" placeholder="Máx $/m²"><button class="rchip" id="dPmGo">Aplicar</button></div>
     <div class="rchips" id="dSort"></div>
   </div>
   <div class="mu" style="font-size:12px;margin-top:6px" id="dCount"></div>
@@ -494,6 +515,9 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <section id="r-map" class="rview">
   <div class="rchips" id="mBtns"></div>
   <div class="rchips" id="mCats"></div>
+  <div class="rchips" id="mLays"></div>
+  <div class="rchips" id="mArea"></div>
+  <div id="mTime"></div>
   <div id="reMap"></div>
   <div class="mu" style="font-size:11px;margin-top:6px" id="mNote"></div>
 </section>
@@ -506,6 +530,36 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 </section>
 
 <section id="r-tools" class="rview">
+  <div class="rc" id="affCard"><h3>🚦 ¿Me alcanza? <span class="mu">tus números</span></h3>
+    <div class="grid2">
+      <div><label>Salario neto mensual US$</label><input class="rinput num" id="afSal" type="number" inputmode="numeric"></div>
+      <div><label>Ahorros disponibles US$</label><input class="rinput num" id="afSav" type="number" inputmode="numeric"></div>
+      <div><label>Gastos fijos al mes US$</label><input class="rinput num" id="afFix" type="number" inputmode="numeric"></div>
+      <div><label>Costos de cierre %</label><input class="rinput num" id="afClose" type="number"></div>
+    </div>
+    <div id="afOut"></div></div>
+  <div class="rc" id="cdBox"><h3>🏢 Inversión estilo Grant Cardone</h3>
+    <div class="grid2">
+      <div><label>Precio US$</label><input class="rinput num" id="cdP" type="number"></div>
+      <div><label>Unidades (puertas)</label><input class="rinput num" id="cdU" type="number"></div>
+      <div><label>Renta por puerta US$/mes</label><input class="rinput num" id="cdR" type="number"></div>
+      <div><label>Vacancia %</label><input class="rinput num" id="cdV" type="number"></div>
+      <div><label>Gastos operativos % del ingreso</label><input class="rinput num" id="cdE" type="number"></div>
+      <div><label>Prima %</label><input class="rinput num" id="cdD" type="number"></div>
+      <div><label>Tasa % anual</label><input class="rinput num" id="cdI" type="number" step="0.1"></div>
+      <div><label>Plazo (años)</label><input class="rinput num" id="cdY" type="number"></div>
+    </div>
+    <div id="cdOut"></div>
+    <h3 style="margin-top:14px">🔁 Refinanciamiento (sacar tu capital)</h3>
+    <div class="grid2">
+      <div><label>Subir la renta %</label><input class="rinput num" id="rfUp" type="number"></div>
+      <div><label>Inversión en mejoras US$</label><input class="rinput num" id="rfCap" type="number"></div>
+      <div><label>Refinanciar al año</label><input class="rinput num" id="rfY" type="number"></div>
+      <div><label>Banco presta % del valor (LTV)</label><input class="rinput num" id="rfL" type="number"></div>
+    </div>
+    <div id="rfOut"></div>
+    <h3 style="margin-top:14px">📆 Proyección 10 años · 3 escenarios</h3>
+    <div id="pjOut"></div></div>
   <div class="rc"><h3>🧮 Cash flow con financiamiento</h3>
     <div class="grid2">
       <div><label>Precio US$</label><input class="rinput num" id="cfP" type="number" value="185000"></div>
@@ -589,7 +643,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-02-7';
+  const APP_VER = '2026-12-03-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1264,7 +1318,15 @@ async function renderScholar(){
   h += (S.papers||[]).map(p => { const im = p.impact || {}, nf = p.nicaragua || {};
     return '<div class="ac"><h3>' + esc((p.region || '') + ' · ' + (p.topic || '')) + ' <span>' + esc((p.lang || '').toUpperCase() + ' · ' + (p.year || '')) + '</span></h3>' +
       '<div style="font-size:15px;font-weight:700;line-height:1.3">' + esc(p.title) + '</div><div class="d" style="font-size:11px;color:var(--amut);margin:3px 0 8px">' + esc((p.authors || '') + ' · ' + (p.journal || '')) + (p.open_access ? ' · Open access' : '') + '</div>' +
-      '<p style="font-size:14px;line-height:1.45">' + esc(p.finding) + '</p>' +
+      (p.simple ? '<p style="font-size:15px;line-height:1.45;font-weight:600">' + esc(p.simple) + '</p>' : '') +
+      (p.analogy ? '<div class="seg didyouknow" style="margin:6px 0"><p>💡 ' + esc(p.analogy) + '</p></div>' : '') +
+      (p.charts || (p.chart ? [p.chart] : [])).map(scChart).join('') +
+      (p.simple ? '<details style="margin:6px 0"><summary style="font-size:12px;color:var(--amut)">' + ({es:'Ver el detalle técnico',en:'See the technical detail',pt:'Ver o detalhe técnico'}[lang()] || 'Detalle') + '</summary><p style="font-size:13px;line-height:1.45;margin-top:4px">' + esc(p.finding) + '</p></details>'
+        : '<p style="font-size:14px;line-height:1.45">' + esc(p.finding) + '</p>') +
+      (p.apply ? '<div class="roi" style="margin:6px 0">' + Object.entries(p.apply).filter(x => x[1]).map(([k,v]) => '<div><span>' + esc(({finca:'🐄 Finca',dairy:'🥛 Lechería',broker:'🏘️ Broker',msc:'🚢 MSC'})[k] || k) + '</span><span>' + esc(v) + '</span></div>').join('') + '</div>' : '') +
+      (p.links && p.links.length ? '<div class="h" style="margin:6px 0;-webkit-line-clamp:6"><b>🔗 ' + ({es:'Se conecta con',en:'Connects with',pt:'Conecta com'}[lang()] || '') + ':</b> ' + p.links.map(esc).join(' · ') + '</div>' : '') +
+      (p.quiz && p.quiz.length ? scQuiz(p) : '') +
+      '<button class="abtn gh" style="margin:6px 0;font-size:12px" data-say="' + esc([p.simple || p.finding, p.analogy || '', (p.impact || {}).result || ''].join('. ')) + '">🔊 ' + ({es:'Escuchar',en:'Listen',pt:'Ouvir'}[lang()] || 'Escuchar') + '</button>' +
       '<div class="roi"><div><span>' + t('input') + '</span><span>' + esc(im.input) + '</span></div><div><span>' + t('result') + '</span><span><b>' + esc(im.result) + '</b></span></div><div><span>' + t('cost') + '</span><span>' + esc(im.cost) + '</span></div><div><span>' + t('conf') + '</span><span>' + esc(im.confidence) + '</span></div></div>' +
       '<div class="sites" style="grid-template-columns:1fr;margin-top:8px"><div><b>' + t('fit') + '</b><span class="v ' + ({Use:'Build',Test:'Adapt',Skip:'Skip'}[nf.fit] || '') + '">' + esc(t(nf.fit) || '') + '</span>' + esc(nf.why) + '</div></div>' +
       (p.evidence ? '<span class="tag g">' + rt('evidence') + ' ' + esc(p.evidence) + '</span>' : '') + (p.transfer ? '<span class="tag">→ NI: ' + esc(p.transfer) + '</span>' : '') +
@@ -1275,6 +1337,37 @@ async function renderScholar(){
   h += sendBox('Scholar', 'sch.ratings');
   h += askBox('Scholar', t('reqPh'));
   box.innerHTML = h; bindAsk('Scholar'); bindRates(box, renderScholar); bindSend('Scholar', 'sch.ratings');
+  box.querySelectorAll('[data-say]').forEach(b => b.onclick = () => { if (!window.speechSynthesis) return; speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(b.dataset.say); u.lang = ({es:'es-ES',en:'en-US',pt:'pt-BR'})[lang()] || 'es-ES'; u.rate = 1; speechSynthesis.speak(u); });
+  box.querySelectorAll('[data-qa]').forEach(b => b.onclick = () => { const w = b.closest('.qz'); w.querySelectorAll('[data-qa]').forEach(x => { x.disabled = true;
+    if (x.dataset.ok === '1') x.style.cssText += ';border-color:var(--leaf);font-weight:800'; });
+    if (b.dataset.ok !== '1') { b.style.cssText += ';border-color:#ef5350;opacity:.7'; const M2 = ld2('sch.miss', {}); M2[w.dataset.q] = (M2[w.dataset.q] || 0) + 1; sv2('sch.miss', M2); } }); }
+const ld2 = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch(e) { return d; } };
+const sv2 = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
+// 📊 gráfico propio del paper (lo dibuja The Scholar con sus números, no copia figuras)
+function scChart(c){
+  if (!c || !c.values || !c.labels || !c.values.length) return '';
+  const vals = c.values.map(Number), mx = Math.max(...vals.map(Math.abs)) || 1, unit = c.unit ? ' ' + c.unit : '';
+  const W = 320, rowH = 26, H2 = vals.length * rowH + 6, lw = 110;
+  let g = '';
+  if (c.type === 'line' && vals.length > 1) {
+    const mn = Math.min(...vals), r = (Math.max(...vals) - mn) || 1, Hl = 120, X = i => 30 + i / (vals.length - 1) * (W - 50), Y = v => 10 + (1 - (v - mn) / r) * (Hl - 34);
+    g = '<polyline fill="none" stroke="var(--leaf)" stroke-width="2.4" points="' + vals.map((v,i) => X(i) + ',' + Y(v)).join(' ') + '"/>' +
+      vals.map((v,i) => '<circle cx="' + X(i) + '" cy="' + Y(v) + '" r="3.5" fill="var(--leaf)"/><text x="' + X(i) + '" y="' + (Y(v) - 7) + '" text-anchor="middle" font-size="10" fill="currentColor">' + esc(String(v)) + '</text><text x="' + X(i) + '" y="' + (Hl - 6) + '" text-anchor="middle" font-size="9" fill="var(--amut)">' + esc(c.labels[i] || '') + '</text>').join('');
+    return '<div class="ac" style="margin:8px 0;padding:10px"><div style="font-size:12px;font-weight:700;margin-bottom:4px">📊 ' + esc(c.title || '') + '</div><svg viewBox="0 0 ' + W + ' 120" style="width:100%;height:auto">' + g + '</svg>' + (c.note ? '<div style="font-size:11px;color:var(--amut)">' + esc(c.note) + '</div>' : '') + '</div>';
+  }
+  vals.forEach((v, i) => { const y = 3 + i * rowH, w = Math.max(2, Math.abs(v) / mx * (W - lw - 60)), hi = c.highlight === i;
+    g += '<text x="' + (lw - 6) + '" y="' + (y + 15) + '" text-anchor="end" font-size="11" fill="currentColor">' + esc(c.labels[i] || '') + '</text>' +
+      '<rect x="' + lw + '" y="' + (y + 4) + '" width="' + w + '" height="' + (rowH - 10) + '" rx="3" fill="' + (hi ? 'var(--leaf)' : 'var(--amut)') + '" opacity="' + (hi ? 1 : .55) + '"/>' +
+      '<text x="' + (lw + w + 5) + '" y="' + (y + 15) + '" font-size="11" font-weight="' + (hi ? 800 : 500) + '" fill="currentColor">' + esc(String(v)) + esc(unit) + '</text>'; });
+  return '<div class="ac" style="margin:8px 0;padding:10px"><div style="font-size:12px;font-weight:700;margin-bottom:4px">📊 ' + esc(c.title || '') + '</div><svg viewBox="0 0 ' + W + ' ' + H2 + '" style="width:100%;height:auto">' + g + '</svg>' + (c.note ? '<div style="font-size:11px;color:var(--amut)">' + esc(c.note) + '</div>' : '') + '</div>';
+}
+// ❓ quiz rápido: la respuesta correcta queda en negrita; lo que fallas se guarda para repasar
+function scQuiz(p){
+  return '<div class="ac" style="margin:8px 0;padding:10px"><div style="font-size:12px;font-weight:700;margin-bottom:4px">❓ Quiz</div>' + p.quiz.map((q, qi) => {
+    const id = (p.url || p.title || '').slice(-40) + '#' + qi;
+    return '<div class="qz" data-q="' + esc(id) + '" style="margin-bottom:8px"><div style="font-size:13px;margin-bottom:4px">' + esc(q.q) + '</div>' + (q.options || []).map((o, oi) =>
+      '<button class="abtn gh full" style="text-align:left;margin-top:4px;font-size:12px" data-qa="1" data-ok="' + (oi === q.a ? 1 : 0) + '">' + esc(o) + '</button>').join('') + '</div>'; }).join('') + '</div>';
 }
 // ---------- OFICINA 3D + estado en vivo + niveles + reunión + chats ----------
 const OT = {
@@ -2078,7 +2171,7 @@ const INDEX_CATS = ['casas','fincas','terrenos','renta_casas','comercial'];
 const IDX_LABEL = {casas:'CASAS', fincas:'FINCAS', terrenos:'TERRENOS', renta_casas:'ALQUILER', comercial:'COMERCIAL'};
 const MOTIV_TAGS = /open to offers|opportunity|oportunidad|deal|ganga|negociable|investment|inversi/i;
 
-let M = null, H = [], ST = null, byId = {}, stats = {}, loadErr = null;
+let M = null, H = [], ST = null, byId = {}, stats = {}, loadErr = null, FIL = {};
 let mvMode = 'out', mvDay = null, mvCat = 'all';
 let rView = 'mkt', tkCat = 'casas', dCat = 'casas', dFlag = {}, mCat = 'casas', wTag = null, map = null, mLayer = null;
 const ld = (k,d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch(e) { return d; } };
@@ -2094,6 +2187,21 @@ const inPrice = o => { const r = pr(), v = usd(o); if (!v) return !(r.min || r.m
 const kfmt = v => v >= 1e6 ? '$' + (v/1e6).toFixed(v % 1e6 ? 1 : 0) + 'M' : v >= 1000 ? '$' + Math.round(v/1000) + 'k' : '$' + v;
 let watch = ld(RK.watch, {}), tags = ld(RK.tags, ['Orfanato','Inversión','Finca propia']);
 let cfg = Object.assign({fx:36.62, deal:15, bcost:450, rate:9.5, years:15, exp:25, minDown:20, target:100, cash:50000, mRates:'', mDowns:'10,20,30,40,50,60,70', extra:100, lump:0}, ld(RK.set, {}));
+// ---- nuevos ajustes (dic 2026): revisadas, $/m², vistas, área, ¿me alcanza?, papeles ----
+let seen = ld('re.seen', {}), dTab = 'new', dPpm = ld('re_ppm', {}), dViews = ld('re_views', []);
+let area = ld('re.area', null), aff = Object.assign({sal:0, sav:0, fix:0, close:5}, ld('re.afford', {})), papers = ld('re.papers', {});
+let mLay = Object.assign({heat:true, pins:true, fil:false, agua:false, luz:false, carretera:false, playa:false, vista:false}, ld('re.mlay', {}));
+let mDay = null, drawing = null, zCats = ['casas','terrenos'], zCmp = [];
+const VIEWS_RX = [
+  ['mar','🌊 Mar', /ocean ?view|sea ?view|ocean ?front|beach ?front|vista al (mar|oc[eé]ano)|vista mar\b|frente al mar|frente a la playa|vista a la playa|vista al pac[ií]fico/i],
+  ['lago','🏞 Lago', /lake ?view|lake ?front|vista al lago|frente al lago|laguna|lagoon|vista a la laguna/i],
+  ['volcan','🌋 Volcán', /volc[aá]n|volcano|mombacho|momotombo|concepci[oó]n|maderas|san crist[oó]bal|telica|cosig[uü]ina/i],
+  ['montana','⛰ Montaña', /mountain|monta[ñn]a|sierra|cerro|hill ?view|valley view|vista al valle/i]
+];
+const viewsOf = o => VIEWS_RX.filter(v => v[2].test((o.t || '') + ' ' + (o.tag || ''))).map(v => v[0]);
+const isNew = o => days(o.fs) <= 2;
+const ppmUnit = c => CAT[c] && CAT[c].unit === 'mz' ? MZ : 1;   // fincas: filtro en $/mz
+const FIL_CATS = {casas:1, apartamentos:1, terrenos:1, playa:1};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
 const median = a => { if (!a.length) return null; const s = a.slice().sort((x,y)=>x-y), m = s.length>>1; return s.length%2 ? s[m] : (s[m-1]+s[m])/2; };
@@ -2119,6 +2227,8 @@ async function load(force){
       fetch('data/' + f + '.json' + v, {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); })));
     M = m; H = h || []; ST = s; loadErr = null;
     byId = {}; M.listings.forEach(o => byId[o.id] = o);
+    try { const F = await fetch('data/agents/broker/filet.json' + v, {cache:'no-cache'}).then(r => r.ok ? r.json() : null);
+      FIL = {}; ((F && F.collection) || []).forEach(x => { if (x.status !== 'gone') FIL[String(x.id)] = x; }); } catch(e) { FIL = {}; }
     compute();
   } catch(e) { loadErr = e.message; }
 }
@@ -2157,8 +2267,17 @@ function compute(){
   Object.values(groups).forEach(g => { if (g.length < 6) return;
     g.forEach(o => {
       const comps = g.filter(x => x !== o && x.m2 >= o.m2 * 0.5 && x.m2 <= o.m2 * 2).map(x => x._ppm);
-      if (comps.length >= 5) { const med = median(comps); o._zone = med; o._zn = comps.length; o._disc = (med - o._ppm) / med * 100; }
+      if (comps.length >= 5) { const med = median(comps); o._zone = med; o._zn = comps.length; o._disc = (med - o._ppm) / med * 100;
+        const cs = comps.slice().sort((a,b) => a - b); o._q1 = cs[Math.floor((cs.length - 1) * 0.25)]; }
     }); });
+  // 🥩 Filete: muy bajo su zona + zona buena (no más barata que el país) + lista para usar + papeles sin bandera roja
+  act.forEach(o => {
+    o._views = viewsOf(o); o._fcol = !!FIL[String(o.id)];
+    const S = stats[o.c], Lz = S && S.loc[o.loc];
+    o._goodZone = !!(Lz && Lz.n >= 5 && S.med && Lz.med >= S.med * 0.9);
+    o._fil = !!(FIL_CATS[o.c] && o._disc != null && o._disc >= Math.max(20, cfg.deal) && o._disc < 60 && o._goodZone
+      && !(o.f || []).includes('remodelar') && !/remodel|reparar|para demoler|fixer|derechos posesorios|sin escritura/i.test(o.t || ''));
+  });
 }
 function rEstimate(o){
   // valor estimado y renta estimada (alquiler casas por m² del barrio; si no, por cuartos)
@@ -2205,7 +2324,7 @@ function banner(){
   return h;
 }
 function renderMkt(){
-  $('reBanner').innerHTML = banner();
+  $('reBanner').innerHTML = banner() + (M ? alertHTML() : ''); bindAlert();
   if (!M) return;
   const last = H[H.length-1] || {cats:{}};
   let n = 0, nw = 0, gone = 0;
@@ -2306,31 +2425,73 @@ function deals(){
     if (dFlag.red && !(o.red > 0 || (o.ph && o.ph.length > 1 && o.ph[o.ph.length-1][1] < o.ph[0][1]))) return false;
     if (dFlag.rem && !f.includes('remodelar')) return false;
     if (dFlag.nw && days(o.fs) > 7) return false;
-    if (dFlag.all) return true;
+    if (dFlag.n48 && !isNew(o)) return false;
+    if (dFlag.fil && !(o._fil || o._fcol)) return false;
+    if (dFlag.area && !inArea(o)) return false;
+    if (dViews.length && !(o._views || []).some(v => dViews.includes(v))) return false;
+    if (!inPpm(o)) return false;
+    if (dTab === 'rev' ? !seen[o.id] : seen[o.id]) return false;
+    if (dFlag.all || dFlag.fil) return true;
     return o._disc != null && o._disc >= cfg.deal && o._disc < 60;
-  }).sort(dSortBy === 'up' ? (a,b) => usd(a) - usd(b) : dSortBy === 'down' ? (a,b) => usd(b) - usd(a) : (a,b) => (b._disc ?? -999) - (a._disc ?? -999));
+  }).sort(dSortBy === 'ppm' ? (a,b) => (ppmOf(a) ?? 1e12) - (ppmOf(b) ?? 1e12) : dSortBy === 'up' ? (a,b) => usd(a) - usd(b) : dSortBy === 'down' ? (a,b) => usd(b) - usd(a) : (a,b) => (b._disc ?? -999) - (a._disc ?? -999));
 }
 function card(o){
   const e = rEstimate(o), dom = days(o.fs), w = watch[o.id];
   const drop = o.ph && o.ph.length > 1 ? (o.ph[o.ph.length-1][1] - o.ph[0][1]) / o.ph[0][1] * 100 : 0;
   const pills = [];
-  if (o._disc != null) pills.push(`<span class="pill ${o._disc >= cfg.deal ? 'g' : o._disc < 0 ? 'r' : ''}">${o._disc >= 0 ? '−' + o._disc.toFixed(0) + '% vs zona' : '+' + (-o._disc).toFixed(0) + '% vs zona'}</span>`);
+  if (o.a === 1 && isNew(o)) pills.push(`<span class="pill new">🆕 Nuevo</span>`);
+  if (o._fil) pills.push(`<span class="pill fil">🥩 Filete</span>`);
+  if (o._fcol) pills.push(`<span class="pill fil">💎 Filé Mignon</span>`);
+  if (o._disc != null && o._disc >= 60) pills.push(`<span class="pill y">⚠️ ${o._disc.toFixed(0)}% bajo la zona: revisa, puede ser error del anuncio</span>`);
+  else if (o._disc != null) pills.push(`<span class="pill ${o._disc >= cfg.deal ? 'g' : o._disc < 0 ? 'r' : ''}">${o._disc >= 0 ? o._disc.toFixed(0) + '% más barato que ' + esc(o.loc) : (-o._disc).toFixed(0) + '% más caro que ' + esc(o.loc)}</span>`);
+  (o._views || []).forEach(v => { const V = VIEWS_RX.find(x => x[0] === v); if (V) pills.push(`<span class="pill">${V[1]}</span>`); });
+  const af = affordOf(o); if (af) pills.push(`<span class="pill"><span class="light" style="background:${af.col}"></span>${af.short}</span>`);
+  if (seen[o.id]) pills.push(`<span class="pill mu">✓ revisada</span>`);
   if (o.red) pills.push(`<span class="pill r">−${o.red}% rebaja</span>`); else if (drop < 0) pills.push(`<span class="pill r">${drop.toFixed(0)}% bajó</span>`);
   if (o.tag) pills.push(`<span class="pill y">${esc(o.tag)}</span>`);
   (o.f || []).filter(x => x === 'motivado' || x === 'remodelar').forEach(x => pills.push(`<span class="pill y">${x}</span>`));
   if (e.light) pills.push(`<span class="pill"><span class="light" style="background:${e.light}"></span>renta ${e.rentPct.toFixed(2)}%</span>`);
   if (w) pills.push(`<span class="pill">⭐ ${esc(w.st)}</span>`);
   const size = o.c === 'fincas' && o.m2 ? (o.m2 / MZ).toFixed(1) + ' mz' : o.m2 ? Math.round(o.m2).toLocaleString('en-US') + ' m²' : '';
-  return `<div class="lcard" data-id="${o.id}">${photo(o) ? `<img loading="lazy" referrerpolicy="no-referrer" src="${photo(o)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'noimg'}))">` : '<div class="noimg"></div>'}
-    <div class="i"><div class="ti">${esc(o.t)}</div><div class="pr num">${fmt$(usd(o))}${CAT[o.c] && CAT[o.c].rent ? '/mes' : ''} <small class="mu">${o.cur === 'NIO' ? '(C$)' : ''}</small></div>
+  const pu = ppmOf(o);
+  return `<div class="lcard${o._fil || o._fcol ? ' isfil' : ''}" data-id="${o.id}">${photo(o) ? `<img loading="lazy" referrerpolicy="no-referrer" src="${photo(o)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'noimg'}))">` : '<div class="noimg"></div>'}
+    <div class="i"><div class="ti">${esc(o.t)}</div><div class="pr num">${fmt$(usd(o))}${CAT[o.c] && CAT[o.c].rent ? '/mes' : ''} <small class="mu">${o.cur === 'NIO' ? '(C$)' : ''}</small>${pu ? ` <small class="ppm">${fmtU(pu, o.c)}</small>` : ''}</div>
     <div class="me">${esc(o.loc)} · ${size}${o.bd ? ' · ' + o.bd + ' cuartos' : ''} · ${dom}d en mercado</div><div>${pills.join('')}</div></div></div>`;
 }
 function bindCards(el){ el.querySelectorAll('[data-id]').forEach(c => c.onclick = () => openListing(c.dataset.id)); }
+// $/m² (o $/mz en fincas) por categoría, guardado
+const pp = () => dPpm[dCat] || {min:null, max:null};
+function inPpm(o){ const r = pp(); if (!r.min && !r.max) return true; const v = ppmOf(o); if (v == null) return false;
+  const u = v * ppmUnit(o.c); return (!r.min || u >= r.min) && (!r.max || u <= r.max); }
+// área dibujada en el mapa (polígono [lat,lng]) — punto dentro con ray casting
+function inArea(o){ if (!area || !area.pts || area.pts.length < 3 || o.lat == null) return false;
+  let ins = false; const P = area.pts, x = o.lng, y = o.lat;
+  for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const xi = P[i][1], yi = P[i][0], xj = P[j][1], yj = P[j][0];
+    if (((yi > y) !== (yj > y)) && (x < (xj - xi) * (y - yi) / (yj - yi) + xi)) ins = !ins; }
+  return ins; }
+function markSeen(ids){ const d = today(); ids.forEach(id => { if (!seen[id]) seen[id] = d; }); sv('re.seen', seen); }
+// 🔔 alerta: filetes nuevos (≤2 días) dentro de tu área
+function areaAlerts(){ if (!M || !area || !area.pts || area.pts.length < 3) return [];
+  return M.listings.filter(o => o.a === 1 && (o._fil || o._fcol) && isNew(o) && inArea(o) && !seen[o.id]); }
+function alertHTML(){ const A = areaAlerts(); if (!A.length) return '';
+  return `<div class="banner" id="areaAlert" style="border-color:#f0b90b;color:var(--gold);cursor:pointer">🔔 <b>${A.length} filete${A.length === 1 ? '' : 's'} nuevo${A.length === 1 ? '' : 's'}</b> dentro de tu área "${esc(area.name || 'Mi área')}" · toca para verlos</div>`; }
+function bindAlert(){ const b = $('areaAlert'); if (!b) return; b.onclick = () => {
+  const A = areaAlerts(); openSheet(`<div class="top"><button class="rbtn gh" data-close>← Volver</button><span class="mu">🔔 Tu área</span></div><h2 style="font-size:18px">Filetes nuevos en ${esc(area.name || 'tu área')}</h2><div id="alList">${A.map(card).join('')}</div>`); bindCards($('alList')); }; }
 function renderDeals(){
   if (!M) { $('dList').innerHTML = banner(); return; }
   $('dCats').innerHTML = DCATS.filter(c => stats[c]).map(c => `<button class="rchip ${c === dCat ? 'on' : ''}" data-c="${c}">${CAT[c].n}</button>`).join('');
   $('dCats').querySelectorAll('button').forEach(b => b.onclick = () => { dCat = b.dataset.c; renderDeals(); });
-  const F = [['all','Ver todos'],['mot','Vendedor motivado'],['red','Rebajados'],['nw','Nuevos 7d'],['rem','Para remodelar']];
+  $('dAlert').innerHTML = alertHTML(); bindAlert();
+  // pestañas: por revisar / revisadas
+  const catAct = M.listings.filter(o => o.a === 1 && o.c === dCat), nRev = catAct.filter(o => seen[o.id]).length;
+  $('dTabs').innerHTML = `<button class="${dTab === 'new' ? 'on' : ''}" data-t="new">Por revisar</button><button class="${dTab === 'rev' ? 'on' : ''}" data-t="rev">✓ Revisadas (${nRev})</button>`;
+  $('dTabs').querySelectorAll('button').forEach(b => b.onclick = () => { dTab = b.dataset.t; renderDeals(); });
+  // resumen del día: lo que el robot revisó hoy y lo que pasó el filtro
+  const todayNew = catAct.filter(o => o.fs === M.day), todayAll = M.listings.filter(o => o.a === 1 && o.fs === M.day);
+  $('dSum').innerHTML = `<div><b class="num up">${todayAll.length.toLocaleString('en-US')}</b><span>anuncios nuevos hoy (todo)</span></div>
+    <div><b class="num">${todayNew.length}</b><span>nuevos en ${CAT[dCat].n.toLowerCase()}</span></div>
+    <div><b class="num" style="color:var(--gold)">${todayAll.filter(o => o._fil).length}</b><span>🥩 pasaron Filete</span></div>`;
+  const F = [['fil','🥩 Filete'],['n48','🆕 Nuevos 48h'],['all','Ver todos'],['mot','Vendedor motivado'],['red','Rebajados'],['nw','Nuevos 7d'],['rem','Para remodelar']].concat(area && area.pts ? [['area','📍 Mi área']] : []);
   $('dFlags').innerHTML = F.map(f => `<button class="rchip ${dFlag[f[0]] ? 'on' : ''}" data-f="${f[0]}">${f[1]}</button>`).join('');
   $('dFlags').querySelectorAll('button').forEach(b => b.onclick = () => { dFlag[b.dataset.f] = !dFlag[b.dataset.f]; renderDeals(); });
   const P = PRESETS[CAT[dCat].rent ? 'rent' : 'sale'], r = pr();
@@ -2341,12 +2502,25 @@ function renderDeals(){
   const go = () => { const a = +$('dMin').value || null, b = +$('dMax').value || null; dPrice[dCat] = a && b && a > b ? {min:b, max:a} : {min:a, max:b}; sv('re_price', dPrice); renderDeals(); };
   $('dPGo').onclick = go; $('dMin').onkeydown = $('dMax').onkeydown = e => { if (e.key === 'Enter') go(); };
   $('dPLbl').textContent = r.min || r.max ? '· ' + (r.min ? kfmt(r.min) : '$0') + ' – ' + (r.max ? kfmt(r.max) : 'sin tope') + (CAT[dCat].rent ? '/mes' : '') : '· sin filtro';
-  $('dSort').innerHTML = [['disc','Mejor ganga'],['up','Precio ↑'],['down','Precio ↓']].map(x => `<button class="rchip ${dSortBy === x[0] ? 'on' : ''}" data-s="${x[0]}">${x[1]}</button>`).join('');
+  // vistas bonitas
+  $('dViews').innerHTML = `<button class="rchip ${!dViews.length ? 'on' : ''}" data-v="">Cualquier vista</button>` + VIEWS_RX.map(v => `<button class="rchip ${dViews.includes(v[0]) ? 'on' : ''}" data-v="${v[0]}">${v[1]}</button>`).join('');
+  $('dViews').querySelectorAll('button').forEach(b => b.onclick = () => { const v = b.dataset.v;
+    dViews = !v ? [] : dViews.includes(v) ? dViews.filter(x => x !== v) : dViews.concat(v); sv('re_views', dViews); renderDeals(); });
+  // $/m²
+  const q = pp(), un = CAT[dCat].unit === 'mz' ? 'mz' : 'm²';
+  $('dUnitLbl').textContent = un; $('dPmMin').placeholder = 'Mín $/' + un; $('dPmMax').placeholder = 'Máx $/' + un;
+  $('dPmMin').value = q.min || ''; $('dPmMax').value = q.max || '';
+  $('dPmLbl').textContent = q.min || q.max ? '· $' + (q.min || 0).toLocaleString('en-US') + ' – ' + (q.max ? '$' + q.max.toLocaleString('en-US') : 'sin tope') + '/' + un : '· sin filtro';
+  const goPm = () => { const a = +$('dPmMin').value || null, b = +$('dPmMax').value || null; dPpm[dCat] = a && b && a > b ? {min:b, max:a} : {min:a, max:b}; sv('re_ppm', dPpm); renderDeals(); };
+  $('dPmGo').onclick = goPm; $('dPmMin').onkeydown = $('dPmMax').onkeydown = e => { if (e.key === 'Enter') goPm(); };
+  $('dSort').innerHTML = [['disc','Mejor ganga'],['up','Precio ↑'],['down','Precio ↓'],['ppm','$/' + un + ' ↑']].map(x => `<button class="rchip ${dSortBy === x[0] ? 'on' : ''}" data-s="${x[0]}">${x[1]}</button>`).join('');
   $('dSort').querySelectorAll('button').forEach(b => b.onclick = () => { dSortBy = b.dataset.s; sv('re_sort', dSortBy); renderDeals(); });
   const list = deals();
-  $('dCount').textContent = `${list.length} ${dFlag.all ? 'propiedades' : 'gangas (≥' + cfg.deal + '% bajo el precio/' + (CAT[dCat].unit === 'mz' ? 'mz' : 'm²') + ' de propiedades de tamaño parecido en su zona, mín. 5)'}`;
-  $('dList').innerHTML = list.slice(0, 150).map(card).join('') || `<div class="empty">Ninguna por ahora con estos filtros.${M.test ? '<br>Los datos son de la prueba rápida; con el escaneo completo hay muchos más comparables.' : ''}</div>`;
+  $('dCount').innerHTML = `${list.length} ${dFlag.fil ? 'filetes (≥' + Math.max(20, cfg.deal) + '% bajo su zona, zona buena, sin remodelar)' : dFlag.all ? 'propiedades' : 'gangas (≥' + cfg.deal + '% bajo el precio/' + un + ' de propiedades de tamaño parecido en su zona, mín. 5)'}` +
+    (dTab === 'new' && list.length ? ` · <a href="#" id="dSeenAll" style="color:var(--gold)">✓ marcar estas ${Math.min(list.length, 150)} como revisadas</a>` : '');
+  $('dList').innerHTML = list.slice(0, 150).map(card).join('') || `<div class="empty">${dTab === 'rev' ? 'Todavía no has revisado ninguna aquí. Al abrir una ficha pasa a esta pestaña.' : 'Ninguna por ahora con estos filtros.'}${M.test ? '<br>Los datos son de la prueba rápida; con el escaneo completo hay muchos más comparables.' : ''}</div>`;
   bindCards($('dList'));
+  if ($('dSeenAll')) $('dSeenAll').onclick = e => { e.preventDefault(); markSeen(list.slice(0, 150).map(o => o.id)); renderDeals(); };
 }
 
 // ---------- SALIERON / ENTRARON ----------
@@ -2416,6 +2590,10 @@ function openListing(id){
       ${e.rent ? `<div class="kv"><span>Renta estimada</span><span class="num">${fmt$(e.rent)}/mes</span></div>
       <div class="kv"><span><span class="light" style="background:${e.light}"></span>Regla del 1%</span><span class="num">${e.rentPct.toFixed(2)}% mensual</span></div>
       <small class="mu">Según ${esc(e.rentHow)}. Son precios pedidos, no de cierre.</small>` : ''}</div>
+    ${(o._fil || o._fcol || (o._views || []).length) ? `<div>${o._fil ? '<span class="pill fil">🥩 Filete</span>' : ''}${o._fcol ? '<span class="pill fil">💎 Filé Mignon</span>' : ''}${(o._views || []).map(v => '<span class="pill">' + VIEWS_RX.find(x => x[0] === v)[1] + '</span>').join('')}</div>` : ''}
+    ${stats[o.c] && stats[o.c].loc[o.loc] ? `<button class="rbtn gh full" id="zoneBtn">📈 Histórico de precio/m² en ${esc(o.loc)}</button>` : ''}
+    ${CAT[o.c].rent ? '' : `<div class="rc"><h3>🚦 ¿Me alcanza?</h3><div id="affBox"></div></div>
+    <div class="rc"><h3>🎯 Oferta sugerida</h3>${offerHTML(o)}</div>`}
     <div class="rc"><h3>Precio en el tiempo</h3>${priceChart(o.ph)}</div>
     <div class="rc"><h3>Datos</h3>
       <div class="kv"><span>Tamaño</span><span class="num">${size}</span></div>
@@ -2428,12 +2606,95 @@ function openListing(id){
     <div class="rc"><h3>Agente</h3><div class="kv"><span>${esc(o.sel || '—')}</span><span>${o.sel ? `<button class="rbtn" id="agAdd">+ A mi red</button>` : ''}</span></div></div>
     <div class="rc"><h3>⭐ Watchlist</h3><div id="wEdit"></div></div>
     ${CAT[o.c].rent ? '' : `<div class="rc"><h3>💵 Precio real de venta <span class="mu">entrena a The Broker</span></h3><div id="saleBox"></div></div>`}
-    ${CAT[o.c].rent ? '' : `<button class="rbtn full" id="loanBtn" style="background:var(--up);color:#fff">🏦 Armar préstamo con cash flow positivo</button><div id="loanBox"></div>`}
+    ${CAT[o.c].rent ? '' : `<div class="rc"><h3>📋 Papeles en Nicaragua <span class="mu" id="papN"></span></h3><div id="papBox"></div></div>`}
+    ${!CAT[o.c].rent && ((o._views || []).length || o.c === 'playa' || o.c === 'casas' || o.c === 'apartamentos') ? `<div class="rc"><h3>🏖 Renta vacacional (Airbnb) <span class="mu">estimación</span></h3><div id="bnbBox"></div></div>` : ''}
+    ${CAT[o.c].rent ? '' : `<button class="rbtn full" id="loanBtn" style="background:var(--up);color:#fff">🏦 Armar préstamo con cash flow positivo</button><div id="loanBox"></div>
+    <button class="rbtn gh full" id="cdBtn">🏢 Analizar como inversión (estilo Grant Cardone)</button>`}
     <a class="rbtn gh full" style="display:block;text-align:center;text-decoration:none" href="${link(o)}" target="_blank">Ver anuncio en Encuentra24 ↗</a>`);
   if ($('loanBtn')) $('loanBtn').onclick = () => { $('loanBtn').style.display = 'none'; renderLoan(o); $('loanBox').scrollIntoView({behavior:'smooth'}); };
   if (o.sel) $('agAdd').onclick = () => addAgent(o.sel, 'vende ' + o.t.slice(0,40));
+  if ($('zoneBtn')) $('zoneBtn').onclick = () => openZone(o.c, o.loc);
+  if ($('cdBtn')) $('cdBtn').onclick = () => { const e2 = rEstimate(o); cd.price = Math.round(usd(o)); cd.units = 1;
+    cd.rent = Math.round(e2.rent || cd.rent); sv('re.cd', cd); $('reSheet').style.display = 'none'; rView = 'tools'; window.scrollTo(0,0); render();
+    setTimeout(() => { const el = $('cdBox'); if (el) el.scrollIntoView({behavior:'smooth'}); }, 150); };
+  if (o.a === 1) markSeen([o.id]);
   renderWatchEdit(o);
   if ($('saleBox')) renderSale(o);
+  if ($('affBox')) renderAfford(o);
+  if ($('papBox')) renderPapers(o);
+  if ($('bnbBox')) renderBnb(o);
+}
+// ---------- 🚦 ¿ME ALCANZA? (salario, ahorros, gastos fijos) ----------
+function affordOf(o){
+  if (!aff.sal || !o || CAT[o.c] && CAT[o.c].rent || !(usd(o) >= 5000)) return null;
+  const P = usd(o), down = P * cfg.minDown / 100, closing = P * (aff.close || 0) / 100, need = down + closing;
+  const loan = P - down, cuota = pmt(loan, cfg.rate, cfg.years), share = cuota / aff.sal * 100;
+  const free = aff.sal - aff.fix, monthsSave = need <= aff.sav ? 0 : free > 0 ? Math.ceil((need - aff.sav) / free) : Infinity;
+  const left = Math.max(0, aff.sav - need), cushion = (aff.fix + cuota) > 0 ? left / (aff.fix + cuota) : 0;
+  const e = rEstimate(o), netRent = e.rent ? e.rent * (1 - cfg.exp / 100) : 0, covers = netRent >= cuota;
+  const afterBuy = free - cuota + (covers ? netRent : 0);
+  let col, word;
+  if ((share > 30 && !covers) || monthsSave > 36 || afterBuy < 0) { col = '#ef5350'; word = 'No te alcanza'; }
+  else if ((share <= 25 || covers) && monthsSave === 0 && cushion >= 6) { col = '#26a69a'; word = 'Te alcanza'; }
+  else { col = '#f0b90b'; word = 'Con cuidado'; }
+  return {P, down, closing, need, loan, cuota, share, free, monthsSave, cushion, netRent, covers, afterBuy, col, word, short: word};
+}
+function renderAfford(o){
+  const el = $('affBox'); if (!el) return;
+  if (!aff.sal) { el.innerHTML = `<div class="mu" style="font-size:12px">Pon tu salario, ahorros y gastos fijos una sola vez en 🧰 Herramientas → ¿Me alcanza?, y cada propiedad sale en verde, amarillo o rojo.</div><button class="rbtn full" id="affGo">Configurar ahora</button>`;
+    $('affGo').onclick = () => { $('reSheet').style.display = 'none'; rView = 'tools'; render(); setTimeout(() => $('affCard') && $('affCard').scrollIntoView({behavior:'smooth'}), 150); }; return; }
+  const a = affordOf(o); if (!a) { el.innerHTML = '<div class="mu">Sin precio.</div>'; return; }
+  const ok = (good, txt) => `<span class="${good ? 'up' : 'dn'}">${good ? '✓' : '✗'}</span> ${txt}`;
+  el.innerHTML = `<div class="verdict" style="background:${a.col}22;color:${a.col};border:1px solid ${a.col}66">${a.col === '#26a69a' ? '🟢' : a.col === '#ef5350' ? '🔴' : '🟡'} ${a.word}</div>
+    <div class="kv"><span>${ok(a.share <= 30 || a.covers, 'Cuota vs. tu salario')}</span><span class="num">${fmt$(a.cuota)}/mes = <b>${a.share.toFixed(0)}%</b></span></div>
+    <div class="kv"><span>${ok(a.monthsSave === 0, 'Prima ' + cfg.minDown + '% + cierre ' + aff.close + '%')}</span><span class="num">${fmt$(a.need)} · ${a.monthsSave === 0 ? 'ya la tienes' : a.monthsSave === Infinity ? 'no ahorras nada al mes' : a.monthsSave + ' meses ahorrando'}</span></div>
+    <div class="kv"><span>${ok(a.cushion >= 6, 'Colchón después de comprar')}</span><span class="num">${a.cushion.toFixed(1)} meses</span></div>
+    <div class="kv"><span>${ok(a.covers, 'Se paga sola con la renta')}</span><span class="num">${a.netRent ? fmt$(a.netRent) + ' neta vs ' + fmt$(a.cuota) : 'sin dato de renta'}</span></div>
+    <div class="kv"><span>Te queda libre al mes</span><span class="num ${a.afterBuy >= 0 ? 'up' : 'dn'}">${a.afterBuy >= 0 ? '+' : '−'}${fmt$(Math.abs(a.afterBuy))}</span></div>
+    <small class="mu">Préstamo ${fmt$(a.loan)} a ${cfg.rate}% · ${cfg.years} años. Rojo: cuota > 30% del salario (y la renta no la cubre), > 3 años para juntar la prima, o te queda negativo. Verde: ≤ 25% (o se paga sola), prima ya ahorrada y ≥ 6 meses de colchón.</small>`;
+}
+// ---------- 🎯 OFERTA SUGERIDA (comparables de su zona y tamaño) ----------
+function offerHTML(o){
+  if (o._zone == null || !o.m2) return '<div class="mu" style="font-size:12px">Pocos comparables del mismo tamaño en su zona para sugerir una oferta.</div>';
+  const ask = usd(o), fair = o._zone * o.m2, low = (o._q1 || o._zone * 0.85) * o.m2;
+  const open = Math.min(ask * 0.95, low), top = Math.min(ask, fair);
+  return `<div class="kv"><span>Abre con</span><span class="num up" style="font-size:18px"><b>${fmt$(open)}</b></span></div>
+    <div class="kv"><span>Sube hasta (tope)</span><span class="num"><b>${fmt$(top)}</b></span></div>
+    <div class="kv"><span>Precio pedido</span><span class="num">${fmt$(ask)} ${top < ask ? '<small class="dn">(' + pct((top - ask) / ask * 100, 0) + ' sobre tu tope)</small>' : ''}</span></div>
+    <small class="mu">Apertura = 25% más barato de ${o._zn} comparables (½× a 2× su tamaño en ${esc(o.loc)}) × ${Math.round(o.m2)} m², o −5% del pedido si es menor. Tope = mediana de esos comparables. Son precios pedidos; cerrar 5–10% abajo es normal.</small>`;
+}
+// ---------- 📋 PAPELES (lista de chequeo por propiedad) ----------
+const PAPERS = [['esc','Escritura pública inscrita a nombre del vendedor'],['reg','Certificado registral / libertad de gravamen (sin hipotecas ni embargos)'],
+  ['cat','Certificado catastral y plano que coincide con el terreno real'],['sol','Solvencia municipal (IBI al día)'],['dgi','Impuestos y servicios al día (DGI, agua, luz)'],
+  ['acc','Acceso legal / servidumbre de paso a calle pública'],['lim','Linderos medidos con topógrafo'],['zon','Uso de suelo / zona (costa, reserva, área protegida)'],
+  ['not','Revisión con notario de confianza antes de pagar nada']];
+function renderPapers(o){
+  const P = papers[o.id] || {}, n = PAPERS.filter(p => P[p[0]]).length;
+  $('papN').textContent = n + '/' + PAPERS.length;
+  $('papBox').innerHTML = PAPERS.map(p => `<label class="chk"><input type="checkbox" data-k="${p[0]}" ${P[p[0]] ? 'checked' : ''}><span>${p[1]}</span></label>`).join('') +
+    (/derecho|posesori|sin escritura|promesa/i.test(o.t) ? '<div class="banner bad">⚠️ El anuncio menciona derechos posesorios o promesa: no hay escritura limpia todavía.</div>' : '') +
+    '<small class="mu">Aquí es donde más se pierde plata en Nicaragua. Se guarda en este teléfono.</small>';
+  $('papBox').querySelectorAll('input').forEach(i => i.onchange = () => { const Q = papers[o.id] || (papers[o.id] = {}); Q[i.dataset.k] = i.checked; sv('re.papers', papers); renderPapers(o); });
+}
+// ---------- 🏖 RENTA VACACIONAL (estimación editable) ----------
+let bnb = Object.assign({rates:{}, occ:45, fee:20, clean:8}, ld('re.bnb', {})); bnb.rates = bnb.rates || {};
+function renderBnb(o){
+  const e = rEstimate(o), P = usd(o);
+  const mine = bnb.rates[o.id], base = mine || Math.max(45, Math.round(((e.rent || P * 0.006) / 30) * 2.2 * ((o._views || []).length ? 1.3 : 1)));
+  const nights = 365 * bnb.occ / 100, gross = base * nights, net = gross * (1 - (bnb.fee + bnb.clean) / 100), y = P ? net / P * 100 : 0;
+  const longNet = e.rent ? e.rent * 12 * (1 - cfg.exp / 100) : null;
+  $('bnbBox').innerHTML = `<div class="grid2"><div><label>Tarifa por noche US$</label><input class="rinput num" id="bnR" type="number" value="${base}"></div>
+    <div><label>Ocupación %</label><input class="rinput num" id="bnO" type="number" value="${bnb.occ}"></div>
+    <div><label>Comisión + manejo %</label><input class="rinput num" id="bnF" type="number" value="${bnb.fee}"></div>
+    <div><label>Limpieza + servicios %</label><input class="rinput num" id="bnC" type="number" value="${bnb.clean}"></div></div>
+    <div class="kv"><span>Noches ocupadas al año</span><span class="num">${Math.round(nights)}</span></div>
+    <div class="kv"><span>Ingreso bruto al año</span><span class="num">${fmt$(gross)}</span></div>
+    <div class="kv"><span><b>Ingreso neto al año</b></span><span class="num up" style="font-size:18px"><b>${fmt$(net)}</b></span></div>
+    <div class="kv"><span>Rendimiento sobre el precio</span><span class="num ${y >= 8 ? 'up' : y < 5 ? 'dn' : ''}">${y.toFixed(1)}% al año</span></div>
+    ${longNet ? `<div class="kv"><span>vs. alquiler normal (neto)</span><span class="num">${fmt$(longNet)}/año · Airbnb ${net >= longNet ? '<span class="up">gana</span>' : '<span class="dn">pierde</span>'}</span></div>` : ''}
+    <small class="mu">${mine ? 'Tarifa puesta por ti.' : 'Tarifa inicial = renta mensual estimada ÷ 30 × 2.2' + ((o._views || []).length ? ' × 1.3 por la vista' : '') + ': cámbiala con lo que veas en Airbnb para esa zona.'} Es una estimación, no un dato de Airbnb.</small>`;
+  const upd = () => { const r = +$('bnR').value || 0; if (r && r !== base) bnb.rates[o.id] = r; bnb.occ = +$('bnO').value || 0; bnb.fee = +$('bnF').value || 0; bnb.clean = +$('bnC').value || 0; sv('re.bnb', bnb); renderBnb(o); };
+  ['bnR','bnO','bnF','bnC'].forEach(id => $(id).onchange = upd);
 }
 function renderSale(o){
   const S = ld('brk.sales', {}), x = S[o.id] || {};
@@ -2576,15 +2837,67 @@ function renderWatchEdit(o){
   $('wSave').onclick = () => { w.note = $('wNote').value.trim(); sv(RK.watch, watch); ding(); };
   $('wDel').onclick = () => { if (confirm('¿Dejar de seguir esta propiedad?')) { delete watch[o.id]; sv(RK.watch, watch); renderWatchEdit(o); } };
 }
+// 📈 histórico de precio/m² de una zona: una línea por categoría (casas y terrenos separados) + zonas para comparar + # anuncios por día
+const ZCOL = ['#26a69a','#f0b90b','#64b5f6','#ef5350','#ba68c8','#ff8a65'];
+function zoneChart(lines, unitMz){
+  const W = 340, Hh = 170, BH = 34, padL = 44, padR = 8, padT = 10;
+  const dates = H.map(s => s.d);
+  const all = lines.flatMap(l => l.pts.filter(p => p).map(p => p[0]));
+  if (dates.length < 1 || !all.length) return '<div class="empty">Todavía no hay historia para esta zona.</div>';
+  let mn = Math.min(...all), mx = Math.max(...all); { const mid = (mn + mx) / 2, need = mid * 0.06; if (mx - mn < need) { mn = mid - need / 2; mx = mid + need / 2; } } const pad = (mx - mn) * 0.12; mn = Math.max(0, mn - pad); mx += pad;
+  const X = i => padL + (dates.length === 1 ? (W - padL - padR) / 2 : i / (dates.length - 1) * (W - padL - padR));
+  const Y = v => padT + (1 - (v - mn) / (mx - mn)) * (Hh - padT - 18);
+  const fv = v => { v = v * (unitMz ? MZ : 1); return v >= 1e6 ? '$' + (v/1e6).toFixed(1) + 'M' : v >= 1000 ? '$' + (v/1000).toFixed(v >= 1e4 ? 0 : 1) + 'k' : '$' + Math.round(v); };
+  let g = '';
+  [0, .25, .5, .75, 1].forEach(k => { const v = mn + (mx - mn) * k, y = Y(v);
+    g += `<line x1="${padL}" x2="${W - padR}" y1="${y}" y2="${y}" stroke="var(--reline)" stroke-width="1"/><text x="${padL - 4}" y="${y + 3}" text-anchor="end" font-size="9" fill="var(--remut)">${fv(v)}</text>`; });
+  const step = Math.max(1, Math.ceil(dates.length / 5));
+  dates.forEach((d, i) => { if (i % step === 0 || i === dates.length - 1) g += `<text x="${X(i)}" y="${Hh - 4}" text-anchor="middle" font-size="9" fill="var(--remut)">${d.slice(5)}</text>`; });
+  lines.forEach(l => {
+    const seg = []; let cur = [];
+    l.pts.forEach((p, i) => { if (p) cur.push(X(i).toFixed(1) + ',' + Y(p[0]).toFixed(1)); else if (cur.length) { seg.push(cur); cur = []; } }); if (cur.length) seg.push(cur);
+    seg.forEach(s => g += s.length > 1 ? `<polyline fill="none" stroke="${l.col}" stroke-width="2.2" stroke-linejoin="round" ${l.dash ? 'stroke-dasharray="5 4"' : ''} points="${s.join(' ')}"/>` : '');
+    l.pts.forEach((p, i) => { if (p) g += `<circle cx="${X(i)}" cy="${Y(p[0])}" r="3" fill="${l.col}"><title>${l.name} ${dates[i]}: ${fv(p[0])}/${unitMz ? 'mz' : 'm²'} · ${p[1]} anuncios</title></circle>`; });
+  });
+  // barras: # de anuncios por día de la primera línea (para saber si el dato es sólido)
+  const base = lines[0], nmax = Math.max(1, ...base.pts.filter(p => p).map(p => p[1]));
+  let b = `<text x="2" y="${BH - 4}" font-size="9" fill="var(--remut)"># anunc.</text>`;
+  const bw = Math.max(3, Math.min(18, (W - padL - padR) / Math.max(1, dates.length) * 0.6));
+  base.pts.forEach((p, i) => { if (!p) return; const h = Math.max(2, p[1] / nmax * (BH - 12));
+    b += `<rect x="${X(i) - bw / 2}" y="${BH - h}" width="${bw}" height="${h}" rx="1.5" fill="${p[1] < 5 ? '#ef535088' : base.col + '99'}"><title>${dates[i]}: ${p[1]} anuncios</title></rect>`;
+    if (dates.length <= 14) b += `<text x="${X(i)}" y="${BH - h - 2}" text-anchor="middle" font-size="8" fill="var(--remut)">${p[1]}</text>`; });
+  const legend = lines.map(l => `<span style="margin-right:10px;white-space:nowrap"><span class="light" style="background:${l.col}"></span>${esc(l.name)}${l.last ? ' <b class="num">' + fv(l.last) + '</b>' : ''}</span>`).join('');
+  return `<div class="zchart"><svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Histórico de precio por metro cuadrado">${g}</svg>
+    <svg viewBox="0 0 ${W} ${BH}" style="margin-top:2px">${b}</svg></div><div style="font-size:11px;margin-top:6px;line-height:1.8">${legend}</div>
+    <small class="mu">Mediana del precio pedido por ${unitMz ? 'manzana' : 'm²'} cada día. Barras rojas = menos de 5 anuncios ese día (dato débil). ${dates.length < 14 ? 'Con ' + dates.length + ' día' + (dates.length === 1 ? '' : 's') + ' de historia aún no hay tendencia: se llena sola cada noche.' : ''}</small>`;
+}
 function openZone(c, loc){
   const S = stats[c], L = S && S.loc[loc]; if (!L) return;
   const s = series(c, loc), list = L.ids.map(id => byId[id]).sort((a,b) => (b._disc ?? -999) - (a._disc ?? -999));
+  if (!zCats.includes(c) && !(c === 'casas' || c === 'terrenos')) zCats = [c];
+  const zcOpts = [...new Set(['casas','terrenos', c])].filter(x => stats[x] && stats[x].loc[loc]);
+  zCats = zCats.filter(x => zcOpts.includes(x)); if (!zCats.length) zCats = [c];
+  // zonas para comparar: las más líquidas de la misma categoría
+  const cmpOpts = Object.keys(S.loc).filter(l => l !== loc && S.loc[l].n >= 8).sort((a,b) => S.loc[b].n - S.loc[a].n).slice(0, 8);
+  zCmp = zCmp.filter(l => cmpOpts.includes(l));
+  const pts = (cc, l) => H.map(h => { const C = h.cats && h.cats[cc]; const x = C && C.loc && C.loc[l]; return x ? [x[0], x[1]] : null; });
+  const charts = zCats.map((cc, ci) => { const p = pts(cc, loc), lines = [{name: CAT[cc].n + ' · ' + loc, col: ZCOL[ci], pts: p, last: (p.filter(Boolean).pop() || [])[0]}];
+    zCmp.forEach((l, j) => { const q = pts(cc, l); if (q.some(Boolean)) lines.push({name: CAT[cc].n + ' · ' + l, col: ZCOL[2 + j], pts: q, dash: true, last: (q.filter(Boolean).pop() || [])[0]}); });
+    return `<div style="margin-top:10px"><div style="font-size:12px;font-weight:700">${CAT[cc].n}</div>${zoneChart(lines, CAT[cc].unit === 'mz')}</div>`; }).join('');
+  const unitMz = zCats.every(x => CAT[x].unit === 'mz');
   openSheet(`<div class="top"><button class="rbtn gh" data-close>← Volver</button><span class="mu">${CAT[c].n}</span></div>
     <div class="mu num" style="font-size:12px">${ticker(loc)}</div><h2 style="font-size:20px">${esc(loc)}</h2>
     <div class="big num">${fmtU(L.med, c)}</div>
     <div class="num" style="font-size:12px"><span class="${cls(change(s,7))}">${pct(change(s,7))}</span> <span class="mu">7d</span> · <span class="${cls(change(s))}">${pct(change(s))}</span> <span class="mu">desde el inicio</span> · <span class="mu">${L.n} anuncios · NIC ${fmtU(S.med, c)}</span></div>
-    <div class="rc">${spark(s, 320, 80)}<small class="mu">${s.filter(x => x != null).length} días de historia</small></div>
+    <div class="rc"><h3>📈 Histórico precio/${unitMz ? 'mz' : 'm²'} <span class="mu">${H.length} días</span></h3>
+      <div class="rchips" id="zCatC">${zcOpts.map(x => `<button class="rchip ${zCats.includes(x) ? 'on' : ''}" data-c="${x}">${CAT[x].n}</button>`).join('')}</div>
+      ${charts}
+      ${cmpOpts.length ? `<div class="mu" style="font-size:11px;margin-top:10px">Comparar con otra zona (línea punteada):</div><div class="rchips" id="zCmpC">${cmpOpts.map(l => `<button class="rchip ${zCmp.includes(l) ? 'on' : ''}" data-l="${esc(l)}">${esc(l)}</button>`).join('')}</div>` : ''}</div>
     <div class="rc"><h3>Propiedades, más baratas primero</h3><div id="zList">${list.slice(0,60).map(card).join('')}</div></div>`);
+  $('zCatC').querySelectorAll('button').forEach(b => b.onclick = () => { const x = b.dataset.c;
+    zCats = zCats.includes(x) ? (zCats.length > 1 ? zCats.filter(y => y !== x) : zCats) : zCats.concat(x); openZone(c, loc); });
+  if ($('zCmpC')) $('zCmpC').querySelectorAll('button').forEach(b => b.onclick = () => { const l = b.dataset.l;
+    zCmp = zCmp.includes(l) ? zCmp.filter(y => y !== l) : zCmp.concat(l).slice(-3); openZone(c, loc); });
   bindCards($('zList'));
 }
 
@@ -2608,23 +2921,63 @@ async function renderMap(){
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution:'© OpenStreetMap', maxZoom:19, className:'darktiles'}).addTo(map);
   }
   $('mBtns').querySelectorAll('button').forEach(b => b.onclick = () => map.setView(...VIEWS[b.dataset.v]));
+  // capas
+  const LAYS = [['heat','🔥 Calor $/m²'],['pins','📍 Pines'],['fil','🥩 Solo filetes'],['vista','🌅 Con vista'],['agua','💧 Agua'],['luz','⚡ Luz'],['carretera','🛣 Carretera'],['playa','🏖 ≤ 3 km de playa']];
+  $('mLays').innerHTML = LAYS.map(x => `<button class="rchip ${mLay[x[0]] ? 'on' : ''}" data-l="${x[0]}">${x[1]}</button>`).join('');
+  $('mLays').querySelectorAll('button').forEach(b => b.onclick = () => { mLay[b.dataset.l] = !mLay[b.dataset.l]; sv('re.mlay', mLay); renderMap(); });
+  // área dibujada (+ alerta)
+  const hasArea = area && area.pts && area.pts.length >= 3;
+  $('mArea').innerHTML = drawing ? `<button class="rchip on" id="arDone">✓ Terminar área (${drawing.length} puntos)</button><button class="rchip" id="arUndo">↶ Quitar punto</button><button class="rchip" id="arCancel">✕ Cancelar</button>`
+    : `<button class="rchip" id="arDraw">✏️ ${hasArea ? 'Redibujar' : 'Dibujar'} mi área</button>${hasArea ? `<button class="rchip on" id="arShow">📍 ${esc(area.name || 'Mi área')}</button><button class="rchip" id="arDel">🗑 Borrar área</button>` : ''}`;
+  if ($('arDraw')) $('arDraw').onclick = () => { drawing = []; renderMap(); };
+  if ($('arCancel')) $('arCancel').onclick = () => { drawing = null; renderMap(); };
+  if ($('arUndo')) $('arUndo').onclick = () => { drawing.pop(); renderMap(); };
+  if ($('arDone')) $('arDone').onclick = () => { if (drawing.length < 3) { alert('Toca al menos 3 puntos en el mapa para cerrar el área.'); return; }
+    const name = prompt('Nombre del área (ej. Santo Domingo alto):', (area && area.name) || 'Mi área') || 'Mi área';
+    area = {name, pts: drawing, made: today()}; sv('re.area', area); drawing = null; renderMap(); };
+  if ($('arDel')) $('arDel').onclick = () => { if (confirm('¿Borrar tu área y su alerta?')) { area = null; sv('re.area', null); renderMap(); } };
+  if ($('arShow')) $('arShow').onclick = () => { const b = L.latLngBounds(area.pts); map.fitBounds(b, {padding:[20,20]}); };
+  // barra de tiempo: ver el mercado como estaba en un día pasado
+  const dts = H.map(h => h.d); if (!mDay || !dts.includes(mDay)) mDay = dts[dts.length - 1];
+  $('mTime').innerHTML = dts.length > 1 ? `<span>⏱</span><input type="range" id="mSlide" min="0" max="${dts.length - 1}" value="${dts.indexOf(mDay)}"><b class="num">${mDay ? mDay.slice(5) : ''}</b>` : '';
+  if ($('mSlide')) $('mSlide').oninput = e => { mDay = dts[+e.target.value]; renderMap(); };
   setTimeout(() => map.invalidateSize(), 50);
   if (mLayer) { map.removeLayer(mLayer); mLayer = null; }
-  const pts = M.listings.filter(o => o.a === 1 && o.c === mCat && o.lat != null);
-  const all = M.listings.filter(o => o.a === 1 && o.c === mCat).length;
+  map.off('click'); $('reMap').classList.toggle('drawing', !!drawing);
+  if (drawing) map.on('click', ev => { drawing.push([+ev.latlng.lat.toFixed(5), +ev.latlng.lng.toFixed(5)]); renderMap(); });
+  const latest = mDay === dts[dts.length - 1];
+  const alive = o => latest ? o.a === 1 : o.fs <= mDay && (o.a === 1 || (o.gd || o.ls) > mDay);
+  const beach = M.listings.filter(o => o.c === 'playa' && o.lat != null);
+  const km = (a, b) => { const R = 6371, dLa = (b.lat - a.lat) * Math.PI / 180, dLo = (b.lng - a.lng) * Math.PI / 180, x = Math.sin(dLa/2) ** 2 + Math.cos(a.lat * Math.PI / 180) * Math.cos(b.lat * Math.PI / 180) * Math.sin(dLo/2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
+  const nearBeach = o => o.c === 'playa' || beach.some(b => Math.abs(b.lat - o.lat) < 0.05 && Math.abs(b.lng - o.lng) < 0.05 && km(o, b) <= 3);
+  let pts = M.listings.filter(o => o.c === mCat && o.lat != null && alive(o));
+  const all = M.listings.filter(o => o.c === mCat && alive(o)).length;
+  const fl = o => (o.f || []);
+  if (mLay.fil) pts = pts.filter(o => o._fil || o._fcol);
+  if (mLay.vista) pts = pts.filter(o => (o._views || []).length || /\bview\b|\bvista\b/i.test(o.t));
+  ['agua','luz','carretera'].forEach(k => { if (mLay[k]) pts = pts.filter(o => fl(o).includes(k) || (k === 'agua' && (fl(o).includes('pozo') || fl(o).includes('rio')))); });
+  if (mLay.playa) pts = pts.filter(nearBeach);
   const S = stats[mCat];
   mLayer = L.layerGroup();
   // calor: precio por m² relativo al promedio nacional
-  const heat = pts.map(o => { const v = ppmOf(o); return v && S.med ? [o.lat, o.lng, Math.min(1, v / S.med / 2)] : null; }).filter(Boolean);
+  const heat = mLay.heat ? pts.map(o => { const v = ppmOf(o); return v && S && S.med ? [o.lat, o.lng, Math.min(1, v / S.med / 2)] : null; }).filter(Boolean) : [];
   if (heat.length) L.heatLayer(heat, {radius:22, blur:18, maxZoom:13, gradient:{0.2:'#1e88e5', 0.45:'#26a69a', 0.7:'#f0b90b', 1:'#ef5350'}}).addTo(mLayer);
-  // puntos: verde = más barato que su zona, rojo = más caro
-  pts.forEach(o => {
-    const col = o._disc == null ? '#787b86' : o._disc >= cfg.deal ? '#26a69a' : o._disc < -cfg.deal ? '#ef5350' : '#d1d4dc';
-    L.circleMarker([o.lat, o.lng], {radius: o._disc >= cfg.deal ? 6 : 4, color: col, fillColor: col, fillOpacity: .9, weight: 1})
-      .on('click', () => openListing(o.id)).addTo(mLayer);
+  // pines: color según % bajo la mediana de su zona; filetes en dorado y más grandes
+  if (mLay.pins || mLay.fil) pts.forEach(o => {
+    const d = o._disc, fil = o._fil || o._fcol;
+    const col = fil ? '#f0b90b' : d == null ? '#787b86' : d >= 30 ? '#00e676' : d >= cfg.deal ? '#26a69a' : d >= 0 ? '#9ccc65' : d > -cfg.deal ? '#d1d4dc' : '#ef5350';
+    L.circleMarker([o.lat, o.lng], {radius: fil ? 9 : d >= cfg.deal ? 6 : 4, color: fil ? '#fff' : col, fillColor: col, fillOpacity: .95, weight: fil ? 2 : 1})
+      .bindTooltip(`${fmt$(usd(o))}${d != null ? ' · ' + (d >= 0 ? '−' : '+') + Math.abs(d).toFixed(0) + '% zona' : ''}${fil ? ' · 🥩' : ''}`)
+      .on('click', () => { if (!drawing) openListing(o.id); }).addTo(mLayer);
   });
+  if (hasArea && !drawing) L.polygon(area.pts, {color:'#f0b90b', weight:2, fillOpacity:.06, dashArray:'6 4'}).addTo(mLayer);
+  if (drawing && drawing.length) { L.polyline(drawing.concat(drawing.length > 2 ? [drawing[0]] : []), {color:'#f0b90b', weight:2}).addTo(mLayer);
+    drawing.forEach(p => L.circleMarker(p, {radius:5, color:'#f0b90b', fillColor:'#f0b90b', fillOpacity:1}).addTo(mLayer)); }
   mLayer.addTo(map);
-  $('mNote').innerHTML = `${pts.length} de ${all} con GPS (el robot agrega ~200 por noche). Calor = precio/${CAT[mCat].unit === 'mz' ? 'mz' : 'm²'} (azul barato → rojo caro). Puntos: <span class="up">● ganga</span> · <span class="dn">● caro</span> vs su zona. Toca un punto para ver la ficha.`;
+  const inA = hasArea ? pts.filter(inArea) : [], filA = inA.filter(o => o._fil || o._fcol);
+  $('mNote').innerHTML = (drawing ? '<b style="color:var(--gold)">✏️ Toca el mapa para marcar las esquinas de tu área; luego "Terminar".</b><br>' : '') +
+    (hasArea ? `📍 ${esc(area.name || 'Mi área')}: ${inA.length} anuncios con GPS · <b style="color:var(--gold)">${filA.length} filetes</b>. 🔔 Te aviso en Gangas cuando entre un filete nuevo aquí.<br>` : '') +
+    `${pts.length} de ${all} con GPS${latest ? '' : ' · <b>mercado del ' + mDay + '</b>'} (el robot agrega ~200 por noche). Calor = precio/${CAT[mCat].unit === 'mz' ? 'mz' : 'm²'} (azul barato → rojo caro). Pines vs su zona: <span style="color:#00e676">● −30%+</span> <span class="up">● −${cfg.deal}%+</span> <span style="color:#9ccc65">● algo abajo</span> <span class="dn">● caro</span> <span style="color:var(--gold)">● filete</span>. 💧⚡🛣 salen del texto del anuncio; 🏖 = a ≤ 3 km de un anuncio de playa (aproximado).`;
 }
 
 // ---------- WATCHLIST ----------
@@ -2694,15 +3047,22 @@ function renderBuild(){
 }
 [['bCost','bcost',450],['bHouse','bHouse',150],['bLot','bLot',250],['bSoft','bSoft',20],['bDisc','bDisc',10]].forEach(([id,k,d]) => { $(id).value = cfg[k] == null ? d : cfg[k]; $(id).onchange = renderBuild; });
 function renderCompare(){
-  const ids = Object.keys(watch).filter(id => byId[id]).slice(0, 3);
+  const ids = Object.keys(watch).filter(id => byId[id]).slice(0, 4);
   if (ids.length < 2) { $('cmpBox').innerHTML = '<div class="empty">Sigue (⭐) al menos 2 propiedades y aparecen aquí lado a lado.</div>'; return; }
   const os = ids.map(id => byId[id]), es = os.map(rEstimate);
-  const row = (k, f) => `<tr><td>${k}</td>${os.map((o,i) => `<td>${f(o, es[i])}</td>`).join('')}</tr>`;
-  $('cmpBox').innerHTML = `<table class="tk num"><tr><th></th>${os.map(o => `<th>${esc(o.loc)}</th>`).join('')}</tr>
+  // rinde por dólar: renta neta anual ÷ precio (mismo cálculo para todas)
+  const ret = os.map((o,i) => es[i].rent && usd(o) ? es[i].rent * 12 * (1 - cfg.exp / 100) / usd(o) * 100 : null);
+  const best = ret.reduce((b, v, i) => v != null && (b < 0 || v > ret[b]) ? i : b, -1);
+  const row = (k, f) => `<tr><td>${k}</td>${os.map((o,i) => `<td${i === best ? ' style="background:#26a69a14"' : ''}>${f(o, es[i], i)}</td>`).join('')}</tr>`;
+  $('cmpBox').innerHTML = `<div style="overflow-x:auto"><table class="tk num"><tr><th></th>${os.map((o,i) => `<th>${i === best ? '🏆 ' : ''}${esc(o.loc)}</th>`).join('')}</tr>
     ${row('Precio', o => fmt$(usd(o)))}${row('Tamaño', o => o.m2 ? Math.round(o.m2) + ' m²' : '—')}${row('$/m²', o => fmtU(ppmOf(o), o.c))}
     ${row('vs zona', o => o._disc != null ? `<span class="${o._disc >= 0 ? 'up' : 'dn'}">${o._disc >= 0 ? '−' : '+'}${Math.abs(o._disc).toFixed(0)}%</span>` : '—')}
     ${row('Renta %', (o,e) => e.rentPct ? `<span class="light" style="background:${e.light}"></span>${e.rentPct.toFixed(2)}%` : '—')}
-    ${row('Días', o => days(o.fs))}${row('Estado', o => watch[o.id].st)}</table>`;
+    ${row('<b>Rinde por $</b>', (o,e,i) => ret[i] != null ? `<b class="${i === best ? 'up' : ''}">${ret[i].toFixed(1)}%/año</b>` : '—')}
+    ${row('Filete', o => o._fil ? '🥩' : o._fcol ? '💎' : '—')}
+    ${row('¿Me alcanza?', o => { const a = affordOf(o); return a ? `<span class="light" style="background:${a.col}"></span>${a.word}` : '—'; })}
+    ${row('Días', o => days(o.fs))}${row('Estado', o => watch[o.id].st)}</table></div>
+    <small class="mu">🏆 = la que más renta neta deja por cada dólar (renta estimada − ${cfg.exp}% de gastos, ÷ precio). Compara hasta 4 de tu Watchlist.</small>`;
 }
 function rowsFor(list){
   return list.map(o => { const e = rEstimate(o); return {
@@ -2732,7 +3092,68 @@ $('xDeals').onclick = () => { if (!M) return; const keep = dFlag.all; dFlag.all 
 $('xWatch').onclick = () => M && exportXlsx('Encuentra24-watchlist', Object.keys(watch).map(id => byId[id]).filter(Boolean));
 $('fxRate').oninput = () => { cfg.fx = +$('fxRate').value || 36.62; sv(RK.set, cfg); if (M) compute(); };
 $('dealPct').oninput = () => { cfg.deal = +$('dealPct').value || 15; sv(RK.set, cfg); };
-function renderTools(){ $('fxRate').value = cfg.fx; $('dealPct').value = cfg.deal; cashflow(); renderBuild(); renderCompare(); }
+// ---------- 🚦 ¿Me alcanza? (ajustes) ----------
+function renderAffTool(){
+  [['afSal','sal'],['afSav','sav'],['afFix','fix'],['afClose','close']].forEach(([id,k]) => { $(id).value = aff[k] || ''; $(id).onchange = () => { aff[k] = +$(id).value || 0; sv('re.afford', aff); renderAffTool(); }; });
+  if (!aff.sal) { $('afOut').innerHTML = '<small class="mu">Ponlos una vez y cada casa en Gangas, Watchlist y la ficha sale con 🟢 🟡 🔴. Se guardan solo en este teléfono.</small>'; return; }
+  const free = aff.sal - aff.fix, maxCuota = aff.sal * 0.30, i = cfg.rate / 100 / 12, n = cfg.years * 12;
+  const maxLoan = i ? maxCuota * (1 - Math.pow(1 + i, -n)) / i : maxCuota * n;
+  const byDown = aff.sav / ((cfg.minDown + (aff.close || 0)) / 100), maxPrice = Math.min(maxLoan / (1 - cfg.minDown / 100), byDown);
+  $('afOut').innerHTML = `<div class="kv"><span>Ahorras al mes</span><span class="num ${free >= 0 ? 'up' : 'dn'}">${fmt$(free)}</span></div>
+    <div class="kv"><span>Cuota máxima (30% del salario)</span><span class="num">${fmt$(maxCuota)}/mes</span></div>
+    <div class="kv"><span><b>Casa máxima sin renta que la pague</b></span><span class="num up" style="font-size:18px"><b>${fmt$(maxPrice)}</b></span></div>
+    <small class="mu">Límite = lo menor entre lo que paga el 30% de tu salario (${cfg.rate}% · ${cfg.years} años) y lo que cubren tus ahorros como prima ${cfg.minDown}% + cierre ${aff.close || 0}%. Si la renta cubre la cuota, puedes ir más arriba.</small>`;
+}
+// ---------- 🏢 GRANT CARDONE: multifamiliar, refi y proyección ----------
+let cd = Object.assign({price:600000, units:8, rent:650, vac:7, opex:40, down:25, rate:9.5, years:20, rfUp:15, rfCap:30000, rfY:3, rfL:70}, ld('re.cd', {}));
+function irr(cfs){ let lo = -0.99, hi = 1.5; const npv = r => cfs.reduce((a,c,t) => a + c / Math.pow(1 + r, t), 0);
+  if (npv(lo) * npv(hi) > 0) return null; for (let k = 0; k < 100; k++) { const m = (lo + hi) / 2; if (npv(lo) * npv(m) <= 0) hi = m; else lo = m; } return (lo + hi) / 2; }
+function balance(L, rate, years, months){ const i = rate / 100 / 12, c = pmt(L, rate, years); let b = L; for (let m = 0; m < months; m++) b = b * (1 + i) - c; return Math.max(0, b); }
+function cdModel(){
+  const P = cd.price, gpi = cd.units * cd.rent * 12, egi = gpi * (1 - cd.vac / 100), opex = egi * cd.opex / 100, noi = egi - opex;
+  const down = P * cd.down / 100, loan = P - down, ds = pmt(loan, cd.rate, cd.years) * 12, cf = noi - ds;
+  return {P, gpi, egi, opex, noi, down, loan, ds, cf, cap: noi / P * 100, coc: down ? cf / down * 100 : 0, dscr: ds ? noi / ds : 99, door: cd.units ? cf / 12 / cd.units : 0, ppd: cd.units ? P / cd.units : P};
+}
+function renderCardone(){
+  const F = [['cdP','price'],['cdU','units'],['cdR','rent'],['cdV','vac'],['cdE','opex'],['cdD','down'],['cdI','rate'],['cdY','years'],['rfUp','rfUp'],['rfCap','rfCap'],['rfY','rfY'],['rfL','rfL']];
+  F.forEach(([id,k]) => { $(id).value = cd[k]; $(id).onchange = () => { cd[k] = +$(id).value || 0; sv('re.cd', cd); renderCardone(); }; });
+  const m = cdModel(), good = m.cf > 0 && m.dscr >= 1.25;
+  $('cdOut').innerHTML = `<div class="verdict" style="background:${good ? '#26a69a22' : '#ef535022'};color:${good ? 'var(--up)' : 'var(--dn)'};border:1px solid ${good ? '#26a69a66' : '#ef535066'}">${good ? '✅ Flujo positivo desde el día 1' : '❌ No cumple la regla de Cardone: flujo positivo desde el día 1 con DSCR ≥ 1.25'}</div>
+    <div class="kv"><span>Ingreso bruto (GPI)</span><span class="num">${fmt$(m.gpi)}/año</span></div>
+    <div class="kv"><span>− vacancia ${cd.vac}% − gastos ${cd.opex}%</span><span class="num">${fmt$(m.egi - m.opex)}</span></div>
+    <div class="kv"><span><b>NOI</b> (ingreso neto operativo)</span><span class="num"><b>${fmt$(m.noi)}</b>/año</span></div>
+    <div class="kv"><span><b>Cap rate</b></span><span class="num ${m.cap >= 8 ? 'up' : m.cap < 6 ? 'dn' : ''}"><b>${m.cap.toFixed(2)}%</b></span></div>
+    <div class="kv"><span>Servicio de deuda</span><span class="num">${fmt$(m.ds)}/año · DSCR ${m.dscr.toFixed(2)}</span></div>
+    <div class="kv"><span><b>Cash flow</b></span><span class="num ${m.cf >= 0 ? 'up' : 'dn'}" style="font-size:18px"><b>${m.cf >= 0 ? '+' : '−'}${fmt$(Math.abs(m.cf))}</b>/año</span></div>
+    <div class="kv"><span>Cash flow por puerta</span><span class="num ${m.door >= 100 ? 'up' : m.door < 0 ? 'dn' : ''}">${m.door >= 0 ? '+' : '−'}${fmt$(Math.abs(m.door))}/mes</span></div>
+    <div class="kv"><span><b>Cash-on-cash</b></span><span class="num ${cls(m.coc)}"><b>${pct(m.coc)}</b></span></div>
+    <div class="kv"><span>Precio por puerta</span><span class="num">${fmt$(m.ppd)}</span></div>
+    <small class="mu">Cardone busca ≥ $100–200 por puerta al mes, DSCR ≥ 1.25 y comprar escala (muchas puertas) en vez de una casa.</small>`;
+  // refi: subir rentas + mejoras → nuevo valor al mismo cap rate → banco presta LTV → cuánto capital recuperas
+  const noi2 = m.noi * (1 + cd.rfUp / 100), capR = m.cap / 100, val2 = capR > 0 ? noi2 / capR : 0;
+  const bal = balance(m.loan, cd.rate, cd.years, cd.rfY * 12), newLoan = val2 * cd.rfL / 100, cashOut = newLoan - bal;
+  const invested = m.down + cd.rfCap, back = invested ? cashOut / invested * 100 : 0, newDs = pmt(newLoan, cd.rate, cd.years) * 12;
+  $('rfOut').innerHTML = `<div class="kv"><span>NOI después de subir renta ${cd.rfUp}%</span><span class="num">${fmt$(noi2)}/año</span></div>
+    <div class="kv"><span>Nuevo valor (mismo cap ${m.cap.toFixed(1)}%)</span><span class="num up">${fmt$(val2)}</span></div>
+    <div class="kv"><span>Deuda que queda al año ${cd.rfY}</span><span class="num">${fmt$(bal)}</span></div>
+    <div class="kv"><span>Nuevo préstamo (${cd.rfL}% del valor)</span><span class="num">${fmt$(newLoan)}</span></div>
+    <div class="kv"><span><b>Capital que sacas</b></span><span class="num ${cashOut >= 0 ? 'up' : 'dn'}" style="font-size:18px"><b>${cashOut >= 0 ? '' : '−'}${fmt$(Math.abs(cashOut))}</b></span></div>
+    <div class="kv"><span>De tu inversión (${fmt$(invested)}) recuperas</span><span class="num ${back >= 100 ? 'up' : ''}"><b>${back.toFixed(0)}%</b>${back >= 100 ? ' — te quedas el edificio gratis' : ''}</span></div>
+    <div class="kv"><span>Cash flow después del refi</span><span class="num ${noi2 - newDs >= 0 ? 'up' : 'dn'}">${noi2 - newDs >= 0 ? '+' : '−'}${fmt$(Math.abs(noi2 - newDs))}/año</span></div>`;
+  // proyección 10 años: pesimista / base / optimista
+  const SC = [['Pesimista', 1, 3.5, 12, 1.0], ['Base', 3, 3, 7, 0], ['Optimista', 5, 2.5, 4, -0.5]]; // renta %/año, gastos %/año, vacancia, cambio cap salida
+  const res = SC.map(([n, rg, eg, vac, dcap]) => {
+    let rent = cd.units * cd.rent * 12, opex = rent * (1 - vac / 100) * cd.opex / 100; const flows = [-m.down]; let sumCf = 0;
+    for (let y = 1; y <= 10; y++) { const egi = rent * (1 - vac / 100), noi = egi - opex, cfy = noi - m.ds; flows.push(cfy); sumCf += cfy; if (y < 10) { rent *= 1 + rg / 100; opex *= 1 + eg / 100; } }
+    const noi10 = rent * (1 - vac / 100) - opex, exitCap = Math.max(3, m.cap + dcap) / 100, sale = noi10 / exitCap, net = sale * 0.95 - balance(m.loan, cd.rate, cd.years, 120);
+    flows[10] += net; const r = irr(flows), mult = m.down ? (sumCf + net) / m.down : 0;
+    return {n, r, mult, sale, sumCf, net};
+  });
+  $('pjOut').innerHTML = `<table class="tk num" style="font-size:12px"><tr><th style="text-align:left">Escenario</th><th>TIR</th><th>Múltiplo</th><th>Cash flow 10a</th><th>Venta neta</th></tr>
+    ${res.map(x => `<tr><td style="text-align:left"><b>${x.n}</b></td><td class="${x.r == null ? 'mu' : x.r >= 0.15 ? 'up' : x.r < 0.08 ? 'dn' : ''}">${x.r == null ? '—' : (x.r * 100).toFixed(1) + '%'}</td><td>${x.mult.toFixed(2)}×</td><td>${fmt$(x.sumCf)}</td><td>${fmt$(x.net)}</td></tr>`).join('')}</table>
+    <small class="mu">Pesimista: renta +1%/año, vacancia 12%, se vende a cap +1 punto. Base: +3%/año, vacancia 7%, mismo cap. Optimista: +5%/año, vacancia 4%, cap −0.5. Gastos suben 2.5–3.5%/año. Venta neta = precio − 5% de costos − deuda pendiente. Múltiplo = todo lo que recibes ÷ tu prima. No es asesoría financiera.</small>`;
+}
+function renderTools(){ $('fxRate').value = cfg.fx; $('dealPct').value = cfg.deal; renderAffTool(); renderCardone(); cashflow(); renderBuild(); renderCompare(); }
 
 // ---------- navegación ----------
 async function render(){
