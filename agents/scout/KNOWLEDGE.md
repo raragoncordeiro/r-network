@@ -4,7 +4,7 @@
 
 ## Best sources per role
 - **agronomo (bebederos/agua):** CATIE news pages (Cosecha de Agua project, GAMMA unit); solar-pumping firms (TECNOSOL, Comcast Energy) for off-grid troughs. LinkedIn/Facebook can't be read by our fetcher.
-- **hidraulico:** well-drilling firms' own sites (nicadrilling.com, hydrosoluciones.com, hydrologica.com) — they publish business contacts.
+- **hidraulico:** R wants a PERSON (design engineer), not drillers (#13). Best route: RIBUNI theses → tutors of on-farm water designs (Omri López Canales: cattle wells/pumps/troughs; Rigoberto Rodríguez Castellón: farm distribution network; Henry Loasiga: pumped systems; Juan Leonardo Chow: gravity). Drillers (nicadrilling.com, hydrosoluciones.com, hydrologica.com) only for the well itself. ANA certified-consultants PDF exists but WebFetch fails (http↔https redirect loop).
 - **riego:** irrigal.com (BAUER rep); UNI thesis repository RIBUNI (ribuni.uni.edu.ni) — search "riego pasto" to find tutors with livestock cases (e.g., Chinandega pasto estrella).
 - **agricola:** RIBUNI Ingeniería Agrícola theses (corral de ordeño); machinery dealers (AIMSA/New Holland, sucursal Chinandega).
 - **veterinario:** UNAN-León (nearest to Chinandega), UNA repositorio (repositorio.una.edu.ni, cenida.una.edu.ni), IPSA lab tariff PDF. No Colegio de Veterinarios web presence found.
@@ -13,11 +13,14 @@
 - **quimico:** CPmL-N (producción más limpia, manual lácteo con CATIE 2021), UNI-FIQ theses on dairy BPM, Buskeros professional profiles.
 
 ## Privacy lessons (Inspector)
+- A thesis cover lists someone as 'Tutor' under the UNI header — that does NOT prove UNI employment. Write 'tutor de tesis en la UNI', not 'docente UNI'.
+- Tutors publish no business contact; route = UNI Ingeniería Agrícola / Fac. Tecnología de la Construcción.
 - Do NOT name students just because they authored a thesis (PDFs also carry carnets/dedications) — reach them via the tutor or faculty.
 - Don't claim affiliation (e.g., "works at INBRA") unless the page says it; one-time news quotes ≠ track record.
 
 ## What R likes (from ratings)
 (no ratings yet)
+- #13: 👎 well-drilling firms for 'hidraulico'; wants an engineer who designs pump→tank→pipe→troughs + pasture irrigation.
 
 ## Hiring channels
 Tecoloco.com.ni (job board), UNI Ingeniería Agrícola + RIBUNI, UNA Ciencia Animal + Sede Camoapa, UNAN-León Veterinaria, FAGANIC (TE project 2021), CATIE Nicaragua.
