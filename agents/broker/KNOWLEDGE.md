@@ -17,6 +17,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-03: unit traps — lot "1,762.5 m²" on a $315k Santo Domingo house is likely varas² (×0.6987 = 1,231 m²); a 14.9 mz finca at "$5,225,855" (32064897) is almost surely C$. Test ×0.6987 when lot ≥1.3× barrio norm; treat >$100k/mz outside Managua as possible córdobas. [Wikipedia Manzana (unit); data/market.json]
 
 - 2026-12-04: third mass pull in 2 days — Solórzano Bienes Raíces 302 of 353 exits (1 listing left) + Cristopher Valle 13 (0 left). Real exits ≈38/day, i.e. ~0.3% of stock, not 2.8%. [data/market.json; ids in pulled.json]
+- 2026-12-05: mass exits reverse — Solórzano's 302 'exits' of Dec 4 came back next day (301 same ids), after Carlos Ramos did the same Dec 3→4. Today 272 of 312 exits came from sellers left with ≤1 listing (ALIANZA 66, Vida Zeledón 25, Alberto Evans 25…); only ≈40 exits came from sellers still active — use that as the 'real sales' proxy and confirm portfolio exits on day 2. [data/market.json, pulled.json]
+- 2026-12-05: asking prices don't move day to day — Santo Domingo $1,180/m², Villa Fontana $1,228, Las Colinas $1,022, Carretera a Masaya $931, Carretera Sur $840, Bolonia $715 identical in all 6 snapshots Nov 30–Dec 5; 6 cuts vs 12 raises on Dec 5. Discounts happen off-portal (R's Galerías sale closed at ask). [data/history.json]
 - 2026-12-04: some ads put the price PER MANZANA in the price field (Acoyapa 500.9 mz shows p=$2,000 = "U$2,000/mz"); 5 such ads sit in the 100+ mz band and pull its median from ≈$3,060 to $2,620/mz. Before using a finca band, drop/re-read fincas with total price < $20k. [data/market.json, Inspector]
 
 ## Barrios to watch
@@ -27,6 +29,9 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 
 - 2026-12-04: Galerías / Viejo Santo Domingo (km 7–8 Carretera a Masaya): 13 house asks $145k–280k (median $225k). R reports a contact closed a house there at $280k with a bank mortgage at 8.5% — top of the asking range; a 231 m² furnished house posted 3× at $275–280k may be it (would mean ~0% negotiation gap). At 8.5%/20 yr/20% down the payment ≈ $1,944/mo vs SD 3-bd median rent $1,800 (n=226): buying ≈ renting. [issue #5; data/market.json]
 - 2026-12-04: Century 21 (other source) Altos de Santo Domingo: 431 m² built/663 m² lot $469k ($1,088/m²), presale 209/425 m² $295k ($1,411/m²) — matches our Santo Domingo same-size IQR $980–1,201/m². [century21global.com MLS 29785, 29634]
+
+- 2026-12-05: Carretera a Masaya km 13 (Lomas de Monteverde / Esquipulas side) is its own tier: 4–5 bd houses of 360–400 m² ask $160–175k (≥5 posts), vs $210–215k median for 4 bd along the whole road. A km-13 house at $165k is the local price, not a deal. Lomas del Valle is filed as 'Santo Domingo' but asks $140–300k. [data/market.json, Inspector]
+- 2026-12-05: Bolonia big houses — 5+ bd Bolonia/Tiscapa median ask $250k (n=27 deduped, $30.8k/bedroom); low tier 6–7 bd $160–185k; 9–13 bd houses $135–250k exist (ex-guesthouses/offices). QuieroCasa comps: Bosques de Bolonia 4 bd 392 m² $280k ($715/m²), Bolonia 3 bd 300 m² $175k, 4 bd 388 m² $330k. [data/market.json; quierocasa.com qc7176, qc6890, qc6324]
 
 ## Fincas (price per manzana, water, regions)
 - 2026-12-01: $/manzana falls hard with size — median <5 mz $65.2k (n=64), 5–20 mz $26.1k (n=55), 20–100 mz $10.1k (n=42), 100+ mz $2,977 (n=31). Always compare fincas within a size band, not the raw municipio median. [data/market.json]
@@ -42,6 +47,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-04: first Chontales benchmark — big cattle land 20 min from Acoyapa asks US$2,000/mz (500.9 mz, 22387409, old listing); Muy Muy 1,000 mz on Río Grande $3,194/mz. So the 21-mz Juigalpa finca at $7,928/mz is 2.5–4× big-land prices (small-size premium + near the city). [data/market.json]
 - 2026-12-04: córdoba test (>$100k/mz) only works for fincas ≥5 mz; below that, quintas near Managua/Masaya really ask $100–700k/mz. 4 suspects ≥5 mz: Carretera Sur 17.6 mz $4.375M, Carretera Norte 10 mz $2.2M, Veracruz 5.1 mz $1M, Jinotega '8 mz' $948k (= the 79-mz coffee finca, wrong m²).
 
+- 2026-12-05: El Crucero big fincas ask $8.7–9.0k/mz (Las Nubes 50 mz $450k, 91.8 mz $800k); Carazo-only 20–100 mz ≈$11.3k/mz (n=4). Edmundo Delgadillo's finca m² field is unreliable (round 100,000 m², 79.6 mz finca shown as 7.96 mz) — never price his fincas per mz without the escritura size. [data/market.json, Devil's Advocate]
+
 ## Orphanage candidates (shortlist, with status)
 - Ometepe finca, 22 manzanas (R liked it; idea: irrigated dairy funds the orphanage).
 - 2026-12-01: Ometepe on the robot = `islas` category (Moyogalpa/Altagracia). 32333825: 22.7 mz lakeside multi-unit, $950k ($41.9k/mz) — likely the one R liked. 32333875: 66.6 mz lakefront, $550k ($8,259/mz), no buildings. Bolonia 7-bd house 31987373 $290k = city option.
@@ -49,6 +56,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-02: Granada lakefront finca 32329072, ~100 mz on Lake Nicaragua, $600k ($5,953/mz, 2× big-finca median) — lake water + city; verify ANA permit, shoreline setback, Mombacho/Isletas overlap. City option: Nindirí 5bd/5ba on 1,170 m² (33328703, $237.5k, agency "Foreclosure" tag).
 
 - 2026-12-04: Colonia Centroamérica (central Managua): 10-bd 315 m² $120k (32598830, 3 ba, risk 4 — twin at $290k with 6 ba = 31379152); 6-bd 194 m² cut $115k → $90k (33188836, risk 3). Barrio median ask $107k (n=19, deduped).
+
+- 2026-12-05: central Managua options: Bosques de Bolonia 9 bd/8 ba 426 m² $135k (32914360, risk 3), Bolonia 6 bd/6 ba 378 m² $160k (32638907, risk 2), Bolonia 13 bd/8 ba 508 m² $250k (31837328, risk 3); alt Bolonia 10 bd/6 ba 580 m² $170k (29421736). Rejected Tiscapa/Av. Bolívar 5 bd $75k (3 copies, pins 2.3 km apart, arterial road).
 
 ## Agents / sellers
 

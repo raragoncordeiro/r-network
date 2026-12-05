@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-05",
+ "hook": "Hey R, one clean deal today: a 5-bd / 4-ba house in Las Colinas at $205k — 29% under same-size Las Colinas $/m² (n=40), no copies. For the orphanage, Bosques de Bolonia has a 9-bedroom / 8-bath corner house for $135k ($15k per bedroom vs ~$31k in the area). I reviewed 87 new listings; 2 passed Filete and I rejected both. 312 listings left, but 235 were 10 agents emptying their stock — and Solórzano's 301 \"exits\" came back.",
+ "deals": [
+  {
+   "id": "30065385",
+   "title": "Las Colinas house — 5 bd / 4 ba, 280 m²",
+   "cat": "casas",
+   "loc": "Las Colinas, Managua (robot loc: Las Cumbres)",
+   "price": 205000,
+   "metric": "$732/m²: 29% below same-size Las Colinas houses (224–350 m², median $1,034/m², n=40 deduped); vs Las Cumbres (robot loc) same-size median $1,189/m² (n=8) it would be 38% below",
+   "value": "Comps $1,034/m² × 280 = $289k · rent: Las Colinas 5-bd rentals median $2,000/mo (n=48) → 11.7% gross, ≈7.6% cap (×0.65, estimate)",
+   "why": "No copies, no price history, never featured: a single agency listing of a 5-bd / 4-ba house in Las Colinas at the price of a 3-bd there (3-bd 224–350 m² median $235k).",
+   "bear": "Older 5-bd Las Colinas houses have their own $190–205k tier (Dec 2 pick 32750178: 5 bd, 240 m², $190k), so the discount is vs newer stock. The robot files it in Las Cumbres while the title says Las Colinas — location unclear; listed since at least Nov 30 with no cut.",
+   "risk": 3,
+   "verify": [
+    "Exact barrio (Las Colinas vs Las Cumbres), built m² vs lot, year built",
+    "Escritura inscrita + libertad de gravamen + solvencia municipal",
+    "Condition (roof, wiring) — the price suggests an older house"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/fh-hermosa-casa-en-venta-en-las-colinas/30065385",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/30/06/53/85/30065385_d5b59b",
+   "source": "encuentra24"
+  }
+ ],
+ "orphanage": [
+  {
+   "id": "32914360",
+   "title": "Corner house in Bosques de Bolonia — 9 bd / 8 ba, 426 m²",
+   "cat": "casas",
+   "loc": "Bosques de Bolonia, Managua",
+   "price": 135000,
+   "metric": "$15.0k per bedroom vs $30.8k for 5+ bd houses in Bolonia/Tiscapa (median ask $250k, n=27, deduped); $317/m² vs Bolonia median $715/m² (history.json) — 56% below, so >35% = suspicious until verified",
+   "value": "Neighbour in Bosques de Bolonia: 4 bd / 4 ba, 391.63 m² built on 842.87 m² lot, pool, $280k ($715/m²) on QuieroCasa and Encuentra24 (33328883) · other Bolonia asks on QuieroCasa: 3 bd 300 m² $175k, 4 bd 388 m² $330k · cheaper big alternative: Bolonia 10 bd / 6 ba, 580 m², $170k (29421736, Aurora \"BOL 0215\"; same agency lists a 10/6 at $380k — confirm they differ)",
+   "why": "Nine bedrooms and eight bathrooms already built, in a central barrio next to Tiscapa, hospitals, schools and buses — room for 15–20 kids plus staff without building. The $135k price is in the ad title itself, so it is not a robot typo.",
+   "bear": "9 rooms with 8 baths in 426 m² is a hostel/guest-house or office layout, and at half the area $/m² it probably needs a full rehab (roof, wiring, plumbing) — or 426 m² is the lot, not the building. Old listing (since at least Nov 30) with no cut and no buyer. The only other 9/8 in Bolonia (32466917, 567 m², $260k) is titled \"Commercial Property Sold\".",
+   "risk": 3,
+   "verify": [
+    "Is 426 m² built or lot? Ask for the plan and age",
+    "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal",
+    "Same property as 32466917 (\"sold\")? + land-use permit for a children's home (MIFAN)"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-esquinera-en-venta-en-bosques-de-bolonia-9-habitaciones-us-135-000/32914360",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/91/43/60/32914360_a6615db",
+   "source": "encuentra24 + quierocasa.com (comps)"
+  },
+  {
+   "id": "32638907",
+   "title": "Bolonia house — 6 bd / 6 ba, 378 m²",
+   "cat": "casas",
+   "loc": "Bolonia, Managua",
+   "price": 160000,
+   "metric": "$26.7k per bedroom; 36% below the Bolonia/Tiscapa 5+ bd median ask $250k (n=27, deduped); $423/m² vs Bolonia median $715/m² (−41%)",
+   "value": "Low tier of the barrio: 6 bd 318 m² $160k (33178961 — maybe the same house, m² differs 16%), 7 bd 282 m² $160k (30419938), 6 bd 343 m² $185k (33317361); 6–7 bd Bolonia listings overall median $290k (n=12 unique) · 3 bd 300 m² asks $175k on QuieroCasa",
+   "why": "The cleanest layout of the three: one bathroom per bedroom, 378 m², in the barrio with the best access in central Managua (embassies, clinics, Metrocentro). Easiest to license and run.",
+   "bear": "Not a mispricing — it is the low tier ($160–185k) of 6–7 bd Bolonia houses, and 33178961 at $160k may be the same house. Big old Bolonia houses are cheap per m² because buyers want them for offices, and many need work.",
+   "risk": 2,
+   "verify": [
+    "Built m² vs lot, year built, roof and wiring condition",
+    "Escritura inscrita + libertad de gravamen + solvencia municipal",
+    "Same house as 33178961? Offer test: try $140–145k (on the portal since at least Nov 30)"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/house-for-sale-in-bologna/32638907",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/63/89/07/32638907_9dc069c6d16997308d445c7e977f516d-4b9e43c",
+   "source": "encuentra24 + quierocasa.com (comps)"
+  },
+  {
+   "id": "31837328",
+   "title": "Bolonia house — 13 bd / 8 ba, 508 m²",
+   "cat": "casas",
+   "loc": "Bolonia, Managua",
+   "price": 250000,
+   "metric": "$19.2k per bedroom vs $30.8k for 5+ bd houses in Bolonia/Tiscapa (median ask $250k, n=27 deduped) → same total price as the median house but 2–3× the rooms; $492/m² vs Bolonia median $715/m²",
+   "value": "Bolonia 10 bd / 6 ba 580 m² asks $170k (29421736) but the same agency lists a 10/6 571 m² at $380k (29421753) → $250k sits mid-range for big Bolonia houses",
+   "why": "The biggest ready-made layout in a central barrio: 13 bedrooms and 8 baths could house 20+ kids plus staff in one building, one escritura, one permit. QuieroCasa listing with no copies found.",
+   "bear": "13 rooms in 508 m² is a former boarding house/office conversion — rooms are small, and $250k is the top of R's city budget. No lot size, no price history; listed since at least Nov 30.",
+   "risk": 3,
+   "verify": [
+    "Floor plan: room sizes, built m² vs lot, fire exits",
+    "Escritura inscrita + libertad de gravamen + catastro",
+    "Land-use permit for a children's home (MIFAN)"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-en-venta-en-bolonia/31837328",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/83/73/28/31837328_d1000d",
+   "source": "encuentra24 (QuieroCasa agency)"
+  }
+ ],
+ "fincas": [
+  {
+   "id": "31748177",
+   "title": "Productive finca in comarca La Chona (El Crucero, Carazo) — 22.7 mz",
+   "cat": "fincas",
+   "loc": "La Chona, El Crucero / Carazo",
+   "price": 226900,
+   "metric": "$9,981/mz: about the local price — El Crucero big fincas ask $8.7–9.0k/mz (Las Nubes 50 mz $450k, 91.8 mz $800k) and 10.3 mz $5.8k; vs Carazo-only 20–100 mz fincas (median ≈$11.3k/mz, n=4) it is ~12% below; national 20–100 mz band $10,217 (n=31) → 2% below. Fair price, not a deal",
+   "value": "Negotiation target ≈$8.8k/mz × 22.7 = ≈$200k · comps: Santa Teresa 25.4 mz $260–270k ($10.2–10.6k/mz), Diriamba–La Boquita 28 mz $168k ($6.0k) · productive value: not computable without stated crops/water",
+   "why": "\"Productive\" finca near Managua on the El Crucero highlands (cooler climate — estimate, altitude not in the ad; robot loc El Crucero, title says Carazo). Fits a small dairy/vegetable unit close to the city if water is proven.",
+   "bear": "The ad title shows no water, wells, corrals or irrigation; El Crucero has steep, windy slopes and dry-season water is scarce. At $9,981/mz it is slightly ABOVE El Crucero's own big fincas.",
+   "risk": 3,
+   "verify": [
+    "Water: well (pump test), spring or ENACAL? Irrigated area?",
+    "Road access in rainy season + slope (map/visit)",
+    "Escritura inscrita + libertad de gravamen + catastro"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-productiva-en-venta-comarca-la-chona-carazo/31748177",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/74/81/77/31748177_3adfc7",
+   "source": "encuentra24"
+  }
+ ],
+ "market": [
+  {
+   "headline": "312 listings left — 235 (75%) were 10 agents emptying their portfolios; Solórzano's 301 \"exits\" came back",
+   "detail": "ALIANZA INMOBILIARIA 66, Vida Zeledón 25, Alberto Evans 25, Ana Almanza 23, Martha Pineda Blandón 20, Javier Hernández 21 (two spellings), Alejandra Hernández 17 and 4 more removed everything (≤1 listing left each). Counting smaller sellers who also emptied their stock, 272 exits came from sellers with ≤1 listing left; only ≈40 exits are from sellers still active (12 casas, 15 house rentals, 3 terrenos) — the best proxy for real sales. Second reversal in a row: 301 of Solórzano's 302 listings from Dec 4 are active again under the same ids (Carlos Ramos did the same on Dec 3→4), so active stock rose 12,466 → 12,542 (+76) with only 87 new. Today's 235 are \"pending\" until tomorrow. [data/market.json; ids in pulled.json]"
+  },
+  {
+   "headline": "Asking prices are frozen: the 6 biggest Managua barrios kept the same median $/m² in 6 snapshots (Nov 30 → Dec 5)",
+   "detail": "Santo Domingo $1,180/m², Villa Fontana $1,228, Las Colinas $1,022, Carretera a Masaya $931, Carretera Sur $840, Bolonia $715 — identical every day; of the big barrios only Veracruz moved $835 → $870 (+4.2%); smaller barrios move on thin samples (Carretera Norte +8.1%, Bosques de Altamira −6.4%). National casas median ask $210k and $871/m² (+0.2% vs Nov 30); terrenos $122.5k; fincas $282.5k (n 303 → 298). Today: 6 price cuts (3 by Edmundo Delgadillo, one $1.3M → $995k house near Parque de Ferias on 2 copies) vs 12 raises. Sellers are not negotiating on the portal — any discount will come at the table. [data/history.json]"
+  },
+  {
+   "headline": "Only one house passed the deal test — the other \"cheap\" ones are cluster prices",
+   "detail": "Rejected: a 4 bd / 361 m² house in Lomas de Monteverde, km 13 Carretera a Masaya, at $165k (Luxor, new today, portal tag \"Deal\") — 21–23% below 4 bd houses around Carretera a Masaya (median $210–215k), but km 13 has its own tier for ~360–400 m² houses: $165k (33016436, 386 m²), $170k (32934779, 380 m²), $160–175k for 3–5 bd 386–396 m². Land+build ($40–68k lot + 361 m² × $450–800 × 0.8 = $170–299k, estimate) says fair, not a steal. Also rejected: Santo Domingo $315k (20 posts in 2 configurations sharing lot 1,762.5 m² ≈ 2,500 varas² — probably one property), Lomas del Valle $245k (filed as Santo Domingo; local asks $140–300k), Playa Marsella 297 m² lot cut $20k → $15k ($51/m² = normal for Marsella lots, $30–56/m²). Fincas: the Devil's Advocate dropped Diriamba 11 mz $66k (probably the same finca as the El Cacao 11.9 mz $65k with well you saw Dec 1 — still active) and San Ramón \"14.3 mz\" $95k (size field unreliable, re-posted without m²)."
+  },
+  {
+   "headline": "Photos of exits: 312/312 kept today; 7-day coverage 506/576 (87.8%)",
+   "detail": "All 70 gaps are old: 69 listings last seen on the robot's first day (Nov 30) + 1 on Dec 2. Since then 505 of 506 exits kept a photo. I could not test whether Encuentra24 deletes removed photos — the photo host is blocked from my run."
+  },
+  {
+   "headline": "My record: 35 picks, 2 hits, 0 misses — hit rate 100% (2 graded)",
+   "detail": "Hits = picks that left the market: Villa Fontana 4 bd $185k (Dec 1) and the km-16 Carretera a Masaya condo house $193k (Dec 1, last seen Dec 4). 33 picks still active (5 added today), none cut. Pick exit rate 6% vs market 4.4%. You haven't rated any pick yet — your 👍/👎 is what teaches me. [scorecard.json]"
+  },
+  {
+   "headline": "Rates: your 8.5% still unconfirmed",
+   "detail": "La Prensa (Nov 26) reports bank rates falling for most credit lines, but the article and BCN rate tables are unreadable from my run. Monday I will do the full macro (C$/US$, remittances, rates). At 8.5%/20 yrs/20% down, $280k ≈ $1,944/mo (estimate)."
+  }
+ ],
+ "watch": "Photo coverage of exits is 87.8% over 7 days (<90%), but only because of 69 old Nov 30 exits — since then 505/506 kept a photo. The real thing to watch: the 235 listings of 10 agents that vanished today — if they come back Monday like Solórzano's and Carlos Ramos', the portal is cycling ads, not selling; if they stay gone, ALIANZA (66) is leaving Encuentra24.",
+ "filet": [],
+ "scan": {
+  "reviewed": 87,
+  "new": 87,
+  "filete": 2,
+  "sources": [
+   "encuentra24",
+   "quierocasa.com"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "10-agent mass exit: pending or real?",
+   "why": "3rd mass exit in 3 days; the previous two reversed. Exit stats and \"sold\" signals depend on it.",
+   "found": "235 ids from ALIANZA INMOBILIARIA (66), Vida Zeledón (25), Alberto Evans (25), Ana Almanza (23), Martha Pineda Blandón (20), Alejandra Hernández (17), Equipo de Bienes Raices, Elieth Medrano (16 each), Javier Hernandez (13+8), Martha Pineda (6) saved in pulled.json (batch 2026-12-05). 301 Solórzano ids returned → removed from the list.",
+   "next": "Tomorrow: count how many of the 235 are active again; if >50% → write the rule \"exits are confirmed on day 2\" into the scorecard logic note.",
+   "sources": [
+    "data/market.json",
+    "data/agents/broker/pulled.json"
+   ]
+  },
+  {
+   "topic": "Km-13 Carretera a Masaya 4-bd cluster",
+   "why": "Lomas de Monteverde $165k looked 45% cheap but km 13 has a $160–175k tier; need to know if these are one house or several.",
+   "found": "33347760 (Luxor, 361 m², lot 990, $165k), 33016436 (KW, 386 m², $165k), 32934779 (Keller, 380 m², $170k), 32165467 (Altiorum, 386 m², 5 bd, $165k), Edmundo 3 bd 396 m² $160k ×6.",
+   "next": "Compare titles/photos/lot sizes; if 2+ are the same house, note it in KNOWLEDGE and use the km-13 tier as the comp for future Carretera a Masaya picks.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/se-vende-casa-residencial-en-lomas-de-monteverde-km-13-carretera-a-masaya/33347760"
+   ]
+  },
+  {
+   "topic": "Monday macro pack",
+   "why": "AGENT.md: Mondays need rates, C$/US$, remittances; your 8.5% mortgage still unconfirmed.",
+   "found": "Candidate sources: BCN tasa particulares PDF, BCN monthly reports, La Prensa Nov 26 article (unreadable so far), BAC mortgage conditions PDF (Jan 2025).",
+   "next": "Monday: web search for BCN exchange rate, Q3 2026 remittances, SIBOIF/BCN USD housing rate; if still blocked, mark rates \"not confirmed\" again.",
+   "sources": [
+    "https://www.bcn.gob.ni/sites/default/files/tasa_particulares_vigente.pdf",
+    "https://www.laprensani.com/2026/11/26/economia/3816754-se-abaratan-las-tasas-de-interes-de-la-gran-mayoria-de-los-creditos-de-los-bancos-en-nicaragua"
+   ]
+  }
+ ],
+ "run": {
+  "type": "scheduled",
+  "data_updated": "2026-12-05T09:22:30.123Z",
+  "note": "Robot data + web search (QuieroCasa Bolonia comps; La Prensa/BCN rates unreadable). Devil's Advocate: replaced Tiscapa $75k (risk 4), dropped 2 fincas, found the Las Colinas deal. Inspector: 13 fixes. No [Broker] issues or ratings open. Not Monday → no macro. Nothing new qualified for Filé Mignon (113 beachfront listings — not scarce)."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, hoy hay una ganga limpia: casa de 5 hab. / 4 baños en Las Colinas a $205k — 29% bajo el $/m² de Las Colinas del mismo tamaño (n=40), sin copias. Para el orfanato, en Bosques de Bolonia hay una casa esquinera de 9 habitaciones / 8 baños por $135k ($15k por habitación vs ~$31k en la zona). Revisé 87 nuevos; 2 pasaron Filete y rechacé los dos. Salieron 312 anuncios, pero 235 fueron 10 agentes vaciando su inventario — y las 301 \"salidas\" de Solórzano volvieron.",
+   "deals": [
+    {
+     "id": "30065385",
+     "title": "Casa en Las Colinas — 5 hab. / 4 baños, 280 m²",
+     "metric": "$732/m²: 29% bajo casas del mismo tamaño en Las Colinas (224–350 m², mediana $1,034/m², n=40 sin duplicados); vs Las Cumbres (loc del robot) mediana mismo tamaño $1,189/m² (n=8) sería 38% abajo",
+     "value": "Comparables $1,034/m² × 280 = $289k · renta: alquileres de 5 hab. en Las Colinas mediana $2,000/mes (n=48) → 11.7% bruto, ≈7.6% neto (×0.65, estimado)",
+     "why": "Sin copias, sin historial de precio, nunca destacada: un solo anuncio de agencia de una casa de 5 hab. / 4 baños en Las Colinas al precio de una de 3 hab. ahí (3 hab. 224–350 m² mediana $235k).",
+     "bear": "Las casas viejas de 5 hab. en Las Colinas tienen su propio nivel de $190–205k (pick del 2 dic 32750178: 5 hab., 240 m², $190k), así que el descuento es contra casas más nuevas. El robot la pone en Las Cumbres y el título dice Las Colinas — ubicación incierta; publicada desde al menos el 30 nov sin rebaja.",
+     "verify": [
+      "Barrio exacto (Las Colinas vs Las Cumbres), m² construidos vs lote, año",
+      "Escritura inscrita + libertad de gravamen + solvencia municipal",
+      "Estado (techo, eléctrico) — el precio sugiere casa vieja"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "32914360",
+     "title": "Casa esquinera en Bosques de Bolonia — 9 hab. / 8 baños, 426 m²",
+     "metric": "$15.0k por habitación vs $30.8k en casas de 5+ hab. en Bolonia/Tiscapa (mediana $250k, n=27, sin duplicados); $317/m² vs mediana de Bolonia $715/m² (history.json) — 56% abajo, o sea >35% = sospechoso hasta verificar",
+     "value": "Vecina en Bosques de Bolonia: 4 hab. / 4 baños, 391.63 m² construidos en lote de 842.87 m², piscina, $280k ($715/m²) en QuieroCasa y Encuentra24 (33328883) · otras en Bolonia (QuieroCasa): 3 hab. 300 m² $175k, 4 hab. 388 m² $330k · alternativa grande más barata: Bolonia 10 hab. / 6 baños, 580 m², $170k (29421736, Aurora \"BOL 0215\"; la misma agencia publica una 10/6 a $380k — confirmar que son distintas)",
+     "why": "Nueve habitaciones y ocho baños ya construidos, en un barrio céntrico junto a Tiscapa, hospitales, colegios y buses — cabe un hogar de 15–20 niños más personal sin construir. El precio de $135k está en el título del anuncio, así que no es error del robot.",
+     "bear": "9 cuartos con 8 baños en 426 m² es distribución de hostal/casa de huéspedes u oficina, y a la mitad del $/m² de la zona probablemente necesita rehabilitación completa (techo, eléctrico, plomería) — o los 426 m² son del lote, no de la casa. Anuncio viejo (desde al menos el 30 nov) sin rebaja y sin comprador. La única otra 9/8 en Bolonia (32466917, 567 m², $260k) se titula \"Propiedad comercial vendida\".",
+     "verify": [
+      "¿426 m² construidos o de lote? Pide plano y antigüedad",
+      "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal",
+      "¿Misma propiedad que 32466917 (\"vendida\")? + permiso de uso de suelo para hogar de niños (MIFAN)"
+     ]
+    },
+    {
+     "id": "32638907",
+     "title": "Casa en Bolonia — 6 hab. / 6 baños, 378 m²",
+     "metric": "$26.7k por habitación; 36% bajo la mediana de casas de 5+ hab. en Bolonia/Tiscapa ($250k, n=27, sin duplicados); $423/m² vs mediana de Bolonia $715/m² (−41%)",
+     "value": "Nivel bajo del barrio: 6 hab. 318 m² $160k (33178961 — quizá la misma casa, m² difiere 16%), 7 hab. 282 m² $160k (30419938), 6 hab. 343 m² $185k (33317361); en general las de 6–7 hab. en Bolonia tienen mediana $290k (n=12 únicas) · 3 hab. 300 m² pide $175k en QuieroCasa",
+     "why": "La distribución más limpia de las tres: un baño por habitación, 378 m², en el barrio con mejor acceso del centro de Managua (embajadas, clínicas, Metrocentro). La más fácil de habilitar y operar.",
+     "bear": "No es un error de precio — es el nivel bajo ($160–185k) de las casas de 6–7 hab. en Bolonia, y 33178961 a $160k puede ser la misma casa. Las casas grandes y viejas de Bolonia son baratas por m² porque se compran para oficinas, y muchas necesitan trabajo.",
+     "verify": [
+      "m² construidos vs lote, año de construcción, estado de techo y eléctrico",
+      "Escritura inscrita + libertad de gravamen + solvencia municipal",
+      "¿Misma casa que 33178961? Prueba de oferta: intenta $140–145k (en el portal desde al menos el 30 nov)"
+     ]
+    },
+    {
+     "id": "31837328",
+     "title": "Casa en Bolonia — 13 hab. / 8 baños, 508 m²",
+     "metric": "$19.2k por habitación vs $30.8k en casas de 5+ hab. en Bolonia/Tiscapa (mediana $250k, n=27 sin duplicados) → mismo precio que la casa mediana pero 2–3× los cuartos; $492/m² vs mediana de Bolonia $715/m²",
+     "value": "En Bolonia una de 10 hab. / 6 baños 580 m² pide $170k (29421736) pero la misma agencia publica otra 10/6 de 571 m² a $380k (29421753) → $250k está en el medio para casas grandes de Bolonia",
+     "why": "La distribución lista más grande en un barrio céntrico: 13 habitaciones y 8 baños para 20+ niños más personal en un solo edificio, una escritura, un permiso. Anuncio de QuieroCasa sin copias encontradas.",
+     "bear": "13 cuartos en 508 m² es una casa de huéspedes/oficina convertida — cuartos pequeños, y $250k es el tope del presupuesto urbano. Sin tamaño de lote ni historial de precio; publicada desde al menos el 30 nov.",
+     "verify": [
+      "Plano: tamaño de cuartos, m² construidos vs lote, salidas de emergencia",
+      "Escritura inscrita + libertad de gravamen + catastro",
+      "Permiso de uso de suelo para hogar de niños (MIFAN)"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "31748177",
+     "title": "Finca productiva en la comarca La Chona (El Crucero, Carazo) — 22.7 mz",
+     "metric": "$9,981/mz: más o menos el precio local — fincas grandes de El Crucero piden $8.7–9.0k/mz (Las Nubes 50 mz $450k, 91.8 mz $800k) y 10.3 mz $5.8k; vs fincas de 20–100 mz solo de Carazo (mediana ≈$11.3k/mz, n=4) está ~12% abajo; banda nacional 20–100 mz $10,217 (n=31) → 2% abajo. Precio justo, no ganga",
+     "value": "Meta de negociación ≈$8.8k/mz × 22.7 = ≈$200k · comparables: Santa Teresa 25.4 mz $260–270k ($10.2–10.6k/mz), Diriamba–La Boquita 28 mz $168k ($6.0k) · valor productivo: no se puede calcular sin cultivos/agua declarados",
+     "why": "Finca \"productiva\" cerca de Managua en las alturas de El Crucero (clima más fresco — estimado, la altitud no está en el anuncio; el robot la ubica en El Crucero, el título dice Carazo). Sirve para una lechería pequeña u hortalizas cerca de la ciudad si se prueba el agua.",
+     "bear": "El título no menciona agua, pozo, corrales ni riego; El Crucero tiene laderas empinadas y con viento, y el agua en verano escasea. A $9,981/mz está un poco ARRIBA de las fincas grandes de El Crucero.",
+     "verify": [
+      "Agua: ¿pozo (prueba de bombeo), ojo de agua o ENACAL? ¿Área regada?",
+      "Acceso en invierno + pendiente (mapa/visita)",
+      "Escritura inscrita + libertad de gravamen + catastro"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Salieron 312 anuncios — 235 (75%) fueron 10 agentes vaciando su inventario; las 301 \"salidas\" de Solórzano volvieron",
+     "detail": "ALIANZA INMOBILIARIA 66, Vida Zeledón 25, Alberto Evans 25, Ana Almanza 23, Martha Pineda Blandón 20, Javier Hernández 21 (dos grafías), Alejandra Hernández 17 y 4 más retiraron todo (≤1 anuncio les queda). Contando vendedores pequeños que también vaciaron su inventario, 272 salidas vinieron de vendedores con ≤1 anuncio restante; solo ≈40 salidas son de vendedores que siguen activos (12 casas, 15 alquileres de casa, 3 terrenos) — la mejor aproximación a ventas reales. Segunda reversión seguida: 301 de los 302 anuncios de Solórzano del 4 dic están activos otra vez con los mismos ids (Carlos Ramos hizo lo mismo del 3 al 4 dic), por eso el inventario activo subió de 12,466 a 12,542 (+76) con solo 87 nuevos. Los 235 de hoy quedan \"pendientes\" hasta mañana. [data/market.json; ids en pulled.json]"
+    },
+    {
+     "headline": "Los precios pedidos están congelados: los 6 barrios más grandes de Managua mantuvieron la misma mediana de $/m² en 6 cortes (30 nov → 5 dic)",
+     "detail": "Santo Domingo $1,180/m², Villa Fontana $1,228, Las Colinas $1,022, Carretera a Masaya $931, Carretera Sur $840, Bolonia $715 — idénticos todos los días; de los barrios grandes solo Veracruz se movió $835 → $870 (+4.2%); barrios pequeños se mueven con muestras chicas (Carretera Norte +8.1%, Bosques de Altamira −6.4%). Mediana nacional de casas $210k y $871/m² (+0.2% vs 30 nov); terrenos $122.5k; fincas $282.5k (n 303 → 298). Hoy: 6 rebajas (3 de Edmundo Delgadillo, una casa de $1.3M → $995k cerca del Parque de Ferias en 2 copias) vs 12 subidas. Los vendedores no negocian en el portal — cualquier descuento saldrá en la mesa. [data/history.json]"
+    },
+    {
+     "headline": "Solo una casa pasó la prueba de ganga — las otras \"baratas\" son precios de racimo",
+     "detail": "Descartada: casa de 4 hab. / 361 m² en Lomas de Monteverde, km 13 Carretera a Masaya, a $165k (Luxor, nueva hoy, etiqueta \"Deal\" del portal) — 21–23% bajo las casas de 4 hab. en Carretera a Masaya (mediana $210–215k), pero el km 13 tiene su propio nivel para casas de ~360–400 m²: $165k (33016436, 386 m²), $170k (32934779, 380 m²), $160–175k para 3–5 hab. de 386–396 m². Terreno+construcción ($40–68k de lote + 361 m² × $450–800 × 0.8 = $170–299k, estimado) dice justo, no regalo. También descarté: Santo Domingo $315k (20 anuncios en 2 configuraciones con el mismo lote de 1,762.5 m² ≈ 2,500 varas² — probablemente una sola propiedad), Lomas del Valle $245k (archivada como Santo Domingo; la zona pide $140–300k), lote de 297 m² en Playa Marsella rebajado $20k → $15k ($51/m² = normal para lotes de Marsella, $30–56/m²). Fincas: The Devil's Advocate quitó Diriamba 11 mz $66k (probablemente la misma finca de El Cacao 11.9 mz $65k con pozo que viste el 1 dic — sigue activa) y San Ramón \"14.3 mz\" $95k (el tamaño no es confiable, republicada sin m²)."
+    },
+    {
+     "headline": "Fotos de los que salieron: 312/312 conservadas hoy; cobertura de 7 días 506/576 (87.8%)",
+     "detail": "Los 70 huecos son viejos: 69 anuncios vistos por última vez el primer día del robot (30 nov) + 1 el 2 dic. Desde entonces 505 de 506 salidas conservaron foto. No pude probar si Encuentra24 borra las fotos de los retirados — el servidor de fotos está bloqueado desde mi corrida."
+    },
+    {
+     "headline": "Mi récord: 35 picks, 2 aciertos, 0 fallos — 100% de acierto (2 calificados)",
+     "detail": "Aciertos = picks que salieron del mercado: Villa Fontana 4 hab. $185k (1 dic) y la casa en condominio del km 16 Carretera a Masaya $193k (1 dic, vista por última vez el 4 dic). 33 picks siguen activos (5 nuevos hoy), ninguno rebajado. Mis picks salen 6% vs 4.4% del mercado. Todavía no has calificado ningún pick — tu 👍/👎 es lo que me enseña. [scorecard.json]"
+    },
+    {
+     "headline": "Tasas: tu 8.5% sigue sin confirmar",
+     "detail": "La Prensa (26 nov) reporta que bajan las tasas de la mayoría de los créditos, pero el artículo y las tablas del BCN no se pueden leer desde mi corrida. El lunes hago el macro completo (C$/US$, remesas, tasas). Al 8.5%/20 años/20% de prima, $280k ≈ $1,944/mes (estimado)."
+    }
+   ],
+   "watch": "La cobertura de fotos de salidas es 87.8% en 7 días (<90%), pero solo por 69 salidas viejas del 30 nov — desde entonces 505/506 conservaron foto. Lo que de verdad hay que vigilar: los 235 anuncios de 10 agentes que desaparecieron hoy — si vuelven el lunes como los de Solórzano y Carlos Ramos, el portal está reciclando anuncios, no vendiendo; si no vuelven, ALIANZA (66) se está yendo de Encuentra24.",
+   "prep": [
+    {
+     "topic": "Salida masiva de 10 agentes: ¿pendiente o real?",
+     "why": "3ª salida masiva en 3 días; las dos anteriores se revirtieron. Las estadísticas de salidas y las señales de \"vendido\" dependen de esto.",
+     "found": "235 ids de ALIANZA INMOBILIARIA (66), Vida Zeledón (25), Alberto Evans (25), Ana Almanza (23), Martha Pineda Blandón (20), Alejandra Hernández (17), Equipo de Bienes Raices, Elieth Medrano (16 c/u), Javier Hernandez (13+8), Martha Pineda (6) guardados en pulled.json (lote 2026-12-05). Los 301 ids de Solórzano volvieron → los quité de la lista.",
+     "next": "Mañana: contar cuántos de los 235 están activos otra vez; si >50% → escribir la regla \"las salidas se confirman al día 2\"."
+    },
+    {
+     "topic": "Racimo de casas de 4 hab. en el km 13 de Carretera a Masaya",
+     "why": "Lomas de Monteverde a $165k parecía 45% barata, pero el km 13 tiene un nivel de $160–175k; hay que saber si son una casa o varias.",
+     "found": "33347760 (Luxor, 361 m², lote 990, $165k), 33016436 (KW, 386 m², $165k), 32934779 (Keller, 380 m², $170k), 32165467 (Altiorum, 386 m², 5 hab., $165k), Edmundo 3 hab. 396 m² $160k ×6.",
+     "next": "Comparar títulos/fotos/lotes; si 2+ son la misma casa, anotarlo en KNOWLEDGE y usar el nivel km 13 como comparable en futuros picks de Carretera a Masaya."
+    },
+    {
+     "topic": "Paquete macro del lunes",
+     "why": "AGENT.md: los lunes van tasas, C$/US$, remesas; tu hipoteca al 8.5% sigue sin confirmar.",
+     "found": "Fuentes candidatas: PDF tasa particulares del BCN, informes mensuales del BCN, artículo de La Prensa del 26 nov (ilegible hasta ahora), condiciones hipotecarias de BAC (ene 2025).",
+     "next": "Lunes: buscar tipo de cambio BCN, remesas Q3 2026 y tasa de vivienda en US$ (SIBOIF/BCN); si sigue bloqueado, marcar tasas \"sin confirmar\" otra vez."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, hoje tem uma pechincha limpa: casa de 5 quartos / 4 banheiros em Las Colinas por $205k — 29% abaixo do $/m² de Las Colinas do mesmo tamanho (n=40), sem cópias. Para o orfanato, em Bosques de Bolonia há uma casa de esquina com 9 quartos / 8 banheiros por $135k ($15k por quarto vs ~$31k na região). Revisei 87 novos; 2 passaram no Filete e rejeitei os dois. Saíram 312 anúncios, mas 235 foram 10 corretores esvaziando o estoque — e as 301 \"saídas\" da Solórzano voltaram.",
+   "deals": [
+    {
+     "id": "30065385",
+     "title": "Casa em Las Colinas — 5 quartos / 4 banheiros, 280 m²",
+     "metric": "$732/m²: 29% abaixo das casas do mesmo tamanho em Las Colinas (224–350 m², mediana $1.034/m², n=40 sem duplicados); vs Las Cumbres (loc do robô) mediana mesmo tamanho $1.189/m² (n=8) seria 38% abaixo",
+     "value": "Comparáveis $1.034/m² × 280 = $289k · aluguel: casas de 5 quartos em Las Colinas mediana $2.000/mês (n=48) → 11,7% bruto, ≈7,6% líquido (×0,65, estimativa)",
+     "why": "Sem cópias, sem histórico de preço, nunca destacada: um único anúncio de imobiliária de uma casa de 5 quartos / 4 banheiros em Las Colinas pelo preço de uma de 3 quartos ali (3 quartos 224–350 m² mediana $235k).",
+     "bear": "Casas antigas de 5 quartos em Las Colinas têm seu próprio nível de $190–205k (pick de 2 dez 32750178: 5 quartos, 240 m², $190k), então o desconto é contra casas mais novas. O robô a coloca em Las Cumbres e o título diz Las Colinas — localização incerta; anunciada desde pelo menos 30 nov sem redução.",
+     "verify": [
+      "Bairro exato (Las Colinas vs Las Cumbres), m² construídos vs lote, ano",
+      "Escritura inscrita + libertad de gravamen + solvencia municipal",
+      "Estado (telhado, elétrica) — o preço sugere casa antiga"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "32914360",
+     "title": "Casa de esquina em Bosques de Bolonia — 9 quartos / 8 banheiros, 426 m²",
+     "metric": "$15,0k por quarto vs $30,8k em casas de 5+ quartos em Bolonia/Tiscapa (mediana $250k, n=27, sem duplicados); $317/m² vs mediana de Bolonia $715/m² (history.json) — 56% abaixo, ou seja >35% = suspeito até verificar",
+     "value": "Vizinha em Bosques de Bolonia: 4 quartos / 4 banheiros, 391,63 m² construídos em lote de 842,87 m², piscina, $280k ($715/m²) no QuieroCasa e Encuentra24 (33328883) · outras em Bolonia (QuieroCasa): 3 quartos 300 m² $175k, 4 quartos 388 m² $330k · alternativa grande mais barata: Bolonia 10 quartos / 6 banheiros, 580 m², $170k (29421736, Aurora \"BOL 0215\"; a mesma imobiliária anuncia uma 10/6 a $380k — confirmar que são diferentes)",
+     "why": "Nove quartos e oito banheiros já construídos, num bairro central ao lado de Tiscapa, hospitais, escolas e ônibus — cabe um lar para 15–20 crianças mais equipe sem construir. O preço de $135k está no próprio título do anúncio, então não é erro do robô.",
+     "bear": "9 quartos com 8 banheiros em 426 m² é layout de hostel/pousada ou escritório, e pela metade do $/m² da região provavelmente precisa de reforma completa (telhado, elétrica, hidráulica) — ou os 426 m² são do lote, não da casa. Anúncio antigo (desde pelo menos 30 nov) sem redução e sem comprador. A única outra 9/8 em Bolonia (32466917, 567 m², $260k) se chama \"Imóvel comercial vendido\".",
+     "verify": [
+      "426 m² construídos ou de lote? Peça planta e idade",
+      "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal",
+      "Mesmo imóvel que 32466917 (\"vendido\")? + licença de uso do solo para lar de crianças (MIFAN)"
+     ]
+    },
+    {
+     "id": "32638907",
+     "title": "Casa em Bolonia — 6 quartos / 6 banheiros, 378 m²",
+     "metric": "$26,7k por quarto; 36% abaixo da mediana de casas de 5+ quartos em Bolonia/Tiscapa ($250k, n=27, sem duplicados); $423/m² vs mediana de Bolonia $715/m² (−41%)",
+     "value": "Nível baixo do bairro: 6 quartos 318 m² $160k (33178961 — talvez a mesma casa, m² difere 16%), 7 quartos 282 m² $160k (30419938), 6 quartos 343 m² $185k (33317361); no geral as de 6–7 quartos em Bolonia têm mediana $290k (n=12 únicas) · 3 quartos 300 m² pede $175k no QuieroCasa",
+     "why": "O layout mais limpo dos três: um banheiro por quarto, 378 m², no bairro com melhor acesso do centro de Manágua (embaixadas, clínicas, Metrocentro). O mais fácil de licenciar e operar.",
+     "bear": "Não é erro de preço — é o nível baixo ($160–185k) das casas de 6–7 quartos em Bolonia, e 33178961 a $160k pode ser a mesma casa. Casas grandes e antigas em Bolonia são baratas por m² porque são compradas para escritório, e muitas precisam de obra.",
+     "verify": [
+      "m² construídos vs lote, ano de construção, estado do telhado e da elétrica",
+      "Escritura inscrita + libertad de gravamen + solvencia municipal",
+      "Mesma casa que 33178961? Teste de oferta: tente $140–145k (no portal desde pelo menos 30 nov)"
+     ]
+    },
+    {
+     "id": "31837328",
+     "title": "Casa em Bolonia — 13 quartos / 8 banheiros, 508 m²",
+     "metric": "$19,2k por quarto vs $30,8k em casas de 5+ quartos em Bolonia/Tiscapa (mediana $250k, n=27 sem duplicados) → mesmo preço da casa mediana mas 2–3× os quartos; $492/m² vs mediana de Bolonia $715/m²",
+     "value": "Em Bolonia uma de 10 quartos / 6 banheiros 580 m² pede $170k (29421736), mas a mesma imobiliária anuncia outra 10/6 de 571 m² a $380k (29421753) → $250k fica no meio para casas grandes de Bolonia",
+     "why": "O maior layout pronto num bairro central: 13 quartos e 8 banheiros para 20+ crianças mais equipe num só prédio, uma escritura, uma licença. Anúncio da QuieroCasa sem cópias encontradas.",
+     "bear": "13 quartos em 508 m² é pousada/escritório convertido — quartos pequenos, e $250k é o teto do orçamento urbano. Sem tamanho de lote nem histórico de preço; anunciada desde pelo menos 30 nov.",
+     "verify": [
+      "Planta: tamanho dos quartos, m² construídos vs lote, saídas de emergência",
+      "Escritura inscrita + libertad de gravamen + catastro",
+      "Licença de uso do solo para lar de crianças (MIFAN)"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "31748177",
+     "title": "Fazenda produtiva na comarca La Chona (El Crucero, Carazo) — 22,7 mz",
+     "metric": "$9.981/mz: mais ou menos o preço local — fazendas grandes de El Crucero pedem $8,7–9,0k/mz (Las Nubes 50 mz $450k, 91,8 mz $800k) e 10,3 mz $5,8k; vs fazendas de 20–100 mz só de Carazo (mediana ≈$11,3k/mz, n=4) está ~12% abaixo; faixa nacional 20–100 mz $10.217 (n=31) → 2% abaixo. Preço justo, não pechincha",
+     "value": "Meta de negociação ≈$8,8k/mz × 22,7 = ≈$200k · comparáveis: Santa Teresa 25,4 mz $260–270k ($10,2–10,6k/mz), Diriamba–La Boquita 28 mz $168k ($6,0k) · valor produtivo: não calculável sem culturas/água declaradas",
+     "why": "Fazenda \"produtiva\" perto de Manágua nas alturas de El Crucero (clima mais fresco — estimativa, a altitude não está no anúncio; o robô a coloca em El Crucero, o título diz Carazo). Serve para um pequeno leite ou hortaliças perto da cidade se a água for comprovada.",
+     "bear": "O título não menciona água, poço, currais nem irrigação; El Crucero tem encostas íngremes e com vento, e a água na seca é escassa. A $9.981/mz fica um pouco ACIMA das fazendas grandes de El Crucero.",
+     "verify": [
+      "Água: poço (teste de vazão), nascente ou ENACAL? Área irrigada?",
+      "Acesso na chuva + declividade (mapa/visita)",
+      "Escritura inscrita + libertad de gravamen + catastro"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Saíram 312 anúncios — 235 (75%) foram 10 corretores esvaziando o estoque; as 301 \"saídas\" da Solórzano voltaram",
+     "detail": "ALIANZA INMOBILIARIA 66, Vida Zeledón 25, Alberto Evans 25, Ana Almanza 23, Martha Pineda Blandón 20, Javier Hernández 21 (duas grafias), Alejandra Hernández 17 e mais 4 retiraram tudo (≤1 anúncio restante). Contando vendedores menores que também esvaziaram o estoque, 272 saídas vieram de vendedores com ≤1 anúncio restante; só ≈40 saídas são de vendedores ainda ativos (12 casas, 15 aluguéis de casa, 3 terrenos) — a melhor aproximação de vendas reais. Segunda reversão seguida: 301 dos 302 anúncios da Solórzano de 4 dez estão ativos de novo com os mesmos ids (Carlos Ramos fez o mesmo de 3 para 4 dez), por isso o estoque ativo subiu de 12.466 para 12.542 (+76) com só 87 novos. Os 235 de hoje ficam \"pendentes\" até amanhã. [data/market.json; ids em pulled.json]"
+    },
+    {
+     "headline": "Os preços pedidos estão congelados: os 6 maiores bairros de Manágua mantiveram a mesma mediana de $/m² em 6 cortes (30 nov → 5 dez)",
+     "detail": "Santo Domingo $1.180/m², Villa Fontana $1.228, Las Colinas $1.022, Carretera a Masaya $931, Carretera Sur $840, Bolonia $715 — idênticos todos os dias; dos bairros grandes só Veracruz mudou $835 → $870 (+4,2%); bairros pequenos mudam com amostras pequenas (Carretera Norte +8,1%, Bosques de Altamira −6,4%). Mediana nacional de casas $210k e $871/m² (+0,2% vs 30 nov); terrenos $122,5k; fazendas $282,5k (n 303 → 298). Hoje: 6 reduções (3 de Edmundo Delgadillo, uma casa de $1,3M → $995k perto do Parque de Ferias em 2 cópias) vs 12 aumentos. Os vendedores não negociam no portal — qualquer desconto virá na mesa. [data/history.json]"
+    },
+    {
+     "headline": "Só uma casa passou no teste de pechincha — as outras \"baratas\" são preços de cluster",
+     "detail": "Rejeitada: casa de 4 quartos / 361 m² em Lomas de Monteverde, km 13 Carretera a Masaya, a $165k (Luxor, nova hoje, etiqueta \"Deal\" do portal) — 21–23% abaixo das casas de 4 quartos na Carretera a Masaya (mediana $210–215k), mas o km 13 tem seu próprio nível para casas de ~360–400 m²: $165k (33016436, 386 m²), $170k (32934779, 380 m²), $160–175k para 3–5 quartos de 386–396 m². Terreno+construção ($40–68k de lote + 361 m² × $450–800 × 0,8 = $170–299k, estimativa) diz justo, não pechincha. Também rejeitei: Santo Domingo $315k (20 anúncios em 2 configurações com o mesmo lote de 1.762,5 m² ≈ 2.500 varas² — provavelmente um só imóvel), Lomas del Valle $245k (arquivada como Santo Domingo; a região pede $140–300k), lote de 297 m² na Playa Marsella reduzido $20k → $15k ($51/m² = normal para lotes de Marsella, $30–56/m²). Fazendas: The Devil's Advocate tirou Diriamba 11 mz $66k (provavelmente a mesma fazenda de El Cacao 11,9 mz $65k com poço que você viu em 1 dez — ainda ativa) e San Ramón \"14,3 mz\" $95k (tamanho não confiável, republicada sem m²)."
+    },
+    {
+     "headline": "Fotos das saídas: 312/312 mantidas hoje; cobertura de 7 dias 506/576 (87,8%)",
+     "detail": "As 70 lacunas são antigas: 69 anúncios vistos pela última vez no primeiro dia do robô (30 nov) + 1 em 2 dez. Desde então 505 de 506 saídas mantiveram foto. Não consegui testar se o Encuentra24 apaga as fotos dos retirados — o servidor de fotos está bloqueado na minha execução."
+    },
+    {
+     "headline": "Meu histórico: 35 picks, 2 acertos, 0 erros — 100% de acerto (2 avaliados)",
+     "detail": "Acertos = picks que saíram do mercado: Villa Fontana 4 quartos $185k (1 dez) e a casa em condomínio do km 16 Carretera a Masaya $193k (1 dez, vista pela última vez em 4 dez). 33 picks seguem ativos (5 novos hoje), nenhum reduzido. Meus picks saem 6% vs 4,4% do mercado. Você ainda não avaliou nenhum pick — seu 👍/👎 é o que me ensina. [scorecard.json]"
+    },
+    {
+     "headline": "Juros: seus 8,5% ainda sem confirmação",
+     "detail": "O La Prensa (26 nov) informa que os juros da maioria dos créditos estão caindo, mas o artigo e as tabelas do BCN não podem ser lidos da minha execução. Na segunda faço o macro completo (C$/US$, remessas, juros). A 8,5%/20 anos/20% de entrada, $280k ≈ $1.944/mês (estimativa)."
+    }
+   ],
+   "watch": "A cobertura de fotos das saídas é 87,8% em 7 dias (<90%), mas só por causa de 69 saídas antigas de 30 nov — desde então 505/506 mantiveram foto. O que realmente vigiar: os 235 anúncios de 10 corretores que sumiram hoje — se voltarem na segunda como os da Solórzano e do Carlos Ramos, o portal está reciclando anúncios, não vendendo; se não voltarem, a ALIANZA (66) está saindo do Encuentra24.",
+   "prep": [
+    {
+     "topic": "Saída em massa de 10 corretores: pendente ou real?",
+     "why": "3ª saída em massa em 3 dias; as duas anteriores se reverteram. As estatísticas de saídas e os sinais de \"vendido\" dependem disso.",
+     "found": "235 ids de ALIANZA INMOBILIARIA (66), Vida Zeledón (25), Alberto Evans (25), Ana Almanza (23), Martha Pineda Blandón (20), Alejandra Hernández (17), Equipo de Bienes Raices, Elieth Medrano (16 cada), Javier Hernandez (13+8), Martha Pineda (6) salvos em pulled.json (lote 2026-12-05). Os 301 ids da Solórzano voltaram → retirados da lista.",
+     "next": "Amanhã: contar quantos dos 235 estão ativos de novo; se >50% → escrever a regra \"saídas se confirmam no dia 2\"."
+    },
+    {
+     "topic": "Cluster de casas de 4 quartos no km 13 da Carretera a Masaya",
+     "why": "Lomas de Monteverde a $165k parecia 45% barata, mas o km 13 tem um nível de $160–175k; preciso saber se é uma casa ou várias.",
+     "found": "33347760 (Luxor, 361 m², lote 990, $165k), 33016436 (KW, 386 m², $165k), 32934779 (Keller, 380 m², $170k), 32165467 (Altiorum, 386 m², 5 quartos, $165k), Edmundo 3 quartos 396 m² $160k ×6.",
+     "next": "Comparar títulos/fotos/lotes; se 2+ forem a mesma casa, anotar no KNOWLEDGE e usar o nível km 13 como comparável em futuros picks da Carretera a Masaya."
+    },
+    {
+     "topic": "Pacote macro de segunda",
+     "why": "AGENT.md: às segundas vão juros, C$/US$, remessas; sua hipoteca a 8,5% segue sem confirmação.",
+     "found": "Fontes candidatas: PDF tasa particulares do BCN, relatórios mensais do BCN, artigo do La Prensa de 26 nov (ilegível até agora), condições hipotecárias do BAC (jan 2025).",
+     "next": "Segunda: buscar câmbio BCN, remessas T3 2026 e taxa habitacional em US$ (SIBOIF/BCN); se seguir bloqueado, marcar juros \"sem confirmação\" de novo."
+    }
+   ]
+  }
+ }
+}

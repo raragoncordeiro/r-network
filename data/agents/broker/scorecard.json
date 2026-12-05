@@ -1,32 +1,115 @@
 {
  "summary": {
-  "updated": "2026-12-04",
-  "picks": 30,
-  "exited": 1,
-  "active": 29,
-  "hits": 1,
+  "updated": "2026-12-05",
+  "picks": 35,
+  "exited": 2,
+  "active": 33,
+  "hits": 2,
   "misses": 0,
   "hit_rate": 100,
   "r_up_rate": null,
   "r_rated": 0,
   "sales_logged": 1,
-  "pick_exit_rate": 3,
-  "market_exit_rate": 4.3,
+  "pick_exit_rate": 6,
+  "market_exit_rate": 4.4,
   "market_median_days_to_exit": {
-   "casas": 4,
-   "terrenos": 3,
-   "comercial": 4.0,
-   "playa": 1,
-   "renta_casas": 4,
-   "renta_local": 4.0,
-   "renta_ofic": 4,
-   "renta_aptos": 3,
-   "oficinas": 4.0,
-   "apartamentos": 3,
-   "fincas": 4.0
+   "casas": 5.0,
+   "terrenos": 4,
+   "comercial": 3.0,
+   "playa": 1.0,
+   "renta_ofic": 5,
+   "renta_casas": 5.0,
+   "renta_local": 5.0,
+   "renta_aptos": 5.0,
+   "fincas": 4
   }
  },
  "picks": [
+  {
+   "id": "30065385",
+   "flagged": "2026-12-05",
+   "section": "deals",
+   "title": "Las Colinas house — 5 bd / 4 ba, 280 m²",
+   "cat": "casas",
+   "loc": "Las Colinas, Managua (robot loc: Las Cumbres)",
+   "price_flag": 205000,
+   "metric": "$732/m²: 29% below same-size Las Colinas houses (224–350 m², median $1,034/m², n=40 deduped); vs Las Cumbres (robot loc) same-size median $1,189/m² (n=8) it would be 38% below",
+   "risk": 3,
+   "times": 1,
+   "price_now": 205000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "32914360",
+   "flagged": "2026-12-05",
+   "section": "orphanage",
+   "title": "Corner house in Bosques de Bolonia — 9 bd / 8 ba, 426 m²",
+   "cat": "casas",
+   "loc": "Bosques de Bolonia, Managua",
+   "price_flag": 135000,
+   "metric": "$15.0k per bedroom vs $30.8k for 5+ bd houses in Bolonia/Tiscapa (median ask $250k, n=27, deduped); $317/m² vs Bolonia median $715/m² (history.json) — 56% below, so >35% = suspicious until verified",
+   "risk": 3,
+   "times": 1,
+   "price_now": 135000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "32638907",
+   "flagged": "2026-12-05",
+   "section": "orphanage",
+   "title": "Bolonia house — 6 bd / 6 ba, 378 m²",
+   "cat": "casas",
+   "loc": "Bolonia, Managua",
+   "price_flag": 160000,
+   "metric": "$26.7k per bedroom; 36% below the Bolonia/Tiscapa 5+ bd median ask $250k (n=27, deduped); $423/m² vs Bolonia median $715/m² (−41%)",
+   "risk": 2,
+   "times": 1,
+   "price_now": 160000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "31837328",
+   "flagged": "2026-12-05",
+   "section": "orphanage",
+   "title": "Bolonia house — 13 bd / 8 ba, 508 m²",
+   "cat": "casas",
+   "loc": "Bolonia, Managua",
+   "price_flag": 250000,
+   "metric": "$19.2k per bedroom vs $30.8k for 5+ bd houses in Bolonia/Tiscapa (median ask $250k, n=27 deduped) → same total price as the median house but 2–3× the rooms; $492/m² vs Bolonia median $715/m²",
+   "risk": 3,
+   "times": 1,
+   "price_now": 250000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "31748177",
+   "flagged": "2026-12-05",
+   "section": "fincas",
+   "title": "Productive finca in comarca La Chona (El Crucero, Carazo) — 22.7 mz",
+   "cat": "fincas",
+   "loc": "La Chona, El Crucero / Carazo",
+   "price_flag": 226900,
+   "metric": "$9,981/mz: about the local price — El Crucero big fincas ask $8.7–9.0k/mz (Las Nubes 50 mz $450k, 91.8 mz $800k) and 10.3 mz $5.8k; vs Carazo-only 20–100 mz fincas (median ≈$11.3k/mz, n=4) it is ~12% below; national 20–100 mz band $10,217 (n=31) → 2% below. Fair price, not a deal",
+   "risk": 3,
+   "times": 1,
+   "price_now": 226900,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
   {
    "id": "33343014",
    "flagged": "2026-12-04",
@@ -35,13 +118,13 @@
    "cat": "casas",
    "loc": "Altos de Santo Domingo, Managua",
    "price_flag": 389000,
-   "metric": "$748/m²: 30.7% below same-size Santo Domingo houses (median $1,080/m², n=37 at 416–650 m², deduped); 33.2% below the ½–2× band ($1,119, n=158)",
+   "metric": "$748/m² built (lot 659 m²): 30.7% below same-size Santo Domingo houses (median $1,080/m², n=37 at 416–650 m², deduped); 33.2% below the ½–2× band ($1,119, n=158). The robot files it under 'Ciudad Managua' (same-size median $729/m², n=81 → 2.6% above) — I compare it with Santo Domingo because the title places it in Altos de Santo Domingo",
    "risk": 3,
    "times": 1,
    "price_now": 389000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -52,13 +135,13 @@
    "cat": "casas",
    "loc": "Bosques del Mar, San Juan del Sur",
    "price_flag": 189000,
-   "metric": "Price cut today $219k → $189k (−13.7%); $825/m² = 27% below same-size SJDS houses ($1,130/m², n=23 at 183–286 m²); inside the development: 3-bd 120 m² $165k ($1,375/m²), 2-bd 90 m² $95k ($1,056/m²), another 4-bd $299k",
+   "metric": "Price cut today on this copy $219k → $189k (−13.7%); $825/m² = 27% below same-size SJDS houses ($1,130/m², n=23 at 183–286 m²); inside the development: 3-bd 120 m² $165k ($1,375/m²), 3-bd $190k, another 4-bd $299k",
    "risk": 3,
    "times": 1,
    "price_now": 189000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -69,13 +152,13 @@
    "cat": "casas",
    "loc": "Colonia Centroamérica, Managua",
    "price_flag": 120000,
-   "metric": "$12k per bedroom; $381/m² vs Colonia Centroamérica median ~$715/m² (n=14 with m²) — 47% below, which is >35% = suspicious until verified. By price (R's rule ≤$180k): 7% above the barrio median ask $112k (n=19, deduped)",
+   "metric": "$12k per bedroom; $381/m² vs Colonia Centroamérica median ~$715/m² (n=16 with m²) — 47% below, which is >35% = suspicious until verified. By price (R's rule ≤$180k): 12% above the barrio median ask $107k (n=19, deduped)",
    "risk": 4,
    "times": 1,
    "price_now": 120000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -86,13 +169,13 @@
    "cat": "casas",
    "loc": "Colonia Centroamérica, Managua",
    "price_flag": 90000,
-   "metric": "Price cut today $115k → $90k (−21.7%); 20% below the barrio median ask $112k (n=19, deduped); $15k per bedroom",
+   "metric": "Price cut today $115k → $90k (−21.7%); 16% below the barrio median ask $107k (n=19, deduped); $15k per bedroom",
    "risk": 3,
    "times": 1,
    "price_now": 90000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -103,13 +186,13 @@
    "cat": "fincas",
    "loc": "Las Esquinas, Carazo (robot loc: Carretera Sur)",
    "price_flag": 216000,
-   "metric": "$1,886/mz (800,000 m² = 114.5 mz): 28% below the national 100+ mz band ($2,620, n=30) and 24% below the 3 other 100+ mz fincas under the same robot loc",
+   "metric": "$1,886/mz (800,000 m² = 114.5 mz): 38% below the national 100+ mz band ($3,060/mz, n=30, after re-reading 5 ads priced per manzana; $2,620 raw) and 24% below the 3 other 100+ mz fincas under the same robot loc",
    "risk": 4,
    "times": 1,
    "price_now": 216000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -120,13 +203,13 @@
    "cat": "fincas",
    "loc": "Acoyapa, Chontales",
    "price_flag": 1001800,
-   "metric": "$2,000/mz (the robot shows $2,000 because the ad prices per manzana; 3,500,000 m² = 500.9 mz → ≈$1.0M total): 24% below the 100+ mz band ($2,620) and 37% below Muy Muy's 1,000 mz on the Río Grande ($3,194/mz)",
+   "metric": "$2,000/mz (the robot shows $2,000 because the ad prices per manzana; 3,500,000 m² = 500.9 mz → ≈$1.0M total): 35% below the corrected 100+ mz band ($3,060) and 37% below Muy Muy's 1,000 mz on the Río Grande ($3,194/mz)",
    "risk": 4,
    "times": 1,
    "price_now": 2000,
    "price_change_pct": -99.8,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -143,7 +226,7 @@
    "price_now": 290000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -160,7 +243,7 @@
    "price_now": 180000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -177,7 +260,7 @@
    "price_now": 190000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -194,7 +277,7 @@
    "price_now": 200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -211,7 +294,7 @@
    "price_now": 168000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -228,7 +311,7 @@
    "price_now": 230000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -245,7 +328,7 @@
    "price_now": 190000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -262,7 +345,7 @@
    "price_now": 215000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -279,7 +362,7 @@
    "price_now": 600000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -296,7 +379,7 @@
    "price_now": 237500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -313,7 +396,7 @@
    "price_now": 1474000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -330,7 +413,7 @@
    "price_now": 270000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -347,7 +430,7 @@
    "price_now": 920000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -366,7 +449,7 @@
    "status": "exited",
    "exit_date": "2026-12-03",
    "days_to_exit": 2,
-   "vs_market_days": -2,
+   "vs_market_days": -3.0,
    "verdict": "hit"
   },
   {
@@ -383,7 +466,7 @@
    "price_now": 194000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -399,9 +482,11 @@
    "times": 1,
    "price_now": 193000,
    "price_change_pct": 0.0,
-   "status": "active",
-   "days_since_flag": 3,
-   "verdict": "pending"
+   "status": "exited",
+   "exit_date": "2026-12-05",
+   "days_to_exit": 4,
+   "vs_market_days": -1.0,
+   "verdict": "hit"
   },
   {
    "id": "32961249",
@@ -417,7 +502,7 @@
    "price_now": 235000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -434,7 +519,7 @@
    "price_now": 195000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -451,7 +536,7 @@
    "price_now": 550000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -468,7 +553,7 @@
    "price_now": 950000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -485,7 +570,7 @@
    "price_now": 290000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -502,7 +587,7 @@
    "price_now": 65000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -519,7 +604,7 @@
    "price_now": 437500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -536,7 +621,7 @@
    "price_now": 3200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   }
  ]
