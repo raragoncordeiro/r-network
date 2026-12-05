@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-05",
+ "hello": "Hey R, here's what I have for you today — whole team on time, no flags (The Buyer delivered Thursday, next Mon 8:22 AM; The Scout delivered your 7 hydraulic engineers Friday). Biggest money item: cows with hidden mastitis (SCC over 1 million) give 3–4 kg less milk a day than clean cows — ≈C$50–65 per cow per day (estimate), and a US$40 CMT paddle finds them. Plus: intact Nelore bulls gained +16% in the feedlot, and in Las Colinas there's a 5-bd house at $205k, 29% under comps.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Hidden mastitis costs 3–4 kg of milk per cow per day",
+   "text": "87 Holstein farms in Colombia (11,293 tests): cows under 200,000 cells/mL gave 18.0 kg/day, cows over 1 million gave 14.8 (rainy) and 14.2 (dry season), plus less casein = less cheese. At The Buyer's last public farm-gate milk price (C$16.50–18/L, Feb 2024 — no newer one exists) that is ≈C$50–65 per cow per day (estimate). Test every cow with a CMT paddle (~US$40); send the positives to IPSA's lab in Managua (on The Scout's vet list) for culture.",
+   "go": "scholar",
+   "ref": "https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/5118/4357/15514"
+  },
+  {
+   "agent": "scholar",
+   "title": "Don't castrate before finishing: +16% daily gain, 10% less feed",
+   "text": "180 Nelore on 85% whole corn for 63 days: intact bulls gained 1.50 vs 1.29 kg/day and needed 5.31 vs 5.90 kg feed per kg gain. With The Buyer's La Chontaleña price for fat steers (C$81–90/kg, Nov 26) the extra ~13 kg ≈ C$1,060–1,190 (US$29–32) per head (estimate), and corn is cheap (CBOT ~US$4.60/bu). Catch: less fat cover (3.4 vs 4.8 mm) — ask the slaughterhouse if it discounts bulls before you change.",
+   "go": "scholar",
+   "ref": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1055060/1/menezes2016.pdf"
+  },
+  {
+   "agent": "broker",
+   "title": "Las Colinas 5 bd / 4 ba at $205k — 29% under comps",
+   "text": "280 m² at $732/m² vs $1,034/m² for same-size Las Colinas houses (n=40) → comps say ≈$289k; 5-bd rentals there ask ~$2,000/mo → 11.7% gross (≈7.6% net, estimate). Verify the exact barrio (robot says Las Cumbres) and the condition — older 5-bd houses there trade at $190–205k. For the orphanage: Bosques de Bolonia 9 bd / 8 ba at $135k ($15k per bedroom vs ~$31k) — check if 426 m² is built or lot.",
+   "go": "broker",
+   "ref": "30065385"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson 2026-12-05 (30-cm stone plinth vs damp/termites) inspected, with sources and SINSA prices (cement C$522.57/bag). Notebook +11 lines; 3 new prep (lime vs cement mortar first).",
+   "kb_lines": 105
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "87 new listings → 1 deal (Las Colinas $205k), 3 orphanage options in Bolonia, 1 finca (El Crucero, fair price, not a deal). Caught that 235 of 312 'exits' were 10 agents emptying stock. Notebook +9. Mortgage-rate prep moved to Monday (BCN/La Prensa unreadable).",
+   "kb_lines": 75
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 papers, 3 topics (mastitis/SCC, F1 Boran vs Brahman cows, intact vs castrated feedlot) in ES/EN/PT; used yesterday's mastitis prep. Notebook +13. 3 new prep.",
+   "kb_lines": 116
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last delivery Thu Dec 4 (1 day old): La Chontaleña cattle prices, commodities, suppliers. Gaps: no 2026 Nicaraguan prices for sorghum, soybean meal, molasses, urea and farm-gate milk → the Formulador still runs on partial prices. Next run Mon 8:22 AM.",
+   "kb_lines": 20
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last delivery Fri Dec 4: 27 candidates incl. 7 hydraulic/irrigation engineers (your #13 solved via [RUN] #15). Next run Tue 8:47 AM.",
+   "kb_lines": 30
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "[RUN] #14 and #15 were done and closed yesterday within the hour; no open [RUN] or [URGENT] issues.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Sunday: Builder (lime mortar), Broker (are the 235 'exits' real?), Scholar (F1 vs straightbred cows, lifetime) — and my weekly review of every agent.",
+ "tr": {
+  "es": {
+   "hello": "Hey R, esto es lo que tengo para ti hoy — todo el equipo a tiempo, sin alertas (The Buyer entregó el jueves, vuelve el lunes 8:22 AM; The Scout te entregó los 7 ingenieros hidráulicos el viernes). Lo de más plata: las vacas con mastitis escondida (más de 1 millón de células) dan 3–4 kg menos de leche al día que las sanas — ≈C$50–65 por vaca por día (estimado), y una paleta CMT de US$40 las encuentra. Además: toretes Nelore enteros ganaron +16% en el corral, y en Las Colinas hay una casa de 5 hab. a $205k, 29% bajo comparables.",
+   "top": [
+    {
+     "title": "La mastitis escondida te cuesta 3–4 kg de leche por vaca al día",
+     "text": "87 fincas Holstein en Colombia (11,293 pruebas): vacas con menos de 200,000 células/mL dieron 18.0 kg/día; las de más de 1 millón, 14.8 (lluvias) y 14.2 (seca), y además menos caseína = menos queso. Con el último precio público de leche al productor de The Buyer (C$16.50–18/L, feb-2024 — no hay uno más nuevo) son ≈C$50–65 por vaca por día (estimado). Prueba cada vaca con paleta CMT (~US$40); manda las positivas al laboratorio del IPSA en Managua (está en la lista de veterinarios de The Scout) para cultivo."
+    },
+    {
+     "title": "No castres antes de engordar: +16% de ganancia diaria, 10% menos alimento",
+     "text": "180 Nelore con 85% de maíz entero por 63 días: los toretes enteros ganaron 1.50 vs 1.29 kg/día y necesitaron 5.31 vs 5.90 kg de alimento por kg ganado. Con el precio de novillo gordo de La Chontaleña de The Buyer (C$81–90/kg, 26 nov) esos ~13 kg extra ≈ C$1,060–1,190 (US$29–32) por cabeza (estimado), y el maíz está barato (CBOT ~US$4.60/bu). Ojo: menos grasa de cobertura (3.4 vs 4.8 mm) — pregunta al matadero si castiga a los toros antes de cambiar."
+    },
+    {
+     "title": "Las Colinas 5 hab. / 4 baños a $205k — 29% bajo comparables",
+     "text": "280 m² a $732/m² vs $1,034/m² de casas del mismo tamaño en Las Colinas (n=40) → los comparables dicen ≈$289k; casas de 5 hab. ahí se alquilan a ~$2,000/mes → 11.7% bruto (≈7.6% neto, estimado). Verifica el barrio exacto (el robot dice Las Cumbres) y el estado — las casas viejas de 5 hab. ahí se venden a $190–205k. Para el orfanato: Bosques de Bolonia 9 hab. / 8 baños a $135k ($15k por cuarto vs ~$31k) — confirma si los 426 m² son construcción o terreno."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección 2026-12-05 (zócalo de piedra de 30 cm contra humedad y comején) revisada, con fuentes y precios SINSA (cemento C$522.57/bolsa). Cuaderno +11 líneas; 3 prep nuevos (mortero de cal vs cemento primero)."
+    },
+    {
+     "note": "87 anuncios nuevos → 1 ganga (Las Colinas $205k), 3 opciones de orfanato en Bolonia, 1 finca (El Crucero, precio justo, no ganga). Detectó que 235 de 312 'salidas' eran 10 agentes vaciando su inventario. Cuaderno +9. El prep de tasas hipotecarias pasó al lunes (BCN/La Prensa ilegibles)."
+    },
+    {
+     "note": "3 papers, 3 temas (mastitis/CCS, vacas F1 Boran vs Brahman, enteros vs castrados en corral) en ES/EN/PT; usó el prep de mastitis de ayer. Cuaderno +13. 3 prep nuevos."
+    },
+    {
+     "note": "Última entrega jue 4 dic (1 día): precios de ganado de La Chontaleña, commodities, proveedores. Faltan precios 2026 en Nicaragua de sorgo, harina de soya, melaza, urea y leche al productor → el Formulador todavía trabaja con precios incompletos. Próxima corrida lun 8:22 AM."
+    },
+    {
+     "note": "Última entrega vie 4 dic: 27 candidatos, incluidos 7 ingenieros hidráulicos/riego (tu #13 resuelto con [RUN] #15). Próxima corrida mar 8:47 AM."
+    },
+    {
+     "note": "[RUN] #14 y #15 se hicieron y cerraron ayer dentro de la hora; no hay issues [RUN] ni [URGENT] abiertos."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Domingo: The Builder (mortero de cal), The Broker (¿son reales las 235 'salidas'?), The Scholar (vacas F1 vs puras, vida productiva) — y mi revisión semanal de cada agente."
+  },
+  "pt": {
+   "hello": "Hey R, aqui está o que tenho para você hoje — equipe toda em dia, sem alertas (The Buyer entregou na quinta, volta segunda 8:22; The Scout entregou os 7 engenheiros hidráulicos na sexta). O que mais pesa no bolso: vacas com mastite escondida (mais de 1 milhão de células) dão 3–4 kg a menos de leite por dia que as sadias — ≈C$50–65 por vaca por dia (estimativa), e uma raquete CMT de US$40 as encontra. Também: tourinhos Nelore inteiros ganharam +16% no confinamento, e em Las Colinas há uma casa de 5 quartos a $205k, 29% abaixo dos comparáveis.",
+   "top": [
+    {
+     "title": "Mastite escondida custa 3–4 kg de leite por vaca por dia",
+     "text": "87 fazendas Holandesas na Colômbia (11.293 controles): vacas com menos de 200.000 células/mL deram 18,0 kg/dia; as com mais de 1 milhão, 14,8 (chuvas) e 14,2 (seca), além de menos caseína = menos queijo. Com o último preço público do leite ao produtor do The Buyer (C$16,50–18/L, fev-2024 — não há mais novo) são ≈C$50–65 por vaca por dia (estimativa). Teste cada vaca com raquete CMT (~US$40); mande as positivas ao laboratório do IPSA em Manágua (está na lista de veterinários do The Scout) para cultura."
+    },
+    {
+     "title": "Não castre antes de terminar: +16% de ganho diário, 10% menos ração",
+     "text": "180 Nelore com 85% de milho grão inteiro por 63 dias: tourinhos inteiros ganharam 1,50 vs 1,29 kg/dia e precisaram de 5,31 vs 5,90 kg de ração por kg ganho. Com o preço do boi gordo da La Chontaleña do The Buyer (C$81–90/kg, 26 nov) esses ~13 kg extras ≈ C$1.060–1.190 (US$29–32) por cabeça (estimativa), e o milho está barato (CBOT ~US$4,60/bu). Atenção: menos gordura de cobertura (3,4 vs 4,8 mm) — pergunte ao frigorífico se desconta touros antes de mudar."
+    },
+    {
+     "title": "Las Colinas 5 quartos / 4 banheiros a $205k — 29% abaixo dos comparáveis",
+     "text": "280 m² a $732/m² vs $1.034/m² de casas do mesmo tamanho em Las Colinas (n=40) → comparáveis indicam ≈$289k; casas de 5 quartos ali alugam por ~$2.000/mês → 11,7% bruto (≈7,6% líquido, estimativa). Confirme o bairro exato (o robô diz Las Cumbres) e o estado — casas antigas de 5 quartos ali saem a $190–205k. Para o orfanato: Bosques de Bolonia 9 quartos / 8 banheiros a $135k ($15k por quarto vs ~$31k) — confirme se 426 m² é área construída ou terreno."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição 2026-12-05 (embasamento de pedra de 30 cm contra umidade e cupim) revisada, com fontes e preços SINSA (cimento C$522,57/saco). Caderno +11 linhas; 3 prep novos (argamassa de cal vs cimento primeiro)."
+    },
+    {
+     "note": "87 anúncios novos → 1 oportunidade (Las Colinas $205k), 3 opções de orfanato em Bolonia, 1 finca (El Crucero, preço justo, não é pechincha). Detectou que 235 de 312 'saídas' eram 10 corretores esvaziando o estoque. Caderno +9. O prep de juros hipotecários ficou para segunda (BCN/La Prensa ilegíveis)."
+    },
+    {
+     "note": "3 artigos, 3 temas (mastite/CCS, vacas F1 Boran vs Brahman, inteiros vs castrados no confinamento) em ES/EN/PT; usou o prep de mastite de ontem. Caderno +13. 3 prep novos."
+    },
+    {
+     "note": "Última entrega qui 4 dez (1 dia): preços de gado da La Chontaleña, commodities, fornecedores. Faltam preços 2026 na Nicarágua de sorgo, farelo de soja, melaço, ureia e leite ao produtor → o Formulador ainda roda com preços incompletos. Próxima execução seg 8:22."
+    },
+    {
+     "note": "Última entrega sex 4 dez: 27 candidatos, incluindo 7 engenheiros hidráulicos/irrigação (seu #13 resolvido via [RUN] #15). Próxima execução ter 8:47."
+    },
+    {
+     "note": "[RUN] #14 e #15 foram feitos e fechados ontem dentro da hora; nenhum issue [RUN] ou [URGENT] aberto."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Domingo: The Builder (argamassa de cal), The Broker (as 235 'saídas' são reais?), The Scholar (vacas F1 vs puras, vida produtiva) — e minha revisão semanal de cada agente."
+  }
+ }
+}
