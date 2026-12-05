@@ -6,6 +6,9 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - Tally (ratings issue #9, 2026-12-04): genetics/dairy crossbreeding (Facó 2008 Girolando) → interesting (4); forages/silage (Arguedas 2025, Costa Rica) → so-so (3); drought early weaning in Montana (Waterman 2012) → not much (2). Average 3.0 on 3 papers. Read: R values genetics/dairy decisions he can act on; temperate US range-cow papers score low → keep US/cold-climate papers only when they carry a cost-per-kg lesson that transfers. R asked a follow-up on the Girolando paper (#8: what to breed an F1 heifer to) → genetics questions engage him.
 
 ## Trial ideas for R (cheap on-farm tests)
+- Monthly CMT: test all milking cows for 3 months, record liters per cow, compare negative/trace vs ++/+++ and act on the worst 10% (Jurado-Gámez 2020).
+- Intact vs castrated: next batch of young males at Aposentillo, half intact/half castrated; weigh 0/60/120 d + carcass grade (Dias 2016).
+- Kg weaned per cow exposed: per cow record calved, weaned, 205-d calf wt, cow wt → rank by sire line (Muntean 2018).
 - Once-a-day suckling in first-calvers: 2 groups × 90 days, once vs twice restricted suckling; liters sold per cow daily + calf weights at 0/45/90 d; creep feed for the once-a-day calves (Drescher 2009).
 - PRV block at La Cruz: one 20–30 ha pasture into ~16–20 electric-fence paddocks + 1 water point; weigh at 0 and 120 d; kg/ha vs a continuous pasture (Lenzi 2009).
 - Brush clearing at Aposentillo: 5 ha cleared (machete/chainsaw + stump spot-treatment) vs 5 ha uncleared; grass cover + grazing days for a year; labor hours and $/ha (Zimmermann 2009).
@@ -34,6 +37,9 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | Urea ~90 kg N/ha on Brachiaria (rains) + more stocking | Gain/ha 514 → 769 kg; ≈2.8 kg LW/kg N (derived) | Estimate US$110–150/ha urea | A (descriptive SR, 34 studies) — da Silva 2026 |
 | Thinning invading brush (stump arboricide / hand clearing) | 51 vs 36 kg LW/ha carried (+42%), 3× perennial grass | Cited payback ~3 years (Van Eck 2004); not viable without charcoal (Horsthempke 2000) | D, fenceline contrasts, Namibia — Zimmermann 2009 |
 | Voisin/PRV vs continuous (same grass, no fertilizer) | Gain/ha 220.5 vs 179 kg in 120 d (+23%); ADG −10% | Estimate US$100–250/ha fence + water | C/low, 2 pastures/trt, Paraná — Lenzi 2009 |
+| Keep SCC <200k (CMT, hygiene, cull chronic cows) | +3.2–3.8 kg milk/cow/d vs ≥1M cells (Holstein); more casein | CMT kit ~US$30–50 (estimate) | D, 11,293 samples, Colombia — Jurado-Gámez 2020 |
+| Finish intact bulls instead of steers (feedlot) | +0.21 kg/d ADG (+16%), FCR −10%, +R$53/head | None (skip castration); less fat cover | C, 180 Nelore, MS Brazil — Dias 2016 |
+| Moderate, fertile F1 cows (Boran- vs Brahman-sired) | +9 pts weaning rate, ~+8 kg weaned/cow exposed (derived), +1.7 yr | Semen choice | C, 143 cows, Texas — Muntean 2018 |
 | Intensive silvopastoral fattening (100 m²/animal/day + supplement) | ~US$209 net/steer/cycle, 16.32% profitability | ~US$1.19/animal/day (supplement ~65%) | Budget model, Costa Rica — Paniagua 2017 |
 
 ## Water
@@ -55,6 +61,7 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - Shade + fans + water spray → +2.33 kg milk/cow/day (+11.33%) vs shade alone; holding-pen misting → −2.53 °C air, +7.28% daily milk (~11% afternoon milking); tree canopy −6.5 °C black-globe; 8 m² shade/heifer: 37.2 → 29.8 °C · tropical/semi-arid Brazil dairy · medium (review; some trials found no effect, e.g. Jersey) · [Rodrigues et al. 2010, ACSA](https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/download/62/pdf/367)
 ## Genetics & crossbreeding
 - Angus terminal sire on 2-breed rotational adapted cows → +8% efficiency (weaning wt relative to cow wt) vs straightbred; Simmental terminal +4%; crisscross alone +2%. Purebred 205-d weights: Bonsmara 218, Afrikaner 192, Nguni 185 kg; Angus-sired 206–215 kg · semi-arid South Africa, 576 cows, 2014–16 · medium (+% are model predictions) · [Pyoos et al. 2020, SAJAS](https://scielo.org.za/pdf/sajas/v50n3/03.pdf)
+- Sire breed of F1 cows (Angus/Hereford dams): Boran- vs Brahman- vs Tuli-sired → weaning rate 0.86 / 0.77 / 0.80; 205-d WW 213.7 / 228.1 / 201.6 kg; cow wt 7 yr 505.8 / 590.5 / 508.5 kg; survival 12.72 / 11.06 / 10.64 yr; Brahman removals 84% reproductive failure; derived kg weaned/cow exposed 184 / 176 / 161 · McGregor, Texas, 143 cows 1994–2011 · medium (36 Boran only; no economics; max heterosis from taurine dams → low transfer to zebu-cross cows) · [Muntean et al. 2018, J Anim Sci 96(7):2545](https://pmc.ncbi.nlm.nih.gov/articles/PMC6095282)
 ## Reproduction
 - Current best answer (2 papers, evidence D): in Brahman-type cows FTAI alone gives ~28–37% per AI; AI on detected heats + clean-up bulls (~90 d) reaches ~80–88% final pregnancy.
 - % Brahman ↑ → P/AI 51.6% (0–19%) → 37.4% (81–100%), heat response 66.3% → 38.4%; AI after detected estrus 64.1% vs TAI 28.1%; final pregnancy with bulls 89.2% vs 88.2% (P=0.99); high-Brahman ~25 median days later; calving interval 375.8 vs 379.0 d (P=0.06) · Florida Angus×Brahman, 6,503 cows, 31 seasons · medium-high (observational) · [Martins et al. 2022, J Anim Sci](https://pmc.ncbi.nlm.nih.gov/articles/PMC9733534)
@@ -68,9 +75,14 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - Current best answer (1 paper, evidence D): in Holstein×Gyr, milk = Holstein genes + heterosis; F1 keeps full heterosis (+830 kg/305 d), inter-se Girolando loses part (recombination −548 kg). In harsh/hot conditions stay ~½–5/8 Holstein.
 - PL305: additive Holstein vs Gyr +2,574.78 kg; dominance +829.79 ± 162.55 kg; recombination −548.48 kg; calving interval dominance −59.67 d; age at first calving dominance −189.33 d, additive −235.66 d · Brazilian Girolando registry, 4,805 lactations, calvings 1993–2003 · low-medium (observational, G×E) · [Facó et al. 2008, R Bras Zootec](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/533815/1/APIEfeitosgeneticosaditivosenaoaditivosparacaracteristicasprodutivas.pdf)
 ## Intensification (incl. cold climates)
+- Current best answer (1 paper, evidence C): finish intact bulls, not steers — +16% ADG and ~10% better feed conversion; watch fat cover.
+- Intact vs castrated Nelore, 63 d high-grain (85% whole corn) → ADG 1.50 vs 1.29 kg/d (P=0.001), FCR 5.31 vs 5.90, hot carcass 273.9 vs 260.4 kg, fat 3.40 vs 4.80 mm, margin over animal+feed R$256.00 vs 202.80/head (corn R$0.27/kg, @ R$105, ~2014) · Sidrolândia MS, 180 head, 6 pens · medium · [Dias et al. 2016, Rev Bras Saúde Prod Anim](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1055060/1/menezes2016.pdf)
 ## Health & parasites
 - Current best answer (1 paper, evidence D; no open tick meta-analysis found yet): each semi-engorged R. microplus tick ≈ −34 g gain per 28 d in taurus×indicus young stock; >60 ticks costs ~3.9 kg/month vs ≤30. Treat by counts, focus hot/wet months; resistance is common (ivermectin resistance in GIN already reported in Campeche, Encalada-Mena 2008 — not read in full).
 - Tick count vs gain, no acaricide: −0.03442 kg/tick/28 d (P<0.05, r=−0.67); 61+ ticks 9.82 kg/28 d vs 31–60 12.70 vs 0–30 13.69 kg; peak July 62.9 ticks; control Apr–Jul · Veracruz, Mexico, 31 animals, Aug 2014–Oct 2015 · low-medium (observational) · [Castañeda Arriola et al. 2021, Rev Mex Cienc Pecu](https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/5392/4514/17491)
+- Mastitis / SCC (1 paper, evidence D): milk falls steadily with SCC; ≤200k vs ≥1M cells → +3.2–3.8 kg/cow/d in Holsteins (expect ~1–1.5 kg in 5–8 kg zebu crosses); protein and casein kg/d fall too (cheese yield).
+- SCC ≤200 / 201–500 / 501–999 / ≥1,000 thousand cells/mL → milk rainy 18.02 / 16.92 / 15.93 / 14.84, dry 17.97 / 17.05 / 15.76 / 14.21 kg/cow/d (P=0.048); protein P=0.011, casein P=0.022, fat NS; Colanta premium ~US$0.007–0.01/L under 400k/200k · Nariño Colombia 2,527–3,180 m Holstein, 87 farms, 11,293 samples · low-medium (observational, SCC units inferred) · [Jurado-Gámez et al. 2020, Rev Mex Cienc Pecu](https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/5118/4357/15514)
+- Context: García-Sánchez 2018 (Cuba, Holstein grazing, 57 animals): 60% subclinical mastitis in May, 50% >200k cells, CNS ~50% of isolates (Pastos y Forrajes 41(1), not used as headline).
 ## Rangeland & bush control
 - Current best answer (1 thesis, evidence D): thinning invading bush frees grass and lets ranches carry ~33–42% more cattle; payback depends on labor cost and selling the wood (charcoal). Mechanical clearing gets most of the benefit of chemical (Kahumba 2010: 31.7 vs 36.1 vs control 25.7 grass tufts/m²).
 - Arboricide-thinned vs untreated (contrast 18): 51 vs 36 kg LW/ha (9 vs 13 ha/AU), perennial grass 3.0 vs 0.9/m², condition index 335 vs 85 (P<0.0001); contrast 19 (thinned ~5 yr): 40 vs 30 kg LW/ha; farm medians 44 kg LW/ha stocking, 8 kg LW/ha/yr production (19%); cited: hand arboricide doubled capacity in normal years, 5× in dry, paid back in 3 yr (Van Eck & Van der Merwe 2004) vs not viable without charcoal (Horsthempke 2000) · Namibian savanna 235–475 mm, 34 fenceline contrasts, 36 farmers · low (observational) · [Zimmermann 2009, PhD UFS](https://scholar.ufs.ac.za/bitstreams/6c595ca7-07a5-42c9-8a98-c3a369dff909/download)
@@ -91,13 +103,14 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | Brazil – South | 2 |
 | Brazil – tropical | 1 (systematic review, 31 BR studies) |
 | Brazil – national registry | 1 |
-| Brazil – semi-arid / Cerrado | 2 |
+| Brazil – semi-arid / Cerrado | 3 |
 | South Africa | 1 |
 | Namibia | 1 |
 | Mexico | 1 |
 | Central America (Nicaragua, Costa Rica) | 2 (1 Pacific dry tropics) |
 | Venezuela / Colombia (tropical lowlands) | 1 |
-| Texas | 0 |
+| Colombia (high tropics) | 1 |
+| Texas | 1 |
 | Montana | 1 |
 | Florida | 1 |
 | Cold-climate intensification | 0 |

@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-05",
+ "hook": "Hey R, cows with clean udders (SCC <200,000) gave 18 kg/day vs 14–15 kg over 1 million cells: 3–4 kg lost per cow per day, plus less casein for your cheese — a US$40 CMT paddle finds them.",
+ "papers": [
+  {
+   "title": "Relación entre la calidad composicional y sanitaria de la leche de bovinos Holstein del trópico alto de Nariño",
+   "authors": "Jurado-Gámez HA et al.",
+   "year": 2020,
+   "journal": "Revista Mexicana de Ciencias Pecuarias 11(2):421-434",
+   "lang": "es",
+   "url": "https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/5118/4357/15514",
+   "open_access": true,
+   "region": "Colombia – Nariño highlands (high tropics)",
+   "climate": "tropical highland (2,527–3,180 m, 8–12 °C)",
+   "topic": "health & milk quality (mastitis / SCC)",
+   "finding": "Across 87 Holstein farms (11,293 test-day samples, 1,659 lactations, 2016–17), milk fell steadily as somatic cell count (SCC) rose: rainy season 18.02 → 16.92 → 15.93 → 14.84 kg/cow/d for ≤200 / 201–500 / 501–999 / ≥1,000 thousand cells/mL; dry season 17.97 → 14.21 (SCC effect P=0.048). Protein and casein kg/d also fell (P=0.011, P=0.022); fat did not change. SCC class units are not printed in the table (inferred as thousand cells/mL); milk is in kg.",
+   "simple": "Cows with clean udders (SCC under 200,000) gave about 18 kg/day; cows over 1 million gave 14–15 kg. That is 3–4 kg lost per cow per day (−18 to −21%), plus less casein, which means less cheese.",
+   "analogy": "A cow with subclinical mastitis is a tank with a slow leak: it looks full, but every day you lose liters you never see.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk by somatic cell count (rainy season)",
+    "labels": [
+     "≤200k",
+     "201–500k",
+     "501–999k",
+     "≥1M"
+    ],
+    "values": [
+     18.02,
+     16.92,
+     15.93,
+     14.84
+    ],
+    "unit": "kg/cow/day",
+    "highlight": 0,
+    "note": "source: Cuadro 7, rainy season (dry season 17.97 → 14.21)"
+   },
+   "apply": {
+    "finca": "Run a CMT paddle test on every milking cow once a month; dry off or treat chronic + / ++ quarters and milk them last.",
+    "dairy": "Pay a premium for milk under 200,000 cells (Colanta pays ~US$0.01/L) — casein falls as SCC rises, so cheese yield falls too.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "New topic in the notebook (first mastitis paper). Agrees in spirit with García-Sánchez 2018 (Cuba, Holstein on grazing): 60% of cows with subclinical mastitis in May, 50% above 200,000 cells — so the problem is common in tropical herds."
+   ],
+   "quiz": [
+    {
+     "q": "How much milk per cow per day separated the cleanest (≤200k) from the worst (≥1M) SCC class in the rainy season?",
+     "options": [
+      "About 0.5 kg",
+      "About 3.2 kg",
+      "About 8 kg"
+     ],
+     "a": 1
+    },
+    {
+     "q": "For a cheese plant, which milk component fell with higher SCC in this study?",
+     "options": [
+      "Fat",
+      "Casein",
+      "Lactose"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the cheapest first step to find subclinical mastitis in R's herd?",
+     "options": [
+      "Monthly CMT paddle test",
+      "Antibiotics for every cow",
+      "Change the breed"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Keep SCC under 200,000 cells/mL (milking hygiene, CMT, treat or cull chronic cows)",
+    "result": "+3.2 to +3.8 kg milk/cow/day vs ≥1,000,000 cells (+21–26% relative to the high-SCC cows); +0.9–1.1 kg vs 201–500k; more casein",
+    "cost": "CMT kit ~US$30–50 + teat dip (estimate); loss avoided at US$0.40/L ≈ US$1.3–1.5/cow/day in Holsteins (estimate) — for 5–8 kg zebu crosses expect ~1–1.5 kg/day",
+    "confidence": "medium (direction) / low (size) — observational, 11,293 samples, SCC units not printed, internal table inconsistencies"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Applies on both farms, more at La Cruz (wet, mud → environmental mastitis). R's zebu-cross cows give less milk, so the kg lost will be smaller, but the casein loss hits the dairy plant directly."
+   },
+   "evidence": "D",
+   "caveat": "Observational: high-SCC test-days come from older, late-lactation or sick cows that already give less milk; in 5–8 kg zebu crosses the real loss is probably ~1–1.5 kg/day.",
+   "transfer": "medium",
+   "trial": "CMT all milking cows monthly for 3 months; record each cow's liters; compare liters of negative/trace cows vs ++/+++ cows and act on the worst 10%."
+  },
+  {
+   "title": "Evaluation of F1 cows sired by Brahman, Boran, and Tuli bulls for reproductive, maternal, and cow longevity traits",
+   "authors": "Muntean CT, Herring AD, Riley DG, Gill CA, Sawyer JE, Sanders JO",
+   "year": 2018,
+   "journal": "Journal of Animal Science 96(7):2545",
+   "lang": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6095282",
+   "open_access": true,
+   "region": "Texas – central (McGregor)",
+   "climate": "subtropical",
+   "topic": "genetics & crossbreeding",
+   "finding": "143 F1 cows out of Angus/Hereford dams, sired by Brahman (55), Boran (36) or Tuli (52), recorded 1994–2011. Boran-sired cows had the best calving (0.92 vs 0.86) and weaning rate (0.86 vs 0.77 Brahman, 0.80 Tuli) and lived longest (12.72 vs 11.06 vs 10.64 yr). Brahman-sired cows weaned the heaviest calves (205-d 228.1 vs 213.7 vs 201.6 kg) but were 85 kg heavier at 7 yr (590.5 vs 505.8 kg) and 84% of their removals were reproductive failure.",
+   "simple": "Boran-sired F1 cows weaned 86 calves per 100 cows vs 77 for Brahman-sired, weighed 85 kg less and lasted 1.7 years longer. Brahman-sired calves were 14 kg heavier, but per cow exposed Boran still came out ~8 kg ahead.",
+   "analogy": "Like choosing between a big truck that breaks down often and a smaller one that works every single day: the smaller one hauls more over the year.",
+   "chart": {
+    "type": "bars",
+    "title": "Calf weaned per cow exposed (derived)",
+    "labels": [
+     "Boran-sired F1",
+     "Brahman-sired F1",
+     "Tuli-sired F1"
+    ],
+    "values": [
+     184,
+     176,
+     161
+    ],
+    "unit": "kg/cow exposed",
+    "highlight": 0,
+    "note": "derived: weaning rate (Table 4) × 205-d weaning weight (Table 5)"
+   },
+   "apply": {
+    "finca": "When buying or breeding replacement cows, count calves weaned per 100 cows and cow size, not only calf weight; a lighter cow that calves every year earns more.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Good example of 'kg weaned per cow exposed' as the efficiency metric."
+   },
+   "links": [
+    "Agrees with Pyoos 2020 (South Africa): adapted, moderate-size cows + heterosis give the most kg weaned per kg of cow.",
+    "Matches Martins 2022 (Florida): more Brahman → lower fertility; here Brahman-sired cows lost 84% of removals to reproductive failure."
+   ],
+   "quiz": [
+    {
+     "q": "Weaning rate of Boran-sired vs Brahman-sired F1 cows?",
+     "options": [
+      "86% vs 77%",
+      "77% vs 86%",
+      "Equal"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Roughly how many kg of calf per cow exposed did Boran-sired cows wean vs Brahman-sired (derived)?",
+     "options": [
+      "~8 kg more",
+      "~50 kg less",
+      "~100 kg more"
+     ],
+     "a": 0
+    },
+    {
+     "q": "For R's herd, which metric picks the better cow type?",
+     "options": [
+      "Calf weight only",
+      "Kg weaned per cow exposed and cow longevity",
+      "Cow height"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Boran instead of Brahman sire on taurine cows to make F1 replacement cows",
+    "result": "+9 points weaning rate (0.86 vs 0.77), ~+8 kg calf weaned per cow exposed (derived, ~+5%), −85 kg cow weight, +1.7 years longevity",
+    "cost": "Semen choice only (Boran semen hard to find in Nicaragua — estimate: import cost)",
+    "confidence": "medium — 143 cows, 17 years, animal model; only 36 Boran cows; no economics, no milk data"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Lesson transfers: moderate-size, fertile, long-lived cows beat big ones. But R's cows are already zebu crosses (less heterosis gain from another zebu sire) and Boran semen is scarce; in La Cruz's heat and ticks Brahman blood remains a safe base."
+   },
+   "evidence": "C",
+   "caveat": "These F1s came from taurine (Angus/Hereford) dams — maximum heterosis; on R's zebu-cross cows a Boran bull adds little hybrid vigor, and there are no milk data for a dual-purpose herd.",
+   "transfer": "low",
+   "trial": "Record for every cow: calved yes/no, calf weaned yes/no, 205-d calf weight, cow weight → kg weaned per cow exposed by sire line; cull the heavy cows that skip calves."
+  },
+  {
+   "title": "Terminação de novilhos Nelore, castrados e não castrados, em confinamento com dieta alto grão",
+   "authors": "Dias AM et al.",
+   "year": 2016,
+   "journal": "Revista Brasileira de Saúde e Produção Animal 17(1):45-54",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1055060/1/menezes2016.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Mato Grosso do Sul)",
+   "climate": "tropical (savanna)",
+   "topic": "intensification & feedlot",
+   "finding": "180 Nelore (90 castrated, 90 intact), 28 mo, 415 kg, 63 d (15 adaptation + 48) on an ad libitum diet of 85% whole corn + 15% protein-mineral pellet, no roughage. Intact bulls: ADG 1.50 vs 1.29 kg/d (P=0.001), feed conversion 5.31 vs 5.90 kg DM/kg gain, hot carcass 273.9 vs 260.4 kg, but less fat (3.40 vs 4.80 mm). Margin over animal + feed: R$256.00 vs R$202.80/head (diet R$3.84 vs 3.66/day; corn R$0.27/kg, arroba R$105, ~2014 prices).",
+   "simple": "Intact Nelore bulls gained 1.50 kg/day vs 1.29 for steers (+16%), needed 10% less feed per kg and left R$53 more per head in 63 days. The catch: less fat cover (3.4 vs 4.8 mm).",
+   "analogy": "Castrating before the feedlot is like taking the turbo out of an engine right before a race.",
+   "chart": {
+    "type": "bars",
+    "title": "Daily gain in a 63-day feedlot",
+    "labels": [
+     "Steers (castrated)",
+     "Intact bulls"
+    ],
+    "values": [
+     1.29,
+     1.5
+    ],
+    "unit": "kg/day",
+    "highlight": 1,
+    "note": "source: Table 3 (margin R$202.80 vs R$256.00, Table 4)"
+   },
+   "apply": {
+    "finca": "Don't castrate young bulls headed to finishing unless the buyer pays a premium for fat cover; finish them intact.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Clean 2-treatment trial with 90 head each — feed conversion 5.31 vs 5.90 kg DM/kg gain."
+   },
+   "links": [
+    "First feedlot paper in the notebook; complements Bicalho 2014 (BR Cerrado): spend supplement money where cattle convert it best — here, intact bulls convert ~10% better."
+   ],
+   "quiz": [
+    {
+     "q": "ADG of intact bulls vs steers on high grain?",
+     "options": [
+      "1.50 vs 1.29 kg/d",
+      "1.29 vs 1.50 kg/d",
+      "Same"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Extra margin per head for intact bulls in 63 days?",
+     "options": [
+      "~R$5",
+      "~R$53",
+      "~R$500"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What can a packer penalize in intact bulls?",
+     "options": [
+      "Too much fat",
+      "Too little fat cover",
+      "Too heavy carcass"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Finish intact bulls instead of castrated steers (63-day high-grain feedlot)",
+    "result": "+0.21 kg/day ADG (+16%), feed conversion 5.31 vs 5.90 (−10%), +13.5 kg hot carcass, +R$53/head margin (+26%)",
+    "cost": "Diet +R$0.18/head/day (R$3.84 vs 3.66); fat 3.4 vs 4.8 mm — check packer minimum",
+    "confidence": "medium — 180 animals but only 6 pens (≈3 per treatment, inferred; pen = unit), 63 d, ~2014 prices, margin excludes labor/interest"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Bulls-vs-steers direction is robust on pasture too (usually +10–15%); most Nicaraguan export cattle are already finished intact, so it confirms the practice. The R$ margin does not transfer — corn in Nicaragua is far dearer than in MS."
+   },
+   "evidence": "C",
+   "caveat": "Feedlot on 85% whole corn, not R's pasture; pen was the unit (≈3 replicates per treatment, inferred) and the margin uses ~2014 Brazilian corn and arroba prices.",
+   "transfer": "medium",
+   "trial": "Next batch of young males at Aposentillo: leave half intact, castrate half; weigh at 0/60/120 d and record carcass grade at sale."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Genetics — F1 Bos indicus×Hereford vs straightbred cows: lifetime productivity and longevity (central Texas)",
+   "why": "Today's McGregor paper compared F1 sire breeds only; Riley 2001 compares F1 against straightbreds — the number R needs to value heterosis in cows.",
+   "found": "Candidate found (not opened): Riley et al. 2001 J Anim Sci 79:1439 (cited by today's paper).",
+   "next": "Read for kg weaned per cow exposed lifetime, longevity years, F1 vs straightbred.",
+   "sources": [
+    {
+     "t": "Riley et al. 2001 — Comparison of F1 Bos indicus × Hereford cows in central Texas II",
+     "u": "https://www.researchgate.net/publication/11915268_Comparison_of_F1_Bos_indicus_x_Hereford_cows_in_central_Texas_II_Udder_mouth_longevity_and_lifetime_productivity"
+    }
+   ]
+  },
+  {
+   "topic": "Cold-climate intensification (0 papers) — feedlot bedding/cold stress → ADG and feed per kg gain",
+   "why": "Region still at 0; the cost-of-stress lesson (comfort → feed efficiency) transfers to heat. Use only if it has kg/kg numbers.",
+   "found": "Candidates found (not opened): NDSU Carrington 2005 bedding trial; Alberta cold-stress article.",
+   "next": "Keep only ADG, feed:gain and $ per head.",
+   "sources": [
+    {
+     "t": "NDSU 2005 — Effects of bedding material on steer performance",
+     "u": "https://www.ag.ndsu.edu/carringtonrec/archive/documents/livestockrd/docs2005/2005%20Effects%20of%20Bedding%20Material%20on%20Performance%20and%20Carcass%20Traits%20of%20Steers.pdf"
+    },
+    {
+     "t": "Alberta — Reducing winter cold stress increases feedlot efficiency",
+     "u": "https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/beef3982"
+    }
+   ]
+  },
+  {
+   "topic": "Mastitis in tropical lowland dual-purpose herds (Veracruz) — prevalence, milking routine, cost",
+   "why": "Today's SCC paper was highland Holstein; R's cows are lowland zebu crosses milked with calf — need a closer match.",
+   "found": "Candidates found (not opened): Universidad Veracruzana mastitis paper; INIFAP Veracruz poster.",
+   "next": "Keep milk lost or prevalence by milking practice (calf at foot, hygiene) + cost.",
+   "sources": [
+    {
+     "t": "Universidad Veracruzana — mastitis, dual-purpose",
+     "u": "https://www.uv.mx/veracruz/fmvz/files/2019/06/MastitisXVI105.pdf"
+    },
+    {
+     "t": "INIFAP Veracruz poster Pe15",
+     "u": "https://rctveracruz.inifap.gob.mx/Media/Cartel/PDF/Pecuaria/Pe15.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, las vacas con ubre limpia (CCS <200.000) dieron 18 kg/día vs 14–15 kg las de más de 1 millón: 3–4 kg perdidos por vaca al día, y menos caseína para tu queso — una paleta CMT de US$40 las encuentra.",
+   "papers": [
+    {
+     "finding": "En 87 fincas Holstein (11.293 muestras, 1.659 lactancias, 2016–17) la leche bajó a medida que subía el conteo de células somáticas (CCS): lluvias 18,02 → 16,92 → 15,93 → 14,84 kg/vaca/d para ≤200 / 201–500 / 501–999 / ≥1.000 mil células/mL; secas 17,97 → 14,21 (efecto CCS P=0,048). La proteína y la caseína en kg/d también bajaron; la grasa no. Las unidades de las clases de CCS no están impresas (inferidas: miles de células/mL); la leche está en kg.",
+     "simple": "Vacas con ubre sana (CCS bajo 200.000) dieron unos 18 kg/día; las de más de 1 millón, 14–15 kg. Son 3–4 kg perdidos por vaca al día (−18 a −21%), y además menos caseína, o sea menos queso.",
+     "analogy": "Una vaca con mastitis subclínica es un tanque con una fuga lenta: se ve lleno, pero cada día pierdes litros que no ves.",
+     "chart": {
+      "title": "Leche según conteo de células somáticas (lluvias)",
+      "labels": [
+       "≤200 mil",
+       "201–500 mil",
+       "501–999 mil",
+       "≥1 millón"
+      ]
+     },
+     "apply": {
+      "finca": "Haz prueba CMT (paleta) a cada vaca en ordeño una vez al mes; seca o trata los cuartos crónicos + / ++ y ordéñalos de últimos.",
+      "dairy": "Paga un premio por leche bajo 200.000 células (Colanta paga ~US$0,01/L): la caseína baja al subir el CCS, y con ella el rendimiento de queso.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Tema nuevo (primer paper de mastitis). Coincide con García-Sánchez 2018 (Cuba, Holstein en pastoreo): 60% de vacas con mastitis subclínica en mayo y 50% sobre 200.000 células — el problema es común en el trópico."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta leche por vaca al día separó la clase más limpia (≤200 mil) de la peor (≥1 millón) en lluvias?",
+       "options": [
+        "Unos 0,5 kg",
+        "Unos 3,2 kg",
+        "Unos 8 kg"
+       ]
+      },
+      {
+       "q": "Para una quesera, ¿qué componente bajó con más CCS en este estudio?",
+       "options": [
+        "Grasa",
+        "Caseína",
+        "Lactosa"
+       ]
+      },
+      {
+       "q": "¿Cuál es el primer paso más barato para encontrar mastitis subclínica en tu hato?",
+       "options": [
+        "Prueba CMT mensual",
+        "Antibiótico a todas las vacas",
+        "Cambiar de raza"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Mantener CCS bajo 200.000 células/mL (higiene de ordeño, CMT, tratar o descartar vacas crónicas)",
+      "result": "+3,2 a +3,8 kg leche/vaca/día vs ≥1.000.000 células (+21–26% frente a las vacas con CCS alto); +0,9–1,1 kg vs 201–500 mil; más caseína",
+      "cost": "Kit CMT ~US$30–50 + sellador (estimado); pérdida evitada a US$0,40/L ≈ US$1,3–1,5/vaca/día en Holstein (estimado) — en cruces cebú de 5–8 kg espera ~1–1,5 kg/día",
+      "confidence": "media (dirección) / baja (magnitud) — observacional, 11.293 muestras, unidades de CCS no impresas, inconsistencias en cuadros"
+     },
+     "nicaragua": {
+      "why": "Sirve en ambas fincas, más en La Cruz (lluvia y barro → mastitis ambiental). Tus cruces cebú dan menos leche, así que perderás menos kg, pero la caída de caseína golpea directo a la planta láctea."
+     },
+     "caveat": "Observacional: los controles con CCS alto vienen de vacas viejas, al final de lactancia o enfermas que ya dan menos leche; en cruces cebú de 5–8 kg la pérdida real será ~1–1,5 kg/día.",
+     "trial": "CMT a todas las vacas en ordeño cada mes por 3 meses; anota los litros de cada vaca; compara negativas/trazas vs ++/+++ y actúa sobre el peor 10%."
+    },
+    {
+     "finding": "143 vacas F1 de madres Angus/Hereford, hijas de toros Brahman (55), Boran (36) o Tuli (52), con registros 1994–2011. Las hijas de Boran tuvieron la mejor tasa de parición (0,92 vs 0,86) y de destete (0,86 vs 0,77 Brahman, 0,80 Tuli) y vivieron más (12,72 vs 11,06 vs 10,64 años). Las hijas de Brahman destetaron los terneros más pesados (205 d: 228,1 vs 213,7 vs 201,6 kg) pero pesaban 85 kg más a los 7 años (590,5 vs 505,8 kg) y el 84% de sus bajas fue por falla reproductiva.",
+     "simple": "Las vacas F1 hijas de Boran destetaron 86 terneros por cada 100 vacas vs 77 las hijas de Brahman, pesaban 85 kg menos y duraron 1,7 años más. El ternero de la Brahman pesó 14 kg más, pero por vaca expuesta la Boran ganó por ~8 kg.",
+     "analogy": "Como elegir entre un camión grande que se daña seguido y uno más pequeño que trabaja todos los días: el pequeño acarrea más en el año.",
+     "chart": {
+      "title": "Kg de ternero destetado por vaca expuesta (calculado)",
+      "labels": [
+       "F1 hija de Boran",
+       "F1 hija de Brahman",
+       "F1 hija de Tuli"
+      ]
+     },
+     "apply": {
+      "finca": "Al comprar o criar vacas de reemplazo, cuenta terneros destetados por cada 100 vacas y tamaño de la vaca, no solo el peso del ternero; una vaca más liviana que pare cada año deja más.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Buen ejemplo de 'kg destetados por vaca expuesta' como medida de eficiencia."
+     },
+     "links": [
+      "Coincide con Pyoos 2020 (Sudáfrica): vacas adaptadas, de tamaño moderado y con heterosis dan más kg destetados por kg de vaca.",
+      "Coincide con Martins 2022 (Florida): más Brahman → menos fertilidad; aquí el 84% de las bajas de las hijas de Brahman fue por falla reproductiva."
+     ],
+     "quiz": [
+      {
+       "q": "¿Tasa de destete de las F1 hijas de Boran vs hijas de Brahman?",
+       "options": [
+        "86% vs 77%",
+        "77% vs 86%",
+        "Igual"
+       ]
+      },
+      {
+       "q": "¿Cuántos kg de ternero por vaca expuesta más destetaron las hijas de Boran vs Brahman (calculado)?",
+       "options": [
+        "~8 kg más",
+        "~50 kg menos",
+        "~100 kg más"
+       ]
+      },
+      {
+       "q": "Para tu hato, ¿qué medida escoge el mejor tipo de vaca?",
+       "options": [
+        "Solo el peso del ternero",
+        "Kg destetados por vaca expuesta y longevidad",
+        "La altura de la vaca"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Toro Boran en vez de Brahman sobre vacas taurinas para hacer vacas F1 de reemplazo",
+      "result": "+9 puntos de destete (0,86 vs 0,77), ~+8 kg de ternero por vaca expuesta (calculado, ~+5%), −85 kg de peso de vaca, +1,7 años de vida productiva",
+      "cost": "Solo elección de semen (semen Boran difícil de conseguir en Nicaragua — estimado: costo de importación)",
+      "confidence": "media — 143 vacas, 17 años, modelo animal; solo 36 vacas Boran; sin economía ni datos de leche"
+     },
+     "nicaragua": {
+      "why": "La lección sí viaja: vacas moderadas, fértiles y longevas le ganan a las grandes. Pero tus vacas ya son cruces cebú (otro toro cebú suma poca heterosis) y el semen Boran es escaso; con el calor y las garrapatas de La Cruz, la sangre Brahman sigue siendo una base segura."
+     },
+     "caveat": "Estas F1 vienen de madres taurinas (Angus/Hereford) — heterosis máxima; sobre tus vacas cruce cebú un toro Boran suma poco vigor híbrido, y no hay datos de leche para doble propósito.",
+     "trial": "Anota por vaca: parió sí/no, ternero destetado sí/no, peso del ternero a 205 d, peso de la vaca → kg destetados por vaca expuesta por línea de toro; descarta las vacas pesadas que fallan."
+    },
+    {
+     "finding": "180 Nelore (90 castrados, 90 enteros), 28 meses, 415 kg, 63 días (15 de adaptación + 48) a voluntad con 85% maíz grano entero + 15% núcleo proteico-mineral, sin forraje. Enteros: GDP 1,50 vs 1,29 kg/d (P=0,001), conversión 5,31 vs 5,90 kg MS/kg ganancia, canal caliente 273,9 vs 260,4 kg, pero menos grasa (3,40 vs 4,80 mm). Margen sobre animal + dieta: R$256,00 vs R$202,80/cabeza (dieta R$3,84 vs 3,66/día; maíz R$0,27/kg, arroba R$105, precios ~2014).",
+     "simple": "Los toretes Nelore enteros ganaron 1,50 kg/día vs 1,29 los castrados (+16%), comieron 10% menos por kg ganado y dejaron R$53 más por cabeza en 63 días. La trampa: menos grasa de cobertura (3,4 vs 4,8 mm).",
+     "analogy": "Castrar antes del corral de engorde es como quitarle el turbo al motor justo antes de la carrera.",
+     "chart": {
+      "title": "Ganancia diaria en 63 días de confinamiento",
+      "labels": [
+       "Novillos (castrados)",
+       "Toretes enteros"
+      ]
+     },
+     "apply": {
+      "finca": "No castres los toretes que van a engorde salvo que el comprador pague premio por grasa; engórdalos enteros.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Ensayo limpio de 2 tratamientos con 90 cabezas cada uno — conversión 5,31 vs 5,90 kg MS/kg ganancia."
+     },
+     "links": [
+      "Primer paper de confinamiento del cuaderno; complementa a Bicalho 2014 (Cerrado): pon el dinero del suplemento donde el ganado lo convierte mejor — aquí, los enteros convierten ~10% mejor."
+     ],
+     "quiz": [
+      {
+       "q": "¿GDP de toretes enteros vs castrados con alto grano?",
+       "options": [
+        "1,50 vs 1,29 kg/d",
+        "1,29 vs 1,50 kg/d",
+        "Igual"
+       ]
+      },
+      {
+       "q": "¿Margen extra por cabeza de los enteros en 63 días?",
+       "options": [
+        "~R$5",
+        "~R$53",
+        "~R$500"
+       ]
+      },
+      {
+       "q": "¿Qué le puede castigar el matadero a los enteros?",
+       "options": [
+        "Demasiada grasa",
+        "Poca grasa de cobertura",
+        "Canal muy pesada"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Engordar toretes enteros en vez de novillos castrados (63 días, alto grano)",
+      "result": "+0,21 kg/día de GDP (+16%), conversión 5,31 vs 5,90 (−10%), +13,5 kg de canal caliente, +R$53/cabeza de margen (+26%)",
+      "cost": "Dieta +R$0,18/cabeza/día (R$3,84 vs 3,66); grasa 3,4 vs 4,8 mm — revisa el mínimo del matadero",
+      "confidence": "media — 180 animales pero solo 6 corrales (≈3 por tratamiento, inferido; el corral es la unidad), 63 d, precios ~2014, margen sin mano de obra ni intereses"
+     },
+     "nicaragua": {
+      "why": "La dirección enteros > castrados es sólida también en potrero (normalmente +10–15%); la mayoría del ganado de exportación en Nicaragua ya se engorda entero, así que confirma la práctica. El margen en R$ no se traslada: el maíz en Nicaragua es mucho más caro que en MS."
+     },
+     "caveat": "Confinamiento con 85% maíz entero, no tu potrero; el corral fue la unidad (≈3 repeticiones por tratamiento) y el margen usa precios brasileños de ~2014.",
+     "trial": "Próxima tanda de machos jóvenes en Aposentillo: deja la mitad enteros y castra la otra mitad; pesa a 0/60/120 d y anota la clasificación de canal al vender."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Genética — vacas F1 Bos indicus×Hereford vs puras: productividad de por vida y longevidad (centro de Texas)",
+     "why": "El paper de hoy solo comparó razas de toro en F1; Riley 2001 compara F1 contra puras — el número que necesitas para valorar la heterosis en vacas.",
+     "next": "Leer kg destetados por vaca expuesta en la vida, años de longevidad, F1 vs pura."
+    },
+    {
+     "topic": "Intensificación en clima frío (0 papers) — cama/estrés por frío en corral → GDP y alimento por kg",
+     "why": "Región aún en 0; la lección de costo del estrés (confort → eficiencia) se traslada al calor. Solo si trae números kg/kg.",
+     "next": "Quedarse solo con GDP, conversión y $ por cabeza."
+    },
+    {
+     "topic": "Mastitis en doble propósito del trópico bajo (Veracruz) — prevalencia, rutina de ordeño, costo",
+     "why": "El paper de CCS de hoy fue Holstein de altura; tus vacas son cruces cebú de bajura ordeñadas con ternero — hace falta algo más parecido.",
+     "next": "Quedarse con leche perdida o prevalencia según práctica de ordeño (ternero al pie, higiene) + costo."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, vacas com úbere limpo (CCS <200.000) deram 18 kg/dia vs 14–15 kg as acima de 1 milhão: 3–4 kg perdidos por vaca por dia, e menos caseína para o seu queijo — uma raquete CMT de US$40 encontra essas vacas.",
+   "papers": [
+    {
+     "finding": "Em 87 fazendas Holandesas (11.293 amostras, 1.659 lactações, 2016–17) o leite caiu conforme subia a contagem de células somáticas (CCS): chuvas 18,02 → 16,92 → 15,93 → 14,84 kg/vaca/d para ≤200 / 201–500 / 501–999 / ≥1.000 mil células/mL; seca 17,97 → 14,21 (efeito CCS P=0,048). Proteína e caseína em kg/d também caíram; a gordura não. Unidades das classes de CCS não impressas (inferidas: mil células/mL); leite em kg.",
+     "simple": "Vacas com úbere sadio (CCS abaixo de 200.000) deram cerca de 18 kg/dia; as acima de 1 milhão, 14–15 kg. São 3–4 kg perdidos por vaca por dia (−18 a −21%), e ainda menos caseína, ou seja, menos queijo.",
+     "analogy": "Uma vaca com mastite subclínica é um tanque com um vazamento lento: parece cheio, mas todo dia você perde litros que não vê.",
+     "chart": {
+      "title": "Leite por contagem de células somáticas (chuvas)",
+      "labels": [
+       "≤200 mil",
+       "201–500 mil",
+       "501–999 mil",
+       "≥1 milhão"
+      ]
+     },
+     "apply": {
+      "finca": "Faça o teste CMT (raquete) em toda vaca em lactação uma vez por mês; seque ou trate os quartos crônicos + / ++ e ordenhe-os por último.",
+      "dairy": "Pague prêmio por leite abaixo de 200.000 células (a Colanta paga ~US$0,01/L): a caseína cai com o CCS, e com ela o rendimento de queijo.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Tema novo (primeiro paper de mastite). Concorda com García-Sánchez 2018 (Cuba, Holandesas a pasto): 60% das vacas com mastite subclínica em maio e 50% acima de 200.000 células — o problema é comum nos trópicos."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto leite por vaca por dia separou a classe mais limpa (≤200 mil) da pior (≥1 milhão) nas chuvas?",
+       "options": [
+        "Cerca de 0,5 kg",
+        "Cerca de 3,2 kg",
+        "Cerca de 8 kg"
+       ]
+      },
+      {
+       "q": "Para um laticínio de queijo, qual componente caiu com mais CCS neste estudo?",
+       "options": [
+        "Gordura",
+        "Caseína",
+        "Lactose"
+       ]
+      },
+      {
+       "q": "Qual o primeiro passo mais barato para achar mastite subclínica no seu rebanho?",
+       "options": [
+        "Teste CMT mensal",
+        "Antibiótico para todas as vacas",
+        "Trocar de raça"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Manter CCS abaixo de 200.000 células/mL (higiene de ordenha, CMT, tratar ou descartar vacas crônicas)",
+      "result": "+3,2 a +3,8 kg leite/vaca/dia vs ≥1.000.000 células (+21–26% em relação às vacas com CCS alto); +0,9–1,1 kg vs 201–500 mil; mais caseína",
+      "cost": "Kit CMT ~US$30–50 + pós-dipping (estimativa); perda evitada a US$0,40/L ≈ US$1,3–1,5/vaca/dia em Holandesas (estimativa) — em mestiças zebu de 5–8 kg espere ~1–1,5 kg/dia",
+      "confidence": "média (direção) / baixa (tamanho) — observacional, 11.293 amostras, unidades de CCS não impressas, inconsistências nas tabelas"
+     },
+     "nicaragua": {
+      "why": "Serve nas duas fazendas, mais em La Cruz (chuva e barro → mastite ambiental). Suas mestiças zebu dão menos leite, então a perda em kg será menor, mas a queda de caseína atinge direto o laticínio."
+     },
+     "caveat": "Observacional: controles com CCS alto vêm de vacas velhas, no fim da lactação ou doentes que já dão menos leite; em mestiças zebu de 5–8 kg a perda real deve ser ~1–1,5 kg/dia.",
+     "trial": "CMT em todas as vacas em lactação todo mês por 3 meses; anote os litros de cada vaca; compare negativas/traços vs ++/+++ e aja sobre os piores 10%."
+    },
+    {
+     "finding": "143 vacas F1 de mães Angus/Hereford, filhas de touros Brahman (55), Boran (36) ou Tuli (52), registros 1994–2011. As filhas de Boran tiveram a melhor taxa de parição (0,92 vs 0,86) e de desmame (0,86 vs 0,77 Brahman, 0,80 Tuli) e viveram mais (12,72 vs 11,06 vs 10,64 anos). As filhas de Brahman desmamaram os bezerros mais pesados (205 d: 228,1 vs 213,7 vs 201,6 kg), mas pesavam 85 kg a mais aos 7 anos (590,5 vs 505,8 kg) e 84% dos descartes foram por falha reprodutiva.",
+     "simple": "Vacas F1 filhas de Boran desmamaram 86 bezerros por 100 vacas vs 77 das filhas de Brahman, pesavam 85 kg menos e duraram 1,7 ano a mais. O bezerro da Brahman pesou 14 kg a mais, mas por vaca exposta a Boran ganhou por ~8 kg.",
+     "analogy": "Como escolher entre um caminhão grande que quebra muito e um menor que trabalha todo dia: o menor carrega mais no ano.",
+     "chart": {
+      "title": "Kg de bezerro desmamado por vaca exposta (calculado)",
+      "labels": [
+       "F1 filha de Boran",
+       "F1 filha de Brahman",
+       "F1 filha de Tuli"
+      ]
+     },
+     "apply": {
+      "finca": "Ao comprar ou criar vacas de reposição, conte bezerros desmamados por 100 vacas e o tamanho da vaca, não só o peso do bezerro; uma vaca mais leve que pare todo ano rende mais.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Bom exemplo de 'kg desmamados por vaca exposta' como medida de eficiência."
+     },
+     "links": [
+      "Concorda com Pyoos 2020 (África do Sul): vacas adaptadas, de tamanho moderado e com heterose dão mais kg desmamados por kg de vaca.",
+      "Concorda com Martins 2022 (Flórida): mais Brahman → menos fertilidade; aqui 84% dos descartes das filhas de Brahman foram por falha reprodutiva."
+     ],
+     "quiz": [
+      {
+       "q": "Taxa de desmame das F1 filhas de Boran vs filhas de Brahman?",
+       "options": [
+        "86% vs 77%",
+        "77% vs 86%",
+        "Igual"
+       ]
+      },
+      {
+       "q": "Quantos kg de bezerro por vaca exposta a mais as filhas de Boran desmamaram vs Brahman (calculado)?",
+       "options": [
+        "~8 kg a mais",
+        "~50 kg a menos",
+        "~100 kg a mais"
+       ]
+      },
+      {
+       "q": "Para o seu rebanho, qual medida escolhe o melhor tipo de vaca?",
+       "options": [
+        "Só o peso do bezerro",
+        "Kg desmamados por vaca exposta e longevidade",
+        "A altura da vaca"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Touro Boran em vez de Brahman sobre vacas taurinas para fazer vacas F1 de reposição",
+      "result": "+9 pontos de desmame (0,86 vs 0,77), ~+8 kg de bezerro por vaca exposta (calculado, ~+5%), −85 kg de peso de vaca, +1,7 ano de vida produtiva",
+      "cost": "Só escolha de sêmen (sêmen Boran difícil na Nicarágua — estimativa: custo de importação)",
+      "confidence": "média — 143 vacas, 17 anos, modelo animal; só 36 vacas Boran; sem economia nem dados de leite"
+     },
+     "nicaragua": {
+      "why": "A lição viaja: vacas moderadas, férteis e longevas vencem as grandes. Mas suas vacas já são mestiças zebu (outro touro zebu soma pouca heterose) e o sêmen Boran é escasso; no calor e com os carrapatos de La Cruz, o sangue Brahman continua uma base segura."
+     },
+     "caveat": "Essas F1 vêm de mães taurinas (Angus/Hereford) — heterose máxima; sobre suas vacas mestiças zebu um touro Boran soma pouco vigor híbrido, e não há dados de leite para dupla aptidão.",
+     "trial": "Anote por vaca: pariu sim/não, bezerro desmamado sim/não, peso do bezerro aos 205 d, peso da vaca → kg desmamados por vaca exposta por linha de touro; descarte as vacas pesadas que falham."
+    },
+    {
+     "finding": "180 Nelore (90 castrados, 90 inteiros), 28 meses, 415 kg, 63 dias (15 de adaptação + 48) à vontade com 85% milho grão inteiro + 15% núcleo proteico-mineral, sem volumoso. Inteiros: GMD 1,50 vs 1,29 kg/d (P=0,001), conversão 5,31 vs 5,90 kg MS/kg ganho, carcaça quente 273,9 vs 260,4 kg, mas menos gordura (3,40 vs 4,80 mm). Margem sobre animal + dieta: R$256,00 vs R$202,80/cabeça (dieta R$3,84 vs 3,66/dia; milho R$0,27/kg, arroba R$105, preços ~2014).",
+     "simple": "Tourinhos Nelore inteiros ganharam 1,50 kg/dia vs 1,29 dos castrados (+16%), comeram 10% menos por kg ganho e deixaram R$53 a mais por cabeça em 63 dias. O porém: menos gordura de cobertura (3,4 vs 4,8 mm).",
+     "analogy": "Castrar antes do confinamento é como tirar o turbo do motor bem antes da corrida.",
+     "chart": {
+      "title": "Ganho diário em 63 dias de confinamento",
+      "labels": [
+       "Novilhos (castrados)",
+       "Tourinhos inteiros"
+      ]
+     },
+     "apply": {
+      "finca": "Não castre os tourinhos que vão para terminação, a menos que o comprador pague prêmio por acabamento; termine-os inteiros.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Ensaio limpo de 2 tratamentos com 90 cabeças cada — conversão 5,31 vs 5,90 kg MS/kg ganho."
+     },
+     "links": [
+      "Primeiro paper de confinamento do caderno; complementa Bicalho 2014 (Cerrado): ponha o dinheiro do suplemento onde o gado converte melhor — aqui, os inteiros convertem ~10% melhor."
+     ],
+     "quiz": [
+      {
+       "q": "GMD de tourinhos inteiros vs castrados com alto grão?",
+       "options": [
+        "1,50 vs 1,29 kg/d",
+        "1,29 vs 1,50 kg/d",
+        "Igual"
+       ]
+      },
+      {
+       "q": "Margem extra por cabeça dos inteiros em 63 dias?",
+       "options": [
+        "~R$5",
+        "~R$53",
+        "~R$500"
+       ]
+      },
+      {
+       "q": "O que o frigorífico pode penalizar nos inteiros?",
+       "options": [
+        "Gordura demais",
+        "Pouca gordura de cobertura",
+        "Carcaça pesada demais"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Terminar tourinhos inteiros em vez de novilhos castrados (63 dias, alto grão)",
+      "result": "+0,21 kg/dia de GMD (+16%), conversão 5,31 vs 5,90 (−10%), +13,5 kg de carcaça quente, +R$53/cabeça de margem (+26%)",
+      "cost": "Dieta +R$0,18/cabeça/dia (R$3,84 vs 3,66); gordura 3,4 vs 4,8 mm — confira o mínimo do frigorífico",
+      "confidence": "média — 180 animais mas só 6 baias (≈3 por tratamento, inferido; a baia é a unidade), 63 d, preços ~2014, margem sem mão de obra nem juros"
+     },
+     "nicaragua": {
+      "why": "A direção inteiros > castrados é sólida também a pasto (normalmente +10–15%); a maioria do gado de exportação na Nicarágua já é terminada inteira, então confirma a prática. A margem em R$ não se transfere: o milho na Nicarágua é bem mais caro que no MS."
+     },
+     "caveat": "Confinamento com 85% milho inteiro, não o seu pasto; a baia foi a unidade (≈3 repetições por tratamento) e a margem usa preços brasileiros de ~2014.",
+     "trial": "Próximo lote de machos jovens em Aposentillo: deixe metade inteiros e castre a outra metade; pese aos 0/60/120 d e anote a classificação de carcaça na venda."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Genética — vacas F1 Bos indicus×Hereford vs puras: produtividade na vida toda e longevidade (centro do Texas)",
+     "why": "O paper de hoje só comparou raças de touro nas F1; Riley 2001 compara F1 contra puras — o número de que você precisa para valorizar a heterose nas vacas.",
+     "next": "Ler kg desmamados por vaca exposta na vida, anos de longevidade, F1 vs pura."
+    },
+    {
+     "topic": "Intensificação em clima frio (0 papers) — cama/estresse por frio no confinamento → GMD e alimento por kg",
+     "why": "Região ainda em 0; a lição de custo do estresse (conforto → eficiência) se transfere para o calor. Só se trouxer números kg/kg.",
+     "next": "Ficar só com GMD, conversão e $ por cabeça."
+    },
+    {
+     "topic": "Mastite em dupla aptidão do trópico baixo (Veracruz) — prevalência, rotina de ordenha, custo",
+     "why": "O paper de CCS de hoje foi Holandesa de altitude; suas vacas são mestiças zebu de baixada ordenhadas com bezerro — precisa de algo mais parecido.",
+     "next": "Ficar com leite perdido ou prevalência por prática de ordenha (bezerro ao pé, higiene) + custo."
+    }
+   ]
+  }
+ }
+}
