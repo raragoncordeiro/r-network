@@ -20,6 +20,9 @@
 | Exterior wood finish Laro Max (Sur), satin | size not shown | C$3,218.02 (sale, was C$4,049.00) | sinsa.com.ni | 2026-12-03 |
 | Lanco wood stain coverage (brochure, PR) | per gal | 650 ft² 1st coat / 850 ft² 2nd (~60 / ~79 m²) | lancopaints.com brochure | 2026-12-03 |
 | Stainless ball-bearing hinge 4"×4" (Best Value), grade not stated | 2 pcs | C$529.00 | sinsa.com.ni | 2026-12-03 |
+| Grey cement Canal (Cemex) | 42.5 kg bag | C$522.57 | sinsa.com.ni | 2026-12-05 |
+| Portland cement category (Drytec, Cemex; 5 items) | various | C$190–523 | sinsa.com.ni | 2026-12-05 |
+| Black plastic calibre 1000, 48 in × 10 m | 1 roll | C$90.49 | sinsa.com.ni | 2026-12-05 |
 | Exchange rate (app setting) | C$ per US$ | 36.62 | R∞ app default | 2026-12-01 |
 
 To find (2026-12-04: searched piedra cantera / bolón / cemento prices — Encuentra24, Facebook Marketplace and La Prensa (materials index articles 2026-07-15, 2026-11-20) not reachable from the run; reference only: US field stone 'as little as $20/ton' (masonrymagazine.com 2018), 4-ft dry wall ≈ 1,000 lb stone per linear foot ≈ 1.5 t/m (finehomebuilding.com). Still to find: piedra cantera per unit, piedra bolón per m³/viaje, crushed stone (piedra triturada) per m³, 4-in perforated pipe. Searched 2026-12-01, no reliable public price found yet): heartwood teak vs cedro per pulgada, guanacaste/cenízaro slabs; also cement bag, zinc roofing sheet, cedro/laurel per board-foot (pulgada), lime bag, clay roof tile, day labor (albañil, ayudante, carpintero) — Chinandega and Caribbean side.
