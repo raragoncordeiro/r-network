@@ -277,6 +277,13 @@ body:not(.buy) #buyApp{display:none!important}
 .b-take{border-color:var(--acc)}.b-grp{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.8px;margin:14px 2px 6px}
 .b-bs summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px}.b-bs summary::-webkit-details-marker{display:none}.b-bs summary small{font-size:11px;color:var(--mut)}
 .b-imgs{display:flex;gap:8px;overflow-x:auto;margin-top:8px}.b-imgs img{height:150px;border-radius:8px;border:1px solid var(--line);background:#fff}
+.sc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.sc-fold{position:relative;text-align:left;background:linear-gradient(160deg,#3a2f1f,#2a2218);border:1px solid #5a4630;border-radius:4px 12px 12px 12px;padding:16px 12px 12px;color:var(--atxt);min-height:104px;display:flex;flex-direction:column;gap:3px}
+.sc-fold .sc-tab{position:absolute;top:-9px;left:-1px;width:46%;height:10px;background:#3a2f1f;border:1px solid #5a4630;border-bottom:none;border-radius:6px 8px 0 0}
+.sc-fold b{font-size:26px;line-height:1}.sc-fold .sc-n{font-size:14px;font-weight:700}.sc-fold small{font-size:11px;color:var(--amut)}.sc-fold small em{color:#e3b341;font-style:normal;font-weight:700}
+.sc-fold.add{background:transparent;border-style:dashed}.sc-fold.add .sc-tab{background:var(--abg,#0d110f);border-style:dashed}
+.sc-fold.pend{opacity:.7}
+.sc-open{display:flex;gap:10px;align-items:center;margin:12px 0}.sc-open b{font-size:17px;display:block}.sc-open small{display:block;font-size:11px;color:var(--amut);margin-top:2px}
 /* ===== MIS IDEAS ===== */
 body.ideas #netNav,body.ideas .view,body.ideas #saveTag,body.ideas #upd{display:none!important}
 body:not(.ideas) #ideasApp{display:none!important}
@@ -827,7 +834,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-04-10';
+  const APP_VER = '2026-12-07-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -1495,27 +1502,45 @@ async function renderBroker(){
   if ($('fmMore')) $('fmMore').onclick = () => { filetAll = !filetAll; renderBroker(); };
 }
 const SROLES = [['agronomo','🌱','Agrónomo (agua/bebederos)'],['hidraulico','💧','Ing. hidráulico'],['agricola','🚜','Ing. agrícola'],['riego','🌧️','Riego'],['veterinario','🩺','Veterinario'],['embriones','🧬','Embriones'],['reproduccion','🐂','Reproducción']];
-let scRole = 'all';
+let scRole = null;
 async function renderScout(){
-  const box = $('cScout'); let D;
+  const box = $('cScout'); let D, RJ = null;
   try { D = await getJ('data/agents/scout/candidates.json'); } catch(e) { D = {candidates:[]}; }
-  const C = (D.candidates || []).slice().sort((a,b) => (b.score||0) - (a.score||0) || String(b.first_seen||'').localeCompare(String(a.first_seen||'')));
-  const R = ld('sct.ratings', {}), cnt = r => C.filter(c => c.role === r).length;
-  let h = '<div class="hook"><small>🔎 The Scout' + (D.date ? ' · ' + esc(fmtD(D.date)) : '') + '</small><p>' + esc((D.tr && D.tr[lang()] && D.tr[lang()].hook) || D.hook || 'Busco gente calificada en Nicaragua para tu ganadería: agrónomo (agua/bebederos), ing. hidráulico, ing. agrícola, riego, veterinario, embriones y reproducción. Martes y viernes. Dale 👍/👎 a cada candidato para que aprenda qué perfil buscas.') + '</p></div>';
-  h += '<div class="achips" style="margin-top:10px"><button class="achip' + (scRole === 'all' ? ' on' : '') + '" data-r="all">Todos ' + C.length + '</button>' + SROLES.map(r => '<button class="achip' + (scRole === r[0] ? ' on' : '') + '" data-r="' + r[0] + '">' + r[1] + ' ' + r[2] + ' ' + cnt(r[0]) + '</button>').join('') + '</div>';
-  const list = C.filter(c => scRole === 'all' || c.role === scRole), RL = Object.fromEntries(SROLES.map(r => [r[0], r]));
-  h += list.length ? list.map(c => { const r = RL[c.role] || ['', '👤', c.role];
-    return '<div class="ac"><div style="display:flex;justify-content:space-between;gap:8px"><div><div style="font-size:16px;font-weight:700">' + esc(c.name) + '</div><div style="font-size:12px;color:var(--amut)">' + esc([c.title, c.org].filter(Boolean).join(' · ')) + '</div></div><div style="text-align:right;white-space:nowrap;font-size:12px">' + '★'.repeat(c.score || 0) + '<div style="color:var(--amut);font-size:11px">' + r[1] + ' ' + esc(r[2]) + '</div></div></div>' +
+  try { RJ = await getJ('data/agents/scout/roles.json'); } catch(e) {}
+  const roles = (RJ && RJ.roles && RJ.roles.length ? RJ.roles.map(r => [r.id, r.e || '📁', r.n, r.need || '']) : SROLES.map(r => r.concat(['']))).slice();
+  const pend = ld('sct.pending', []).filter(p => !roles.some(r => r[2].toLowerCase() === p.n.toLowerCase()));
+  const C = (D.candidates || []).slice().sort((a,b) => (a.type === 'empresa' ? 1 : 0) - (b.type === 'empresa' ? 1 : 0) || (b.score||0) - (a.score||0) || String(b.first_seen||'').localeCompare(String(a.first_seen||'')));
+  C.filter(c => !roles.some(r => r[0] === c.role)).forEach(c => { if (!roles.some(r => r[0] === c.role)) roles.push([c.role, '📁', c.role, '']); });
+  const R = ld('sct.ratings', {}), wk = Date.now() - 7 * 864e5, cnt = id => C.filter(c => c.role === id).length, nw = id => C.filter(c => c.role === id && c.first_seen && new Date(c.first_seen) >= wk).length;
+  const RL = Object.fromEntries(roles.map(r => [r[0], r]));
+  let h = '<div class="hook"><small>🔎 The Scout' + (D.date ? ' · ' + esc(fmtD(D.date)) : '') + '</small><p>' + esc((D.tr && D.tr[lang()] && D.tr[lang()].hook) || D.hook || 'Busco gente calificada en Nicaragua para tu ganadería y tu futura planta de lácteos. Martes y viernes.') + '</p></div>';
+  if (!scRole || !RL[scRole]) {
+    h += '<div class="sc-grid">' + roles.map(r => { const n = cnt(r[0]), w = nw(r[0]);
+      return '<button class="sc-fold" data-f="' + esc(r[0]) + '"><span class="sc-tab"></span><b>' + r[1] + '</b><span class="sc-n">' + esc(r[2]) + '</span><small>' + n + ' ' + (n === 1 ? 'candidato' : 'candidatos') + (w ? ' · <em>' + w + ' nuevos</em>' : '') + '</small></button>'; }).join('') +
+      pend.map(p => '<div class="sc-fold pend"><span class="sc-tab"></span><b>📁</b><span class="sc-n">' + esc(p.n) + '</span><small>⏳ The Scout la crea en su próxima búsqueda</small></div>').join('') +
+      '<button class="sc-fold add" id="scNew"><span class="sc-tab"></span><b>＋</b><span class="sc-n">Nueva carpeta</span><small>Pide otro tipo de profesional</small></button></div>';
+    h += '<div style="font-size:11px;color:var(--amut);margin:6px 2px 0">' + C.length + ' candidatos en ' + roles.length + ' carpetas. Toca una carpeta para abrirla.</div>';
+  } else {
+    const r = RL[scRole], list = C.filter(c => c.role === scRole);
+    h += '<div class="sc-open"><button class="abtn" id="scBack" style="flex:none">← Carpetas</button><div><b>' + r[1] + ' ' + esc(r[2]) + '</b>' + (r[3] ? '<small>' + esc(r[3]) + '</small>' : '') + '</div></div>';
+    h += list.length ? list.map(c => '<div class="ac"><div style="display:flex;justify-content:space-between;gap:8px"><div><div style="font-size:16px;font-weight:700">' + esc(c.name) + '</div><div style="font-size:12px;color:var(--amut)">' + esc([c.title, c.org].filter(Boolean).join(' · ')) + '</div></div><div style="text-align:right;white-space:nowrap;font-size:12px">' + '★'.repeat(c.score || 0) + '</div></div>' +
       '<div style="font-size:12px;color:var(--amut);margin-top:4px">📍 ' + esc(c.where || '—') + (c.type ? ' · ' + esc(c.type) : '') + (c.first_seen ? ' · desde ' + esc(c.first_seen) : '') + '</div>' +
-      (c.fit ? '<div style="font-size:14px;margin-top:8px"><b>Por qué:</b> ' + esc(c.fit) + '</div>' : '') +
-      (c.evidence ? '<div style="font-size:13px;margin-top:4px;color:var(--amut)">' + esc(c.evidence) + '</div>' : '') +
+      (c.fit ? '<div style="font-size:14px;margin-top:8px"><b>Por qué:</b> ' + esc(c.fit) + '</div>' : '') + (c.evidence ? '<div style="font-size:13px;margin-top:4px;color:var(--amut)">' + esc(c.evidence) + '</div>' : '') +
       '<div style="font-size:12px;margin-top:6px;line-height:1.6">' + (c.contact ? '📞 ' + esc(c.contact) + '<br>' : '') + (c.contact_url ? '<a href="' + esc(c.contact_url) + '" target="_blank" rel="noopener" style="color:var(--terra)">Perfil profesional ↗</a> ' : '') + (c.source && c.source !== c.contact_url ? ' · <a href="' + esc(c.source) + '" target="_blank" rel="noopener" style="color:var(--amut)">fuente ↗</a>' : '') + '</div>' +
-      rateRow('sct.ratings', c.id, 'person') + '</div>'; }).join('') : '<div class="aempty">' + (C.length ? 'Nadie todavía en esta profesión.' : 'The Scout todavía no ha hecho su primera búsqueda.') + '</div>';
-  if ((D.channels || []).length) h += '<div class="ac"><h3>Dónde publicar una vacante</h3>' + D.channels.map(x => '<div style="font-size:13px;margin-bottom:6px">' + (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener" style="color:var(--terra)">' + esc(x.n) + ' ↗</a>' : esc(x.n)) + '<div style="color:var(--amut);font-size:12px">' + esc(x.how || '') + '</div></div>').join('') + '</div>';
+      rateRow('sct.ratings', c.id, 'person') + '</div>').join('') : '<div class="aempty">Carpeta vacía todavía. Toca 🚀 abajo para que The Scout busque ' + esc(r[2]) + ' ya.</div>';
+    h += '<div class="ac"><button class="abtn full" id="scRunF">🚀 Buscar más ' + esc(r[2]) + ' ya</button></div>';
+  }
+  if ((D.channels || []).length && !scRole) h += '<div class="ac"><h3>Dónde publicar una vacante</h3>' + D.channels.map(x => '<div style="font-size:13px;margin-bottom:6px">' + (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener" style="color:var(--terra)">' + esc(x.n) + ' ↗</a>' : esc(x.n)) + '<div style="color:var(--amut);font-size:12px">' + esc(x.how || '') + '</div></div>').join('') + '</div>';
   h += '<div class="ac"><h3>Pedirle un perfil</h3><textarea class="atext" id="scAsk" placeholder="Ej: veterinario con experiencia en IATF en Chinandega, que pueda ir 2 veces al mes"></textarea>' + urgBox('scUrg') + '<div style="display:flex;gap:8px"><button class="abtn full" id="scSend">Enviar a The Scout</button><button class="abtn" id="scRun" style="flex:none">🚀 Buscar ya</button></div></div>';
   h += sendBox('Scout', 'sct.ratings');
   box.innerHTML = h;
-  box.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { scRole = b.dataset.r; renderScout(); });
+  box.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { scRole = b.dataset.f; renderScout(); window.scrollTo(0, 0); });
+  if ($('scBack')) $('scBack').onclick = () => { scRole = null; renderScout(); };
+  if ($('scRunF')) $('scRunF').onclick = () => { const r = RL[scRole]; issue('[RUN] scout — ' + r[2], 'Orden desde la app.\n\nFocus from R: busca más candidatos para la carpeta "' + r[2] + '" (role id: ' + r[0] + ').'); };
+  if ($('scNew')) $('scNew').onclick = () => { const n = prompt('¿Qué profesional necesitas? (ej: Quesero, Ing. de alimentos, Electricista industrial)', ''); if (!n || !n.trim()) return;
+    const why = prompt('¿Para qué lo necesitas? (opcional)', '') || '';
+    const P = ld('sct.pending', []); P.push({n:n.trim(), at:new Date().toISOString()}); sv('sct.pending', P);
+    issue('[Scout] Nueva carpeta: ' + n.trim(), 'R quiere una carpeta nueva de talento: **' + n.trim() + '**' + (why ? '\n\nPara qué: ' + why : '') + '\n\nAgrégala a data/agents/scout/roles.json y busca candidatos en tu próxima corrida.'); renderScout(); };
   bindRates(box, renderScout); bindSend('Scout', 'sct.ratings', null, renderScout);
   $('scSend').onclick = () => { const q = $('scAsk').value.trim(); if (!q) return; issue(urgTitle('Scout', q, $('scUrg') && $('scUrg').checked), q); };
   $('scRun').onclick = () => { const q = $('scAsk').value.trim(); issue('[RUN] scout' + (q ? ' — ' + q.slice(0, 60) : ''), 'Orden desde la app.' + (q ? '\n\nFocus from R: ' + q : '')); };
@@ -4828,6 +4853,10 @@ I18N_PHRASE.push(['Rangos de precios del','Price ranges for','Faixas de preço d
 Object.assign(I18N_EXACT, {'Bolsagro':['Bolsagro','Bolsagro'],'Lo que significa para ti':['What it means for you','O que significa para você'],'Producto':['Product','Produto'],'Sin transcribir todavía.':['Not transcribed yet.','Ainda não transcrito.'],'Precios nacionales':['National prices','Preços nacionais'],'Precios internacionales':['International prices','Preços internacionais'],'Estadísticas':['Statistics','Estatísticas'],'Noticias':['News','Notícias']});
 I18N_PHRASE.push(['filas','rows','linhas'],['tablas','tables','tabelas'],['ant.','prev.','ant.']);
 Object.assign(I18N_EXACT, {'Leche al productor · pichinga de 40 L':['Farm-gate milk · 40 L pichinga (can)','Leite ao produtor · pichinga de 40 L'],'Región':['Region','Região'],'Reportar un precio que yo sé':['Report a price I know','Reportar um preço que eu sei'],'Lugar / acopio':['Place / collection center','Local / posto de coleta'],'C$ por pichinga':['C$ per pichinga','C$ por pichinga']});
+Object.assign(I18N_EXACT, {'Carpetas':['Folders','Pastas'],'Nueva carpeta':['New folder','Nova pasta'],'Pide otro tipo de profesional':['Ask for another kind of professional','Peça outro tipo de profissional'],
+'The Scout la crea en su próxima búsqueda':['The Scout creates it on its next search','The Scout cria na próxima busca'],'Quesero':['Cheesemaker','Queijeiro'],'Ing. de alimentos':['Food engineer','Eng. de alimentos'],'Ing. químico':['Chemical eng.','Eng. químico'],
+'Busco gente calificada en Nicaragua para tu ganadería y tu futura planta de lácteos. Martes y viernes.':['I look for qualified people in Nicaragua for your ranch and your future dairy plant. Tuesday and Friday.','Busco gente qualificada na Nicarágua para sua pecuária e sua futura planta de laticínios. Terça e sexta.']});
+I18N_PHRASE.push(['candidatos en','candidates in','candidatos em'],['carpetas. Toca una carpeta para abrirla.','folders. Tap a folder to open it.','pastas. Toque uma pasta para abrir.'],['candidatos','candidates','candidatos'],['candidato','candidate','candidato'],['nuevos','new','novos'],['Buscar más','Search more','Buscar mais'],['Carpeta vacía todavía. Toca 🚀 abajo para que The Scout busque','Empty folder so far. Tap 🚀 below so The Scout searches for','Pasta vazia ainda. Toque 🚀 abaixo para o The Scout buscar']);
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
