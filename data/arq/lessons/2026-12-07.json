@@ -1,0 +1,543 @@
+{
+ "id": "2026-12-07",
+ "date": "2026-12-07",
+ "week": 2,
+ "theme": "Stone & rock",
+ "title": "The 1:1:6 rule: put lime in the mortar for drier stone walls and cheaper repairs",
+ "hook": "Hey Ricardo, pure cement mortar is the wrong glue for stone in the tropics: too hard, too brittle, and it traps water in the wall. In a 2024 cyclic shear-wall test, 1 cement : 1 lime : 6 sand walls held the highest load of the three mixes tested (0.55 MPa), cracked later and bent further before peak than walls in the cement-only 1:5 mix.",
+ "hotspots": [
+  "walls",
+  "foundation",
+  "seismic"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "The joint is a fuse, not glue",
+   "text": "Old builders made the mortar the weak link on purpose. The 2021 Australian heritage guide (Heritage Councils / David Young) puts it in two rules: mortar must be MORE permeable than the stone, 'so walls will breathe through the mortar joints, allowing them to dry rapidly after rain', and it must be sacrificial — 'the mortar should always fail before the masonry units', because re-pointing a joint is cheap and replacing a cracked stone is not. A modern 1:2 or 1:3 cement mortar is, in the guide's words, 'too strong, too brittle and too impermeable'. SPAB (UK, 2020) explains the damage: water that gets in 'will be unable to evaporate from the joints' and is forced out through the stone face, which is where salts crystallise and the face spalls. Same physics at 12°N: in the rainy season a wall takes on water; the lime joint is its exhaust pipe.",
+   "sources": [
+    {
+     "t": "Heritage Councils of Victoria, NSW, SA, WA, Tasmania & Queensland / David Young — Mortars: materials, mixes and methods (Technical Guide, 2021)",
+     "u": "https://assets.heritagecouncil.vic.gov.au/assets/MortarsTechnicalGuide-online.pdf"
+    },
+    {
+     "t": "SPAB Technical Advice Note — The Need for Old Buildings to 'Breathe' (P. Hughes, 2020)",
+     "u": "https://www.darlington.gov.uk/media/2e3me44q/spab-technical-advice-note-need-for-old-buildings-to-breathe.pdf"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Add lime to every cement bag: 1 : 1 : 6",
+   "text": "Ramesh et al. (Minho, 2024) built nine 0.9 × 0.9 m walls with three mortars and pushed them back and forth under vertical load: 1:0:5 (cement only), 1:1:6 and 1:2:9 (cement : lime : sand by volume). The 1:1:6 walls had the highest lateral capacity (0.55 MPa), the latest cracking (0.08% drift) and the most drift at peak (0.31%); stiffness loss and energy dissipation were comparable across all three. Caveat: these were small walls of regular units, not rubble stone. Translation: in that test, swapping part of the cement for lime lost nothing in shaking — you gain a stickier, more workable mortar that lets the wall dry. Use 1:1:6 for stone and block walls above the plinth. For the footing and plinth itself keep the stronger SMIE tipo II, 1 cement : ½ lime : 3.4–4.5 sand (75 kg/cm²) — that part sits in wet soil and carries everything.",
+   "roi": {
+    "cost": "Per batch: 1 bag cement (C$522.57, SINSA) + ~1 equal volume of hydrated lime (~10–20 kg, estimate; hydrated lime weighs 350–640 g/L per the heritage guide). Local lime bag price not found online — ask the ferretería (lime is usually cheaper per kg than cement — estimate).",
+    "result": "Highest lateral capacity of the 3 tested mixes (0.55 MPa) and later cracking; joints that breathe and crack before the stone does",
+    "avoid": "Brittle, water-trapping joints; spalled stone faces; hard-to-repair cracks through the stones",
+    "standout": 3,
+    "verdict": "Always do it above the plinth"
+   },
+   "sources": [
+    {
+     "t": "Ramesh, Ramirez, Azenha & Lourenço — Evaluating the Role of Mortar Composition on the Cyclic Behavior of Unreinforced Masonry Shear Walls (Materials 17:4443, 2024)",
+     "u": "https://www.mdpi.com/1996-1944/17/18/4443"
+    },
+    {
+     "t": "SMIE / UNAM — Guía de autoconstrucción de vivienda (mortar types I–III)",
+     "u": "https://www.resilienciasismica.unam.mx/docs/guia-autoconstruccion-vivienda-smie.pdf"
+    },
+    {
+     "t": "Heritage Councils of Victoria, NSW, SA, WA, Tasmania & Queensland / David Young — Mortars: materials, mixes and methods (Technical Guide, 2021)",
+     "u": "https://assets.heritagecouncil.vic.gov.au/assets/MortarsTechnicalGuide-online.pdf"
+    },
+    {
+     "t": "SINSA — Cemento gris Canal 42.5 kg (C$522.57, 2026-12-05)",
+     "u": "https://www.sinsa.com.ni/cemento-gris-canal-425kgs-100397771/p"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Soaked stone, bone-dry sun, extra water: three ways to kill lime",
+   "text": "Lime hardens slowly by taking CO₂ back from the air — it needs to stay damp, not wet and not dry. (1) Dry stone in Chinandega sun sucks the water out of the mortar: the heritage guide warns 'if the work is allowed to dry out prematurely, hardening will cease'; it asks for pre-wetting and damp curing for at least four weeks when repointing. (2) But don't drown the stone: Barr et al. (2015) found that pre-wetting sandstone for 1 minute (saturated) cut lime-mortar bond by 29%, 17% and 5% for NHL 2, 3.5 and 5. Target: stone damp, not glistening. (3) Never 'retemper' — adding water to a mix that has started to stiffen is bad practice; instead knock it up for 10 minutes: 'Don't add water, add force.' And pure air lime is not for exposed, always-wet places: Historic England notes non-hydraulic hot-mixed mortars 'may fail' in exposed locations — on the Caribbean site keep cement (or a pozzolan) in the mix.",
+   "sources": [
+    {
+     "t": "Heritage Councils of Victoria, NSW, SA, WA, Tasmania & Queensland / David Young — Mortars: materials, mixes and methods (Technical Guide, 2021)",
+     "u": "https://assets.heritagecouncil.vic.gov.au/assets/MortarsTechnicalGuide-online.pdf"
+    },
+    {
+     "t": "Barr, McCarter & Suryanto — Bond strength performance of lime-based mortars (Constr. Build. Mater. 84, 2015)",
+     "u": "https://www.limeworks.us/wp-content/uploads/2017/07/BondStrengthPerformancePaper.pdf"
+    },
+    {
+     "t": "Historic England / A. Henry — Hot-mixed mortars: the new lime revival (Context 154, 2018)",
+     "u": "https://live.historicengland.org.uk/content/docs/research/ctx154-henry-hot-mixed-mortarspdf"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "Nepal 2015: mortar alone doesn't save a stone house",
+   "text": "In the 2015 Gorkha earthquake about half a million houses were destroyed (Adhikari & D'Ayala 2019, citing NPC 2015). The typical house: random rubble in mud mortar, 400–600 mm walls in three wythes 'not properly inter-connected using through stones'. Field tests measured mud-joint cohesion of only 0.001137 MPa (Parajuli & Kiyono 2015), and models gave a lateral capacity of 0.12–0.16 g against shaking of 0.3–0.8 g. The main failure was 'delamination of the wall' — the two faces peeled apart — and houses with horizontal bands of chiselled stone had fewer cracks. Lesson for R: better mortar raises cohesion, but what holds a stone wall together in a quake is through-stones every course, bonded corners, horizontal bands and a ring beam. Lime mortar is part of the system, not the system — and the Minho 1:1:6 test above does not carry over to rubble, which is mostly mortar.",
+   "sources": [
+    {
+     "t": "Adhikari & D'Ayala — Numerical seismic performance of Nepal's stone masonry house typology (UCL, 2019)",
+     "u": "https://discovery.ucl.ac.uk/10081445/1/Adhikari%26D%27Ayala_2019.pdf"
+    },
+    {
+     "t": "Parajuli & Kiyono — Ground motion of the 2015 Gorkha earthquake, survey of damage to stone masonry (Frontiers in Built Environment 1:23, 2015)",
+     "u": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2015.00023/pdf"
+    }
+   ]
+  },
+  {
+   "type": "showme",
+   "title": "Make lime putty the day before — and a putty pit for later",
+   "text": "Bagged hydrated lime (cal hidratada) mixes badly straight from the bag. The heritage guide's method: fill a bucket ⅓ with water, whisk the lime in until it looks like whipped cream, let it stand and drain off the extra water — 'this is soaking, not slaking'. Next day mix it into DRY, washed, sharp sand with a hoe, chopping and pounding — 'simply turning over the ingredients with a shovel will not produce satisfactory mortars'. Then add the cement only for the amount you'll lay in the next hour. Smart Investment: dig a lined pit and keep a stock of matured lime putty — for repointing the guide wants putty matured at least four months, and the same putty makes limewash. Hot-mixing (quicklime slaked straight in damp sand) gives sticky, lime-rich mortars that 'bond well, even to dense stone', but reaches 120–140°C — only with goggles, gloves and mask.",
+   "sources": [
+    {
+     "t": "Heritage Councils of Victoria, NSW, SA, WA, Tasmania & Queensland / David Young — Mortars: materials, mixes and methods (Technical Guide, 2021)",
+     "u": "https://assets.heritagecouncil.vic.gov.au/assets/MortarsTechnicalGuide-online.pdf"
+    },
+    {
+     "t": "Historic England / A. Henry — Hot-mixed mortars: the new lime revival (Context 154, 2018)",
+     "u": "https://live.historicengland.org.uk/content/docs/research/ctx154-henry-hot-mixed-mortarspdf"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Cement–lime 1:1:6 by volume with bagged hydrated lime soaked the day before, washed river sand, joints filled full, covered with wet sacks 7 days (estimate of a workable minimum).",
+  "smart": "Two mixes: tipo II 1 : ½ : 3.4–4.5 in footing and plinth; 1:1:6 in walls above; stones pre-wetted to 'damp, not glistening'; joints raked and pointed ~25 mm deep (2.5× joint width) with the same or a weaker mix; damp cure at least 4 weeks on pointing (heritage guide).",
+  "premium": "Matured lime putty (pit, ≥4 months) or hot-mixed lime mortar with a pozzolan for pointing and lime render on exposed stone, mixed in a pan/forced-action mixer; cement-lime only where code strength is required."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Dry season sun is the enemy: pre-wet stone, work mornings/late afternoons, shade and wet sacks on fresh joints. 1:1:6 above the plinth, tipo II below. Beach sand is forbidden (salts) — washed river or quarry sand only."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Constantly wet walls carbonate slowly and pure air lime may fail when exposed — keep cement in every mix (1:1:6, never lime-only outdoors), use the stronger plinth mix (1 : ½ : 4) for everything below the flood line and on wind-driven-rain faces (Skeptic, judgement), protect fresh work from rain for the first days with plastic held off the face, and rely on deep eaves so the joints can still dry between storms."
+  }
+ },
+ "safety": "Lime is caustic: goggles, gloves and long sleeves; keep clean water at hand for eye splashes (flush, then see a doctor). Quicklime gets hot (120–140°C in hot-mixing, Historic England) and can spit steam and lumps — never lean over a slaking pit; keep children and animals away. Seismic: Nicaragua is high-hazard; a better mortar does not make an unreinforced stone house safe. Load-bearing stone walls need through-stones, bonded corners, a reinforced ring beam and an engineer's sign-off under RNC-07; for houses prefer stone only for plinths, garden and boundary walls (Nepal 2015: delamination was the main failure).",
+ "steps": [
+  "Soak the hydrated lime the day before: bucket ⅓ water, whisk to 'whipped cream', rest, drain extra water.",
+  "Sieve and wash the sand; reject beach sand and clayey 'arena de repello' (weak, low bond).",
+  "Measure by volume with one bucket or a box sized to the cement bag, never shovels, and build a 1 m trial panel first (Skeptic): 1 cement : 1 lime putty : 6 sand for walls; 1 : ½ : 4 for footing/plinth.",
+  "Mix lime putty into dry sand first, chopping and pounding with a hoe until even (estimate ~10 minutes; the guide knocks up stiff mixes ≥10 min); add cement last, only for what you'll lay within the hour.",
+  "Pre-wet the stones so they are damp, not glistening; never lay on soaked or sun-hot stone.",
+  "Lay with full beds and full vertical joints; put a through-stone across the wall every ~1 m along each course (estimate; Week-2 dry-stone rule was every 90 cm).",
+  "Rake joints back ~2.5× their width (≈25 mm for 10 mm joints) and point flush or slightly recessed-but-sloped — no deep recess that holds water.",
+  "Cure: shade + wet sacks, mist morning and evening for at least 7 days (estimate; pointing: at least 4 weeks, heritage guide); no work in heavy rain or midday sun."
+ ],
+ "videos": [
+  {
+   "t": "Rejuntar con mortero de cal un muro de piedra",
+   "u": "https://www.youtube.com/watch?v=lrC2EEvtRis"
+  },
+  {
+   "t": "How to mix lime mortar for pointing stone walls",
+   "u": "https://www.youtube.com/watch?v=Miy-PEBIk_4"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Heritage Councils of Victoria, NSW, SA, WA, Tasmania & Queensland / David Young — Mortars: materials, mixes and methods (Technical Guide, 2021)",
+   "u": "https://assets.heritagecouncil.vic.gov.au/assets/MortarsTechnicalGuide-online.pdf"
+  },
+  {
+   "t": "Ramesh, Ramirez, Azenha & Lourenço — Evaluating the Role of Mortar Composition on the Cyclic Behavior of Unreinforced Masonry Shear Walls (Materials 17:4443, 2024)",
+   "u": "https://www.mdpi.com/1996-1944/17/18/4443"
+  },
+  {
+   "t": "SPAB Technical Advice Note — The Need for Old Buildings to 'Breathe' (P. Hughes, 2020)",
+   "u": "https://www.darlington.gov.uk/media/2e3me44q/spab-technical-advice-note-need-for-old-buildings-to-breathe.pdf"
+  }
+ ],
+ "crew_es": [
+  "La cal quema: lentes, guantes y manga larga. Agua limpia cerca para los ojos.",
+  "Un día antes: cal hidratada en balde con agua, batir como crema, dejar reposar.",
+  "Arena lavada de río, nunca de playa. Medir con baldes, no con pala.",
+  "Muros: 1 balde cemento, 1 de pasta de cal, 6 de arena. Cimiento y zócalo: 1, medio, 4.",
+  "Primero cal con arena, picar y golpear con azadón 10 minutos. El cemento al final, solo lo que pegas en una hora.",
+  "Piedra húmeda pero sin charco. Nunca pegar sobre piedra caliente de sol.",
+  "Si la mezcla se pone dura, no le eches agua: vuélvela a batir.",
+  "Tapar con sacos mojados y mojar mañana y tarde por 7 días como mínimo."
+ ],
+ "materials": [
+  {
+   "name": "Hydrated lime (cal hidratada), bagged",
+   "cost": "Nicaraguan price not found online this run — ask ferretería; weighs 350–640 g/L (heritage guide)",
+   "life": "Lime joints last decades and are re-pointable (estimate)",
+   "use": "Soaked to putty, mixed 1:1:6 with cement and sand; limewash"
+  },
+  {
+   "name": "Grey cement (Cemex Canal 42.5 kg)",
+   "cost": "C$522.57 per bag (SINSA, 2026-12-05)",
+   "life": "Indefinite once set; bag shelf life is short in humidity (estimate: use within weeks)",
+   "use": "Small share of the mix for early strength and wet-site durability"
+  },
+  {
+   "name": "Washed sharp river/quarry sand",
+   "cost": "Local price not found — ask supplier",
+   "life": "—",
+   "use": "Well-graded coarse sand makes strong, breathable mortar; clayey sand makes weak mortar (heritage guide)"
+  },
+  {
+   "name": "Quicklime (cal viva) for putty pit / hot mix",
+   "cost": "Price not found; availability in Nicaragua to confirm",
+   "life": "Putty improves with age when kept under water (heritage guide: ≥4 months for pointing)",
+   "use": "Premium pointing mortar, render and limewash"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/02/31/24/2312444_a28f4293.jpg",
+   "page": "https://www.geograph.org.uk/photo/2312444",
+   "author": "Jonathan Kington",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Remains of an old 'pudding-pie' lime kiln (Buxton, UK): farms once burned their own limestone here for masons' mortar."
+  },
+  {
+   "src": "https://live.staticflickr.com/65535/49988774551_d233e77b5e_b.jpg",
+   "page": "https://www.flickr.com/photos/dalbera/49988774551",
+   "author": "Jean-Pierre Dalbéra",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Colonial houses in Granada, Nicaragua: colonial-era Nicaraguan masonry from the lime-mortar tradition; note how roofs and eaves shelter the walls."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/07/72/55/7725598_1f11b533.jpg",
+   "page": "https://www.geograph.org.uk/photo/7725598",
+   "author": "Stephen Craven",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "An industrial lime kiln built in 1816 (per photo page) (Burgess Park, London): burnt limestone became quicklime, then putty and mortar — what you buy today as a bag of cal hidratada."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/07/43/43/7434316_a8e3dab7.jpg",
+   "page": "https://www.geograph.org.uk/photo/7434316",
+   "author": "P Gaskell",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "A stone lime kiln near Mousen, Northumberland: old kilns like this were themselves built of stone, typically laid in lime mortar — a structure that has stood through generations of rain."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Rejuntar con mortero de cal un muro de piedra",
+   "u": "https://www.youtube.com/watch?v=lrC2EEvtRis"
+  },
+  {
+   "t": "Antigua receta de mezcla caliente para mamposterías de piedra y cal",
+   "u": "https://www.youtube.com/watch?v=YXinBb0rgv0"
+  },
+  {
+   "t": "Cómo apagar cal viva con método tradicional para obtener cal en pasta",
+   "u": "https://www.youtube.com/watch?v=gG9ZnmN1Z98"
+  },
+  {
+   "t": "Cal en polvo: hidratarla para hacer cal en pasta",
+   "u": "https://www.youtube.com/watch?v=CRQMJc2CkiM"
+  },
+  {
+   "t": "How to mix lime mortar for pointing stone walls",
+   "u": "https://www.youtube.com/watch?v=Miy-PEBIk_4"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Stone floors — bedding & joints (tropical code numbers)",
+   "why": "Next Week-2 lesson: stone floors. Need numbers for joints, movement joints and flatness in a humid climate.",
+   "found": "Singapore BCA CONQUAS 'Natural Stone Finishes' guide: movement joints min ~5 mm interior / ~12 mm exterior (table extraction garbled — re-check), bays ≤50 m² interior and ≤25 m² exterior, bay length ≤2× width; sanded cement grout for joints ≥3 mm, epoxy grout for porous moisture-sensitive stone; substrate flat to 3 mm under a 2 m straightedge; install ≥28 days after slab cast; don't seal the back of stones; polyethylene under slab and/or DPC against rising damp (https://bca.gov.sg/publications/EnhancementSeries/others/stone2.pdf, stone4.pdf).",
+   "next": "Confirm Table 2.5 movement-joint widths; find a tropical bed thickness for mortar-bedded flagstones."
+  },
+  {
+   "topic": "Stone floors — lime bedding (breathable floor)",
+   "why": "R likes lime + honest materials; a breathable stone floor on the ground avoids trapped damp under the stones.",
+   "found": "Lime Technology (2024): flagstones 40 mm to >150 mm thick bedded on lime + coarse sand/aggregate like the limecrete, bed 15–20 mm under the thickest flag, example 2.5 coarse aggregate : 1 NHL 3.5 (https://lime.org.uk/knowledge-base/finishes---installing-flagstones-on-a-limecrete-floor). JLC 2001: Arizona sandstone floor on recessed broom-finished slab, 1 cement : 2 sand + acrylic, grouted next day, ~US$30/ft² (https://www.jlconline.com/how-to/foundations/laying-a-stone-floor_o?o=2).",
+   "next": "Is NHL sold in Nicaragua? Compare cement-bed vs lime-bed damp behaviour; Caribbean termite/damp under slab."
+  },
+  {
+   "topic": "Stone floors — media + local",
+   "why": "Required photos/videos and local material.",
+   "found": "Search leads only: Sodimac Peru installation manuals for piedra laja (https://www.sodimac.com.pe/static/pdf/1071491-1-Manual.pdf); Marshalls natural stone paving guidelines (https://media.marshalls.co.uk/image/upload/v1691058166/Natural-Stone-Paving-Installation-Guidelines.pdf). Wikimedia Commons still blocked from the run → Geograph/Flickr CC photos.",
+   "next": "Read both PDFs; find Spanish YouTube 'instalar piso de piedra laja'; Nicaraguan laja/cantera floor price per m²."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Heritage Councils of Victoria, NSW, SA, WA, Tasmania & Queensland / David Young — Mortars: materials, mixes and methods (Technical Guide, 2021)",
+   "u": "https://assets.heritagecouncil.vic.gov.au/assets/MortarsTechnicalGuide-online.pdf"
+  },
+  {
+   "t": "SPAB Technical Advice Note — The Need for Old Buildings to 'Breathe' (P. Hughes, 2020)",
+   "u": "https://www.darlington.gov.uk/media/2e3me44q/spab-technical-advice-note-need-for-old-buildings-to-breathe.pdf"
+  },
+  {
+   "t": "Historic England / A. Henry — Hot-mixed mortars: the new lime revival (Context 154, 2018)",
+   "u": "https://live.historicengland.org.uk/content/docs/research/ctx154-henry-hot-mixed-mortarspdf"
+  },
+  {
+   "t": "Ramesh, Ramirez, Azenha & Lourenço — Evaluating the Role of Mortar Composition on the Cyclic Behavior of Unreinforced Masonry Shear Walls (Materials 17:4443, 2024)",
+   "u": "https://www.mdpi.com/1996-1944/17/18/4443"
+  },
+  {
+   "t": "Parajuli & Kiyono — Ground motion of the 2015 Gorkha earthquake, survey of damage to stone masonry (Frontiers in Built Environment 1:23, 2015)",
+   "u": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2015.00023/pdf"
+  },
+  {
+   "t": "Adhikari & D'Ayala — Numerical seismic performance of Nepal's stone masonry house typology (UCL, 2019)",
+   "u": "https://discovery.ucl.ac.uk/10081445/1/Adhikari%26D%27Ayala_2019.pdf"
+  },
+  {
+   "t": "SMIE / UNAM — Guía de autoconstrucción de vivienda (mortar types I–III)",
+   "u": "https://www.resilienciasismica.unam.mx/docs/guia-autoconstruccion-vivienda-smie.pdf"
+  },
+  {
+   "t": "Barr, McCarter & Suryanto — Bond strength performance of lime-based mortars (Constr. Build. Mater. 84, 2015)",
+   "u": "https://www.limeworks.us/wp-content/uploads/2017/07/BondStrengthPerformancePaper.pdf"
+  },
+  {
+   "t": "SINSA — Cemento gris Canal 42.5 kg (C$522.57, 2026-12-05)",
+   "u": "https://www.sinsa.com.ni/cemento-gris-canal-425kgs-100397771/p"
+  }
+ ],
+ "inspected": true,
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"7.5\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"700\">Mortar joint: lime vs hard cement</text>\n<text x=\"90\" y=\"32\" fill=\"#6fbf73\" text-anchor=\"middle\" font-weight=\"700\">Lime joint</text>\n<text x=\"270\" y=\"32\" fill=\"#d9774a\" text-anchor=\"middle\" font-weight=\"700\">Hard cement joint</text>\n<rect x=\"30\" y=\"40\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"30\" y=\"80\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"30\" y=\"74\" width=\"120\" height=\"6\" fill=\"#e8e2c8\"/>\n<rect x=\"210\" y=\"40\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"210\" y=\"80\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"210\" y=\"74\" width=\"120\" height=\"6\" fill=\"#9a9a96\"/>\n<path d=\"M150 77 q12 -6 22 -16\" stroke=\"#6fbf73\" stroke-width=\"1.6\" fill=\"none\"/>\n<path d=\"M150 77 q12 4 22 14\" stroke=\"#6fbf73\" stroke-width=\"1.6\" fill=\"none\"/>\n<text x=\"34\" y=\"126\" fill=\"#6fbf73\">wall dries through joint</text>\n<path d=\"M330 55 q12 -4 18 -14\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/>\n<path d=\"M330 97 q12 4 18 14\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/>\n<text x=\"214\" y=\"126\" fill=\"#d9774a\">water forced out through stone</text>\n<text x=\"34\" y=\"136\" fill=\"#ecebe4\">joint = sacrificial, weaker than stone</text>\n<line x1=\"10\" y1=\"140\" x2=\"350\" y2=\"140\" stroke=\"#ecebe4\" stroke-opacity=\"0.3\"/>\n<text x=\"10\" y=\"155\" fill=\"#ecebe4\" font-weight=\"700\">Volume mixes (cement : lime : sand)</text>\n<rect x=\"10\" y=\"162\" width=\"30\" height=\"12\" fill=\"#9a9a96\"/><rect x=\"40\" y=\"162\" width=\"30\" height=\"12\" fill=\"#e8e2c8\"/><rect x=\"70\" y=\"162\" width=\"180\" height=\"12\" fill=\"#a0784a\"/>\n<text x=\"25\" y=\"171\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"55\" y=\"171\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"171\" fill=\"#ecebe4\" text-anchor=\"middle\">6</text>\n<text x=\"256\" y=\"171\" fill=\"#6fbf73\">walls (Ramesh '24)</text>\n<rect x=\"10\" y=\"180\" width=\"30\" height=\"12\" fill=\"#9a9a96\"/><rect x=\"40\" y=\"180\" width=\"15\" height=\"12\" fill=\"#e8e2c8\"/><rect x=\"55\" y=\"180\" width=\"120\" height=\"12\" fill=\"#a0784a\"/>\n<text x=\"25\" y=\"189\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"47\" y=\"189\" fill=\"#141815\" text-anchor=\"middle\">½</text><text x=\"115\" y=\"189\" fill=\"#ecebe4\" text-anchor=\"middle\">4</text>\n<text x=\"181\" y=\"189\" fill=\"#ecebe4\">plinth/footing, tipo II (SMIE)</text>\n<text x=\"10\" y=\"208\" fill=\"#ecebe4\" fill-opacity=\"0.8\">Grey = cement · cream = hydrated lime · brown = washed sharp sand</text>\n</svg>",
+ "tr": {
+  "es": {
+   "theme": "Piedra y roca",
+   "title": "La regla 1:1:6: pon cal en el mortero para muros de piedra más secos y reparaciones más baratas",
+   "hook": "Hey Ricardo, el mortero de puro cemento es el pegamento equivocado para la piedra en el trópico: demasiado duro, frágil y encierra el agua en el muro. En una prueba cíclica de 2024, los muros con 1 cemento : 1 cal : 6 arena aguantaron la mayor carga de las tres mezclas probadas (0.55 MPa), se fisuraron más tarde y se deformaron más antes del pico que los de la mezcla 1:5 de solo cemento.",
+   "segments": [
+    {
+     "title": "La junta es un fusible, no un pegamento",
+     "text": "Los constructores antiguos hacían el mortero el eslabón débil a propósito. La guía australiana de patrimonio (2021, David Young) lo resume en dos reglas: el mortero debe ser MÁS permeable que la piedra, 'para que los muros respiren por las juntas y sequen rápido después de la lluvia', y debe ser de sacrificio — 'el mortero siempre debe fallar antes que las piedras', porque rejuntar es barato y cambiar una piedra rajada no. Un mortero moderno de cemento 1:2 o 1:3 es, según la guía, 'demasiado fuerte, frágil e impermeable'. SPAB (Reino Unido, 2020) explica el daño: el agua que entra 'no puede evaporarse por las juntas' y sale a la fuerza por la cara de la piedra, donde cristalizan sales y la cara se descascara. La misma física a 12°N: en invierno el muro se carga de agua; la junta de cal es su escape."
+    },
+    {
+     "title": "Cal en cada saco de cemento: 1 : 1 : 6",
+     "text": "Ramesh y colegas (Minho, 2024) construyeron nueve muros de 0.9 × 0.9 m con tres morteros y los empujaron de ida y vuelta bajo carga vertical: 1:0:5 (solo cemento), 1:1:6 y 1:2:9 (cemento : cal : arena por volumen). Los muros 1:1:6 tuvieron la mayor capacidad lateral (0.55 MPa), la fisura más tardía (0.08% de deriva) y la mayor deriva en el pico (0.31%); la pérdida de rigidez y la energía disipada fueron parecidas en los tres. Ojo: eran muros pequeños de piezas regulares, no de piedra bruta. Traducción: en esa prueba, cambiar parte del cemento por cal no perdió nada en el temblor — ganas una mezcla más pegajosa y trabajable que deja secar el muro. Usa 1:1:6 en muros de piedra y bloque sobre el zócalo. Para cimiento y zócalo mantén el tipo II de la SMIE, 1 cemento : ½ cal : 3.4–4.5 arena (75 kg/cm²) — esa parte vive en suelo mojado y carga todo.",
+     "roi": {
+      "cost": "Por tanda: 1 saco de cemento (C$522.57, SINSA) + ~el mismo volumen de cal hidratada (~10–20 kg, estimado; la cal hidratada pesa 350–640 g/L según la guía). Precio local del saco de cal no encontrado en línea — pregunta en la ferretería (la cal suele ser más barata por kg que el cemento — estimado).",
+      "result": "Mayor capacidad lateral de las 3 mezclas probadas (0.55 MPa) y fisura más tardía; juntas que respiran y se rajan antes que la piedra",
+      "avoid": "Juntas frágiles que encierran agua; caras de piedra descascaradas; grietas que atraviesan las piedras y son difíciles de reparar",
+      "verdict": "Hazlo siempre sobre el zócalo"
+     }
+    },
+    {
+     "title": "Piedra empapada, sol seco, agua de más: tres formas de matar la cal",
+     "text": "La cal endurece despacio tomando CO₂ del aire — necesita estar húmeda, ni mojada ni seca. (1) La piedra seca al sol de Chinandega le chupa el agua al mortero: la guía advierte 'si el trabajo se seca antes de tiempo, el endurecimiento se detiene'; pide mojar antes y curar húmedo al menos cuatro semanas al rejuntar. (2) Pero no ahogues la piedra: Barr y colegas (2015) encontraron que mojar arenisca 1 minuto (saturada) bajó la adherencia del mortero de cal 29%, 17% y 5% para NHL 2, 3.5 y 5. Meta: piedra húmeda, sin brillo de agua. (3) Nunca 'retemplar' — echarle agua a una mezcla que ya empezó a endurecer es mala práctica; vuélvela a batir 10 minutos: 'No le eches agua, échale fuerza.' Y la cal aérea pura no es para lugares expuestos y siempre mojados: Historic England señala que los morteros no hidráulicos 'pueden fallar' en lugares expuestos — en el Caribe deja cemento (o una puzolana) en la mezcla."
+    },
+    {
+     "title": "Nepal 2015: el mortero solo no salva una casa de piedra",
+     "text": "En el terremoto de Gorkha de 2015 se destruyeron cerca de medio millón de casas (Adhikari y D'Ayala 2019, citando NPC 2015). La casa típica: piedra suelta con mortero de barro, muros de 400–600 mm en tres hojas 'sin conectar con piedras pasantes'. En campo la cohesión de las juntas de barro fue solo 0.001137 MPa (Parajuli y Kiyono 2015), y los modelos dieron una capacidad lateral de 0.12–0.16 g frente a sacudidas de 0.3–0.8 g. La falla principal fue la 'delaminación del muro' — las dos caras se separaron — y las casas con bandas horizontales de piedra labrada tuvieron menos grietas. Lección para ti: un mejor mortero sube la cohesión, pero lo que mantiene unido un muro de piedra en un sismo son piedras pasantes en cada hilada, esquinas trabadas, bandas horizontales y viga corona. El mortero de cal es parte del sistema, no el sistema — y la prueba 1:1:6 de Minho no se traslada a la piedra bruta, que es casi todo mortero."
+    },
+    {
+     "title": "Haz la pasta de cal un día antes — y una pila de cal para después",
+     "text": "La cal hidratada en saco se mezcla mal directo del saco. Método de la guía: llena un balde ⅓ con agua, bate la cal hasta que parezca crema batida, déjala reposar y saca el agua de más — 'esto es remojar, no apagar'. Al día siguiente mézclala con arena SECA, lavada y filosa usando azadón, picando y golpeando — 'solo darle vuelta con pala no da buenos morteros'. Agrega el cemento solo para lo que vas a pegar en la próxima hora. Inversión inteligente: cava una pila forrada y guarda pasta de cal madura — para rejuntar la guía pide pasta madurada al menos cuatro meses, y la misma pasta sirve para lechada de cal. La mezcla en caliente (cal viva apagada directo en arena húmeda) da morteros pegajosos y ricos en cal que 'pegan bien incluso a piedra densa', pero llega a 120–140°C — solo con lentes, guantes y mascarilla."
+    }
+   ],
+   "tiers": {
+    "cheap": "Cemento–cal 1:1:6 por volumen con cal hidratada en saco remojada un día antes, arena de río lavada, juntas llenas, tapado con sacos mojados 7 días (estimado de mínimo práctico).",
+    "smart": "Dos mezclas: tipo II 1 : ½ : 3.4–4.5 en cimiento y zócalo; 1:1:6 en muros encima; piedras mojadas a 'húmedas sin brillo'; juntas raspadas y rejuntadas ~25 mm de hondo (2.5× el ancho de la junta) con la misma mezcla o una más débil; curado húmedo al menos 4 semanas en el rejuntado (guía de patrimonio).",
+    "premium": "Pasta de cal madura (pila, ≥4 meses) o mortero de cal en caliente con puzolana para rejuntar y repellar piedra expuesta, mezclado en mezcladora de paletas; cemento-cal solo donde la norma exige resistencia."
+   },
+   "sites": {
+    "pacific": {
+     "why": "El sol del verano es el enemigo: moja la piedra antes, trabaja temprano y al final de la tarde, sombra y sacos mojados sobre juntas frescas. 1:1:6 sobre el zócalo, tipo II abajo. Arena de playa prohibida (sales) — solo arena de río o de banco lavada."
+    },
+    "caribbean": {
+     "why": "Los muros siempre mojados carbonatan despacio y la cal aérea pura puede fallar expuesta — deja cemento en cada mezcla (1:1:6, nunca solo cal afuera), usa la mezcla más fuerte del zócalo (1 : ½ : 4) en todo lo que esté bajo la línea de inundación y en caras que reciben lluvia con viento (Skeptic, criterio), protege el trabajo fresco de la lluvia los primeros días con plástico separado de la cara, y confía en aleros profundos para que las juntas sequen entre tormentas."
+    }
+   },
+   "safety": "La cal quema la piel: lentes, guantes y manga larga; ten agua limpia a mano para salpicaduras en los ojos (lavar y luego al médico). La cal viva se calienta (120–140°C al mezclar en caliente, Historic England) y puede escupir vapor y grumos — nunca te inclines sobre una pila apagando cal; niños y animales lejos. Sismo: Nicaragua es de alta amenaza; un mejor mortero no hace segura una casa de piedra sin refuerzo. Los muros de piedra que cargan necesitan piedras pasantes, esquinas trabadas, viga corona reforzada y firma de un ingeniero según RNC-07; para casas usa piedra solo en zócalos, jardín y cercos (Nepal 2015: la delaminación fue la falla principal).",
+   "steps": [
+    "Remoja la cal hidratada un día antes: balde ⅓ de agua, batir a 'crema batida', reposar, sacar el agua de más.",
+    "Cierne y lava la arena; rechaza arena de playa y arena arcillosa de repello (débil, poca adherencia).",
+    "Mide por volumen con un balde o un cajón del tamaño del saco de cemento, nunca con pala, y haz primero un panel de prueba de 1 m (Skeptic): 1 cemento : 1 pasta de cal : 6 arena en muros; 1 : ½ : 4 en cimiento/zócalo.",
+    "Mezcla primero la pasta de cal con arena seca, picando y golpeando con azadón hasta que quede pareja (estimado ~10 minutos; la guía rebate las mezclas duras ≥10 min); el cemento al final, solo para lo que pegas en una hora.",
+    "Moja las piedras para que estén húmedas sin brillo; nunca pegues sobre piedra empapada o caliente de sol.",
+    "Pega con camas llenas y juntas verticales llenas; pon una piedra pasante a través del muro cada ~1 m en cada hilada (estimado; la regla de muro seco de la semana 2 era cada 90 cm).",
+    "Raspa las juntas ~2.5× su ancho (≈25 mm para juntas de 10 mm) y rejunta a ras o apenas hundida con pendiente — nada de junta honda que guarde agua.",
+    "Curado: sombra + sacos mojados, rociar mañana y tarde al menos 7 días (estimado; rejuntado: al menos 4 semanas, guía de patrimonio); no trabajar con lluvia fuerte ni con sol de mediodía."
+   ],
+   "materials": [
+    {
+     "name": "Cal hidratada en saco",
+     "cost": "Precio en Nicaragua no encontrado en línea en esta corrida — preguntar en ferretería; pesa 350–640 g/L (guía de patrimonio)",
+     "life": "Las juntas de cal duran décadas y se pueden rejuntar (estimado)",
+     "use": "Remojada a pasta, mezclada 1:1:6 con cemento y arena; lechada de cal"
+    },
+    {
+     "name": "Cemento gris (Cemex Canal 42.5 kg)",
+     "cost": "C$522.57 el saco (SINSA, 2026-12-05)",
+     "life": "Indefinido una vez fraguado; el saco dura poco con humedad (estimado: usar en semanas)",
+     "use": "Pequeña parte de la mezcla para resistencia temprana y durabilidad en sitio mojado"
+    },
+    {
+     "name": "Arena lavada y filosa de río o banco",
+     "cost": "Precio local no encontrado — preguntar al proveedor",
+     "life": "—",
+     "use": "La arena gruesa bien graduada da mortero fuerte y que respira; la arcillosa da mortero débil (guía)"
+    },
+    {
+     "name": "Cal viva para pila de pasta / mezcla en caliente",
+     "cost": "Precio no encontrado; confirmar si se vende en Nicaragua",
+     "life": "La pasta mejora con el tiempo bajo agua (guía: ≥4 meses para rejuntar)",
+     "use": "Mortero premium de rejuntado, repello y lechada"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Restos de un viejo horno de cal tipo 'pudding-pie' (Buxton, Reino Unido): las fincas quemaban su propia caliza aquí para el mortero de los albañiles."
+    },
+    {
+     "caption": "Casas coloniales en Granada, Nicaragua: mampostería nicaragüense de la época colonial, de la tradición del mortero de cal; fíjate cómo techos y aleros protegen los muros."
+    },
+    {
+     "caption": "Un horno de cal industrial construido en 1816 (según la página de la foto) (Burgess Park, Londres): la caliza quemada se volvía cal viva, luego pasta y mortero — lo que hoy compras como saco de cal hidratada."
+    },
+    {
+     "caption": "Un horno de cal de piedra cerca de Mousen, Northumberland: estos hornos viejos eran de piedra, típicamente pegada con mortero de cal — una estructura que ha resistido generaciones de lluvia."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Rejuntar con mortero de cal un muro de piedra"
+    },
+    {
+     "t": "Antigua receta de mezcla caliente para mamposterías de piedra y cal"
+    },
+    {
+     "t": "Cómo apagar cal viva con método tradicional para obtener cal en pasta"
+    },
+    {
+     "t": "Cal en polvo: hidratarla para hacer cal en pasta"
+    },
+    {
+     "t": "Cómo mezclar mortero de cal para rejuntar muros de piedra (en inglés)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"7.5\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"700\">Junta de mortero: cal vs cemento duro</text>\n<text x=\"90\" y=\"32\" fill=\"#6fbf73\" text-anchor=\"middle\" font-weight=\"700\">Junta de cal</text>\n<text x=\"270\" y=\"32\" fill=\"#d9774a\" text-anchor=\"middle\" font-weight=\"700\">Junta de cemento duro</text>\n<rect x=\"30\" y=\"40\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"30\" y=\"80\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"30\" y=\"74\" width=\"120\" height=\"6\" fill=\"#e8e2c8\"/>\n<rect x=\"210\" y=\"40\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"210\" y=\"80\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"210\" y=\"74\" width=\"120\" height=\"6\" fill=\"#9a9a96\"/>\n<path d=\"M150 77 q12 -6 22 -16\" stroke=\"#6fbf73\" stroke-width=\"1.6\" fill=\"none\"/>\n<path d=\"M150 77 q12 4 22 14\" stroke=\"#6fbf73\" stroke-width=\"1.6\" fill=\"none\"/>\n<text x=\"34\" y=\"126\" fill=\"#6fbf73\">el muro seca por la junta</text>\n<path d=\"M330 55 q12 -4 18 -14\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/>\n<path d=\"M330 97 q12 4 18 14\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/>\n<text x=\"214\" y=\"126\" fill=\"#d9774a\">el agua sale por la piedra</text>\n<text x=\"34\" y=\"136\" fill=\"#ecebe4\">junta = de sacrificio, más débil que la piedra</text>\n<line x1=\"10\" y1=\"140\" x2=\"350\" y2=\"140\" stroke=\"#ecebe4\" stroke-opacity=\"0.3\"/>\n<text x=\"10\" y=\"155\" fill=\"#ecebe4\" font-weight=\"700\">Mezclas por volumen (cemento : cal : arena)</text>\n<rect x=\"10\" y=\"162\" width=\"30\" height=\"12\" fill=\"#9a9a96\"/><rect x=\"40\" y=\"162\" width=\"30\" height=\"12\" fill=\"#e8e2c8\"/><rect x=\"70\" y=\"162\" width=\"180\" height=\"12\" fill=\"#a0784a\"/>\n<text x=\"25\" y=\"171\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"55\" y=\"171\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"171\" fill=\"#ecebe4\" text-anchor=\"middle\">6</text>\n<text x=\"256\" y=\"171\" fill=\"#6fbf73\">muros (Ramesh '24)</text>\n<rect x=\"10\" y=\"180\" width=\"30\" height=\"12\" fill=\"#9a9a96\"/><rect x=\"40\" y=\"180\" width=\"15\" height=\"12\" fill=\"#e8e2c8\"/><rect x=\"55\" y=\"180\" width=\"120\" height=\"12\" fill=\"#a0784a\"/>\n<text x=\"25\" y=\"189\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"47\" y=\"189\" fill=\"#141815\" text-anchor=\"middle\">½</text><text x=\"115\" y=\"189\" fill=\"#ecebe4\" text-anchor=\"middle\">4</text>\n<text x=\"181\" y=\"189\" fill=\"#ecebe4\">zócalo/cimiento, tipo II (SMIE)</text>\n<text x=\"10\" y=\"208\" fill=\"#ecebe4\" fill-opacity=\"0.8\">Gris = cemento · crema = cal hidratada · café = arena lavada y filosa</text>\n</svg>"
+  },
+  "pt": {
+   "theme": "Pedra e rocha",
+   "title": "A regra 1:1:6: ponha cal na argamassa para paredes de pedra mais secas e consertos mais baratos",
+   "hook": "Hey Ricardo, argamassa de cimento puro é a cola errada para pedra nos trópicos: dura demais, frágil e prende a água na parede. Num ensaio cíclico de 2024, paredes com 1 cimento : 1 cal : 6 areia suportaram a maior carga dos três traços testados (0,55 MPa), fissuraram mais tarde e deformaram mais antes do pico do que as do traço 1:5 só de cimento.",
+   "segments": [
+    {
+     "title": "A junta é um fusível, não uma cola",
+     "text": "Os construtores antigos faziam a argamassa ser o elo fraco de propósito. O guia australiano de patrimônio (2021, David Young) resume em duas regras: a argamassa deve ser MAIS permeável que a pedra, 'para que as paredes respirem pelas juntas e sequem rápido depois da chuva', e deve ser de sacrifício — 'a argamassa deve sempre falhar antes das pedras', porque rejuntar é barato e trocar uma pedra rachada não. Uma argamassa moderna de cimento 1:2 ou 1:3 é, segundo o guia, 'forte, frágil e impermeável demais'. A SPAB (Reino Unido, 2020) explica o dano: a água que entra 'não consegue evaporar pelas juntas' e sai forçada pela face da pedra, onde sais cristalizam e a face descasca. A mesma física a 12°N: na estação chuvosa a parede se enche de água; a junta de cal é o escapamento."
+    },
+    {
+     "title": "Cal em cada saco de cimento: 1 : 1 : 6",
+     "text": "Ramesh e colegas (Minho, 2024) construíram nove paredes de 0,9 × 0,9 m com três argamassas e as empurraram para lá e para cá sob carga vertical: 1:0:5 (só cimento), 1:1:6 e 1:2:9 (cimento : cal : areia em volume). As paredes 1:1:6 tiveram a maior capacidade lateral (0,55 MPa), a fissura mais tardia (0,08% de deriva) e a maior deriva no pico (0,31%); perda de rigidez e energia dissipada foram parecidas nas três. Atenção: eram paredes pequenas de peças regulares, não de pedra bruta. Tradução: nesse ensaio, trocar parte do cimento por cal não perdeu nada no tremor — ganha uma massa mais pegajosa e trabalhável que deixa a parede secar. Use 1:1:6 em paredes de pedra e bloco acima do embasamento. Para fundação e embasamento mantenha o tipo II da SMIE, 1 cimento : ½ cal : 3,4–4,5 areia (75 kg/cm²) — essa parte vive em solo úmido e carrega tudo.",
+     "roi": {
+      "cost": "Por betonada: 1 saco de cimento (C$522,57, SINSA) + ~o mesmo volume de cal hidratada (~10–20 kg, estimativa; a cal hidratada pesa 350–640 g/L segundo o guia). Preço local do saco de cal não encontrado online — pergunte na loja (a cal costuma ser mais barata por kg que o cimento — estimativa).",
+      "result": "Maior capacidade lateral dos 3 traços testados (0,55 MPa) e fissura mais tardia; juntas que respiram e racham antes da pedra",
+      "avoid": "Juntas frágeis que prendem água; faces de pedra descascadas; trincas atravessando as pedras, difíceis de reparar",
+      "verdict": "Faça sempre acima do embasamento"
+     }
+    },
+    {
+     "title": "Pedra encharcada, sol seco, água demais: três jeitos de matar a cal",
+     "text": "A cal endurece devagar retomando CO₂ do ar — precisa ficar úmida, nem molhada nem seca. (1) Pedra seca no sol de Chinandega suga a água da argamassa: o guia avisa 'se o trabalho secar antes da hora, o endurecimento para'; pede molhar antes e cura úmida por pelo menos quatro semanas no rejuntamento. (2) Mas não afogue a pedra: Barr e colegas (2015) viram que molhar arenito 1 minuto (saturado) reduziu a aderência da argamassa de cal em 29%, 17% e 5% para NHL 2, 3,5 e 5. Meta: pedra úmida, sem brilho de água. (3) Nunca 'reamassar com água' — pôr água numa massa que já começou a endurecer é má prática; bata de novo 10 minutos: 'Não ponha água, ponha força.' E cal aérea pura não serve para lugares expostos e sempre molhados: a Historic England nota que argamassas não hidráulicas 'podem falhar' em locais expostos — no Caribe mantenha cimento (ou uma pozolana) no traço."
+    },
+    {
+     "title": "Nepal 2015: só a argamassa não salva uma casa de pedra",
+     "text": "No terremoto de Gorkha de 2015 cerca de meio milhão de casas foram destruídas (Adhikari e D'Ayala 2019, citando NPC 2015). A casa típica: pedra irregular com argamassa de barro, paredes de 400–600 mm em três panos 'sem ligação por pedras passantes'. Em campo a coesão das juntas de barro foi só 0,001137 MPa (Parajuli e Kiyono 2015), e os modelos deram capacidade lateral de 0,12–0,16 g contra tremores de 0,3–0,8 g. A falha principal foi a 'delaminação da parede' — as duas faces se separaram — e casas com faixas horizontais de pedra lavrada tiveram menos trincas. Lição para você: uma argamassa melhor aumenta a coesão, mas o que mantém uma parede de pedra unida num sismo são pedras passantes em cada fiada, cantos amarrados, faixas horizontais e cinta de amarração. A argamassa de cal é parte do sistema, não o sistema — e o ensaio 1:1:6 de Minho não vale para pedra bruta, que é quase toda argamassa."
+    },
+    {
+     "title": "Faça a pasta de cal um dia antes — e um tanque de cal para depois",
+     "text": "Cal hidratada de saco mistura mal direto do saco. Método do guia: encha um balde ⅓ com água, bata a cal até parecer chantilly, deixe descansar e tire a água extra — 'isto é deixar de molho, não extinguir'. No dia seguinte misture com areia SECA, lavada e angulosa usando enxada, picando e socando — 'só virar com a pá não dá boas argamassas'. Adicione o cimento só para o que vai assentar na próxima hora. Investimento inteligente: cave um tanque revestido e guarde pasta de cal maturada — para rejuntar o guia pede pasta maturada pelo menos quatro meses, e a mesma pasta serve para caiação. A mistura a quente (cal virgem extinta direto na areia úmida) dá argamassas pegajosas e ricas em cal que 'aderem bem até a pedra densa', mas chega a 120–140°C — só com óculos, luvas e máscara."
+    }
+   ],
+   "tiers": {
+    "cheap": "Cimento–cal 1:1:6 em volume com cal hidratada de saco deixada de molho um dia antes, areia de rio lavada, juntas cheias, coberto com sacos molhados 7 dias (estimativa de mínimo prático).",
+    "smart": "Dois traços: tipo II 1 : ½ : 3,4–4,5 na fundação e embasamento; 1:1:6 nas paredes acima; pedras molhadas até 'úmidas sem brilho'; juntas raspadas e rejuntadas ~25 mm de fundo (2,5× a largura da junta) com o mesmo traço ou um mais fraco; cura úmida de pelo menos 4 semanas no rejuntamento (guia de patrimônio).",
+    "premium": "Pasta de cal maturada (tanque, ≥4 meses) ou argamassa de cal a quente com pozolana para rejuntar e rebocar pedra exposta, misturada em misturador de pás; cimento-cal só onde a norma exige resistência."
+   },
+   "sites": {
+    "pacific": {
+     "why": "O sol da estação seca é o inimigo: molhe a pedra antes, trabalhe cedo e no fim da tarde, sombra e sacos molhados sobre juntas frescas. 1:1:6 acima do embasamento, tipo II abaixo. Areia de praia proibida (sais) — só areia de rio ou de jazida lavada."
+    },
+    "caribbean": {
+     "why": "Paredes sempre molhadas carbonatam devagar e cal aérea pura pode falhar exposta — mantenha cimento em todo traço (1:1:6, nunca só cal por fora), use o traço mais forte do embasamento (1 : ½ : 4) em tudo abaixo da linha de enchente e nas faces com chuva de vento (Skeptic, critério), proteja o trabalho fresco da chuva nos primeiros dias com plástico afastado da face e conte com beirais profundos para as juntas secarem entre tempestades."
+    }
+   },
+   "safety": "A cal queima a pele: óculos, luvas e manga comprida; tenha água limpa à mão para respingos nos olhos (lavar e depois ao médico). A cal virgem esquenta (120–140°C na mistura a quente, Historic England) e pode cuspir vapor e grumos — nunca se debruce sobre um tanque extinguindo cal; crianças e animais longe. Sismo: a Nicarágua tem ameaça alta; uma argamassa melhor não torna segura uma casa de pedra sem reforço. Paredes portantes de pedra precisam de pedras passantes, cantos amarrados, cinta armada e aprovação de um engenheiro conforme a RNC-07; para casas use pedra só em embasamentos, jardim e muros de divisa (Nepal 2015: a delaminação foi a falha principal).",
+   "steps": [
+    "Deixe a cal hidratada de molho um dia antes: balde ⅓ de água, bater até 'chantilly', descansar, tirar a água extra.",
+    "Peneire e lave a areia; rejeite areia de praia e areia argilosa de reboco (fraca, pouca aderência).",
+    "Meça em volume com um balde ou uma caixa do tamanho do saco de cimento, nunca com pá, e faça primeiro um painel de teste de 1 m (Skeptic): 1 cimento : 1 pasta de cal : 6 areia nas paredes; 1 : ½ : 4 na fundação/embasamento.",
+    "Misture primeiro a pasta de cal com a areia seca, picando e socando com enxada até ficar homogênea (estimativa ~10 minutos; o guia rebate massas duras ≥10 min); o cimento por último, só para o que assenta em uma hora.",
+    "Molhe as pedras para ficarem úmidas sem brilho; nunca assente sobre pedra encharcada ou quente de sol.",
+    "Assente com leitos cheios e juntas verticais cheias; ponha uma pedra passante atravessando a parede a cada ~1 m em cada fiada (estimativa; a regra do muro seco da semana 2 era a cada 90 cm).",
+    "Raspe as juntas ~2,5× a largura (≈25 mm para juntas de 10 mm) e rejunte rente ou levemente rebaixado com caimento — nada de junta funda que segura água.",
+    "Cura: sombra + sacos molhados, borrifar manhã e tarde por pelo menos 7 dias (estimativa; rejuntamento: pelo menos 4 semanas, guia de patrimônio); não trabalhar com chuva forte nem sol do meio-dia."
+   ],
+   "materials": [
+    {
+     "name": "Cal hidratada em saco",
+     "cost": "Preço na Nicarágua não encontrado online nesta rodada — perguntar na loja; pesa 350–640 g/L (guia de patrimônio)",
+     "life": "Juntas de cal duram décadas e podem ser rejuntadas (estimativa)",
+     "use": "De molho até virar pasta, traço 1:1:6 com cimento e areia; caiação"
+    },
+    {
+     "name": "Cimento cinza (Cemex Canal 42,5 kg)",
+     "cost": "C$522,57 o saco (SINSA, 2026-12-05)",
+     "life": "Indefinido depois de curado; o saco dura pouco na umidade (estimativa: usar em semanas)",
+     "use": "Pequena parte do traço para resistência inicial e durabilidade em local úmido"
+    },
+    {
+     "name": "Areia lavada e angulosa de rio ou jazida",
+     "cost": "Preço local não encontrado — perguntar ao fornecedor",
+     "life": "—",
+     "use": "Areia grossa bem graduada dá argamassa forte e que respira; areia argilosa dá argamassa fraca (guia)"
+    },
+    {
+     "name": "Cal virgem para tanque de pasta / mistura a quente",
+     "cost": "Preço não encontrado; confirmar se é vendida na Nicarágua",
+     "life": "A pasta melhora com o tempo sob água (guia: ≥4 meses para rejuntar)",
+     "use": "Argamassa premium de rejuntamento, reboco e caiação"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Restos de um antigo forno de cal tipo 'pudding-pie' (Buxton, Reino Unido): as fazendas queimavam o próprio calcário aqui para a argamassa dos pedreiros."
+    },
+    {
+     "caption": "Casas coloniais em Granada, Nicarágua: alvenaria nicaraguense da época colonial, da tradição da argamassa de cal; repare como telhados e beirais protegem as paredes."
+    },
+    {
+     "caption": "Um forno de cal industrial construído em 1816 (segundo a página da foto) (Burgess Park, Londres): o calcário queimado virava cal virgem, depois pasta e argamassa — o que hoje você compra como saco de cal hidratada."
+    },
+    {
+     "caption": "Um forno de cal de pedra perto de Mousen, Northumberland: esses fornos antigos eram de pedra, tipicamente assentada com argamassa de cal — uma estrutura que resistiu a gerações de chuva."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Rejuntar um muro de pedra com argamassa de cal (em espanhol)"
+    },
+    {
+     "t": "Receita antiga de mistura quente para alvenaria de pedra e cal (em espanhol)"
+    },
+    {
+     "t": "Como extinguir cal virgem pelo método tradicional para obter pasta de cal (em espanhol)"
+    },
+    {
+     "t": "Cal em pó: hidratar para fazer pasta de cal (em espanhol)"
+    },
+    {
+     "t": "Como misturar argamassa de cal para rejuntar muros de pedra (em inglês)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,Helvetica,sans-serif\" font-size=\"7.5\">\n<rect width=\"360\" height=\"220\" fill=\"#141815\"/>\n<text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"700\">Junta de argamassa: cal vs cimento duro</text>\n<text x=\"90\" y=\"32\" fill=\"#6fbf73\" text-anchor=\"middle\" font-weight=\"700\">Junta de cal</text>\n<text x=\"270\" y=\"32\" fill=\"#d9774a\" text-anchor=\"middle\" font-weight=\"700\">Junta de cimento duro</text>\n<rect x=\"30\" y=\"40\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"30\" y=\"80\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"30\" y=\"74\" width=\"120\" height=\"6\" fill=\"#e8e2c8\"/>\n<rect x=\"210\" y=\"40\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"210\" y=\"80\" width=\"120\" height=\"34\" fill=\"#4a4f47\" stroke=\"#ecebe4\"/>\n<rect x=\"210\" y=\"74\" width=\"120\" height=\"6\" fill=\"#9a9a96\"/>\n<path d=\"M150 77 q12 -6 22 -16\" stroke=\"#6fbf73\" stroke-width=\"1.6\" fill=\"none\"/>\n<path d=\"M150 77 q12 4 22 14\" stroke=\"#6fbf73\" stroke-width=\"1.6\" fill=\"none\"/>\n<text x=\"34\" y=\"126\" fill=\"#6fbf73\">a parede seca pela junta</text>\n<path d=\"M330 55 q12 -4 18 -14\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/>\n<path d=\"M330 97 q12 4 18 14\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/>\n<text x=\"214\" y=\"126\" fill=\"#d9774a\">a água sai pela pedra</text>\n<text x=\"34\" y=\"136\" fill=\"#ecebe4\">junta = de sacrifício, mais fraca que a pedra</text>\n<line x1=\"10\" y1=\"140\" x2=\"350\" y2=\"140\" stroke=\"#ecebe4\" stroke-opacity=\"0.3\"/>\n<text x=\"10\" y=\"155\" fill=\"#ecebe4\" font-weight=\"700\">Traços por volume (cimento : cal : areia)</text>\n<rect x=\"10\" y=\"162\" width=\"30\" height=\"12\" fill=\"#9a9a96\"/><rect x=\"40\" y=\"162\" width=\"30\" height=\"12\" fill=\"#e8e2c8\"/><rect x=\"70\" y=\"162\" width=\"180\" height=\"12\" fill=\"#a0784a\"/>\n<text x=\"25\" y=\"171\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"55\" y=\"171\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"171\" fill=\"#ecebe4\" text-anchor=\"middle\">6</text>\n<text x=\"256\" y=\"171\" fill=\"#6fbf73\">paredes (Ramesh '24)</text>\n<rect x=\"10\" y=\"180\" width=\"30\" height=\"12\" fill=\"#9a9a96\"/><rect x=\"40\" y=\"180\" width=\"15\" height=\"12\" fill=\"#e8e2c8\"/><rect x=\"55\" y=\"180\" width=\"120\" height=\"12\" fill=\"#a0784a\"/>\n<text x=\"25\" y=\"189\" fill=\"#141815\" text-anchor=\"middle\">1</text><text x=\"47\" y=\"189\" fill=\"#141815\" text-anchor=\"middle\">½</text><text x=\"115\" y=\"189\" fill=\"#ecebe4\" text-anchor=\"middle\">4</text>\n<text x=\"181\" y=\"189\" fill=\"#ecebe4\">embasamento/fundação, tipo II (SMIE)</text>\n<text x=\"10\" y=\"208\" fill=\"#ecebe4\" fill-opacity=\"0.8\">Cinza = cimento · creme = cal hidratada · marrom = areia lavada e angulosa</text>\n</svg>"
+  }
+ }
+}

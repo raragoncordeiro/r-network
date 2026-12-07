@@ -5,7 +5,7 @@ Current week: **2** (starts Sat 2026-12-05)
 | Week | Theme | Daily lesson ideas | Status |
 |---|---|---|---|
 | 1 | Wood: doors & furniture | Door treatment & sealing → Nicaraguan species → drying → joinery that survives humidity → finishes | ✅ done (weekly 2026-12-04) |
-| 2 | Stone & rock | Dry-stone walls → stone plinths → lime mortar → stone floors → sealing | ▶ current (dry-stone walls 2026-12-04; stone plinths 2026-12-05; next: lime mortar) |
+| 2 | Stone & rock | Dry-stone walls → stone plinths → lime mortar → stone floors → sealing | ▶ current (dry-stone walls 2026-12-04; stone plinths 2026-12-05; lime mortar 2026-12-07; next: stone floors) |
 | 3 | Tropical furniture | Couch frame → outdoor table → beds → shelving → fabrics that resist mold | |
 | 4 | Roofs & ventilation | Pitch for heavy rain → overhangs → insulation under zinc → high vents → gutters | |
 | 5 | Lot layout & house form | Sun/wind orientation → L-shaped & courtyard plans → zones → avoiding McMansions | |
