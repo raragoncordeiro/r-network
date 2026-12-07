@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "market_updated": "2026-12-05T09:22:30.123Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
@@ -90,126 +90,161 @@
  },
  "picks": [
   {
-   "id": "33343014",
+   "id": "31363321",
    "section": "deals",
-   "loc": "Ciudad Managua",
-   "price": 389000,
-   "m2": 520,
-   "bd": 5,
-   "ba": 4,
-   "sel": "Karina Cruz Habed",
-   "exact_copies": [
-    "32778181"
-   ],
+   "loc": "Villa Fontana",
+   "price": 280000,
+   "m2": 360,
+   "bd": 4,
+   "ba": 2.5,
+   "sel": "ADMINSA INMOBILIARIA",
+   "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 8,
    "cluster_price_range": [
-    389000,
-    389000
+    280000,
+    280000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "32524831",
+   "id": "32524017",
    "section": "deals",
-   "loc": "San Juan del Sur",
-   "price": 189000,
-   "m2": 229,
+   "loc": "Las Colinas",
+   "price": 195000,
+   "m2": 260,
    "bd": 4,
-   "ba": 2.5,
-   "sel": "Santa Lucía Real Estate",
+   "ba": 4,
+   "sel": "Total Realty",
    "exact_copies": [
-    "33339585"
+    "32556470",
+    "33318153"
    ],
    "near_same_loc": [
     {
-     "id": "33339585",
-     "price": 189000,
-     "m2": 229,
+     "id": "33318153",
+     "price": 195000,
+     "m2": 260,
      "bd": 4,
-     "ba": 2,
-     "loc": "San Juan del Sur",
-     "sel": "Valentina",
+     "ba": 4,
+     "loc": "Las Colinas",
+     "sel": "Aurora Bienes Raices",
      "same_loc": true,
-     "fs": "2026-12-03"
+     "fs": "2026-11-30"
     }
    ],
-   "near_other_loc": 0,
+   "near_other_loc": 39,
    "cluster_price_range": [
-    189000,
-    189000
+    195000,
+    195000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "32598830",
+   "id": "33089372",
    "section": "orphanage",
-   "loc": "Colonia Centroamérica",
-   "price": 120000,
-   "m2": 314.9,
-   "bd": 10,
-   "ba": 3,
-   "sel": "REAL ESTATE AGENT Bienes Raices",
+   "loc": "León",
+   "price": 250000,
+   "m2": 400,
+   "bd": 9,
+   "ba": 6,
+   "sel": "Aurora Leon Realty",
    "exact_copies": [],
    "near_same_loc": [],
-   "near_other_loc": 1,
+   "near_other_loc": 0,
    "cluster_price_range": [
-    120000,
-    120000
+    250000,
+    250000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "33188836",
+   "id": "33089435",
    "section": "orphanage",
-   "loc": "Managua",
-   "price": 90000,
-   "m2": 193.87,
+   "loc": "León",
+   "price": 199000,
+   "m2": null,
+   "bd": 8,
+   "ba": 5,
+   "sel": "Aurora Leon Realty",
+   "exact_copies": [],
+   "near_same_loc": [],
+   "near_other_loc": 0,
+   "cluster_price_range": [
+    199000,
+    199000
+   ],
+   "is_cheapest_copy": true
+  },
+  {
+   "id": "23688864",
+   "section": "orphanage",
+   "loc": "Veracruz",
+   "price": 140000,
+   "m2": 500,
    "bd": 6,
-   "ba": 4,
-   "sel": "Dora Astacio Team",
+   "ba": 5.5,
+   "sel": "BMD Real Estate Nicaragua C.A",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    90000,
-    90000
+    140000,
+    140000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "29421673",
+   "id": "33217639",
    "section": "fincas",
-   "loc": "Carretera Sur",
-   "price": 216000,
-   "m2": 800000,
+   "loc": "Río San Juan",
+   "price": 353800,
+   "m2": 405267.47,
    "bd": null,
    "ba": null,
-   "sel": "Aurora Bienes Raices",
+   "sel": "n n",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    216000,
-    216000
+    353800,
+    353800
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "22387409",
+   "id": "32847097",
    "section": "fincas",
-   "loc": "Acoyapa",
-   "price": 2000,
-   "m2": 3500000,
+   "loc": "Nagarote",
+   "price": 71250,
+   "m2": 105000,
    "bd": null,
    "ba": null,
-   "sel": "Kw Bienes Raices",
+   "sel": "RE/MAX NICARAGUA",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    2000,
-    2000
+    71250,
+    71250
+   ],
+   "is_cheapest_copy": true
+  },
+  {
+   "id": "30036873",
+   "section": "fincas",
+   "loc": "San Francisco Libre",
+   "price": 1221000,
+   "m2": 3108000,
+   "bd": null,
+   "ba": null,
+   "sel": "Bolsa Inmobiliaria de Nicaragua Bolsanica.com",
+   "exact_copies": [],
+   "near_same_loc": [],
+   "near_other_loc": 0,
+   "cluster_price_range": [
+    1221000,
+    1221000
    ],
    "is_cheapest_copy": true
   }

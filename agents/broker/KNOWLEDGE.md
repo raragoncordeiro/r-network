@@ -20,6 +20,7 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-05: mass exits reverse — Solórzano's 302 'exits' of Dec 4 came back next day (301 same ids), after Carlos Ramos did the same Dec 3→4. Today 272 of 312 exits came from sellers left with ≤1 listing (ALIANZA 66, Vida Zeledón 25, Alberto Evans 25…); only ≈40 exits came from sellers still active — use that as the 'real sales' proxy and confirm portfolio exits on day 2. [data/market.json, pulled.json]
 - 2026-12-05: asking prices don't move day to day — Santo Domingo $1,180/m², Villa Fontana $1,228, Las Colinas $1,022, Carretera a Masaya $931, Carretera Sur $840, Bolonia $715 identical in all 6 snapshots Nov 30–Dec 5; 6 cuts vs 12 raises on Dec 5. Discounts happen off-portal (R's Galerías sale closed at ask). [data/history.json]
 - 2026-12-04: some ads put the price PER MANZANA in the price field (Acoyapa 500.9 mz shows p=$2,000 = "U$2,000/mz"); 5 such ads sit in the 100+ mz band and pull its median from ≈$3,060 to $2,620/mz. Before using a finca band, drop/re-read fincas with total price < $20k. [data/market.json, Inspector]
+- 2026-12-07: the robot can skip days (no run Dec 6–7; market.json stuck at Dec 5 09:22 UTC). When the snapshot is stale: say so in hook/market/watch, don't re-feature picks, and treat the next snapshot as a 3-day diff (new/exits/cuts accumulate). Week Nov 30 → Dec 5: casas $/m² +0.2%, terrenos median +2.1%, house rents +3.0% — asking prices are flat week to week. [data/history.json]
 
 ## Barrios to watch
 - 2026-12-01 gross rent yield (median rent ×12 ÷ median ask, estimate): Carretera a Masaya 10.2%, Carretera Sur 8.1%, Veracruz 7.9%, Las Colinas ~7.2–7.4%, Villa Fontana 6.9%, Santo Domingo ~6.0%; San Juan del Sur 2.2% (only 7 house rentals). Bolonia 19% is distorted — houses there rent as offices. [data/market.json]
@@ -32,6 +33,9 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 
 - 2026-12-05: Carretera a Masaya km 13 (Lomas de Monteverde / Esquipulas side) is its own tier: 4–5 bd houses of 360–400 m² ask $160–175k (≥5 posts), vs $210–215k median for 4 bd along the whole road. A km-13 house at $165k is the local price, not a deal. Lomas del Valle is filed as 'Santo Domingo' but asks $140–300k. [data/market.json, Inspector]
 - 2026-12-05: Bolonia big houses — 5+ bd Bolonia/Tiscapa median ask $250k (n=27 deduped, $30.8k/bedroom); low tier 6–7 bd $160–185k; 9–13 bd houses $135–250k exist (ex-guesthouses/offices). QuieroCasa comps: Bosques de Bolonia 4 bd 392 m² $280k ($715/m²), Bolonia 3 bd 300 m² $175k, 4 bd 388 m² $330k. [data/market.json; quierocasa.com qc7176, qc6890, qc6324]
+- 2026-12-07: Las Colinas has a condo/townhouse tier: 200–330 m² houses in condominio/residencial ask a median $941/m² (n=6) vs $1,022 for all same-size houses (n=48); 4/4 townhouses ask $192–196k. Compare Las Colinas condo picks against that tier. Villa Fontana 3-bd median ask $265k (n=43), 4-bd $420k (n=41); older 'classic' VF houses sit at $235–280k. [data/market.json]
+- 2026-12-07: km 13 Carretera a Masaya tier confirmed as ≥3 distinct houses (386 m² KW/Altiorum pair = 1 house, Edmundo 396 m² ×6, KW 380 m², Luxor 361 m²) at $160–175k; small km-13 houses (85–100 m²) $70–90k. Use it as the comp, not the road-wide median. [data/market.json, PREP]
+- 2026-12-07: León center has a hostel/hotel stock for big layouts: 6+ bd houses median $29.2k per bedroom (n=23), Aurora León Realty lists 9–10 bd hostels at $240–270k. Veracruz 5+ bd ≈$40k/bedroom (n=7). [data/market.json]
 
 ## Fincas (price per manzana, water, regions)
 - 2026-12-01: $/manzana falls hard with size — median <5 mz $65.2k (n=64), 5–20 mz $26.1k (n=55), 20–100 mz $10.1k (n=42), 100+ mz $2,977 (n=31). Always compare fincas within a size band, not the raw municipio median. [data/market.json]
@@ -63,6 +67,7 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 
 ## Macro (rates, C$/US$, remittances)
 - 2026-12-04: R reports a bank financing a $280k house at 8.5% (issue #5). La Prensa 2026-11-26: bank rates falling for most credit lines (article unreadable from my run; figure to confirm in BCN/SIBOIF tables).
+- 2026-12-07 (Monday macro): official rate C$36.6243/US$, crawl 0% in 2026 and again 0% for 2027 (BCN, Nov 27–28 2026 — La Prensa, Revista EyN). TRM 5.75% held Sept 3, 2026 (BCN). Remittances: IDB est. $6.199B in 2025 (+18.2%, ≈30% of GDP); BCN stopped monthly remittance reports in April 2025; Q1 2026 +7.5% y/y (IDB via Infobae). Mortgages fell to 9.43% of bank loans (Dec 2025) from 10.88% (Dec 2024) (BCN indicadores). USD mortgage % by bank still not found; Ficohsa USD mortgages float on SOFR. Links in PREP.md / 2026-12-07.json.
 
 ## What R likes / dislikes (from his ratings)
 

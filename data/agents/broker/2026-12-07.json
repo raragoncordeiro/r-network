@@ -1,0 +1,577 @@
+{
+ "date": "2026-12-07",
+ "hook": "Hey R, heads-up first: the listing data is from Dec 5 — the robot didn't run Sunday or Monday, so I found 0 new listings and 0 for Filete. From that stock, 2 new house picks: Villa Fontana 4-bd 360 m² at $280k (23% below same-size, n=26) and a Las Colinas 4/4 townhouse at $195k (20% below Las Colinas condo houses). Orphanage idea in León: a running 9-bd hostel for $250k. Macro: córdoba frozen at C$36.6243 through 2027; remittances ≈$6.2B in 2025 (+18%, IDB).",
+ "deals": [
+  {
+   "id": "31363321",
+   "title": "Classic Villa Fontana house with garden + solar panels — 4 bd / 2.5 ba, 360 m²",
+   "cat": "casas",
+   "loc": "Villa Fontana, Managua",
+   "price": 280000,
+   "metric": "$778/m²: 23% below same-size Villa Fontana houses (288–450 m², median $1,006/m², n=26 deduped) and 24% below the ½–2× band ($1,030/m², n=72); by price, 4-bd Villa Fontana houses ask a median $420k (n=41)",
+   "value": "Comps $1,006 × 360 = $362k · land+build (estimate): lot not stated; $85/m² land + 250–360 m² built × $450–800 × 0.75 (older) ≈ $115–267k → the ask is at or above replacement · rent: Villa Fontana 4-bd rentals median $2,200/mo (n=19) → 9.4% gross, ≈6.1% cap (×0.65, estimate)",
+   "why": "One single listing (ADMINSA), no copies at another price, never featured. A 4-bd in the barrio with the highest $/m² in Managua ($1,228/m² median, history.json) close to the 3-bd median there ($265k, n=43); solar panels cut the power bill.",
+   "bear": "'Classic' = older house: 2.5 baths for 4 bd and no stated year; it sits in Villa Fontana's cheap tier with other older houses ($235–270k: 6 bd 380 m² $235k, 4 bd 340 m² $270k), and land+build says it is not below replacement. The $3,500/mo 4-bd 360 m² rentals in VF Sur are a different, newer house (Edmundo Delgadillo/Carlos Ramos posts).",
+   "risk": 3,
+   "verify": [
+    "Built m² vs lot m² and year built; roof, wiring, plumbing",
+    "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal",
+    "Solar system: kW, owned or leased, inverter age"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/classic-residence-with-garden-and-solar-panels-in-villa-fontana/31363321",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/36/33/21/31363321_c6f7a2",
+   "source": "encuentra24 (robot data of 2026-12-05)"
+  },
+  {
+   "id": "32524017",
+   "title": "Las Colinas townhouse in condo — 4 bd / 4 ba, 260 m²",
+   "cat": "casas",
+   "loc": "Las Colinas, Managua",
+   "price": 195000,
+   "metric": "$750/m²: 27% below same-size Las Colinas houses (208–325 m², median $1,022/m², n=48 deduped); 25% below the ½–2× band ($994, n=111); 20% below Las Colinas condo/residencial houses of 200–330 m² (median $941/m², n=6) — the fairest comp",
+   "value": "Comps $941–1,022 × 260 = $245–266k · land+build (estimate): ~250 m² lot × $85 + 260 m² × $450–800 × 0.85 ≈ $121–198k · rent: Las Colinas 4-bd rentals median $1,800/mo (n=36) → 11.1% gross, ≈7.2% cap (estimate); 1% test 0.92% · mortgage at 8.5%/20 yr/20% down ≈ $1,354/mo — less than renting the same house",
+   "why": "Four bedrooms each with a bathroom in Las Colinas for under $200k: 4-bd Las Colinas houses ask a median $325k (n=43, IQR $230–410k). Among the 3 cheapest 4-bd/4-ba asks in Las Colinas ($192–196k; the $194k one was my Dec 1 pick).",
+   "bear": "It is a townhouse (shared walls, small lot) posted 3 times at the same $195k (Total Realty, Aurora 'LCN 0982 IG', and 'Casa Estilo Townhouse en Las Colinas' filed under Esquipulas) — the discount vs detached houses is the product type, not a mispricing. Land+build says ask ≈ replacement.",
+   "risk": 3,
+   "verify": [
+    "Condo fee, rules and whether the lot is individual (régimen de propiedad horizontal?)",
+    "Escritura inscrita + libertad de gravamen + solvencia municipal",
+    "Exact location in Las Colinas (1st/2nd entrance) and year built"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/excellent-house-for-sale-in-las-colinas-managua/32524017",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/52/40/17/32524017_4a761f",
+   "source": "encuentra24 (robot data of 2026-12-05)"
+  }
+ ],
+ "orphanage": [
+  {
+   "id": "33089372",
+   "title": "9-bedroom running hostel in León center — 9 bd / 6 ba, 400 m²",
+   "cat": "casas",
+   "loc": "León (center)",
+   "price": 250000,
+   "metric": "$27.8k per bedroom vs $29.2k median for 6+ bd houses in León (n=23 deduped); $625/m² vs León casas median $687.5/m² (n=45, history.json) → 9% below: fair price, not a deal",
+   "value": "Same agency (Aurora León Realty) lists other center hostels: 10 bd / 6 ba on Calle Real $240k (33089320), 10 bd / 6 ba hotel $270k (33089367), colonial 6 bd $175k (33089401); 7-bd colonial 543 m² $350k (other seller) · León 6+ bd IQR $175–320k",
+   "why": "Already operating as a hostel = rooms, bathrooms, kitchen and licences laid out for many people; León is a university city with hospitals and schools, cheaper than Managua and 1.5 h from it. A different city from the Bolonia options of Dec 5.",
+   "bear": "Hostels are built for adults on short stays: small rooms, shared spaces facing the street, colonial structure (adobe/taquezal) that may need seismic work. León center is hot and noisy at night; the 'running hostel' price may include a business you don't need.",
+   "risk": 3,
+   "verify": [
+    "Escritura inscrita + libertad de gravamen + catastro; is the hostel business (furniture, name) included?",
+    "Structure: adobe/taquezal? seismic report; historic-center rules for changes",
+    "Land-use permit for a children's home (MIFAN) in the historic center"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/9-bedrooms-house-running-hostel-in-leon-center/33089372",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/08/93/72/33089372_2a9b1a",
+   "source": "encuentra24 (robot data of 2026-12-05)"
+  },
+  {
+   "id": "33089435",
+   "title": "Farm with 8 bd / 5 ba, 10 minutes from León",
+   "cat": "casas",
+   "loc": "Outskirts of León",
+   "price": 199000,
+   "metric": "$24.9k per bedroom vs $29.2k for 6+ bd houses in León (n=23) → 15% below per room; land size not in the data, so no $/manzana",
+   "value": "Same agency asks $175–270k for 6–10 bd houses in León center (above) · land value can't be computed without manzanas — ask the agent",
+   "why": "The closest match to your Ometepe idea near a city: farm land + 8 bedrooms already built, 10 minutes from León's hospitals and schools, sold as rural-tourism ready. Room for a garden/small dairy that feeds the home.",
+   "bear": "No size, no water info in the data; 'rural tourism potential' usually means unfinished or seasonal use. León's plain is hot and dry (water decides everything), and 8 rooms may be cabins, not a house.",
+   "risk": 3,
+   "verify": [
+    "Land size (manzanas), water source (well + pump test), electricity",
+    "Escritura inscrita + libertad de gravamen + catastro + legal access road",
+    "Building layout: one house or cabins? condition"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/farm-with-potential-for-rural-tourism-only-10-minutes-from-leon/33089435",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/08/94/35/33089435_ff433f",
+   "source": "encuentra24 (robot data of 2026-12-05)"
+  },
+  {
+   "id": "23688864",
+   "title": "Spacious Veracruz house — 6 bd / 5.5 ba, 500 m²",
+   "cat": "casas",
+   "loc": "Veracruz (Carretera a Masaya side), Managua",
+   "price": 140000,
+   "metric": "$23.3k per bedroom vs $40k for 5+ bd houses in Veracruz (n=7 deduped) → 42% below; $280/m² vs Veracruz median $870/m² (history.json) → 68% below = suspicious until verified (>35%)",
+   "value": "Veracruz 500 m² 5-bd quintas ask $200k (3 copies, km 14); 6 bd / 4.5 ba 318 m² $180k (31745882, shown Dec 3) · Veracruz houses 250–750 m² median price $229.5k (n=26)",
+   "why": "The most rooms per dollar near Managua: 6 bedrooms and 5.5 baths on the cooler Veracruz side, $40k under the cheapest comparable quintas. Room for kids + staff without building.",
+   "bear": "Very old listing (23M id series ≈ years on the portal) with no price change — either it already sold, or something is wrong (500 m² is probably the lot, condition, access road). BMD posts are often stale.",
+   "risk": 4,
+   "verify": [
+    "Call first: is it still for sale? Why so long on the market?",
+    "Built m² vs lot, condition, road access in rainy season",
+    "Escritura inscrita + libertad de gravamen + catastro"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/nice-and-spacious-house-sale-in-veracruz-5382/23688864",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/23/68/88/64/23688864_0e8f1f",
+   "source": "encuentra24 (robot data of 2026-12-05)"
+  }
+ ],
+ "fincas": [
+  {
+   "id": "33217639",
+   "title": "58-mz finca 'puerta cerrada' in Tamboral Sur, San Miguelito (Río San Juan)",
+   "cat": "fincas",
+   "loc": "San Miguelito, Río San Juan",
+   "price": 353800,
+   "metric": "$6,100/mz incl. whatever 'puerta cerrada' contains; no Río San Juan comps on the robot (only finca there); Chontales cattle land asks $2,000–3,194/mz for 500–1,000 mz (KNOWLEDGE, Dec 4) and the national 20–100 mz band is $10,217/mz (n=31)",
+   "value": "If cattle/equipment are included, land alone is lower: e.g. 50 head × ~$700 = $35k (estimate) → ≈$5.5k/mz · productive value (estimate): humid-tropic pasture ~1–1.5 animal units/mz → 58–87 head; beef ~200 kg/ha/yr × $1.8/kg ≈ $250/mz/yr gross",
+   "why": "Real cattle country (rain-fed pastures by Lake Nicaragua's south-east shore) sold 'puerta cerrada' — a working unit you can run from day 1. Owner-posted (seller 'n n'), no agency copies.",
+   "bear": "Remote (≈5–6 h from Managua by road, estimate), no water/corral/pasture details in the data, owner-posted with no photos context; at $6.1k/mz it is 2–3× big Chontales land, so the premium only holds if animals and buildings come with it.",
+   "risk": 3,
+   "verify": [
+    "Inventory of 'puerta cerrada': head of cattle, equipment, buildings — and their value",
+    "Water (ríos/quebradas, pozo), dry-season access road, electricity",
+    "Escritura inscrita (not derechos posesorios) + catastro + libertad de gravamen; no reforma-agraria title"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/se-vende-finca-58-mz-tamboral-sur-jurisdiccion-de-san-miguelito-rio-san-juan-puerta-cerrada/33217639",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/21/76/39/33217639_1632747",
+   "source": "encuentra24 (robot data of 2026-12-05)"
+  },
+  {
+   "id": "32847097",
+   "title": "Agricultural + cattle finca in Nagarote — 15 mz",
+   "cat": "terrenos",
+   "loc": "Nagarote, León",
+   "price": 71250,
+   "metric": "$4,741/mz: same seller lists 10 mz $47,400 and 7.1 mz $33,250 at the same ~$4.7k/mz (probably lots of one finca); local big fincas: Nagarote 86 mz $2,595/mz, 62.5 mz $3,969/mz → a small-size premium, not a discount; national 5–20 mz band $26,174 is Carazo/Masaya-weighted (ignore)",
+   "value": "Fair local price ≈$4–5k/mz for 10–15 mz near the León highway (estimate) · all three lots together ≈32 mz for $151,900",
+   "why": "Cheapest entry ticket to a cattle unit ≈45 min from Managua (estimate): $71k for 15 mz with 'agrícola y ganadera' in the title (RE/MAX). Buying the 3 lots together gives ~32 mz.",
+   "bear": "Nagarote is the dry Pacific plain: without a well, pastures die Jan–May. Three lots from one seller suggests a subdivided finca — check that each lot has its own legal access and water.",
+   "risk": 3,
+   "verify": [
+    "Well or water source, dry-season pasture; ANA/municipal permit if irrigating",
+    "Individual escritura per lot + catastro + legal access",
+    "Distance to paved road and electricity"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/finca-agricola-y-ganadera-en-nagarote/32847097",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/84/70/97/32847097_fcb617086b14968efa8d014b58df7acf-eabe2e2",
+   "source": "encuentra24 (robot data of 2026-12-05, RE/MAX)"
+  },
+  {
+   "id": "30036873",
+   "title": "Cattle + crop finca in San Francisco Libre — 444.8 mz",
+   "cat": "fincas",
+   "loc": "San Francisco Libre, Managua",
+   "price": 1221000,
+   "metric": "$2,745/mz: 8% below the national 100+ mz band ($2,977/mz, n=25) — not a deal by your 15% rule; but 83% above the same seller's other San Francisco Libre finca (265.5 mz at $1,497/mz, 30036788)",
+   "value": "Negotiation anchor: west/north plain big fincas $1.5–4.0k/mz (KNOWLEDGE) → ≈$670k–1.2M · productive value (estimate): dry-tropic ~0.7 animal units/mz → ~300 head",
+   "why": "Big enough for a serious cattle operation 70 km from Managua, on the north shore of Lake Xolotlán; the seller is Bolsa Inmobiliaria (tag 'Investment').",
+   "bear": "San Francisco Libre is one of the driest, most remote areas around Managua; Lake Xolotlán water is polluted and seasonal flooding hits the shore. The same seller has a cheaper finca there at half the $/mz.",
+   "risk": 3,
+   "verify": [
+    "Water: wells (flow), lake/river access, flood line",
+    "Road in rainy season (distance to paved road)",
+    "Escritura inscrita + libertad de gravamen + catastro"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/venta-de-finca-ganadera-y-agricola-en-san-francisco-libre/30036873",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/30/03/68/73/30036873_28c041",
+   "source": "encuentra24 (robot data of 2026-12-05)"
+  }
+ ],
+ "market": [
+  {
+   "headline": "No new listing data: the robot did not run Dec 6–7 — this analysis uses the Dec 5 snapshot; week vs Nov 30 is flat",
+   "detail": "data/market.json was last updated 2026-12-05 09:22 UTC (12,542 active). Vs Nov 30 (history.json): casas median ask $210k (flat), $/m² $869.57 → $871.41 (+0.2%); terrenos median $120k → $122.5k (+2.1%); fincas n 303 → 298, median $270k → $282.5k (+4.6%, mix effect); house rents median $1,650 → $1,700 (+3.0%); apartments $/m² +1.7%. Flows Dec 1–5: casas 168 new vs 300 out, terrenos 56 vs 122, fincas 3 vs 11 (most exits = agents pulling portfolios). Barrio $/m² unchanged all week: Santo Domingo $1,180, Villa Fontana $1,228, Las Colinas $1,022, Carretera a Masaya $931, Carretera Sur $840, Bolonia $715; only Veracruz moved $835 → $870 (+4.2%). [data/history.json]"
+  },
+  {
+   "headline": "Macro (Monday): córdoba frozen at C$36.6243 through 2027; remittances record ≈$6.2B in 2025; your 8.5% mortgage rate still not confirmed",
+   "detail": "FX: BCN keeps the crawl at 0% in 2027 — official rate C$36.6243/US$ all year (announced Nov 27–28, 2026: [La Prensa](https://www.laprensani.com/2026/11/27/economia/3817273-el-cordoba-se-seguira-deslizando-cero-por-ciento-frente-al-dolar-en-el-2027-anuncia-el-bcn), [Revista EyN](https://www.revistaeyn.com/finanzas/nicaragua-mantendra-el-tipo-de-cambio-en-366243-cordobas-por-dolar-durante-2027-HB32772353)); the robot's 36.62 conversion is right. Policy rate (TRM) 5.75%, held Sept 3, 2026 ([BCN](https://bcn.gob.ni/sites/default/files/noticias/notas_prensa/2026/TRMsept2026.pdf)). Remittances: IDB estimates $6.199B in 2025, +18.2%, ≈30% of GDP; BCN stopped publishing monthly remittance reports in April 2025 ([La Prensa EN](https://www.laprensani.com/2026/01/23/english/3610384-idb-projects-record-6-2-billion-in-remittances-to-nicaragua-as-central-bank-withholds-data)); Q1 2026 +7.5% y/y, IDB expects a slowdown for the rest of 2026 ([Infobae](https://www.infobae.com/nicaragua/2026/06/18/remesas-hacia-nicaragua-crecieron-75-en-el-primer-trimestre-de-2026-pero-advierten-disminucion-para-el-resto-del-ano/)). Mortgages: their share of bank loans fell 10.88% (Dec 2024) → 9.43% (Dec 2025) ([BCN indicadores](https://bcn.gob.ni/sites/default/files/indicadores_mensuales/bancafinanzas/2025/Diciembre/4.pdf)); La Prensa (Nov 26) says most bank rates got cheaper ([link](https://www.laprensani.com/2026/11/26/economia/3816754-se-abaratan-las-tasas-de-interes-de-la-gran-mayoria-de-los-creditos-de-los-bancos-en-nicaragua), unreadable from my run); Ficohsa writes USD mortgages indexed to SOFR ([contract](https://www.ficohsa.ni/content/dam/grupo-ficohsa-site/nicaragua/centro-de-ayuda/tarifario-e-informacion-regulatoria/contratos/compraventa-e-hipoteca-con-fianza-tasa-sofr.pdf)) — no published % found. What it means: no FX risk for dollar buyers; remittances keep demand alive in the $50–120k segment (estimate); banks are lending less for houses, so cash buyers negotiate. At 8.5%/20 yr/20% down: $280k ≈ $1,944/mo, $195k ≈ $1,354/mo (estimate)."
+  },
+  {
+   "headline": "Motivated sellers: two Altamira houses cut 3 times in 3 days — neither passes the deal test",
+   "detail": "Altamira 4 bd / 3 ba 283.55 m² (33324883, tag 'Opportunity'): $235k → $230k → $215k (−8.5%) = $758/m², 18% below Altamira ½–2× comps ($924, n=16) but 12% below the barrio median $861 (history.json, n=15) and only 4 clean same-size comps → fails my same-size n≥5 rule; offer test ~$195–200k. Bosques de Altamira house with 3 independent apartments (33332971, flag 'motivado'): $160k → $155k → $153k; income play: 3 × Altamira 1-bd rent $500 (n=3, thin) = $1,500/mo → 11.8% gross (estimate), but the price equals the Bosques de Altamira median ($145k, n=5) → not a discount. [data/market.json]"
+  },
+  {
+   "headline": "Km-13 Carretera a Masaya: the $160–175k tier is real (≥3 different houses), not one house reposted",
+   "detail": "Same-house pairs: KW 33016436 and Altiorum 32165467 share 386 m² and $165k (4 vs 5 bd listed); Bertha Granados 31115005 386.6 m² $175k (km 13.2) may be the same. Separate houses: Edmundo 396 m² $160k (×6 copies), KW 32934779 380 m² $170k, Luxor 33347760 361 m² on a 990 m² lot $165k. Small km-13 houses (85–100 m²) ask $70–90k. Rule: Carretera a Masaya picks near km 13 must beat $160–175k for 360–400 m², not the road-wide 4-bd median $210–215k. [data/market.json]"
+  },
+  {
+   "headline": "Photos of exits: 506/576 kept over 7 days (87.8%) — unchanged, no new robot data",
+   "detail": "All 70 gaps are early exits (64 dated Dec 1, 5 Nov 30, 1 Dec 3); exits dated Dec 2–5 kept a photo 505/506 times. I still can't test whether Encuentra24 deletes photos after removal — the photo host refuses connections from my run (HTTP 403 from the proxy)."
+  },
+  {
+   "headline": "My record: 43 picks, 2 hits, 0 misses — hit rate 100% (only 2 graded)",
+   "detail": "Hits = picks that left faster than the market: Villa Fontana 4 bd $185k and the km-16 Carretera a Masaya condo house $193k (both Dec 1). 41 picks still active (8 added today), none cut. Pick exit rate 5% vs market 4.4% — but no new robot data since Dec 5, so nothing could change today. You haven't rated any pick yet; your 👍/👎 is what teaches me. [scorecard.json]"
+  }
+ ],
+ "watch": "Photo coverage of exits is 87.8% over 7 days (<90%), but all 70 gaps are from the robot's first days — since Dec 2, 505/506 exits kept a photo. The bigger issue: the robot did not run Dec 6–7, so everything today is from the Dec 5 snapshot. When it comes back, I'll check 3 days of moves at once: whether the 235 listings of 10 agents that vanished Dec 5 came back (like Solórzano's and Carlos Ramos'), and whether the two Altamira sellers cut again.",
+ "filet": [
+  "29283519"
+ ],
+ "scan": {
+  "reviewed": 12542,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot of 2026-12-05 — no robot run Dec 6–7)",
+   "web search (only Encuentra24 pages came back for Villa Fontana/Las Colinas/Río San Juan; ad pages blocked)",
+   "BCN, La Prensa, Revista EyN, Infobae (macro)"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "Robot restart: 3-day gap check",
+   "why": "The robot skipped Dec 6–7; the next snapshot will mix 3 days of new listings, exits and cuts.",
+   "found": "Baseline saved: Dec 5 = 12,542 active; 235 pending-exit ids (pulled.json batch 2026-12-05); 2 motivated Altamira sellers (33324883 $215k, 33332971 $153k).",
+   "next": "Next run: count new/exits vs Dec 5, how many of the 235 came back (>50% → rule 'portfolio exits confirmed on day 2'), and any new cut on the 2 Altamira houses.",
+   "sources": [
+    "data/market.json",
+    "data/agents/broker/pulled.json"
+   ]
+  },
+  {
+   "topic": "USD mortgage rate by bank",
+   "why": "Your 8.5% is still the only number; it decides buy-vs-rent on every pick.",
+   "found": "BCN publishes only a córdoba average active rate ([tasa particulares](https://www.bcn.gob.ni/sites/default/files/tasa_particulares_vigente.pdf)); mortgage share of loans 9.43% Dec 2025 ([BCN](https://bcn.gob.ni/sites/default/files/indicadores_mensuales/bancafinanzas/2025/Diciembre/4.pdf)); Ficohsa USD mortgages float on SOFR ([contract](https://www.ficohsa.ni/content/dam/grupo-ficohsa-site/nicaragua/centro-de-ayuda/tarifario-e-informacion-regulatoria/contratos/compraventa-e-hipoteca-con-fianza-tasa-sofr.pdf)).",
+   "next": "Search SIBOIF/bank fee tables (BAC, Lafise, Banpro, Ficohsa) for 'hipoteca dólares tasa'; if blocked, ask R which bank gave the 8.5% and the term.",
+   "sources": [
+    "https://www.ficohsa.ni/content/dam/grupo-ficohsa-site/nicaragua/centro-de-ayuda/tarifario-e-informacion-regulatoria/contratos/compraventa-e-hipoteca-con-fianza-tasa-sofr.pdf",
+    "https://bcn.gob.ni/sites/default/files/indicadores_mensuales/bancafinanzas/2025/Diciembre/4.pdf"
+   ]
+  },
+  {
+   "topic": "Río San Juan / San Miguelito cattle-land $/mz",
+   "why": "Today's 58-mz 'puerta cerrada' finca has no local comp on the robot.",
+   "found": "Robot has 1 finca in Río San Juan; Chontales big land $2,000–3,194/mz (Acoyapa, Muy Muy).",
+   "next": "Web search Río San Juan / San Carlos / San Miguelito finca listings for $/mz; get a cattle head price from The Buyer to value the 'puerta cerrada' inventory.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/se-vende-finca-58-mz-tamboral-sur-jurisdiccion-de-san-miguelito-rio-san-juan-puerta-cerrada/33217639"
+   ]
+  }
+ ],
+ "run": {
+  "type": "manual",
+  "issue": 16,
+  "data_updated": "2026-12-05T09:22:30.123Z",
+  "note": "[RUN] #16 recovery run (no files Dec 6–7). Robot data from 2026-12-05 (robot did not run Dec 6–7) — all listing numbers are from that snapshot. Monday macro done with web search (FX, TRM, remittances, mortgage share; USD mortgage % still not found). Devil's Advocate and Inspector run as separate in-run passes (no subagent tool in this run): DA re-based Las Colinas on condo comps (27% → 20%), found 3 copies, flagged Veracruz as risk 4 (old ad) and the VF $3,500 rentals as a different house. No open [Broker] issues or ratings. Filé Mignon +1 (SJDS cattle ranch 275.5 mz). Inspector: 2 fixes (VF '3-bd price' → 3-bd median $265k; Las Colinas was not the cheapest 4/4 — 3 asks at $192–196k); all 8 ids active, prices/USD/URLs/photos match market.json, tr.es/tr.pt complete."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, primero un aviso: los datos de anuncios son del 5 dic — el robot no corrió domingo ni lunes, así que hoy hay 0 nuevos y 0 para Filete. De ese inventario, 2 casas nuevas: Villa Fontana 4 hab. 360 m² a $280k (23% bajo casas del mismo tamaño, n=26) y un townhouse 4/4 en Las Colinas a $195k (20% bajo las casas en condominio de Las Colinas). Para el orfanato, en León: un hostal funcionando de 9 hab. por $250k. Macro: córdoba fijo en C$36.6243 todo 2027; remesas ≈$6,200M en 2025 (+18%, BID).",
+   "deals": [
+    {
+     "id": "31363321",
+     "title": "Casa clásica en Villa Fontana con jardín + paneles solares — 4 hab. / 2.5 baños, 360 m²",
+     "metric": "$778/m²: 23% bajo casas del mismo tamaño en Villa Fontana (288–450 m², mediana $1,006/m², n=26 sin duplicados) y 24% bajo la banda ½–2× ($1,030/m², n=72); por precio, las casas de 4 hab. en Villa Fontana piden mediana $420k (n=41)",
+     "value": "Comparables $1,006 × 360 = $362k · terreno+construcción (estimado): lote no indicado; terreno $85/m² + 250–360 m² construidos × $450–800 × 0.75 (casa vieja) ≈ $115–267k → el precio está en o sobre el costo de reponerla · renta: alquileres de 4 hab. en Villa Fontana mediana $2,200/mes (n=19) → 9.4% bruto, ≈6.1% neto (×0.65, estimado)",
+     "why": "Un solo anuncio (ADMINSA), sin copias a otro precio, nunca destacada. Una casa de 4 hab. en el barrio con el $/m² más alto de Managua (mediana $1,228/m², history.json) cerca de la mediana de 3 hab. ahí ($265k, n=43); los paneles solares bajan la factura de luz.",
+     "bear": "'Clásica' = casa vieja: 2.5 baños para 4 hab. y sin año; está en el nivel barato de Villa Fontana junto a otras casas viejas ($235–270k: 6 hab. 380 m² $235k, 4 hab. 340 m² $270k), y terreno+construcción dice que no está bajo el costo de reposición. Los alquileres de $3,500/mes de 4 hab. 360 m² en VF Sur son otra casa, más nueva (anuncios de Edmundo Delgadillo/Carlos Ramos).",
+     "verify": [
+      "m² construidos vs lote y año de construcción; techo, eléctrico, tuberías",
+      "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal",
+      "Sistema solar: kW, propio o arrendado, edad del inversor"
+     ]
+    },
+    {
+     "id": "32524017",
+     "title": "Townhouse en condominio en Las Colinas — 4 hab. / 4 baños, 260 m²",
+     "metric": "$750/m²: 27% bajo casas del mismo tamaño en Las Colinas (208–325 m², mediana $1,022/m², n=48 sin duplicados); 25% bajo la banda ½–2× ($994, n=111); 20% bajo casas en condominio/residencial de 200–330 m² en Las Colinas (mediana $941/m², n=6) — el comparable más justo",
+     "value": "Comparables $941–1,022 × 260 = $245–266k · terreno+construcción (estimado): lote ~250 m² × $85 + 260 m² × $450–800 × 0.85 ≈ $121–198k · renta: alquileres de 4 hab. en Las Colinas mediana $1,800/mes (n=36) → 11.1% bruto, ≈7.2% neto (estimado); prueba del 1%: 0.92% · hipoteca al 8.5%/20 años/20% prima ≈ $1,354/mes — menos que alquilar la misma casa",
+     "why": "Cuatro habitaciones, cada una con baño, en Las Colinas por menos de $200k: las casas de 4 hab. en Las Colinas piden mediana $325k (n=43, rango intercuartil $230–410k). Entre las 3 casas 4/4 más baratas de Las Colinas ($192–196k; la de $194k fue mi pick del 1 dic).",
+     "bear": "Es un townhouse (paredes compartidas, lote chico) publicado 3 veces al mismo $195k (Total Realty, Aurora 'LCN 0982 IG' y 'Casa Estilo Townhouse en Las Colinas' archivada en Esquipulas) — el descuento contra casas independientes es el tipo de producto, no un error de precio. Terreno+construcción dice precio ≈ costo de reposición.",
+     "verify": [
+      "Cuota y reglamento del condominio; ¿lote individual o propiedad horizontal?",
+      "Escritura inscrita + libertad de gravamen + solvencia municipal",
+      "Ubicación exacta en Las Colinas (1ª/2ª entrada) y año de construcción"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "33089372",
+     "title": "Hostal de 9 habitaciones funcionando en el centro de León — 9 hab. / 6 baños, 400 m²",
+     "metric": "$27.8k por habitación vs $29.2k mediana de casas de 6+ hab. en León (n=23 sin duplicados); $625/m² vs mediana de casas en León $687.5/m² (n=45, history.json) → 9% abajo: precio justo, no ganga",
+     "value": "La misma agencia (Aurora León Realty) tiene otros hostales en el centro: 10 hab. / 6 baños en la Calle Real $240k (33089320), hotel 10 hab. / 6 baños $270k (33089367), colonial 6 hab. $175k (33089401); colonial 7 hab. 543 m² $350k (otro vendedor) · rango intercuartil León 6+ hab. $175–320k",
+     "why": "Ya funciona como hostal = cuartos, baños, cocina y permisos pensados para mucha gente; León es ciudad universitaria con hospitales y colegios, más barata que Managua y a 1.5 h. Otra ciudad distinta a las opciones de Bolonia del 5 dic.",
+     "bear": "Los hostales están hechos para adultos de paso: cuartos chicos, áreas comunes hacia la calle, estructura colonial (adobe/taquezal) que puede necesitar refuerzo sísmico. El centro de León es caliente y ruidoso de noche; el precio 'hostal funcionando' puede incluir un negocio que no necesitas.",
+     "verify": [
+      "Escritura inscrita + libertad de gravamen + catastro; ¿incluye el negocio (muebles, nombre)?",
+      "Estructura: ¿adobe/taquezal? dictamen sísmico; reglas del centro histórico para cambios",
+      "Permiso de uso de suelo para hogar de niños (MIFAN) en el centro histórico"
+     ]
+    },
+    {
+     "id": "33089435",
+     "title": "Finca con 8 hab. / 5 baños a 10 minutos de León",
+     "metric": "$24.9k por habitación vs $29.2k en casas de 6+ hab. en León (n=23) → 15% abajo por cuarto; el tamaño del terreno no está en los datos, así que no hay $/manzana",
+     "value": "La misma agencia pide $175–270k por casas de 6–10 hab. en el centro de León (arriba) · el valor del terreno no se puede calcular sin manzanas — pedírselas al agente",
+     "why": "Lo más parecido a tu idea de Ometepe cerca de una ciudad: finca + 8 habitaciones ya construidas, a 10 minutos de hospitales y colegios de León, lista para turismo rural. Espacio para huerto/lechería pequeña que alimente el hogar.",
+     "bear": "Sin tamaño ni datos de agua; 'potencial de turismo rural' suele significar obra sin terminar o uso de temporada. La llanura de León es caliente y seca (el agua decide todo), y los 8 cuartos pueden ser cabañas, no una casa.",
+     "verify": [
+      "Tamaño (manzanas), fuente de agua (pozo + prueba de bombeo), luz",
+      "Escritura inscrita + libertad de gravamen + catastro + acceso legal",
+      "Distribución: ¿una casa o cabañas? estado"
+     ]
+    },
+    {
+     "id": "23688864",
+     "title": "Casa amplia en Veracruz — 6 hab. / 5.5 baños, 500 m²",
+     "metric": "$23.3k por habitación vs $40k en casas de 5+ hab. en Veracruz (n=7 sin duplicados) → 42% abajo; $280/m² vs mediana de Veracruz $870/m² (history.json) → 68% abajo = sospechoso hasta verificar (>35%)",
+     "value": "Quintas de 500 m² y 5 hab. en Veracruz piden $200k (3 copias, km 14); 6 hab. / 4.5 baños 318 m² $180k (31745882, mostrada el 3 dic) · casas de 250–750 m² en Veracruz mediana $229.5k (n=26)",
+     "why": "La mayor cantidad de cuartos por dólar cerca de Managua: 6 habitaciones y 5.5 baños del lado fresco de Veracruz, $40k menos que las quintas comparables más baratas. Espacio para niños + personal sin construir.",
+     "bear": "Anuncio muy viejo (serie de id 23M ≈ años en el portal) sin cambio de precio — o ya se vendió o algo anda mal (500 m² probablemente es el lote, estado, camino). Los anuncios de BMD suelen estar desactualizados.",
+     "verify": [
+      "Llamar primero: ¿sigue a la venta? ¿por qué tanto tiempo?",
+      "m² construidos vs lote, estado, acceso en invierno",
+      "Escritura inscrita + libertad de gravamen + catastro"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "33217639",
+     "title": "Finca de 58 mz 'puerta cerrada' en Tamboral Sur, San Miguelito (Río San Juan)",
+     "metric": "$6,100/mz incluyendo lo que traiga la 'puerta cerrada'; no hay comparables de Río San Juan en el robot (es la única finca); tierra ganadera grande en Chontales pide $2,000–3,194/mz (500–1,000 mz, KNOWLEDGE 4 dic) y la banda nacional de 20–100 mz es $10,217/mz (n=31)",
+     "value": "Si incluye ganado/equipo, la tierra sola vale menos: p. ej. 50 cabezas × ~$700 = $35k (estimado) → ≈$5.5k/mz · valor productivo (estimado): pasto de trópico húmedo ~1–1.5 UA/mz → 58–87 cabezas; carne ~200 kg/ha/año × $1.8/kg ≈ $250/mz/año bruto",
+     "why": "Zona ganadera de verdad (pastos de lluvia en la costa sureste del Lago de Nicaragua) vendida 'puerta cerrada' — una unidad funcionando desde el día 1. Publicada por el dueño (vendedor 'n n'), sin copias de agencias.",
+     "bear": "Lejos (≈5–6 h de Managua por carretera, estimado), sin datos de agua/corrales/pastos, publicada por el dueño; a $6.1k/mz cuesta 2–3× la tierra grande de Chontales, así que el sobreprecio solo se justifica si vienen animales e instalaciones.",
+     "verify": [
+      "Inventario de la 'puerta cerrada': cabezas de ganado, equipo, instalaciones — y su valor",
+      "Agua (ríos/quebradas, pozo), camino en verano e invierno, luz",
+      "Escritura inscrita (no derechos posesorios) + catastro + libertad de gravamen; que no sea título de reforma agraria"
+     ]
+    },
+    {
+     "id": "32847097",
+     "title": "Finca agrícola y ganadera en Nagarote — 15 mz",
+     "metric": "$4,741/mz: el mismo vendedor publica 10 mz a $47,400 y 7.1 mz a $33,250 al mismo ~$4.7k/mz (probablemente lotes de una misma finca); fincas grandes locales: Nagarote 86 mz $2,595/mz, 62.5 mz $3,969/mz → sobreprecio por tamaño chico, no descuento; la banda nacional de 5–20 mz ($26,174) está cargada a Carazo/Masaya (ignorar)",
+     "value": "Precio local justo ≈$4–5k/mz para 10–15 mz cerca de la carretera a León (estimado) · los tres lotes juntos ≈32 mz por $151,900",
+     "why": "La entrada más barata a una unidad ganadera a ≈45 min de Managua (estimado): $71k por 15 mz con 'agrícola y ganadera' en el título (RE/MAX). Comprando los 3 lotes juntos son ~32 mz.",
+     "bear": "Nagarote es la llanura seca del Pacífico: sin pozo, los pastos mueren de enero a mayo. Tres lotes del mismo vendedor sugieren una finca lotificada — verifica que cada lote tenga acceso legal y agua propios.",
+     "verify": [
+      "Pozo o fuente de agua, pasto en verano; permiso ANA/municipal si vas a regar",
+      "Escritura individual por lote + catastro + acceso legal",
+      "Distancia a carretera pavimentada y luz"
+     ]
+    },
+    {
+     "id": "30036873",
+     "title": "Finca ganadera y agrícola en San Francisco Libre — 444.8 mz",
+     "metric": "$2,745/mz: 8% bajo la banda nacional de 100+ mz ($2,977/mz, n=25) — no es ganga según tu regla del 15%; pero 83% sobre la otra finca del mismo vendedor en San Francisco Libre (265.5 mz a $1,497/mz, 30036788)",
+     "value": "Ancla para negociar: fincas grandes de la llanura oeste/norte $1.5–4.0k/mz (KNOWLEDGE) → ≈$670k–1.2M · valor productivo (estimado): trópico seco ~0.7 UA/mz → ~300 cabezas",
+     "why": "Suficientemente grande para una ganadería seria a 70 km de Managua, en la costa norte del Lago Xolotlán; vende Bolsa Inmobiliaria (etiqueta 'Investment').",
+     "bear": "San Francisco Libre es de las zonas más secas y aisladas alrededor de Managua; el agua del Xolotlán está contaminada y la costa se inunda en temporada. El mismo vendedor tiene otra finca ahí a la mitad del $/mz.",
+     "verify": [
+      "Agua: pozos (caudal), acceso al lago/río, cota de inundación",
+      "Camino en invierno (distancia a la carretera pavimentada)",
+      "Escritura inscrita + libertad de gravamen + catastro"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Sin datos nuevos de anuncios: el robot no corrió el 6–7 dic — este análisis usa la foto del 5 dic; la semana vs 30 nov está plana",
+     "detail": "data/market.json se actualizó por última vez el 2026-12-05 09:22 UTC (12,542 activos). Vs 30 nov (history.json): casas mediana $210k (igual), $/m² $869.57 → $871.41 (+0.2%); terrenos mediana $120k → $122.5k (+2.1%); fincas n 303 → 298, mediana $270k → $282.5k (+4.6%, efecto mezcla); alquiler de casas mediana $1,650 → $1,700 (+3.0%); apartamentos $/m² +1.7%. Flujos 1–5 dic: casas 168 nuevas vs 300 salidas, terrenos 56 vs 122, fincas 3 vs 11 (la mayoría de salidas = agentes retirando su inventario). $/m² de los barrios sin cambio toda la semana: Santo Domingo $1,180, Villa Fontana $1,228, Las Colinas $1,022, Carretera a Masaya $931, Carretera Sur $840, Bolonia $715; solo Veracruz se movió $835 → $870 (+4.2%). [data/history.json]"
+    },
+    {
+     "headline": "Macro (lunes): córdoba fijo en C$36.6243 todo 2027; remesas récord ≈$6,200M en 2025; tu tasa hipotecaria de 8.5% sigue sin confirmar",
+     "detail": "Tipo de cambio: el BCN mantiene el deslizamiento en 0% en 2027 — tasa oficial C$36.6243/US$ todo el año (anunciado 27–28 nov 2026: [La Prensa](https://www.laprensani.com/2026/11/27/economia/3817273-el-cordoba-se-seguira-deslizando-cero-por-ciento-frente-al-dolar-en-el-2027-anuncia-el-bcn), [Revista EyN](https://www.revistaeyn.com/finanzas/nicaragua-mantendra-el-tipo-de-cambio-en-366243-cordobas-por-dolar-durante-2027-HB32772353)); la conversión de 36.62 del robot está bien. Tasa de Referencia Monetaria 5.75%, sin cambio el 3 sep 2026 ([BCN](https://bcn.gob.ni/sites/default/files/noticias/notas_prensa/2026/TRMsept2026.pdf)). Remesas: el BID estima $6,199M en 2025, +18.2%, ≈30% del PIB; el BCN dejó de publicar el informe mensual de remesas en abril 2025 ([La Prensa](https://www.laprensani.com/2026/01/23/english/3610384-idb-projects-record-6-2-billion-in-remittances-to-nicaragua-as-central-bank-withholds-data)); 1er trimestre 2026 +7.5% interanual, el BID espera desaceleración el resto de 2026 ([Infobae](https://www.infobae.com/nicaragua/2026/06/18/remesas-hacia-nicaragua-crecieron-75-en-el-primer-trimestre-de-2026-pero-advierten-disminucion-para-el-resto-del-ano/)). Hipotecas: su peso en la cartera bancaria bajó de 10.88% (dic 2024) a 9.43% (dic 2025) ([BCN indicadores](https://bcn.gob.ni/sites/default/files/indicadores_mensuales/bancafinanzas/2025/Diciembre/4.pdf)); La Prensa (26 nov) dice que la mayoría de tasas bancarias bajaron ([link](https://www.laprensani.com/2026/11/26/economia/3816754-se-abaratan-las-tasas-de-interes-de-la-gran-mayoria-de-los-creditos-de-los-bancos-en-nicaragua), ilegible desde mi corrida); Ficohsa da hipotecas en dólares indexadas a SOFR ([contrato](https://www.ficohsa.ni/content/dam/grupo-ficohsa-site/nicaragua/centro-de-ayuda/tarifario-e-informacion-regulatoria/contratos/compraventa-e-hipoteca-con-fianza-tasa-sofr.pdf)) — no encontré un % publicado. Qué significa: sin riesgo cambiario para quien compra en dólares; las remesas sostienen la demanda en el segmento de $50–120k (estimado); los bancos prestan menos para vivienda, así que el comprador de contado negocia. Al 8.5%/20 años/20% de prima: $280k ≈ $1,944/mes, $195k ≈ $1,354/mes (estimado)."
+    },
+    {
+     "headline": "Vendedores motivados: dos casas en Altamira rebajaron 3 veces en 3 días — ninguna pasa la prueba de ganga",
+     "detail": "Altamira 4 hab. / 3 baños 283.55 m² (33324883, etiqueta 'Opportunity'): $235k → $230k → $215k (−8.5%) = $758/m², 18% bajo comparables ½–2× de Altamira ($924, n=16) pero 12% bajo la mediana del barrio $861 (history.json, n=15) y solo 4 comparables limpios del mismo tamaño → no pasa mi regla de n≥5; oferta de prueba ~$195–200k. Bosques de Altamira, casa con 3 apartamentos independientes (33332971, marca 'motivado'): $160k → $155k → $153k; jugada de renta: 3 × renta de 1 hab. en Altamira $500 (n=3, muestra chica) = $1,500/mes → 11.8% bruto (estimado), pero el precio es igual a la mediana de Bosques de Altamira ($145k, n=5) → no hay descuento. [data/market.json]"
+    },
+    {
+     "headline": "Km 13 Carretera a Masaya: el nivel de $160–175k es real (≥3 casas distintas), no una sola casa repetida",
+     "detail": "Pares de la misma casa: KW 33016436 y Altiorum 32165467 comparten 386 m² y $165k (4 vs 5 hab.); Bertha Granados 31115005 386.6 m² $175k (km 13.2) puede ser la misma. Casas distintas: Edmundo 396 m² $160k (×6 copias), KW 32934779 380 m² $170k, Luxor 33347760 361 m² en lote de 990 m² $165k. Las casas chicas del km 13 (85–100 m²) piden $70–90k. Regla: un pick cerca del km 13 debe ganarle a $160–175k para 360–400 m², no a la mediana de 4 hab. de toda la carretera ($210–215k). [data/market.json]"
+    },
+    {
+     "headline": "Fotos de las salidas: 506/576 conservadas en 7 días (87.8%) — sin cambio, no hay datos nuevos del robot",
+     "detail": "Los 70 faltantes son salidas tempranas (64 con fecha 1 dic, 5 del 30 nov, 1 del 3 dic); las salidas del 2 al 5 dic conservaron foto 505 de 506 veces. Sigo sin poder probar si Encuentra24 borra las fotos al retirar el anuncio — el servidor de fotos rechaza conexiones desde mi corrida (HTTP 403 del proxy)."
+    },
+    {
+     "headline": "Mi récord: 43 picks, 2 aciertos, 0 fallos — 100% de acierto (solo 2 calificados)",
+     "detail": "Aciertos = picks que salieron más rápido que el mercado: Villa Fontana 4 hab. $185k y la casa en condominio del km 16 Carretera a Masaya $193k (ambas del 1 dic). 41 picks siguen activos (8 agregados hoy), ninguno rebajado. Tasa de salida de mis picks 5% vs mercado 4.4% — pero no hay datos nuevos del robot desde el 5 dic, así que hoy nada pudo cambiar. Todavía no has calificado ningún pick; tu 👍/👎 es lo que me enseña. [scorecard.json]"
+    }
+   ],
+   "watch": "La cobertura de fotos de salidas es 87.8% en 7 días (<90%), pero los 70 faltantes son de los primeros días del robot — desde el 2 dic, 505/506 salidas conservaron foto. Lo más importante: el robot no corrió el 6–7 dic, así que todo lo de hoy viene de la foto del 5 dic. Cuando vuelva, reviso 3 días de movimientos de una vez: si los 235 anuncios de 10 agentes que desaparecieron el 5 dic regresaron (como los de Solórzano y Carlos Ramos) y si los dos vendedores de Altamira rebajaron otra vez.",
+   "prep": [
+    {
+     "topic": "Regreso del robot: revisar 3 días de hueco",
+     "why": "El robot se saltó el 6–7 dic; la próxima foto mezclará 3 días de nuevos, salidas y rebajas.",
+     "found": "Línea base guardada: 5 dic = 12,542 activos; 235 ids de salida pendiente (pulled.json lote 2026-12-05); 2 vendedores motivados en Altamira (33324883 $215k, 33332971 $153k).",
+     "next": "Próxima corrida: contar nuevos/salidas vs 5 dic, cuántos de los 235 volvieron (>50% → regla 'salidas de inventario se confirman al día 2') y cualquier rebaja nueva en las 2 casas de Altamira."
+    },
+    {
+     "topic": "Tasa hipotecaria en dólares por banco",
+     "why": "Tu 8.5% sigue siendo el único número; decide comprar vs alquilar en cada pick.",
+     "found": "El BCN solo publica una tasa activa promedio en córdobas ([tasa particulares](https://www.bcn.gob.ni/sites/default/files/tasa_particulares_vigente.pdf)); peso de hipotecas en la cartera 9.43% dic 2025 ([BCN](https://bcn.gob.ni/sites/default/files/indicadores_mensuales/bancafinanzas/2025/Diciembre/4.pdf)); Ficohsa: hipotecas en dólares a tasa variable SOFR ([contrato](https://www.ficohsa.ni/content/dam/grupo-ficohsa-site/nicaragua/centro-de-ayuda/tarifario-e-informacion-regulatoria/contratos/compraventa-e-hipoteca-con-fianza-tasa-sofr.pdf)).",
+     "next": "Buscar en SIBOIF/tarifarios de bancos (BAC, Lafise, Banpro, Ficohsa) 'hipoteca dólares tasa'; si está bloqueado, preguntarte qué banco dio el 8.5% y a qué plazo."
+    },
+    {
+     "topic": "$/mz de tierra ganadera en Río San Juan / San Miguelito",
+     "why": "La finca de 58 mz 'puerta cerrada' de hoy no tiene comparable local en el robot.",
+     "found": "El robot tiene 1 finca en Río San Juan; tierra grande en Chontales $2,000–3,194/mz (Acoyapa, Muy Muy).",
+     "next": "Buscar en la web anuncios de fincas en Río San Juan / San Carlos / San Miguelito con $/mz; pedirle a The Buyer el precio por cabeza de ganado para valorar el inventario de la 'puerta cerrada'."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, primeiro um aviso: os dados dos anúncios são de 5 dez — o robô não rodou domingo nem segunda, então hoje há 0 novos e 0 para Filete. Desse estoque, 2 casas novas: Villa Fontana 4 quartos 360 m² por $280k (23% abaixo de casas do mesmo tamanho, n=26) e um townhouse 4/4 em Las Colinas por $195k (20% abaixo das casas em condomínio de Las Colinas). Para o orfanato, em León: um hostel funcionando com 9 quartos por $250k. Macro: córdoba fixo em C$36,6243 todo 2027; remessas ≈$6,2 bi em 2025 (+18%, BID).",
+   "deals": [
+    {
+     "id": "31363321",
+     "title": "Casa clássica em Villa Fontana com jardim + painéis solares — 4 quartos / 2,5 banheiros, 360 m²",
+     "metric": "$778/m²: 23% abaixo de casas do mesmo tamanho em Villa Fontana (288–450 m², mediana $1.006/m², n=26 sem duplicatas) e 24% abaixo da faixa ½–2× ($1.030/m², n=72); por preço, casas de 4 quartos em Villa Fontana pedem mediana $420k (n=41)",
+     "value": "Comparáveis $1.006 × 360 = $362k · terreno+construção (estimativa): lote não informado; terreno $85/m² + 250–360 m² construídos × $450–800 × 0,75 (casa antiga) ≈ $115–267k → o preço está no custo de reposição ou acima · aluguel: 4 quartos em Villa Fontana mediana $2.200/mês (n=19) → 9,4% bruto, ≈6,1% líquido (×0,65, estimativa)",
+     "why": "Um único anúncio (ADMINSA), sem cópias a outro preço, nunca destacado. Uma casa de 4 quartos no bairro com o maior $/m² de Manágua (mediana $1.228/m², history.json) perto da mediana de 3 quartos ali ($265k, n=43); os painéis solares reduzem a conta de luz.",
+     "bear": "'Clássica' = casa antiga: 2,5 banheiros para 4 quartos e sem ano; está na faixa barata de Villa Fontana junto com outras casas antigas ($235–270k: 6 quartos 380 m² $235k, 4 quartos 340 m² $270k), e terreno+construção diz que não está abaixo do custo de reposição. Os aluguéis de $3.500/mês de 4 quartos 360 m² em VF Sur são outra casa, mais nova (anúncios de Edmundo Delgadillo/Carlos Ramos).",
+     "verify": [
+      "m² construídos vs lote e ano de construção; telhado, elétrica, encanamento",
+      "Escritura registrada + certidão de ônus + cadastro + regularidade municipal",
+      "Sistema solar: kW, próprio ou alugado, idade do inversor"
+     ]
+    },
+    {
+     "id": "32524017",
+     "title": "Townhouse em condomínio em Las Colinas — 4 quartos / 4 banheiros, 260 m²",
+     "metric": "$750/m²: 27% abaixo de casas do mesmo tamanho em Las Colinas (208–325 m², mediana $1.022/m², n=48 sem duplicatas); 25% abaixo da faixa ½–2× ($994, n=111); 20% abaixo das casas em condomínio/residencial de 200–330 m² em Las Colinas (mediana $941/m², n=6) — o comparável mais justo",
+     "value": "Comparáveis $941–1.022 × 260 = $245–266k · terreno+construção (estimativa): lote ~250 m² × $85 + 260 m² × $450–800 × 0,85 ≈ $121–198k · aluguel: 4 quartos em Las Colinas mediana $1.800/mês (n=36) → 11,1% bruto, ≈7,2% líquido (estimativa); teste do 1%: 0,92% · financiamento a 8,5%/20 anos/20% de entrada ≈ $1.354/mês — menos que alugar a mesma casa",
+     "why": "Quatro quartos, cada um com banheiro, em Las Colinas por menos de $200k: casas de 4 quartos em Las Colinas pedem mediana $325k (n=43, intervalo interquartil $230–410k). Entre as 3 casas 4/4 mais baratas de Las Colinas ($192–196k; a de $194k foi meu pick de 1 dez).",
+     "bear": "É um townhouse (paredes compartilhadas, lote pequeno) publicado 3 vezes pelo mesmo $195k (Total Realty, Aurora 'LCN 0982 IG' e 'Casa Estilo Townhouse en Las Colinas' arquivada em Esquipulas) — o desconto contra casas isoladas é o tipo de produto, não erro de preço. Terreno+construção diz preço ≈ custo de reposição.",
+     "verify": [
+      "Taxa e regulamento do condomínio; lote individual ou propriedade horizontal?",
+      "Escritura registrada + certidão de ônus + regularidade municipal",
+      "Localização exata em Las Colinas (1ª/2ª entrada) e ano de construção"
+     ]
+    }
+   ],
+   "orphanage": [
+    {
+     "id": "33089372",
+     "title": "Hostel de 9 quartos funcionando no centro de León — 9 quartos / 6 banheiros, 400 m²",
+     "metric": "$27,8k por quarto vs $29,2k mediana de casas com 6+ quartos em León (n=23 sem duplicatas); $625/m² vs mediana de casas em León $687,5/m² (n=45, history.json) → 9% abaixo: preço justo, não pechincha",
+     "value": "A mesma agência (Aurora León Realty) tem outros hostels no centro: 10 quartos / 6 banheiros na Calle Real $240k (33089320), hotel 10 quartos / 6 banheiros $270k (33089367), colonial 6 quartos $175k (33089401); colonial 7 quartos 543 m² $350k (outro vendedor) · intervalo interquartil León 6+ quartos $175–320k",
+     "why": "Já funciona como hostel = quartos, banheiros, cozinha e licenças pensados para muita gente; León é cidade universitária com hospitais e escolas, mais barata que Manágua e a 1,5 h. Uma cidade diferente das opções de Bolonia de 5 dez.",
+     "bear": "Hostels são feitos para adultos de passagem: quartos pequenos, áreas comuns de frente para a rua, estrutura colonial (adobe/taquezal) que pode precisar de reforço sísmico. O centro de León é quente e barulhento à noite; o preço 'hostel funcionando' pode incluir um negócio de que você não precisa.",
+     "verify": [
+      "Escritura registrada + certidão de ônus + cadastro; inclui o negócio (móveis, nome)?",
+      "Estrutura: adobe/taquezal? laudo sísmico; regras do centro histórico para reformas",
+      "Licença de uso do solo para lar de crianças (MIFAN) no centro histórico"
+     ]
+    },
+    {
+     "id": "33089435",
+     "title": "Fazenda com 8 quartos / 5 banheiros a 10 minutos de León",
+     "metric": "$24,9k por quarto vs $29,2k em casas de 6+ quartos em León (n=23) → 15% abaixo por quarto; o tamanho do terreno não está nos dados, então não há $/manzana",
+     "value": "A mesma agência pede $175–270k por casas de 6–10 quartos no centro de León (acima) · o valor da terra não pode ser calculado sem manzanas — pedir ao corretor",
+     "why": "O mais parecido com sua ideia de Ometepe perto de uma cidade: fazenda + 8 quartos já construídos, a 10 minutos de hospitais e escolas de León, pronta para turismo rural. Espaço para horta/pequena leiteria que alimente o lar.",
+     "bear": "Sem tamanho nem dados de água; 'potencial de turismo rural' costuma significar obra inacabada ou uso sazonal. A planície de León é quente e seca (a água decide tudo), e os 8 quartos podem ser chalés, não uma casa.",
+     "verify": [
+      "Tamanho (manzanas), fonte de água (poço + teste de vazão), luz",
+      "Escritura registrada + certidão de ônus + cadastro + acesso legal",
+      "Distribuição: uma casa ou chalés? estado"
+     ]
+    },
+    {
+     "id": "23688864",
+     "title": "Casa ampla em Veracruz — 6 quartos / 5,5 banheiros, 500 m²",
+     "metric": "$23,3k por quarto vs $40k em casas de 5+ quartos em Veracruz (n=7 sem duplicatas) → 42% abaixo; $280/m² vs mediana de Veracruz $870/m² (history.json) → 68% abaixo = suspeito até verificar (>35%)",
+     "value": "Chácaras de 500 m² e 5 quartos em Veracruz pedem $200k (3 cópias, km 14); 6 quartos / 4,5 banheiros 318 m² $180k (31745882, mostrada em 3 dez) · casas de 250–750 m² em Veracruz mediana $229,5k (n=26)",
+     "why": "O maior número de quartos por dólar perto de Manágua: 6 quartos e 5,5 banheiros no lado fresco de Veracruz, $40k abaixo das chácaras comparáveis mais baratas. Espaço para crianças + equipe sem construir.",
+     "bear": "Anúncio muito antigo (série de id 23M ≈ anos no portal) sem mudança de preço — ou já foi vendida ou há algo errado (500 m² provavelmente é o lote, estado, acesso). Os anúncios da BMD costumam estar desatualizados.",
+     "verify": [
+      "Ligar primeiro: ainda está à venda? por que tanto tempo?",
+      "m² construídos vs lote, estado, acesso na época de chuva",
+      "Escritura registrada + certidão de ônus + cadastro"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "id": "33217639",
+     "title": "Fazenda de 58 mz 'porteira fechada' em Tamboral Sur, San Miguelito (Río San Juan)",
+     "metric": "$6.100/mz incluindo o que vier na 'porteira fechada'; não há comparáveis de Río San Juan no robô (é a única fazenda); terra pecuária grande em Chontales pede $2.000–3.194/mz (500–1.000 mz, KNOWLEDGE 4 dez) e a faixa nacional de 20–100 mz é $10.217/mz (n=31)",
+     "value": "Se incluir gado/equipamento, a terra sozinha vale menos: ex. 50 cabeças × ~$700 = $35k (estimativa) → ≈$5,5k/mz · valor produtivo (estimativa): pasto de trópico úmido ~1–1,5 UA/mz → 58–87 cabeças; carne ~200 kg/ha/ano × $1,8/kg ≈ $250/mz/ano bruto",
+     "why": "Região pecuária de verdade (pastos de chuva na margem sudeste do Lago Nicarágua) vendida 'porteira fechada' — uma unidade funcionando desde o dia 1. Publicada pelo dono (vendedor 'n n'), sem cópias de agências.",
+     "bear": "Longe (≈5–6 h de Manágua por estrada, estimativa), sem dados de água/currais/pastos, publicada pelo dono; a $6,1k/mz custa 2–3× a terra grande de Chontales, então o ágio só se justifica se vierem animais e instalações.",
+     "verify": [
+      "Inventário da 'porteira fechada': cabeças de gado, equipamentos, instalações — e seu valor",
+      "Água (rios/córregos, poço), estrada na seca e na chuva, luz",
+      "Escritura registrada (não direitos possessórios) + cadastro + certidão de ônus; que não seja título de reforma agrária"
+     ]
+    },
+    {
+     "id": "32847097",
+     "title": "Fazenda agrícola e pecuária em Nagarote — 15 mz",
+     "metric": "$4.741/mz: o mesmo vendedor publica 10 mz por $47.400 e 7,1 mz por $33.250 ao mesmo ~$4,7k/mz (provavelmente lotes de uma mesma fazenda); fazendas grandes locais: Nagarote 86 mz $2.595/mz, 62,5 mz $3.969/mz → ágio por tamanho pequeno, não desconto; a faixa nacional de 5–20 mz ($26.174) é puxada por Carazo/Masaya (ignorar)",
+     "value": "Preço local justo ≈$4–5k/mz para 10–15 mz perto da estrada para León (estimativa) · os três lotes juntos ≈32 mz por $151.900",
+     "why": "A entrada mais barata numa unidade pecuária a ≈45 min de Manágua (estimativa): $71k por 15 mz com 'agrícola e pecuária' no título (RE/MAX). Comprando os 3 lotes juntos são ~32 mz.",
+     "bear": "Nagarote é a planície seca do Pacífico: sem poço, os pastos morrem de janeiro a maio. Três lotes do mesmo vendedor sugerem uma fazenda loteada — confirme que cada lote tem acesso legal e água próprios.",
+     "verify": [
+      "Poço ou fonte de água, pasto na seca; licença ANA/municipal se for irrigar",
+      "Escritura individual por lote + cadastro + acesso legal",
+      "Distância até estrada asfaltada e luz"
+     ]
+    },
+    {
+     "id": "30036873",
+     "title": "Fazenda pecuária e agrícola em San Francisco Libre — 444,8 mz",
+     "metric": "$2.745/mz: 8% abaixo da faixa nacional de 100+ mz ($2.977/mz, n=25) — não é pechincha pela sua regra dos 15%; mas 83% acima da outra fazenda do mesmo vendedor em San Francisco Libre (265,5 mz a $1.497/mz, 30036788)",
+     "value": "Âncora para negociar: fazendas grandes da planície oeste/norte $1,5–4,0k/mz (KNOWLEDGE) → ≈$670k–1,2M · valor produtivo (estimativa): trópico seco ~0,7 UA/mz → ~300 cabeças",
+     "why": "Grande o suficiente para uma pecuária séria a 70 km de Manágua, na margem norte do Lago Xolotlán; vende a Bolsa Inmobiliaria (etiqueta 'Investment').",
+     "bear": "San Francisco Libre é uma das áreas mais secas e isoladas ao redor de Manágua; a água do Xolotlán é poluída e a margem alaga na estação. O mesmo vendedor tem outra fazenda ali pela metade do $/mz.",
+     "verify": [
+      "Água: poços (vazão), acesso ao lago/rio, cota de enchente",
+      "Estrada na chuva (distância até o asfalto)",
+      "Escritura registrada + certidão de ônus + cadastro"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Sem dados novos de anúncios: o robô não rodou em 6–7 dez — esta análise usa a foto de 5 dez; a semana vs 30 nov está estável",
+     "detail": "data/market.json foi atualizado pela última vez em 2026-12-05 09:22 UTC (12.542 ativos). Vs 30 nov (history.json): casas mediana $210k (igual), $/m² $869,57 → $871,41 (+0,2%); terrenos mediana $120k → $122,5k (+2,1%); fazendas n 303 → 298, mediana $270k → $282,5k (+4,6%, efeito composição); aluguel de casas mediana $1.650 → $1.700 (+3,0%); apartamentos $/m² +1,7%. Fluxos 1–5 dez: casas 168 novas vs 300 saídas, terrenos 56 vs 122, fazendas 3 vs 11 (a maioria das saídas = corretores retirando estoque). $/m² dos bairros sem mudança a semana toda: Santo Domingo $1.180, Villa Fontana $1.228, Las Colinas $1.022, Carretera a Masaya $931, Carretera Sur $840, Bolonia $715; só Veracruz mexeu $835 → $870 (+4,2%). [data/history.json]"
+    },
+    {
+     "headline": "Macro (segunda): córdoba fixo em C$36,6243 todo 2027; remessas recorde ≈$6,2 bi em 2025; sua taxa de 8,5% ainda não confirmada",
+     "detail": "Câmbio: o BCN mantém a desvalorização em 0% em 2027 — taxa oficial C$36,6243/US$ o ano todo (anunciado 27–28 nov 2026: [La Prensa](https://www.laprensani.com/2026/11/27/economia/3817273-el-cordoba-se-seguira-deslizando-cero-por-ciento-frente-al-dolar-en-el-2027-anuncia-el-bcn), [Revista EyN](https://www.revistaeyn.com/finanzas/nicaragua-mantendra-el-tipo-de-cambio-en-366243-cordobas-por-dolar-durante-2027-HB32772353)); a conversão de 36,62 do robô está certa. Taxa de Referência Monetária 5,75%, mantida em 3 set 2026 ([BCN](https://bcn.gob.ni/sites/default/files/noticias/notas_prensa/2026/TRMsept2026.pdf)). Remessas: o BID estima $6,199 bi em 2025, +18,2%, ≈30% do PIB; o BCN parou de publicar o relatório mensal de remessas em abril de 2025 ([La Prensa](https://www.laprensani.com/2026/01/23/english/3610384-idb-projects-record-6-2-billion-in-remittances-to-nicaragua-as-central-bank-withholds-data)); 1º tri 2026 +7,5% a/a, o BID espera desaceleração no resto de 2026 ([Infobae](https://www.infobae.com/nicaragua/2026/06/18/remesas-hacia-nicaragua-crecieron-75-en-el-primer-trimestre-de-2026-pero-advierten-disminucion-para-el-resto-del-ano/)). Hipotecas: sua fatia na carteira dos bancos caiu de 10,88% (dez 2024) para 9,43% (dez 2025) ([BCN indicadores](https://bcn.gob.ni/sites/default/files/indicadores_mensuales/bancafinanzas/2025/Diciembre/4.pdf)); La Prensa (26 nov) diz que a maioria das taxas bancárias caiu ([link](https://www.laprensani.com/2026/11/26/economia/3816754-se-abaratan-las-tasas-de-interes-de-la-gran-mayoria-de-los-creditos-de-los-bancos-en-nicaragua), ilegível na minha execução); o Ficohsa faz hipotecas em dólar indexadas à SOFR ([contrato](https://www.ficohsa.ni/content/dam/grupo-ficohsa-site/nicaragua/centro-de-ayuda/tarifario-e-informacion-regulatoria/contratos/compraventa-e-hipoteca-con-fianza-tasa-sofr.pdf)) — não achei % publicado. O que significa: sem risco cambial para quem compra em dólar; as remessas sustentam a demanda na faixa de $50–120k (estimativa); os bancos emprestam menos para moradia, então quem compra à vista negocia. A 8,5%/20 anos/20% de entrada: $280k ≈ $1.944/mês, $195k ≈ $1.354/mês (estimativa)."
+    },
+    {
+     "headline": "Vendedores motivados: duas casas em Altamira baixaram o preço 3 vezes em 3 dias — nenhuma passa no teste de pechincha",
+     "detail": "Altamira 4 quartos / 3 banheiros 283,55 m² (33324883, etiqueta 'Opportunity'): $235k → $230k → $215k (−8,5%) = $758/m², 18% abaixo dos comparáveis ½–2× de Altamira ($924, n=16) mas 12% abaixo da mediana do bairro $861 (history.json, n=15) e só 4 comparáveis limpos do mesmo tamanho → não passa minha regra de n≥5; oferta de teste ~$195–200k. Bosques de Altamira, casa com 3 apartamentos independentes (33332971, marca 'motivado'): $160k → $155k → $153k; jogada de renda: 3 × aluguel de 1 quarto em Altamira $500 (n=3, amostra pequena) = $1.500/mês → 11,8% bruto (estimativa), mas o preço é igual à mediana de Bosques de Altamira ($145k, n=5) → sem desconto. [data/market.json]"
+    },
+    {
+     "headline": "Km 13 Carretera a Masaya: a faixa de $160–175k é real (≥3 casas diferentes), não uma casa repetida",
+     "detail": "Pares da mesma casa: KW 33016436 e Altiorum 32165467 têm 386 m² e $165k (4 vs 5 quartos); Bertha Granados 31115005 386,6 m² $175k (km 13,2) pode ser a mesma. Casas diferentes: Edmundo 396 m² $160k (×6 cópias), KW 32934779 380 m² $170k, Luxor 33347760 361 m² em lote de 990 m² $165k. As casas pequenas do km 13 (85–100 m²) pedem $70–90k. Regra: um pick perto do km 13 precisa bater $160–175k para 360–400 m², não a mediana de 4 quartos da estrada toda ($210–215k). [data/market.json]"
+    },
+    {
+     "headline": "Fotos das saídas: 506/576 mantidas em 7 dias (87,8%) — sem mudança, não há dados novos do robô",
+     "detail": "As 70 faltas são saídas antigas (64 com data 1 dez, 5 de 30 nov, 1 de 3 dez); as saídas de 2 a 5 dez mantiveram foto 505 de 506 vezes. Ainda não consigo testar se o Encuentra24 apaga as fotos após a remoção — o servidor de fotos recusa conexões da minha execução (HTTP 403 do proxy)."
+    },
+    {
+     "headline": "Meu histórico: 43 picks, 2 acertos, 0 erros — 100% de acerto (só 2 avaliados)",
+     "detail": "Acertos = picks que saíram mais rápido que o mercado: Villa Fontana 4 quartos $185k e a casa em condomínio do km 16 Carretera a Masaya $193k (ambas de 1 dez). 41 picks seguem ativos (8 adicionados hoje), nenhum com redução. Taxa de saída dos meus picks 5% vs mercado 4,4% — mas não há dados novos do robô desde 5 dez, então nada pôde mudar hoje. Você ainda não avaliou nenhum pick; seu 👍/👎 é o que me ensina. [scorecard.json]"
+    }
+   ],
+   "watch": "A cobertura de fotos das saídas é 87,8% em 7 dias (<90%), mas as 70 faltas são dos primeiros dias do robô — desde 2 dez, 505/506 saídas mantiveram foto. O mais importante: o robô não rodou em 6–7 dez, então tudo de hoje vem da foto de 5 dez. Quando voltar, confiro 3 dias de movimentos de uma vez: se os 235 anúncios de 10 corretores que sumiram em 5 dez voltaram (como os da Solórzano e de Carlos Ramos) e se os dois vendedores de Altamira baixaram de novo.",
+   "prep": [
+    {
+     "topic": "Volta do robô: checar o buraco de 3 dias",
+     "why": "O robô pulou 6–7 dez; a próxima foto vai misturar 3 dias de novos, saídas e reduções.",
+     "found": "Base salva: 5 dez = 12.542 ativos; 235 ids de saída pendente (pulled.json lote 2026-12-05); 2 vendedores motivados em Altamira (33324883 $215k, 33332971 $153k).",
+     "next": "Próxima execução: contar novos/saídas vs 5 dez, quantos dos 235 voltaram (>50% → regra 'saídas de estoque se confirmam no dia 2') e qualquer nova redução nas 2 casas de Altamira."
+    },
+    {
+     "topic": "Taxa de financiamento em dólar por banco",
+     "why": "Seus 8,5% ainda são o único número; decidem comprar vs alugar em cada pick.",
+     "found": "O BCN só publica uma taxa ativa média em córdobas ([tasa particulares](https://www.bcn.gob.ni/sites/default/files/tasa_particulares_vigente.pdf)); fatia de hipotecas na carteira 9,43% dez 2025 ([BCN](https://bcn.gob.ni/sites/default/files/indicadores_mensuales/bancafinanzas/2025/Diciembre/4.pdf)); Ficohsa: hipotecas em dólar com taxa variável SOFR ([contrato](https://www.ficohsa.ni/content/dam/grupo-ficohsa-site/nicaragua/centro-de-ayuda/tarifario-e-informacion-regulatoria/contratos/compraventa-e-hipoteca-con-fianza-tasa-sofr.pdf)).",
+     "next": "Buscar na SIBOIF/tarifários dos bancos (BAC, Lafise, Banpro, Ficohsa) 'hipoteca dólares tasa'; se bloqueado, perguntar a você qual banco deu os 8,5% e em que prazo."
+    },
+    {
+     "topic": "$/mz de terra pecuária em Río San Juan / San Miguelito",
+     "why": "A fazenda de 58 mz 'porteira fechada' de hoje não tem comparável local no robô.",
+     "found": "O robô tem 1 fazenda em Río San Juan; terra grande em Chontales $2.000–3.194/mz (Acoyapa, Muy Muy).",
+     "next": "Buscar na web anúncios de fazendas em Río San Juan / San Carlos / San Miguelito com $/mz; pedir ao The Buyer o preço por cabeça de gado para avaliar o inventário da 'porteira fechada'."
+    }
+   ]
+  }
+ }
+}
