@@ -1,0 +1,723 @@
+{
+ "date": "2026-12-07",
+ "hook": "Hey R, on a worn-out Cerrado pasture producing ~300 kg of beef/ha, lime + phosphorus took it to 395 kg/ha/year — and the double dose to 565 (+170 kg/ha, +43%). Soil test before you buy one more steer.",
+ "papers": [
+  {
+   "title": "Desempenho animal em pastagens de gramíneas recuperadas com diferentes níveis de fertilização",
+   "authors": "Euclides VPB, Macedo MCM, Oliveira MP",
+   "year": 1997,
+   "journal": "Anais da XXXIV Reunião da Sociedade Brasileira de Zootecnia (Juiz de Fora, MG) — Embrapa Gado de Corte",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/318274/1/Desempenho-animal-pastagens-1997.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Campo Grande, MS)",
+   "climate": "tropical",
+   "topic": "soils & pasture fertilization (lime + phosphorus)",
+   "finding": "Degraded pastures (soil pH 5.36, P-Mehlich 1.68 ppm, Al saturation 39%) were ploughed and renovated with five grasses (Colonião, Tobiatã, Tanzânia, Marandu, Basilisk). Each 1.5 ha paddock was split: NF1 = 1.5 t/ha dolomitic lime + 400 kg/ha 0-16-18 + 50 kg/ha FTE; NF2 = 3.0 t + 800 kg + 50 kg. Over 3 years of continuous grazing with Nelore steers (~200 kg), NF2 produced 565 vs 395 kg LW/ha/year and carried 3.3 vs 2.7 steers/ha; before renovation the pastures produced ~300 kg LW/ha. Output fell each year (NF2 670 → 445; NF1 435 → 325 kg/ha) as soil P dropped (7.2 → 4.6 and 5.3 → 3.5 ppm).",
+   "simple": "Worn-out pasture gave ~300 kg beef/ha. Lime + phosphorus raised it to 395 kg/ha/year; double dose to 565 (+43%), mostly by carrying more steers (3.3 vs 2.7/ha). Without maintenance fertilizer, the gain fell every year.",
+   "analogy": "Like a well that was silted up: cleaning it gives water again, but if you never clean it again it slowly fills back up.",
+   "chart": {
+    "type": "bars",
+    "title": "Beef per hectare after pasture recovery",
+    "labels": [
+     "Before (degraded)",
+     "Single dose (NF1)",
+     "Double dose (NF2)"
+    ],
+    "values": [
+     300,
+     395,
+     565
+    ],
+    "unit": "kg live weight/ha/year",
+    "highlight": 2,
+    "note": "source: text of Euclides et al. 1997 (3-year means; 'before' = 300 kg LW/ha cited from Euclides 1994)"
+   },
+   "apply": {
+    "finca": "Soil-test (pH, P, Al) the worst paddock at La Cruz first; if P is very low and Al high, lime + P on one paddock and plan a maintenance dose every 1–2 years.",
+    "dairy": "",
+    "broker": "When valuing a farm, a soil test showing low P and high Al means the pasture needs lime + P before it carries cattle — price that in.",
+    "msc": "Classic dose-response: gain per ha rises mainly through stocking rate, and the effect decays as soil P falls — model it as a declining annual return."
+   },
+   "links": [
+    "Agrees with da Silva 2026 (N on Brachiaria): fertilizer raises beef per hectare mainly by carrying more animals, not by faster gain per animal.",
+    "First lime + phosphorus paper in the notebook — fills the 'liming/P not covered' gap under Soils."
+   ],
+   "quiz": [
+    {
+     "q": "How much beef per hectare per year did the double lime + P dose give vs the single dose?",
+     "options": [
+      "565 vs 395 kg",
+      "300 vs 280 kg",
+      "900 vs 400 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why did production fall from year 1 to year 3?",
+     "options": [
+      "The steers got older",
+      "Soil phosphorus dropped without maintenance fertilizer",
+      "Too much rain"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What should R do before spending on lime and phosphorus at La Cruz?",
+     "options": [
+      "Buy more steers",
+      "A soil test (pH, P, aluminium)",
+      "Plant a new grass right away"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Renovate a degraded pasture with 3.0 t/ha dolomitic lime + 800 kg/ha 0-16-18 (vs half that dose)",
+    "result": "+170 kg LW/ha/year (565 vs 395, +43%); vs ~300 kg/ha before renovation; +0.6 steers/ha",
+    "cost": "Not reported. Estimate: extra half-dose (1.5 t lime + 400 kg 0-16-18) ≈ US$300–400/ha; +170 kg LW/ha at ~US$2/kg ≈ US$340/ha/year gross (estimate) before the cost of the extra cattle",
+    "confidence": "medium-low — conference abstract (SBZ 1997), 3 years, 5 grasses, replicates not stated, no costs; very poor starting soil (P 1.68 ppm) inflates the response"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Strong fit for La Cruz (very wet, leached, likely acid soils). At Aposentillo (Pacific volcanic soils) P and Ca may already be fine — test first; dry season limits any fertilizer response."
+   },
+   "evidence": "C",
+   "caveat": "The response was huge because the starting soil was extremely poor (P 1.68 ppm, 39% Al saturation); on a richer soil the same money may return little. It is a conference abstract with no replicates or costs stated, and the benefit decayed ~30% in 3 years without maintenance.",
+   "transfer": "medium",
+   "trial": "Soil-test 3 paddocks at La Cruz; on the poorest one, lime + P on half (per soil test), nothing on the other half; count grazing days or weigh a lot on each half for one rainy season."
+  },
+  {
+   "title": "Evaluación productiva y económica de un sistema silvopastoril intensivo en bovinos doble propósito en Michoacán, México",
+   "authors": "Estrada López I et al.",
+   "year": 2018,
+   "journal": "CIENCIA ergo-sum 25(3) — DOI 10.30878/ces.v25n3a7",
+   "lang": "es",
+   "url": "https://www.redalyc.org/journal/104/10455646008/10455646008.pdf",
+   "open_access": true,
+   "region": "Mexico – Michoacán (Apatzingán, dry tropics)",
+   "climate": "tropical dry (Aw, 325 m)",
+   "topic": "silvopastoral systems (intensive Leucaena + Tanzania)",
+   "finding": "Case study of one dual-purpose unit (~60 Gyr lechero and Gyr×Holstein cows) on a 48 ha irrigated intensive silvopastoral system: Leucaena (60,467 plants/ha) + Tanzania grass, monitored May–Nov 2015. Stocking 2.06 AU/ha vs 1.14 AU/ha the authors cite for grass monoculture in Chiapas/Veracruz; milk 9.15 ± 3.87 kg/cow/d with 3.5 kg ground sorghum/cow/d; cows ate 3.09–4.65 kg DM Leucaena of 11.5–12.1 kg DM total; Leucaena CP 267 vs Tanzania 98 g/kg DM. Milk cost MXN 3.50/kg. A dry year (7 irrigations) raised feed cost 56.4% and cut net margin 93.41%; without the drought the authors estimate MXN 4,290.61/ha and 3,432.49/cow net margin.",
+   "simple": "Leucaena + Tanzania grass, irrigated, carried 2.06 animal units/ha — almost double grass-only pastures (1.14) — and gave 9.15 kg milk/cow/day at MXN 3.50 (~US$0.22) per kg. A drought year raised feed cost 56% and wiped out 93% of profit.",
+   "analogy": "Leucaena is a protein factory growing in the paddock: the cow harvests her own concentrate — but only while the factory has water.",
+   "chart": {
+    "type": "bars",
+    "title": "Stocking rate: grass only vs Leucaena silvopastoral",
+    "labels": [
+     "Grass monoculture (Chiapas/Veracruz, cited)",
+     "Intensive Leucaena SSP (this farm)"
+    ],
+    "values": [
+     1.14,
+     2.06
+    ],
+    "unit": "AU/ha",
+    "highlight": 1,
+    "note": "source: text of Estrada López et al. 2018 (1.14 cited from Ramírez 2012 / Vilaboa & Díaz 2009)"
+   },
+   "apply": {
+    "finca": "At Aposentillo, plant Leucaena in dense rows with Tanzania/Mombaça only where you can irrigate in the dry season; introduce cows gradually to the Leucaena.",
+    "dairy": "A cheaper protein source lowers cost per liter (here MXN 3.50/kg ≈ US$0.22); Gyr crosses on this system gave good milk fat.",
+    "broker": "",
+    "msc": "Good case of drought risk: one dry year cut net margin 93% — model irrigation as insurance, not as an extra."
+   },
+   "links": [
+    "Agrees with Paniagua 2017 (Costa Rica SSP fattening, ~US$209 net/steer): silvopastoral pays, but profit hinges on supplement and feed costs.",
+    "Like Arguedas 2025 (Costa Rica silage), sorghum again appears as the dry-season energy that keeps Pacific dual-purpose cows milking."
+   ],
+   "quiz": [
+    {
+     "q": "How many animal units per hectare did the irrigated Leucaena system carry vs grass monoculture?",
+     "options": [
+      "2.06 vs 1.14",
+      "5.0 vs 1.0",
+      "1.0 vs 0.9"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did one drought year do to the farm's net margin?",
+     "options": [
+      "Raised it 10%",
+      "Cut it about 93%",
+      "No change"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Before copying this system at Aposentillo, what must R secure first?",
+     "options": [
+      "Dry-season irrigation water",
+      "Pure Holstein cows",
+      "A feedlot"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Intensive silvopastoral system: Leucaena (~60,000 plants/ha) + Tanzania grass, irrigated, + 3.5 kg sorghum/cow/day",
+    "result": "2.06 AU/ha (vs 1.14 cited for grass monoculture, ~+80%); 9.15 kg milk/cow/day; Leucaena 3.1–4.7 kg DM/cow/day (26–40% of intake, derived)",
+    "cost": "Milk cost MXN 3.50/kg (≈US$0.22 at ~16 MXN/USD, estimate); fixed investment ~MXN 1 million; net margin >MXN 2,200/ha in a drought year vs MXN 4,290.61/ha estimated without drought",
+    "confidence": "low — single-farm case study, 7 months, no control group, irrigated, internal inconsistencies in the margin figures"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Climate (Aw, low altitude, Gyr crosses) is very close to Aposentillo, but this farm irrigated 48 ha. Without dry-season water, Leucaena slows down exactly when you need it. La Cruz is probably too wet/acid for Leucaena — look at other legumes there."
+   },
+   "evidence": "D",
+   "caveat": "One irrigated farm with a sorghum supplement and no control group: the 2.06 vs 1.14 AU/ha comparison is against other studies, not side-by-side, and the paper's own margin figures don't reconcile (net margin '>MXN 100,000' vs gross margin MXN 1.09 million).",
+   "transfer": "medium",
+   "trial": "1 ha of Leucaena in double rows with Tanzania near a water point at Aposentillo; after establishment (~1 year), graze the milking cows 2 h/day on it for 60 days and record liters/cow vs the grass-only group."
+  },
+  {
+   "title": "Effects of Bedding Material on Performance and Carcass Traits of Steers Fed During the Winter in North Dakota",
+   "authors": "Anderson V, Schoonmaker J",
+   "year": 2005,
+   "journal": "NDSU Carrington Research Extension Center — Livestock Research report",
+   "lang": "en",
+   "url": "https://www.ag.ndsu.edu/carringtonrec/archive/documents/livestockrd/docs2005/2005%20Effects%20of%20Bedding%20Material%20on%20Performance%20and%20Carcass%20Traits%20of%20Steers.pdf",
+   "open_access": true,
+   "region": "Cold-climate intensification – North Dakota (USA)",
+   "climate": "cold",
+   "topic": "intensification & feedlot (animal comfort / bedding)",
+   "finding": "113 steers in 8 pens (2 pens per treatment) were fed from Dec 2004 to May 17, 2005 with no bedding, wheat straw, corn stover or soybean residue. Wheat-straw steers gained 3.91 vs 3.63 lb/d without bedding (1.77 vs 1.65 kg/d, P=0.01) and finished 1,253.8 vs 1,211.7 lb (+42 lb ≈ +19 kg, P=0.05) on the same dry-matter intake (20.30 vs 20.24 lb/d). Overall gain:feed 0.193 vs 0.179 (P=0.12, a trend only). Breed, temperatures and bedding cost were not reported.",
+   "simple": "Steers on straw bedding gained 1.77 vs 1.65 kg/day (+8%) and finished 19 kg heavier, eating the same feed. A dry bed turns feed into meat instead of into fighting cold and mud.",
+   "analogy": "Like a truck with a leaking radiator: same diesel, but part of it goes to fighting the problem instead of moving the load.",
+   "chart": {
+    "type": "bars",
+    "title": "Daily gain by bedding (winter feedlot)",
+    "labels": [
+     "No bedding",
+     "Wheat straw",
+     "Corn stover",
+     "Soybean residue"
+    ],
+    "values": [
+     1.65,
+     1.77,
+     1.69,
+     1.74
+    ],
+    "unit": "kg/day",
+    "highlight": 1,
+    "note": "source: Table 2, overall ADG converted from lb (3.63, 3.91, 3.72, 3.84)"
+   },
+   "apply": {
+    "finca": "At La Cruz in the rains, give penned or supplemented animals a dry, drained resting area (mound, gravel or rice hulls) — mud steals gain like cold does.",
+    "dairy": "Calf pens and the holding area: dry bedding is cheap compared with lost growth.",
+    "broker": "",
+    "msc": "Comfort effects: same intake, +8% ADG — a clean example of maintenance energy vs gain."
+   },
+   "links": [
+    "Agrees with Bica 2021 (Brazil): steers with clean trough water instead of a muddy pond gained +0.10 kg/day — small comfort details move gain 8–29%.",
+    "Same logic as Rodrigues 2010 (heat): reduce stress and the same feed gives more product (+11% milk with fans + spray)."
+   ],
+   "quiz": [
+    {
+     "q": "How much faster did steers on wheat straw gain than steers without bedding?",
+     "options": [
+      "About +0.12 kg/day (+8%)",
+      "About +1 kg/day",
+      "No difference"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Did the bedded steers eat more feed?",
+     "options": [
+      "Yes, 20% more",
+      "No, about the same intake",
+      "They ate half"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the Nicaraguan version of 'bedding in winter' for R?",
+     "options": [
+      "Heating the barn",
+      "A dry, drained resting area in the rainy season",
+      "More salt"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Dry bedding (wheat straw) in winter feedlot pens",
+    "result": "+0.12 kg/day ADG (1.77 vs 1.65, +8%); +19 kg final weight in ~5 months; same intake; feed efficiency +8% (trend, P=0.12)",
+    "cost": "Not reported in this study (same number of bales per pen); estimate: low if a crop residue is available",
+    "confidence": "low-medium — 113 steers but only 2 pens per treatment, 1 winter, breed and weather not reported"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "No cold in Nicaragua, so straw itself doesn't transfer; the lesson does: mud and wet lying areas at La Cruz in the rains cost gain the same way. Low priority at Aposentillo (dry)."
+   },
+   "evidence": "C",
+   "caveat": "Only 2 pens per bedding type in one North Dakota winter, and much of the gap opened during the spring thaw/mud; in Nicaragua the equivalent (dry lying area in the rains) has never been tested, so the +8% is an upper hint, not a forecast.",
+   "transfer": "low",
+   "trial": "If R pens steers or calves at La Cruz in the rains: half the pen area dry (mounded + rice hulls), half as is, or two pens; weigh at 0/30/60 d."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Heat stress & shade for BEEF on pasture (only 1 dairy paper so far) — shade/trees → ADG in Bos indicus crosses",
+   "why": "Aposentillo's dry season is hot and open; R's beef animals have no shade number yet. Look for a meta-analysis first.",
+   "found": "Candidates found by search (not opened, titles to confirm): Frontiers Vet Sci 2023 article; a PMC article from the same search.",
+   "next": "Keep ADG with vs without shade, m² shade/animal, THI, cost of trees/shade cloth.",
+   "sources": [
+    {
+     "t": "Frontiers in Veterinary Science 2023 (fvets.2023.1110671) — candidate",
+     "u": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2023.1110671/pdf"
+    },
+    {
+     "t": "PMC9905632 — candidate",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9905632/"
+    }
+   ]
+  },
+  {
+   "topic": "Water quality — salinity/TDS of drinking water → intake and gain (Argentina, 1 paper so far)",
+   "why": "Only 1 water paper (access, not quality). Dry-season wells at Aposentillo can turn salty; R needs the TDS threshold where gain drops.",
+   "found": "Candidates found (not opened): INTA case studies of salt poisoning in NW Argentina; UNL FAVE Veterinaria article.",
+   "next": "Keep TDS (g/L) vs intake/ADG and the cut-off for safe water; cost of a conductivity meter.",
+   "sources": [
+    {
+     "t": "INTA — High salinity water causes salt poisoning in livestock: two case studies (NW Argentina)",
+     "u": "https://www.argentina.gob.ar/inta/ciap/high-salinity-water-cause-salt-poisoning-livestock-two-case-studies-northwestern-argentina"
+    },
+    {
+     "t": "UNL FAVE Sección Ciencias Veterinarias — candidate",
+     "u": "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/FAVEveterinaria/article/download/1418/2266/3746"
+    }
+   ]
+  },
+  {
+   "topic": "Supplementation & minerals — phosphorus supplementation on P-deficient pasture → weaning weight / fertility (South Africa, 1 paper so far)",
+   "why": "Today's paper showed soils with P 1.68 ppm; the animal side is P in the mineral mix. Pick the version with kg weaned and cost.",
+   "found": "Candidates found (not opened, titles to confirm): SAJAS v55n10 article; SAJAS AJOL 44323.",
+   "next": "Keep P in mix (g/day), weaning weight, calving %, cost per cow/year.",
+   "sources": [
+    {
+     "t": "South African Journal of Animal Science v55n10 — candidate",
+     "u": "https://www.scielo.org.za/pdf/sajas/v55n10/03.pdf"
+    },
+    {
+     "t": "SAJAS (AJOL 44323) — candidate",
+     "u": "https://ajol.info/index.php/sajas/article/view/44323/27832"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en un potrero agotado del Cerrado que producía ~300 kg de carne/ha, cal + fósforo lo llevó a 395 kg/ha/año — y la dosis doble a 565 (+170 kg/ha, +43%). Haz un análisis de suelo antes de comprar un novillo más.",
+   "papers": [
+    {
+     "finding": "Pasturas degradadas (pH 5,36, P-Mehlich 1,68 ppm, saturación de Al 39%) se araron y renovaron con cinco gramíneas (Colonião, Tobiatã, Tanzania, Marandu, Basilisk). Cada potrero de 1,5 ha se dividió: NF1 = 1,5 t/ha de cal dolomita + 400 kg/ha de 0-16-18 + 50 kg/ha FTE; NF2 = 3,0 t + 800 kg + 50 kg. En 3 años de pastoreo continuo con novillos Nelore (~200 kg), NF2 produjo 565 vs 395 kg PV/ha/año y cargó 3,3 vs 2,7 novillos/ha; antes de renovar producían ~300 kg PV/ha. La producción cayó cada año (NF2 670 → 445; NF1 435 → 325 kg/ha) al bajar el P del suelo (7,2 → 4,6 y 5,3 → 3,5 ppm).",
+     "simple": "Un potrero agotado daba ~300 kg de carne/ha. Cal + fósforo lo subió a 395 kg/ha/año; la dosis doble a 565 (+43%), sobre todo porque cargó más novillos (3,3 vs 2,7/ha). Sin abono de mantenimiento, la ganancia bajó cada año.",
+     "analogy": "Como un pozo azolvado: al limpiarlo vuelve a dar agua, pero si nunca lo vuelves a limpiar se va llenando otra vez.",
+     "chart": {
+      "title": "Carne por hectárea tras recuperar la pastura",
+      "labels": [
+       "Antes (degradada)",
+       "Dosis simple (NF1)",
+       "Dosis doble (NF2)"
+      ]
+     },
+     "apply": {
+      "finca": "Haz análisis de suelo (pH, P, Al) primero en el peor potrero de La Cruz; si el P está muy bajo y el Al alto, cal + P en un potrero y planea una dosis de mantenimiento cada 1–2 años.",
+      "dairy": "",
+      "broker": "Al valorar una finca, un análisis con P bajo y Al alto significa que el pasto necesita cal + P antes de cargar ganado — inclúyelo en el precio.",
+      "msc": "Dosis-respuesta clásica: la ganancia por ha sube sobre todo por carga animal, y el efecto decae al bajar el P — modélalo como un retorno anual decreciente."
+     },
+     "links": [
+      "Coincide con da Silva 2026 (N en Brachiaria): el abono sube la carne por hectárea sobre todo porque carga más animales, no porque cada uno gane más rápido.",
+      "Primer paper de cal + fósforo del cuaderno — llena el hueco 'encalado/P sin cubrir' en Suelos."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta carne por hectárea al año dio la dosis doble de cal + P vs la simple?",
+       "options": [
+        "565 vs 395 kg",
+        "300 vs 280 kg",
+        "900 vs 400 kg"
+       ]
+      },
+      {
+       "q": "¿Por qué bajó la producción del año 1 al año 3?",
+       "options": [
+        "Los novillos envejecieron",
+        "Bajó el fósforo del suelo sin abono de mantenimiento",
+        "Demasiada lluvia"
+       ]
+      },
+      {
+       "q": "¿Qué debes hacer antes de gastar en cal y fósforo en La Cruz?",
+       "options": [
+        "Comprar más novillos",
+        "Un análisis de suelo (pH, P, aluminio)",
+        "Sembrar un pasto nuevo ya"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Renovar una pastura degradada con 3,0 t/ha de cal dolomita + 800 kg/ha de 0-16-18 (vs la mitad)",
+      "result": "+170 kg PV/ha/año (565 vs 395, +43%); vs ~300 kg/ha antes de renovar; +0,6 novillos/ha",
+      "cost": "No reportado. Estimado: la media dosis extra (1,5 t cal + 400 kg 0-16-18) ≈ US$300–400/ha; +170 kg PV/ha a ~US$2/kg ≈ US$340/ha/año bruto (estimado) antes del costo del ganado extra",
+      "confidence": "media-baja — resumen de congreso (SBZ 1997), 3 años, 5 pastos, repeticiones no indicadas, sin costos; el suelo inicial muy pobre (P 1,68 ppm) infla la respuesta"
+     },
+     "nicaragua": {
+      "why": "Encaja bien en La Cruz (muy lluviosa, suelos lavados y probablemente ácidos). En Aposentillo (suelos volcánicos del Pacífico) el P y el Ca quizá ya estén bien — analiza primero; la seca limita cualquier respuesta al abono."
+     },
+     "caveat": "La respuesta fue enorme porque el suelo era pobrísimo (P 1,68 ppm, 39% de saturación de Al); en un suelo más rico el mismo dinero puede rendir poco. Es un resumen de congreso sin repeticiones ni costos, y el beneficio cayó ~30% en 3 años sin mantenimiento.",
+     "trial": "Analiza 3 potreros en La Cruz; en el más pobre, cal + P en la mitad (según el análisis) y nada en la otra mitad; cuenta días de pastoreo o pesa un lote en cada mitad durante una época de lluvias."
+    },
+    {
+     "finding": "Estudio de caso de una unidad doble propósito (~60 vacas Gyr lechero y Gyr×Holstein) en un sistema silvopastoril intensivo de 48 ha con riego: Leucaena (60.467 plantas/ha) + pasto Tanzania, monitoreado mayo–nov 2015. Carga 2,06 UA/ha vs 1,14 UA/ha que los autores citan para monocultivo de pasto en Chiapas/Veracruz; leche 9,15 ± 3,87 kg/vaca/d con 3,5 kg de sorgo molido/vaca/d; las vacas comieron 3,09–4,65 kg MS de Leucaena de 11,5–12,1 kg MS en total; PC de Leucaena 267 vs Tanzania 98 g/kg MS. Costo de leche MXN 3,50/kg. Un año seco (7 riegos) subió el costo de alimentación 56,4% y bajó el margen neto 93,41%; sin sequía los autores estiman MXN 4.290,61/ha y 3.432,49/vaca de margen neto.",
+     "simple": "Leucaena + pasto Tanzania, con riego, cargó 2,06 unidades animal/ha — casi el doble que pasto solo (1,14) — y dio 9,15 kg de leche/vaca/día a MXN 3,50 (~US$0,22) por kg. Un año de sequía subió el costo de alimento 56% y se comió el 93% de la ganancia.",
+     "analogy": "La Leucaena es una fábrica de proteína sembrada en el potrero: la vaca cosecha su propio concentrado — pero solo mientras la fábrica tenga agua.",
+     "chart": {
+      "title": "Carga animal: pasto solo vs silvopastoril con Leucaena",
+      "labels": [
+       "Monocultivo de pasto (Chiapas/Veracruz, citado)",
+       "SSP intensivo con Leucaena (esta finca)"
+      ]
+     },
+     "apply": {
+      "finca": "En Aposentillo, siembra Leucaena en surcos densos con Tanzania/Mombaza solo donde puedas regar en la seca; acostumbra las vacas a la Leucaena poco a poco.",
+      "dairy": "Una proteína más barata baja el costo por litro (aquí MXN 3,50/kg ≈ US$0,22); los cruces Gyr en este sistema dieron buena grasa.",
+      "broker": "",
+      "msc": "Buen caso de riesgo de sequía: un año seco bajó el margen neto 93% — modela el riego como seguro, no como un extra."
+     },
+     "links": [
+      "Coincide con Paniagua 2017 (engorde silvopastoril en Costa Rica, ~US$209 netos/novillo): el silvopastoril paga, pero la ganancia depende del costo del suplemento y alimento.",
+      "Como en Arguedas 2025 (ensilaje en Costa Rica), el sorgo vuelve a ser la energía de la seca que mantiene ordeñando a las vacas doble propósito del Pacífico."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuántas unidades animal por hectárea cargó el sistema con Leucaena y riego vs el monocultivo de pasto?",
+       "options": [
+        "2,06 vs 1,14",
+        "5,0 vs 1,0",
+        "1,0 vs 0,9"
+       ]
+      },
+      {
+       "q": "¿Qué le hizo un año de sequía al margen neto de la finca?",
+       "options": [
+        "Lo subió 10%",
+        "Lo bajó cerca de 93%",
+        "Nada"
+       ]
+      },
+      {
+       "q": "Antes de copiar este sistema en Aposentillo, ¿qué debes asegurar primero?",
+       "options": [
+        "Agua de riego para la seca",
+        "Vacas Holstein puras",
+        "Un corral de engorde"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Sistema silvopastoril intensivo: Leucaena (~60.000 plantas/ha) + pasto Tanzania, con riego, + 3,5 kg de sorgo/vaca/día",
+      "result": "2,06 UA/ha (vs 1,14 citado para monocultivo, ~+80%); 9,15 kg leche/vaca/día; Leucaena 3,1–4,7 kg MS/vaca/día (26–40% del consumo, derivado)",
+      "cost": "Costo de leche MXN 3,50/kg (≈US$0,22 a ~16 MXN/USD, estimado); inversión fija ~MXN 1 millón; margen neto >MXN 2.200/ha en año seco vs MXN 4.290,61/ha estimado sin sequía",
+      "confidence": "baja — estudio de caso de una finca, 7 meses, sin grupo control, con riego, cifras de margen inconsistentes"
+     },
+     "nicaragua": {
+      "why": "El clima (Aw, baja altura, cruces Gyr) se parece mucho a Aposentillo, pero esta finca regaba 48 ha. Sin agua en la seca, la Leucaena se frena justo cuando más la necesitas. La Cruz probablemente es demasiado húmeda/ácida para Leucaena — busca otras leguminosas allá."
+     },
+     "caveat": "Una sola finca con riego, suplemento de sorgo y sin grupo control: el 2,06 vs 1,14 UA/ha se compara contra otros estudios, no lado a lado, y las propias cifras de margen del paper no cuadran (margen neto '>MXN 100.000' vs margen bruto MXN 1,09 millones).",
+     "trial": "1 ha de Leucaena en surcos dobles con Tanzania cerca de un punto de agua en Aposentillo; ya establecida (~1 año), pastorea las vacas en ordeño 2 h/día durante 60 días y anota litros/vaca vs el grupo solo en pasto."
+    },
+    {
+     "finding": "113 novillos en 8 corrales (2 por tratamiento) se alimentaron de dic 2004 al 17 de mayo de 2005 sin cama, con paja de trigo, rastrojo de maíz o residuo de soya. Los de paja de trigo ganaron 3,91 vs 3,63 lb/d sin cama (1,77 vs 1,65 kg/d, P=0,01) y terminaron con 1.253,8 vs 1.211,7 lb (+42 lb ≈ +19 kg, P=0,05) con el mismo consumo de materia seca (20,30 vs 20,24 lb/d). Ganancia:alimento 0,193 vs 0,179 (P=0,12, solo tendencia). No reporta raza, temperaturas ni costo de la cama.",
+     "simple": "Novillos con cama de paja ganaron 1,77 vs 1,65 kg/día (+8%) y terminaron 19 kg más pesados, comiendo lo mismo. Una cama seca convierte el alimento en carne en vez de gastarlo peleando contra el frío y el barro.",
+     "analogy": "Como un camión con el radiador goteando: el mismo diésel, pero una parte se va en pelear el problema en vez de mover la carga.",
+     "chart": {
+      "title": "Ganancia diaria según la cama (corral de invierno)",
+      "labels": [
+       "Sin cama",
+       "Paja de trigo",
+       "Rastrojo de maíz",
+       "Residuo de soya"
+      ]
+     },
+     "apply": {
+      "finca": "En La Cruz en lluvias, dale a los animales encerrados o suplementados un área seca y drenada para echarse (montículo, grava o cascarilla de arroz) — el barro roba ganancia igual que el frío.",
+      "dairy": "Corrales de terneros y área de espera: la cama seca es barata comparada con el crecimiento perdido.",
+      "broker": "",
+      "msc": "Efecto confort: mismo consumo, +8% de ganancia — ejemplo claro de energía de mantenimiento vs ganancia."
+     },
+     "links": [
+      "Coincide con Bica 2021 (Brasil): novillos con bebedero limpio en vez de laguna con barro ganaron +0,10 kg/día — detalles de confort mueven la ganancia 8–29%.",
+      "Misma lógica que Rodrigues 2010 (calor): baja el estrés y el mismo alimento da más producto (+11% de leche con ventiladores + aspersión)."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto más rápido ganaron los novillos con paja de trigo que los sin cama?",
+       "options": [
+        "Unos +0,12 kg/día (+8%)",
+        "Cerca de +1 kg/día",
+        "Ninguna diferencia"
+       ]
+      },
+      {
+       "q": "¿Comieron más alimento los novillos con cama?",
+       "options": [
+        "Sí, 20% más",
+        "No, más o menos lo mismo",
+        "Comieron la mitad"
+       ]
+      },
+      {
+       "q": "¿Cuál es la versión nicaragüense de la 'cama en invierno' para ti?",
+       "options": [
+        "Calentar el establo",
+        "Un área seca y drenada para echarse en lluvias",
+        "Más sal"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Cama seca (paja de trigo) en corrales de engorde en invierno",
+      "result": "+0,12 kg/día de ganancia (1,77 vs 1,65, +8%); +19 kg de peso final en ~5 meses; mismo consumo; eficiencia +8% (tendencia, P=0,12)",
+      "cost": "No reportado en este estudio (mismo número de pacas por corral); estimado: bajo si hay un rastrojo disponible",
+      "confidence": "media-baja — 113 novillos pero solo 2 corrales por tratamiento, 1 invierno, sin raza ni clima reportados"
+     },
+     "nicaragua": {
+      "why": "En Nicaragua no hay frío, así que la paja como tal no se transfiere; la lección sí: el barro y los echaderos mojados de La Cruz en lluvias cuestan ganancia igual. Prioridad baja en Aposentillo (seco)."
+     },
+     "caveat": "Solo 2 corrales por tipo de cama en un invierno de Dakota del Norte, y buena parte de la diferencia apareció en el deshielo/barro de primavera; en Nicaragua el equivalente (echadero seco en lluvias) nunca se ha probado, así que el +8% es una pista máxima, no un pronóstico.",
+     "trial": "Si encierras novillos o terneros en La Cruz en lluvias: la mitad del corral seca (montículo + cascarilla de arroz) y la otra igual, o dos corrales; pesa a los 0/30/60 días."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Estrés calórico y sombra para CARNE en pastoreo (solo 1 paper de leche hasta ahora) — sombra/árboles → ganancia diaria en cruces Bos indicus",
+     "why": "La seca de Aposentillo es caliente y abierta; aún no hay número de sombra para tu ganado de carne. Buscar primero un metaanálisis.",
+     "found": "Candidatos encontrados (sin abrir, títulos por confirmar): artículo de Frontiers Vet Sci 2023; un artículo de PMC de la misma búsqueda.",
+     "next": "Quedarse con ganancia con vs sin sombra, m² de sombra por animal, ITH, costo de árboles/sarán."
+    },
+    {
+     "topic": "Calidad del agua — salinidad/sólidos totales disueltos → consumo y ganancia (Argentina, 1 paper hasta ahora)",
+     "why": "Solo hay 1 paper de agua (acceso, no calidad). Los pozos de Aposentillo en la seca pueden salarse; necesitas el umbral de SDT donde cae la ganancia.",
+     "found": "Candidatos encontrados (sin abrir): casos del INTA de intoxicación por sal en el NO argentino; artículo de FAVE Veterinaria (UNL).",
+     "next": "Quedarse con SDT (g/L) vs consumo/ganancia y el límite de agua segura; costo de un conductímetro."
+    },
+    {
+     "topic": "Suplementación y minerales — fósforo en suelos/pastos pobres en P → peso al destete / fertilidad (Sudáfrica, 1 paper hasta ahora)",
+     "why": "El paper de hoy mostró suelos con P 1,68 ppm; el lado animal es el P en la sal mineral. Elegir la versión con kg destetados y costo.",
+     "found": "Candidatos encontrados (sin abrir, títulos por confirmar): artículo SAJAS v55n10; SAJAS AJOL 44323.",
+     "next": "Quedarse con P en la mezcla (g/día), peso al destete, % de parición, costo por vaca/año."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, num pasto degradado do Cerrado que produzia ~300 kg de carne/ha, calcário + fósforo levou a 395 kg/ha/ano — e a dose dupla a 565 (+170 kg/ha, +43%). Faça análise de solo antes de comprar mais um novilho.",
+   "papers": [
+    {
+     "finding": "Pastagens degradadas (pH 5,36, P-Mehlich 1,68 ppm, saturação de Al 39%) foram aradas e renovadas com cinco gramíneas (Colonião, Tobiatã, Tanzânia, Marandu, Basilisk). Cada piquete de 1,5 ha foi dividido: NF1 = 1,5 t/ha de calcário dolomítico + 400 kg/ha de 0-16-18 + 50 kg/ha de FTE; NF2 = 3,0 t + 800 kg + 50 kg. Em 3 anos de pastejo contínuo com novilhos Nelore (~200 kg), NF2 produziu 565 vs 395 kg PV/ha/ano e suportou 3,3 vs 2,7 novilhos/ha; antes da renovação os pastos produziam ~300 kg PV/ha. A produtividade caiu a cada ano (NF2 670 → 445; NF1 435 → 325 kg/ha) com a queda do P no solo (7,2 → 4,6 e 5,3 → 3,5 ppm).",
+     "simple": "Pasto degradado dava ~300 kg de carne/ha. Calcário + fósforo subiu para 395 kg/ha/ano; a dose dupla para 565 (+43%), principalmente por suportar mais novilhos (3,3 vs 2,7/ha). Sem adubação de manutenção, o ganho caiu todo ano.",
+     "analogy": "Como um poço assoreado: limpar devolve a água, mas se nunca mais limpar ele vai enchendo de novo.",
+     "chart": {
+      "title": "Carne por hectare após recuperar o pasto",
+      "labels": [
+       "Antes (degradado)",
+       "Dose simples (NF1)",
+       "Dose dupla (NF2)"
+      ]
+     },
+     "apply": {
+      "finca": "Faça análise de solo (pH, P, Al) primeiro no pior piquete de La Cruz; se o P estiver muito baixo e o Al alto, calcário + P em um piquete e planeje adubação de manutenção a cada 1–2 anos.",
+      "dairy": "",
+      "broker": "Ao avaliar uma fazenda, análise com P baixo e Al alto significa que o pasto precisa de calcário + P antes de suportar gado — coloque isso no preço.",
+      "msc": "Dose-resposta clássica: o ganho por ha sobe principalmente pela taxa de lotação, e o efeito decai com a queda do P — modele como retorno anual decrescente."
+     },
+     "links": [
+      "Concorda com da Silva 2026 (N em Brachiaria): adubo aumenta a carne por hectare principalmente por suportar mais animais, não por ganho individual maior.",
+      "Primeiro paper de calcário + fósforo do caderno — preenche a lacuna 'calagem/P não coberto' em Solos."
+     ],
+     "quiz": [
+      {
+       "q": "Quanta carne por hectare por ano deu a dose dupla de calcário + P vs a simples?",
+       "options": [
+        "565 vs 395 kg",
+        "300 vs 280 kg",
+        "900 vs 400 kg"
+       ]
+      },
+      {
+       "q": "Por que a produtividade caiu do ano 1 para o ano 3?",
+       "options": [
+        "Os novilhos envelheceram",
+        "O fósforo do solo caiu sem adubação de manutenção",
+        "Chuva demais"
+       ]
+      },
+      {
+       "q": "O que você deve fazer antes de gastar com calcário e fósforo em La Cruz?",
+       "options": [
+        "Comprar mais novilhos",
+        "Uma análise de solo (pH, P, alumínio)",
+        "Plantar um capim novo já"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Renovar pasto degradado com 3,0 t/ha de calcário dolomítico + 800 kg/ha de 0-16-18 (vs metade da dose)",
+      "result": "+170 kg PV/ha/ano (565 vs 395, +43%); vs ~300 kg/ha antes da renovação; +0,6 novilho/ha",
+      "cost": "Não informado. Estimativa: a meia dose extra (1,5 t calcário + 400 kg 0-16-18) ≈ US$300–400/ha; +170 kg PV/ha a ~US$2/kg ≈ US$340/ha/ano bruto (estimativa) antes do custo do gado extra",
+      "confidence": "média-baixa — resumo de congresso (SBZ 1997), 3 anos, 5 capins, repetições não informadas, sem custos; o solo inicial muito pobre (P 1,68 ppm) infla a resposta"
+     },
+     "nicaragua": {
+      "why": "Encaixa bem em La Cruz (muito chuvosa, solos lixiviados e provavelmente ácidos). Em Aposentillo (solos vulcânicos do Pacífico) P e Ca talvez já estejam bons — analise primeiro; a seca limita qualquer resposta ao adubo."
+     },
+     "caveat": "A resposta foi enorme porque o solo era paupérrimo (P 1,68 ppm, 39% de saturação de Al); num solo mais rico o mesmo dinheiro pode render pouco. É um resumo de congresso sem repetições nem custos, e o benefício caiu ~30% em 3 anos sem manutenção.",
+     "trial": "Analise 3 piquetes em La Cruz; no mais pobre, calcário + P em metade (conforme a análise) e nada na outra; conte dias de pastejo ou pese um lote em cada metade durante uma estação de chuvas."
+    },
+    {
+     "finding": "Estudo de caso de uma unidade de dupla aptidão (~60 vacas Gir leiteiro e Gir×Holandês) num sistema silvipastoril intensivo de 48 ha irrigado: Leucena (60.467 plantas/ha) + capim Tanzânia, monitorado mai–nov 2015. Lotação 2,06 UA/ha vs 1,14 UA/ha que os autores citam para monocultivo de capim em Chiapas/Veracruz; leite 9,15 ± 3,87 kg/vaca/d com 3,5 kg de sorgo moído/vaca/d; as vacas comeram 3,09–4,65 kg MS de Leucena de 11,5–12,1 kg MS no total; PB da Leucena 267 vs Tanzânia 98 g/kg MS. Custo do leite MXN 3,50/kg. Um ano seco (7 irrigações) aumentou o custo de alimentação 56,4% e cortou a margem líquida 93,41%; sem a seca os autores estimam MXN 4.290,61/ha e 3.432,49/vaca de margem líquida.",
+     "simple": "Leucena + capim Tanzânia, irrigados, suportaram 2,06 unidades animais/ha — quase o dobro do capim solteiro (1,14) — e deram 9,15 kg de leite/vaca/dia a MXN 3,50 (~US$0,22) por kg. Um ano de seca subiu o custo de alimento 56% e levou 93% do lucro.",
+     "analogy": "A Leucena é uma fábrica de proteína plantada no piquete: a vaca colhe o próprio concentrado — mas só enquanto a fábrica tiver água.",
+     "chart": {
+      "title": "Lotação: capim solteiro vs silvipastoril com Leucena",
+      "labels": [
+       "Monocultivo de capim (Chiapas/Veracruz, citado)",
+       "SSP intensivo com Leucena (esta fazenda)"
+      ]
+     },
+     "apply": {
+      "finca": "Em Aposentillo, plante Leucena em linhas densas com Tanzânia/Mombaça só onde der para irrigar na seca; adapte as vacas à Leucena aos poucos.",
+      "dairy": "Uma proteína mais barata baixa o custo por litro (aqui MXN 3,50/kg ≈ US$0,22); as cruzas Gir nesse sistema deram boa gordura.",
+      "broker": "",
+      "msc": "Bom caso de risco de seca: um ano seco cortou a margem líquida 93% — modele a irrigação como seguro, não como extra."
+     },
+     "links": [
+      "Concorda com Paniagua 2017 (engorda silvipastoril na Costa Rica, ~US$209 líquidos/novilho): o silvipastoril paga, mas o lucro depende do custo do suplemento e da alimentação.",
+      "Como em Arguedas 2025 (silagem na Costa Rica), o sorgo aparece de novo como a energia da seca que mantém as vacas de dupla aptidão do Pacífico em lactação."
+     ],
+     "quiz": [
+      {
+       "q": "Quantas unidades animais por hectare suportou o sistema com Leucena e irrigação vs o monocultivo de capim?",
+       "options": [
+        "2,06 vs 1,14",
+        "5,0 vs 1,0",
+        "1,0 vs 0,9"
+       ]
+      },
+      {
+       "q": "O que um ano de seca fez com a margem líquida da fazenda?",
+       "options": [
+        "Subiu 10%",
+        "Cortou cerca de 93%",
+        "Nada"
+       ]
+      },
+      {
+       "q": "Antes de copiar esse sistema em Aposentillo, o que você precisa garantir primeiro?",
+       "options": [
+        "Água de irrigação para a seca",
+        "Vacas Holandesas puras",
+        "Um confinamento"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Sistema silvipastoril intensivo: Leucena (~60.000 plantas/ha) + capim Tanzânia, irrigado, + 3,5 kg de sorgo/vaca/dia",
+      "result": "2,06 UA/ha (vs 1,14 citado para monocultivo, ~+80%); 9,15 kg leite/vaca/dia; Leucena 3,1–4,7 kg MS/vaca/dia (26–40% do consumo, derivado)",
+      "cost": "Custo do leite MXN 3,50/kg (≈US$0,22 a ~16 MXN/USD, estimativa); investimento fixo ~MXN 1 milhão; margem líquida >MXN 2.200/ha no ano seco vs MXN 4.290,61/ha estimado sem seca",
+      "confidence": "baixa — estudo de caso de uma fazenda, 7 meses, sem grupo controle, irrigado, números de margem inconsistentes"
+     },
+     "nicaragua": {
+      "why": "O clima (Aw, baixa altitude, cruzas Gir) é muito parecido com Aposentillo, mas essa fazenda irrigava 48 ha. Sem água na seca, a Leucena para justamente quando você mais precisa. La Cruz provavelmente é úmida/ácida demais para Leucena — procure outras leguminosas lá."
+     },
+     "caveat": "Uma única fazenda irrigada, com suplemento de sorgo e sem grupo controle: o 2,06 vs 1,14 UA/ha é comparado com outros estudos, não lado a lado, e os próprios números de margem do paper não fecham (margem líquida '>MXN 100.000' vs margem bruta MXN 1,09 milhão).",
+     "trial": "1 ha de Leucena em linhas duplas com Tanzânia perto de um ponto de água em Aposentillo; estabelecida (~1 ano), coloque as vacas em lactação 2 h/dia por 60 dias e anote litros/vaca vs o grupo só no capim."
+    },
+    {
+     "finding": "113 novilhos em 8 baias (2 por tratamento) foram alimentados de dez 2004 a 17 de maio de 2005 sem cama, com palha de trigo, palhada de milho ou resíduo de soja. Os da palha de trigo ganharam 3,91 vs 3,63 lb/d sem cama (1,77 vs 1,65 kg/d, P=0,01) e terminaram com 1.253,8 vs 1.211,7 lb (+42 lb ≈ +19 kg, P=0,05) com o mesmo consumo de matéria seca (20,30 vs 20,24 lb/d). Ganho:alimento 0,193 vs 0,179 (P=0,12, só tendência). Não informa raça, temperaturas nem custo da cama.",
+     "simple": "Novilhos com cama de palha ganharam 1,77 vs 1,65 kg/dia (+8%) e terminaram 19 kg mais pesados, comendo o mesmo. Cama seca transforma ração em carne em vez de gastá-la brigando contra frio e barro.",
+     "analogy": "Como um caminhão com o radiador vazando: o mesmo diesel, mas parte vai para brigar com o problema em vez de puxar a carga.",
+     "chart": {
+      "title": "Ganho diário por tipo de cama (confinamento no inverno)",
+      "labels": [
+       "Sem cama",
+       "Palha de trigo",
+       "Palhada de milho",
+       "Resíduo de soja"
+      ]
+     },
+     "apply": {
+      "finca": "Em La Cruz nas chuvas, dê aos animais confinados ou suplementados uma área seca e drenada para deitar (monte, cascalho ou casca de arroz) — o barro rouba ganho igual ao frio.",
+      "dairy": "Bezerreiro e sala de espera: cama seca é barata perto do crescimento perdido.",
+      "broker": "",
+      "msc": "Efeito conforto: mesmo consumo, +8% de ganho — exemplo claro de energia de mantença vs ganho."
+     },
+     "links": [
+      "Concorda com Bica 2021 (Brasil): novilhos com bebedouro limpo em vez de açude com barro ganharam +0,10 kg/dia — detalhes de conforto mexem o ganho em 8–29%.",
+      "Mesma lógica de Rodrigues 2010 (calor): reduza o estresse e a mesma comida dá mais produto (+11% de leite com ventiladores + aspersão)."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto mais rápido ganharam os novilhos na palha de trigo do que os sem cama?",
+       "options": [
+        "Cerca de +0,12 kg/dia (+8%)",
+        "Cerca de +1 kg/dia",
+        "Nenhuma diferença"
+       ]
+      },
+      {
+       "q": "Os novilhos com cama comeram mais?",
+       "options": [
+        "Sim, 20% mais",
+        "Não, mais ou menos o mesmo",
+        "Comeram a metade"
+       ]
+      },
+      {
+       "q": "Qual é a versão nicaraguense da 'cama no inverno' para você?",
+       "options": [
+        "Aquecer o galpão",
+        "Uma área seca e drenada para deitar nas chuvas",
+        "Mais sal"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Cama seca (palha de trigo) em baias de confinamento no inverno",
+      "result": "+0,12 kg/dia de ganho (1,77 vs 1,65, +8%); +19 kg de peso final em ~5 meses; mesmo consumo; eficiência +8% (tendência, P=0,12)",
+      "cost": "Não informado neste estudo (mesmo número de fardos por baia); estimativa: baixo se houver uma palhada disponível",
+      "confidence": "média-baixa — 113 novilhos mas só 2 baias por tratamento, 1 inverno, sem raça nem clima informados"
+     },
+     "nicaragua": {
+      "why": "Na Nicarágua não há frio, então a palha em si não se transfere; a lição sim: barro e áreas de descanso molhadas em La Cruz nas chuvas custam ganho do mesmo jeito. Prioridade baixa em Aposentillo (seco)."
+     },
+     "caveat": "Só 2 baias por tipo de cama em um inverno da Dakota do Norte, e boa parte da diferença surgiu no degelo/barro da primavera; na Nicarágua o equivalente (área seca para deitar nas chuvas) nunca foi testado, então o +8% é uma pista máxima, não uma previsão.",
+     "trial": "Se você confinar novilhos ou bezerros em La Cruz nas chuvas: metade da baia seca (monte + casca de arroz) e a outra como está, ou duas baias; pese aos 0/30/60 dias."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Estresse térmico e sombra para CORTE a pasto (só 1 paper de leite até agora) — sombra/árvores → GMD em cruzas Bos indicus",
+     "why": "A seca de Aposentillo é quente e aberta; ainda não há número de sombra para o seu gado de corte. Procurar primeiro uma meta-análise.",
+     "found": "Candidatos encontrados (não abertos, títulos a confirmar): artigo da Frontiers Vet Sci 2023; um artigo do PMC da mesma busca.",
+     "next": "Ficar com GMD com vs sem sombra, m² de sombra por animal, ITU, custo de árvores/sombrite."
+    },
+    {
+     "topic": "Qualidade da água — salinidade/sólidos totais dissolvidos → consumo e ganho (Argentina, 1 paper até agora)",
+     "why": "Só há 1 paper de água (acesso, não qualidade). Os poços de Aposentillo na seca podem salinizar; você precisa do limite de SDT em que o ganho cai.",
+     "found": "Candidatos encontrados (não abertos): casos do INTA de intoxicação por sal no NO argentino; artigo da FAVE Veterinaria (UNL).",
+     "next": "Ficar com SDT (g/L) vs consumo/ganho e o limite de água segura; custo de um condutivímetro."
+    },
+    {
+     "topic": "Suplementação e minerais — fósforo em solos/pastos pobres em P → peso à desmama / fertilidade (África do Sul, 1 paper até agora)",
+     "why": "O paper de hoje mostrou solos com P 1,68 ppm; o lado animal é o P no sal mineral. Escolher a versão com kg desmamados e custo.",
+     "found": "Candidatos encontrados (não abertos, títulos a confirmar): artigo SAJAS v55n10; SAJAS AJOL 44323.",
+     "next": "Ficar com P na mistura (g/dia), peso à desmama, % de parição, custo por vaca/ano."
+    }
+   ]
+  }
+ }
+}

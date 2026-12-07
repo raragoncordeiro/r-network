@@ -21,6 +21,9 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 
 - Sorghum silage at Aposentillo: 1 ha forage sorghum with the first rains, ensile in bags/ring silos; replace ~30% of concentrate on half the milking cows for 6 weeks; record milk/cow and concentrate kg; cost per liter (Arguedas Arce 2025).
 - Drought early weaning: in a dry year wean at ~90–100 d the calves of the 20 thinnest cows vs 20 similar normal pairs; monthly BCS/tape, pregnancy at palpation, calf weight at normal weaning age vs ration cost (Waterman 2012).
+- Lime + P split paddock: soil-test 3 paddocks at La Cruz; on the poorest, lime + P (per test) on half, nothing on the other half; grazing days or lot weights for one rainy season (Euclides 1997).
+- Leucaena block: 1 ha double-row Leucaena + Tanzania near water at Aposentillo; once established, milking cows 2 h/day for 60 days, liters/cow vs grass-only group (Estrada López 2018).
+- Dry lying area: if steers/calves are penned at La Cruz in the rains, half the area mounded + rice hulls vs as is; weigh 0/30/60 d (Anderson & Schoonmaker 2005).
 - Genetic fraction book: record ½, ¾, 5/8… for every cow + weekly liters for a full lactation + calving interval; compare liters per day of calving interval by group (Facó 2008).
 
 ## Best numbers so far (highest ROI for R)
@@ -40,13 +43,17 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | Keep SCC <200k (CMT, hygiene, cull chronic cows) | +3.2–3.8 kg milk/cow/d vs ≥1M cells (Holstein); more casein | CMT kit ~US$30–50 (estimate) | D, 11,293 samples, Colombia — Jurado-Gámez 2020 |
 | Finish intact bulls instead of steers (feedlot) | +0.21 kg/d ADG (+16%), FCR −10%, +R$53/head | None (skip castration); less fat cover | C, 180 Nelore, MS Brazil — Dias 2016 |
 | Moderate, fertile F1 cows (Boran- vs Brahman-sired) | +9 pts weaning rate, ~+8 kg weaned/cow exposed (derived), +1.7 yr | Semen choice | C, 143 cows, Texas — Muntean 2018 |
+| Lime + P renovation of degraded pasture (double vs single dose) | 565 vs 395 kg LW/ha/yr (+43%); ~300 before; decays ~30% in 3 yr | Not reported (estimate US$300–400/ha for the extra half dose) | C, conference abstract, 3 yr, Cerrado MS — Euclides 1997 |
+| Irrigated intensive Leucaena + Tanzania SSP (dual purpose, Gyr) | 2.06 vs 1.14 AU/ha (cited monoculture); 9.15 kg milk/cow/d | Milk MXN 3.50/kg (~US$0.22, estimate FX); drought year −93% net margin | D, 1 farm, Michoacán — Estrada López 2018 |
+| Dry bedding / dry lying area (winter feedlot) | +0.12 kg/d ADG (+8%), +19 kg final, same intake | Not reported | C, 113 steers, 2 pens/trt, N Dakota — Anderson 2005 |
 | Intensive silvopastoral fattening (100 m²/animal/day + supplement) | ~US$209 net/steer/cycle, 16.32% profitability | ~US$1.19/animal/day (supplement ~65%) | Budget model, Costa Rica — Paniagua 2017 |
 
 ## Water
 - Current best answer (1 paper, evidence C): giving cattle a trough instead of wading access to a pond (same water) → ~+0.10 kg/day; the access (mud, drinking time) matters even when the source is the same.
 - Trough (500 L, float valve, pumped from the same pond) vs direct pond → ADG 0.44 vs 0.34 kg/d (P≤0.007, ~+29%), final 228.2 vs 219.4 kg after 90 d; trough steers drank 12.5 L/day; pond steers had longer drinking bouts · Nelore×Hereford steers, native pasture, São Gabriel RS (Jan–Apr 2005), 48 steers/8 paddocks · low-medium (pasture not controlled, no cost) · [Bica et al. 2021, Front Vet Sci](https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2021.616904/full)
 ## Soils & pasture fertilization
-- Current best answer (1 systematic review, evidence A but descriptive): N fertilization of Brachiaria/Panicum raises carrying capacity and gain per hectare a lot, per-animal gain little; pays only if stocking rises (or surplus is conserved), applied in rains, split doses. Liming/P not yet covered.
+- Current best answer (1 systematic review A-descriptive + 1 trial C): fertilizer (N, or lime + P on acid low-P soils) raises carrying capacity and gain per hectare a lot, per-animal gain little; pays only if stocking rises, and the effect decays without maintenance doses. Soil-test first: the big lime + P response came from extremely poor soil (P 1.68 ppm).
+- Lime + P (NF2: 3.0 t/ha dolomitic lime + 800 kg/ha 0-16-18 + 50 kg FTE vs NF1 half dose) on renovated degraded pastures → 565 vs 395 kg LW/ha/yr, 3.3 vs 2.7 steers/ha; ~300 kg LW/ha before renovation; yr1→yr3 NF2 670→445, NF1 435→325; soil P 7.2→4.6 / 5.3→3.5 ppm · Campo Grande MS, 5 grasses, Nelore ~200 kg, 1.5 ha split paddocks, 3 yr continuous grazing · medium-low (SBZ abstract, replicates not stated, no costs) · [Euclides et al. 1997, Anais SBZ](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/318274/1/Desempenho-animal-pastagens-1997.pdf)
 - N 0 → 270–300 kg/ha on Brachiaria → stocking +157.7%, gain/ha +189.4%, ADG +31.0%; Panicum: SR +195.4%, gain/ha +77.2%, ADG +1.6%; Delevatti 2019 Marandu 0→90 kg N: 514 → 769 kg/ha, 3.37 → 4.64 AU/ha; recommend 100–150 kg N/ha/yr (Panicum), split 20–60 kg/ha · 34 studies, 31 Brazil · medium (group means, SR/GPA % not reproducible by The Inspector; no costs) · [da Silva et al. 2026, Agric Ecosyst Environ](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1187650/1/Effects-nitrogen-fertilization-forage-2026.pdf)
 ## Pasture & grazing systems
 - Current best answer (1 paper, evidence C; no rotational-vs-continuous meta-analysis read yet — Briske 2008 rangeland review says ≈ equal at equal stocking): Voisin/PRV grows more grass and lets you carry more cattle (+50% kg LW/ha) → more gain per ha (+23%), but each animal gains ~10% less. The win comes from stocking rate, so it pays where grass grows most of the year (La Cruz).
@@ -76,6 +83,7 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - PL305: additive Holstein vs Gyr +2,574.78 kg; dominance +829.79 ± 162.55 kg; recombination −548.48 kg; calving interval dominance −59.67 d; age at first calving dominance −189.33 d, additive −235.66 d · Brazilian Girolando registry, 4,805 lactations, calvings 1993–2003 · low-medium (observational, G×E) · [Facó et al. 2008, R Bras Zootec](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/533815/1/APIEfeitosgeneticosaditivosenaoaditivosparacaracteristicasprodutivas.pdf)
 ## Intensification (incl. cold climates)
 - Current best answer (1 paper, evidence C): finish intact bulls, not steers — +16% ADG and ~10% better feed conversion; watch fat cover.
+- Comfort (cold-climate lesson): wheat-straw bedding vs none → ADG 3.91 vs 3.63 lb/d (1.77 vs 1.65 kg, P=0.01), final 1,253.8 vs 1,211.7 lb (P=0.05), same DMI (20.30 vs 20.24 lb), gain:feed 0.193 vs 0.179 (P=0.12, trend); corn stover worst bedding · Carrington ND, Dec 2004–May 2005, 113 steers, 2 pens/trt, breed/weather/cost not reported · low-medium · [Anderson & Schoonmaker 2005, NDSU CREC](https://www.ag.ndsu.edu/carringtonrec/archive/documents/livestockrd/docs2005/2005%20Effects%20of%20Bedding%20Material%20on%20Performance%20and%20Carcass%20Traits%20of%20Steers.pdf)
 - Intact vs castrated Nelore, 63 d high-grain (85% whole corn) → ADG 1.50 vs 1.29 kg/d (P=0.001), FCR 5.31 vs 5.90, hot carcass 273.9 vs 260.4 kg, fat 3.40 vs 4.80 mm, margin over animal+feed R$256.00 vs 202.80/head (corn R$0.27/kg, @ R$105, ~2014) · Sidrolândia MS, 180 head, 6 pens · medium · [Dias et al. 2016, Rev Bras Saúde Prod Anim](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1055060/1/menezes2016.pdf)
 ## Health & parasites
 - Current best answer (1 paper, evidence D; no open tick meta-analysis found yet): each semi-engorged R. microplus tick ≈ −34 g gain per 28 d in taurus×indicus young stock; >60 ticks costs ~3.9 kg/month vs ≤30. Treat by counts, focus hot/wet months; resistance is common (ivermectin resistance in GIN already reported in Campeche, Encalada-Mena 2008 — not read in full).
@@ -90,6 +98,8 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - Current best answer (1 paper, evidence B): early weaning (~80 d) is a reliable way to protect cow body condition (+44–59 kg, +1 BCS) but improved pregnancy in only 1 of 3 herds; use it as a targeted drought tool (thin cows/first-calvers), cost the calf ration first.
 - Wean ~80 d vs ~210 d → cows +0.13 vs −0.27 to −0.51 kg/d; at NW 597 vs 538 kg (Exp1), 556 vs 512 kg (Exp2); BCS +1.0/+1.3; ~+40 kg at next calving; overall pregnancy NS (94.1 vs 92.4; 96.7 vs 93.5%); Judith Gap AI pregnancy 65.3 vs 53.3% (P=0.03), 3.8 d earlier; calves on 17.5% CP pen ration; no cost · Montana, Angus×Hereford/Angus×Simmental, 1,017 cows, 2005–06 · medium (cow condition) / low-medium (fertility) · [Waterman et al. 2012, Livest Sci 148:26](https://ars.usda.gov/ARSUserFiles/30300500/Publications/Uploaded1272012/2012%20Livestock%20Science%20148%2026-35%20(2017_04_03%2022_19_10%20UTC).pdf)
 ## Silvopastoral systems
+- Current best answer (2 papers, D/model): intensive SSP (Leucaena or timber trees) roughly doubles carrying capacity vs grass monoculture and can be profitable, but profit hinges on supplement cost and dry-season water — one drought year erased 93% of net margin on an irrigated farm.
+- Irrigated intensive SSP, Leucaena 60,467 plants/ha + Tanzania, ~60 Gyr lechero/Gyr×Holstein cows → 2.06 AU/ha (vs 1.14 cited for Chiapas/Veracruz monoculture), milk 9.15 ± 3.87 kg/cow/d with 3.5 kg ground sorghum/cow/d; Leucaena 3.09–4.65 of 11.5–12.1 kg DM intake; CP 267 vs 98 g/kg; milk cost MXN 3.50/kg; drought: feed cost +56.4%, net margin −93.41%; without drought MXN 4,290.61/ha, 3,432.49/cow · Apatzingán, Michoacán (Aw, 325 m), May–Nov 2015, 48 ha · low (1-farm case study, margin figures inconsistent) · [Estrada López et al. 2018, CIENCIA ergo-sum 25(3)](https://www.redalyc.org/journal/104/10455646008/10455646008.pdf)
 - Intensive SSP fattening, 25 steers, 150 timber trees/ha in 2 strips (≤15% of area), ~100 m² pasture/animal/day, 1-day occupation, supplement for 1 kg/day target → net ₡113,130 (~US$209)/steer/cycle, 16.32% profitability, break-even 20.75 of 25 head · humid N. Costa Rica (San Carlos) · low-medium (budget model, 2017 prices) · [Paniagua et al. 2017, TEC/UCR](https://www.kerwa.ucr.ac.cr/bitstreams/5272e06f-48cc-4d2e-9cb6-696a82d5166f/download)
 ## Economics
 - Supplement strategy NPV range R$92–252/head across 8 plans (2009–11 prices, Nelore to slaughter <28 mo); rainy-season concentrate the main avoidable cost · [Bicalho et al. 2014](https://www.repositorio.unb.br/bitstream/10482/29182/1/ARTIGO_DesempenhoAnaliseEconomica.pdf)
@@ -103,14 +113,14 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | Brazil – South | 2 |
 | Brazil – tropical | 1 (systematic review, 31 BR studies) |
 | Brazil – national registry | 1 |
-| Brazil – semi-arid / Cerrado | 3 |
+| Brazil – semi-arid / Cerrado | 4 |
 | South Africa | 1 |
 | Namibia | 1 |
-| Mexico | 1 |
+| Mexico | 2 (1 dry tropics, Michoacán) |
 | Central America (Nicaragua, Costa Rica) | 2 (1 Pacific dry tropics) |
 | Venezuela / Colombia (tropical lowlands) | 1 |
 | Colombia (high tropics) | 1 |
 | Texas | 1 |
 | Montana | 1 |
 | Florida | 1 |
-| Cold-climate intensification | 0 |
+| Cold-climate intensification | 1 (North Dakota) |
