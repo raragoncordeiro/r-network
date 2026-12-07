@@ -2,11 +2,11 @@
  "date": "2026-12-03",
  "pulled": null,
  "take": [
-  "Carne vacuna exportó US$474.0M ene–may 2026 (17.3% del total, #3 después de oro y café): la carne es el negocio agro #1 del país — tu novillo tiene demanda de exportación.",
-  "Queso exportó US$93.7M ene–may (3.4%, #5): ya hay mercado de exportación para la planta de lácteos que planeas.",
-  "Ganado en pie exportado solo US$2.5M: casi todo sale como carne procesada, así que el matadero manda el precio del novillo gordo.",
-  "La Chontaleña 26 nov: el ternero paga C$110–161/kg vs novillo gordo C$81–90/kg — vender terneros/novillos de repaso rinde más por kg que engordar hasta 351+ kg, salvo que la ganancia de peso sea barata.",
-  "Maíz argentino FOB bajó a US$172/t y el trigo a US$185/t (28 nov): grano importado barato; compáralo con el maíz local antes de comprar volumen."
+  "La Chontaleña: al 7 dic Bolsagro sigue mostrando la subasta del 26 nov (novillo 351+ kg C$81–90/kg, ternero C$110–161/kg): vender terneros/novillos de repaso rinde más por kg que engordar hasta 351+ kg, salvo que la ganancia de peso sea barata.",
+  "Diésel fijo en C$43.22/L desde el 5 oct (INE vía Bolsagro, 30 nov): el costo de flete y de bombas/tractores no sube este mes.",
+  "Maíz argentino FOB US$172/t y trigo US$185/t (GRANAR, 28 nov): grano importado barato; compáralo con el maíz local (MIFIC C$11.60/lb al detalle, 23 nov) antes de comprar volumen.",
+  "Carne vacuna exportó US$474.0M ene–may 2026 (17.3% del total, #3): tu novillo tiene demanda de exportación.",
+  "Queso exportó US$93.7M ene–may (3.4%, #5): ya hay mercado de exportación para la planta de lácteos que planeas."
  ],
  "sections": [
   {
@@ -16,7 +16,7 @@
    "date": "2026-11-26",
    "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html",
    "img": [],
-   "summary": "Rangos del jueves 26 nov (C$/kg en pie por nivel de precio; Bolsagro no escribe la unidad).",
+   "summary": "Rangos del jueves 26 nov (último publicado al 7 dic; la subasta del 3 dic aún no aparece). C$/kg en pie por nivel de precio; Bolsagro no escribe la unidad.",
    "rows": [
     {
      "item": "Novillos 351+ kg",
@@ -105,7 +105,7 @@
     "https://bolsagro.com.ni/images/HORTALIZAS__3_DE_DIC_2026.png",
     "https://bolsagro.com.ni/images/FRUTAS_3_DE_DIC_2026.png"
    ],
-   "summary": "5 tablas del 3 dic 2026 (imágenes). The Buyer las transcribe fila por fila en la próxima corrida.",
+   "summary": "5 tablas del 3 dic 2026 (imágenes). No se pudieron transcribir en la corrida del 7 dic: el proxy bloquea las imágenes de bolsagro.com.ni y el robot de descarga no existe en el repo.",
    "rows": []
   },
   {
@@ -114,9 +114,116 @@
    "title": "Insumos agropecuarios",
    "date": "2026-12-03",
    "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/60-insumos-agropecuarios.html",
-   "img": [],
-   "summary": "Tabla del 3 dic 2026 (imagen). The Buyer la transcribe en la próxima corrida.",
+   "img": [
+    "https://bolsagro.com.ni/images/INSUMOS__3_DE_DIC_2026.png"
+   ],
+   "summary": "Tabla del 3 dic 2026 (imagen). No se pudieron transcribir en la corrida del 7 dic: el proxy bloquea las imágenes de bolsagro.com.ni y el robot de descarga no existe en el repo.",
    "rows": []
+  },
+  {
+   "id": "combustibles",
+   "group": "Precios nacionales",
+   "title": "Combustibles nacionales (INE)",
+   "date": "2026-11-30",
+   "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/58-precios-de-combustibles.html",
+   "img": [],
+   "summary": "Diésel congelado en C$43.22/L y gasolinas sin cambio desde el 5 oct; solo el kerosene baja (C$61.24 → C$53.56).",
+   "rows": [
+    {
+     "item": "Gasolina Super",
+     "unit": "C$/litro",
+     "market": "Nacional (INE)",
+     "price": 49.0,
+     "prev": 49.0,
+     "chg": 0.0,
+     "note": "semana del 30/11/2026"
+    },
+    {
+     "item": "Gasolina Regular",
+     "unit": "C$/litro",
+     "market": "Nacional (INE)",
+     "price": 47.82,
+     "prev": 47.82,
+     "chg": 0.0,
+     "note": "semana del 30/11/2026"
+    },
+    {
+     "item": "Diesel",
+     "unit": "C$/litro",
+     "market": "Nacional (INE)",
+     "price": 43.22,
+     "prev": 43.22,
+     "chg": 0.0,
+     "note": "semana del 30/11/2026"
+    },
+    {
+     "item": "Kerosene",
+     "unit": "C$/litro",
+     "market": "Nacional (INE)",
+     "price": 53.56,
+     "prev": 56.49,
+     "chg": -5.2,
+     "note": "semana del 30/11/2026"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-10-05",
+     "super": 49.0,
+     "regular": 47.82,
+     "diesel": 43.22,
+     "kerosene": 60.36
+    },
+    {
+     "date": "2026-10-12",
+     "super": 49.0,
+     "regular": 47.82,
+     "diesel": 43.22,
+     "kerosene": 60.44
+    },
+    {
+     "date": "2026-10-19",
+     "super": 49.0,
+     "regular": 47.82,
+     "diesel": 43.22,
+     "kerosene": 60.65
+    },
+    {
+     "date": "2026-10-26",
+     "super": 49.0,
+     "regular": 47.82,
+     "diesel": 43.22,
+     "kerosene": 61.24
+    },
+    {
+     "date": "2026-11-03",
+     "super": 49.0,
+     "regular": 47.82,
+     "diesel": 43.22,
+     "kerosene": 60.89
+    },
+    {
+     "date": "2026-11-16",
+     "super": 49.0,
+     "regular": 47.82,
+     "diesel": 43.22,
+     "kerosene": 59.99
+    },
+    {
+     "date": "2026-11-23",
+     "super": 49.0,
+     "regular": 47.82,
+     "diesel": 43.22,
+     "kerosene": 56.49
+    },
+    {
+     "date": "2026-11-30",
+     "super": 49.0,
+     "regular": 47.82,
+     "diesel": 43.22,
+     "kerosene": 53.56
+    }
+   ]
   },
   {
    "id": "exportaciones",
@@ -329,8 +436,29 @@
  ],
  "news": [],
  "gaps": [
-  "Tablas en imagen (mayorista, minorista, pecuarios, hortalizas, frutas, insumos, economía) sin transcribir todavía: el robot de GitHub las baja al repo y The Buyer las lee en su próxima corrida",
-  "Faltan por revisar: combustibles, granos en Centroamérica, estadísticas Bolsagro, producción agrícola, noticias agropecuarias, clima, USDA"
+  "Tablas en imagen (mayorista, minorista, pecuarios, hortalizas, frutas, insumos del 3 dic) sin transcribir: bolsagro.com.ni está bloqueado para descargas en el entorno del agente y WebFetch no lee imágenes. El robot .github/workflows/bolsagro.yml que describe AGENT.md no existe en el repo.",
+  "La subasta La Chontaleña del 3 dic aún no aparece en Bolsagro (7 dic).",
+  "Noticias agropecuarias de Bolsagro: los artículos visibles son viejos (2023–2024), no se usan.",
+  "Faltan por revisar: estadísticas Bolsagro (transacciones), producción agrícola, clima, USDA, Excel de precios históricos."
  ],
- "tr": {}
+ "tr": {
+  "en": {
+   "take": [
+    "La Chontaleña: as of Dec 7 Bolsagro still shows the Nov 26 sale (steers 351+ kg C$81–90/kg, calves C$110–161/kg): selling calves/backgrounding steers pays more per kg than finishing to 351+ kg, unless weight gain is cheap.",
+    "Diesel fixed at C$43.22/L since Oct 5 (INE via Bolsagro, Nov 30): freight and machinery fuel costs are not rising this month.",
+    "Argentine corn FOB US$172/t and wheat US$185/t (GRANAR, Nov 28): cheap imported grain; compare with local corn (MIFIC C$11.60/lb retail, Nov 23) before buying volume.",
+    "Beef exports US$474.0M Jan–May 2026 (17.3% of total, #3): your steers have export demand.",
+    "Cheese exports US$93.7M Jan–May (3.4%, #5): there is already an export market for your planned dairy plant."
+   ]
+  },
+  "pt": {
+   "take": [
+    "La Chontaleña: em 7 dez a Bolsagro ainda mostra o leilão de 26 nov (novilho 351+ kg C$81–90/kg, bezerro C$110–161/kg): vender bezerros/novilhos de recria rende mais por kg do que engordar até 351+ kg, salvo se o ganho de peso for barato.",
+    "Diesel fixo em C$43,22/L desde 5 out (INE via Bolsagro, 30 nov): o custo de frete e combustível das máquinas não sobe este mês.",
+    "Milho argentino FOB US$172/t e trigo US$185/t (GRANAR, 28 nov): grão importado barato; compare com o milho local (MIFIC C$11,60/lb no varejo, 23 nov) antes de comprar volume.",
+    "Carne bovina exportou US$474,0M jan–mai 2026 (17,3% do total, #3): seu novilho tem demanda de exportação.",
+    "Queijo exportou US$93,7M jan–mai (3,4%, #5): já existe mercado de exportação para o laticínio que você planeja."
+   ]
+  }
+ }
 }

@@ -1,9 +1,14 @@
 # The Buyer — knowledge
 ## Best sources per item
 - FX: BCN https://www.bcn.gob.ni/node/10376 — 36.6243 C$/US$ fixed all 2026 (Revista EyN 2026-11-28: same rate kept for 2027).
-- Granos (maíz/frijol): no official 2026 series reachable (MAG, MIFIC, BAGSA, FAO FPMA API timeout, apen.org.ni blocked, laprensani.com fetch errors). Press works: VosTV, Infobae Nicaragua (cites 100% Noticias), despacho505.com. Next: try FAO FPMA in a browser; MAG/MIFIC Facebook.
+- ✅ Granos (maíz/frijol): **MIFIC weekly report of 5 Managua markets** (every Monday, retail C$/lb), published by Canal 4 (canal4.com.ni, search "MIFIC canasta básica"), Canal 6, TN8, El 19 Digital, Radio Nicaragua. Series maíz blanco: 14.67 (3 ago) → 13.60 (12 oct) → 11.60 (23 nov 2026). Frijol rojo 31.53 (23 nov). ×100 = C$/qq al detalle. Beware old 2023–2024 articles that show 2026 in the page header.
+- Before: no official 2026 series reachable (MAG, MIFIC, BAGSA, FAO FPMA API timeout, apen.org.ni blocked, laprensani.com fetch errors). Press works: VosTV, Infobae Nicaragua (cites 100% Noticias), despacho505.com. Next: try FAO FPMA in a browser; MAG/MIFIC Facebook.
 - Commodities: Brownfield daily "closing grain and livestock futures" pages (CBOT/CME settles); Trading Economics live-cattle page (also feeder in its table); DTN weekly retail fertilizer (urea); beef exports: Infobae/Agrolatam citing CETREX/press.
 - Not useful: selinawamucii.com (modelled prices), quiminet (not NI).
+- Commodities: Brownfield closing futures URL pattern brownfieldagnews.com/news/closing-grain-and-livestock-futures-<month>-<d>-2026/ (find via WebSearch; built URLs can be blocked). DTN fertilizer weekly (dtnpf.com …/crops/article/2026/12/02/…).
+- Bolsagro combustibles page (58-precios-de-combustibles.html) is text (INE weekly fuel prices) — readable. Price tables 59/60 are images: not readable from the agent (bolsagro.com.ni blocked for curl; WebFetch can't read images). bolsagro.yml robot does NOT exist in the repo (2026-12-07).
+- Blocked/permission-gated from agent (2026-12-07): bcn.gob.ni, salelporvenir.com, tradingeconomics.com.
+- Leche: last farm-gate data C$57/galón Pacífico (Divergentes, 6 feb 2026). Nothing newer online.
 ## Supplier directory (businesses only)
 - GuiagroNicaragua, Ciudad Sandino — granos y harinas (maíz, sorgo, soya, harina de soya, maní). WhatsApp (505) 8379-4267, ventas@guiagronicaragua.com
 - Disagro Nicaragua — sal mineralizada 4/6/8%. +505 2249-1640
@@ -12,9 +17,10 @@
 - CASUR, Potosí, Rivas — produce melaza. +505 2563-7010 ext.186
 - To check: Concentrados La Soya (lasoya.net), Cargill Nicaragua, Agrovesa, Agroalsa, Solprosa (Facebook)
 ## Seasonal patterns
-- Nicaragua grain seasons: primera (May–Aug), postrera (Sep–Dec), apante (Dec–Mar). Prices usually soften after harvests — verify with data.
+- Nicaragua grain seasons: primera (May–Aug), postrera (Sep–Dec), apante (Dec–Mar). Prices usually soften after harvests — 2026 confirmed: MIFIC maíz blanco −21% from Aug (14.67) to late Nov (11.60) despite El Niño.
 
 ## Cattle auctions — sin datos recientes (2026-12-04)
 - La Chontaleña (Juigalpa, sales Thursdays), Nandaime, Camoapa, Muy Muy, Matiguás, Nueva Guinea, Rivas, El Rama, Boaco, Chinandega: no online results ≤21 days. They publish on Facebook (blocked to fetch). hatopro.com: blocked.
 - ✅ 2026-12-04: **Bolsagro works via WebFetch** and is R's chosen reference — https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html posts La Chontaleña weekly ranges (Thursday sale; 26 nov 2026 loaded). Unit not written → C$/kg live weight by price level. Bolsagro also posts daily image tables: 59-precios-agropecuarios.html (mayorista/minorista/pecuarios) and 60-insumos-agropecuarios.html (insumos, 3 dic 2026).
 - Context 2026: El Niño drought Sep–Nov pushed thin/cull cows to auctions (Corredor Seco 1,700–1,800 head vs ~1,000); beef export price ~US$7.20/kg Jan–Sep (+12.5%).
+- 2026-12-07: Bolsagro still shows La Chontaleña 26 nov on Monday 7 dic — the Thursday sale seems to be posted with >1 week lag; check again Thursday.
