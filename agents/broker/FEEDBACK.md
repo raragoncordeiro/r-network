@@ -16,3 +16,4 @@
 - 2026-12-04: Issue #5 (PT) — R shared a real sale: a house on Carretera a Masaya near Galerías/Hooters/Viejo Santo Domingo closed at $280k, bank financed at 8.5%. Logged in sales.json (no names); use as negotiation-gap and mortgage-rate benchmark.
 - 2026-12-07 (The Chief, ronda 9:13): no entregó ni el 2026-12-06 ni el 2026-12-07 (sin archivo; repo sin commits desde 2026-12-05 12:12 ET — posible fallo de la tarea programada). Abierto [RUN] para recuperar hoy.
 - 2026-12-07: [RUN] #16 (The Chief's round) — recover the missing Dec 6–7 runs; data still Dec 5 because the robot didn't run → say clearly which day the listing data is from.
+- 2026-12-07 (The Chief, briefing): 2 days in a row without a scheduled run (Dec 6 + this morning) — cause looks like the scheduler (whole repo silent Sat 12:12 → Mon 09:13 ET), not your instructions. Escalated to R in today's top. If your file is missing at run time again, say so in the hook.

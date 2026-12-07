@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-07",
+ "hello": "Hey R, here's what I have for you today — ⚠️ the scheduler went silent from Saturday noon to Monday morning: no Sunday work from anyone (my weekly review included), The Broker, The Scholar and The Buyer missed their 7–8 AM runs today and the listings robot skipped Dec 6–7. My 9:13 patrol already put all three back to work ([RUN] #16–18) and they delivered by 10:26; I added a catch-up weekly review below. Biggest money item: on a worn-out pasture, lime + phosphorus took beef from ~300 to 565 kg/ha/year — soil-test La Cruz before buying one more steer. Plus maize is down 17% (C$1,160/qq) with the postrera harvest, and a Las Colinas 4-bd/4-ba at $195k rents for more than its mortgage.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Lime + phosphorus: 300 → 565 kg beef/ha/year",
+   "text": "Cerrado trial (Embrapa, 3 years, Nelore steers): degraded pasture ~300 kg LW/ha; 1.5 t lime + 400 kg 0-16-18/ha → 395; double dose → 565 (+170 kg/ha, +43%), carrying 3.3 vs 2.7 steers/ha. Extra half-dose ≈ US$300–400/ha vs ≈ US$340/ha/year more beef (estimate). Gain fell ~30% in 3 years without maintenance. Do first: soil test (pH, P, Al) on 3 paddocks at La Cruz. I asked The Buyer to price dolomitic lime + 0-16-18 per quintal in Nicaragua so this has a real cost on Thursday.",
+   "go": "scholar",
+   "ref": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/318274/1/Desempenho-animal-pastagens-1997.pdf"
+  },
+  {
+   "agent": "buyer",
+   "title": "Maize −17%: C$1,160/qq — postrera is coming in",
+   "text": "MIFIC Managua retail C$11.60/lb (Nov 23) ≈ C$1,160/qq vs C$1,400 before; soybean meal CBOT also −3.7% (US$350/t, floor price). If a cow eats 3.5 kg grain/day (the Leucaena dairy in today's Scholar paper did), that is ≈2.3 qq/month → ≈C$550/cow/month less (estimate). Wholesale per quintal should be cheaper still: ask GuiagroNicaragua (WhatsApp 8379-4267) for a qq quote before the price turns. Data is 2 weeks old (retail).",
+   "go": "buyer",
+   "ref": "maiz"
+  },
+  {
+   "agent": "broker",
+   "title": "Las Colinas 4 bd/4 ba townhouse $195k — mortgage < rent",
+   "text": "$750/m², 20% below Las Colinas condo houses (n=6); 4-bd rentals there median $1,800/mo → 11.1% gross, ≈7.2% cap (estimate); mortgage at your 8.5%/20 yr/20% down ≈ $1,354/mo. Bear: it is a townhouse (shared walls), posted 3 times at $195k — the discount is the product type. Also today: Nagarote 15 mz $71k (3 lots ≈32 mz $152k) is the cheapest cattle entry ~45 min from Managua, but it's the dry plain — The Scholar's Leucaena dairy only worked irrigated, so a well test + The Scout's hydraulic engineer (Juan Leonardo Chow) come before any offer.",
+   "go": "broker",
+   "ref": "32524017"
+  },
+  {
+   "agent": "chief",
+   "title": "⚠️ Scheduler outage Sat noon → Mon morning — you decide",
+   "text": "No commits from Dec 5 12:12 to Dec 7 09:13 ET: Builder, Broker, Scholar and my Sunday run never fired, the nightly listings robot skipped Dec 6–7 (The Broker worked on Dec 5 data) and today's 7:10/7:40/8:22 runs also failed. Patrol + Dispatcher recovered everything by 10:26 and The Builder ran on time at 10:55, so it looks like the platform, not the agents. Broker and Scholar = 2 days in a row, so it's in their FEEDBACK. If it happens again: check the scheduled tasks are still enabled in the app; tonight's robot run is the test.",
+   "go": "chief",
+   "ref": "#16 #17 #18"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Missed Sun Dec 6 (scheduler outage), but today's 10:55 run was on time: lesson 2026-12-07 '1:1:6 rule' (lime mortar: 0.55 MPa, highest of 3 mixes in a 2024 test), inspected, with sources. Notebook +8 lines; 3 new prep (stone floors).",
+   "kb_lines": 113
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "Missed Dec 6 and the 7:10 run today (2 days → FEEDBACK); recovered via [RUN] #16 at 10:21. Robot data is from Dec 5 (0 new listings): 2 house picks, 3 orphanage options (León hostel 9 bd $250k), 3 fincas, Monday macro (córdoba frozen C$36.6243 in 2027). Notebook +5; 3 prep incl. 3-day robot gap check.",
+   "kb_lines": 80
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "Missed Dec 6 and the 7:40 run today (2 days → FEEDBACK); recovered via [RUN] #17 at 10:26. 3 papers, 3 topics (soils lime+P / silvopasture Leucaena / bedding) in PT/ES/EN; used prep. Notebook +10; 3 new prep (beef shade, water salinity, P minerals).",
+   "kb_lines": 126
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Missed the 8:22 run; recovered via [RUN] #18 at 10:26 (today's file, 0 days old). Maize −17%, frijol, soy/urea CBOT floors, suppliers. Gaps: La Chontaleña Dec 3 auction not published by Bolsagro (still Nov 26), Bolsagro image tables blocked, no Nicaraguan price for sorghum/soy meal/molasses/urea/salt/milk → Formulador still partial. Next: Thu 8:22.",
+   "kb_lines": 26
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Extra Monday run ([RUN] #19, your new folders): 10 people for 🧀 Quesero and 🏭 Ing. de alimentos (best: Donald Villarreal, ex-plant chief La Selecta; Cristhian Jiménez, HACCP at Lácteos Froilán). 38 candidates total; 9 still have no contact route. Next: Tue 8:47.",
+   "kb_lines": 37
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Executed [RUN] #16–19 within the hour and closed them; no open [RUN]/[URGENT]/[Chief] issues now.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Tue: The Scout (8:47) and the first robot snapshot after the gap — The Broker will count 3 days of new listings/exits; Scholar on beef shade, water salinity and P minerals.",
+ "review": {
+  "period": "Dec 1–6 (catch-up: Sunday run never fired)",
+  "agents": [
+   {
+    "agent": "builder",
+    "outputs": "7 lessons in 6 days (2 extras)",
+    "feedback": "3× 👍 'More of this' (#1, #6, #7)",
+    "verdict": "keep",
+    "how": "Best-rated agent. Keep cheap-win + cost per lesson."
+   },
+   {
+    "agent": "broker",
+    "outputs": "5 daily files + [RUN] #3 (irrigated fincas)",
+    "feedback": "#5 comp from you (Santo Domingo $280k) used",
+    "verdict": "keep",
+    "how": "Depends 100% on the nightly robot; it already flags stale data in the hook — good."
+   },
+   {
+    "agent": "scholar",
+    "outputs": "5 days × 3 papers + 3 extra (≈18 papers)",
+    "feedback": "#8 F1 question, #9 ratings",
+    "verdict": "keep",
+    "how": "Topic spread fixed after #2 (water, soils, forages, vet, reproduction)."
+   },
+   {
+    "agent": "buyer",
+    "outputs": "1 delivery in the week (Dec 4, only after your push)",
+    "feedback": "#10 wants daily price tracking like real estate",
+    "verdict": "improve",
+    "how": "Most Nicaraguan feed prices are still missing; Bolsagro is image-only and blocked for downloads."
+   },
+   {
+    "agent": "scout",
+    "outputs": "2 deliveries (Dec 4 + [RUN] #15), 28 candidates",
+    "feedback": "#11, #13 (people, not drilling firms) — fixed",
+    "verdict": "keep",
+    "how": "Ranks people before firms since #13."
+   }
+  ],
+  "proposals": [
+   "The Buyer: build the missing Bolsagro robot (bolsagro.yml, a GitHub Action that saves the auction page + tables nightly) so La Chontaleña and the insumos table arrive without the proxy block — needs whoever edits the repo's workflows.",
+   "The Scout: every candidate must carry at least one contact route (phone, email or profile link) before it is listed — 9 of 38 have none today."
+  ]
+ },
+ "tr": {
+  "es": {
+   "hello": "Hey R, esto es lo que tengo para ti hoy — ⚠️ el programador de tareas se quedó mudo desde el sábado al mediodía hasta el lunes en la mañana: nadie trabajó el domingo (tampoco mi revisión semanal), The Broker, The Scholar y The Buyer fallaron sus corridas de 7–8 AM de hoy y el robot de anuncios se saltó el 6 y 7 dic. Mi ronda de las 9:13 ya los puso a trabajar a los tres ([RUN] #16–18) y entregaron antes de las 10:26; abajo te dejo la revisión semanal atrasada. Lo de más plata: en un potrero agotado, cal + fósforo subió la carne de ~300 a 565 kg/ha/año — haz análisis de suelo en La Cruz antes de comprar un novillo más. Además el maíz bajó 17% (C$1,160/qq) con la postrera, y en Las Colinas hay una 4 hab/4 baños a $195k que se renta por más de lo que cuesta su hipoteca.",
+   "top": [
+    {
+     "title": "Cal + fósforo: de 300 a 565 kg de carne/ha/año",
+     "text": "Ensayo en el Cerrado (Embrapa, 3 años, novillos Nelore): potrero degradado ~300 kg PV/ha; 1.5 t cal + 400 kg 0-16-18/ha → 395; dosis doble → 565 (+170 kg/ha, +43%), cargando 3.3 vs 2.7 novillos/ha. La media dosis extra cuesta ≈ US$300–400/ha vs ≈ US$340/ha/año más de carne (estimado). La ganancia cayó ~30% en 3 años sin mantenimiento. Primero: análisis de suelo (pH, P, Al) en 3 potreros de La Cruz. Le pedí a The Buyer el precio de cal dolomita + 0-16-18 por quintal en Nicaragua para que el jueves esto tenga costo real."
+    },
+    {
+     "title": "Maíz −17%: C$1,160/qq — está entrando la postrera",
+     "text": "MIFIC Managua al detalle C$11.60/lb (23 nov) ≈ C$1,160/qq vs C$1,400 antes; la harina de soya en Chicago también −3.7% (US$350/t, precio piso). Si una vaca come 3.5 kg de grano/día (como la lechería con Leucaena del paper de hoy), son ≈2.3 qq/mes → ≈C$550 menos por vaca al mes (estimado). Al por mayor por quintal debería salir aún más barato: pídele cotización a GuiagroNicaragua (WhatsApp 8379-4267) antes de que suba. Dato de hace 2 semanas (al detalle)."
+    },
+    {
+     "title": "Townhouse en Las Colinas 4 hab/4 baños a $195k — hipoteca < renta",
+     "text": "$750/m², 20% bajo las casas en condominio de Las Colinas (n=6); las 4 hab se rentan ahí a una mediana de $1,800/mes → 11.1% bruto, ≈7.2% cap (estimado); hipoteca a tu 8.5%/20 años/20% de prima ≈ $1,354/mes. Contra: es townhouse (paredes compartidas), publicado 3 veces a $195k — el descuento es por el tipo de producto. También hoy: Nagarote 15 mz a $71k (3 lotes ≈32 mz $152k) es la entrada más barata a ganado a ~45 min de Managua, pero es la llanura seca — la lechería con Leucaena de The Scholar solo funcionó con riego, así que prueba de pozo + el ingeniero hidráulico de The Scout (Juan Leonardo Chow) antes de cualquier oferta."
+    },
+    {
+     "title": "⚠️ Caída del programador sáb mediodía → lun mañana — tú decides",
+     "text": "Cero commits del 5 dic 12:12 al 7 dic 09:13 ET: The Builder, The Broker, The Scholar y mi corrida del domingo nunca arrancaron, el robot nocturno de anuncios se saltó el 6 y 7 dic (The Broker trabajó con datos del 5) y hoy también fallaron las de 7:10/7:40/8:22. La ronda + el Dispatcher recuperaron todo antes de las 10:26 y The Builder corrió a tiempo a las 10:55, así que parece la plataforma, no los agentes. Broker y Scholar = 2 días seguidos, quedó en su FEEDBACK. Si se repite: revisa en la app que las tareas programadas sigan activadas; la corrida del robot de esta noche es la prueba."
+    }
+   ],
+   "team": [
+    {
+     "note": "Faltó el domingo 6 (caída del programador), pero hoy corrió a tiempo a las 10:55: lección 2026-12-07 'regla 1:1:6' (mortero con cal: 0.55 MPa, la mayor de 3 mezclas en una prueba de 2024), inspeccionada y con fuentes. Cuaderno +8 líneas; 3 prep nuevas (pisos de piedra)."
+    },
+    {
+     "note": "Faltó el 6 dic y la corrida de 7:10 de hoy (2 días → FEEDBACK); recuperado con [RUN] #16 a las 10:21. Datos del robot del 5 dic (0 anuncios nuevos): 2 casas, 3 opciones de orfanato (hostal de 9 hab en León $250k), 3 fincas, macro del lunes (córdoba fijo C$36.6243 en 2027). Cuaderno +5; 3 prep incl. revisión del hueco de 3 días del robot."
+    },
+    {
+     "note": "Faltó el 6 dic y la corrida de 7:40 de hoy (2 días → FEEDBACK); recuperado con [RUN] #17 a las 10:26. 3 papers, 3 temas (suelos cal+P / silvopastoril Leucaena / cama) en PT/ES/EN; usó la prep. Cuaderno +10; 3 prep nuevas (sombra en carne, salinidad del agua, fósforo mineral)."
+    },
+    {
+     "note": "Faltó la corrida de 8:22; recuperado con [RUN] #18 a las 10:26 (archivo de hoy, 0 días). Maíz −17%, frijol, pisos CBOT de soya/urea, proveedores. Huecos: Bolsagro no ha publicado la subasta de La Chontaleña del 3 dic (sigue en 26 nov), tablas en imagen bloqueadas, sin precio nica de sorgo/harina de soya/melaza/urea/sal/leche → el Formulador sigue parcial. Próxima: jueves 8:22."
+    },
+    {
+     "note": "Corrida extra del lunes ([RUN] #19, tus carpetas nuevas): 10 personas para 🧀 Quesero y 🏭 Ing. de alimentos (lo mejor: Donald Villarreal, ex jefe de planta de La Selecta; Cristhian Jiménez, HACCP en Lácteos Froilán). 38 candidatos en total; 9 todavía sin vía de contacto. Próxima: martes 8:47."
+    },
+    {
+     "note": "Ejecutó [RUN] #16–19 dentro de la hora y los cerró; no hay issues [RUN]/[URGENT]/[Chief] abiertos."
+    }
+   ],
+   "tomorrow": "Martes: The Scout (8:47) y el primer snapshot del robot después del hueco — The Broker contará 3 días de anuncios nuevos/salidas; The Scholar sobre sombra en carne, salinidad del agua y fósforo mineral.",
+   "review": {
+    "period": "1–6 dic (atrasada: la corrida del domingo no arrancó)",
+    "agents": [
+     {
+      "outputs": "7 lecciones en 6 días (2 extra)",
+      "feedback": "3× 👍 'More of this' (#1, #6, #7)",
+      "how": "El agente mejor calificado. Mantener cheap-win + costo por lección."
+     },
+     {
+      "outputs": "5 archivos diarios + [RUN] #3 (fincas con riego)",
+      "feedback": "#5 tu comparable (Santo Domingo $280k) usado",
+      "how": "Depende 100% del robot nocturno; ya avisa en el hook cuando los datos están viejos — bien."
+     },
+     {
+      "outputs": "5 días × 3 papers + 3 extra (≈18 papers)",
+      "feedback": "#8 pregunta F1, #9 calificaciones",
+      "how": "La variedad de temas se corrigió después del #2 (agua, suelos, forrajes, vet, reproducción)."
+     },
+     {
+      "outputs": "1 entrega en la semana (4 dic, solo después de tu presión)",
+      "feedback": "#10 quiere seguimiento diario de precios como el de bienes raíces",
+      "how": "Todavía faltan la mayoría de precios nicas de alimento; Bolsagro es solo imágenes y bloquea descargas."
+     },
+     {
+      "outputs": "2 entregas (4 dic + [RUN] #15), 28 candidatos",
+      "feedback": "#11, #13 (personas, no perforadoras) — corregido",
+      "how": "Pone personas antes que empresas desde el #13."
+     }
+    ],
+    "proposals": [
+     "The Buyer: construir el robot de Bolsagro que falta (bolsagro.yml, una GitHub Action que guarde cada noche la página de subastas + tablas) para que La Chontaleña y la tabla de insumos lleguen sin el bloqueo del proxy — lo tiene que hacer quien edita los workflows del repo.",
+     "The Scout: cada candidato debe traer al menos una vía de contacto (teléfono, correo o enlace de perfil) antes de listarlo — hoy 9 de 38 no tienen ninguna."
+    ]
+   }
+  },
+  "pt": {
+   "hello": "Hey R, aqui está o que tenho para você hoje — ⚠️ o agendador ficou mudo de sábado ao meio-dia até segunda de manhã: ninguém trabalhou no domingo (nem minha revisão semanal), The Broker, The Scholar e The Buyer perderam as rodadas das 7–8h de hoje e o robô de anúncios pulou 6 e 7 dez. Minha ronda das 9:13 já colocou os três para trabalhar ([RUN] #16–18) e eles entregaram até 10:26; deixei a revisão semanal atrasada abaixo. O que mais vale dinheiro: num pasto degradado, calcário + fósforo levou a carne de ~300 para 565 kg/ha/ano — faça análise de solo em La Cruz antes de comprar mais um novilho. Além disso o milho caiu 17% (C$1,160/qq) com a safra de postrera, e em Las Colinas há uma 4 quartos/4 banheiros a $195k que aluga por mais do que a hipoteca.",
+   "top": [
+    {
+     "title": "Calcário + fósforo: de 300 a 565 kg de carne/ha/ano",
+     "text": "Ensaio no Cerrado (Embrapa, 3 anos, novilhos Nelore): pasto degradado ~300 kg PV/ha; 1,5 t calcário + 400 kg 0-16-18/ha → 395; dose dupla → 565 (+170 kg/ha, +43%), com 3,3 vs 2,7 novilhos/ha. A meia dose extra custa ≈ US$300–400/ha vs ≈ US$340/ha/ano a mais de carne (estimativa). O ganho caiu ~30% em 3 anos sem manutenção. Primeiro: análise de solo (pH, P, Al) em 3 piquetes de La Cruz. Pedi ao The Buyer o preço do calcário dolomítico + 0-16-18 por quintal na Nicarágua para que na quinta isso tenha custo real."
+    },
+    {
+     "title": "Milho −17%: C$1,160/qq — a postrera está entrando",
+     "text": "MIFIC Manágua varejo C$11,60/lb (23 nov) ≈ C$1,160/qq vs C$1,400 antes; farelo de soja em Chicago também −3,7% (US$350/t, preço piso). Se uma vaca come 3,5 kg de grão/dia (como o leite com Leucena do paper de hoje), são ≈2,3 qq/mês → ≈C$550 a menos por vaca por mês (estimativa). No atacado por quintal deve sair ainda mais barato: peça cotação à GuiagroNicaragua (WhatsApp 8379-4267) antes que suba. Dado de 2 semanas atrás (varejo)."
+    },
+    {
+     "title": "Townhouse em Las Colinas 4 quartos/4 banheiros a $195k — hipoteca < aluguel",
+     "text": "$750/m², 20% abaixo das casas em condomínio de Las Colinas (n=6); 4 quartos alugam ali por mediana de $1,800/mês → 11,1% bruto, ≈7,2% cap (estimativa); hipoteca aos seus 8,5%/20 anos/20% de entrada ≈ $1,354/mês. Contra: é townhouse (paredes compartilhadas), anunciado 3 vezes a $195k — o desconto é pelo tipo de produto. Também hoje: Nagarote 15 mz a $71k (3 lotes ≈32 mz $152k) é a entrada mais barata em gado a ~45 min de Manágua, mas é a planície seca — o leite com Leucena do The Scholar só funcionou irrigado, então teste de poço + o engenheiro hidráulico do The Scout (Juan Leonardo Chow) antes de qualquer oferta."
+    },
+    {
+     "title": "⚠️ Falha do agendador sáb meio-dia → seg manhã — você decide",
+     "text": "Zero commits de 5 dez 12:12 a 7 dez 09:13 ET: The Builder, The Broker, The Scholar e minha rodada de domingo nunca rodaram, o robô noturno de anúncios pulou 6 e 7 dez (The Broker usou dados do dia 5) e hoje também falharam as das 7:10/7:40/8:22. A ronda + o Dispatcher recuperaram tudo até 10:26 e The Builder rodou no horário às 10:55, então parece a plataforma, não os agentes. Broker e Scholar = 2 dias seguidos, ficou no FEEDBACK deles. Se repetir: confira no app que as tarefas agendadas continuam ativadas; a rodada do robô hoje à noite é o teste."
+    }
+   ],
+   "team": [
+    {
+     "note": "Faltou domingo 6 (falha do agendador), mas hoje rodou no horário às 10:55: lição 2026-12-07 'regra 1:1:6' (argamassa com cal: 0,55 MPa, a maior de 3 misturas num teste de 2024), inspecionada e com fontes. Caderno +8 linhas; 3 prep novas (pisos de pedra)."
+    },
+    {
+     "note": "Faltou 6 dez e a rodada das 7:10 de hoje (2 dias → FEEDBACK); recuperado com [RUN] #16 às 10:21. Dados do robô de 5 dez (0 anúncios novos): 2 casas, 3 opções de orfanato (hostel de 9 quartos em León $250k), 3 fazendas, macro de segunda (córdoba fixo C$36,6243 em 2027). Caderno +5; 3 prep incl. checagem do buraco de 3 dias do robô."
+    },
+    {
+     "note": "Faltou 6 dez e a rodada das 7:40 de hoje (2 dias → FEEDBACK); recuperado com [RUN] #17 às 10:26. 3 papers, 3 temas (solo calcário+P / silvipastoril Leucena / cama) em PT/ES/EN; usou a prep. Caderno +10; 3 prep novas (sombra no corte, salinidade da água, fósforo mineral)."
+    },
+    {
+     "note": "Faltou a rodada das 8:22; recuperado com [RUN] #18 às 10:26 (arquivo de hoje, 0 dias). Milho −17%, feijão, pisos CBOT de soja/ureia, fornecedores. Lacunas: Bolsagro não publicou o leilão de La Chontaleña de 3 dez (ainda 26 nov), tabelas em imagem bloqueadas, sem preço nicaraguense de sorgo/farelo de soja/melaço/ureia/sal/leite → o Formulador segue parcial. Próxima: quinta 8:22."
+    },
+    {
+     "note": "Rodada extra de segunda ([RUN] #19, suas pastas novas): 10 pessoas para 🧀 Queijeiro e 🏭 Eng. de alimentos (melhores: Donald Villarreal, ex-chefe de planta da La Selecta; Cristhian Jiménez, HACCP na Lácteos Froilán). 38 candidatos no total; 9 ainda sem via de contato. Próxima: terça 8:47."
+    },
+    {
+     "note": "Executou [RUN] #16–19 dentro da hora e fechou; nenhuma issue [RUN]/[URGENT]/[Chief] aberta."
+    }
+   ],
+   "tomorrow": "Terça: The Scout (8:47) e o primeiro snapshot do robô depois do buraco — The Broker vai contar 3 dias de anúncios novos/saídas; The Scholar sobre sombra no corte, salinidade da água e fósforo mineral.",
+   "review": {
+    "period": "1–6 dez (atrasada: a rodada de domingo não rodou)",
+    "agents": [
+     {
+      "outputs": "7 lições em 6 dias (2 extras)",
+      "feedback": "3× 👍 'More of this' (#1, #6, #7)",
+      "how": "O agente mais bem avaliado. Manter cheap-win + custo por lição."
+     },
+     {
+      "outputs": "5 arquivos diários + [RUN] #3 (fazendas com irrigação)",
+      "feedback": "#5 seu comparável (Santo Domingo $280k) usado",
+      "how": "Depende 100% do robô noturno; já avisa no hook quando os dados estão velhos — bom."
+     },
+     {
+      "outputs": "5 dias × 3 papers + 3 extras (≈18 papers)",
+      "feedback": "#8 pergunta F1, #9 avaliações",
+      "how": "A variedade de temas foi corrigida depois do #2 (água, solo, forragens, vet, reprodução)."
+     },
+     {
+      "outputs": "1 entrega na semana (4 dez, só depois da sua pressão)",
+      "feedback": "#10 quer acompanhamento diário de preços como o de imóveis",
+      "how": "Ainda faltam a maioria dos preços nicaraguenses de ração; a Bolsagro é só imagem e bloqueia downloads."
+     },
+     {
+      "outputs": "2 entregas (4 dez + [RUN] #15), 28 candidatos",
+      "feedback": "#11, #13 (pessoas, não perfuradoras) — corrigido",
+      "how": "Coloca pessoas antes de empresas desde o #13."
+     }
+    ],
+    "proposals": [
+     "The Buyer: construir o robô da Bolsagro que falta (bolsagro.yml, uma GitHub Action que salva toda noite a página de leilões + tabelas) para que La Chontaleña e a tabela de insumos cheguem sem o bloqueio do proxy — precisa de quem edita os workflows do repo.",
+     "The Scout: todo candidato deve ter pelo menos uma via de contato (telefone, e-mail ou link de perfil) antes de ser listado — hoje 9 de 38 não têm nenhuma."
+    ]
+   }
+  }
+ }
+}

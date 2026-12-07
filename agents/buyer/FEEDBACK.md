@@ -6,3 +6,4 @@
 - 2026-12-04: [RUN] #14 — R: "todavía no ha entregado nada"; run everything now, focus on cattle in Nicaragua + general commodities.
 - 2026-12-04: #10 — R wants daily price tracking like the Broker (real estate), cattle + commodities, Nicaragua first then world.
 - 2026-12-07: [RUN] #18 (Chief ronda) — falta el archivo del lunes; corrida manual hecha.
+- 2026-12-07 (The Chief): on Thursday, price in Nicaragua per quintal: dolomitic agricultural lime (cal dolomita) and 0-16-18 / phosphate fertilizer (Scholar paper: lime + P took beef 300 → 565 kg/ha/yr; R needs the real cost/ha). Also a price per head (novillo/vaca) to help The Broker value the 'puerta cerrada' finca in Río San Juan.
