@@ -14,3 +14,4 @@
   7. One idea per paper, short. Translate `simple`, `analogy`, `apply`, `links`, `quiz` and chart `title`/`labels` in `tr.es` / `tr.pt`.
 - 2026-12-04: Ratings (#9): Girolando heterosis (Facó 2008) interesting; Costa Rica sorghum silage so-so; Montana early weaning not much → favor actionable genetics/dairy; temperate US papers only if the lesson transfers.
 - 2026-12-04: R asked (#8, PT): 'se me nasce uma bezerra F1, com que eu cruzo ela?' → answered in the issue (options: Holandês → 3/4, Gir → 1/4 / rotational criss-cross, or keep F1 as terminal-cross cow + buy/produce F1 replacements; inter se F2 loses the most).
+- 2026-12-07 (The Chief, ronda 9:13): no entregó ni el 2026-12-06 ni el 2026-12-07 (sin archivo; repo sin commits desde 2026-12-05 12:12 ET — posible fallo de la tarea programada). Abierto [RUN] para recuperar hoy.
