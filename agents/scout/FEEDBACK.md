@@ -4,3 +4,4 @@
 - 2026-12-04 (#13, via The Chief): R does NOT want a well driller — he wants a hydraulic ENGINEER (a person) to design the ranch water network (pump, tank, pipe to paddocks, troughs, pasture irrigation). Prioritise people over drilling firms for 'hidraulico'. The Chief opened [RUN] scout #15.
 - 2026-12-04 ([RUN] #15 by The Chief, R in #12 "ponle presión a esa gente"): focus = people (not drilling firms), hydraulic/agricultural engineers for livestock water networks, min. 3 names with evidence + contact. Answered #13 and #15.
 - 2026-12-07: R wants FOLDERS per talent category in the app (now roles.json). New folders today: 🧀 Quesero (maestro quesero / técnico lácteo) and 🏭 Ing. de alimentos (planta láctea). Search both now.
+- 2026-12-07 ([RUN] #19): R asked to fill the new folders 🧀 Quesero and 🏭 Ing. de alimentos — min. 3 people with evidence each, Nicaragua (Chontales, Boaco, Matagalpa, Nueva Guinea, Managua), people before firms. Done and closed.

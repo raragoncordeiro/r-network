@@ -3,6 +3,8 @@
 - Base roles in AGENT.md + **quimico** (Ingeniero químico / alimentos for the future dairy plant: BPM/HACCP, calidad de leche, efluentes) — added by R in issue #11 (2026-12-04).
 
 ## Best sources per role
+- **quesero:** Engormix service profiles (Donald Villarreal); UNA CENIDA theses from Sede Camoapa (quesillo, tutor Luis G. Hernández Malueños); manuals with authors: INPYME/JICA Manual de Procesamiento Lácteo (Boaco/Chontales/Matagalpa), CRS/CIAT 2015 manual. INATEC has a 'Técnico en Procesamiento de Productos Lácteos' program. Dairy plant managers (Lala, Eskimo, Chontales co-ops) have no public profiles our fetcher can read.
+- **alimentos:** freelancermap (food engineers with dairy-plant HACCP experience); RIBUNI Ing. Química monographs (plant design: Luis E. Porras Álvarez 2025); UNAN FAREM-Estelí/Matagalpa HACCP theses (tutors); UNA La Calera journal. No milk-powder/drying expert found in Nicaragua — may need Central American (Costa Rica/Honduras) search next time.
 - **agronomo (bebederos/agua):** CATIE news pages (Cosecha de Agua project, GAMMA unit); solar-pumping firms (TECNOSOL, Comcast Energy) for off-grid troughs. LinkedIn/Facebook can't be read by our fetcher.
 - **hidraulico:** R wants a PERSON (design engineer), not drillers (#13). Best route: RIBUNI theses → tutors of on-farm water designs (Omri López Canales: cattle wells/pumps/troughs; Rigoberto Rodríguez Castellón: farm distribution network; Henry Loasiga: pumped systems; Juan Leonardo Chow: gravity). Drillers (nicadrilling.com, hydrosoluciones.com, hydrologica.com) only for the well itself. ANA certified-consultants PDF exists but WebFetch fails (http↔https redirect loop).
 - **riego:** irrigal.com (BAUER rep); UNI thesis repository RIBUNI (ribuni.uni.edu.ni) — search "riego pasto" to find tutors with livestock cases (e.g., Chinandega pasto estrella).
@@ -24,6 +26,11 @@
 
 ## Hiring channels
 Tecoloco.com.ni (job board), UNI Ingeniería Agrícola + RIBUNI, UNA Ciencia Animal + Sede Camoapa, UNAN-León Veterinaria, FAGANIC (TE project 2021), CATIE Nicaragua.
+
+## Dairy plant rules (sourced)
+- NTON 03 024-99: every dairy processor must pasteurize, hold a current licencia sanitaria and a registro sanitario per product (https://nicaragua.justia.com/nacionales/normas-tecnicas/norma-sanitaria-para-establecimientos-de-productos-lacteos-y-derivados-may-24-2000/gdoc).
+- MINSA licencia sanitaria lasts 2 years, renew 30 days before expiry (Res. ANRS 0014-2025); requires BPM inspection score >81, location/construction permit, environmental compliance, plans; registro per product needs technical sheet + 3 samples (https://www.minsa.gob.ni/sites/default/files/2022-10/BROCHUR%20LICENCIA%20Y%20REGISTRO.pdf).
+- Mozzarella yield 8–9 kg per 100 L milk at 3.5% fat (MINED/AECID manual, https://www.mined.gob.ni/biblioteca/wp-content/uploads/2025/10/Manual-de-Elaboracion-de-Productos-Lacteos_compressed.pdf).
 
 ## Typical rates (sourced)
 - IPSA lab: antibiotics in milk LC-MS/MS US$150, avermectins in milk US$80 (IPSA residue lab services PDF, 2025).
