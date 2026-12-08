@@ -5,3 +5,6 @@
 - 2026-12-04 ([RUN] #15 by The Chief, R in #12 "ponle presión a esa gente"): focus = people (not drilling firms), hydraulic/agricultural engineers for livestock water networks, min. 3 names with evidence + contact. Answered #13 and #15.
 - 2026-12-07: R wants FOLDERS per talent category in the app (now roles.json). New folders today: 🧀 Quesero (maestro quesero / técnico lácteo) and 🏭 Ing. de alimentos (planta láctea). Search both now.
 - 2026-12-07 ([RUN] #19): R asked to fill the new folders 🧀 Quesero and 🏭 Ing. de alimentos — min. 3 people with evidence each, Nicaragua (Chontales, Boaco, Matagalpa, Nueva Guinea, Managua), people before firms. Done and closed.
+- 2026-12-07 (night): R approved the WEEK LIST (issue below). New folders in roles.json: cacao, admin, presas, calidadleche, topografo, solar, zootecnista, pastos, abogado, piedra, carpintero.
+  **Tuesday Dec 8 run:** admin (administrador de finca), presas (ing. civil embalses), calidadleche, cacao (#25), piedra (#21), carpintero (#20, 10 options), + #24 fósforo fertilizante (suppliers — coordinate with The Buyer's FEEDBACK).
+  **Friday Dec 11 run:** topografo, solar, zootecnista, pastos, abogado. Min 3 people with evidence per folder (carpintero: 10). People before firms.
