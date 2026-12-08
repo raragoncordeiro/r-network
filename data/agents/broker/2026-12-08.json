@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-08",
+ "hook": "Hey R, 3rd day without new listings — the robot hasn't run since Dec 5, it needs a restart. On that data: 0 house deals passed (both candidates were the cheap copy of a local tier); the find is irrigation that WORKS: a Malacatoya rice farm, 301.6 mz with 4 wells + 2 river pumps, $2.107M ≈ $8,430 per planted mz — ~19% cheaper per irrigated mz than La Paz Centro.",
+ "deals": [],
+ "orphanage": [
+  {
+   "id": "33323898",
+   "title": "Reparto San Juan (central Managua) house, 420 m², 3–4 bd / 2–4 ba — 'commercial or residential'",
+   "cat": "casas",
+   "loc": "Reparto San Juan, Managua",
+   "price": 250000,
+   "metric": "$595/m²: ~30% below the 4 independent same-size Reparto San Juan houses ($856–1,144/m²: 409 m² $350k, 436–439 m² $389k, 396 m² $450–453k, 351 m² $315k); robot same-size median $856/m² (n=7, thin)",
+   "value": "Comps $860 × 420 = $361k (low end) · RE/MAX off-portal comps in the same barrio: 245 m² built / 799 m² lot 4/4 $210k, 409 m² built / 1,167 m² lot (2002) $350k · rent: only 2 Reparto San Juan 4-bd rentals (median $1,525/mo) → 7.3% gross, ≈4.8% cap (estimate) — red on the 1% rule",
+   "why": "For the orphanage: a central, established barrio (Colegio Americano / UCA side) with room for 3–4 bedrooms + common areas for $250k — the same money buys only a 280–295 m² house in the barrio ($220–230k). Not featured before.",
+   "bear": "Posted 3× at $250k (KW 4/4, Elio Pérez 3/4, Valentina 3/2) — the copies disagree on rooms, and 'commercial or residential' usually means an older house on a busy street priced near land value. Lot field ≈767 may be varas² (≈536 m²). Only ~4 independent comps.",
+   "risk": 3,
+   "verify": [
+    "Built m² vs lot (varas² or m²) and real bd/ba — visit",
+    "Zoning/land use (commercial street?) and noise/traffic for children",
+    "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal"
+   ],
+   "rent": "red",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/fp-casa-en-venta-en-reparto-san-juan/33323898",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/32/38/98/33323898_0e17e45",
+   "source": "encuentra24 (robot data of 2026-12-05) + remax-centralamerica.com comps"
+  }
+ ],
+ "fincas": [
+  {
+   "id": "32836201",
+   "title": "Rice farm in production, Malacatoya (Granada) — ≈301.6 mz, 4 artesian wells + 2 river pumps",
+   "cat": "fincas",
+   "loc": "Malacatoya, Granada",
+   "price": 2107000,
+   "metric": "≈$6,990/mz (301.6 mz from m² 2,107,000 ÷ 6,987; matches the ≈303 mz in a discovernica copy) · ≈$8,430 per planted mz (250 mz) · 2.3× the 100+ mz band ($2,977/mz, n=25)",
+   "value": "Irrigated benchmark: La Paz Centro drip finca ≈$10.4k per irrigated mz → this is ≈19% cheaper per irrigated mz · cheaper neighbour: RE/MAX 28732330 'Finca Malacatoya 413.75 mz' with price field $3,600 (probably per mz ≈ $1.49M, unconfirmed) · Edmundo 31842103 Tipitapa–Malacatoya 120.9 mz $450k ($3,721/mz, his m² unreliable)",
+   "why": "Your standing ask: irrigation that already WORKS. The discovernica copy lists 250 mz planted rice, 4 artesian wells, 2 river pumps (60 HP + 40 HP) on the Río Malacatoya, 440 V three-phase power, staff house and warehouses. Rice land on clay with water can be converted to irrigated pasture for a dairy.",
+   "bear": "It asks ~2× its direct neighbour (RE/MAX 413.75 mz at ~$3,600/mz). Malacatoya is lowland floodplain by the river and the lake, and big pumps + wells on >28.6 mz need an ANA concession; title history in an old reform-era rice zone must be checked. Asking $2.1M is a big ticket for a first dairy.",
+   "risk": 3,
+   "verify": [
+    "ANA concessions for the 4 wells and the river pumps; pump tests; flood history",
+    "Escritura chain (no reforma agraria/derechos) and that all 250 mz planted are owned, not leased",
+    "Last 3 harvests (qq/mz) and income; ask RE/MAX the total price of the 413.75 mz farm"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ag-se-vende-finca-arrocera-en-malacatoya/32836201",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/83/62/01/32836201_017cf834f533b993caa904179ce5089d-7acabf2",
+   "source": "encuentra24 (robot data of 2026-12-05) + discovernica.com copy (id 14619)"
+  }
+ ],
+ "market": [
+  {
+   "headline": "Day 3 without new listing data: the robot has not run since Dec 5",
+   "detail": "data/market.json is still the 2026-12-05 09:22 UTC snapshot (12,542 active); history.json has 6 snapshots, last Dec 5. Dec 6, 7 and 8 are missing. Nothing in this repo runs the robot (only a manual 'Prueba Encuentra24' test workflow), so it must be restarted where it lives. Everything below uses the Dec 5 data."
+  },
+  {
+   "headline": "0 house deals today: both candidates fell to the Devil's Advocate",
+   "detail": "Las Colinas 3-bd 454 m² $270k (30547512) looked 32% below same-size, but 450 m² Las Colinas houses filed as 'Ciudad Managua'/'Ciudad Sandino' ask $275–290k ($611–644/m²) → only 2–8% below the real local tier. Santo Domingo 4-bd 428 m² $320k (31756397) looked 31% below, but SD ~400 m² 4-bd houses ask $300–315k (Gabanic ×9, BMD $300k) → 0–5% below. Neither passes your ≥15% rule once copies outside the barrio label are counted."
+  },
+  {
+   "headline": "Irrigated land price: Malacatoya rice land asks $3,600–7,000/mz",
+   "detail": "Three Malacatoya rice farms online: 301.6 mz with 4 wells + 2 river pumps $2.107M (≈$6,990/mz, [Encuentra24 32836201](https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ag-se-vende-finca-arrocera-en-malacatoya/32836201), [discovernica 14619](https://en.discovernica.com/real-estate-nicaragua-sale-of--rice-farm-for-sale-in-production-in-malacatoya-in-granada-id-14619.html)); a farm with 7 wells + 5 river pumps at $7,000/mz, total $2.905M ([discovernica 14669](https://en.discovernica.com/real-estate-nicaragua-for-sale-and-rent-of-rice-farm-for-salerent-in-malacatoya--in-granada-id-14669.html)); RE/MAX 413.75 mz with price field $3,600 (probably per mz, ≈$1.49M, unconfirmed). Gravity-irrigated rice farm by the river: $3.09M, size not stated ([discovernica 12990](https://en.discovernica.com/real-estate-nicaragua-sale-of-rice-farm-for-sale-in-malacatoya--in-granada-id-12990.html)). Meaning: working irrigation costs ≈2–2.4× dry big-finca land ($2,977/mz median, 100+ mz)."
+  },
+  {
+   "headline": "Río San Juan cattle benchmark: 369 mz lakefront ranch $720k = $1,951/mz",
+   "detail": "San Carlos (Río San Juan): 369 mz in 3 parcels, ≈3 km on Lake Cocibolca + Río Santo Domingo, 54 paddocks, 18.1 km electric fence, ≈108 mz improved pasture, 130 m² hacienda house, pier ([discovernica 12715](https://en.discovernica.com/real-estate-nicaragua-sale-of--sale-of-finca-in-rio-san-juan-san-carlos-in-rio-san-juan-id-12715.html), date not shown). Our robot's only RSJ finca (33217639, 58 mz 'puerta cerrada') asks $6,100/mz — 3× this, mostly paying for the cattle/equipment included."
+  },
+  {
+   "headline": "Reparto San Juan: big houses $595–1,140/m²",
+   "detail": "Robot: 420 m² house $250k ×3 posts ($595/m²), 388 m² 5-bd $195k ×3 (old 25M/27M ids, years unsold), 280–295 m² houses $220–230k, 396–439 m² $389–453k. RE/MAX: 245 m² built/799 m² lot 4/4 $210k ([002883464005](https://www.remax-centralamerica.com/002883464005)), 409 m² built/1,167 m² lot (2002) $350k ([002882822034](https://remax-centralamerica.com/002882822034))."
+  },
+  {
+   "headline": "Photos of exits: 506/576 kept (87.8%, 7 days to Dec 5)",
+   "detail": "Same as yesterday — no new data. 69 of the 70 gaps are from Nov 30 (1 on Dec 2); since Dec 1, 505/506 exits kept a photo. Photo host still blocked from my run (HTTP 403), so I can't test if Encuentra24 deletes photos."
+  },
+  {
+   "headline": "My record: 45 picks (incl. today's 2), 2 hits, 1 miss — hit rate 67%",
+   "detail": "scorecard.json (data Dec 5). The miss is your 👎 on the Granada lakefront land (orphanage pick Dec 2). Your 4 ratings (#23): 👍 Playa Maderas cliffside villa; 👎 Granada lakefront land, Aposentillo 16.9 mz land, Cosigüina $5M reserve beachfront. Lesson I'm applying: built, livable view property > raw land."
+  }
+ ],
+ "watch": "The robot: 3 days without data (Dec 6–8). When it restarts, I'll measure 4 days of new listings/exits/cuts at once and check whether the 235 listings of 10 agents that vanished Dec 5 came back. Also: ask RE/MAX the real total price of the 413.75 mz Malacatoya farm — if $3,600/mz is a sale price, it's half its neighbour.",
+ "filet": [],
+ "scan": {
+  "reviewed": 12542,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot of 2026-12-05 — no robot run Dec 6–8)",
+   "discovernica.com (Malacatoya rice farms, Río San Juan ranch)",
+   "remax-centralamerica.com (Reparto San Juan comps)"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "Malacatoya irrigated land: sale vs rent",
+   "why": "You want working irrigation; Malacatoya has rice farms with wells + river pumps, and one is offered for sale OR rent — renting irrigated land could test a dairy before buying.",
+   "found": "301.6 mz $2.107M (4 wells, 2 pumps); 7 wells + 5 pumps at $7,000/mz; RE/MAX 413.75 mz price field $3,600 (per mz?).",
+   "next": "Find the rent price per mz/year for the sale-or-rent farm; confirm RE/MAX total; rough cost to convert rice paddies to irrigated pasture.",
+   "sources": [
+    "https://en.discovernica.com/real-estate-nicaragua-for-sale-and-rent-of-rice-farm-for-salerent-in-malacatoya--in-granada-id-14669.html",
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "Reparto San Juan 420 m² house: one house or three?",
+   "why": "Orphanage candidate; 3 posts at $250k disagree on rooms (4/4, 3/4, 3/2).",
+   "found": "KW 33323898, Elio Pérez 33323348, Valentina 33317233; lot field ≈767 (varas²?).",
+   "next": "Compare titles/fields when the robot returns; questions for the agent: built m², lot unit, zoning, year.",
+   "sources": [
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "Robot restart: 4-day diff",
+   "why": "Robot skipped Dec 6–8; the next snapshot mixes 4 days of moves.",
+   "found": "Baseline Dec 5 = 12,542 active; 235 pending-exit ids (pulled.json); Altamira sellers 33324883 ($215k) and 33332971 ($153k).",
+   "next": "Count new/exits vs Dec 5, returns among the 235 (>50% → rule), new cuts on the 2 Altamira houses.",
+   "sources": [
+    "data/market.json",
+    "data/agents/broker/pulled.json"
+   ]
+  }
+ ],
+ "run": {
+  "data_snapshot": "2026-12-05T09:22:30Z",
+  "note": "robot stale 3 days"
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, 3er día sin anuncios nuevos — el robot no corre desde el 5 dic, hay que reiniciarlo. Con esos datos: 0 casas pasaron como ganga (las dos candidatas eran la copia barata de su grupo local); el hallazgo es riego que FUNCIONA: finca arrocera en Malacatoya, 301.6 mz con 4 pozos + 2 bombas al río, $2.107M ≈ $8,430 por mz sembrada — ~19% más barata por mz regada que La Paz Centro.",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Casa en Reparto San Juan (centro de Managua), 420 m², 3–4 hab. / 2–4 baños — 'comercial o residencial'",
+     "metric": "$595/m²: ~30% bajo las 4 casas independientes del mismo tamaño en Reparto San Juan ($856–1,144/m²: 409 m² $350k, 436–439 m² $389k, 396 m² $450–453k, 351 m² $315k); mediana del robot mismo tamaño $856/m² (n=7, pocos datos)",
+     "value": "Comparables $860 × 420 = $361k (extremo bajo) · comparables RE/MAX fuera del portal en el mismo barrio: 245 m² construidos / 799 m² de lote 4/4 $210k, 409 m² construidos / 1,167 m² de lote (2002) $350k · renta: solo 2 alquileres de 4 hab. en Reparto San Juan (mediana $1,525/mes) → 7.3% bruto, ≈4.8% neto (estimado) — rojo en la regla del 1%",
+     "why": "Para el orfanato: barrio céntrico y establecido (lado Colegio Americano / UCA) con espacio para 3–4 cuartos + áreas comunes por $250k — con esa plata en el barrio solo compras una casa de 280–295 m² ($220–230k). Nunca destacada antes.",
+     "bear": "Publicada 3 veces a $250k (KW 4/4, Elio Pérez 3/4, Valentina 3/2) — las copias no coinciden en cuartos, y 'comercial o residencial' suele significar casa vieja en calle transitada con precio cerca del valor del terreno. El lote ≈767 puede ser varas² (≈536 m²). Solo ~4 comparables independientes.",
+     "verify": [
+      "m² construidos vs lote (¿varas² o m²?) y cuartos/baños reales — visitarla",
+      "Uso de suelo (¿calle comercial?) y ruido/tráfico para niños",
+      "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "title": "Finca arrocera en producción, Malacatoya (Granada) — ≈301.6 mz, 4 pozos artesianos + 2 bombas al río",
+     "metric": "≈$6,990/mz (301.6 mz según m² 2,107,000 ÷ 6,987; coincide con los ≈303 mz de una copia en discovernica) · ≈$8,430 por mz sembrada (250 mz) · 2.3× la banda de 100+ mz ($2,977/mz, n=25)",
+     "value": "Referencia regada: finca con goteo en La Paz Centro ≈$10.4k por mz regada → esta sale ≈19% más barata por mz regada · vecina más barata: RE/MAX 28732330 'Finca Malacatoya 413.75 mz' con precio $3,600 (probablemente por mz ≈ $1.49M, sin confirmar) · Edmundo 31842103 Tipitapa–Malacatoya 120.9 mz $450k ($3,721/mz, sus m² no son confiables)",
+     "why": "Tu orden permanente: riego que YA funcione. La copia en discovernica muestra 250 mz de arroz sembrado, 4 pozos artesianos, 2 bombas en el río Malacatoya (60 HP + 40 HP), luz trifásica 440 V, casa de personal y bodegas. Tierra arrocera arcillosa con agua se puede convertir en pasto regado para lechería.",
+     "bear": "Pide ~2× su vecina directa (RE/MAX 413.75 mz a ~$3,600/mz). Malacatoya es tierra baja inundable junto al río y el lago, y bombas grandes + pozos en más de 28.6 mz necesitan concesión de ANA; hay que revisar la historia del título en una zona arrocera de la reforma. $2.1M es mucho ticket para una primera lechería.",
+     "verify": [
+      "Concesiones ANA de los 4 pozos y las bombas del río; pruebas de bombeo; historial de inundaciones",
+      "Cadena de escritura (sin reforma agraria/derechos) y que las 250 mz sembradas sean propias, no alquiladas",
+      "Últimas 3 cosechas (qq/mz) e ingresos; pedir a RE/MAX el precio total de la finca de 413.75 mz"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "3er día sin datos nuevos: el robot no corre desde el 5 dic",
+     "detail": "data/market.json sigue siendo la foto del 2026-12-05 09:22 UTC (12,542 activos); history.json tiene 6 fotos, la última del 5 dic. Faltan el 6, 7 y 8. Nada en este repo corre el robot (solo un flujo manual 'Prueba Encuentra24'), así que hay que reiniciarlo donde vive. Todo lo de abajo usa los datos del 5 dic."
+    },
+    {
+     "headline": "0 gangas de casas hoy: las dos candidatas cayeron con el Devil's Advocate",
+     "detail": "Las Colinas 3 hab. 454 m² $270k (30547512) parecía 32% bajo las de su tamaño, pero las casas de 450 m² de Las Colinas archivadas como 'Ciudad Managua'/'Ciudad Sandino' piden $275–290k ($611–644/m²) → solo 2–8% bajo el nivel local real. Santo Domingo 4 hab. 428 m² $320k (31756397) parecía 31% bajo, pero las casas de ~400 m² y 4 hab. en SD piden $300–315k (Gabanic ×9, BMD $300k) → 0–5% bajo. Ninguna pasa tu regla de ≥15% al contar las copias fuera de la etiqueta del barrio."
+    },
+    {
+     "headline": "Precio de tierra regada: arroceras de Malacatoya piden $3,600–7,000/mz",
+     "detail": "Tres arroceras de Malacatoya en línea: 301.6 mz con 4 pozos + 2 bombas al río $2.107M (≈$6,990/mz, [Encuentra24 32836201](https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ag-se-vende-finca-arrocera-en-malacatoya/32836201), [discovernica 14619](https://en.discovernica.com/real-estate-nicaragua-sale-of--rice-farm-for-sale-in-production-in-malacatoya-in-granada-id-14619.html)); una finca con 7 pozos + 5 bombas al río a $7,000/mz, total $2.905M ([discovernica 14669](https://en.discovernica.com/real-estate-nicaragua-for-sale-and-rent-of-rice-farm-for-salerent-in-malacatoya--in-granada-id-14669.html)); RE/MAX 413.75 mz con precio $3,600 (probablemente por mz, ≈$1.49M, sin confirmar). Arrocera con riego por gravedad junto al río: $3.09M, tamaño no indicado ([discovernica 12990](https://en.discovernica.com/real-estate-nicaragua-sale-of-rice-farm-for-sale-in-malacatoya--in-granada-id-12990.html)). Qué significa: el riego funcionando cuesta ≈2–2.4× la tierra seca de fincas grandes (mediana $2,977/mz, 100+ mz)."
+    },
+    {
+     "headline": "Referencia ganadera en Río San Juan: 369 mz frente al lago $720k = $1,951/mz",
+     "detail": "San Carlos (Río San Juan): 369 mz en 3 parcelas, ≈3 km frente al Cocibolca + río Santo Domingo, 54 potreros, 18.1 km de cerca eléctrica, ≈108 mz de pasto mejorado, casa hacienda de 130 m², muelle ([discovernica 12715](https://en.discovernica.com/real-estate-nicaragua-sale-of--sale-of-finca-in-rio-san-juan-san-carlos-in-rio-san-juan-id-12715.html), sin fecha). La única finca de RSJ en el robot (33217639, 58 mz 'puerta cerrada') pide $6,100/mz — 3× esto, pagando sobre todo el ganado/equipo incluido."
+    },
+    {
+     "headline": "Reparto San Juan: casas grandes a $595–1,140/m²",
+     "detail": "Robot: casa de 420 m² $250k ×3 anuncios ($595/m²), 5 hab. 388 m² $195k ×3 (ids viejos 25M/27M, años sin venderse), casas de 280–295 m² $220–230k, 396–439 m² $389–453k. RE/MAX: 245 m² construidos/799 m² lote 4/4 $210k ([002883464005](https://www.remax-centralamerica.com/002883464005)), 409 m² construidos/1,167 m² lote (2002) $350k ([002882822034](https://remax-centralamerica.com/002882822034))."
+    },
+    {
+     "headline": "Fotos de las salidas: 506/576 conservan foto (87.8%, 7 días al 5 dic)",
+     "detail": "Igual que ayer — no hay datos nuevos. 69 de los 70 huecos son del 30 nov (1 del 2 dic); desde el 1 dic, 505/506 salidas conservaron foto. El servidor de fotos sigue bloqueado desde mi corrida (HTTP 403), así que no puedo probar si Encuentra24 borra las fotos."
+    },
+    {
+     "headline": "Mi récord: 45 picks (con los 2 de hoy), 2 aciertos, 1 fallo — 67% de acierto",
+     "detail": "scorecard.json (datos del 5 dic). El fallo es tu 👎 al terreno frente al lago en Granada (pick de orfanato del 2 dic). Tus 4 calificaciones (#23): 👍 villa en acantilado en Playa Maderas; 👎 terreno frente al lago en Granada, terreno de 16.9 mz en Aposentillo, playa de $5M en la reserva Cosigüina. Lo que aplico: propiedad construida y habitable con vista > terreno pelado."
+    }
+   ],
+   "watch": "El robot: 3 días sin datos (6–8 dic). Cuando vuelva, mido 4 días de nuevos/salidas/rebajas de una vez y reviso si volvieron los 235 anuncios de 10 agentes que desaparecieron el 5 dic. Además: pedirle a RE/MAX el precio total real de la finca de 413.75 mz en Malacatoya — si $3,600/mz es precio de venta, cuesta la mitad que su vecina.",
+   "prep": [
+    {
+     "topic": "Tierra regada en Malacatoya: comprar vs alquilar",
+     "why": "Quieres riego funcionando; Malacatoya tiene arroceras con pozos + bombas al río, y una se ofrece en venta O alquiler — alquilar tierra regada podría probar una lechería antes de comprar.",
+     "found": "301.6 mz $2.107M (4 pozos, 2 bombas); 7 pozos + 5 bombas a $7,000/mz; RE/MAX 413.75 mz con precio $3,600 (¿por mz?).",
+     "next": "Buscar el alquiler por mz/año de la finca en venta o alquiler; confirmar el total de RE/MAX; costo aproximado de convertir arrozal en pasto regado."
+    },
+    {
+     "topic": "Casa de 420 m² en Reparto San Juan: ¿una casa o tres?",
+     "why": "Candidata para el orfanato; 3 anuncios a $250k no coinciden en cuartos (4/4, 3/4, 3/2).",
+     "found": "KW 33323898, Elio Pérez 33323348, Valentina 33317233; lote ≈767 (¿varas²?).",
+     "next": "Comparar títulos/campos cuando vuelva el robot; preguntas para el agente: m² construidos, unidad del lote, uso de suelo, año."
+    },
+    {
+     "topic": "Reinicio del robot: diferencia de 4 días",
+     "why": "El robot se saltó el 6–8 dic; la próxima foto mezcla 4 días de movimientos.",
+     "found": "Base 5 dic = 12,542 activos; 235 ids de salida pendiente (pulled.json); vendedores de Altamira 33324883 ($215k) y 33332971 ($153k).",
+     "next": "Contar nuevos/salidas vs 5 dic, regresos entre los 235 (>50% → regla), rebajas nuevas en las 2 casas de Altamira."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, 3º dia sem anúncios novos — o robô não roda desde 5 de dez, precisa ser reiniciado. Com esses dados: 0 casas passaram como pechincha (as duas candidatas eram a cópia barata do seu grupo local); o achado é irrigação que FUNCIONA: fazenda de arroz em Malacatoya, 301,6 mz com 4 poços + 2 bombas no rio, $2,107M ≈ $8.430 por mz plantada — ~19% mais barata por mz irrigada que La Paz Centro.",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Casa no Reparto San Juan (centro de Manágua), 420 m², 3–4 quartos / 2–4 banheiros — 'comercial ou residencial'",
+     "metric": "$595/m²: ~30% abaixo das 4 casas independentes do mesmo tamanho no Reparto San Juan ($856–1.144/m²: 409 m² $350k, 436–439 m² $389k, 396 m² $450–453k, 351 m² $315k); mediana do robô mesmo tamanho $856/m² (n=7, poucos dados)",
+     "value": "Comparáveis $860 × 420 = $361k (ponta baixa) · comparáveis RE/MAX fora do portal no mesmo bairro: 245 m² construídos / 799 m² de lote 4/4 $210k, 409 m² construídos / 1.167 m² de lote (2002) $350k · aluguel: só 2 aluguéis de 4 quartos no Reparto San Juan (mediana $1.525/mês) → 7,3% bruto, ≈4,8% líquido (estimativa) — vermelho na regra de 1%",
+     "why": "Para o orfanato: bairro central e consolidado (lado Colegio Americano / UCA) com espaço para 3–4 quartos + áreas comuns por $250k — com esse dinheiro no bairro você só compra uma casa de 280–295 m² ($220–230k). Nunca destacada antes.",
+     "bear": "Publicada 3 vezes a $250k (KW 4/4, Elio Pérez 3/4, Valentina 3/2) — as cópias não batem nos quartos, e 'comercial ou residencial' costuma significar casa antiga em rua movimentada com preço perto do valor do terreno. O lote ≈767 pode estar em varas² (≈536 m²). Só ~4 comparáveis independentes.",
+     "verify": [
+      "m² construídos vs lote (varas² ou m²?) e quartos/banheiros reais — visitar",
+      "Uso do solo (rua comercial?) e barulho/trânsito para crianças",
+      "Escritura registrada + certidão de ônus + cadastro + quitação municipal"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "title": "Fazenda de arroz em produção, Malacatoya (Granada) — ≈301,6 mz, 4 poços artesianos + 2 bombas no rio",
+     "metric": "≈$6.990/mz (301,6 mz pelo m² 2.107.000 ÷ 6.987; bate com os ≈303 mz de uma cópia no discovernica) · ≈$8.430 por mz plantada (250 mz) · 2,3× a faixa de 100+ mz ($2.977/mz, n=25)",
+     "value": "Referência irrigada: fazenda com gotejamento em La Paz Centro ≈$10,4k por mz irrigada → esta sai ≈19% mais barata por mz irrigada · vizinha mais barata: RE/MAX 28732330 'Finca Malacatoya 413,75 mz' com preço $3.600 (provavelmente por mz ≈ $1,49M, não confirmado) · Edmundo 31842103 Tipitapa–Malacatoya 120,9 mz $450k ($3.721/mz, os m² dele não são confiáveis)",
+     "why": "Sua ordem permanente: irrigação que JÁ funcione. A cópia no discovernica mostra 250 mz de arroz plantado, 4 poços artesianos, 2 bombas no rio Malacatoya (60 HP + 40 HP), energia trifásica 440 V, casa de funcionários e armazéns. Terra de arroz argilosa com água pode virar pasto irrigado para leite.",
+     "bear": "Pede ~2× a vizinha direta (RE/MAX 413,75 mz a ~$3.600/mz). Malacatoya é várzea baixa inundável junto ao rio e ao lago, e bombas grandes + poços em mais de 28,6 mz precisam de concessão da ANA; é preciso checar o histórico do título numa zona de arroz da reforma. $2,1M é ticket alto para uma primeira leiteria.",
+     "verify": [
+      "Concessões ANA dos 4 poços e das bombas do rio; testes de vazão; histórico de enchentes",
+      "Cadeia da escritura (sem reforma agrária/direitos) e que as 250 mz plantadas sejam próprias, não arrendadas",
+      "Últimas 3 colheitas (qq/mz) e receita; pedir à RE/MAX o preço total da fazenda de 413,75 mz"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "3º dia sem dados novos: o robô não roda desde 5 de dez",
+     "detail": "data/market.json continua sendo a foto de 2026-12-05 09:22 UTC (12.542 ativos); history.json tem 6 fotos, a última de 5 de dez. Faltam 6, 7 e 8. Nada neste repositório roda o robô (só um fluxo manual 'Prueba Encuentra24'), então ele precisa ser reiniciado onde vive. Tudo abaixo usa os dados de 5 de dez."
+    },
+    {
+     "headline": "0 pechinchas de casas hoje: as duas candidatas caíram com o Devil's Advocate",
+     "detail": "Las Colinas 3 quartos 454 m² $270k (30547512) parecia 32% abaixo das do mesmo tamanho, mas as casas de 450 m² de Las Colinas arquivadas como 'Ciudad Managua'/'Ciudad Sandino' pedem $275–290k ($611–644/m²) → só 2–8% abaixo do nível local real. Santo Domingo 4 quartos 428 m² $320k (31756397) parecia 31% abaixo, mas casas de ~400 m² e 4 quartos em SD pedem $300–315k (Gabanic ×9, BMD $300k) → 0–5% abaixo. Nenhuma passa na sua regra de ≥15% contando as cópias fora do rótulo do bairro."
+    },
+    {
+     "headline": "Preço da terra irrigada: arrozais de Malacatoya pedem $3.600–7.000/mz",
+     "detail": "Três fazendas de arroz em Malacatoya online: 301,6 mz com 4 poços + 2 bombas no rio $2,107M (≈$6.990/mz, [Encuentra24 32836201](https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ag-se-vende-finca-arrocera-en-malacatoya/32836201), [discovernica 14619](https://en.discovernica.com/real-estate-nicaragua-sale-of--rice-farm-for-sale-in-production-in-malacatoya-in-granada-id-14619.html)); uma com 7 poços + 5 bombas no rio a $7.000/mz, total $2,905M ([discovernica 14669](https://en.discovernica.com/real-estate-nicaragua-for-sale-and-rent-of-rice-farm-for-salerent-in-malacatoya--in-granada-id-14669.html)); RE/MAX 413,75 mz com preço $3.600 (provavelmente por mz, ≈$1,49M, não confirmado). Arrozal com irrigação por gravidade junto ao rio: $3,09M, tamanho não informado ([discovernica 12990](https://en.discovernica.com/real-estate-nicaragua-sale-of-rice-farm-for-sale-in-malacatoya--in-granada-id-12990.html)). O que significa: irrigação funcionando custa ≈2–2,4× a terra seca de fazendas grandes (mediana $2.977/mz, 100+ mz)."
+    },
+    {
+     "headline": "Referência de gado em Río San Juan: 369 mz de frente para o lago $720k = $1.951/mz",
+     "detail": "San Carlos (Río San Juan): 369 mz em 3 parcelas, ≈3 km de frente para o Cocibolca + rio Santo Domingo, 54 piquetes, 18,1 km de cerca elétrica, ≈108 mz de pasto melhorado, casa sede de 130 m², píer ([discovernica 12715](https://en.discovernica.com/real-estate-nicaragua-sale-of--sale-of-finca-in-rio-san-juan-san-carlos-in-rio-san-juan-id-12715.html), sem data). A única fazenda de RSJ no robô (33217639, 58 mz 'porteira fechada') pede $6.100/mz — 3× isso, pagando sobretudo o gado/equipamento incluído."
+    },
+    {
+     "headline": "Reparto San Juan: casas grandes a $595–1.140/m²",
+     "detail": "Robô: casa de 420 m² $250k ×3 anúncios ($595/m²), 5 quartos 388 m² $195k ×3 (ids antigos 25M/27M, anos sem vender), casas de 280–295 m² $220–230k, 396–439 m² $389–453k. RE/MAX: 245 m² construídos/799 m² lote 4/4 $210k ([002883464005](https://www.remax-centralamerica.com/002883464005)), 409 m² construídos/1.167 m² lote (2002) $350k ([002882822034](https://remax-centralamerica.com/002882822034))."
+    },
+    {
+     "headline": "Fotos das saídas: 506/576 mantêm foto (87,8%, 7 dias até 5 de dez)",
+     "detail": "Igual a ontem — sem dados novos. 69 das 70 lacunas são de 30 nov (1 de 2 dez); desde 1 de dez, 505/506 saídas mantiveram foto. O servidor de fotos segue bloqueado na minha execução (HTTP 403), então não consigo testar se a Encuentra24 apaga as fotos."
+    },
+    {
+     "headline": "Meu histórico: 45 picks (com os 2 de hoje), 2 acertos, 1 erro — 67% de acerto",
+     "detail": "scorecard.json (dados de 5 de dez). O erro é o seu 👎 ao terreno de frente para o lago em Granada (pick de orfanato de 2 de dez). Suas 4 avaliações (#23): 👍 villa no penhasco em Playa Maderas; 👎 terreno de frente para o lago em Granada, terreno de 16,9 mz em Aposentillo, praia de $5M na reserva Cosigüina. O que aplico: imóvel construído e habitável com vista > terreno vazio."
+    }
+   ],
+   "watch": "O robô: 3 dias sem dados (6–8 dez). Quando voltar, meço 4 dias de novos/saídas/reduções de uma vez e verifico se voltaram os 235 anúncios de 10 corretores que sumiram em 5 de dez. Além disso: pedir à RE/MAX o preço total real da fazenda de 413,75 mz em Malacatoya — se $3.600/mz é preço de venda, custa a metade da vizinha.",
+   "prep": [
+    {
+     "topic": "Terra irrigada em Malacatoya: comprar vs arrendar",
+     "why": "Você quer irrigação funcionando; Malacatoya tem arrozais com poços + bombas no rio, e um está à venda OU para arrendar — arrendar terra irrigada pode testar uma leiteria antes de comprar.",
+     "found": "301,6 mz $2,107M (4 poços, 2 bombas); 7 poços + 5 bombas a $7.000/mz; RE/MAX 413,75 mz com preço $3.600 (por mz?).",
+     "next": "Achar o arrendamento por mz/ano da fazenda à venda ou para arrendar; confirmar o total da RE/MAX; custo aproximado de converter arrozal em pasto irrigado."
+    },
+    {
+     "topic": "Casa de 420 m² no Reparto San Juan: uma casa ou três?",
+     "why": "Candidata para o orfanato; 3 anúncios a $250k não batem nos quartos (4/4, 3/4, 3/2).",
+     "found": "KW 33323898, Elio Pérez 33323348, Valentina 33317233; lote ≈767 (varas²?).",
+     "next": "Comparar títulos/campos quando o robô voltar; perguntas para o corretor: m² construídos, unidade do lote, uso do solo, ano."
+    },
+    {
+     "topic": "Reinício do robô: diferença de 4 dias",
+     "why": "O robô pulou 6–8 dez; a próxima foto mistura 4 dias de movimentos.",
+     "found": "Base 5 dez = 12.542 ativos; 235 ids de saída pendente (pulled.json); vendedores de Altamira 33324883 ($215k) e 33332971 ($153k).",
+     "next": "Contar novos/saídas vs 5 dez, retornos entre os 235 (>50% → regra), novas reduções nas 2 casas de Altamira."
+    }
+   ]
+  }
+ }
+}

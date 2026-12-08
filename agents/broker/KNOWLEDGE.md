@@ -22,6 +22,9 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-04: some ads put the price PER MANZANA in the price field (Acoyapa 500.9 mz shows p=$2,000 = "U$2,000/mz"); 5 such ads sit in the 100+ mz band and pull its median from ≈$3,060 to $2,620/mz. Before using a finca band, drop/re-read fincas with total price < $20k. [data/market.json, Inspector]
 - 2026-12-07: the robot can skip days (no run Dec 6–7; market.json stuck at Dec 5 09:22 UTC). When the snapshot is stale: say so in hook/market/watch, don't re-feature picks, and treat the next snapshot as a 3-day diff (new/exits/cuts accumulate). Week Nov 30 → Dec 5: casas $/m² +0.2%, terrenos median +2.1%, house rents +3.0% — asking prices are flat week to week. [data/history.json]
 
+- 2026-12-08: barrio labels hide clusters — 450 m² Las Colinas houses filed as 'Ciudad Managua'/'Ciudad Sandino' ask $275–290k ($611–644/m²), so a $270k 'Las Colinas' house looked 32% below the barrio but was 2–8% below its real tier; Santo Domingo ~400 m² 4-bd houses ask $300–315k (Gabanic ×9, under SD and Ciudad Managua). Before any pick, search same-size copies across ALL locs (title contains the barrio). [data/market.json, Devil's Advocate]
+- 2026-12-08: a finca with m² = price can be real — Malacatoya rice farm 32836201 m² 2,107,000 = 301.6 mz, matching a discovernica copy (~303 mz). Check m² ÷ 6,987 against the title/other sources before calling it a field error. [data/market.json, discovernica 14619]
+
 ## Barrios to watch
 - 2026-12-01 gross rent yield (median rent ×12 ÷ median ask, estimate): Carretera a Masaya 10.2%, Carretera Sur 8.1%, Veracruz 7.9%, Las Colinas ~7.2–7.4%, Villa Fontana 6.9%, Santo Domingo ~6.0%; San Juan del Sur 2.2% (only 7 house rentals). Bolonia 19% is distorted — houses there rent as offices. [data/market.json]
 
@@ -53,6 +56,11 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 
 - 2026-12-05: El Crucero big fincas ask $8.7–9.0k/mz (Las Nubes 50 mz $450k, 91.8 mz $800k); Carazo-only 20–100 mz ≈$11.3k/mz (n=4). Edmundo Delgadillo's finca m² field is unreliable (round 100,000 m², 79.6 mz finca shown as 7.96 mz) — never price his fincas per mz without the escritura size. [data/market.json, Devil's Advocate]
 
+- 2026-12-08: Reparto San Juan (central Managua): big houses (350–440 m²) ask $856–1,144/m² (4 independent houses $315–453k); a 420 m² 'comercial o residencial' house asks $250k ($595/m², 3 posts disagreeing on rooms); 280–295 m² houses $220–230k. RE/MAX: 245 m² built/799 m² lot 4/4 $210k, 409/1,167 m² (2002) $350k. [data/market.json; remax-centralamerica.com 002883464005, 002882822034]
+
+- 2026-12-08: irrigated land price — Malacatoya (Granada) rice farms with artesian wells + river pumps ask $6,990–7,000/mz (301.6 mz 4 wells + 2 pumps $2.107M ≈ $8,430 per planted mz; 7 wells + 5 pumps at $7,000/mz, $2.905M); RE/MAX 413.75 mz shows $3,600 (per mz?, unconfirmed). ≈2–2.4× dry 100+ mz land ($2,977). One is for sale OR rent → renting irrigated land is an option to test a dairy. [discovernica 14619, 14669; data/market.json]
+- 2026-12-08: Río San Juan big cattle land — San Carlos 369 mz lakefront ranch (54 paddocks, 18 km electric fence, pier) asks $720k = $1,951/mz (discovernica 12715, undated), in line with Chontales $2,000–3,194/mz; the 58-mz 'puerta cerrada' robot listing at $6,100/mz pays for cattle/equipment. [discovernica.com]
+
 ## Orphanage candidates (shortlist, with status)
 - Ometepe finca, 22 manzanas (R liked it; idea: irrigated dairy funds the orphanage).
 - 2026-12-01: Ometepe on the robot = `islas` category (Moyogalpa/Altagracia). 32333825: 22.7 mz lakeside multi-unit, $950k ($41.9k/mz) — likely the one R liked. 32333875: 66.6 mz lakefront, $550k ($8,259/mz), no buildings. Bolonia 7-bd house 31987373 $290k = city option.
@@ -61,6 +69,7 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 
 - 2026-12-04: Colonia Centroamérica (central Managua): 10-bd 315 m² $120k (32598830, 3 ba, risk 4 — twin at $290k with 6 ba = 31379152); 6-bd 194 m² cut $115k → $90k (33188836, risk 3). Barrio median ask $107k (n=19, deduped).
 
+- 2026-12-08: Reparto San Juan 420 m² $250k (33323898 KW 4/4; copies 33323348, 33317233 — rooms disagree), risk 3; alt 5 bd 388 m² $195k (25175698, years-old ids, risk 4).
 - 2026-12-05: central Managua options: Bosques de Bolonia 9 bd/8 ba 426 m² $135k (32914360, risk 3), Bolonia 6 bd/6 ba 378 m² $160k (32638907, risk 2), Bolonia 13 bd/8 ba 508 m² $250k (31837328, risk 3); alt Bolonia 10 bd/6 ba 580 m² $170k (29421736). Rejected Tiscapa/Av. Bolívar 5 bd $75k (3 copies, pins 2.3 km apart, arterial road).
 
 ## Agents / sellers
@@ -70,6 +79,7 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-07 (Monday macro): official rate C$36.6243/US$, crawl 0% in 2026 and again 0% for 2027 (BCN, Nov 27–28 2026 — La Prensa, Revista EyN). TRM 5.75% held Sept 3, 2026 (BCN). Remittances: IDB est. $6.199B in 2025 (+18.2%, ≈30% of GDP); BCN stopped monthly remittance reports in April 2025; Q1 2026 +7.5% y/y (IDB via Infobae). Mortgages fell to 9.43% of bank loans (Dec 2025) from 10.88% (Dec 2024) (BCN indicadores). USD mortgage % by bank still not found; Ficohsa USD mortgages float on SOFR. Links in PREP.md / 2026-12-07.json.
 
 ## What R likes / dislikes (from his ratings)
+- 2026-12-07 (issue #23, Filé Mignon): 👍 Playa Maderas oceanfront cliffside villa 6 bd $1.25M (33089146); 👎 Granada 100-mz lakefront raw land $600k (32329072), Aposentillo 16.9 mz land $3.38M (32978368), Cosigüina reserve beachfront 1 bd $5M (33089414). Pattern (4 ratings, early): built, livable view property > raw/remote land, even when the land is scarcer.
 
 ## Broker rules I changed (date · rule · evidence)
 - 2026-12-01 · Discounts >35% below comps are treated as suspicious until verified (m² land vs construction, typos, derechos) · day-1 picks were 36–48% below, which is more often a data issue than a real deal.

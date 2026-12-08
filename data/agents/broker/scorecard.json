@@ -1,16 +1,16 @@
 {
  "summary": {
   "updated": "2026-12-05",
-  "picks": 43,
+  "picks": 45,
   "exited": 2,
-  "active": 41,
+  "active": 43,
   "hits": 2,
-  "misses": 0,
-  "hit_rate": 100,
-  "r_up_rate": null,
-  "r_rated": 0,
+  "misses": 1,
+  "hit_rate": 67,
+  "r_up_rate": 0,
+  "r_rated": 1,
   "sales_logged": 1,
-  "pick_exit_rate": 5,
+  "pick_exit_rate": 4,
   "market_exit_rate": 4.4,
   "market_median_days_to_exit": {
    "casas": 5.0,
@@ -25,6 +25,40 @@
   }
  },
  "picks": [
+  {
+   "id": "33323898",
+   "flagged": "2026-12-08",
+   "section": "orphanage",
+   "title": "Reparto San Juan (central Managua) house, 420 m², 3–4 bd / 2–4 ba — 'commercial or residential'",
+   "cat": "casas",
+   "loc": "Reparto San Juan, Managua",
+   "price_flag": 250000,
+   "metric": "$595/m²: ~30% below the 4 independent same-size Reparto San Juan houses ($860–1,140/m²: 409 m² $350k, 436–439 m² $389k, 396 m² $450–453k, 351 m² $315k); robot same-size median $886/m² (n=7, thin)",
+   "risk": 3,
+   "times": 1,
+   "price_now": 250000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": -3,
+   "verdict": "pending"
+  },
+  {
+   "id": "32836201",
+   "flagged": "2026-12-08",
+   "section": "fincas",
+   "title": "Rice farm in production, Malacatoya (Granada) — ≈301.6 mz, 4 artesian wells + 2 river pumps",
+   "cat": "fincas",
+   "loc": "Malacatoya, Granada",
+   "price_flag": 2107000,
+   "metric": "≈$6,990/mz (301.6 mz from m² 2,107,000 ÷ 6,987; matches the ≈303 mz in a discovernica copy) · ≈$8,430 per planted mz (250 mz) · 2.3× the 100+ mz band ($2,977/mz, n=25)",
+   "risk": 3,
+   "times": 1,
+   "price_now": 2107000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": -3,
+   "verdict": "pending"
+  },
   {
    "id": "31363321",
    "flagged": "2026-12-07",
@@ -499,7 +533,8 @@
    "price_change_pct": 0.0,
    "status": "active",
    "days_since_flag": 3,
-   "verdict": "pending"
+   "r_rating": "down",
+   "verdict": "miss"
   },
   {
    "id": "33328703",
