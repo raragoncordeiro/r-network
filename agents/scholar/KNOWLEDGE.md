@@ -6,6 +6,9 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - Tally (ratings issue #9, 2026-12-04): genetics/dairy crossbreeding (Facó 2008 Girolando) → interesting (4); forages/silage (Arguedas 2025, Costa Rica) → so-so (3); drought early weaning in Montana (Waterman 2012) → not much (2). Average 3.0 on 3 papers. Read: R values genetics/dairy decisions he can act on; temperate US range-cow papers score low → keep US/cold-climate papers only when they carry a cost-per-kg lesson that transfers. R asked a follow-up on the Girolando paper (#8: what to breed an F1 heifer to) → genetics questions engage him.
 
 ## Trial ideas for R (cheap on-farm tests)
+- Well salinity: TDS/conductivity of every Aposentillo well in April; if >5 g/L, cleanest water to half the milking cows for 60 d, lab fat tests every 2 weeks (Revelli 2005).
+- Phosphorus: forage P analysis per farm (dry + wet); if <0.18% DM, half the La Cruz cows on ≥8% P mineral all year, weigh mineral eaten weekly, compare pregnancy + calves weaned (de Waal 1996).
+- Heat check: breaths/min at 2 pm, Brahman steers vs F1/dairy crosses in the sun; shade only the group above ~80/min (Ferro 2016).
 - Monthly CMT: test all milking cows for 3 months, record liters per cow, compare negative/trace vs ++/+++ and act on the worst 10% (Jurado-Gámez 2020).
 - Intact vs castrated: next batch of young males at Aposentillo, half intact/half castrated; weigh 0/60/120 d + carcass grade (Dias 2016).
 - Kg weaned per cow exposed: per cow record calved, weaned, 205-d calf wt, cow wt → rank by sire line (Muntean 2018).
@@ -45,11 +48,13 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 | Moderate, fertile F1 cows (Boran- vs Brahman-sired) | +9 pts weaning rate, ~+8 kg weaned/cow exposed (derived), +1.7 yr | Semen choice | C, 143 cows, Texas — Muntean 2018 |
 | Lime + P renovation of degraded pasture (double vs single dose) | 565 vs 395 kg LW/ha/yr (+43%); ~300 before; decays ~30% in 3 yr | Not reported (estimate US$300–400/ha for the extra half dose) | C, conference abstract, 3 yr, Cerrado MS — Euclides 1997 |
 | Irrigated intensive Leucaena + Tanzania SSP (dual purpose, Gyr) | 2.06 vs 1.14 AU/ha (cited monoculture); 9.15 kg milk/cow/d | Milk MXN 3.50/kg (~US$0.22, estimate FX); drought year −93% net margin | D, 1 farm, Michoacán — Estrada López 2018 |
+| Phosphate all year on P-deficient pasture (16 g P/d rains + 9 g dry) | 86 vs 71 calves weaned/100 cows (+15 pts); same weaning wt | ~100 g DCP/cow/d ≈ US$0.08–0.15/d (estimate); ≈3:1 in 1994 rands (derived) | C, 66 cows, 5 cycles, South Africa — de Waal 1996 |
 | Dry bedding / dry lying area (winter feedlot) | +0.12 kg/d ADG (+8%), +19 kg final, same intake | Not reported | C, 113 steers, 2 pens/trt, N Dakota — Anderson 2005 |
 | Intensive silvopastoral fattening (100 m²/animal/day + supplement) | ~US$209 net/steer/cycle, 16.32% profitability | ~US$1.19/animal/day (supplement ~65%) | Budget model, Costa Rica — Paniagua 2017 |
 
 ## Water
-- Current best answer (1 paper, evidence C): giving cattle a trough instead of wading access to a pond (same water) → ~+0.10 kg/day; the access (mud, drinking time) matters even when the source is the same.
+- Current best answer (2 papers, evidence C): access matters (trough vs pond ~+0.10 kg/day ADG); salinity up to ~10 g/L TDS did not cut milk volume or water intake in Holando cows but lowered milk fat ~0.25 pt (pseudoreplicated). Beef calves on 7.5 g/L drank 22% less and ate ~10% less DM with no ADG loss (Lopez 2016, abstract only). Measure well TDS before spending on treatment.
+- Salty well water (~10,000 mg/L TDS: NaCl 5.7 + Na2SO4 3.2 g/L) vs reverse-osmosis (~1,000 mg/L), whole 270-d lactation → milk 18.7 vs 18.6 kg/d NS; water 61.8 vs 66.2 L/d NS (collective meters); fat 3.01 vs 3.26% (P<0.05) ≈ −0.04 kg fat/cow/d (derived); total solids 11.78 vs 12.09% (P<0.05); protein/lactose NS · Santiago del Estero, Argentina, 60 low-yield Holando Argentino grazing cows, 2×30, 2003 · low (1 group/trt, pooled milk samples; no costs) · [Revelli et al. 2005, Rev FAVE Cienc Vet 4(1-2)](https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/FAVEveterinaria/article/download/1418/2266/3746)
 - Trough (500 L, float valve, pumped from the same pond) vs direct pond → ADG 0.44 vs 0.34 kg/d (P≤0.007, ~+29%), final 228.2 vs 219.4 kg after 90 d; trough steers drank 12.5 L/day; pond steers had longer drinking bouts · Nelore×Hereford steers, native pasture, São Gabriel RS (Jan–Apr 2005), 48 steers/8 paddocks · low-medium (pasture not controlled, no cost) · [Bica et al. 2021, Front Vet Sci](https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2021.616904/full)
 ## Soils & pasture fertilization
 - Current best answer (1 systematic review A-descriptive + 1 trial C): fertilizer (N, or lime + P on acid low-P soils) raises carrying capacity and gain per hectare a lot, per-animal gain little; pays only if stocking rises, and the effect decays without maintenance doses. Soil-test first: the big lime + P response came from extremely poor soil (P 1.68 ppm).
@@ -62,9 +67,14 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 - Current best answer (1 paper, evidence C; BMR meta-analysis seen as abstract only): in the Pacific dry tropics, sorghum silage can replace ~30% of a concentrate-based milking ration without losing milk and cuts diet cost ~8%; only pays if the cows already eat concentrate.
 - Sorghum (cv. Sureño) silage + 2% urea + 4% molasses replacing 0/15/30% of a concentrate-based ration → milk 8.98 / 8.59 / 8.61 kg/cow/d (NS), fat 2.9 → 3.4/3.5% (p<0.01), protein 3.06 → 2.97/2.92%; diet US$6.43 → 5.95 → 5.89/cow/d; sorghum US$978/ha, ~57 t fresh/ha; silage US$0.08/kg fresh making-only (~US$0.10 with crop, Inspector calc), DM 29% · Jicaral, Pacific Costa Rica, dry season 2024, 9 dual-purpose cows, 3×3 crossover · low (thesis; its US$/kg-milk figures don't reconcile) · [Arguedas Arce & León Sánchez 2025, UNA](https://repositorio.una.ac.cr/bitstreams/f8ecced1-b308-4814-b28d-faa02dd56bd5/download)
 ## Supplementation & minerals
-- Current best answer (1 paper, evidence C): for growing steers, supplement money pays best in the dry season; in the rains mineral salt alone gave the same ADG and better NPV.
+- Current best answer (2 papers, evidence C): growing steers — supplement money pays best in the dry season (mineral alone in the rains). Breeding cows on P-deficient pasture — year-round phosphate (16 g P/d rains + 9 g dry) raised calves weaned 71 → 86 per 100 cows, no change in weaning weight; no response where P is adequate (de Brouwer 2000). Test forage P (<~0.18% DM) before paying for it.
+- Dicalcium phosphate via rumen cannula, 5/10/16 g P/d Sep–Feb only vs plus Mar–Aug → calf crop weaned (5 cycles) 71/77/74% vs 70/77/86% (linear P=0.056, joint P=0.026); weaning mass 208.2 kg unaffected; year-round cows +33 ± 13 kg (P=0.016); paper's 100-cow extrapolation (Jan 1994, R2/kg weaner, R1.19/kg DCP): income R24,151 → R32,896, phosphate R673 → R3,386 (≈3:1 on the extra, derived); cited Read 1986: calving 51 vs 79% without/with P · Armoedsvlakte, North West SA, 66 Bonsmara-type heifers, 6×11, 1984–1990 · medium-low (11/group, borderline P, guaranteed intake) · [de Waal et al. 1996, S Afr J Anim Sci 26(2):29](https://ajol.info/index.php/sajas/article/view/44323/27832)
+- Contrast: Western Highveld (less deficient), Simmentaler 24/trt, 0/4/8 g P/d summer → cow mass gain 40 vs 59–61 kg, but weaning weight 246 vs 250–251 kg NS and calving/weaning no different; no winter P → 3 deaths of aphosphorosis of 24 (de Brouwer et al. 2000, SAJAS 30(1):43, core.ac.uk/download/478280273.pdf — read, used as context).
 - Rainy-season 0.5% BW supplement vs mineral only (Nelore, Marandu) → no ADG difference (lifetime 0.479–0.546 kg/d, P>0.05); best plan 0.2% BW dry + mineral rains + feedlot finish: cash R$349, NPV R$252.10, IRR 2.45%/mo vs NPV R$157 with rains supplement (+~R$150/head) · DF Brazil tropical 1,000 m, 54 calves, 3–10/trt · low-medium · [Bicalho et al. 2014, Arq Bras Med Vet Zootec](https://www.repositorio.unb.br/bitstream/10482/29182/1/ARTIGO_DesempenhoAnaliseEconomica.pdf)
 ## Heat stress & shade
+- Current best answer (2 papers, C + review): shade/cooling pays clearly for milking cows (+2.33 kg milk/d with fans + spray, Rodrigues 2010); for pure zebu (Nelore) beef in DRY heat it showed no gain (1.77 vs 1.68–1.74 kg/d). Untested here: crossbreds, humid heat, grazing animals — keep trees, don't buy cloth for Brahman steers.
+- Shade cloth 0/30/50/80% (6 m² per 2-animal stall ≈ 3 m²/animal) → ADG 1.77/1.69/1.68/1.74 kg/d (P=0.83); DMI 18.92/18.71/18.87/18.82 kg/d; final 459/457/454/464 kg; dressing 53.0–54.4% (P=0.08); air 31.8 °C mean, mean daily max 39.9 °C, RH 43%, THI 78–82 · São Luís de Montes Belos, Goiás, 48 intact Nellore ~310 kg, 12/trt, 86 d Jul–Oct 2014, feedlot · low for R (underpowered, pure zebu, dry heat) · [Ferro et al. 2016, Semina Ciênc Agrár 37(4 supl 1):2623](https://www.redalyc.org/pdf/4457/445746893032.pdf)
+- Context: Teles et al. (Embrapa Gado de Corte Jornada, 2017 grazing, abstract): Nelore on Piatã with 178–441 eucalyptus trees/ha vs open pasture → ADG ~507 g/d and 111 kg LW/ha in all systems (no per-treatment numbers).
 - Shade + fans + water spray → +2.33 kg milk/cow/day (+11.33%) vs shade alone; holding-pen misting → −2.53 °C air, +7.28% daily milk (~11% afternoon milking); tree canopy −6.5 °C black-globe; 8 m² shade/heifer: 37.2 → 29.8 °C · tropical/semi-arid Brazil dairy · medium (review; some trials found no effect, e.g. Jersey) · [Rodrigues et al. 2010, ACSA](https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/download/62/pdf/367)
 ## Genetics & crossbreeding
 - Angus terminal sire on 2-breed rotational adapted cows → +8% efficiency (weaning wt relative to cow wt) vs straightbred; Simmental terminal +4%; crisscross alone +2%. Purebred 205-d weights: Bonsmara 218, Afrikaner 192, Nguni 185 kg; Angus-sired 206–215 kg · semi-arid South Africa, 576 cows, 2014–16 · medium (+% are model predictions) · [Pyoos et al. 2020, SAJAS](https://scielo.org.za/pdf/sajas/v50n3/03.pdf)
@@ -109,12 +119,12 @@ One line per finding: **input → result (+cost)** · conditions · confidence �
 ## Region coverage
 | Region | Papers read |
 |---|---|
-| Argentina | 1 |
+| Argentina | 2 |
 | Brazil – South | 2 |
 | Brazil – tropical | 1 (systematic review, 31 BR studies) |
 | Brazil – national registry | 1 |
-| Brazil – semi-arid / Cerrado | 4 |
-| South Africa | 1 |
+| Brazil – semi-arid / Cerrado | 5 (1 Goiás feedlot) |
+| South Africa | 2 |
 | Namibia | 1 |
 | Mexico | 2 (1 dry tropics, Michoacán) |
 | Central America (Nicaragua, Costa Rica) | 2 (1 Pacific dry tropics) |

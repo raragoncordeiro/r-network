@@ -1,0 +1,735 @@
+{
+ "date": "2026-12-08",
+ "hook": "Hey R, on phosphorus-poor pasture, cows given phosphate all year weaned 86 calves per 100 vs 71 with a little only in the rains — same calf weight, just more calves, for ~100 g of dicalcium phosphate a day. Test La Cruz forage for P first.",
+ "papers": [
+  {
+   "title": "Rendimiento de vacas lecheras de baja producción en condiciones pastoriles con la oferta de agua de bebida salada o desalinizada",
+   "authors": "Revelli GR, Sbodio OA, Gallardo MR, Valtorta SE, Tercero EJ",
+   "year": 2005,
+   "journal": "Revista FAVE – Ciencias Veterinarias 4(1-2):77–88 (Universidad Nacional del Litoral)",
+   "lang": "es",
+   "url": "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/FAVEveterinaria/article/download/1418/2266/3746",
+   "open_access": true,
+   "region": "Argentina – Santiago del Estero (Rivadavia)",
+   "climate": "semi-arid",
+   "topic": "water quality (salinity)",
+   "finding": "On a commercial dairy, 60 low-producing Holando Argentino cows on pasture (2–4 lactations, from 40 d postpartum) were paired and split into two groups of 30 for a full 270-d lactation (Apr–Nov 2003): groundwater with ~10,000 mg/L total dissolved salts (NaCl ~5.7 g + Na2SO4 ~3.2 g/L) vs the same water desalinated by reverse osmosis (~1,000 mg/L). Milk 18.7 vs 18.6 kg/d and water intake 61.8 vs 66.2 L/d did not differ (P>0.05), but milk fat was 3.01 vs 3.26% and total solids 11.78 vs 12.09% (P<0.05); protein 3.23 vs 3.29% and lactose 4.85 vs 4.87% NS.",
+   "simple": "Very salty well water (10 g salts/L) did not cut milk liters (18.7 vs 18.6/day), but fat fell from 3.26% to 3.01% and solids from 12.09% to 11.78% — about 7% less fat per cow per day, less cheese per liter.",
+   "analogy": "Like a cheese vat that fills to the same mark but with thinner milk: the liters look fine, the yield doesn't.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk fat: salty vs desalinated drinking water",
+    "labels": [
+     "Desalinated (~1 g/L)",
+     "Salty well (~10 g/L)"
+    ],
+    "values": [
+     3.26,
+     3.01
+    ],
+    "unit": "% fat",
+    "highlight": 1,
+    "note": "source: abstract/text of Revelli et al. 2005 (milk 18.6 vs 18.7 kg/d, NS)"
+   },
+   "apply": {
+    "finca": "Measure TDS (conductivity) of every Aposentillo well at the end of the dry season; above ~5–7 g/L, offer the cleanest source to milking cows first.",
+    "dairy": "Salty water can quietly lower fat and solids in the milk you buy for cheese — check suppliers' wells if fat tests drop in the dry season.",
+    "broker": "A farm whose only well is salty (>5 g/L) is worth less for dairy — ask for a water test before buying.",
+    "msc": ""
+   },
+   "links": [
+    "Complements Bica 2021 (trough vs pond): there, access to water changed gain; here, the salt in the water changed milk quality, not volume.",
+    "Agrees with Lopez et al. 2016 (Livest Sci, Argentina, abstract only): beef calves on 7.5 g/L water drank 22% less and ate ~10% less DM, but ADG was not affected."
+   ],
+   "quiz": [
+    {
+     "q": "With 10 g/L salty water, what happened to milk liters?",
+     "options": [
+      "Fell 30%",
+      "No change (18.7 vs 18.6 kg/d)",
+      "Rose 20%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much did milk fat drop with salty water?",
+     "options": [
+      "3.26% → 3.01% (≈ −0.04 kg fat/cow/day)",
+      "No change",
+      "4.0% → 2.0%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "First step for R at Aposentillo?",
+     "options": [
+      "Buy a reverse-osmosis plant",
+      "Measure TDS of each well at the end of the dry season",
+      "Add salt to the mineral"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Drinking water ~10,000 mg/L TDS vs desalinated ~1,000 mg/L (milking cows, whole lactation)",
+    "result": "Milk 18.7 vs 18.6 kg/d (NS); fat 3.01 vs 3.26% (−0.25 pt, P<0.05) ≈ −0.04 kg fat/cow/day (derived); total solids −0.31 pt",
+    "cost": "Not reported. Estimate: conductivity/TDS meter US$20–60; reverse osmosis far more expensive — not justified by this result alone",
+    "confidence": "low — one farm, one lactation, one group per treatment (water measured collectively, milk composition from pooled samples = pseudoreplication); low-yield Holando cows"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: dry-season wells near the Pacific can turn brackish — measure before worrying. La Cruz: rainwater-fed, salinity unlikely to matter. Most relevant for the cheese plant (fat and solids)."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: water was given per group, so the true sample is 1 group vs 1 group — the fat/solids P<0.05 is overstated (pseudoreplication) and could come from a pen or management difference. One farm, one lactation, low-yield cows. Use it to justify testing wells, not to plan cheese yield.",
+   "transfer": "medium",
+   "trial": "Measure TDS of every well at Aposentillo in April (driest month); if one is >5 g/L, give half the milking cows the cleanest water for 60 days and send fat tests from both groups to the lab every 2 weeks."
+  },
+  {
+   "title": "The effects of phosphorus supplementation on body mass and reproduction of grazing beef cows supplemented with different levels of phosphorus at Armoedsvlakte",
+   "authors": "de Waal HO, Randall JH, Koekemoer GJ",
+   "year": 1996,
+   "journal": "South African Journal of Animal Science 26(2):29–36",
+   "lang": "en",
+   "url": "https://ajol.info/index.php/sajas/article/view/44323/27832",
+   "open_access": true,
+   "region": "South Africa – Armoedsvlakte (North West, P-deficient veld)",
+   "climate": "semi-arid",
+   "topic": "supplementation & minerals (phosphorus)",
+   "finding": "66 Bonsmara-type crossbred heifers fitted with rumen cannulae (1984) on P-deficient natural veld were split into 6 groups of 11 (Sep 1984 – Jun 1989/90). Dicalcium phosphate (16% P) was dosed through the fistula at 5/10/16 g P/day only in the summer rains (Sep–Feb, 6-month groups) or the same plus lower levels in Mar–Aug (high group 9 g P/day) (12-month groups), with free salt lick. Calf crop weaned over 5 cycles: 71/77/74% (6-month low/mid/high) vs 70/77/86% (12-month); linear P-level effect P=0.056, period P=0.056, joint model P=0.026. Weaning mass ~208 kg was not affected by P; year-round cows were ~33 kg heavier (P=0.016). At Jan-1994 prices the year-round high level gave the highest return (paper's extrapolation to a hypothetical 100-cow herd: weaner income R32,896 vs R24,151 for low summer-only; supplement R3,386 vs R673).",
+   "simple": "On phosphorus-poor pasture, cows given phosphate all year (16 g P/day in rains, 9 g in dry) weaned 86 calves per 100 cows vs 70–77 with less or summer-only. Calves weighed the same (~208 kg); the gain was more calves.",
+   "analogy": "Phosphorus is like the spark plug: cheap, invisible, but without it the engine (the cow's fertility) misfires every other year.",
+   "chart": {
+    "type": "bars",
+    "title": "Calves weaned per 100 cows by phosphorus plan (5 seasons)",
+    "labels": [
+     "Low, rains only",
+     "Mid, rains only",
+     "High, rains only",
+     "Low, all year",
+     "Mid, all year",
+     "High, all year"
+    ],
+    "values": [
+     71,
+     77,
+     74,
+     70,
+     77,
+     86
+    ],
+    "unit": "% calf crop weaned",
+    "highlight": 5,
+    "note": "source: text of de Waal et al. 1996 (5-cycle means, 11 cows/group)"
+   },
+   "apply": {
+    "finca": "Ask for forage/soil P tests at La Cruz (leached, acid) and Aposentillo; if P is low, use a mineral with ≥8% P all year, not only in the rains.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Clean example of a binary fertility outcome with a dose-response — and of why 11 cows/group gives only borderline P values."
+   },
+   "links": [
+    "Clashes with de Brouwer et al. 2000 (SAJAS 30:43, Western Highveld, Simmentaler, less deficient): no difference in calving/weaning and weaning weight 246 vs 251 kg — P pays only where soil/forage P is truly low.",
+    "Agrees with Euclides 1997 (lime + P on Cerrado pasture): on P-poor soils, phosphorus is the first limiting nutrient — fix it in the soil or in the mineral box."
+   ],
+   "quiz": [
+    {
+     "q": "Calves weaned per 100 cows: high-P all year vs low-P summer only?",
+     "options": [
+      "86 vs 71",
+      "50 vs 49",
+      "100 vs 30"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did phosphorus NOT change in this trial?",
+     "options": [
+      "Number of calves weaned",
+      "Calf weaning weight (~208 kg)",
+      "Cow body weight"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Before switching La Cruz to a high-P mineral all year, R should…",
+     "options": [
+      "Test forage or soil phosphorus",
+      "Buy Simmental bulls",
+      "Stop the salt"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Dicalcium phosphate all year (16 g P/cow/day Sep–Feb + 9 g Mar–Aug) vs 5 g P only in the rains",
+    "result": "Calf crop weaned 86% vs 71% (+15 pts over 5 cycles); weaning weight unchanged (~208 kg); cows ~33 kg heavier on year-round plans",
+    "cost": "Jan-1994: per hypothetical 100-cow herd, extra phosphate R2,713 → extra weaner income R8,745 ≈ 3:1 (derived, illustrative only). Estimate today: ~100 g dicalcium phosphate/cow/day ≈ US$0.08–0.15/cow/day",
+    "confidence": "medium-low — 11 cows/group, borderline P (0.056; joint 0.026); dosed via rumen fistula (guaranteed intake); severely P-deficient site"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz: leached acid Caribbean soils are often P-poor — likely response. Aposentillo: volcanic Pacific soils may have enough P — test first. Free-choice mineral intake is less reliable than the fistula dosing used here."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: 86% vs 77% over 5 cycles is about one extra calf per 11-cow group per year — within normal variation, and P values are borderline. Fistula dosing guaranteed intake (a free lick doesn't); the site was severely P-deficient and a less-deficient site (de Brouwer 2000) showed nothing. The 3:1 return is our calculation on 1994 rand prices.",
+   "transfer": "medium",
+   "trial": "Send 3 forage samples per farm (dry + wet season) for P analysis; if P <0.18% DM, put half the La Cruz cows on a ≥8% P mineral all year, weigh mineral consumed weekly, and compare pregnancy at palpation and calves weaned."
+  },
+  {
+   "title": "Performance of Nellore males under different artificial shading levels in the feedlot (Desempenho de machos Nelore em diferentes níveis de sombreamento artificial em confinamento)",
+   "authors": "Ferro DAC, Arnhold E, Bueno CP, Miyagi ES, Ferro RAC, Silva BPA",
+   "year": 2016,
+   "journal": "Semina: Ciências Agrárias 37(4 supl. 1):2623–2632 — DOI 10.5433/1679-0359.2016v37n4Supl1p2623",
+   "lang": "en",
+   "url": "https://www.redalyc.org/pdf/4457/445746893032.pdf",
+   "open_access": true,
+   "region": "Brazil – Goiás (São Luís de Montes Belos, Cerrado)",
+   "climate": "tropical (dry season)",
+   "topic": "heat stress & shade (beef)",
+   "finding": "48 intact Nellore males (~310 kg, ~20 months) were finished 86 d (Jul–Oct 2014, dry season) in a feedlot (2 per 24 m² stall, 6 m² shade per stall ≈ 3 m²/animal) under black polypropylene shade cloth of 0 (open), 30, 50 or 80% light interception. Mean air temperature 31.8 °C (mean daily max 39.9 °C), RH 43%, THI 78–82. ADG 1.77 / 1.69 / 1.68 / 1.74 kg/d (P=0.83), intake 18.92 / 18.71 / 18.87 / 18.82 kg/d (P=0.83), final weight 459 / 457 / 454 / 464 kg (P=0.86), dressing 53.0–54.4% (P=0.08). Authors conclude shade did not change performance or meat quality in these conditions.",
+   "simple": "Pure Nelore bulls in a hot, dry-season feedlot (31.8 °C, up to 39.9 °C) gained the same with or without shade cloth: 1.77 kg/day in full sun vs 1.68–1.74 under 30–80% shade. Zebu handled dry heat on its own.",
+   "analogy": "Like giving a desert camel an umbrella: nice to have, but it was already built for the sun — a Holstein would be a different story.",
+   "chart": {
+    "type": "bars",
+    "title": "Daily gain of Nelore bulls by shade level (feedlot)",
+    "labels": [
+     "0% (full sun)",
+     "30% shade",
+     "50% shade",
+     "80% shade"
+    ],
+    "values": [
+     1.77,
+     1.69,
+     1.68,
+     1.74
+    ],
+    "unit": "kg/day",
+    "highlight": 0,
+    "note": "source: Table 3, Ferro et al. 2016 (P=0.83)"
+   },
+   "apply": {
+    "finca": "For Brahman/Nelore-type steers in Aposentillo's dry season, spend first on water and feed, not shade cloth; keep or plant shade for the milking cows and crossbreds.",
+    "dairy": "Does not apply to milking cows: Holstein crosses are much more heat-sensitive (see Rodrigues 2010: +2.33 kg milk with fans + spray).",
+    "broker": "",
+    "msc": "A null result with small groups: 'no significant difference' ≠ 'no effect' — check power before concluding."
+   },
+   "links": [
+    "Clashes in spirit with Rodrigues 2010 (dairy, semi-arid Brazil: shade + cooling +2.33 kg milk/day): the shade payoff depends on breed and milk — zebu beef in dry heat shows little, dairy crosses a lot.",
+    "Related: Teles et al. (Embrapa Gado de Corte, Jornada 2017 abstract): Nelore on Piatã with 178–441 trees/ha vs open pasture gained the same (~507 g/d; 111 kg/ha) — trees also did not change gain."
+   ],
+   "quiz": [
+    {
+     "q": "Nelore bulls in full sun vs under 80% shade cloth gained…",
+     "options": [
+      "1.77 vs 1.74 kg/day (no difference)",
+      "1.0 vs 1.8 kg/day",
+      "0.5 vs 1.5 kg/day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which animals at R's farms still need shade most?",
+     "options": [
+      "Pure Brahman steers",
+      "Milking cows and Holstein crosses",
+      "None"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why might this result not hold at La Cruz?",
+     "options": [
+      "Humid heat is harder on cattle than the dry heat (RH 43%) of this trial",
+      "There are no cattle there",
+      "Shade cloth is illegal"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Shade cloth 30/50/80% vs no shade for zebu (Nelore) bulls in a dry-season feedlot",
+    "result": "ADG 1.77 (sun) vs 1.68–1.74 kg/d (shade), P=0.83; intake and final weight unchanged — no measurable gain from shade",
+    "cost": "Not reported. Estimate: shade cloth + posts US$3–8/m² — money saved for pure zebu steers in dry heat",
+    "confidence": "low for R's farms — 12 animals/treatment (6 double stalls), underpowered to detect ~0.1 kg/d; pure Nelore, dry heat (RH 43%), feedlot with ad-lib feed"
+   },
+   "nicaragua": {
+    "fit": "Skip",
+    "why": "Do not buy shade cloth for Brahman-type steers on this evidence alone, but do not cut trees either: R's crossbreds and milking cows, humid heat at La Cruz and grazing animals walking in the sun are all more heat-sensitive than this trial's setting."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: groups were small (12 animals in 6 double stalls per treatment, ~3 m² shade each), so a real 0.1 kg/d difference would be invisible — 'not significant' is not 'no effect'. Pure Nelore in dry heat (RH 43%) with ad-lib feed is the easiest case; crossbreds, milking cows, humid heat and grazing animals are not covered. Not a reason to remove shade or trees.",
+   "transfer": "low",
+   "trial": "Optional: in Aposentillo's dry season, record breathing rate (breaths/min at 2 pm) of Brahman steers vs F1/dairy crosses in the sun; if crosses exceed ~80/min and Brahmans don't, shade only the crosses."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Calf rearing — cost and mortality of rearing dual-purpose calves in the Mexican/Central American tropics",
+   "why": "Calf rearing has no trial with costs yet; R's dual-purpose herd loses money when calves die or grow slowly.",
+   "found": "Candidates found by search (not opened): AgEcon Search cost-and-development paper (Peña); Revista Biociencias (UAN) calf article.",
+   "next": "Keep mortality %, ADG to weaning, cost per weaned calf and what input changed it (colostrum, creep, shelter).",
+   "sources": [
+    {
+     "t": "Peña — Evaluación del costo y desarrollo (AgEcon Search) — candidate",
+     "u": "https://ageconsearch.umn.edu/record/364318/files/V2.%20Pena%20-%20Evaluacion%20del%20Costo%20y%20Desarollo.pdf"
+    },
+    {
+     "t": "Revista Biociencias UAN article 1625 — candidate",
+     "u": "https://revistabiociencias.uan.edu.mx/index.php/BIOCIENCIAS/article/download/1625/1746/17284"
+    }
+   ]
+  },
+  {
+   "topic": "Florida (1 paper) — bahiagrass stocking rate / cow-calf kg weaned per hectare (UF/IFAS)",
+   "why": "Florida's humid subtropics and Brahman-cross cows are close to La Cruz; R needs a stocking-rate number for wet-climate grass.",
+   "found": "Candidates found (not opened): UF/IFAS EDIS AN155; Arthington 2004 Florida Ruminant Nutrition Symposium PDF.",
+   "next": "Keep cows/ha, kg calf weaned/ha, fertilizer used and cost per kg weaned.",
+   "sources": [
+    {
+     "t": "UF/IFAS EDIS AN155 — candidate",
+     "u": "https://edis.ifas.ufl.edu/publication/AN155/pdf"
+    },
+    {
+     "t": "Arthington 2004 (UF dairy/ruminant symposium) — candidate",
+     "u": "https://animal.ifas.ufl.edu/apps/dairymedia/rns/2004/Arthington.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Namibia (1 paper) — breeding strategies / crossbreeding for beef on Namibian ranches",
+   "why": "R rates genetics highest; Namibia's harsh-range crossbreeding (Brahman, Simmentaler, Bonsmara) can transfer to Aposentillo's dry season.",
+   "found": "Candidates found (not opened): EIS library PDF 'The evaluation of breeding strategies … sustainable beef production in Namibia'; a SAJAS v39n4 article.",
+   "next": "Keep weaning weight, kg weaned per cow exposed, calving rate by breed/cross, and any income per cow.",
+   "sources": [
+    {
+     "t": "Evaluation of breeding strategies for sustainable beef production in Namibia (EIS) — candidate",
+     "u": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/The%20evaluation%20of%20breeding%20strategies%20with%20the%20objective%20of%20enhancing%20sustainable%20beef%20production%20in%20Namibia.pdf"
+    },
+    {
+     "t": "SAJAS 39(4) a06 — candidate",
+     "u": "https://scielo.org.za/pdf/sajas/v39n4/v39n4a06.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en pasto pobre en fósforo, las vacas con fosfato todo el año destetaron 86 terneros por 100 vs 71 con poco y solo en lluvias — mismo peso de ternero, solo más terneros, por ~100 g de fosfato dicálcico al día. Analiza primero el P del forraje de La Cruz.",
+   "papers": [
+    {
+     "finding": "En un tambo comercial, 60 vacas Holando Argentino de baja producción en pastoreo (2–4 lactancias, desde 40 d posparto) se aparearon y dividieron en dos grupos de 30 durante una lactancia de 270 d (abr–nov 2003): agua de pozo con ~10.000 mg/L de sales totales (NaCl ~5,7 g + Na2SO4 ~3,2 g/L) vs la misma agua desalinizada por ósmosis inversa (~1.000 mg/L). Leche 18,7 vs 18,6 kg/d y consumo de agua 61,8 vs 66,2 L/d no difirieron (P>0,05), pero la grasa fue 3,01 vs 3,26% y los sólidos totales 11,78 vs 12,09% (P<0,05); proteína 3,23 vs 3,29% y lactosa 4,85 vs 4,87% NS.",
+     "simple": "Agua de pozo muy salada (10 g de sales/L) no bajó los litros (18,7 vs 18,6/día), pero la grasa cayó de 3,26% a 3,01% y los sólidos de 12,09% a 11,78% — ~7% menos grasa por vaca al día, menos queso por litro.",
+     "analogy": "Como una tina de queso que se llena hasta la misma raya pero con leche más aguada: los litros se ven bien, el rendimiento no.",
+     "chart": {
+      "title": "Grasa de la leche: agua salada vs desalinizada",
+      "labels": [
+       "Desalinizada (~1 g/L)",
+       "Pozo salado (~10 g/L)"
+      ]
+     },
+     "apply": {
+      "finca": "Mide los sólidos disueltos (conductividad) de cada pozo de Aposentillo al final de la seca; por encima de ~5–7 g/L, da la fuente más limpia primero a las vacas en ordeño.",
+      "dairy": "El agua salada puede bajar sin ruido la grasa y los sólidos de la leche que compras para queso — revisa los pozos de tus proveedores si la grasa cae en la seca.",
+      "broker": "Una finca cuyo único pozo es salado (>5 g/L) vale menos para lechería — pide un análisis de agua antes de comprar.",
+      "msc": ""
+     },
+     "links": [
+      "Complementa a Bica 2021 (bebedero vs laguna): allí el acceso al agua cambió la ganancia; aquí la sal del agua cambió la calidad de la leche, no el volumen.",
+      "Coincide con Lopez et al. 2016 (Livest Sci, Argentina, solo resumen): terneros con agua de 7,5 g/L tomaron 22% menos y comieron ~10% menos MS, pero la ganancia diaria no cambió."
+     ],
+     "quiz": [
+      {
+       "q": "Con agua salada de 10 g/L, ¿qué pasó con los litros?",
+       "options": [
+        "Bajaron 30%",
+        "Sin cambio (18,7 vs 18,6 kg/d)",
+        "Subieron 20%"
+       ]
+      },
+      {
+       "q": "¿Cuánto bajó la grasa con agua salada?",
+       "options": [
+        "3,26% → 3,01% (≈ −0,04 kg grasa/vaca/día)",
+        "Sin cambio",
+        "4,0% → 2,0%"
+       ]
+      },
+      {
+       "q": "¿Primer paso para ti en Aposentillo?",
+       "options": [
+        "Comprar una planta de ósmosis inversa",
+        "Medir los sólidos disueltos de cada pozo al final de la seca",
+        "Echar sal al mineral"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Agua de bebida ~10.000 mg/L de sales totales vs desalinizada ~1.000 mg/L (vacas en ordeño, lactancia completa)",
+      "result": "Leche 18,7 vs 18,6 kg/d (NS); grasa 3,01 vs 3,26% (−0,25 pt, P<0,05) ≈ −0,04 kg grasa/vaca/día (calculado); sólidos totales −0,31 pt",
+      "cost": "No reportado. Estimado: medidor de conductividad/TDS US$20–60; la ósmosis inversa cuesta mucho más — este resultado solo no la justifica",
+      "confidence": "baja — una finca, una lactancia, un grupo por tratamiento (agua medida por grupo = pseudorréplica); vacas Holando de baja producción"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: los pozos cerca del Pacífico pueden salobrarse en la seca — mide antes de preocuparte. La Cruz: agua de lluvia, la salinidad casi no importa. Lo más relevante es para la quesera (grasa y sólidos)."
+     },
+     "caveat": "The Skeptic: el agua se dio por grupo, así que la muestra real es 1 grupo vs 1 grupo — el P<0,05 de grasa/sólidos está inflado (pseudorréplica) y podría venir de una diferencia de manejo. Una finca, una lactancia, vacas de baja producción. Úsalo para justificar medir los pozos, no para planear el rendimiento quesero.",
+     "trial": "Mide los sólidos disueltos de cada pozo de Aposentillo en abril (mes más seco); si uno pasa de 5 g/L, da a la mitad de las vacas en ordeño el agua más limpia por 60 días y manda pruebas de grasa de ambos grupos al laboratorio cada 2 semanas."
+    },
+    {
+     "finding": "66 novillas cruzadas tipo Bonsmara con cánula ruminal (1984) en veld natural deficiente en P se dividieron en 6 grupos de 11 (sep 1984 – jun 1989/90). Se dosificó fosfato dicálcico (16% P) por la fístula a 5/10/16 g P/día solo en las lluvias (sep–feb, grupos de 6 meses) o lo mismo más niveles menores en mar–ago (grupo alto 9 g P/día) (grupos de 12 meses), con sal a libre acceso. Destete en 5 ciclos: 71/77/74% (6 meses bajo/medio/alto) vs 70/77/86% (12 meses); efecto lineal del nivel P=0,056, período P=0,056, modelo conjunto P=0,026. El peso al destete (~208 kg) no cambió; las vacas de todo el año pesaron ~33 kg más (P=0,016). A precios de enero 1994, el nivel alto todo el año dio el mayor retorno (extrapolación del paper a un hato hipotético de 100 vacas: ingreso por terneros R32.896 vs R24.151 del bajo solo en verano; suplemento R3.386 vs R673).",
+     "simple": "En pasto pobre en fósforo, las vacas con fosfato todo el año (16 g P/día en lluvias, 9 g en seca) destetaron 86 terneros por 100 vacas vs 70–77 con menos o solo en lluvias. Los terneros pesaron igual (~208 kg); la ganancia fueron más terneros.",
+     "analogy": "El fósforo es como la bujía: barato e invisible, pero sin él el motor (la fertilidad de la vaca) falla un año sí y otro no.",
+     "chart": {
+      "title": "Terneros destetados por 100 vacas según plan de fósforo (5 temporadas)",
+      "labels": [
+       "Bajo, solo lluvias",
+       "Medio, solo lluvias",
+       "Alto, solo lluvias",
+       "Bajo, todo el año",
+       "Medio, todo el año",
+       "Alto, todo el año"
+      ]
+     },
+     "apply": {
+      "finca": "Pide análisis de P en forraje/suelo en La Cruz (lavado, ácido) y Aposentillo; si el P está bajo, usa un mineral con ≥8% P todo el año, no solo en lluvias.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Ejemplo limpio de un resultado binario de fertilidad con dosis-respuesta — y de por qué 11 vacas por grupo dan P limítrofes."
+     },
+     "links": [
+      "Choca con de Brouwer et al. 2000 (SAJAS 30:43, Highveld occidental, Simmentaler, menos deficiente): sin diferencia en parición/destete y destete 246 vs 251 kg — el P paga solo donde el suelo/forraje es de verdad pobre.",
+      "Coincide con Euclides 1997 (cal + P en el Cerrado): en suelos pobres en P, el fósforo es el primer nutriente limitante — corrígelo en el suelo o en el saladero."
+     ],
+     "quiz": [
+      {
+       "q": "Terneros destetados por 100 vacas: P alto todo el año vs P bajo solo en lluvias?",
+       "options": [
+        "86 vs 71",
+        "50 vs 49",
+        "100 vs 30"
+       ]
+      },
+      {
+       "q": "¿Qué NO cambió el fósforo en este ensayo?",
+       "options": [
+        "Número de terneros destetados",
+        "Peso al destete (~208 kg)",
+        "Peso de la vaca"
+       ]
+      },
+      {
+       "q": "Antes de pasar La Cruz a un mineral alto en P todo el año, debes…",
+       "options": [
+        "Analizar el fósforo del forraje o del suelo",
+        "Comprar toros Simmental",
+        "Quitar la sal"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Fosfato dicálcico todo el año (16 g P/vaca/día sep–feb + 9 g mar–ago) vs 5 g P solo en lluvias",
+      "result": "Destete 86% vs 71% (+15 pts en 5 ciclos); peso al destete igual (~208 kg); vacas ~33 kg más pesadas en planes de todo el año",
+      "cost": "Ene-1994: por hato hipotético de 100 vacas, fosfato extra R2.713 → ingreso extra R8.745 ≈ 3:1 (calculado, solo ilustrativo). Estimado hoy: ~100 g de fosfato dicálcico/vaca/día ≈ US$0,08–0,15/vaca/día",
+      "confidence": "media-baja — 11 vacas/grupo, P limítrofe (0,056; conjunto 0,026); dosis por fístula (consumo garantizado); sitio muy deficiente en P"
+     },
+     "nicaragua": {
+      "why": "La Cruz: los suelos caribeños lavados y ácidos suelen ser pobres en P — respuesta probable. Aposentillo: los suelos volcánicos del Pacífico pueden tener P suficiente — analiza primero. El consumo libre de mineral es menos seguro que la dosis por fístula del ensayo."
+     },
+     "caveat": "The Skeptic: 86% vs 77% en 5 ciclos es ~un ternero extra por grupo de 11 vacas al año — dentro de la variación normal, y los P son limítrofes. La fístula garantizó el consumo (un saladero no); el sitio era muy deficiente y uno menos deficiente (de Brouwer 2000) no mostró nada. El 3:1 es cálculo nuestro con precios de 1994 en rands.",
+     "trial": "Manda 3 muestras de forraje por finca (seca + lluvias) a análisis de P; si el P <0,18% MS, pon a la mitad de las vacas de La Cruz con mineral ≥8% P todo el año, pesa el mineral consumido cada semana y compara preñez a la palpación y terneros destetados."
+    },
+    {
+     "finding": "48 machos Nelore enteros (~310 kg, ~20 meses) se terminaron 86 d (jul–oct 2014, época seca) en corral bajo malla negra de polipropileno de 0 (a pleno sol), 30, 50 u 80% de intercepción de luz. Temperatura media 31,8 °C (máx media diaria 39,9 °C), HR 43%, ITH 78–82. Ganancia 1,77 / 1,69 / 1,68 / 1,74 kg/d (P=0,83), consumo 18,92 / 18,71 / 18,87 / 18,82 kg/d (P=0,83), peso final 459 / 457 / 454 / 464 kg (P=0,86), rendimiento en canal 53,0–54,4% (P=0,08). Los autores concluyen que la sombra no cambió el desempeño ni la calidad de carne en estas condiciones.",
+     "simple": "Toros Nelore puros en un corral caliente de época seca (31,8 °C, hasta 39,9 °C) ganaron lo mismo con o sin malla de sombra: 1,77 kg/día a pleno sol vs 1,68–1,74 bajo 30–80% de sombra. El cebú aguantó el calor seco solo.",
+     "analogy": "Como darle sombrilla a un camello del desierto: se agradece, pero ya venía hecho para el sol — una Holstein sería otra historia.",
+     "chart": {
+      "title": "Ganancia diaria de toros Nelore según nivel de sombra (corral)",
+      "labels": [
+       "0% (pleno sol)",
+       "30% sombra",
+       "50% sombra",
+       "80% sombra"
+      ]
+     },
+     "apply": {
+      "finca": "Para novillos tipo Brahman/Nelore en la seca de Aposentillo, gasta primero en agua y comida, no en malla de sombra; conserva o siembra sombra para las vacas de ordeño y los cruces.",
+      "dairy": "No aplica a vacas en ordeño: los cruces Holstein son mucho más sensibles al calor (ver Rodrigues 2010: +2,33 kg de leche con ventiladores + aspersión).",
+      "broker": "",
+      "msc": "Resultado nulo con grupos pequeños: 'sin diferencia significativa' ≠ 'sin efecto' — revisa el poder estadístico antes de concluir."
+     },
+     "links": [
+      "Choca en espíritu con Rodrigues 2010 (leche, semiárido de Brasil: sombra + enfriamiento +2,33 kg/día): el pago de la sombra depende de la raza y la leche — cebú de carne en calor seco muestra poco, cruces lecheros mucho.",
+      "Relacionado: Teles et al. (Embrapa Gado de Corte, resumen Jornada 2017): Nelore en Piatã con 178–441 árboles/ha vs pasto abierto ganaron igual (~507 g/d; 111 kg/ha) — los árboles tampoco cambiaron la ganancia."
+     ],
+     "quiz": [
+      {
+       "q": "Toros Nelore a pleno sol vs bajo 80% de malla ganaron…",
+       "options": [
+        "1,77 vs 1,74 kg/día (sin diferencia)",
+        "1,0 vs 1,8 kg/día",
+        "0,5 vs 1,5 kg/día"
+       ]
+      },
+      {
+       "q": "¿Qué animales de tus fincas siguen necesitando más sombra?",
+       "options": [
+        "Novillos Brahman puros",
+        "Vacas de ordeño y cruces Holstein",
+        "Ninguno"
+       ]
+      },
+      {
+       "q": "¿Por qué este resultado podría no valer en La Cruz?",
+       "options": [
+        "El calor húmedo pega más fuerte que el calor seco (HR 43%) del ensayo",
+        "No hay ganado allí",
+        "La malla de sombra es ilegal"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Malla de sombra 30/50/80% vs sin sombra para toros cebú (Nelore) en corral de época seca",
+      "result": "Ganancia 1,77 (sol) vs 1,68–1,74 kg/d (sombra), P=0,83; consumo y peso final iguales — ninguna ganancia medible por la sombra",
+      "cost": "No reportado. Estimado: malla + postes US$3–8/m² — dinero ahorrado para novillos cebú puros en calor seco",
+      "confidence": "baja para tus fincas — 12 animales/tratamiento (6 corrales dobles), sin poder para detectar ~0,1 kg/d; Nelore puro, calor seco (HR 43%), corral con comida a voluntad"
+     },
+     "nicaragua": {
+      "why": "No compres malla de sombra para novillos tipo Brahman solo por esta evidencia, pero tampoco cortes árboles: tus cruces y vacas de ordeño, el calor húmedo de La Cruz y los animales que caminan al sol en pastoreo son más sensibles que en este ensayo."
+     },
+     "caveat": "The Skeptic: los grupos eran pequeños (12 animales en 6 corrales dobles por tratamiento, ~3 m² de sombra c/u), así que una diferencia real de 0,1 kg/d sería invisible — 'no significativo' no es 'sin efecto'. Nelore puro en calor seco (HR 43%) con comida a voluntad es el caso más fácil; cruces, vacas de ordeño, calor húmedo y pastoreo no están cubiertos. No es razón para quitar sombra ni árboles.",
+     "trial": "Opcional: en la seca de Aposentillo, cuenta la respiración (respiraciones/min a las 2 pm) de novillos Brahman vs cruces F1/lecheros al sol; si los cruces pasan de ~80/min y los Brahman no, da sombra solo a los cruces."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Crianza de terneros — costo y mortalidad de criar terneros doble propósito en el trópico de México/Centroamérica",
+     "why": "Crianza de terneros aún no tiene un ensayo con costos; tu hato doble propósito pierde dinero cuando los terneros mueren o crecen lento.",
+     "found": "Candidatos encontrados (sin abrir): artículo de costo y desarrollo en AgEcon Search (Peña); artículo de terneros en Revista Biociencias (UAN).",
+     "next": "Quedarse con % de mortalidad, ganancia al destete, costo por ternero destetado y qué insumo lo cambió (calostro, creep, refugio)."
+    },
+    {
+     "topic": "Florida (1 paper) — carga animal en bahiagrass / kg de ternero destetado por hectárea (UF/IFAS)",
+     "why": "El subtrópico húmedo de Florida y sus vacas cruzadas Brahman se parecen a La Cruz; necesitas un número de carga para pasto de clima húmedo.",
+     "found": "Candidatos encontrados (sin abrir): UF/IFAS EDIS AN155; PDF de Arthington 2004 (simposio de nutrición de rumiantes de Florida).",
+     "next": "Quedarse con vacas/ha, kg de ternero destetado/ha, abono usado y costo por kg destetado."
+    },
+    {
+     "topic": "Namibia (1 paper) — estrategias de cruzamiento para carne en ranchos de Namibia",
+     "why": "La genética es lo que más valoras; los cruces en pastizal duro de Namibia (Brahman, Simmentaler, Bonsmara) pueden aplicarse a la seca de Aposentillo.",
+     "found": "Candidatos encontrados (sin abrir): PDF de la biblioteca EIS sobre estrategias de cruzamiento en Namibia; un artículo de SAJAS v39n4.",
+     "next": "Quedarse con peso al destete, kg destetados por vaca expuesta, % de parición por raza/cruce e ingreso por vaca."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, em pasto pobre em fósforo, vacas com fosfato o ano todo desmamaram 86 bezerros por 100 vs 71 com pouco e só nas chuvas — mesmo peso de bezerro, só mais bezerros, por ~100 g de fosfato bicálcico por dia. Analise antes o P da forragem de La Cruz.",
+   "papers": [
+    {
+     "finding": "Num tambo comercial, 60 vacas Holando Argentino de baixa produção a pasto (2–4 lactações, a partir de 40 d pós-parto) foram pareadas e divididas em dois grupos de 30 por uma lactação de 270 d (abr–nov 2003): água de poço com ~10.000 mg/L de sais totais (NaCl ~5,7 g + Na2SO4 ~3,2 g/L) vs a mesma água dessalinizada por osmose reversa (~1.000 mg/L). Leite 18,7 vs 18,6 kg/d e consumo de água 61,8 vs 66,2 L/d não diferiram (P>0,05), mas a gordura foi 3,01 vs 3,26% e os sólidos totais 11,78 vs 12,09% (P<0,05); proteína 3,23 vs 3,29% e lactose 4,85 vs 4,87% NS.",
+     "simple": "Água de poço muito salgada (10 g de sais/L) não reduziu os litros (18,7 vs 18,6/dia), mas a gordura caiu de 3,26% para 3,01% e os sólidos de 12,09% para 11,78% — ~7% menos gordura por vaca/dia, menos queijo por litro.",
+     "analogy": "Como um tanque de queijo que enche até a mesma marca, mas com leite mais ralo: os litros parecem bons, o rendimento não.",
+     "chart": {
+      "title": "Gordura do leite: água salgada vs dessalinizada",
+      "labels": [
+       "Dessalinizada (~1 g/L)",
+       "Poço salgado (~10 g/L)"
+      ]
+     },
+     "apply": {
+      "finca": "Meça os sólidos dissolvidos (condutividade) de cada poço de Aposentillo no fim da seca; acima de ~5–7 g/L, dê a fonte mais limpa primeiro às vacas em lactação.",
+      "dairy": "Água salgada pode baixar em silêncio a gordura e os sólidos do leite que você compra para queijo — confira os poços dos fornecedores se a gordura cair na seca.",
+      "broker": "Uma fazenda cujo único poço é salgado (>5 g/L) vale menos para leite — peça análise da água antes de comprar.",
+      "msc": ""
+     },
+     "links": [
+      "Complementa Bica 2021 (bebedouro vs açude): lá o acesso à água mudou o ganho; aqui o sal da água mudou a qualidade do leite, não o volume.",
+      "Concorda com Lopez et al. 2016 (Livest Sci, Argentina, só resumo): bezerros com água de 7,5 g/L beberam 22% menos e comeram ~10% menos MS, mas o GMD não mudou."
+     ],
+     "quiz": [
+      {
+       "q": "Com água salgada de 10 g/L, o que aconteceu com os litros?",
+       "options": [
+        "Caíram 30%",
+        "Sem mudança (18,7 vs 18,6 kg/d)",
+        "Subiram 20%"
+       ]
+      },
+      {
+       "q": "Quanto caiu a gordura com água salgada?",
+       "options": [
+        "3,26% → 3,01% (≈ −0,04 kg gordura/vaca/dia)",
+        "Sem mudança",
+        "4,0% → 2,0%"
+       ]
+      },
+      {
+       "q": "Primeiro passo para você em Aposentillo?",
+       "options": [
+        "Comprar uma planta de osmose reversa",
+        "Medir os sólidos dissolvidos de cada poço no fim da seca",
+        "Pôr sal no mineral"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Água de bebida ~10.000 mg/L de sais totais vs dessalinizada ~1.000 mg/L (vacas em lactação, lactação completa)",
+      "result": "Leite 18,7 vs 18,6 kg/d (NS); gordura 3,01 vs 3,26% (−0,25 pt, P<0,05) ≈ −0,04 kg gordura/vaca/dia (calculado); sólidos totais −0,31 pt",
+      "cost": "Não informado. Estimativa: medidor de condutividade/TDS US$20–60; osmose reversa custa muito mais — este resultado sozinho não a justifica",
+      "confidence": "baixa — uma fazenda, uma lactação, um grupo por tratamento (água medida por grupo = pseudorrepetição); vacas Holando de baixa produção"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: poços perto do Pacífico podem salinizar na seca — meça antes de se preocupar. La Cruz: água de chuva, salinidade quase não importa. O mais relevante é para a queijaria (gordura e sólidos)."
+     },
+     "caveat": "The Skeptic: a água foi dada por grupo, então a amostra real é 1 grupo vs 1 grupo — o P<0,05 de gordura/sólidos está inflado (pseudorrepetição) e pode vir de diferença de manejo. Uma fazenda, uma lactação, vacas de baixa produção. Use para justificar medir os poços, não para planejar rendimento de queijo.",
+     "trial": "Meça os sólidos dissolvidos de cada poço de Aposentillo em abril (mês mais seco); se algum passar de 5 g/L, dê à metade das vacas em lactação a água mais limpa por 60 dias e mande análises de gordura dos dois grupos ao laboratório a cada 2 semanas."
+    },
+    {
+     "finding": "66 novilhas cruzadas tipo Bonsmara canuladas no rúmen (1984) em pastagem nativa deficiente em P foram divididas em 6 grupos de 11 (set 1984 – jun 1989/90). Fosfato bicálcico (16% P) foi dosado pela fístula a 5/10/16 g P/dia só nas chuvas (set–fev, grupos de 6 meses) ou o mesmo mais níveis menores em mar–ago (grupo alto 9 g P/dia) (grupos de 12 meses), com sal à vontade. Desmama em 5 ciclos: 71/77/74% (6 meses baixo/médio/alto) vs 70/77/86% (12 meses); efeito linear do nível P=0,056, período P=0,056, modelo conjunto P=0,026. O peso à desmama (~208 kg) não mudou; vacas do ano todo pesaram ~33 kg a mais (P=0,016). A preços de jan/1994, o nível alto o ano todo deu o maior retorno (extrapolação do artigo para um rebanho hipotético de 100 vacas: receita de bezerros R32.896 vs R24.151 do baixo só no verão; suplemento R3.386 vs R673).",
+     "simple": "Em pasto pobre em fósforo, vacas com fosfato o ano todo (16 g P/dia nas chuvas, 9 g na seca) desmamaram 86 bezerros por 100 vacas vs 70–77 com menos ou só nas chuvas. Os bezerros pesaram igual (~208 kg); o ganho foi mais bezerros.",
+     "analogy": "O fósforo é como a vela de ignição: barato e invisível, mas sem ele o motor (a fertilidade da vaca) falha um ano sim, outro não.",
+     "chart": {
+      "title": "Bezerros desmamados por 100 vacas por plano de fósforo (5 estações)",
+      "labels": [
+       "Baixo, só chuvas",
+       "Médio, só chuvas",
+       "Alto, só chuvas",
+       "Baixo, ano todo",
+       "Médio, ano todo",
+       "Alto, ano todo"
+      ]
+     },
+     "apply": {
+      "finca": "Peça análise de P na forragem/solo em La Cruz (lixiviado, ácido) e Aposentillo; se o P estiver baixo, use mineral com ≥8% P o ano todo, não só nas chuvas.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Exemplo limpo de resultado binário de fertilidade com dose-resposta — e de por que 11 vacas por grupo dão P limítrofes."
+     },
+     "links": [
+      "Conflita com de Brouwer et al. 2000 (SAJAS 30:43, Highveld ocidental, Simental, menos deficiente): sem diferença em parição/desmama e desmama 246 vs 251 kg — o P só paga onde solo/forragem é realmente pobre.",
+      "Concorda com Euclides 1997 (calcário + P no Cerrado): em solos pobres em P, o fósforo é o primeiro nutriente limitante — corrija no solo ou no cocho."
+     ],
+     "quiz": [
+      {
+       "q": "Bezerros desmamados por 100 vacas: P alto o ano todo vs P baixo só nas chuvas?",
+       "options": [
+        "86 vs 71",
+        "50 vs 49",
+        "100 vs 30"
+       ]
+      },
+      {
+       "q": "O que o fósforo NÃO mudou neste ensaio?",
+       "options": [
+        "Número de bezerros desmamados",
+        "Peso à desmama (~208 kg)",
+        "Peso da vaca"
+       ]
+      },
+      {
+       "q": "Antes de passar La Cruz para mineral alto em P o ano todo, você deve…",
+       "options": [
+        "Analisar o fósforo da forragem ou do solo",
+        "Comprar touros Simental",
+        "Tirar o sal"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Fosfato bicálcico o ano todo (16 g P/vaca/dia set–fev + 9 g mar–ago) vs 5 g P só nas chuvas",
+      "result": "Desmama 86% vs 71% (+15 pts em 5 ciclos); peso à desmama igual (~208 kg); vacas ~33 kg mais pesadas nos planos do ano todo",
+      "cost": "Jan/1994: por rebanho hipotético de 100 vacas, fosfato extra R2.713 → receita extra R8.745 ≈ 3:1 (calculado, só ilustrativo). Estimativa hoje: ~100 g de fosfato bicálcico/vaca/dia ≈ US$0,08–0,15/vaca/dia",
+      "confidence": "média-baixa — 11 vacas/grupo, P limítrofe (0,056; conjunto 0,026); dosagem por fístula (consumo garantido); local muito deficiente em P"
+     },
+     "nicaragua": {
+      "why": "La Cruz: solos caribenhos lixiviados e ácidos costumam ser pobres em P — resposta provável. Aposentillo: solos vulcânicos do Pacífico podem ter P suficiente — analise antes. O consumo livre de mineral é menos garantido que a dosagem por fístula do ensaio."
+     },
+     "caveat": "The Skeptic: 86% vs 77% em 5 ciclos é ~um bezerro a mais por grupo de 11 vacas por ano — dentro da variação normal, e os P são limítrofes. A fístula garantiu o consumo (um cocho não); o local era muito deficiente e outro menos deficiente (de Brouwer 2000) não mostrou nada. O 3:1 é cálculo nosso com preços de 1994 em rands.",
+     "trial": "Mande 3 amostras de forragem por fazenda (seca + chuvas) para análise de P; se P <0,18% MS, coloque metade das vacas de La Cruz com mineral ≥8% P o ano todo, pese o mineral consumido toda semana e compare prenhez no toque e bezerros desmamados."
+    },
+    {
+     "finding": "48 machos Nelore inteiros (~310 kg, ~20 meses) foram terminados 86 d (jul–out 2014, época seca) em confinamento sob tela preta de polipropileno de 0 (sol pleno), 30, 50 ou 80% de interceptação de luz. Temperatura média 31,8 °C (máx média diária 39,9 °C), UR 43%, ITU 78–82. GMD 1,77 / 1,69 / 1,68 / 1,74 kg/d (P=0,83), consumo 18,92 / 18,71 / 18,87 / 18,82 kg/d (P=0,83), peso final 459 / 457 / 454 / 464 kg (P=0,86), rendimento de carcaça 53,0–54,4% (P=0,08). Os autores concluem que a sombra não mudou desempenho nem qualidade de carne nessas condições.",
+     "simple": "Tourinhos Nelore puros num confinamento quente na seca (31,8 °C, até 39,9 °C) ganharam o mesmo com ou sem tela de sombra: 1,77 kg/dia no sol pleno vs 1,68–1,74 sob 30–80% de sombra. O zebu aguentou o calor seco sozinho.",
+     "analogy": "Como dar guarda-sol a um camelo do deserto: é gentil, mas ele já veio feito para o sol — uma Holandesa seria outra história.",
+     "chart": {
+      "title": "Ganho diário de tourinhos Nelore por nível de sombra (confinamento)",
+      "labels": [
+       "0% (sol pleno)",
+       "30% sombra",
+       "50% sombra",
+       "80% sombra"
+      ]
+     },
+     "apply": {
+      "finca": "Para novilhos tipo Brahman/Nelore na seca de Aposentillo, gaste primeiro em água e comida, não em tela de sombra; mantenha ou plante sombra para as vacas de leite e os cruzados.",
+      "dairy": "Não se aplica a vacas em lactação: cruzadas Holandês são muito mais sensíveis ao calor (ver Rodrigues 2010: +2,33 kg de leite com ventiladores + aspersão).",
+      "broker": "",
+      "msc": "Resultado nulo com grupos pequenos: 'sem diferença significativa' ≠ 'sem efeito' — confira o poder estatístico antes de concluir."
+     },
+     "links": [
+      "Conflita em espírito com Rodrigues 2010 (leite, semiárido do Brasil: sombra + resfriamento +2,33 kg/dia): o retorno da sombra depende da raça e do leite — zebu de corte no calor seco mostra pouco, cruzadas leiteiras muito.",
+      "Relacionado: Teles et al. (Embrapa Gado de Corte, resumo da Jornada 2017): Nelore em Piatã com 178–441 árvores/ha vs pasto aberto ganharam igual (~507 g/d; 111 kg/ha) — as árvores também não mudaram o ganho."
+     ],
+     "quiz": [
+      {
+       "q": "Tourinhos Nelore no sol pleno vs sob 80% de tela ganharam…",
+       "options": [
+        "1,77 vs 1,74 kg/dia (sem diferença)",
+        "1,0 vs 1,8 kg/dia",
+        "0,5 vs 1,5 kg/dia"
+       ]
+      },
+      {
+       "q": "Quais animais das suas fazendas ainda precisam mais de sombra?",
+       "options": [
+        "Novilhos Brahman puros",
+        "Vacas de leite e cruzadas Holandês",
+        "Nenhum"
+       ]
+      },
+      {
+       "q": "Por que este resultado pode não valer em La Cruz?",
+       "options": [
+        "O calor úmido pesa mais que o calor seco (UR 43%) do ensaio",
+        "Não há gado lá",
+        "Tela de sombra é proibida"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Tela de sombra 30/50/80% vs sem sombra para tourinhos zebu (Nelore) em confinamento na seca",
+      "result": "GMD 1,77 (sol) vs 1,68–1,74 kg/d (sombra), P=0,83; consumo e peso final iguais — nenhum ganho mensurável pela sombra",
+      "cost": "Não informado. Estimativa: tela + postes US$3–8/m² — dinheiro poupado para novilhos zebu puros no calor seco",
+      "confidence": "baixa para suas fazendas — 12 animais/tratamento (6 baias duplas), sem poder para detectar ~0,1 kg/d; Nelore puro, calor seco (UR 43%), confinamento à vontade"
+     },
+     "nicaragua": {
+      "why": "Não compre tela de sombra para novilhos tipo Brahman só por esta evidência, mas também não corte árvores: seus cruzados e vacas de leite, o calor úmido de La Cruz e os animais que andam no sol a pasto são mais sensíveis que neste ensaio."
+     },
+     "caveat": "The Skeptic: os grupos eram pequenos (12 animais em 6 baias duplas por tratamento, ~3 m² de sombra cada), então uma diferença real de 0,1 kg/d seria invisível — 'não significativo' não é 'sem efeito'. Nelore puro no calor seco (UR 43%) com comida à vontade é o caso mais fácil; cruzados, vacas de leite, calor úmido e pasto não estão cobertos. Não é motivo para tirar sombra nem árvores.",
+     "trial": "Opcional: na seca de Aposentillo, conte a respiração (mov./min às 14 h) de novilhos Brahman vs cruzados F1/leiteiros ao sol; se os cruzados passarem de ~80/min e os Brahman não, dê sombra só aos cruzados."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Cria de bezerros — custo e mortalidade na cria de bezerros de dupla aptidão no trópico do México/América Central",
+     "why": "Cria de bezerros ainda não tem ensaio com custos; seu rebanho de dupla aptidão perde dinheiro quando bezerros morrem ou crescem devagar.",
+     "found": "Candidatos encontrados (não abertos): artigo de custo e desenvolvimento no AgEcon Search (Peña); artigo de bezerros na Revista Biociencias (UAN).",
+     "next": "Guardar % de mortalidade, ganho até a desmama, custo por bezerro desmamado e qual insumo mudou isso (colostro, creep, abrigo)."
+    },
+    {
+     "topic": "Flórida (1 paper) — lotação em bahiagrass / kg de bezerro desmamado por hectare (UF/IFAS)",
+     "why": "O subtrópico úmido da Flórida e suas vacas cruzadas Brahman lembram La Cruz; você precisa de um número de lotação para capim de clima úmido.",
+     "found": "Candidatos encontrados (não abertos): UF/IFAS EDIS AN155; PDF de Arthington 2004 (simpósio de nutrição de ruminantes da Flórida).",
+     "next": "Guardar vacas/ha, kg de bezerro desmamado/ha, adubo usado e custo por kg desmamado."
+    },
+    {
+     "topic": "Namíbia (1 paper) — estratégias de cruzamento para corte em fazendas da Namíbia",
+     "why": "Genética é o que você mais valoriza; os cruzamentos em pastagem dura da Namíbia (Brahman, Simental, Bonsmara) podem servir para a seca de Aposentillo.",
+     "found": "Candidatos encontrados (não abertos): PDF da biblioteca EIS sobre estratégias de cruzamento na Namíbia; um artigo da SAJAS v39n4.",
+     "next": "Guardar peso à desmama, kg desmamados por vaca exposta, % de parição por raça/cruzamento e receita por vaca."
+    }
+   ]
+  }
+ }
+}
