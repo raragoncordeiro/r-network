@@ -8,3 +8,4 @@
 - 2026-12-07 (night): R approved the WEEK LIST (issue below). New folders in roles.json: cacao, admin, presas, calidadleche, topografo, solar, zootecnista, pastos, abogado, piedra, carpintero.
   **Tuesday Dec 8 run:** admin (administrador de finca), presas (ing. civil embalses), calidadleche, cacao (#25), piedra (#21), carpintero (#20, 10 options), + #24 fósforo fertilizante (suppliers — coordinate with The Buyer's FEEDBACK).
   **Friday Dec 11 run:** topografo, solar, zootecnista, pastos, abogado. Min 3 people with evidence per folder (carpintero: 10). People before firms.
+- 2026-12-08: Tuesday week-list run done (admin, presas, calidadleche, cacao #25, piedra #21, carpintero #20, fósforo #24). Closed #20, #21, #24, #25; #26 stays open for Friday's folders.

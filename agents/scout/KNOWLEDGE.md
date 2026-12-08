@@ -14,7 +14,17 @@
 - **reproduccion:** semen distributors (Embrio Export/Select Sires — evidence 2014, confirm), UNA diplomado materials.
 - **quimico:** CPmL-N (producción más limpia, manual lácteo con CATIE 2021), UNI-FIQ theses on dairy BPM, Buskeros professional profiles.
 
+- **admin:** Engormix self-published service profiles (Zootecnia, León/Juigalpa) — undated, self-reported; LinkedIn blocked for our fetcher.
+- **presas:** RIBUNI tesina 'Presas de tierra' 2015 (tutor Carlos Gutiérrez Mendoza); UNAN repo micropresa thesis (tutor Víctor Tirado, UAM); Revista Raíces (cosecha de agua Boaco); CATIE/MEFCCA Serie Técnica Cosecha de Agua. No dam-design firm site opened (acquanic, dequosol failed).
+- **calidadleche:** CENIDA-UNA mastitis/acopio theses → Dr. Omar Navarro Reyes (best), Deleana Vanegas; FAREM-Matagalpa acopio study. No DeLaval/GEA dealer with service found in NI.
+- **cacao:** La Calera (UNA) poscosecha Waslala; URACCAN Revista Caribe (clones, Nueva Guinea/RACCS); Bioversity–CIAT (CACAONICA); Cocoa Runners grower pages (Ingemann, La Campesina); Rikolto.
+- **piedra:** WEAK. Stone masons advertise only on Encuentra24/Facebook/TikTok — Encuentra24 returns proxy 403, TikTok blocked. Found only marmolina carvers (San Juan de Limay, Manos Nicas) and canteras (Las Banderas–Boaco). Next: ask R to browse Encuentra24 'muro de piedra' or get referrals from canteras.
+- **carpintero:** E&N (revistaeyn) company profiles, Houzz Nicaragua pros, NicaSeeker (SJDS trades), Masatepe workshops' blogs. Granada colonial house builders (full houses) not found — only doors/windows/furniture shops.
+- **fósforo (#24):** RAMAC (planta en Corinto), DISAGRO (planta Km 148.5 Corinto), Formunica (16 sucursales), Cisa Agro (Yara). No current published price per quintal; IPSA fertilizer registry list (feb-2025) could show who registers DAP/TSP.
+
 ## Privacy lessons (Inspector)
+- Source PDFs (La Calera, URACCAN, UAM) print authors' personal yahoo/gmail — never copy them; Engormix shows street addresses — never copy.
+- Don't upgrade titles ("Dr. MV", "doctorado") beyond what the page says; check partnership status (La Campesina's Rikolto alliance had ENDED).
 - A thesis cover lists someone as 'Tutor' under the UNI header — that does NOT prove UNI employment. Write 'tutor de tesis en la UNI', not 'docente UNI'.
 - Tutors publish no business contact; route = UNI Ingeniería Agrícola / Fac. Tecnología de la Construcción.
 - Do NOT name students just because they authored a thesis (PDFs also carry carnets/dedications) — reach them via the tutor or faculty.
