@@ -1,8 +1,8 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "fx": 36.6243,
  "fx_src": "https://www.revistaeyn.com/finanzas/nicaragua-mantendra-el-tipo-de-cambio-en-366243-cordobas-por-dolar-durante-2027-HB32772353",
- "hook": "Hey R: el maíz bajó — MIFIC lo reporta a C$11.60/lb en Managua (23 nov) ≈ C$1,160/qq, −17% vs el último dato (C$1,400/qq), porque entra la postrera. La Chontaleña sigue en el dato del 26 nov en Bolsagro (novillo 351+ kg C$81–90/kg, ternero C$110–161/kg); Bolsagro aún no publica la subasta del 3 dic.",
+ "hook": "Hey R: ningún matadero publica lo que paga. La referencia más fresca es La Chontaleña (26 nov, Bolsagro): novillo gordo C$81–90/kg en pie (US$1.00–1.11/lb) y vaca C$63–81/kg; por paridad de exportación (US$7.20/kg de carne) el techo ronda C$98/kg. Fósforo y cal: sin precio publicado — hay que cotizar con RAMAC, Disagro y Formunica.",
  "items": [
   {
    "id": "maiz",
@@ -122,7 +122,7 @@
    "conf": "baja",
    "source": "Proveedores (sin precio publicado)",
    "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
-   "note": "No encontré precio publicado. Hay proveedores listados para pedir cotización. Sin cambio desde el 4 dic: sigue sin precio publicado.",
+   "note": "Sin precio publicado en Nicaragua (búsqueda 8 dic). Pide cotización de sal mineral con 6–8% de fósforo a Disagro, RAMAC y Formunica. The Scholar: fósforo todo el año = 86 vs 71 terneros por 100 vacas.",
    "suppliers": [
     {
      "name": "Disagro Nicaragua",
@@ -171,10 +171,49 @@
      "note": "Produce melaza; confirma si vende a terceros."
     }
    ]
+  },
+  {
+   "id": "dcp",
+   "n": "Fosfato dicálcico (18% P) / fósforo para núcleo",
+   "unit": "qq",
+   "nio": null,
+   "usd": null,
+   "usd_kg": null,
+   "prev_usd_kg": null,
+   "range": null,
+   "date": null,
+   "type": "proveedor",
+   "conf": "baja",
+   "source": "Proveedores (sin precio publicado)",
+   "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+   "note": "No hay precio publicado por quintal en Nicaragua (8 dic). Lo mismo para cal dolomita y 0-16-18 / 18-46-0: lo último público es de marzo 2026 — fórmula de fertilizante ~US$50/qq (subió de ~US$40) y el DAP +US$7/qq por la guerra en Irán (Confidencial, 22 mar 2026).",
+   "suppliers": [
+    {
+     "name": "RAMAC",
+     "where": "Managua + planta en Corinto (Chinandega)",
+     "contact": "Tel. 2253-8320 (oficina central)",
+     "url": "https://repositorio.una.edu.ni/3746/1/tnc20m741.pdf",
+     "note": "Fertilizantes (18-46-0, 0-46-0, fórmulas); la más cerca de Aposentillo."
+    },
+    {
+     "name": "Disagro Nicaragua",
+     "where": "Managua (Carretera Norte) + Km 148.5 a Corinto",
+     "contact": "Tel. 2249-1640 · Corinto 2342-5124",
+     "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+     "note": "Sales minerales 4/6/8% P y fertilizantes."
+    },
+    {
+     "name": "Formunica",
+     "where": "Managua (Bolonia), 16 sucursales",
+     "contact": "Tel. 2268-7041",
+     "url": "https://www.agropages.com/companydirectory/Detail-8597.htm",
+     "note": "Fertilizantes; pide 18-46-0 y 0-46-0 por quintal."
+    }
+   ]
   }
  ],
  "cattle": [],
- "cattle_hook": "La Chontaleña (26 nov, último publicado por Bolsagro al 7 dic): el ternero paga más (C$110–161/kg); novillo de repaso 200–300 kg C$90–118, novillo gordo 351+ kg C$81–90 y vaca C$63–81. Bolsagro no ha subido la subasta del jueves 3 dic, así que todavía no hay tendencia semanal.",
+ "cattle_hook": "Los mataderos no publican precio; la referencia es La Chontaleña (26 nov, Bolsagro): novillo gordo 351+ kg C$81–90/kg en pie (US$1.00–1.11/lb) y vaca C$63–81/kg. Bolsagro aún no sube la subasta del 3 dic: sin tendencia nueva.",
  "cattle_context": [
   {
    "date": "2026-09-25",
@@ -187,6 +226,24 @@
    "text": "Precio promedio de la carne exportada sube de US$6,400 a US$7,200/t (ene–sep 2026 vs 2025); preocupa el sacrificio de vacas reproductoras.",
    "url": "https://www.infobae.com/nicaragua/2026/11/20/el-sacrificio-de-vacas-reproductoras-amenaza-la-produccion-nicaraguense-de-carne-y-leche-en-los-proximos-dos-anos/",
    "conf": "alta"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Más del 14% del hato pasó por los mataderos en dos meses; ene–jul 2026: 470,100 reses en plantas exportadoras (+58,800 vs 2025) y 63,300 en mataderos municipales. MAG: 326.7 millones de lb de carne a septiembre (75.3% de la meta).",
+   "url": "https://www.infobae.com/nicaragua/2026/12/04/el-gobierno-de-nicaragua-no-emitio-alertas-ni-medidas-preventivas-ante-la-crisis-ganadera/",
+   "conf": "media"
+  },
+  {
+   "date": "2026-09-03",
+   "text": "Productores reciben US$100–150 menos por cabeza por pérdida de peso (testimonio, sin planta ni categoría).",
+   "url": "https://100noticias.tv/nacionales/149588-sequia-golpea-ganado-cultivos-nicaragua/",
+   "conf": "baja"
+  },
+  {
+   "date": "2022-08-18",
+   "text": "Último precio de matadero publicado: Faganic decía C$144/kg en canal caliente y que los mataderos bajaron C$10/kg (≈C$75/kg en pie con 52% de rendimiento — estimado).",
+   "url": "https://www.vostv.com.ni/economia/25311-bajos-precios-que-pagan-mataderos-esta-afectando-a/",
+   "conf": "baja"
   }
  ],
  "commodities": [
@@ -325,46 +382,39 @@
  ],
  "commodities_hook": "Semana floja para el ganado en EE.UU.: novillo de engorde CME −US$3.67 a 323.90 y ganado gordo −US$2.75 a 221.17 el 4 dic; granos estables (maíz US$4.60/bu) y harina de soya más barata (US$350/t, −3.7% vs 1 dic). Para ti: proteína importada un poco más barata y el maíz local bajando con la postrera.",
  "gaps": [
-  "Bolsagro: la subasta La Chontaleña del jueves 3 dic todavía no está publicada (la página sigue en 26 nov al 7 dic 15:00 UTC).",
-  "Bolsagro: tablas en imagen (mayorista, minorista, pecuarios, hortalizas, frutas, insumos del 3 dic) no se pudieron abrir: el proxy bloquea bolsagro.com.ni para descargas y WebFetch no lee imágenes; el robot bolsagro.yml no existe en el repo.",
-  "Sin precio publicado en Nicaragua de sorgo, harina de soya, maní, algodón, semolina, afrecho de trigo, yuca, melaza, urea, DCP/MCP, carbonato, sal, premezcla: hace falta cotizar con proveedores (GuiagroNicaragua, Disagro, CASUR).",
-  "Otras subastas (Nandaime, Camoapa, Muy Muy, Matiguás, Nueva Guinea, Rivas, El Rama, Boaco, Chinandega) y mataderos: sin resultados en línea ≤21 días.",
-  "Leche al productor por región (pichinga de 40 L): el dato más reciente es C$57/galón en el Pacífico (Divergentes, 6 feb 2026, >45 días) — no se publica.",
-  "No se pudieron abrir (permiso): bcn.gob.ni, salelporvenir.com, tradingeconomics.com."
+  "Mataderos (Nuevo Carnic, San Martín, Macesa, Novaterra, Condega): no publican precio de compra; MAG/CANICARNE/BCN tampoco publican precio en pie. Último dato de prensa: 2022 (Faganic). Se usa La Chontaleña como referencia (estimado).",
+  "Bolsagro: La Chontaleña del 3 dic aún no publicada (sigue 26 nov al 8 dic); la tabla PECUARIOS es imagen y no se puede leer desde el agente.",
+  "Sin precio por quintal publicado de fosfato dicálcico, sal mineral, cal dolomita, 0-16-18 ni 18-46-0 en Nicaragua: cotizar con RAMAC, Disagro y Formunica.",
+  "No se pudieron leer: el19digital (Faganic), laprensani.com, hatopro.com (bloqueados).",
+  "Leche al productor por región (pichinga de 40 L): el dato más reciente es C$57/galón en el Pacífico (Divergentes, 6 feb 2026, >45 días) — no se publica."
  ],
  "tips": [
-  "El maíz al detalle bajó de C$14.67/lb (ago) a C$11.60/lb (23 nov) con la postrera: buen momento para cotizar maíz por quintal y comprar volumen en dic–ene.",
-  "La harina de soya en Chicago bajó a US$350/t corta (−3.7% en la semana): pide cotización a GuiagroNicaragua (WhatsApp 8379-4267) y compara contra el estimado de US$0.39/kg + flete.",
-  "El frijol a ~C$3,150/qq al detalle es demasiado caro para concentrado; solo frijol de desecho."
+  "Antes de vender a matadero, pide el precio por escrito en kg en pie y en canal, y compáralo con La Chontaleña de esa semana (novillo 351+ kg C$81–90/kg el 26 nov).",
+  "Con la sequía llegan muchas vacas flacas: si puedes sostener la vaca con pasto/melaza hasta las lluvias, el precio por kilo y el peso suben.",
+  "Llama a RAMAC Corinto (2253-8320), Disagro Corinto (2342-5124) y Formunica (2268-7041) el mismo día y pide precio por quintal de sal mineral 8% P, 18-46-0 y cal dolomita: The Scholar estima +15 terneros por 100 vacas con fósforo todo el año.",
+  "El maíz al detalle bajó de C$14.67/lb (ago) a C$11.60/lb (23 nov) con la postrera: buen momento para cotizar maíz por quintal y comprar volumen en dic–ene."
  ],
  "tr": {
   "es": {
-   "hook": "Hey R: el maíz bajó — MIFIC lo reporta a C$11.60/lb en Managua (23 nov) ≈ C$1,160/qq, −17% vs el último dato (C$1,400/qq), porque entra la postrera. La Chontaleña sigue en el dato del 26 nov en Bolsagro (novillo 351+ kg C$81–90/kg, ternero C$110–161/kg); Bolsagro aún no publica la subasta del 3 dic.",
+   "hook": "Hey R: ningún matadero publica lo que paga. La referencia más fresca es La Chontaleña (26 nov, Bolsagro): novillo gordo C$81–90/kg en pie (US$1.00–1.11/lb) y vaca C$63–81/kg; por paridad de exportación (US$7.20/kg de carne) el techo ronda C$98/kg. Fósforo y cal: sin precio publicado — hay que cotizar con RAMAC, Disagro y Formunica.",
    "tips": [
-    "El maíz al detalle bajó de C$14.67/lb (ago) a C$11.60/lb (23 nov) con la postrera: buen momento para cotizar maíz por quintal y comprar volumen en dic–ene.",
-    "La harina de soya en Chicago bajó a US$350/t corta (−3.7% en la semana): pide cotización a GuiagroNicaragua (WhatsApp 8379-4267) y compara contra el estimado de US$0.39/kg + flete.",
-    "El frijol a ~C$3,150/qq al detalle es demasiado caro para concentrado; solo frijol de desecho."
-   ],
-   "cattle_hook": "La Chontaleña (26 nov, último publicado por Bolsagro al 7 dic): el ternero paga más (C$110–161/kg); novillo de repaso 200–300 kg C$90–118, novillo gordo 351+ kg C$81–90 y vaca C$63–81. Bolsagro no ha subido la subasta del jueves 3 dic, así que todavía no hay tendencia semanal.",
-   "commodities_hook": "Semana floja para el ganado en EE.UU.: novillo de engorde CME −US$3.67 a 323.90 y ganado gordo −US$2.75 a 221.17 el 4 dic; granos estables (maíz US$4.60/bu) y harina de soya más barata (US$350/t, −3.7% vs 1 dic). Para ti: proteína importada un poco más barata y el maíz local bajando con la postrera."
+    "Antes de vender a matadero, pide el precio por escrito en kg en pie y en canal, y compáralo con La Chontaleña de esa semana (novillo 351+ kg C$81–90/kg el 26 nov).",
+    "Con la sequía llegan muchas vacas flacas: si puedes sostener la vaca con pasto/melaza hasta las lluvias, el precio por kilo y el peso suben.",
+    "Llama a RAMAC Corinto (2253-8320), Disagro Corinto (2342-5124) y Formunica (2268-7041) el mismo día y pide precio por quintal de sal mineral 8% P, 18-46-0 y cal dolomita: The Scholar estima +15 terneros por 100 vacas con fósforo todo el año.",
+    "El maíz al detalle bajó de C$14.67/lb (ago) a C$11.60/lb (23 nov) con la postrera: buen momento para cotizar maíz por quintal y comprar volumen en dic–ene."
+   ]
   },
   "pt": {
-   "hook": "Ei R: o milho caiu — o MIFIC informa C$11,60/lb em Manágua (23 nov) ≈ C$1.160/qq, −17% vs o último dado (C$1.400/qq), porque está entrando a safra de postrera. La Chontaleña continua com o dado de 26 nov na Bolsagro (novilho 351+ kg C$81–90/kg, bezerro C$110–161/kg); a Bolsagro ainda não publicou o leilão de 3 dez.",
+   "hook": "Ei R: nenhum frigorífico publica quanto paga. A referência mais recente é La Chontaleña (26/nov, Bolsagro): novilho gordo C$81–90/kg vivo (US$1,00–1,11/lb) e vaca C$63–81/kg; pela paridade de exportação (US$7,20/kg de carne) o teto fica em ~C$98/kg. Fósforo e calcário: sem preço publicado — cote com RAMAC, Disagro e Formunica.",
    "tips": [
-    "O milho no varejo caiu de C$14,67/lb (ago) para C$11,60/lb (23 nov) com a postrera: bom momento para cotar milho por quintal e comprar volume em dez–jan.",
-    "O farelo de soja em Chicago caiu para US$350/t curta (−3,7% na semana): peça cotação à GuiagroNicaragua (WhatsApp 8379-4267) e compare com a estimativa de US$0,39/kg + frete.",
-    "O feijão a ~C$3.150/qq no varejo é caro demais para concentrado; só feijão de descarte."
-   ],
-   "cattle_hook": "La Chontaleña (26 nov, último publicado pela Bolsagro em 7 dez): o bezerro paga mais (C$110–161/kg); novilho de recria 200–300 kg C$90–118, novilho gordo 351+ kg C$81–90 e vaca C$63–81. A Bolsagro não publicou o leilão de quinta 3 dez, então ainda não há tendência semanal.",
-   "commodities_hook": "Semana fraca para o gado nos EUA: feeder cattle CME −US$3,67 a 323,90 e live cattle −US$2,75 a 221,17 em 4 dez; grãos estáveis (milho US$4,60/bu) e farelo de soja mais barato (US$350/t, −3,7% vs 1 dez). Para você: proteína importada um pouco mais barata e o milho local caindo com a postrera."
+    "Antes de vender ao frigorífico, peça o preço por escrito em kg vivo e em carcaça e compare com La Chontaleña da semana (novilho 351+ kg C$81–90/kg em 26/nov).",
+    "Com a seca chegam muitas vacas magras: se puder segurar a vaca com pasto/melaço até as chuvas, o preço por quilo e o peso sobem.",
+    "Ligue para RAMAC Corinto, Disagro Corinto e Formunica no mesmo dia e peça preço por quintal de sal mineral 8% P, 18-46-0 e calcário dolomítico: The Scholar estima +15 bezerros por 100 vacas com fósforo o ano todo.",
+    "O milho no varejo caiu de C$14,67/lb (ago) para C$11,60/lb (23 nov) com a postrera: bom momento para cotar milho por quintal e comprar volume em dez–jan."
+   ]
   },
   "en": {
-   "hook": "Hey R: corn is down — MIFIC reports C$11.60/lb in Managua (Nov 23) ≈ C$1,160/qq, −17% vs the last data point (C$1,400/qq), as the postrera harvest comes in. La Chontaleña is still at the Nov 26 data on Bolsagro (steers 351+ kg C$81–90/kg, calves C$110–161/kg); Bolsagro has not posted the Dec 3 sale yet.",
-   "tips": [
-    "Retail corn fell from C$14.67/lb (Aug) to C$11.60/lb (Nov 23) with the postrera harvest: good time to get quintal quotes and buy volume in Dec–Jan.",
-    "Soybean meal in Chicago fell to US$350/short ton (−3.7% this week): ask GuiagroNicaragua (WhatsApp 8379-4267) for a quote and compare with the US$0.39/kg estimate + freight.",
-    "Beans at ~C$3,150/qq retail are too expensive for concentrate; only cull beans make sense."
-   ]
+   "hook": "Hey R: no slaughterhouse publishes what it pays. The freshest reference is La Chontaleña (Nov 26, Bolsagro): finished steer C$81–90/kg live (US$1.00–1.11/lb), cow C$63–81/kg; export parity (US$7.20/kg beef) puts the ceiling near C$98/kg. Phosphorus and lime: no published price — get quotes from RAMAC, Disagro and Formunica."
   }
  },
  "auctions": [
@@ -450,7 +500,44 @@
    "note": "Rangos del jueves 26 nov 2026 — al 7 dic Bolsagro todavía no publica la subasta del 3 dic. Bolsagro no escribe la unidad; por el nivel de precio es C$ por kg en pie (C$90/kg ≈ US$1.11/lb). Equinos: C$ por cabeza."
   }
  ],
- "mataderos": [],
+ "mataderos": [
+  {
+   "plant": "Mataderos industriales (Nuevo Carnic, San Martín, Macesa, Novaterra…) — referencia subasta",
+   "cat": "Novillo gordo 351+ kg",
+   "date": "2026-11-26",
+   "unit": "C$/kg",
+   "min": 81,
+   "max": 90,
+   "type": "estimado",
+   "conf": "media",
+   "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html",
+   "note": "Ninguna planta publica su precio de compra. Referencia: La Chontaleña (Bolsagro, 26 nov), donde compran los mataderos el novillo gordo. = C$36.7–40.8/lb en pie = US$1.0–1.11/lb."
+  },
+  {
+   "plant": "Mataderos industriales — referencia subasta",
+   "cat": "Vaca",
+   "date": "2026-11-26",
+   "unit": "C$/kg",
+   "min": 63,
+   "max": 81,
+   "type": "estimado",
+   "conf": "media",
+   "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html",
+   "note": "La Chontaleña 26 nov (Bolsagro). = C$28.6–36.7/lb en pie = US$0.78–1.0/lb. Con la sequía entran muchas vacas flacas: el rango bajo es el más común."
+  },
+  {
+   "plant": "Paridad de exportación (cálculo)",
+   "cat": "Novillo (valor de la carne)",
+   "date": "2026-11-20",
+   "unit": "C$/kg",
+   "min": null,
+   "max": 97.6,
+   "type": "estimado",
+   "conf": "baja",
+   "url": "https://www.infobae.com/nicaragua/2026/11/20/el-sacrificio-de-vacas-reproductoras-amenaza-la-produccion-nicaraguense-de-carne-y-leche-en-los-proximos-dos-anos/",
+   "note": "Carne exportada US$7,200/t (ene–sep 2026) × ~37% de carne deshuesada por kg en pie (supuesto) × 36.6243 = ~C$97.6/kg en pie de valor bruto de la carne, antes de costos de planta y margen. Cuadra con el C$81–90 de la subasta."
+  }
+ ],
  "milk": [],
- "inspector": "Auto-revisión 2026-12-07 (sin subagente disponible): cálculos C$→US$ (fx 36.6243) y qq→kg (÷45.36) verificados; URLs de MIFIC/Canal 4, Brownfield 4 dic, DTN 2 dic, Morningstar 4 dic y Bolsagro (ganado, combustibles, comentarios) abiertas y cotejadas; filas de La Chontaleña cotejadas con Bolsagro una por una."
+ "inspector": "Auto-revisión 2026-12-08 ([RUN] #27): Bolsagro ganado reabierta (sigue 26 nov, filas cotejadas); C$/kg→C$/lb (÷2.20462) y →US$ (÷36.6243) recalculados; paridad = 7.20×0.37×36.6243 (supuesto de rendimiento marcado estimado). Commodities sin cambio (4 dic)."
 }

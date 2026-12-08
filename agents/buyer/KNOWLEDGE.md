@@ -24,3 +24,7 @@
 - ✅ 2026-12-04: **Bolsagro works via WebFetch** and is R's chosen reference — https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html posts La Chontaleña weekly ranges (Thursday sale; 26 nov 2026 loaded). Unit not written → C$/kg live weight by price level. Bolsagro also posts daily image tables: 59-precios-agropecuarios.html (mayorista/minorista/pecuarios) and 60-insumos-agropecuarios.html (insumos, 3 dic 2026).
 - Context 2026: El Niño drought Sep–Nov pushed thin/cull cows to auctions (Corredor Seco 1,700–1,800 head vs ~1,000); beef export price ~US$7.20/kg Jan–Sep (+12.5%).
 - 2026-12-07: Bolsagro still shows La Chontaleña 26 nov on Monday 7 dic — the Thursday sale seems to be posted with >1 week lag; check again Thursday.
+## Mataderos (2026-12-08)
+- No plant (Nuevo Carnic, San Martín, Macesa, Novaterra, Condega) publishes live-weight prices; MAG/BCN/CANICARNE don't either. Last press figure: Faganic Aug 2022 C$144/kg canal caliente (vostv.com.ni). Use La Chontaleña (Bolsagro) as proxy + export parity check (US$/t FOB × ~0.37 boneless yield × fx).
+- el19digital.com, laprensani.com, hatopro.com: not fetchable from the agent.
+- Fertilizer/minerals per qq in NI: not published online; last public: Confidencial 22 mar 2026 (formula ~US$50/qq, DAP +US$7). Quote suppliers: RAMAC 2253-8320 (Corinto plant), Disagro 2249-1640 / Corinto 2342-5124, Formunica 2268-7041.
