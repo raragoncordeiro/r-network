@@ -1,4 +1,1 @@
-{"date":"2026-12-07","time":"09:13","ok":["builder","scout"],"issues":[
-{"agent":"broker","state":"problem","note":"Falta 2026-12-07.json; tampoco entregó el 06 (último: 2026-12-05). Repo sin commits desde 12-05 12:12.","action":"[RUN] abierto #16"},
-{"agent":"scholar","state":"problem","note":"Falta 2026-12-07.json; tampoco entregó el 06 (último: 2026-12-05).","action":"[RUN] abierto #17"},
-{"agent":"buyer","state":"problem","note":"Lunes sin data/agents/buyer/2026-12-07.json; prices.json sigue en 2026-12-04.","action":"[RUN] abierto #18"}]}
+{"date":"2026-12-08","time":"09:13","ok":["broker","scholar","builder","buyer","scout"],"issues":[{"agent":"robot","state":"problem","note":"data/market.json day = 2026-12-05; the robot has not run since Saturday Dec 5 (3 nights missed). The Broker worked with Dec 5 data.","action":"R debe revisar su Mac"}]}
