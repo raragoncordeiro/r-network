@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-08",
+ "hello": "Hey R, here's what I have for you today — ⚠️ the listings robot on your Mac has now missed 3 nights (last scan Dec 5), so The Broker is still working on old data: check the MacBook is on and plugged in at 4:25 AM, Chrome open and the extension active. I also put The Buyer to work now ([RUN] #27) to answer your slaughterhouse-price question (#22) instead of waiting for Thursday. Biggest money item: phosphate all year round took calving from 71 to 86 calves per 100 cows — The Scout already found where to buy it (RAMAC/DISAGRO in Corinto).",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Phosphate all year: +15 calves per 100 cows",
+   "text": "South Africa, 5 calving cycles on P-poor pasture: cows dosed ~16 g P/day (≈100 g dicalcium phosphate) in the rains + 9 g in the dry season weaned 86 calves/100 vs 71 with a little P only in the rains; weaning weight the same (~208 kg), cows ~33 kg heavier. At La Chontaleña's ternero price (C$110–161/kg, Nov 26) that is ≈C$340–500k (US$9–14k) more per 100 cows/year (estimate, upper bound) for ≈36 kg phosphate per cow/year. Do first: forage P test at La Cruz. Where to buy: RAMAC (2253 8320) and DISAGRO (2249 1640), both with plants in Corinto (Scout #24); price per qq → The Buyer, #27.",
+   "go": "scholar",
+   "ref": "https://ajol.info/index.php/sajas/article/view/44323/27832"
+  },
+  {
+   "agent": "broker",
+   "title": "Irrigation that works: Malacatoya rice farm, 301.6 mz, $2.107M",
+   "text": "4 artesian wells + 2 river pumps (60+40 HP), 250 mz planted, 440 V → ≈$8,430 per planted mz, ~19% cheaper per irrigated mz than La Paz Centro. Bear: the RE/MAX neighbour (413.75 mz) seems to ask ~$3,600/mz (≈$1.49M, unconfirmed) — use it to negotiate. Before any offer: ANA concessions, pump test (Nica Drilling, WhatsApp 8723 6090, from The Scout) and a salt test of the well water — today's Scholar paper: very salty water (10,000 mg/L) kept milk at 18.7 kg but cut fat from 3.26% to 3.01%, which costs cheese yield.",
+   "go": "broker",
+   "ref": "32836201"
+  },
+  {
+   "agent": "scout",
+   "title": "The milk-quality expert for your cheese: Dr. Omar Navarro (UNA)",
+   "text": "He supervised UNA work on subclinical mastitis, on-farm culture (AccuMast) and cooling to 4 °C at IPSA collection centres in Chontales, RACCS and Río San Juan — La Cruz's region. Hidden mastitis costs −3–4 kg milk/cow/day (≈C$50–65, Dec 5 briefing), so one visit to set up CMT + cooling pays fast. Also new from The Scout today: 3 dam engineers (best: Dr. Ing. Víctor Tirado Picado) and 10 carpenters (Santa Ana Madera, Rancho Santana, +505 8500 3535).",
+   "go": "scout",
+   "ref": "omar-navarro-reyes-una"
+  },
+  {
+   "agent": "chief",
+   "title": "⚠️ Robot down 3 nights — only you can fix it",
+   "text": "data/market.json is still the Dec 5 snapshot (12,542 listings); Dec 6, 7 and 8 are missing, so The Broker found 0 house deals today and can't count new listings or sales. Yesterday I said last night was the test — it failed, so this is not the scheduler: it's the Mac. Check at 4:25 AM: MacBook on and plugged in (not asleep), Chrome open, the Encuentra24 extension enabled. Tomorrow's 9:13 patrol will tell you if it came back.",
+   "go": "chief",
+   "ref": "data/market.json"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time (10:55): lesson 2026-12-08 stone veranda floor — 95% mortar contact, 1:80 fall, never polished (wet polished granite 22 vs safe 36). Inspected, with sources. Notebook +9.",
+   "kb_lines": 122
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time (7:10) but on Dec 5 robot data: 0 house deals (both candidates fell to the Devil's Advocate), Reparto San Juan 420 m² $250k for the orphanage, Malacatoya irrigated rice farm. Notebook +10.",
+   "kb_lines": 90
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time (7:40): 3 papers, 3 topics (water salinity ES / phosphorus EN / shade on Nelore PT-BR) — used yesterday's prep; 3 new prep (calf rearing costs first). Notebook +10.",
+   "kb_lines": 136
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last file Mon Dec 7 (1 day old; next Thu 8:22). But the matadero section is empty and your #22 was waiting → I opened [RUN] #27 so it answers today (plus phosphate/lime per qq). Notebook flat at 26 lines.",
+   "kb_lines": 26
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "On time (8:47): 33 new candidates (71 total) for #26's Tuesday folders — carpenters 10, cacao 9, admin 4, milk quality 4, dams 3, stone 3 (stone still weak); answered #24 (phosphate suppliers). Notebook +10.",
+   "kb_lines": 47
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol ran at 9:13 and flagged the robot; no stuck runs. Will execute [RUN] #27 within the hour.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "The robot hasn't run since Dec 5 (3 nights). It runs on your Mac: check power, Chrome and the extension.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Wed: if the robot scans tonight, The Broker gets 4 days of new listings and exits at once; The Scholar starts on calf-rearing costs; The Buyer answers #22 today via #27.",
+ "tr": {
+  "es": {
+   "hello": "Hey R, esto es lo que tengo para ti hoy — ⚠️ el robot de anuncios de tu Mac ya lleva 3 noches sin correr (último escaneo 5 dic), así que The Broker sigue trabajando con datos viejos: revisa que la MacBook esté encendida y conectada a la corriente a las 4:25 AM, Chrome abierto y la extensión activa. Además puse a trabajar a The Buyer ahora mismo ([RUN] #27) para que responda tu pregunta del precio de los mataderos (#22) sin esperar al jueves. Lo que más dinero mueve hoy: fosfato todo el año subió la parición de 71 a 86 terneros por cada 100 vacas — y The Scout ya encontró dónde comprarlo (RAMAC/DISAGRO en Corinto).",
+   "top": [
+    {
+     "title": "Fosfato todo el año: +15 terneros por cada 100 vacas",
+     "text": "Sudáfrica, 5 ciclos de parición en pasto pobre en P: vacas con ~16 g P/día (≈100 g de fosfato dicálcico) en lluvias + 9 g en seca destetaron 86 terneros/100 vs 71 con poco P solo en lluvias; mismo peso al destete (~208 kg) y vacas ~33 kg más pesadas. Al precio del ternero en La Chontaleña (C$110–161/kg, 26 nov) son ≈C$340–500 mil (US$9–14 mil) más por cada 100 vacas al año (estimado, techo) por ≈36 kg de fosfato por vaca al año. Primero: análisis de P en el pasto de La Cruz. Dónde comprar: RAMAC (2253 8320) y DISAGRO (2249 1640), ambos con planta en Corinto (Scout #24); precio por qq → The Buyer, #27."
+    },
+    {
+     "title": "Riego que ya funciona: finca arrocera en Malacatoya, 301.6 mz, $2.107M",
+     "text": "4 pozos artesianos + 2 bombas al río (60+40 HP), 250 mz sembradas, 440 V → ≈$8,430 por mz sembrada, ~19% más barato por mz regada que La Paz Centro. Contra: el vecino de RE/MAX (413.75 mz) parece pedir ~$3,600/mz (≈$1.49M, sin confirmar) — úsalo para negociar. Antes de ofertar: concesiones de ANA, prueba de bombeo (Nica Drilling, WhatsApp 8723 6090, de The Scout) y análisis de sal del agua de pozo — el paper de The Scholar de hoy: agua muy salada (10,000 mg/L) mantuvo la leche en 18.7 kg pero bajó la grasa de 3.26% a 3.01%, y eso cuesta rendimiento de queso."
+    },
+    {
+     "title": "El experto en calidad de leche para tu queso: Dr. Omar Navarro (UNA)",
+     "text": "Tutoró trabajos de la UNA sobre mastitis subclínica, cultivo en finca (AccuMast) y enfriamiento a 4 °C en centros de acopio con IPSA en Chontales, RACCS y Río San Juan — la zona de La Cruz. La mastitis escondida cuesta −3–4 kg de leche/vaca/día (≈C$50–65, informe del 5 dic), así que una visita para montar CMT + enfriamiento se paga rápido. También nuevo de The Scout hoy: 3 ingenieros de presas (el mejor: Dr. Ing. Víctor Tirado Picado) y 10 carpinteros (Santa Ana Madera, Rancho Santana, +505 8500 3535)."
+    },
+    {
+     "title": "⚠️ Robot parado 3 noches — solo tú lo puedes arreglar",
+     "text": "data/market.json sigue siendo la foto del 5 dic (12,542 anuncios); faltan el 6, 7 y 8, así que The Broker encontró 0 gangas de casas hoy y no puede contar anuncios nuevos ni ventas. Ayer dije que anoche era la prueba — falló, así que no es el programador: es la Mac. Revisa a las 4:25 AM: MacBook encendida y conectada (sin dormir), Chrome abierto, la extensión de Encuentra24 activa. La ronda de las 9:13 de mañana te dirá si volvió."
+    }
+   ],
+   "team": [
+    {
+     "note": "A tiempo (10:55): lección 2026-12-08 piso de piedra del corredor — 95% de contacto de mortero, caída 1:80, nunca pulido (granito pulido mojado 22 vs 36 seguro). Inspeccionada, con fuentes. Cuaderno +9."
+    },
+    {
+     "note": "A tiempo (7:10) pero con datos del robot del 5 dic: 0 gangas de casas (las 2 candidatas cayeron ante el Abogado del Diablo), Reparto San Juan 420 m² $250k para el orfanato, finca arrocera regada en Malacatoya. Cuaderno +10."
+    },
+    {
+     "note": "A tiempo (7:40): 3 papers, 3 temas (salinidad del agua ES / fósforo EN / sombra en Nelore PT-BR) — usó la prep de ayer; 3 prep nuevas (primero costo de crianza de terneros). Cuaderno +10."
+    },
+    {
+     "note": "Último archivo lun 7 dic (1 día; próximo jue 8:22). Pero la sección de mataderos está vacía y tu #22 esperaba → abrí [RUN] #27 para que responda hoy (más fosfato/cal por qq). Cuaderno estancado en 26 líneas."
+    },
+    {
+     "note": "A tiempo (8:47): 33 candidatos nuevos (71 en total) para las carpetas del martes de #26 — carpinteros 10, cacao 9, administrador 4, calidad de leche 4, presas 3, piedra 3 (piedra sigue floja); respondió #24 (proveedores de fosfato). Cuaderno +10."
+    },
+    {
+     "note": "La ronda corrió a las 9:13 y marcó el robot; ninguna corrida trabada. Ejecutará [RUN] #27 dentro de la hora."
+    },
+    {
+     "note": "El robot no corre desde el 5 dic (3 noches). Corre en tu Mac: revisa corriente, Chrome y la extensión."
+    }
+   ],
+   "tomorrow": "Mié: si el robot escanea esta noche, The Broker recibe 4 días de anuncios nuevos y bajas de una vez; The Scholar arranca con costos de crianza de terneros; The Buyer responde #22 hoy vía #27.",
+   "answers": []
+  },
+  "pt": {
+   "hello": "Hey R, aqui está o que tenho para você hoje — ⚠️ o robô de anúncios do seu Mac já ficou 3 noites sem rodar (último escaneamento 5 dez), então The Broker continua trabalhando com dados velhos: confira se o MacBook está ligado e na tomada às 4:25 AM, Chrome aberto e a extensão ativa. Também coloquei The Buyer para trabalhar agora ([RUN] #27) para responder sua pergunta sobre o preço dos frigoríficos (#22) sem esperar quinta. O que mais mexe com dinheiro hoje: fosfato o ano todo subiu a parição de 71 para 86 bezerros por 100 vacas — e The Scout já achou onde comprar (RAMAC/DISAGRO em Corinto).",
+   "top": [
+    {
+     "title": "Fosfato o ano todo: +15 bezerros por 100 vacas",
+     "text": "África do Sul, 5 ciclos de parição em pasto pobre em P: vacas com ~16 g P/dia (≈100 g de fosfato bicálcico) nas chuvas + 9 g na seca desmamaram 86 bezerros/100 vs 71 com pouco P só nas chuvas; mesmo peso ao desmame (~208 kg) e vacas ~33 kg mais pesadas. Ao preço do bezerro em La Chontaleña (C$110–161/kg, 26 nov) são ≈C$340–500 mil (US$9–14 mil) a mais por 100 vacas/ano (estimativa, teto) por ≈36 kg de fosfato por vaca/ano. Primeiro: análise de P no pasto de La Cruz. Onde comprar: RAMAC (2253 8320) e DISAGRO (2249 1640), ambos com fábrica em Corinto (Scout #24); preço por qq → The Buyer, #27."
+    },
+    {
+     "title": "Irrigação que já funciona: fazenda de arroz em Malacatoya, 301.6 mz, $2.107M",
+     "text": "4 poços artesianos + 2 bombas no rio (60+40 HP), 250 mz plantadas, 440 V → ≈$8,430 por mz plantada, ~19% mais barato por mz irrigada que La Paz Centro. Contra: o vizinho da RE/MAX (413.75 mz) parece pedir ~$3,600/mz (≈$1.49M, não confirmado) — use para negociar. Antes de ofertar: concessões da ANA, teste de bombeamento (Nica Drilling, WhatsApp 8723 6090, do The Scout) e análise de sal da água do poço — o paper do The Scholar de hoje: água muito salgada (10.000 mg/L) manteve o leite em 18.7 kg mas baixou a gordura de 3.26% para 3.01%, o que custa rendimento de queijo."
+    },
+    {
+     "title": "O especialista em qualidade do leite para o seu queijo: Dr. Omar Navarro (UNA)",
+     "text": "Orientou trabalhos da UNA sobre mastite subclínica, cultura na fazenda (AccuMast) e resfriamento a 4 °C em centros de coleta com o IPSA em Chontales, RACCS e Río San Juan — a região de La Cruz. A mastite escondida custa −3–4 kg de leite/vaca/dia (≈C$50–65, relatório de 5 dez), então uma visita para montar CMT + resfriamento se paga rápido. Também novo do The Scout hoje: 3 engenheiros de barragens (o melhor: Dr. Ing. Víctor Tirado Picado) e 10 carpinteiros (Santa Ana Madera, Rancho Santana, +505 8500 3535)."
+    },
+    {
+     "title": "⚠️ Robô parado 3 noites — só você pode consertar",
+     "text": "data/market.json ainda é a foto de 5 dez (12.542 anúncios); faltam 6, 7 e 8, então The Broker achou 0 pechinchas de casas hoje e não consegue contar anúncios novos nem vendas. Ontem eu disse que a noite passada era o teste — falhou, então não é o agendador: é o Mac. Confira às 4:25 AM: MacBook ligado e na tomada (sem dormir), Chrome aberto, a extensão do Encuentra24 ativa. A ronda das 9:13 de amanhã vai dizer se voltou."
+    }
+   ],
+   "team": [
+    {
+     "note": "No horário (10:55): lição 2026-12-08 piso de pedra da varanda — 95% de contato de argamassa, caimento 1:80, nunca polido (granito polido molhado 22 vs 36 seguro). Inspecionada, com fontes. Caderno +9."
+    },
+    {
+     "note": "No horário (7:10) mas com dados do robô de 5 dez: 0 pechinchas de casas (as 2 candidatas caíram no Advogado do Diabo), Reparto San Juan 420 m² $250k para o orfanato, fazenda de arroz irrigada em Malacatoya. Caderno +10."
+    },
+    {
+     "note": "No horário (7:40): 3 papers, 3 temas (salinidade da água ES / fósforo EN / sombra em Nelore PT-BR) — usou a prep de ontem; 3 preps novas (primeiro custo de criação de bezerros). Caderno +10."
+    },
+    {
+     "note": "Último arquivo seg 7 dez (1 dia; próximo qui 8:22). Mas a seção de frigoríficos está vazia e seu #22 esperava → abri [RUN] #27 para responder hoje (mais fosfato/calcário por qq). Caderno parado em 26 linhas."
+    },
+    {
+     "note": "No horário (8:47): 33 candidatos novos (71 no total) para as pastas de terça do #26 — carpinteiros 10, cacau 9, administrador 4, qualidade do leite 4, barragens 3, pedra 3 (pedra ainda fraca); respondeu #24 (fornecedores de fosfato). Caderno +10."
+    },
+    {
+     "note": "A ronda rodou às 9:13 e marcou o robô; nenhuma execução travada. Vai executar o [RUN] #27 dentro da hora."
+    },
+    {
+     "note": "O robô não roda desde 5 dez (3 noites). Roda no seu Mac: confira energia, Chrome e a extensão."
+    }
+   ],
+   "tomorrow": "Qua: se o robô escanear esta noite, The Broker recebe 4 dias de anúncios novos e saídas de uma vez; The Scholar começa com custos de criação de bezerros; The Buyer responde #22 hoje via #27.",
+   "answers": []
+  }
+ }
+}
