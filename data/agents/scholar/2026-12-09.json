@@ -1,0 +1,743 @@
+{
+ "date": "2026-12-09",
+ "hook": "Hey R, Brahman-cross cows on fertilized bahiagrass stocked at 1.5 ha/cow weaned 153 kg of calf per hectare vs 68 kg at 3.5 ha/cow — each calf only ~8 kg lighter, and cost per cow fell from $255 to $167. Push stocking at La Cruz first; at Aposentillo the dry season decides.",
+ "papers": [
+  {
+   "title": "Effect of Stocking Rate on Measures of Cow-Calf Productivity and Nutrient Loads in Surface Water Runoff",
+   "authors": "Arthington J, Bohlen P, Roka F",
+   "year": 2004,
+   "journal": "Proceedings 2004 Florida Ruminant Nutrition Symposium, pp. 109–114 (UF-IFAS; reprint of EDIS AN141)",
+   "lang": "en",
+   "url": "https://animal.ifas.ufl.edu/apps/dairymedia/rns/2004/Arthington.pdf",
+   "open_access": true,
+   "region": "Florida – Buck Island Ranch, Lake Placid",
+   "climate": "subtropical humid",
+   "topic": "pasture & grazing (stocking rate)",
+   "finding": "Pregnant Brahman-crossbred cows (4–9 yr) grazed bahiagrass flatwoods (summer pastures with 50 lb N/acre each spring; winter pastures unfertilized) at 3.7, 6.5 or 8.6 acres/cow (≈1.5, 2.6, 3.5 ha/cow), 1999–2001. Calf weaning weight was 527 / 522 / 544 lb (high / medium / low stocking) but calf production per acre was 136.5 / 77.4 / 60.4 lb (P<0.05). High-stocked cows lost 1.0 BCS in winter vs 0 at low stocking, then gained 1.85 vs 0.60 in summer, ending the same at weaning; pregnancy rate was not affected (no % given). In 5 years of commercial ranch data, cost per cow was $167 at the highest vs $255 at the lowest stocking, break-even $53 vs $81/cwt (70% calf crop, 450 lb assumed). Runoff P and N did not change with stocking rate.",
+   "simple": "2.3× more calf per hectare (153 vs 68 kg/ha) when cows went from 3.5 to 1.5 ha each; calves only ~8 kg lighter. Cows lost condition in winter but recovered by weaning. Ranch data: $167 vs $255 per cow per year.",
+   "analogy": "Like a bus that runs full instead of half empty: same fuel and driver, double the fares — as long as the road (the grass) holds.",
+   "chart": {
+    "type": "bars",
+    "title": "Calf weaned per hectare by stocking rate (Brahman-cross cows, bahiagrass)",
+    "labels": [
+     "3.5 ha/cow (low)",
+     "2.6 ha/cow (medium)",
+     "1.5 ha/cow (high)"
+    ],
+    "values": [
+     67.7,
+     86.8,
+     153.0
+    ],
+    "unit": "kg calf/ha",
+    "highlight": 2,
+    "note": "Table 2, 60.4 / 77.4 / 136.5 lb/acre × 1.121 = kg/ha"
+   },
+   "apply": {
+    "finca": "At La Cruz (grass grows most of the year) test a heavier stocking on one block; at Aposentillo raise stocking only with a dry-season feed reserve and a BCS check.",
+    "dairy": "",
+    "broker": "Carrying capacity (ha/cow) is what makes a ranch pay: price land on kg of calf per hectare it can produce, not on hectares.",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Lenzi 2009 (PRV, Paraná) and da Silva 2026 (N on Brachiaria): the gain per hectare comes from carrying more animals; per-animal gain barely changes or falls.",
+    "Adds the cow side: Waterman 2012 showed cows lose condition under feed stress — here they lost 1 BCS in winter but regained it, with no pregnancy loss."
+   ],
+   "quiz": [
+    {
+     "q": "Going from 3.5 to 1.5 ha per cow, how much calf per hectare?",
+     "options": [
+      "68 → 153 kg/ha (2.3×)",
+      "68 → 75 kg/ha",
+      "No change"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What was the cost per cow per year at high vs low stocking (ranch data)?",
+     "options": [
+      "$167 vs $255",
+      "$255 vs $167",
+      "$100 vs $100"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where should R try heavier stocking first?",
+     "options": [
+      "Aposentillo in March",
+      "La Cruz, where grass grows most of the year",
+      "Nowhere"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Stock 1.5 ha/cow instead of 3.5 ha/cow (fertilized bahiagrass, 50 lb N/acre ≈ 56 kg N/ha on summer pastures)",
+    "result": "Calf weaned 153 vs 68 kg/ha (+126%); calf weight 239 vs 247 kg (−3%); cow BCS −1.0 in winter, recovered by weaning; pregnancy unchanged",
+    "cost": "Cost per cow $167 vs $255/yr; break-even $53 vs $81/cwt ($1.17 vs $1.79/kg) — separate 5-yr ranch economics",
+    "confidence": "medium — real ranch, 2–3 cycles, but cows per treatment not stated, no pregnancy %, economics from a separate dataset"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz: good fit — wet, grass grows most of the year, like Florida. Aposentillo: the 6-month dry season is harsher than a Florida winter; heavier stocking only with silage/hay or a planned sale of cows before the dry season, and BCS checks."
+   },
+   "evidence": "C",
+   "caveat": "The 2.3× gain per hectare is mostly arithmetic (more cows); it held because Florida has no long dry season. Cow numbers and pregnancy % not reported, and the $/cow numbers come from a separate ranch study.",
+   "transfer": "medium",
+   "trial": "Stock one block ~30% heavier than usual; BCS score monthly; pull cows out if the group average drops >1 point by the end of the dry season; compare pregnancy at palpation."
+  },
+  {
+   "title": "The evaluation of breeding strategies with the objective of enhancing sustainable beef production in Namibia",
+   "authors": "Lepen JM",
+   "year": 1996,
+   "journal": "Agricola 1996, pp. 25–28 (Namibia)",
+   "lang": "en",
+   "url": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/The%20evaluation%20of%20breeding%20strategies%20with%20the%20objective%20of%20enhancing%20sustainable%20beef%20production%20in%20Namibia.pdf",
+   "open_access": true,
+   "region": "Namibia – Omatjenne Research Station (central)",
+   "climate": "semi-arid",
+   "topic": "genetics & crossbreeding (cow size × terminal sire)",
+   "finding": "At Omatjenne (395 mm rain, sweet bushveld), six breeding groups were run 1992–94 (31–45 cows each). Calf weaned per 100 kg of cow mass exposed (3-yr average) was highest for Sanga cows mated to terminal sires (Simmentaler, Charolais, Hereford, Santa Gertrudis) at 52.9 kg, vs 47.8 for pure Sanga (+10.7%), 46.7 Simmentaler×Brahman, 45.4 Bonsmara, 44.7 Simmentaler and 39.7 Afrikaner × terminal. Simmentaler calves were heaviest (257.7 kg weaning) but their cows were big; Sanga-terminal calves weighed 198.3 kg vs 173.6 pure Sanga, from 360 kg cows. Calving: Sanga terminal 96.5%, Sanga 95.3%, Simmentaler 93.3%, Afrikaner terminal 85.1% (77–81% in years suckling crossbred calves). No statistics or economics.",
+   "simple": "Small adapted cows (360 kg) bred to a big terminal bull weaned the most calf per kg of cow: 52.9 kg per 100 kg cow vs 44.7 for big Simmentaler cows, even though Simmentaler calves were 60 kg heavier.",
+   "analogy": "Like judging trucks by cargo per liter of diesel, not by how big the cargo is: the small truck with a full trailer wins.",
+   "chart": {
+    "type": "bars",
+    "title": "Calf weaned per 100 kg of cow (1992–94 average)",
+    "labels": [
+     "Sanga × terminal",
+     "Pure Sanga",
+     "Simm × Brahman",
+     "Bonsmara",
+     "Simmentaler",
+     "Afrikaner × terminal"
+    ],
+    "values": [
+     52.9,
+     47.8,
+     46.7,
+     45.4,
+     44.7,
+     39.7
+    ],
+    "unit": "kg calf / 100 kg cow",
+    "highlight": 0,
+    "note": "Table 7, 3-year average column (printed as %, = kg weaned per 100 kg cow)"
+   },
+   "apply": {
+    "finca": "Keep moderate-size adapted cows (Brahman/criollo crosses) and get weight from the bull: terminal beef semen or bull on cows whose calves are all sold.",
+    "dairy": "",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Pyoos 2020 (South Africa): adapted cows + Angus terminal sire gave +8% efficiency.",
+    "Agrees with Muntean 2018 (Texas): moderate, fertile F1 cows (Boran-sired) weaned more per cow exposed than heavier Brahman-sired cows."
+   ],
+   "quiz": [
+    {
+     "q": "Which group weaned the most calf per 100 kg of cow?",
+     "options": [
+      "Simmentaler (heaviest calves)",
+      "Sanga cows × terminal sire",
+      "Afrikaner × terminal"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much more did Sanga × terminal produce per 100 kg cow than pure Sanga?",
+     "options": [
+      "+10.7% (52.9 vs 47.8 kg)",
+      "+50%",
+      "No difference"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What should R do with cows whose calves are all sold for beef?",
+     "options": [
+      "Breed them to a terminal beef sire",
+      "Keep them pure",
+      "Stop breeding"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Breed moderate (360 kg) adapted cows to a terminal beef sire instead of keeping large-framed cows",
+    "result": "52.9 vs 44.7 kg calf weaned per 100 kg cow (+18% vs Simmentaler cows; +10.7% vs pure Sanga); calving 96.5%",
+    "cost": "Semen/bull choice only; no economics in the paper",
+    "confidence": "low — no statistics, 31–45 cows/group, 3 years, one station"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "The principle fits both farms: keep cows adapted and moderate, buy growth through the bull. Sanga/Afrikaner are not R's breeds — use Brahman/criollo-cross cows and an Angus/Simmental/Charolais terminal sire only on cows not used for replacements. Afrikaner calving fell to 77–81% suckling big crossbred calves: watch calving difficulty and cow condition."
+   },
+   "evidence": "C",
+   "caveat": "No statistics, small groups, one dry station; the ranking divides by cow weight, so small cows win by design — R sells kg of calf, and Sanga calves were the lightest (174–198 kg).",
+   "transfer": "low",
+   "trial": "At weaning, weigh each cow with her calf for one season; compute kg weaned per 100 kg cow by cow size class and sire; cull the least efficient."
+  },
+  {
+   "title": "Evaluación del costo y desarrollo de becerros Holstein lactantes alimentados con leche entera",
+   "authors": "Peña Revuelta BP, Ávila Cisneros R, Hermosillo Alba MC, Guillen Enríquez R, González Avalos R",
+   "year": 2025,
+   "journal": "Revista Mexicana de Agronegocios 56:93–102",
+   "lang": "es",
+   "url": "https://www.redalyc.org/journal/141/14182538002/14182538002.pdf",
+   "open_access": true,
+   "region": "Mexico – Matamoros, Coahuila (Comarca Lagunera)",
+   "climate": "semi-arid",
+   "topic": "calf rearing (milk allowance & cost)",
+   "finding": "On a commercial dairy, 40 newborn Holstein calves in individual hutches (20/treatment, starter 21.5% CP ad lib) got either 3+3 L whole milk/day for 57 days (342 L) or 4+4 L/day for 45 days (360 L), Nov 2021–Feb 2022. Weaning weight was 72.4 vs 71.3 kg (birth 39.0 vs 36.2), gain 33.5 vs 35.3 kg, with no statistical difference (no P values printed). The 4+4 L calves ate more starter (26.61 vs 21.57 kg). Feed cost per calf was MXN 2,656 vs 2,834.64 (milk $7.15/L, starter $9.80/kg): the 3+3 L plan was 6.2% cheaper; cost per kg gained $78.11 vs $80.99. Mortality not reported.",
+   "simple": "6 L/day for 57 days or 8 L/day for 45 days gave the same weaning weight (72 vs 71 kg). The 8 L calves came off milk 12 days sooner but the plan cost 6% more (MXN 2,835 vs 2,656 per calf).",
+   "analogy": "Like filling a tank fast or slow: it ends at the same level — pay for the speed only if you need the space.",
+   "chart": {
+    "type": "bars",
+    "title": "Feed cost per calf to weaning (MXN)",
+    "labels": [
+     "3+3 L × 57 d",
+     "4+4 L × 45 d"
+    ],
+    "values": [
+     2656,
+     2834.64
+    ],
+    "unit": "MXN/calf",
+    "highlight": 0,
+    "note": "Table 5 (milk + starter); weaning 72.4 vs 71.3 kg, Table 2"
+   },
+   "apply": {
+    "finca": "If calves are hand-fed at Aposentillo, 3+3 L plus starter is enough; every liter saved is a liter sold.",
+    "dairy": "Milk fed to calves is milk not processed: ~18 L/calf saved here; on a herd of 100 calves that's 1,800 L for the plant.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Context: Gudiño 2022 (Jamapa, Veracruz, 9 dual-purpose farms) — calves suckle ~1/4 of the milk, weaned at 7 months and 176 kg, ADG 0.63 kg/d, pre-weaning mortality 2.2%: a baseline for R's suckled calves.",
+    "Fits Drescher 2009 (Venezuela): less milk to the calf can mean more milk for sale, if the calf gets concentrate."
+   ],
+   "quiz": [
+    {
+     "q": "3+3 L for 57 d vs 4+4 L for 45 d: weaning weight?",
+     "options": [
+      "72.4 vs 71.3 kg — about the same",
+      "60 vs 80 kg",
+      "80 vs 60 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much cheaper per calf was 3+3 L?",
+     "options": [
+      "~MXN 179 (6.2%)",
+      "50%",
+      "It cost more"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What makes the low-milk plan work?",
+     "options": [
+      "Starter concentrate offered free choice",
+      "More water",
+      "Nothing"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Feed 3+3 L whole milk/day for 57 d instead of 4+4 L for 45 d (starter ad lib both)",
+    "result": "Same weaning weight (72.4 vs 71.3 kg); 18 L less milk per calf; 5 kg less starter",
+    "cost": "MXN 2,656 vs 2,834.64 per calf (−6.2%, ≈US$9/calf at ~20 MXN/US$, estimate FX)",
+    "confidence": "low-medium — 20 calves/group, one farm, no P values, birth weights differ 2.8 kg"
+   },
+   "nicaragua": {
+    "fit": "Skip",
+    "why": "R's calves are suckled dual-purpose calves, not hutch-reared Holsteins; use only if R hand-rears calves for the dairy. The Veracruz survey (7-month weaning at 176 kg, 0.63 kg/d) is the better benchmark for both farms."
+   },
+   "evidence": "C",
+   "caveat": "Holsteins in individual hutches with ad-lib starter on an intensive dairy — nothing like suckled zebu-cross calves; no P values, no mortality, Mexican prices.",
+   "transfer": "low",
+   "trial": "If any calves are bucket-fed: 10 on 3+3 L vs 10 on 4+4 L plus starter; tape-weigh at birth and weaning; record liters and kg concentrate; cost per kg gained."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Animal health — strategic deworming of calves/weaners (gastrointestinal nematodes) in Brazil, PT",
+   "why": "Health has only ticks + mastitis; worms in young stock are a hidden weight loss at La Cruz (wet). Need gain per treatment and cost.",
+   "found": "Embrapa Infoteca candidates found by search (not opened).",
+   "next": "Keep kg gained treated vs untreated, number of doses, dose cost, resistance notes.",
+   "sources": [
+    {
+     "t": "Embrapa Doc41 (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/57838/1/Doc41.pdf"
+    },
+    {
+     "t": "Embrapa — tratamento anti-helmíntico de matrizes (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/326136/1/Tratamentoantihelminticodematrizes.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Dry-season feeding — sugarcane + urea / ammoniated forage in Central America (ES)",
+   "why": "Aposentillo's 6-month dry season is R's biggest limit; heavier stocking (today's Florida paper) needs a cheap dry-season feed.",
+   "found": "Nicaragua (UNA/CENIDA) and Costa Rica candidates found by search (not opened).",
+   "next": "Keep ADG or milk with vs without, kg fed, cost per kg gained.",
+   "sources": [
+    {
+     "t": "CENIDA UNA thesis (candidate)",
+     "u": "https://cenida.una.edu.ni/Tesis/tnl02j61e.pdf"
+    },
+    {
+     "t": "Agronomía Mesoamericana 25050 (candidate)",
+     "u": "https://archivo.revistas.ucr.ac.cr/index.php/agromeso/article/download/25050/25297/63879"
+    }
+   ]
+  },
+  {
+   "topic": "Heat stress & shade for grazing beef — cost-effectiveness (South America)",
+   "why": "Shade on pasture still unproven for beef (Ferro 2016 was a feedlot); a cost-effectiveness paper would settle 'trees vs cloth'.",
+   "found": "PMC review on shade cost-effectiveness in South American beef found by search (not opened).",
+   "next": "Keep ADG with/without shade, $ per m² shade, payback.",
+   "sources": [
+    {
+     "t": "Welfare impact of heat stress in South American beef cattle and cost-effectiveness of shade (PMC12837348) — candidate",
+     "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12837348/"
+    },
+    {
+     "t": "PMC10355427 (candidate)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10355427"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, vacas cruzadas con Brahman en bahiagrass fertilizada a 1,5 ha/vaca destetaron 153 kg de ternero por hectárea vs 68 kg a 3,5 ha/vaca — cada ternero solo ~8 kg más liviano, y el costo por vaca bajó de $255 a $167. Sube la carga primero en La Cruz; en Aposentillo manda la seca.",
+   "papers": [
+    {
+     "finding": "Vacas preñadas cruzadas con Brahman (4–9 años) pastorearon bahiagrass (pastos de verano con 50 lb N/acre cada primavera; los de invierno sin fertilizar) a 3,7, 6,5 u 8,6 acres/vaca (≈1,5, 2,6 y 3,5 ha/vaca), 1999–2001. El peso al destete fue 527 / 522 / 544 lb (carga alta / media / baja), pero la producción de ternero por acre fue 136,5 / 77,4 / 60,4 lb (P<0,05). Las vacas con carga alta perdieron 1,0 punto de condición en invierno vs 0 con carga baja, y luego ganaron 1,85 vs 0,60 en verano, llegando igual al destete; la preñez no cambió (sin %). En 5 años de datos de un rancho comercial, el costo por vaca fue $167 con la carga más alta vs $255 con la más baja, punto de equilibrio $53 vs $81/cwt (70% de terneros, 450 lb supuestos). El escurrimiento de P y N no cambió con la carga.",
+     "simple": "2,3× más ternero por hectárea (153 vs 68 kg/ha) al pasar de 3,5 a 1,5 ha por vaca; terneros solo ~8 kg más livianos. Las vacas perdieron condición en invierno pero se recuperaron al destete. Rancho: $167 vs $255 por vaca al año.",
+     "analogy": "Como un bus que va lleno en vez de medio vacío: mismo diésel y chofer, el doble de pasajes — mientras aguante la carretera (el pasto).",
+     "chart": {
+      "title": "Ternero destetado por hectárea según la carga (vacas cruzadas Brahman, bahiagrass)",
+      "labels": [
+       "3,5 ha/vaca (baja)",
+       "2,6 ha/vaca (media)",
+       "1,5 ha/vaca (alta)"
+      ]
+     },
+     "apply": {
+      "finca": "En La Cruz (el pasto crece casi todo el año) prueba más carga en un bloque; en Aposentillo sube la carga solo con reserva de forraje para la seca y control de condición corporal.",
+      "dairy": "",
+      "broker": "La capacidad de carga (ha/vaca) es lo que hace rentable una finca: valora la tierra por kg de ternero por hectárea, no por hectáreas.",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Lenzi 2009 (PRV, Paraná) y da Silva 2026 (N en Brachiaria): la ganancia por hectárea viene de cargar más animales; la ganancia por animal casi no cambia o baja.",
+      "Añade el lado de la vaca: Waterman 2012 mostró que las vacas pierden condición con poco pasto — aquí perdieron 1 punto en invierno pero lo recuperaron, sin perder preñez."
+     ],
+     "quiz": [
+      {
+       "q": "Pasando de 3,5 a 1,5 ha por vaca, ¿cuánto ternero por hectárea?",
+       "options": [
+        "68 → 153 kg/ha (2,3×)",
+        "68 → 75 kg/ha",
+        "Sin cambio"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Costo por vaca al año con carga alta vs baja (datos del rancho)?",
+       "options": [
+        "$167 vs $255",
+        "$255 vs $167",
+        "$100 vs $100"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Dónde debería R probar más carga primero?",
+       "options": [
+        "Aposentillo en marzo",
+        "La Cruz, donde el pasto crece casi todo el año",
+        "En ninguna"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Cargar 1,5 ha/vaca en vez de 3,5 ha/vaca (bahiagrass fertilizada, 50 lb N/acre ≈ 56 kg N/ha en pastos de verano)",
+      "result": "Ternero destetado 153 vs 68 kg/ha (+126%); peso del ternero 239 vs 247 kg (−3%); condición −1,0 en invierno, recuperada al destete; preñez igual",
+      "cost": "Costo por vaca $167 vs $255/año; equilibrio $53 vs $81/cwt ($1,17 vs $1,79/kg) — economía de otro estudio de 5 años en rancho",
+      "confidence": "media — rancho real, 2–3 ciclos, pero no dice cuántas vacas por tratamiento ni % de preñez; la economía es de otra base de datos"
+     },
+     "nicaragua": {
+      "why": "La Cruz: buen encaje — húmedo, el pasto crece casi todo el año, como Florida. Aposentillo: la seca de 6 meses es más dura que un invierno de Florida; más carga solo con ensilaje/heno o venta planificada de vacas antes de la seca, y revisando condición corporal."
+     },
+     "caveat": "El 2,3× por hectárea es sobre todo aritmética (más vacas); funcionó porque Florida no tiene una seca larga. No reporta número de vacas ni % de preñez, y los $/vaca son de otro estudio.",
+     "trial": "Carga un bloque ~30% más de lo normal; condición corporal cada mes; saca vacas si el promedio cae >1 punto al final de la seca; compara preñez al palpar."
+    },
+    {
+     "finding": "En Omatjenne (395 mm de lluvia, sabana arbustiva) se manejaron seis grupos de cría en 1992–94 (31–45 vacas cada uno). El ternero destetado por cada 100 kg de vaca expuesta (promedio de 3 años) fue mayor en vacas Sanga con toros terminales (Simmentaler, Charolais, Hereford, Santa Gertrudis): 52,9 kg, vs 47,8 Sanga pura (+10,7%), 46,7 Simmentaler×Brahman, 45,4 Bonsmara, 44,7 Simmentaler y 39,7 Afrikaner × terminal. Los terneros Simmentaler fueron los más pesados (257,7 kg al destete) pero sus vacas eran grandes; los Sanga-terminal pesaron 198,3 kg vs 173,6 Sanga puros, de vacas de 360 kg. Pariciones: Sanga terminal 96,5%, Sanga 95,3%, Simmentaler 93,3%, Afrikaner terminal 85,1% (77–81% los años que amamantaron terneros cruzados). Sin estadística ni economía.",
+     "simple": "Vacas adaptadas pequeñas (360 kg) con toro terminal grande destetaron más ternero por kg de vaca: 52,9 kg por 100 kg de vaca vs 44,7 de las Simmentaler grandes, aunque los terneros Simmentaler pesaron 60 kg más.",
+     "analogy": "Como juzgar camiones por carga por litro de diésel, no por el tamaño de la carga: gana el camión chico con el remolque lleno.",
+     "chart": {
+      "title": "Ternero destetado por 100 kg de vaca (promedio 1992–94)",
+      "labels": [
+       "Sanga × terminal",
+       "Sanga pura",
+       "Simm × Brahman",
+       "Bonsmara",
+       "Simmentaler",
+       "Afrikaner × terminal"
+      ]
+     },
+     "apply": {
+      "finca": "Mantén vacas adaptadas de tamaño moderado (cruces Brahman/criollo) y saca el peso del toro: semen o toro de carne terminal en las vacas cuyos terneros se venden todos.",
+      "dairy": "",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Pyoos 2020 (Sudáfrica): vacas adaptadas + toro Angus terminal dieron +8% de eficiencia.",
+      "Coincide con Muntean 2018 (Texas): vacas F1 moderadas y fértiles (hijas de Boran) destetaron más por vaca expuesta que las hijas de Brahman, más pesadas."
+     ],
+     "quiz": [
+      {
+       "q": "¿Qué grupo destetó más ternero por 100 kg de vaca?",
+       "options": [
+        "Simmentaler (terneros más pesados)",
+        "Vacas Sanga × toro terminal",
+        "Afrikaner × terminal"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuánto más produjo Sanga × terminal por 100 kg de vaca que Sanga pura?",
+       "options": [
+        "+10,7% (52,9 vs 47,8 kg)",
+        "+50%",
+        "Sin diferencia"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué hace R con vacas cuyos terneros se venden todos para carne?",
+       "options": [
+        "Cruzarlas con toro de carne terminal",
+        "Mantenerlas puras",
+        "Dejar de cruzarlas"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Cruzar vacas adaptadas moderadas (360 kg) con toro de carne terminal en vez de tener vacas grandes",
+      "result": "52,9 vs 44,7 kg de ternero por 100 kg de vaca (+18% vs vacas Simmentaler; +10,7% vs Sanga pura); parición 96,5%",
+      "cost": "Solo elección de toro/semen; el paper no trae economía",
+      "confidence": "baja — sin estadística, 31–45 vacas/grupo, 3 años, una estación"
+     },
+     "nicaragua": {
+      "why": "El principio sirve en las dos fincas: vacas adaptadas y moderadas, el crecimiento lo pone el toro. Sanga/Afrikaner no son razas de R — usa vacas cruzadas Brahman/criollo y toro Angus/Simmental/Charolais terminal solo en vacas que no dan reemplazos. La parición de las Afrikaner cayó a 77–81% amamantando terneros cruzados grandes: vigila partos difíciles y condición de la vaca."
+     },
+     "caveat": "Sin estadística, grupos pequeños, una estación seca; el índice divide por el peso de la vaca, así que las vacas chicas ganan por diseño — R vende kg de ternero, y los Sanga fueron los más livianos (174–198 kg).",
+     "trial": "Al destete, pesa cada vaca con su ternero una temporada; calcula kg destetados por 100 kg de vaca por tamaño de vaca y toro; descarta las menos eficientes."
+    },
+    {
+     "finding": "En un establo comercial, 40 becerros Holstein recién nacidos en jaulas individuales (20/tratamiento, iniciador 21,5% PC a libre acceso) recibieron 3+3 L de leche entera/día por 57 días (342 L) o 4+4 L/día por 45 días (360 L), nov 2021–feb 2022. El peso al destete fue 72,4 vs 71,3 kg (nacimiento 39,0 vs 36,2), ganancia 33,5 vs 35,3 kg, sin diferencia estadística (no imprime valores P). Los de 4+4 L comieron más iniciador (26,61 vs 21,57 kg). Costo de alimento por becerro MXN 2.656 vs 2.834,64 (leche $7,15/L, iniciador $9,80/kg): el plan 3+3 L fue 6,2% más barato; costo por kg ganado $78,11 vs $80,99. No reporta mortalidad.",
+     "simple": "6 L/día por 57 días u 8 L/día por 45 días dieron el mismo peso al destete (72 vs 71 kg). Los de 8 L dejaron la leche 12 días antes, pero el plan costó 6% más (MXN 2.835 vs 2.656 por becerro).",
+     "analogy": "Como llenar un tanque rápido o despacio: termina al mismo nivel — paga la rapidez solo si necesitas el espacio.",
+     "chart": {
+      "title": "Costo de alimento por becerro hasta el destete (MXN)",
+      "labels": [
+       "3+3 L × 57 d",
+       "4+4 L × 45 d"
+      ]
+     },
+     "apply": {
+      "finca": "Si en Aposentillo se crían terneros con balde, 3+3 L más iniciador alcanza; cada litro ahorrado es un litro vendido.",
+      "dairy": "La leche que toma el ternero es leche que no se procesa: ~18 L ahorrados por becerro; con 100 becerros son 1.800 L para la planta.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Contexto: Gudiño 2022 (Jamapa, Veracruz, 9 fincas doble propósito) — los terneros maman ~1/4 de la leche, destete a 7 meses con 176 kg, 0,63 kg/día, mortalidad predestete 2,2%: referencia para los terneros de R.",
+      "Encaja con Drescher 2009 (Venezuela): menos leche al ternero puede ser más leche para vender, si el ternero recibe concentrado."
+     ],
+     "quiz": [
+      {
+       "q": "3+3 L por 57 d vs 4+4 L por 45 d: ¿peso al destete?",
+       "options": [
+        "72,4 vs 71,3 kg — casi igual",
+        "60 vs 80 kg",
+        "80 vs 60 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuánto más barato por becerro fue 3+3 L?",
+       "options": [
+        "~MXN 179 (6,2%)",
+        "50%",
+        "Costó más"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué hace que funcione el plan con menos leche?",
+       "options": [
+        "Iniciador a libre acceso",
+        "Más agua",
+        "Nada"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Dar 3+3 L de leche entera/día por 57 d en vez de 4+4 L por 45 d (iniciador a libre acceso en ambos)",
+      "result": "Mismo peso al destete (72,4 vs 71,3 kg); 18 L menos de leche por becerro; 5 kg menos de iniciador",
+      "cost": "MXN 2.656 vs 2.834,64 por becerro (−6,2%, ≈US$9/becerro a ~20 MXN/US$, tipo de cambio estimado)",
+      "confidence": "baja-media — 20 becerros/grupo, un establo, sin valores P, pesos al nacer difieren 2,8 kg"
+     },
+     "nicaragua": {
+      "why": "Los terneros de R maman (doble propósito), no son Holstein en jaulas; úsalo solo si R cría terneros con balde para la lechería. La encuesta de Veracruz (destete a 7 meses con 176 kg, 0,63 kg/día) es mejor referencia para las dos fincas."
+     },
+     "caveat": "Holstein en jaulas individuales con iniciador a libre acceso en un establo intensivo — nada que ver con terneros cebú cruzados al pie de la vaca; sin valores P, sin mortalidad, precios mexicanos.",
+     "trial": "Si hay terneros con balde: 10 con 3+3 L vs 10 con 4+4 L más iniciador; pesa con cinta al nacer y al destete; anota litros y kg de concentrado; costo por kg ganado."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Sanidad — desparasitación estratégica de terneros/desmamados (nematodos gastrointestinales) en Brasil, PT",
+     "why": "Sanidad solo tiene garrapatas y mastitis; los parásitos en animales jóvenes son pérdida de peso oculta en La Cruz (húmeda).",
+     "next": "Buscar kg ganados tratados vs no tratados, dosis, costo y resistencia."
+    },
+    {
+     "topic": "Alimentación en la seca — caña + urea / forraje amonificado en Centroamérica (ES)",
+     "why": "La seca de 6 meses de Aposentillo es el mayor límite de R; más carga necesita alimento barato para la seca.",
+     "next": "Buscar ganancia o leche con vs sin, kg dados, costo por kg ganado."
+    },
+    {
+     "topic": "Calor y sombra para ganado de carne en pastoreo — costo-beneficio (Sudamérica)",
+     "why": "La sombra en potrero sigue sin probarse para carne; un análisis costo-beneficio decidiría 'árboles vs malla'.",
+     "next": "Buscar ganancia con/sin sombra, $ por m² de sombra, recuperación."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, vacas cruzadas com Brahman em pensacola (bahiagrass) adubada a 1,5 ha/vaca desmamaram 153 kg de bezerro por hectare vs 68 kg a 3,5 ha/vaca — cada bezerro só ~8 kg mais leve, e o custo por vaca caiu de $255 para $167. Suba a lotação primeiro em La Cruz; em Aposentillo quem manda é a seca.",
+   "papers": [
+    {
+     "finding": "Vacas prenhes cruzadas com Brahman (4–9 anos) pastejaram pensacola (bahiagrass) (pastos de verão com 50 lb N/acre a cada primavera; os de inverno sem adubo) a 3,7, 6,5 ou 8,6 acres/vaca (≈1,5, 2,6 e 3,5 ha/vaca), 1999–2001. O peso à desmama foi 527 / 522 / 544 lb (lotação alta / média / baixa), mas a produção de bezerro por acre foi 136,5 / 77,4 / 60,4 lb (P<0,05). As vacas na lotação alta perderam 1,0 ponto de escore corporal no inverno vs 0 na baixa, e depois ganharam 1,85 vs 0,60 no verão, chegando iguais à desmama; a prenhez não mudou (sem %). Em 5 anos de dados de um rancho comercial, o custo por vaca foi $167 na lotação mais alta vs $255 na mais baixa, ponto de equilíbrio $53 vs $81/cwt (70% de bezerros, 450 lb supostos). O escoamento de P e N não mudou com a lotação.",
+     "simple": "2,3× mais bezerro por hectare (153 vs 68 kg/ha) passando de 3,5 para 1,5 ha por vaca; bezerros só ~8 kg mais leves. As vacas perderam condição no inverno mas recuperaram até a desmama. Rancho: $167 vs $255 por vaca/ano.",
+     "analogy": "Como um ônibus que roda cheio em vez de meio vazio: mesmo diesel e motorista, o dobro de passagens — enquanto a estrada (o pasto) aguentar.",
+     "chart": {
+      "title": "Bezerro desmamado por hectare conforme a lotação (vacas cruzadas Brahman, pensacola)",
+      "labels": [
+       "3,5 ha/vaca (baixa)",
+       "2,6 ha/vaca (média)",
+       "1,5 ha/vaca (alta)"
+      ]
+     },
+     "apply": {
+      "finca": "Em La Cruz (o pasto cresce quase o ano todo) teste mais lotação num bloco; em Aposentillo suba a lotação só com reserva de forragem para a seca e controle de escore corporal.",
+      "dairy": "",
+      "broker": "A capacidade de suporte (ha/vaca) é o que faz uma fazenda dar lucro: avalie a terra por kg de bezerro por hectare, não por hectares.",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Lenzi 2009 (PRV, Paraná) e da Silva 2026 (N em Brachiaria): o ganho por hectare vem de lotar mais animais; o ganho por animal quase não muda ou cai.",
+      "Acrescenta o lado da vaca: Waterman 2012 mostrou vacas perdendo condição com pouco pasto — aqui perderam 1 ponto no inverno mas recuperaram, sem perder prenhez."
+     ],
+     "quiz": [
+      {
+       "q": "Passando de 3,5 para 1,5 ha por vaca, quanto bezerro por hectare?",
+       "options": [
+        "68 → 153 kg/ha (2,3×)",
+        "68 → 75 kg/ha",
+        "Sem mudança"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Custo por vaca/ano na lotação alta vs baixa (dados do rancho)?",
+       "options": [
+        "$167 vs $255",
+        "$255 vs $167",
+        "$100 vs $100"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Onde R deve testar mais lotação primeiro?",
+       "options": [
+        "Aposentillo em março",
+        "La Cruz, onde o pasto cresce quase o ano todo",
+        "Em nenhuma"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Lotar 1,5 ha/vaca em vez de 3,5 ha/vaca (pensacola adubada, 50 lb N/acre ≈ 56 kg N/ha nos pastos de verão)",
+      "result": "Bezerro desmamado 153 vs 68 kg/ha (+126%); peso do bezerro 239 vs 247 kg (−3%); escore −1,0 no inverno, recuperado na desmama; prenhez igual",
+      "cost": "Custo por vaca $167 vs $255/ano; equilíbrio $53 vs $81/cwt ($1,17 vs $1,79/kg) — economia de outro estudo de 5 anos em rancho",
+      "confidence": "média — rancho real, 2–3 ciclos, mas não informa vacas por tratamento nem % de prenhez; economia de outra base de dados"
+     },
+     "nicaragua": {
+      "why": "La Cruz: bom encaixe — úmido, pasto cresce quase o ano todo, como a Flórida. Aposentillo: a seca de 6 meses é mais dura que um inverno da Flórida; mais lotação só com silagem/feno ou venda planejada de vacas antes da seca, e checando escore corporal."
+     },
+     "caveat": "O 2,3× por hectare é sobretudo aritmética (mais vacas); funcionou porque a Flórida não tem seca longa. Não informa número de vacas nem % de prenhez, e os $/vaca são de outro estudo.",
+     "trial": "Lote um bloco ~30% acima do normal; escore corporal mensal; retire vacas se a média cair >1 ponto no fim da seca; compare prenhez na palpação."
+    },
+    {
+     "finding": "Em Omatjenne (395 mm de chuva, savana arbustiva) seis grupos de cria foram manejados em 1992–94 (31–45 vacas cada). O bezerro desmamado por 100 kg de vaca exposta (média de 3 anos) foi maior em vacas Sanga com touros terminais (Simmentaler, Charolês, Hereford, Santa Gertrudis): 52,9 kg, vs 47,8 Sanga pura (+10,7%), 46,7 Simmentaler×Brahman, 45,4 Bonsmara, 44,7 Simmentaler e 39,7 Afrikaner × terminal. Os bezerros Simmentaler foram os mais pesados (257,7 kg à desmama) mas as vacas eram grandes; os Sanga-terminal pesaram 198,3 kg vs 173,6 Sanga puros, de vacas de 360 kg. Parição: Sanga terminal 96,5%, Sanga 95,3%, Simmentaler 93,3%, Afrikaner terminal 85,1% (77–81% nos anos amamentando bezerros cruzados). Sem estatística nem economia.",
+     "simple": "Vacas adaptadas pequenas (360 kg) com touro terminal grande desmamaram mais bezerro por kg de vaca: 52,9 kg por 100 kg de vaca vs 44,7 das Simmentaler grandes, mesmo com bezerros Simmentaler 60 kg mais pesados.",
+     "analogy": "Como julgar caminhões por carga por litro de diesel, não pelo tamanho da carga: ganha o caminhão pequeno com a carreta cheia.",
+     "chart": {
+      "title": "Bezerro desmamado por 100 kg de vaca (média 1992–94)",
+      "labels": [
+       "Sanga × terminal",
+       "Sanga pura",
+       "Simm × Brahman",
+       "Bonsmara",
+       "Simmentaler",
+       "Afrikaner × terminal"
+      ]
+     },
+     "apply": {
+      "finca": "Mantenha vacas adaptadas de tamanho moderado (cruzas Brahman/crioulo) e tire o peso do touro: sêmen ou touro de corte terminal nas vacas cujos bezerros são todos vendidos.",
+      "dairy": "",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Pyoos 2020 (África do Sul): vacas adaptadas + touro Angus terminal deram +8% de eficiência.",
+      "Concorda com Muntean 2018 (Texas): vacas F1 moderadas e férteis (filhas de Boran) desmamaram mais por vaca exposta que as filhas de Brahman, mais pesadas."
+     ],
+     "quiz": [
+      {
+       "q": "Qual grupo desmamou mais bezerro por 100 kg de vaca?",
+       "options": [
+        "Simmentaler (bezerros mais pesados)",
+        "Vacas Sanga × touro terminal",
+        "Afrikaner × terminal"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Quanto mais Sanga × terminal produziu por 100 kg de vaca que Sanga pura?",
+       "options": [
+        "+10,7% (52,9 vs 47,8 kg)",
+        "+50%",
+        "Sem diferença"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que R faz com vacas cujos bezerros são todos vendidos para corte?",
+       "options": [
+        "Cruzar com touro de corte terminal",
+        "Manter puras",
+        "Parar de cruzar"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Cruzar vacas adaptadas moderadas (360 kg) com touro de corte terminal em vez de manter vacas grandes",
+      "result": "52,9 vs 44,7 kg de bezerro por 100 kg de vaca (+18% vs vacas Simmentaler; +10,7% vs Sanga pura); parição 96,5%",
+      "cost": "Só escolha de touro/sêmen; o artigo não traz economia",
+      "confidence": "baixa — sem estatística, 31–45 vacas/grupo, 3 anos, uma estação"
+     },
+     "nicaragua": {
+      "why": "O princípio serve nas duas fazendas: vacas adaptadas e moderadas, o crescimento vem do touro. Sanga/Afrikaner não são raças de R — use vacas cruzadas Brahman/crioulo e touro Angus/Simmental/Charolês terminal só em vacas que não dão reposição. A parição das Afrikaner caiu para 77–81% amamentando bezerros cruzados grandes: cuide de partos difíceis e da condição da vaca."
+     },
+     "caveat": "Sem estatística, grupos pequenos, uma estação seca; o índice divide pelo peso da vaca, então vacas pequenas ganham por desenho — R vende kg de bezerro, e os Sanga foram os mais leves (174–198 kg).",
+     "trial": "Na desmama, pese cada vaca com seu bezerro por uma temporada; calcule kg desmamados por 100 kg de vaca por tamanho de vaca e touro; descarte as menos eficientes."
+    },
+    {
+     "finding": "Numa leiteria comercial, 40 bezerros Holandeses recém-nascidos em casinhas individuais (20/tratamento, concentrado inicial 21,5% PB à vontade) receberam 3+3 L de leite integral/dia por 57 dias (342 L) ou 4+4 L/dia por 45 dias (360 L), nov 2021–fev 2022. O peso à desmama foi 72,4 vs 71,3 kg (nascimento 39,0 vs 36,2), ganho 33,5 vs 35,3 kg, sem diferença estatística (valores P não impressos). Os de 4+4 L comeram mais concentrado (26,61 vs 21,57 kg). Custo de alimento por bezerro MXN 2.656 vs 2.834,64 (leite $7,15/L, concentrado $9,80/kg): o plano 3+3 L foi 6,2% mais barato; custo por kg ganho $78,11 vs $80,99. Mortalidade não informada.",
+     "simple": "6 L/dia por 57 dias ou 8 L/dia por 45 dias deram o mesmo peso à desmama (72 vs 71 kg). Os de 8 L largaram o leite 12 dias antes, mas o plano custou 6% mais (MXN 2.835 vs 2.656 por bezerro).",
+     "analogy": "Como encher um tanque rápido ou devagar: termina no mesmo nível — pague pela rapidez só se precisar do espaço.",
+     "chart": {
+      "title": "Custo de alimento por bezerro até a desmama (MXN)",
+      "labels": [
+       "3+3 L × 57 d",
+       "4+4 L × 45 d"
+      ]
+     },
+     "apply": {
+      "finca": "Se em Aposentillo houver bezerros no balde, 3+3 L mais concentrado inicial basta; cada litro poupado é um litro vendido.",
+      "dairy": "Leite que o bezerro bebe é leite que não vai para a planta: ~18 L poupados por bezerro; com 100 bezerros são 1.800 L.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Contexto: Gudiño 2022 (Jamapa, Veracruz, 9 fazendas de duplo propósito) — bezerros mamam ~1/4 do leite, desmama aos 7 meses com 176 kg, 0,63 kg/dia, mortalidade pré-desmama 2,2%: referência para os bezerros de R.",
+      "Combina com Drescher 2009 (Venezuela): menos leite ao bezerro pode ser mais leite vendido, se o bezerro recebe concentrado."
+     ],
+     "quiz": [
+      {
+       "q": "3+3 L por 57 d vs 4+4 L por 45 d: peso à desmama?",
+       "options": [
+        "72,4 vs 71,3 kg — quase igual",
+        "60 vs 80 kg",
+        "80 vs 60 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quanto mais barato por bezerro foi 3+3 L?",
+       "options": [
+        "~MXN 179 (6,2%)",
+        "50%",
+        "Custou mais"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que faz o plano com menos leite funcionar?",
+       "options": [
+        "Concentrado inicial à vontade",
+        "Mais água",
+        "Nada"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Dar 3+3 L de leite integral/dia por 57 d em vez de 4+4 L por 45 d (concentrado à vontade nos dois)",
+      "result": "Mesmo peso à desmama (72,4 vs 71,3 kg); 18 L a menos de leite por bezerro; 5 kg a menos de concentrado",
+      "cost": "MXN 2.656 vs 2.834,64 por bezerro (−6,2%, ≈US$9/bezerro a ~20 MXN/US$, câmbio estimado)",
+      "confidence": "baixa-média — 20 bezerros/grupo, uma leiteria, sem valores P, pesos ao nascer diferem 2,8 kg"
+     },
+     "nicaragua": {
+      "why": "Os bezerros de R mamam (duplo propósito), não são Holandeses em casinhas; use só se R criar bezerros no balde para a leiteria. O levantamento de Veracruz (desmama aos 7 meses com 176 kg, 0,63 kg/dia) é melhor referência para as duas fazendas."
+     },
+     "caveat": "Holandeses em casinhas individuais com concentrado à vontade numa leiteria intensiva — nada a ver com bezerros zebu cruzados ao pé da vaca; sem valores P, sem mortalidade, preços mexicanos.",
+     "trial": "Se houver bezerros no balde: 10 com 3+3 L vs 10 com 4+4 L mais concentrado; pese com fita ao nascer e na desmama; anote litros e kg de concentrado; custo por kg ganho."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Sanidade — vermifugação estratégica de bezerros/desmamados (nematoides gastrintestinais) no Brasil, PT",
+     "why": "Sanidade só tem carrapato e mastite; verminose em animais jovens é perda de peso escondida em La Cruz (úmida).",
+     "next": "Buscar kg ganhos tratados vs não tratados, doses, custo e resistência."
+    },
+    {
+     "topic": "Alimentação na seca — cana + ureia / volumoso amonizado na América Central (ES)",
+     "why": "A seca de 6 meses de Aposentillo é o maior limite de R; mais lotação exige alimento barato na seca.",
+     "next": "Buscar ganho ou leite com vs sem, kg fornecidos, custo por kg ganho."
+    },
+    {
+     "topic": "Calor e sombra para gado de corte a pasto — custo-benefício (América do Sul)",
+     "why": "Sombra no pasto ainda não comprovada para corte; um custo-benefício decidiria 'árvores vs sombrite'.",
+     "next": "Buscar ganho com/sem sombra, $ por m² de sombra, retorno."
+    }
+   ]
+  }
+ }
+}
