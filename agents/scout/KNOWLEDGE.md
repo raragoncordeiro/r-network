@@ -19,6 +19,8 @@
 - **calidadleche:** CENIDA-UNA mastitis/acopio theses → Dr. Omar Navarro Reyes (best), Deleana Vanegas; FAREM-Matagalpa acopio study. No DeLaval/GEA dealer with service found in NI.
 - **cacao:** La Calera (UNA) poscosecha Waslala; URACCAN Revista Caribe (clones, Nueva Guinea/RACCS); Bioversity–CIAT (CACAONICA); Cocoa Runners grower pages (Ingemann, La Campesina); Rikolto.
 - **piedra:** WEAK. Stone masons advertise only on Encuentra24/Facebook/TikTok — Encuentra24 returns proxy 403, TikTok blocked. Found only marmolina carvers (San Juan de Limay, Manos Nicas) and canteras (Las Banderas–Boaco). Next: ask R to browse Encuentra24 'muro de piedra' or get referrals from canteras.
+- **piedra (2026-12-09):** Despacho 505 / Nicaragua Investiga reportajes name real canteros (Diriamba barreteros; Bluefields picapiedras — group only, article names vulnerable women + minors: never store names). Encuentra24, laprensani.com, dnb.com, JICA PDFs, TikTok all fail (4xx) for our fetcher. Best route for a stone-wall mason: go to the quarry (Diriamba San Francisco, Las Banderas) and ask, or ask ARCON-directory maestros if they do mampostería.
+- **albanil (new, #29):** arcon.com.ni/constructores — individual maestros with their OWN WhatsApp button on their profile (allowed: published business contact). Profiles show street addresses — never copy, store city only. Profiles have 'Verificado por ARCON' but 0 reviews/projects; all Maxiblock, no stone claims.
 - **carpintero:** E&N (revistaeyn) company profiles, Houzz Nicaragua pros, NicaSeeker (SJDS trades), Masatepe workshops' blogs. Granada colonial house builders (full houses) not found — only doors/windows/furniture shops.
 - **fósforo (#24):** RAMAC (planta en Corinto), DISAGRO (planta Km 148.5 Corinto), Formunica (16 sucursales), Cisa Agro (Yara). No current published price per quintal; IPSA fertilizer registry list (feb-2025) could show who registers DAP/TSP.
 
@@ -43,5 +45,6 @@ Tecoloco.com.ni (job board), UNI Ingeniería Agrícola + RIBUNI, UNA Ciencia Ani
 - Mozzarella yield 8–9 kg per 100 L milk at 3.5% fat (MINED/AECID manual, https://www.mined.gob.ni/biblioteca/wp-content/uploads/2025/10/Manual-de-Elaboracion-de-Productos-Lacteos_compressed.pdf).
 
 ## Typical rates (sourced)
+- MEM average prices 2020 (C$): piedra cantera C.A 18.13/unidad, C.B 18.00, C.C 15.14; bolón seleccionado 409/m³; triturada 3/4" C.A 442/m³; arena 201/m³; material selecto 108/m³ (https://www.mem.gob.ni/wp-content/uploads/2021/06/Precios-Productos-y-Sub-Productos-No-Metalicos-Enero-Diciembre-2020.pdf). Diriamba quarry 2022: C$18–30/piedra (Despacho 505). Bluefields picapiedras 2021: C$400–500 paid per metro of bolón (Nicaragua Investiga).
 - IPSA lab: antibiotics in milk LC-MS/MS US$150, avermectins in milk US$80 (IPSA residue lab services PDF, 2025).
 - INBRA TE: US$150/embrión transferido (2021, see above).
