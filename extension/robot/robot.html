@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>R∞ Robot · Encuentra24</title>
+<style>
+ body{font:14px -apple-system,system-ui,sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:24px;max-width:760px}
+ h1{font-size:20px;margin:0 0 4px} .mu{color:#8b949e;font-size:12px}
+ .card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:16px;margin:14px 0}
+ label{display:block;font-size:12px;color:#8b949e;margin:8px 0 3px} input{width:100%;box-sizing:border-box;padding:9px;border-radius:8px;border:1px solid #30363d;background:#0d1117;color:#e6edf3;font:13px ui-monospace,monospace}
+ button{padding:10px 14px;border-radius:8px;border:0;font-weight:600;cursor:pointer;margin:10px 6px 0 0;background:#30363d;color:#e6edf3} button.p{background:#238636;color:#fff} button:disabled{opacity:.5}
+ .barw{height:10px;background:#30363d;border-radius:6px;overflow:hidden;margin-top:6px} #bar{height:100%;width:2%;background:#2ea043;transition:width .4s}
+ #log{font:12px ui-monospace,monospace;max-height:320px;overflow:auto;margin-top:10px} #log div{padding:2px 0;border-bottom:1px solid #21262d}
+ .ok{color:#3fb950}.err{color:#f85149}.warn{color:#d29922} pre{white-space:pre-wrap;font-size:11px;max-height:300px;overflow:auto;color:#8b949e}
+ ol{padding-left:18px;margin:6px 0} li{margin:3px 0}
+</style></head><body>
+<h1>🤖 R∞ Robot · Encuentra24</h1>
+<div class="mu">Corre solo cada noche a las 3:15 AM. Si la Mac estaba dormida, corre en cuanto se despierte (revisa cada 30 min). Al terminar, la app R∞ ya muestra los datos nuevos.</div>
+
+<div class="card"><b>Última corrida:</b> <span id="last"></span>
+ <div class="barw"><div id="bar"></div></div><div class="mu" id="barTxt"></div>
+ <button class="p" id="go">▶ Correr ahora</button><button id="test">🧪 Probar (sin subir)</button><button id="check">🔑 Revisar GitHub</button>
+ <div id="log"></div><pre id="sample"></pre></div>
+
+<div class="card"><b>⚙️ Configuración (una sola vez)</b>
+ <label>Token de GitHub (permiso <i>Contents: Read and write</i> + <i>Issues: Read and write</i> en r-network)</label><input id="token" type="password" autocomplete="off">
+ <label>Repositorio</label><input id="repo"><label>Rama</label><input id="branch">
+ <button class="p" id="save">💾 Guardar</button>
+ <ol class="mu">
+  <li>github.com → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
+  <li>Repository access: <b>Only select repositories → r-network</b>. Permissions: <b>Contents</b> y <b>Issues</b> → Read and write. Expiration: 1 año.</li>
+  <li>Copia el token, pégalo arriba, Guardar, y toca <b>🔑 Revisar GitHub</b>. Luego <b>🧪 Probar</b> y después <b>▶ Correr ahora</b>.</li>
+ </ol></div>
+<script src="parse.js"></script><script src="robot.js"></script>
+</body></html>
