@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-09",
+ "hook": "Hey R, day 4 without new listings — the robot still hasn't run since Dec 5, so I re-reviewed the same 12,542 ads: 0 new, 0 passed Filete, 0 house deals. The new idea is for the orphanage: at Laguna de Apoyo, a 6-bd house + caretaker house + 20-guest dorm block on 2,889 m² across from the public beach, own well, cut $199k → $145k — but it's inside the nature reserve, so MARENA/MIFAN rules come first.",
+ "deals": [],
+ "orphanage": [
+  {
+   "id": "33089048",
+   "title": "Laguna de Apoyo: 6-bd house + caretaker house + dorm block (20+ guests) on 2,889 m², across from the public beach",
+   "cat": "casas",
+   "loc": "Laguna de Apoyo (Granada/Masaya)",
+   "price": 145000,
+   "metric": "Cut $199k → $145k (−27%, Encuentra24 copy 32963871). Land at Apoyo rates for its size ($14–37/m², lots >5,000 m²) ≈ $40–107k → the buildings come in at ≈$38–105k. Not a math deal: fair, not a steal.",
+   "value": "Comps: 'Alchemy on the Lake' lakefront 6,960 m², 4–6 bd, $275k (aurorabeachfront #3213) · Edmundo's 4/3 Apoyo view house on 8,451 m² $320k ($38/m² all-in, 11 copies) · this one $50/m² all-in but with 10 bedrooms and a dorm block already built. Rent test n/a (no Apoyo rentals in the data).",
+   "why": "For the orphanage: water and nature (a crater lake you can swim in, private well, grid power), already laid out for many people (6-bd main house + dorm block + caretaker house), 30 min to Granada/Masaya, for $145k. Matches your taste: built and livable with a lake view, not raw land. Was a scuba school/hostel.",
+   "bear": "It sits INSIDE the Laguna de Apoyo Natural Reserve: a change of use from hostel to a children's home needs MARENA (management plan) and MIFAN approval, and that could be the real reason it went from $199k to $145k and has older expired ads (25121839). Steep crater road; schools and hospital are in Masaya/Granada.",
+   "risk": 3,
+   "verify": [
+    "Escritura inscrita for BOTH lots + libertad de gravamen + catastro for 2,889 m² + solvencia municipal",
+    "MARENA rules (Plan de Manejo 2010 + Norma de lagunas cratéricas) for residential care use; MIFAN licensing",
+    "Well: ANA permit, flow and potability; all-weather legal access on the crater road"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/house-with-dorm-rooms-for-sale-in-laguna-de-apoyo-nicaragua-investment-opportunity/33089048",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/08/90/48/33089048_604607",
+   "source": "encuentra24 (robot data of 2026-12-05; robot loc says 'San Juan del Sur' — wrong) + Encuentra24 copies 32963871/25121839 read on the web + aurorabeachfront.com"
+  },
+  {
+   "id": "32072360",
+   "title": "Granada, Los Mangos – La Calzada: 5-bd / 4.5-ba house, 289 m² built on ~352 m², ~800 m from the Central Park, furnished",
+   "cat": "casas",
+   "loc": "Los Mangos – La Calzada, Granada",
+   "price": 161000,
+   "metric": "$557/m². At par with ordinary Granada houses of its size ($533–594/m²: 309 m² 4/4 $165k, 244 m² 5/2 $145k) and with the 5-bd median price ($155k, n=7); ≈26% below the blended Granada median (~$757/m², n=16, 240–350 m²) only because that mixes in colonial/pool houses ($870–1,200/m²).",
+   "value": "Comps $533–594 × 289 = $154–172k · land + build (estimate): Granada land $43/m² (n=13) × 352 = $15k + 289 m² × $450–800 × 0.7 (age unknown) = $106–177k → $161k sits inside both ranges · rent: 3-bd Granada rentals median $950/mo (n=3) → 0.6% (red); m²-based $4.32 × 289 = $1,248 → 0.78% (yellow).",
+   "why": "For the orphanage in a city: 5 bedrooms + 4.5 baths walking distance to Granada's center (schools, hospital, churches, tourism jobs), furnished with A/C, 3-car garage, for $161k — and the RE/MAX ad says 'motivated owner open to reasonable offers'. Single listing, no copies.",
+   "bear": "It's not cheap — it's the normal price of an ordinary (non-colonial) Granada house; the only edge is a motivated seller — and a 338 m² 5/4 Granada house asks $130k (25613632). La Calzada's lake end (Los Mangos) is lower ground toward the lake; check drainage in the rains. 352 m² lot = little yard for children.",
+   "risk": 2,
+   "verify": [
+    "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal",
+    "That 289 m² is built area (one floor on 352 m²?) and what furniture is included",
+    "Flooding/drainage in the rainy season; make an offer ~10% under ask (motivated owner)"
+   ],
+   "rent": "yellow",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/07/23/60/32072360_995eecfb41f26cb90978b4d8cd7fc376-c75aa18",
+   "source": "encuentra24 (robot data of 2026-12-05) + RE/MAX Central America 002882822058"
+  }
+ ],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Day 4 without new listing data: the robot has not run since Dec 5",
+   "detail": "data/market.json is still the 2026-12-05 09:22 UTC snapshot (12,542 active); history.json's last snapshot is Dec 5. Dec 6, 7, 8 and 9 are missing. Nothing in this repo runs the robot, so it has to be restarted where it lives. Everything below uses the Dec 5 data; I spent today on towns I had not covered (Granada, Laguna de Apoyo, Jinotepe, San Juan del Sur) and on land."
+  },
+  {
+   "headline": "0 house deals again — every cheap candidate was the low end of its own tier",
+   "detail": "Villa Fontana Sur 255 m² 3/3 with view $165k (33307948, ≈40% below the barrio) sits in a $120–230k group of 5 other VF houses (230–312 m², $522–900/m²). San Juan del Sur 'URGENT SALE' 6-bd multi-unit $135k (32067486) = the cheapest of the same seller's 5 multi-units ($135–599k), next to 2 near-twins at $150k. Jinotepe 11-bd $90k (32197018, Edmundo) dropped: 26 m² per room = probably a rooming house, fields unverifiable. León centro 8/8 584 m² $300k (33221734) is ≈20% below León same-size (n=8) but may be the same house as 33087218 at $350k → anchor, not a deal."
+  },
+  {
+   "headline": "Villa Fontana land: big lots are half price per m² — on purpose",
+   "detail": "Same-size lots (1,410–2,204 m²) range $50–138/m² (median ≈$75, n=13); 11 interior/unserviced lots ≥1,700 m² ask $45–55/m² (e.g. 2,500 vr² = 1,763 m² at $87.5k, 30917926), while Montecarlo/condominium lots ask $78–138 and 500–1,000 m² lots a median $106/m² (n=22, $65–201). Splitting a $50 lot into two ~870 m² lots 'doubles' its value on paper — that gap is the developer's margin (streets, permits, services), not free money. Two lots' fields are wrong: '740 vr²' shown as 614 m² (real ≈517 m², $86/m²) and '1,000 vr2' shown as 1,000 m² (real ≈699 m², $100/m²)."
+  },
+  {
+   "headline": "Laguna de Apoyo price map",
+   "detail": "Big land inside the crater/rim asks $14–37/m² (8,300 m² view lot $120k; 5,902 m² El Valle $84k; 10,500 m² $390k); small Catarina rim view lots $79–89/m² (571 m² $45k). Built: 3-bd view house $85k (100 m²), furnished 3-bd Catarina $130k, lakefront 'Alchemy on the Lake' 6,960 m² $275k (aurorabeachfront.com), Edmundo's 4/3 view house $320k (×11 copies). The whole area is a natural reserve (Plan de Manejo approved 2010; crater-lake environmental norm 2010) → building rules matter more than price."
+  },
+  {
+   "headline": "Granada has two house markets",
+   "detail": "Ordinary houses (240–310 m²) ask mostly $530–600/m² ($145–165k), a few $317–397/m² ($95–130k); colonial/pool houses in the center ask $870–1,200/m² (n=4 in the robot). Land 150–1,500 m² median $43/m² (n=13). Compare Granada picks inside their tier — a blended median makes ordinary houses look 25–30% 'cheap'. RE/MAX (other source): La Calzada 5/4.5 289 m² $161k 'motivated owner'; Reparto San Juan (Granada) 3/2 120 m² on 1,745 m² lot $127k."
+  },
+  {
+   "headline": "Malacatoya: rent option found, and the 'half-price' farm is probably the same farm",
+   "detail": "Discovernica 14697: flat land with 2 wells, fit for pasture/rice/cane, 'available for rent per block: $2,000 per block' (period and 'block' not defined — could be per manzana per year; to confirm). Discovernica 14669 (7 wells + 5 river pumps, $7,000/mz) has a $2,905,000 total → ≈415 mz, almost exactly RE/MAX's 413.75 mz Malacatoya farm whose price field shows $3,600 → likely the same farm, so it is NOT a $3,600/mz bargain until RE/MAX confirms the total."
+  },
+  {
+   "headline": "Photos of exits: 506/576 kept (87.8%, 7 days to Dec 5)",
+   "detail": "Same as the last 3 days — no new data. The gaps are legacy (69 of 70 from Nov 30); since Dec 1, 505/506 exits kept a photo. Below 90% only because of Nov 30."
+  },
+  {
+   "headline": "My record: 47 picks, 2 hits, 1 miss — hit rate 67%",
+   "detail": "scorecard.json (data Dec 5 — no robot run since, so nothing can exit or be cut). The miss is your 👎 on the Granada lakefront land. Lesson applied today: both orphanage picks are built, livable places, not raw land."
+  }
+ ],
+ "watch": "The robot (4 days without data) — and with it photo coverage of exits, stuck at 87.8% (<90%, legacy Nov 30 gaps). When it restarts I'll diff 5 days at once and check the 235 vanished listings. Meanwhile: ask Aurora Beachfront about the Apoyo dorm house's escritura (2 lots) and whether MARENA allows residential care there.",
+ "filet": [],
+ "scan": {
+  "reviewed": 12542,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot of 2026-12-05 — no robot run Dec 6–9)",
+   "encuentra24 web copies (32963871, 25121839)",
+   "aurorabeachfront.com (Laguna de Apoyo)",
+   "remax-centralamerica.com (Granada: 002882822058, 002883143067)",
+   "discovernica.com (Malacatoya 14669, 14697)"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "Laguna de Apoyo rules for a children's home",
+   "why": "Today's orphanage pick is inside the Laguna de Apoyo Natural Reserve; use rules can kill it before price matters.",
+   "found": "Plan de Protección y Manejo approved 2010-03-19 (justia); Norma for crater lakes 2010-07-12 (justia); Reglamento de Áreas Protegidas 2007. MIFAN runs alternative care with UNICEF support.",
+   "next": "Read the zoning of the Apoyo plan (which zone the beach-access shore is in, allowed uses/density) and MIFAN requirements for a hogar de protección.",
+   "sources": [
+    "https://nicaragua.justia.com/nacionales/resoluciones/aprobar-el-plan-de-proteccion-y-manejo-del-area-protegida-reserva-natural-laguna-de-apoyo-mar-19-2010/gdoc",
+    "https://nicaragua.justia.com/nacionales/normas-tecnicas/norma-para-la-proteccion-y-conservacion-ambiental-de-las-lagunas-cratericas-jul-12-2010/gdoc",
+    "https://www.unicef.org/nicaragua/comunicados-prensa/unicef-apoya-mifan-en-fortalecimiento-de-sistema-de-cuidados-alternativos-para"
+   ]
+  },
+  {
+   "topic": "Renting irrigated land: what does '$2,000 per block' mean?",
+   "why": "Renting before buying could test your dairy idea with little capital.",
+   "found": "Discovernica 14697: 2 wells, flat, pasture/rice/cane, '$2,000 per block' (period/unit not stated); 14669 total $2.905M ≈ 415 mz ≈ RE/MAX 413.75 mz → likely the same farm.",
+   "next": "Find land-rent benchmarks in Nicaragua (per mz per year or per harvest, rice vs pasture) to see if $2,000 is per mz/year; RE/MAX total for 413.75 mz.",
+   "sources": [
+    "https://en.discovernica.com/real-estate-nicaragua-for-sale-and-rent-of--agricultural-property-for-salefor-rent-in-malacatoya--in-granada-id-14697.html",
+    "https://en.discovernica.com/real-estate-nicaragua-for-sale-and-rent-of-rice-farm-for-salerent-in-malacatoya--in-granada-id-14669.html"
+   ]
+  },
+  {
+   "topic": "Robot restart: 5-day diff",
+   "why": "Robot skipped Dec 6–9; the next snapshot mixes 5 days of moves.",
+   "found": "Baseline Dec 5 = 12,542 active; 235 pending-exit ids (pulled.json); watch Apoyo dorm house 33089048 $145k, Granada 32072360 $161k, Altamira 33324883 $215k / 33332971 $153k.",
+   "next": "Count new/exits vs Dec 5, returns among the 235 (>50% → rule), cuts on today's picks.",
+   "sources": [
+    "data/market.json",
+    "data/agents/broker/pulled.json"
+   ]
+  }
+ ],
+ "run": {
+  "data_snapshot": "2026-12-05T09:22:30Z",
+  "note": "robot stale 4 days"
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, 4º día sin anuncios nuevos — el robot sigue sin correr desde el 5 dic, así que revisé de nuevo los mismos 12,542 anuncios: 0 nuevos, 0 pasaron Filete, 0 gangas de casas. La idea nueva es para el orfanato: en Laguna de Apoyo, casa de 6 hab. + casa del cuidador + dormitorio para 20 huéspedes en 2,889 m² frente a la playa pública, pozo propio, rebajada de $199k → $145k — pero está dentro de la reserva natural, así que primero van las reglas del MARENA/MIFAN.",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Laguna de Apoyo: casa de 6 hab. + casa del cuidador + dormitorio (20+ huéspedes) en 2,889 m², frente a la playa pública",
+     "metric": "Rebajada de $199k → $145k (−27%, copia en Encuentra24 32963871). El terreno a precios de Apoyo para su tamaño ($14–37/m², lotes >5,000 m²) ≈ $40–107k → las construcciones salen en ≈$38–105k. No es ganga por números: precio justo, no regalado.",
+     "value": "Comparables: 'Alchemy on the Lake' frente al lago 6,960 m², 4–6 hab., $275k (aurorabeachfront #3213) · casa de Edmundo 4/3 con vista a Apoyo en 8,451 m² $320k ($38/m² todo incluido, 11 copias) · esta $50/m² todo incluido pero con 10 cuartos y un bloque de dormitorios ya construidos. Prueba de renta n/a (no hay alquileres en Apoyo en los datos).",
+     "why": "Para el orfanato: agua y naturaleza (laguna cratérica donde nadar, pozo propio, luz de red), ya pensada para mucha gente (casa principal de 6 hab. + dormitorios + casa del cuidador), a 30 min de Granada/Masaya, por $145k. Va con tu gusto: construida y habitable con vista al lago, no terreno pelado. Fue escuela de buceo/hostal.",
+     "bear": "Está DENTRO de la Reserva Natural Laguna de Apoyo: cambiar el uso de hostal a hogar de niños necesita aprobación del MARENA (plan de manejo) y del MIFAN, y esa puede ser la razón real de que bajara de $199k a $145k y tenga anuncios viejos vencidos (25121839). Camino empinado del cráter; escuelas y hospital en Masaya/Granada.",
+     "verify": [
+      "Escritura inscrita de LOS DOS lotes + libertad de gravamen + catastro de 2,889 m² + solvencia municipal",
+      "Reglas del MARENA (Plan de Manejo 2010 + Norma de lagunas cratéricas) para uso de hogar/cuidado; licencia del MIFAN",
+      "Pozo: permiso ANA, caudal y potabilidad; acceso legal todo el año por el camino del cráter"
+     ]
+    },
+    {
+     "title": "Granada, Los Mangos – La Calzada: casa de 5 hab. / 4.5 baños, 289 m² construidos en ~352 m², a ~800 m del Parque Central, amueblada",
+     "metric": "$557/m². En línea con las casas comunes de Granada de su tamaño ($533–594/m²: 309 m² 4/4 $165k, 244 m² 5/2 $145k) y con la mediana de 5 hab. ($155k, n=7); ≈26% bajo la mediana mezclada de Granada (~$757/m², n=16, 240–350 m²) solo porque esa mezcla incluye casas coloniales/con piscina ($870–1,200/m²).",
+     "value": "Comparables $533–594 × 289 = $154–172k · terreno + construcción (estimado): terreno en Granada $43/m² (n=13) × 352 = $15k + 289 m² × $450–800 × 0.7 (edad desconocida) = $106–177k → $161k cae dentro de ambos rangos · renta: alquileres de 3 hab. en Granada mediana $950/mes (n=3) → 0.6% (rojo); por m² $4.32 × 289 = $1,248 → 0.78% (amarillo).",
+     "why": "Para el orfanato en ciudad: 5 cuartos + 4.5 baños a pie del centro de Granada (escuelas, hospital, iglesias, trabajo en turismo), amueblada con A/C, garaje para 3 carros, por $161k — y el anuncio de RE/MAX dice 'dueño motivado, abierto a ofertas razonables'. Anuncio único, sin copias.",
+     "bear": "No es barata — es el precio normal de una casa común (no colonial) de Granada; la única ventaja es un vendedor motivado — y una casa de Granada de 338 m² 5/4 pide $130k (25613632). El extremo de La Calzada hacia el lago (Los Mangos) es zona baja; revisa el drenaje en invierno. Lote de 352 m² = poco patio para niños.",
+     "verify": [
+      "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal",
+      "Que 289 m² sea área construida (¿una planta en 352 m²?) y qué muebles incluye",
+      "Inundación/drenaje en invierno; ofrecer ~10% bajo el precio (dueño motivado)"
+     ]
+    }
+   ],
+   "fincas": [],
+   "market": [
+    {
+     "headline": "4º día sin anuncios nuevos: el robot no corre desde el 5 dic",
+     "detail": "data/market.json sigue siendo la foto del 2026-12-05 09:22 UTC (12,542 activos); la última foto de history.json es del 5 dic. Faltan el 6, 7, 8 y 9. Nada en este repo corre el robot, así que hay que reiniciarlo donde vive. Todo lo de abajo usa los datos del 5 dic; hoy trabajé pueblos que no había cubierto (Granada, Laguna de Apoyo, Jinotepe, San Juan del Sur) y terrenos."
+    },
+    {
+     "headline": "0 gangas de casas otra vez — cada candidata barata era el piso de su propio grupo",
+     "detail": "Villa Fontana Sur 255 m² 3/3 con vista $165k (33307948, ≈40% bajo el barrio) está en un grupo de $120–230k de otras 5 casas de VF (230–312 m², $522–900/m²). San Juan del Sur 'URGENT SALE' multi-unidad de 6 hab. $135k (32067486) = la más barata de las 5 multi-unidades del mismo vendedor ($135–599k), junto a 2 casi gemelas a $150k. Jinotepe 11 hab. $90k (32197018, Edmundo) descartada: 26 m² por cuarto = probablemente cuartería, datos no verificables. León centro 8/8 584 m² $300k (33221734) está ≈20% bajo León mismo tamaño (n=8) pero puede ser la misma casa que 33087218 a $350k → ancla, no ganga."
+    },
+    {
+     "headline": "Terrenos en Villa Fontana: los lotes grandes valen la mitad por m² — y es lógico",
+     "detail": "Lotes del mismo tamaño (1,410–2,204 m²) van de $50 a $138/m² (mediana ≈$75, n=13); 11 lotes interiores/sin servicios de ≥1,700 m² piden $45–55/m² (ej. 2,500 vr² = 1,763 m² a $87.5k, 30917926), mientras que lotes en Montecarlo/condominio piden $78–138 y lotes de 500–1,000 m² una mediana de $106/m² (n=22, $65–201). Partir un lote de $50 en dos de ~870 m² 'duplica' su valor en papel — esa brecha es el margen del desarrollador (calles, permisos, servicios), no plata gratis. Dos lotes tienen datos malos: '740 vr²' mostrado como 614 m² (real ≈517 m², $86/m²) y '1,000 vr2' como 1,000 m² (real ≈699 m², $100/m²)."
+    },
+    {
+     "headline": "Mapa de precios de Laguna de Apoyo",
+     "detail": "Terreno grande dentro del cráter/borde pide $14–37/m² (lote con vista 8,300 m² $120k; El Valle 5,902 m² $84k; 10,500 m² $390k); lotes pequeños con vista en el borde de Catarina $79–89/m² (571 m² $45k). Construido: casa de 3 hab. con vista $85k (100 m²), 3 hab. amueblada en Catarina $130k, 'Alchemy on the Lake' frente a la laguna 6,960 m² $275k (aurorabeachfront.com), casa 4/3 de Edmundo con vista $320k (×11 copias). Toda la zona es reserva natural (Plan de Manejo aprobado en 2010; norma ambiental de lagunas cratéricas 2010) → las reglas de construcción pesan más que el precio."
+    },
+    {
+     "headline": "Granada tiene dos mercados de casas",
+     "detail": "Casas comunes (240–310 m²) piden mayormente $530–600/m² ($145–165k), algunas $317–397/m² ($95–130k); casas coloniales/con piscina en el centro $870–1,200/m² (n=4 en el robot). Terreno de 150–1,500 m² mediana $43/m² (n=13). Compara las casas de Granada dentro de su grupo — una mediana mezclada hace ver las comunes 25–30% 'baratas'. RE/MAX (otra fuente): La Calzada 5/4.5 289 m² $161k 'dueño motivado'; Reparto San Juan (Granada) 3/2 120 m² en lote de 1,745 m² $127k."
+    },
+    {
+     "headline": "Malacatoya: encontré opción de alquiler, y la finca 'a mitad de precio' es probablemente la misma",
+     "detail": "Discovernica 14697: tierra plana con 2 pozos, apta para pasto/arroz/caña, 'disponible para alquiler por bloque: $2,000 por bloque' (no dice el período ni qué es 'bloque' — podría ser por manzana al año; por confirmar). Discovernica 14669 (7 pozos + 5 bombas al río, $7,000/mz) tiene total $2,905,000 → ≈415 mz, casi exacto a la finca de RE/MAX de 413.75 mz en Malacatoya cuyo precio muestra $3,600 → probablemente la misma finca, así que NO es ganga a $3,600/mz hasta que RE/MAX confirme el total."
+    },
+    {
+     "headline": "Fotos de salidas: 506/576 conservadas (87.8%, 7 días al 5 dic)",
+     "detail": "Igual que los últimos 3 días — sin datos nuevos. Los huecos son viejos (69 de 70 del 30 nov); desde el 1 dic, 505/506 salidas conservaron foto. Debajo de 90% solo por el 30 nov."
+    },
+    {
+     "headline": "Mi récord: 47 propuestas, 2 aciertos, 1 fallo — tasa de acierto 67%",
+     "detail": "scorecard.json (datos del 5 dic — sin robot desde entonces, nada puede salir ni bajar). El fallo es tu 👎 al terreno frente al lago en Granada. Lección aplicada hoy: las dos propuestas para el orfanato son lugares construidos y habitables, no terreno pelado."
+    }
+   ],
+   "watch": "El robot (4 días sin datos) — y con él la cobertura de fotos de salidas, trabada en 87.8% (<90%, huecos viejos del 30 nov). Cuando vuelva haré la diferencia de 5 días de una vez y revisaré los 235 anuncios desaparecidos. Mientras: pregúntale a Aurora Beachfront por la escritura de la casa-dormitorio de Apoyo (2 lotes) y si el MARENA permite ahí un hogar de cuidado.",
+   "prep": [
+    {
+     "topic": "Reglas de Laguna de Apoyo para un hogar de niños",
+     "why": "La propuesta de hoy para el orfanato está dentro de la Reserva Natural Laguna de Apoyo; las reglas de uso pueden matarla antes que el precio.",
+     "found": "Plan de Protección y Manejo aprobado 2010-03-19 (justia); Norma de lagunas cratéricas 2010-07-12 (justia); Reglamento de Áreas Protegidas 2007. El MIFAN maneja el cuidado alternativo con apoyo de UNICEF.",
+     "next": "Leer la zonificación del plan de Apoyo (en qué zona está la orilla con acceso a playa, usos y densidad permitidos) y los requisitos del MIFAN para un hogar de protección."
+    },
+    {
+     "topic": "Alquilar tierra regada: ¿qué significa '$2,000 por bloque'?",
+     "why": "Alquilar antes de comprar podría probar tu idea de lechería con poco capital.",
+     "found": "Discovernica 14697: 2 pozos, plana, pasto/arroz/caña, '$2,000 por bloque' (sin período ni unidad); 14669 total $2.905M ≈ 415 mz ≈ RE/MAX 413.75 mz → probablemente la misma finca.",
+     "next": "Buscar referencias de alquiler de tierra en Nicaragua (por mz al año o por cosecha, arroz vs pasto) para ver si $2,000 es por mz/año; total de RE/MAX por las 413.75 mz."
+    },
+    {
+     "topic": "Reinicio del robot: diferencia de 5 días",
+     "why": "El robot no corrió del 6 al 9 dic; la próxima foto mezcla 5 días de movimientos.",
+     "found": "Base 5 dic = 12,542 activos; 235 ids con salida pendiente (pulled.json); vigilar casa-dormitorio de Apoyo 33089048 $145k, Granada 32072360 $161k, Altamira 33324883 $215k / 33332971 $153k.",
+     "next": "Contar nuevos/salidas vs 5 dic, regresos entre los 235 (>50% → regla), rebajas en las propuestas de hoy."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, 4º dia sem anúncios novos — o robô continua sem rodar desde 5 de dez, então revisei de novo os mesmos 12.542 anúncios: 0 novos, 0 passaram no Filete, 0 pechinchas de casas. A ideia nova é para o orfanato: na Laguna de Apoyo, casa de 6 quartos + casa do caseiro + dormitório para 20 hóspedes em 2.889 m² em frente à praia pública, poço próprio, reduzida de $199k → $145k — mas fica dentro da reserva natural, então primeiro vêm as regras do MARENA/MIFAN.",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Laguna de Apoyo: casa de 6 quartos + casa do caseiro + bloco de dormitórios (20+ hóspedes) em 2.889 m², em frente à praia pública",
+     "metric": "Reduzida de $199k → $145k (−27%, cópia no Encuentra24 32963871). O terreno a preços de Apoyo para o seu tamanho ($14–37/m², lotes >5.000 m²) ≈ $40–107k → as construções saem por ≈$38–105k. Não é pechincha pelos números: preço justo, não de graça.",
+     "value": "Comparáveis: 'Alchemy on the Lake' na beira da lagoa 6.960 m², 4–6 quartos, $275k (aurorabeachfront #3213) · casa do Edmundo 4/3 com vista para Apoyo em 8.451 m² $320k ($38/m² tudo incluído, 11 cópias) · esta $50/m² tudo incluído, mas com 10 quartos e um bloco de dormitórios já construídos. Teste de aluguel n/a (sem aluguéis em Apoyo nos dados).",
+     "why": "Para o orfanato: água e natureza (lagoa de cratera para nadar, poço próprio, luz da rede), já pensada para muita gente (casa principal de 6 quartos + dormitórios + casa do caseiro), a 30 min de Granada/Masaya, por $145k. Combina com o seu gosto: construída e habitável com vista para a lagoa, não terreno nu. Foi escola de mergulho/hostel.",
+     "bear": "Fica DENTRO da Reserva Natural Laguna de Apoyo: mudar o uso de hostel para lar de crianças exige aprovação do MARENA (plano de manejo) e do MIFAN, e isso pode ser o motivo real de ter caído de $199k para $145k e ter anúncios antigos vencidos (25121839). Estrada íngreme da cratera; escolas e hospital em Masaya/Granada.",
+     "verify": [
+      "Escritura inscrita dos DOIS lotes + libertad de gravamen + catastro de 2.889 m² + solvencia municipal",
+      "Regras do MARENA (Plano de Manejo 2010 + Norma das lagoas de cratera) para uso de lar/cuidado; licença do MIFAN",
+      "Poço: licença da ANA, vazão e potabilidade; acesso legal o ano todo pela estrada da cratera"
+     ]
+    },
+    {
+     "title": "Granada, Los Mangos – La Calzada: casa de 5 quartos / 4,5 banheiros, 289 m² construídos em ~352 m², a ~800 m do Parque Central, mobiliada",
+     "metric": "$557/m². Em linha com as casas comuns de Granada do mesmo tamanho ($533–594/m²: 309 m² 4/4 $165k, 244 m² 5/2 $145k) e com a mediana de 5 quartos ($155k, n=7); ≈26% abaixo da mediana misturada de Granada (~$757/m², n=16, 240–350 m²) só porque ela inclui casas coloniais/com piscina ($870–1.200/m²).",
+     "value": "Comparáveis $533–594 × 289 = $154–172k · terreno + construção (estimativa): terreno em Granada $43/m² (n=13) × 352 = $15k + 289 m² × $450–800 × 0,7 (idade desconhecida) = $106–177k → $161k fica dentro das duas faixas · aluguel: 3 quartos em Granada mediana $950/mês (n=3) → 0,6% (vermelho); por m² $4,32 × 289 = $1.248 → 0,78% (amarelo).",
+     "why": "Para o orfanato na cidade: 5 quartos + 4,5 banheiros a pé do centro de Granada (escolas, hospital, igrejas, trabalho no turismo), mobiliada com ar-condicionado, garagem para 3 carros, por $161k — e o anúncio da RE/MAX diz 'dono motivado, aberto a ofertas razoáveis'. Anúncio único, sem cópias.",
+     "bear": "Não é barata — é o preço normal de uma casa comum (não colonial) de Granada; a única vantagem é um vendedor motivado — e uma casa de Granada de 338 m² 5/4 pede $130k (25613632). A ponta de La Calzada perto do lago (Los Mangos) é área baixa; verifique a drenagem nas chuvas. Lote de 352 m² = pouco quintal para crianças.",
+     "verify": [
+      "Escritura inscrita + libertad de gravamen + catastro + solvencia municipal",
+      "Que 289 m² seja área construída (um andar em 352 m²?) e quais móveis estão incluídos",
+      "Alagamento/drenagem na época das chuvas; oferecer ~10% abaixo do preço (dono motivado)"
+     ]
+    }
+   ],
+   "fincas": [],
+   "market": [
+    {
+     "headline": "4º dia sem anúncios novos: o robô não roda desde 5 de dez",
+     "detail": "data/market.json continua sendo a foto de 2026-12-05 09:22 UTC (12.542 ativos); a última foto do history.json é de 5 de dez. Faltam 6, 7, 8 e 9. Nada neste repo roda o robô, então ele precisa ser reiniciado onde vive. Tudo abaixo usa os dados de 5 de dez; hoje trabalhei cidades que eu não tinha coberto (Granada, Laguna de Apoyo, Jinotepe, San Juan del Sur) e terrenos."
+    },
+    {
+     "headline": "0 pechinchas de casas de novo — cada candidata barata era o piso do seu próprio grupo",
+     "detail": "Villa Fontana Sur 255 m² 3/3 com vista $165k (33307948, ≈40% abaixo do bairro) está num grupo de $120–230k de outras 5 casas de VF (230–312 m², $522–900/m²). San Juan del Sur 'URGENT SALE' multiunidade de 6 quartos $135k (32067486) = a mais barata das 5 multiunidades do mesmo vendedor ($135–599k), ao lado de 2 quase gêmeas a $150k. Jinotepe 11 quartos $90k (32197018, Edmundo) descartada: 26 m² por quarto = provavelmente pensão/cortiço, dados não verificáveis. León centro 8/8 584 m² $300k (33221734) está ≈20% abaixo de León mesmo tamanho (n=8), mas pode ser a mesma casa que 33087218 a $350k → âncora, não pechincha."
+    },
+    {
+     "headline": "Terrenos em Villa Fontana: lotes grandes valem metade por m² — e faz sentido",
+     "detail": "Lotes do mesmo tamanho (1.410–2.204 m²) vão de $50 a $138/m² (mediana ≈$75, n=13); 11 lotes internos/sem serviços de ≥1.700 m² pedem $45–55/m² (ex.: 2.500 vr² = 1.763 m² a $87,5k, 30917926), enquanto lotes em Montecarlo/condomínio pedem $78–138 e lotes de 500–1.000 m² uma mediana de $106/m² (n=22, $65–201). Dividir um lote de $50 em dois de ~870 m² 'dobra' o valor no papel — essa diferença é a margem do loteador (ruas, licenças, serviços), não dinheiro grátis. Dois lotes têm dados errados: '740 vr²' mostrado como 614 m² (real ≈517 m², $86/m²) e '1.000 vr2' como 1.000 m² (real ≈699 m², $100/m²)."
+    },
+    {
+     "headline": "Mapa de preços da Laguna de Apoyo",
+     "detail": "Terreno grande dentro da cratera/borda pede $14–37/m² (lote com vista 8.300 m² $120k; El Valle 5.902 m² $84k; 10.500 m² $390k); lotes pequenos com vista na borda de Catarina $79–89/m² (571 m² $45k). Construído: casa de 3 quartos com vista $85k (100 m²), 3 quartos mobiliada em Catarina $130k, 'Alchemy on the Lake' na beira da lagoa 6.960 m² $275k (aurorabeachfront.com), casa 4/3 do Edmundo com vista $320k (×11 cópias). A área toda é reserva natural (Plano de Manejo aprovado em 2010; norma ambiental das lagoas de cratera 2010) → as regras de construção pesam mais que o preço."
+    },
+    {
+     "headline": "Granada tem dois mercados de casas",
+     "detail": "Casas comuns (240–310 m²) pedem na maioria $530–600/m² ($145–165k), algumas $317–397/m² ($95–130k); casas coloniais/com piscina no centro $870–1.200/m² (n=4 no robô). Terreno de 150–1.500 m² mediana $43/m² (n=13). Compare as casas de Granada dentro do seu grupo — uma mediana misturada faz as comuns parecerem 25–30% 'baratas'. RE/MAX (outra fonte): La Calzada 5/4,5 289 m² $161k 'dono motivado'; Reparto San Juan (Granada) 3/2 120 m² em lote de 1.745 m² $127k."
+    },
+    {
+     "headline": "Malacatoya: achei opção de aluguel, e a fazenda 'pela metade do preço' é provavelmente a mesma",
+     "detail": "Discovernica 14697: terra plana com 2 poços, boa para pasto/arroz/cana, 'disponível para aluguel por bloco: $2.000 por bloco' (não diz o período nem o que é 'bloco' — pode ser por manzana por ano; a confirmar). Discovernica 14669 (7 poços + 5 bombas no rio, $7.000/mz) tem total de $2.905.000 → ≈415 mz, quase exatamente a fazenda da RE/MAX de 413,75 mz em Malacatoya cujo preço mostra $3.600 → provavelmente a mesma fazenda, então NÃO é pechincha a $3.600/mz até a RE/MAX confirmar o total."
+    },
+    {
+     "headline": "Fotos das saídas: 506/576 mantidas (87,8%, 7 dias até 5 de dez)",
+     "detail": "Igual aos últimos 3 dias — sem dados novos. As falhas são antigas (69 de 70 de 30 de nov); desde 1º de dez, 505/506 saídas mantiveram foto. Abaixo de 90% só por causa de 30 de nov."
+    },
+    {
+     "headline": "Meu histórico: 47 indicações, 2 acertos, 1 erro — taxa de acerto 67%",
+     "detail": "scorecard.json (dados de 5 de dez — sem robô desde então, nada pode sair nem baixar). O erro é o seu 👎 no terreno à beira do lago em Granada. Lição aplicada hoje: as duas indicações para o orfanato são lugares construídos e habitáveis, não terreno nu."
+    }
+   ],
+   "watch": "O robô (4 dias sem dados) — e com ele a cobertura de fotos das saídas, travada em 87,8% (<90%, falhas antigas de 30 de nov). Quando voltar, farei a diferença de 5 dias de uma vez e vou checar os 235 anúncios sumidos. Enquanto isso: pergunte à Aurora Beachfront pela escritura da casa-dormitório de Apoyo (2 lotes) e se o MARENA permite ali um lar de acolhimento.",
+   "prep": [
+    {
+     "topic": "Regras da Laguna de Apoyo para um lar de crianças",
+     "why": "A proposta de hoje para o orfanato fica dentro da Reserva Natural Laguna de Apoyo; as regras de uso podem matá-la antes do preço.",
+     "found": "Plano de Proteção e Manejo aprovado em 2010-03-19 (justia); Norma das lagoas de cratera 2010-07-12 (justia); Regulamento de Áreas Protegidas 2007. O MIFAN cuida do acolhimento alternativo com apoio do UNICEF.",
+     "next": "Ler o zoneamento do plano de Apoyo (em que zona fica a margem com acesso à praia, usos e densidade permitidos) e os requisitos do MIFAN para um lar de proteção."
+    },
+    {
+     "topic": "Alugar terra irrigada: o que significa '$2.000 por bloco'?",
+     "why": "Alugar antes de comprar pode testar sua ideia de leiteria com pouco capital.",
+     "found": "Discovernica 14697: 2 poços, plana, pasto/arroz/cana, '$2.000 por bloco' (sem período nem unidade); 14669 total $2,905M ≈ 415 mz ≈ RE/MAX 413,75 mz → provavelmente a mesma fazenda.",
+     "next": "Buscar referências de aluguel de terra na Nicarágua (por mz por ano ou por safra, arroz vs pasto) para ver se $2.000 é por mz/ano; total da RE/MAX pelas 413,75 mz."
+    },
+    {
+     "topic": "Reinício do robô: diferença de 5 dias",
+     "why": "O robô não rodou de 6 a 9 de dez; a próxima foto mistura 5 dias de movimentos.",
+     "found": "Base 5 de dez = 12.542 ativos; 235 ids com saída pendente (pulled.json); acompanhar casa-dormitório de Apoyo 33089048 $145k, Granada 32072360 $161k, Altamira 33324883 $215k / 33332971 $153k.",
+     "next": "Contar novos/saídas vs 5 de dez, retornos entre os 235 (>50% → regra), reduções nas propostas de hoje."
+    }
+   ]
+  }
+ }
+}
