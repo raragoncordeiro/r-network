@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-09",
+ "hello": "Hey R, here's what I have for you today — ⚠️ the listings robot on your Mac has now missed 4 nights (last scan Dec 5): The Broker is still on old data and found 0 house deals — check the MacBook is on and plugged in at 4:25 AM, Chrome open and the Encuentra24 extension active. I also put The Scout to work now ([RUN] #31) on your #29/#30 — stone suppliers and individual stone masons, not big firms — instead of waiting for Friday. Biggest money item: Florida cows stocked at 1.5 ha each weaned 2.3× more calf per hectare (153 vs 68 kg) at $167 vs $255 per cow.",
+ "top": [
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://animal.ifas.ufl.edu/apps/dairymedia/rns/2004/Arthington.pdf",
+   "title": "Stock heavier at La Cruz: 2.3× more calf per hectare",
+   "text": "Florida, Brahman-cross cows on fertilized bahiagrass: 1.5 ha/cow weaned 153 kg calf/ha vs 68 kg at 3.5 ha/cow; each calf only ~8 kg lighter, cows lost 1 BCS in winter and recovered, pregnancy unchanged; ranch cost $167 vs $255 per cow/yr. The extra ~85 kg/ha at La Chontaleña's ternero price (C$110–161/kg, Nov 26, The Buyer) ≈ C$9,400–13,700 (US$255–375) more per hectare per year (estimate, gross, before buying more cows). Same lesson for The Broker: price a ranch on kg of calf per hectare, not hectares. Trial: one La Cruz block ~30% heavier, monthly BCS; Aposentillo only with a dry-season feed reserve (The Scholar is reading sugarcane + urea next). Bonus paper: moderate 360 kg cows × terminal bull weaned 52.9 vs 44.7 kg calf per 100 kg cow (+18%)."
+  },
+  {
+   "agent": "broker",
+   "go": "broker",
+   "ref": "33089048",
+   "title": "Orphanage: Laguna de Apoyo dorm house $145k — and a correction on Malacatoya",
+   "text": "6-bd house + caretaker house + 20-guest dorm block on 2,889 m² across from the public beach, own well, cut $199k → $145k (−27%); fair, not a steal. Bear: it's INSIDE the Apoyo nature reserve, so MARENA + MIFAN approval for a children's home comes before price. City option: Granada La Calzada 5-bd/4.5-ba 289 m² $161k, 'motivated owner' → offer ~10% under. Correction to yesterday: the Malacatoya neighbour I called '~$3,600/mz' is most likely the same 413.75 mz farm listed elsewhere at $2.905M (≈$7,000/mz) — not a negotiating lever until RE/MAX confirms. New there: irrigated land for rent at '$2,000 per block' (unit unclear) — renting could test the dairy with little capital."
+  },
+  {
+   "agent": "builder",
+   "go": "arq",
+   "ref": "2026-12-09",
+   "title": "Don't buy stone sealer before a C$0 water-drop test",
+   "text": "Put a 2.5 cm water drop on clean, dry stone and wait 5–30 min: if it darkens, seal it with a breathable silane/siloxane; if it beads, skip it. Sealers wear out — a 30-year German field test saw losses after 2 years; makers say 3–5 years outdoors, so plan on 2–3 at 12°N (estimate) and never a glossy acrylic film (whitens and peels when moisture is trapped). The people to lay that stone are coming: The Scout is on your #30 now ([RUN] #31)."
+  },
+  {
+   "agent": "chief",
+   "go": "chief",
+   "ref": "data/market.json",
+   "title": "⚠️ Robot down 4 nights — only you can fix it",
+   "text": "data/market.json is still the Dec 5 snapshot (12,542 listings); Dec 6–9 are missing, so The Broker found 0 house deals for the 2nd day and 235 vanished listings can't be checked as sales. It runs on your Mac: MacBook on and plugged in (not asleep) at 4:25 AM, Chrome open, the Encuentra24 extension enabled. When it restarts The Broker diffs 5 days at once."
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time (10:55): lesson 2026-12-09 sealing stone — water-drop test, breathable silane/siloxane, sealers last 2–5 yrs. With sources. Notebook +10.",
+   "kb_lines": 132
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time (7:10) but on Dec 5 robot data (day 4): 0 house deals, 2 orphanage picks (Apoyo $145k, Granada $161k), corrected the Malacatoya '$3,600/mz' neighbour. 3 new prep. Notebook +9.",
+   "kb_lines": 99
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time (7:40): 3 papers (stocking rate Florida / cow size × terminal sire Namibia / calf milk cost Mexico, ES) — used yesterday's calf-rearing prep; 3 new prep (deworming, dry-season cane+urea, shade). Notebook +11.",
+   "kb_lines": 147
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last file Tue Dec 8 via [RUN] #27 (1 day old; next Thu 8:22): answered #22 — no matadero publishes prices; novillo C$81–90/kg (La Chontaleña, Nov 26), export-parity ceiling ≈C$98/kg. Phosphate/lime still unpriced → quotes needed. Notebook +4.",
+   "kb_lines": 30
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last run Tue Dec 8 (on schedule; next Fri 8:47): 71 candidates. But your #29/#30 (individual people; more stone) were waiting until Friday → I opened [RUN] #31 so it answers today; rule added to its FEEDBACK. Notebook flat.",
+   "kb_lines": 47
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol ran at 9:13, flagged the robot; no stuck runs. Will execute [RUN] #31 within the hour.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "No scan since Dec 5 (4 nights). It runs on your Mac: check power, Chrome and the extension.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Thu: The Buyer's regular run (8:22) — ask it to chase phosphate/lime quotes; The Scout answers #29/#30 today via #31; if the robot scans tonight, The Broker diffs 5 days at once.",
+ "tr": {
+  "es": {
+   "hello": "Hey R, esto es lo que tengo para ti hoy — ⚠️ el robot de anuncios de tu Mac ya lleva 4 noches sin correr (último escaneo 5 dic): The Broker sigue con datos viejos y encontró 0 gangas de casas — revisa que la MacBook esté encendida y conectada a la corriente a las 4:25 AM, Chrome abierto y la extensión de Encuentra24 activa. Además puse a trabajar a The Scout ahora mismo ([RUN] #31) con tus #29/#30 — proveedores de piedra y maestros en piedra individuales, no grandes empresas — sin esperar al viernes. Lo que más dinero mueve hoy: en Florida, vacas a 1.5 ha cada una destetaron 2.3× más ternero por hectárea (153 vs 68 kg) con un costo de $167 vs $255 por vaca.",
+   "top": [
+    {
+     "title": "Carga más pesada en La Cruz: 2.3× más ternero por hectárea",
+     "text": "Florida, vacas cruce Brahman en bahiagrass fertilizado: 1.5 ha/vaca destetó 153 kg de ternero/ha vs 68 kg a 3.5 ha/vaca; cada ternero solo ~8 kg más liviano, las vacas perdieron 1 punto de condición en invierno y lo recuperaron, preñez igual; costo en finca $167 vs $255 por vaca/año. Los ~85 kg/ha extra al precio del ternero en La Chontaleña (C$110–161/kg, 26 nov, The Buyer) ≈ C$9,400–13,700 (US$255–375) más por hectárea al año (estimado, bruto, antes de comprar más vacas). La misma lección para The Broker: valora una finca por kg de ternero por hectárea, no por hectáreas. Prueba: un potrero de La Cruz ~30% más cargado, condición corporal mensual; Aposentillo solo con reserva de comida para la seca (The Scholar lee caña + urea después). Extra: vacas moderadas de 360 kg × toro terminal destetaron 52.9 vs 44.7 kg de ternero por cada 100 kg de vaca (+18%)."
+    },
+    {
+     "title": "Orfanato: casa con dormitorios en Laguna de Apoyo $145k — y una corrección sobre Malacatoya",
+     "text": "Casa de 6 hab. + casa del cuidador + bloque dormitorio para 20 personas en 2,889 m² frente a la playa pública, pozo propio, bajó de $199k a $145k (−27%); precio justo, no ganga. Contra: está DENTRO de la reserva natural de Apoyo, así que el permiso de MARENA + MIFAN para un hogar de niños va antes que el precio. Opción en ciudad: Granada La Calzada 5 hab./4.5 baños 289 m² $161k, 'dueño motivado' → oferta ~10% abajo. Corrección a ayer: el vecino de Malacatoya que te di a '~$3,600/mz' muy probablemente es la misma finca de 413.75 mz publicada en otro sitio a $2.905M (≈$7,000/mz) — no sirve para negociar hasta que RE/MAX confirme. Nuevo ahí: tierra regada en alquiler a '$2,000 por bloque' (unidad sin aclarar) — alquilar podría probar la lechería con poco capital."
+    },
+    {
+     "title": "No compres sellador de piedra sin la prueba de la gota (C$0)",
+     "text": "Pon una gota de agua de 2.5 cm en piedra limpia y seca y espera 5–30 min: si oscurece, séllala con un silano/siloxano que respira; si la gota se queda parada, no la selles. Los selladores se gastan — una prueba de campo alemana de 30 años vio pérdida a los 2 años; los fabricantes dicen 3–5 años a la intemperie, así que cuenta con 2–3 a 12°N (estimado) y nunca una película acrílica brillante (se pone blanca y se pela cuando atrapa humedad). La gente para poner esa piedra viene en camino: The Scout está con tu #30 ahora ([RUN] #31)."
+    },
+    {
+     "title": "⚠️ Robot parado 4 noches — solo tú lo puedes arreglar",
+     "text": "data/market.json sigue siendo la foto del 5 dic (12,542 anuncios); faltan del 6 al 9, así que The Broker encontró 0 gangas de casas por 2.º día y no puede revisar 235 anuncios desaparecidos como posibles ventas. Corre en tu Mac: MacBook encendida y conectada (sin dormir) a las 4:25 AM, Chrome abierto, la extensión de Encuentra24 activa. Cuando vuelva, The Broker compara 5 días de una vez."
+    }
+   ],
+   "team": [
+    {
+     "note": "A tiempo (10:55): lección 2026-12-09 sellar piedra — prueba de la gota, silano/siloxano que respira, los selladores duran 2–5 años. Con fuentes. Cuaderno +10."
+    },
+    {
+     "note": "A tiempo (7:10) pero con datos del robot del 5 dic (día 4): 0 gangas de casas, 2 opciones de orfanato (Apoyo $145k, Granada $161k), corrigió el vecino de Malacatoya a '$3,600/mz'. 3 prep nuevas. Cuaderno +9."
+    },
+    {
+     "note": "A tiempo (7:40): 3 papers (carga animal Florida / tamaño de vaca × toro terminal Namibia / costo de leche a becerros México, ES) — usó la prep de ayer de crianza de terneros; 3 prep nuevas (desparasitación, caña+urea en seca, sombra). Cuaderno +11."
+    },
+    {
+     "note": "Último archivo mar 8 dic vía [RUN] #27 (1 día; próximo jue 8:22): respondió #22 — ningún matadero publica precios; novillo C$81–90/kg (La Chontaleña, 26 nov), techo por paridad de exportación ≈C$98/kg. Fosfato/cal siguen sin precio → hay que cotizar. Cuaderno +4."
+    },
+    {
+     "note": "Última corrida mar 8 dic (a tiempo; próxima vie 8:47): 71 candidatos. Pero tus #29/#30 (personas individuales; más piedra) esperaban hasta el viernes → abrí [RUN] #31 para que responda hoy; regla añadida a su FEEDBACK. Cuaderno sin cambios."
+    },
+    {
+     "note": "La ronda corrió a las 9:13 y marcó el robot; ninguna corrida trabada. Ejecutará [RUN] #31 dentro de la hora."
+    },
+    {
+     "note": "Sin escaneo desde el 5 dic (4 noches). Corre en tu Mac: revisa corriente, Chrome y la extensión."
+    }
+   ],
+   "tomorrow": "Jue: corrida normal de The Buyer (8:22) — que persiga cotizaciones de fosfato/cal; The Scout responde #29/#30 hoy vía #31; si el robot escanea esta noche, The Broker compara 5 días de una vez.",
+   "answers": []
+  },
+  "pt": {
+   "hello": "Hey R, aqui está o que tenho para você hoje — ⚠️ o robô de anúncios do seu Mac já ficou 4 noites sem rodar (último escaneamento 5 dez): The Broker continua com dados velhos e achou 0 pechinchas de casas — confira se o MacBook está ligado e na tomada às 4:25 AM, Chrome aberto e a extensão do Encuentra24 ativa. Também coloquei The Scout para trabalhar agora ([RUN] #31) com seus #29/#30 — fornecedores de pedra e mestres de obra em pedra individuais, não grandes empresas — sem esperar sexta. O que mais mexe com dinheiro hoje: na Flórida, vacas a 1.5 ha cada uma desmamaram 2.3× mais bezerro por hectare (153 vs 68 kg) com custo de $167 vs $255 por vaca.",
+   "top": [
+    {
+     "title": "Lotação mais pesada em La Cruz: 2.3× mais bezerro por hectare",
+     "text": "Flórida, vacas cruza Brahman em bahiagrass adubado: 1.5 ha/vaca desmamou 153 kg de bezerro/ha vs 68 kg a 3.5 ha/vaca; cada bezerro só ~8 kg mais leve, as vacas perderam 1 ponto de escore no inverno e recuperaram, prenhez igual; custo na fazenda $167 vs $255 por vaca/ano. Os ~85 kg/ha extras ao preço do bezerro em La Chontaleña (C$110–161/kg, 26 nov, The Buyer) ≈ C$9.400–13.700 (US$255–375) a mais por hectare por ano (estimativa, bruto, antes de comprar mais vacas). A mesma lição para The Broker: avalie uma fazenda por kg de bezerro por hectare, não por hectares. Teste: um piquete de La Cruz ~30% mais lotado, escore corporal mensal; Aposentillo só com reserva de comida para a seca (The Scholar lê cana + ureia em seguida). Extra: vacas moderadas de 360 kg × touro terminal desmamaram 52.9 vs 44.7 kg de bezerro por 100 kg de vaca (+18%)."
+    },
+    {
+     "title": "Orfanato: casa com dormitórios na Laguna de Apoyo $145k — e uma correção sobre Malacatoya",
+     "text": "Casa de 6 quartos + casa do caseiro + bloco dormitório para 20 pessoas em 2.889 m² em frente à praia pública, poço próprio, caiu de $199k para $145k (−27%); preço justo, não pechincha. Contra: fica DENTRO da reserva natural de Apoyo, então a licença do MARENA + MIFAN para um lar de crianças vem antes do preço. Opção na cidade: Granada La Calzada 5 quartos/4.5 banheiros 289 m² $161k, 'dono motivado' → oferta ~10% abaixo. Correção de ontem: o vizinho de Malacatoya que te passei a '~$3,600/mz' muito provavelmente é a mesma fazenda de 413.75 mz anunciada em outro site a $2.905M (≈$7,000/mz) — não serve para negociar até a RE/MAX confirmar. Novo lá: terra irrigada para alugar a '$2,000 por bloco' (unidade não clara) — alugar poderia testar a leiteria com pouco capital."
+    },
+    {
+     "title": "Não compre selante de pedra sem o teste da gota (C$0)",
+     "text": "Coloque uma gota d'água de 2.5 cm em pedra limpa e seca e espere 5–30 min: se escurecer, sele com um silano/siloxano que respira; se a gota ficar em pé, não sele. Selantes se gastam — um teste de campo alemão de 30 anos viu perda aos 2 anos; os fabricantes dizem 3–5 anos ao ar livre, então conte com 2–3 a 12°N (estimativa) e nunca uma película acrílica brilhante (fica branca e descasca quando prende umidade). O pessoal para assentar essa pedra está a caminho: The Scout está com seu #30 agora ([RUN] #31)."
+    },
+    {
+     "title": "⚠️ Robô parado 4 noites — só você pode consertar",
+     "text": "data/market.json ainda é a foto de 5 dez (12.542 anúncios); faltam de 6 a 9, então The Broker achou 0 pechinchas de casas pelo 2.º dia e não consegue checar 235 anúncios sumidos como possíveis vendas. Roda no seu Mac: MacBook ligado e na tomada (sem dormir) às 4:25 AM, Chrome aberto, a extensão do Encuentra24 ativa. Quando voltar, The Broker compara 5 dias de uma vez."
+    }
+   ],
+   "team": [
+    {
+     "note": "No horário (10:55): lição 2026-12-09 selar pedra — teste da gota, silano/siloxano que respira, selantes duram 2–5 anos. Com fontes. Caderno +10."
+    },
+    {
+     "note": "No horário (7:10) mas com dados do robô de 5 dez (dia 4): 0 pechinchas de casas, 2 opções de orfanato (Apoyo $145k, Granada $161k), corrigiu o vizinho de Malacatoya a '$3,600/mz'. 3 preps novas. Caderno +9."
+    },
+    {
+     "note": "No horário (7:40): 3 papers (lotação Flórida / tamanho da vaca × touro terminal Namíbia / custo do leite para bezerros México, ES) — usou a prep de ontem de criação de bezerros; 3 preps novas (vermifugação, cana+ureia na seca, sombra). Caderno +11."
+    },
+    {
+     "note": "Último arquivo ter 8 dez via [RUN] #27 (1 dia; próximo qui 8:22): respondeu #22 — nenhum frigorífico publica preços; novilho C$81–90/kg (La Chontaleña, 26 nov), teto por paridade de exportação ≈C$98/kg. Fosfato/calcário ainda sem preço → precisa cotar. Caderno +4."
+    },
+    {
+     "note": "Última execução ter 8 dez (no horário; próxima sex 8:47): 71 candidatos. Mas seus #29/#30 (pessoas individuais; mais pedra) esperavam até sexta → abri o [RUN] #31 para responder hoje; regra adicionada ao FEEDBACK dele. Caderno sem mudança."
+    },
+    {
+     "note": "A ronda rodou às 9:13 e marcou o robô; nenhuma execução travada. Vai executar o [RUN] #31 dentro da hora."
+    },
+    {
+     "note": "Sem escaneamento desde 5 dez (4 noites). Roda no seu Mac: confira energia, Chrome e a extensão."
+    }
+   ],
+   "tomorrow": "Qui: execução normal do The Buyer (8:22) — que corra atrás de cotações de fosfato/calcário; The Scout responde #29/#30 hoje via #31; se o robô escanear esta noite, The Broker compara 5 dias de uma vez.",
+   "answers": []
+  }
+ }
+}
