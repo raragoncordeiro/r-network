@@ -1,7 +1,7 @@
 # The Buyer — knowledge
 ## Best sources per item
 - FX: BCN https://www.bcn.gob.ni/node/10376 — 36.6243 C$/US$ fixed all 2026 (Revista EyN 2026-11-28: same rate kept for 2027).
-- ✅ Granos (maíz/frijol): **MIFIC weekly report of 5 Managua markets** (every Monday, retail C$/lb), published by Canal 4 (canal4.com.ni, search "MIFIC canasta básica"), Canal 6, TN8, El 19 Digital, Radio Nicaragua. Series maíz blanco: 14.67 (3 ago) → 13.60 (12 oct) → 11.60 (23 nov 2026). Frijol rojo 31.53 (23 nov). ×100 = C$/qq al detalle. Beware old 2023–2024 articles that show 2026 in the page header.
+- ✅ Granos (maíz/frijol): **MIFIC weekly report of 5 Managua markets** (every Monday, retail C$/lb), published by Canal 4 (canal4.com.ni, search "MIFIC canasta básica"), Canal 6, TN8, El 19 Digital, Radio Nicaragua. Series maíz blanco: 14.67 (3 ago) → 13.60 (12 oct) → 11.60 (23 nov 2026). Frijol rojo 31.53 (23 nov). Update 2026-12-10: maíz 12.00 (30 nov, Canal 4 'mific-reporta-estabilidad…') → 10.47 (8 dic, radionicaragua.com.ni — slug 'borrador-automatico-…'); frijol rojo 30.47 (30 nov). Radio Nicaragua + TN8 + Canal 4 all fetchable; search 'canal4 canasta básica MIFIC' with mode extended. ×100 = C$/qq al detalle. Beware old 2023–2024 articles that show 2026 in the page header.
 - Before: no official 2026 series reachable (MAG, MIFIC, BAGSA, FAO FPMA API timeout, apen.org.ni blocked, laprensani.com fetch errors). Press works: VosTV, Infobae Nicaragua (cites 100% Noticias), despacho505.com. Next: try FAO FPMA in a browser; MAG/MIFIC Facebook.
 - Commodities: Brownfield daily "closing grain and livestock futures" pages (CBOT/CME settles); Trading Economics live-cattle page (also feeder in its table); DTN weekly retail fertilizer (urea); beef exports: Infobae/Agrolatam citing CETREX/press.
 - Not useful: selinawamucii.com (modelled prices), quiminet (not NI).
@@ -9,6 +9,9 @@
 - Bolsagro combustibles page (58-precios-de-combustibles.html) is text (INE weekly fuel prices) — readable. Price tables 59/60 are images: not readable from the agent (bolsagro.com.ni blocked for curl; WebFetch can't read images). bolsagro.yml robot does NOT exist in the repo (2026-12-07).
 - Blocked/permission-gated from agent (2026-12-07): bcn.gob.ni, salelporvenir.com, tradingeconomics.com.
 - Leche: last farm-gate data C$57/galón Pacífico (Divergentes, 6 feb 2026). Nothing newer online.
+- 2026-12-10: Bolsagro WebFetch failed (permission not answered in unattended run) — not a site block; retry next run. Brownfield Dec 4 URL also failed that way.
+- Not Nicaraguan: agricolaelgranjero.com (El Granjero S.A., Guatemala, prices in quetzales) — ignore for NI prices.
+- Brent settle: thelibraryestate.com daily 'Futures & Options — Market Report' cites Reuters settles.
 ## Supplier directory (businesses only)
 - GuiagroNicaragua, Ciudad Sandino — granos y harinas (maíz, sorgo, soya, harina de soya, maní). WhatsApp (505) 8379-4267, ventas@guiagronicaragua.com
 - Disagro Nicaragua — sal mineralizada 4/6/8%. +505 2249-1640
@@ -17,7 +20,7 @@
 - CASUR, Potosí, Rivas — produce melaza. +505 2563-7010 ext.186
 - To check: Concentrados La Soya (lasoya.net), Cargill Nicaragua, Agrovesa, Agroalsa, Solprosa (Facebook)
 ## Seasonal patterns
-- Nicaragua grain seasons: primera (May–Aug), postrera (Sep–Dec), apante (Dec–Mar). Prices usually soften after harvests — 2026 confirmed: MIFIC maíz blanco −21% from Aug (14.67) to late Nov (11.60) despite El Niño.
+- Nicaragua grain seasons: primera (May–Aug), postrera (Sep–Dec), apante (Dec–Mar). Prices usually soften after harvests — 2026 confirmed: MIFIC maíz blanco −21% from Aug (14.67) to late Nov (11.60) despite El Niño. Kept falling to 10.47 on 8 dic (−29% vs Aug).
 
 ## Cattle auctions — sin datos recientes (2026-12-04)
 - La Chontaleña (Juigalpa, sales Thursdays), Nandaime, Camoapa, Muy Muy, Matiguás, Nueva Guinea, Rivas, El Rama, Boaco, Chinandega: no online results ≤21 days. They publish on Facebook (blocked to fetch). hatopro.com: blocked.
