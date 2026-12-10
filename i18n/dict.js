@@ -10,7 +10,7 @@ const I18N_EXACT = {
 'Exigencia BR-CORTE → mezcla mineral · costo':['BR-CORTE requirement → mineral mix · cost','Exigência BR-CORTE → mistura mineral · custo'],
 'Goals 2027':['Goals 2027','Metas 2027'],'Tus metas del año · progreso':['Your goals for the year · progress','Suas metas do ano · progresso'],
 'Guardado':['Saved','Salvo'],'Guardado ✓':['Saved ✓','Salvo ✓'],'Listo':['Done','Pronto'],'listo':['done','pronto'],'Cerrar':['Close','Fechar'],'Volver':['Back','Voltar'],'← Volver':['← Back','← Voltar'],
-'Borrar':['Delete','Apagar'],'Buscar':['Search','Buscar'],'Agregar':['Add','Adicionar'],'Aplicar':['Apply','Aplicar'],'Renombrar':['Rename','Renomear'],'Duplicar':['Duplicate','Duplicar'],
+'Borrar':['Delete','Apagar'],'Buscar':['Search','Buscar'],'Filtrar por':['Filter by','Filtrar por'],'Precio total':['Total price','Preço total'],'Precio por manzana':['Price per manzana','Preço por manzana'],'Mín $/mz':['Min $/mz','Mín $/mz'],'Máx $/mz':['Max $/mz','Máx $/mz'],'Mín $':['Min $','Mín $'],'Máx $':['Max $','Máx $'],'Agregar':['Add','Adicionar'],'Aplicar':['Apply','Aplicar'],'Renombrar':['Rename','Renomear'],'Duplicar':['Duplicate','Duplicar'],
 'Todos':['All','Todos'],'Todas':['All','Todas'],'Hoy':['Today','Hoje'],'ahora':['now','agora'],'Nuevo':['New','Novo'],'Total':['Total','Total'],'TOTAL':['TOTAL','TOTAL'],'total':['total','total'],
 'Fecha':['Date','Data'],'Notas':['Notes','Notas'],'Nombre':['Name','Nome'],'Precio':['Price','Preço'],'Costo':['Cost','Custo'],'Valor':['Value','Valor'],'Estado':['Status','Status'],
 'Fuente':['Source','Fonte'],'Unidad':['Unit','Unidade'],'Relación':['Ratio','Relação'],'Base':['Base','Base'],'Datos':['Data','Dados'],'Ajustes':['Settings','Ajustes'],'Respaldo':['Backup','Backup'],

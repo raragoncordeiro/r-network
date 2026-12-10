@@ -698,7 +698,9 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
     <input class="rinput" id="fQ" placeholder="Lugar o palabra (ej. Chontales, río, Rivas…)" style="margin:4px 0 2px">
     <div class="rpl" style="margin-top:8px">🏷 Tipo <span class="mu">(toca varios)</span></div>
     <div class="rchips" id="fCats" style="flex-wrap:wrap"></div>
-    <div class="rpl" style="margin-top:8px">💲 Precio <span id="fPLbl" class="mu"></span></div>
+    <div class="rpl" style="margin-top:8px">💲 Filtrar por</div>
+    <div class="rchips" id="fBase"></div>
+    <div class="rpl" style="margin-top:4px">💲 Precio <span id="fPLbl" class="mu"></span></div>
     <div class="rchips" id="fPresets"></div>
     <div class="rpin"><input id="fMin" type="number" inputmode="numeric" placeholder="Mín $"><span>–</span><input id="fMax" type="number" inputmode="numeric" placeholder="Máx $"></div>
     <div class="rpl" style="margin-top:8px">📐 Tamaño <span id="fSLbl" class="mu"></span></div>
@@ -855,7 +857,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-10-1';
+  const APP_VER = '2026-12-10-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -3462,19 +3464,25 @@ function renderTools(){ $('fxRate').value = cfg.fx; $('dealPct').value = cfg.dea
 // ---------- 🔎 Buscar: todas las propiedades por precio / tipo / tamaño / lugar ----------
 let FS = ld('re.find', {cats:['fincas'], min:null, max:null, smin:null, smax:null, q:'', sort:'up'}), fShow = 40;
 const F_SORT = [['up','Precio ↑'],['down','Precio ↓'],['ppm','$/m² ↑'],['big','Más grande'],['new','Más nuevas']];
+const PRE_MZ = [[null,null,'Cualquiera'],[null,1000,'< $1k/mz'],[1000,2000,'$1–2k/mz'],[2000,4000,'$2–4k/mz'],[4000,8000,'$4–8k/mz'],[8000,15000,'$8–15k/mz'],[15000,null,'> $15k/mz']];
+// precio por manzana: si el anuncio parece poner el precio POR manzana (finca grande y precio total ridículo), ese número ya es $/mz
+function perMzListed(o){ return o.c === 'fincas' && o.m2 >= 5 * MZ && usd(o) < 25000 && usd(o) >= 300; }
+function pmzOf(o){ if (!o.m2 || o.m2 < 100) return null; const p = usd(o); if (!(p > 0)) return null; return perMzListed(o) ? p : p / (o.m2 / MZ); }
+function totalOf(o){ return perMzListed(o) ? usd(o) * o.m2 / MZ : usd(o); }
 const normS = s => strip2(s || '').toLowerCase();
-function fOnlyFincas(){ return FS.cats.length === 1 && FS.cats[0] === 'fincas'; }
+function fOnlyFincas(){ return (FS.cats.length === 1 && FS.cats[0] === 'fincas') || FS.base === 'mz'; }   // tamaño en manzanas
 function fRent(){ return FS.cats.length > 0 && FS.cats.every(c => CAT[c].rent); }
 function findList(){
   const q = normS(FS.q).trim(), mz = fOnlyFincas(), cats = new Set(FS.cats.length ? FS.cats : Object.keys(CAT).filter(c => !CAT[c].rent));
   const r = M.listings.filter(o => {
     if (o.a !== 1 || !cats.has(o.c)) return false;
-    const p = usd(o); if (!(p >= (CAT[o.c].rent ? 50 : 1000))) return false;   // fuera precios basura ($1, $10)
-    if (FS.min && p < FS.min) return false; if (FS.max && p > FS.max) return false;
+    if (!(usd(o) >= (CAT[o.c].rent ? 50 : 300))) return false;   // fuera precios basura ($1, $10)
+    if (FS.base === 'mz') { const v = pmzOf(o); if (v == null) return false; if (FS.min && v < FS.min) return false; if (FS.max && v > FS.max) return false; }
+    else { const p = totalOf(o); if (p < (CAT[o.c].rent ? 50 : 1000)) return false; if (FS.min && p < FS.min) return false; if (FS.max && p > FS.max) return false; }
     if (FS.smin || FS.smax) { if (!o.m2) return false; const sz = mz ? o.m2 / MZ : o.m2; if (FS.smin && sz < FS.smin) return false; if (FS.smax && sz > FS.smax) return false; }
     if (q && !normS(o.loc + ' ' + o.t).includes(q)) return false;
     return true; });
-  const S = {up:(a,b) => usd(a) - usd(b), down:(a,b) => usd(b) - usd(a), ppm:(a,b) => (ppmOf(a) ?? 1e12) - (ppmOf(b) ?? 1e12), big:(a,b) => (b.m2 || 0) - (a.m2 || 0), new:(a,b) => (b.fs > a.fs ? 1 : b.fs < a.fs ? -1 : 0)};
+  const S = {up:(a,b) => totalOf(a) - totalOf(b), down:(a,b) => totalOf(b) - totalOf(a), ppm:(a,b) => (pmzOf(a) ?? 1e12) - (pmzOf(b) ?? 1e12), big:(a,b) => (b.m2 || 0) - (a.m2 || 0), new:(a,b) => (b.fs > a.fs ? 1 : b.fs < a.fs ? -1 : 0)};
   return r.sort(S[FS.sort] || S.up);
 }
 function renderFind(){
@@ -3485,24 +3493,28 @@ function renderFind(){
     if (!c) FS.cats = []; else { const i = FS.cats.indexOf(c); if (i >= 0) FS.cats.splice(i, 1); else FS.cats.push(c);
       const r = CAT[c].rent; FS.cats = FS.cats.filter(x => !!CAT[x].rent === !!r); }   // no mezclar venta y alquiler
     FS.min = FS.max = null; fShow = 40; saveFind(); renderFind(); });
-  const rent = fRent(), pre = PRESETS[rent ? 'rent' : 'sale'].concat(rent ? [] : [[null,50000,'< $50k']]).sort((a,b) => (a[1] ?? 9e15) - (b[1] ?? 9e15) || (a[0] ?? 0) - (b[0] ?? 0));
-  $('fPLbl').textContent = rent ? 'US$ al mes' : 'US$';
+  if (fRent() && FS.base === 'mz') FS.base = 'total';
+  $('fBase').innerHTML = [['total','Precio total'],['mz','Precio por manzana']].filter(x => !(x[0] === 'mz' && fRent())).map(([k,l]) => `<button class="rchip ${(FS.base || 'total') === k ? 'on' : ''}" data-k="${k}">${l}</button>`).join('');
+  $('fBase').querySelectorAll('button').forEach(b => b.onclick = () => { FS.base = b.dataset.k; FS.min = FS.max = null; if (FS.base === 'mz') FS.sort = 'ppm'; fShow = 40; saveFind(); renderFind(); });
+  const rent = fRent(), pre = FS.base === 'mz' ? PRE_MZ : PRESETS[rent ? 'rent' : 'sale'].concat(rent ? [] : [[null,50000,'< $50k']]).sort((a,b) => (a[1] ?? 9e15) - (b[1] ?? 9e15) || (a[0] ?? 0) - (b[0] ?? 0));
+  $('fPLbl').textContent = FS.base === 'mz' ? 'US$ por manzana (1 mz = 6,987 m²)' : rent ? 'US$ al mes' : 'US$';
+  $('fMin').placeholder = FS.base === 'mz' ? 'Mín $/mz' : 'Mín $'; $('fMax').placeholder = FS.base === 'mz' ? 'Máx $/mz' : 'Máx $';
   $('fPresets').innerHTML = pre.map(([a,b,l]) => `<button class="rchip ${(FS.min ?? null) === a && (FS.max ?? null) === b ? 'on' : ''}" data-a="${a ?? ''}" data-b="${b ?? ''}">${l}</button>`).join('');
   $('fPresets').querySelectorAll('button').forEach(b => b.onclick = () => { FS.min = b.dataset.a ? +b.dataset.a : null; FS.max = b.dataset.b ? +b.dataset.b : null; fShow = 40; saveFind(); renderFind(); });
   $('fMin').value = FS.min ?? ''; $('fMax').value = FS.max ?? ''; $('fSMin').value = FS.smin ?? ''; $('fSMax').value = FS.smax ?? ''; $('fQ').value = FS.q || '';
   $('fSLbl').textContent = fOnlyFincas() ? 'manzanas' : 'm²';
   $('fSMin').placeholder = fOnlyFincas() ? 'Mín mz' : 'Mín m²'; $('fSMax').placeholder = fOnlyFincas() ? 'Máx mz' : 'Máx m²';
-  $('fSort').innerHTML = F_SORT.map(([k,l]) => `<button class="rchip ${FS.sort === k ? 'on' : ''}" data-k="${k}">${k === 'ppm' && fOnlyFincas() ? '$/mz ↑' : l}</button>`).join('');
+  $('fSort').innerHTML = F_SORT.map(([k,l]) => `<button class="rchip ${FS.sort === k ? 'on' : ''}" data-k="${k}">${k === 'ppm' ? '$/mz ↑' : l}</button>`).join('');
   $('fSort').querySelectorAll('button').forEach(b => b.onclick = () => { FS.sort = b.dataset.k; fShow = 40; saveFind(); renderFind(); });
   const go = () => { const n = id => { const v = parseFloat($(id).value); return v > 0 ? v : null; };
     FS.min = n('fMin'); FS.max = n('fMax'); FS.smin = n('fSMin'); FS.smax = n('fSMax'); FS.q = $('fQ').value.trim(); fShow = 40; saveFind(); renderFind(); };
   $('fGo').onclick = go; ['fMin','fMax','fSMin','fSMax','fQ'].forEach(id => $(id).onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $(id).blur(); go(); } });
-  $('fClr').onclick = () => { FS = {cats:[], min:null, max:null, smin:null, smax:null, q:'', sort:'up'}; fShow = 40; saveFind(); renderFind(); };
-  const L = findList(), ps = L.map(usd), med = median(ps), mzOnly = fOnlyFincas();
-  const ppmz = mzOnly ? median(L.map(o => o.m2 ? usd(o) / (o.m2 / MZ) : null).filter(v => v > 0)) : median(L.map(ppmOf).filter(v => v != null));
+  $('fClr').onclick = () => { FS = {cats:[], base:'total', min:null, max:null, smin:null, smax:null, q:'', sort:'up'}; fShow = 40; saveFind(); renderFind(); };
+  const L = findList(), ps = L.map(totalOf), med = median(ps), mzOnly = true;
+  const ppmz = median(L.map(pmzOf).filter(v => v > 0));
   $('fNote').textContent = 'datos del ' + (M.day || '');
-  $('fSum').innerHTML = L.length ? `<div><b class="num">${L.length.toLocaleString('en-US')}</b><span>resultados</span></div><div><b class="num">${fmt$(Math.min(...ps))}</b><span>más barata</span></div><div><b class="num">${fmt$(med)}</b><span>mediana</span></div><div><b class="num">${ppmz ? fmt$(ppmz) : '—'}</b><span>${mzOnly ? 'mediana $/mz' : 'mediana $/m²'}</span></div>` : '<div style="grid-column:1/-1"><span>Nada con esos filtros. Prueba un rango de precio más amplio.</span></div>';
-  $('fList').innerHTML = L.slice(0, fShow).map(card).join(''); bindCards($('fList'));
+  $('fSum').innerHTML = L.length ? `<div><b class="num">${L.length.toLocaleString('en-US')}</b><span>resultados</span></div><div><b class="num">${fmt$(Math.min(...ps))}</b><span>más barata</span></div><div><b class="num">${fmt$(med)}</b><span>mediana</span></div><div><b class="num">${ppmz ? fmt$(ppmz) : '—'}</b><span>mediana $/mz</span></div>` : '<div style="grid-column:1/-1"><span>Nada con esos filtros. Prueba un rango de precio más amplio.</span></div>';
+  $('fList').innerHTML = L.slice(0, fShow).map(o => { const v = pmzOf(o); return card(o).replace('<div class="me">', `<div class="me" style="color:var(--gold)">${v ? '🟫 ' + fmt$(v) + '/mz · ' + (o.m2 / MZ).toFixed(1) + ' mz' + (perMzListed(o) ? ' · total ≈ ' + fmt$(totalOf(o)) : '') : 'sin tamaño → no se puede calcular $/mz'}</div><div class="me">`); }).join(''); bindCards($('fList'));
   $('fMore').style.display = L.length > fShow ? '' : 'none'; $('fMore').textContent = `Ver más (${(L.length - fShow).toLocaleString('en-US')} restantes)`;
   $('fMore').onclick = () => { fShow += 60; renderFind(); };
 }
@@ -4603,7 +4615,7 @@ const I18N_EXACT = {
 'Exigencia BR-CORTE → mezcla mineral · costo':['BR-CORTE requirement → mineral mix · cost','Exigência BR-CORTE → mistura mineral · custo'],
 'Goals 2027':['Goals 2027','Metas 2027'],'Tus metas del año · progreso':['Your goals for the year · progress','Suas metas do ano · progresso'],
 'Guardado':['Saved','Salvo'],'Guardado ✓':['Saved ✓','Salvo ✓'],'Listo':['Done','Pronto'],'listo':['done','pronto'],'Cerrar':['Close','Fechar'],'Volver':['Back','Voltar'],'← Volver':['← Back','← Voltar'],
-'Borrar':['Delete','Apagar'],'Buscar':['Search','Buscar'],'Agregar':['Add','Adicionar'],'Aplicar':['Apply','Aplicar'],'Renombrar':['Rename','Renomear'],'Duplicar':['Duplicate','Duplicar'],
+'Borrar':['Delete','Apagar'],'Buscar':['Search','Buscar'],'Filtrar por':['Filter by','Filtrar por'],'Precio total':['Total price','Preço total'],'Precio por manzana':['Price per manzana','Preço por manzana'],'Mín $/mz':['Min $/mz','Mín $/mz'],'Máx $/mz':['Max $/mz','Máx $/mz'],'Mín $':['Min $','Mín $'],'Máx $':['Max $','Máx $'],'Agregar':['Add','Adicionar'],'Aplicar':['Apply','Aplicar'],'Renombrar':['Rename','Renomear'],'Duplicar':['Duplicate','Duplicar'],
 'Todos':['All','Todos'],'Todas':['All','Todas'],'Hoy':['Today','Hoje'],'ahora':['now','agora'],'Nuevo':['New','Novo'],'Total':['Total','Total'],'TOTAL':['TOTAL','TOTAL'],'total':['total','total'],
 'Fecha':['Date','Data'],'Notas':['Notes','Notas'],'Nombre':['Name','Nome'],'Precio':['Price','Preço'],'Costo':['Cost','Custo'],'Valor':['Value','Valor'],'Estado':['Status','Status'],
 'Fuente':['Source','Fonte'],'Unidad':['Unit','Unidade'],'Relación':['Ratio','Relação'],'Base':['Base','Base'],'Datos':['Data','Dados'],'Ajustes':['Settings','Ajustes'],'Respaldo':['Backup','Backup'],
