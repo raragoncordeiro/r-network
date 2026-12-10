@@ -42,7 +42,7 @@ async function gh(path, opt = {}) {
   const c = await cfg(); if (!c.token) throw new Error('Falta el token de GitHub (pégalo arriba y Guardar).');
   const r = await fetch('https://api.github.com/repos/' + (c.repo || 'raragoncordeiro/r-network') + path, { ...opt,
     headers: { Authorization: 'Bearer ' + c.token, Accept: opt.raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opt.body ? { 'Content-Type': 'application/json' } : {}) } });
-  if (!r.ok) throw new Error('GitHub ' + r.status + ' ' + path + ' ' + (await r.text()).slice(0, 160));
+  if (!r.ok) { const t = (await r.text()).slice(0, 160); if (r.status === 403 && /not accessible by personal access token/i.test(t)) throw new Error('El token NO tiene permiso de escritura. Crea uno clásico en github.com/settings/tokens/new con ☑ repo, pégalo abajo y Guardar.'); throw new Error('GitHub ' + r.status + ' ' + path + ' ' + t); }
   return opt.raw ? r.text() : r.json();
 }
 async function checkGitHub() {
@@ -76,12 +76,12 @@ async function getHTML(url) {
   if (!viaTab) {
     try { const r = await fetch(url, { credentials: 'include', headers: { 'Accept-Language': 'en-US,en;q=0.9,es;q=0.8' } });
       const h = await r.text(); if (r.ok && !R24.looksBlocked(h)) return h;
-      log(`fetch normal bloqueado (${r.status}); paso a modo pestaña`, 'warn'); } catch (e) { log('fetch falló (' + e.message + '); paso a modo pestaña', 'warn'); }
+      log(`fetch normal no sirvió (${r.status}, ${h.length} letras, título: "${((h.match(/<title[^>]*>([^<]*)/i) || [])[1] || '').slice(0, 60)}"); paso a modo pestaña`, 'warn'); } catch (e) { log('fetch falló (' + e.message + '); paso a modo pestaña', 'warn'); }
     viaTab = true;
   }
   const r = await chrome.runtime.sendMessage({ cmd: 'tabFetch', url });
   if (!r || !r.ok) throw new Error('No pude abrir ' + url + ' (' + (r && r.err) + ')');
-  if (R24.looksBlocked(r.html)) throw new Error('Encuentra24 pide verificación (captcha) en ' + url + ' — ábrelo una vez a mano en Chrome.');
+  if (R24.looksBlocked(r.html)) throw new Error('Encuentra24 pide verificación en ' + url + ' (título: "' + ((r.html.match(/<title[^>]*>([^<]*)/i) || [])[1] || '').slice(0, 60) + '") — ábrelo una vez a mano en Chrome.');
   return r.html;
 }
 const DP = new DOMParser();
@@ -133,7 +133,7 @@ async function run({ test }) {
     // safety net: if the site changed and the parser broke, keep yesterday's data and report the problem
     if (total < Math.max(500, prevTotal * 0.3) || priced < 0.5) {
       const err = `Lectura rara: ${total} anuncios (ayer ${prevTotal}), ${(priced * 100).toFixed(0)}% con precio. No toqué los datos de ayer.`;
-      await commit({ 'data/status.json': JSON.stringify({ ok: false, at: new Date().toISOString(), day: M.day, tried: D, err, pages, rows: total, active: prevTotal, test: false, robot: '2.0.0' }),
+      await commit({ 'data/status.json': JSON.stringify({ ok: false, at: new Date().toISOString(), day: M.day, tried: D, err, pages, rows: total, active: prevTotal, test: false, robot: '2.0.1' }),
         'data/robot-debug.json': JSON.stringify({ at: new Date().toISOString(), debug }, null, 1) }, 'Robot: ERROR ' + D, branch);
       throw new Error(err + ' Subí data/robot-debug.json para que Claude arregle el lector.');
     }
@@ -182,7 +182,7 @@ async function run({ test }) {
     const H2 = H.filter(h => h.d !== D).concat([{ cats, d: D }]).slice(-400);
     const active = listings.filter(o => o.a === 1).length;
     const M2 = { updated: new Date().toISOString(), day: D, test: false, photoPrefix: 'https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/', urlPrefix: BASE, cats: CATS, listings };
-    const status = { ok: true, at: new Date().toISOString(), day: D, pages, rows: total, active, test: false, robot: '2.0.0', nuevos: nNew, salieron: nGone, precio: nPrice, detalles: dOk };
+    const status = { ok: true, at: new Date().toISOString(), day: D, pages, rows: total, active, test: false, robot: '2.0.1', nuevos: nNew, salieron: nGone, precio: nPrice, detalles: dOk };
 
     bar(96, 'Subiendo a GitHub…');
     const sha = await commit({ 'data/market.json': JSON.stringify(M2), 'data/history.json': JSON.stringify(H2), 'data/status.json': JSON.stringify(status) }, 'Robot: datos ' + D, branch);

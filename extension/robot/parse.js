@@ -148,7 +148,13 @@
     return d;
   }
 
-  function looksBlocked(html) { return !html || html.length < 5000 || /just a moment|cf-chl|captcha|access denied|attention required/i.test(html.slice(0, 20000)); }
+  // real block = challenge page AND no listings. (Normal pages include a hidden reCAPTCHA for contact forms — not a block.)
+  function looksBlocked(html) {
+    if (!html || html.length < 3000) return true;
+    if (/\/nicaragua-(en|es)\/[a-z-]+\/[^"'\s\/]+\/\d{5,}/.test(html)) return false;          // has listing links → fine
+    const title = (html.match(/<title[^>]*>([^<]*)/i) || [])[1] || '';
+    return /just a moment|attention required|access denied|un momento|verif/i.test(title) || /cf-chl|challenge-platform|cf_chl_opt/i.test(html.slice(0, 30000));
+  }
 
   G.R24 = { parseList, parseDetail, looksBlocked, parsePrice, parseSize, num };
 })(typeof window !== 'undefined' ? window : globalThis);
