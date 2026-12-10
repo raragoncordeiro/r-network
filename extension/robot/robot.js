@@ -4,7 +4,7 @@
 const $ = id => document.getElementById(id);
 const BASE = 'https://www.encuentra24.com/nicaragua-en/';
 const FX = 36.62;                       // NIO per USD (same as the app)
-const MAX_PAGES = 150, DETAILS_PER_NIGHT = 200, PAUSE = 1200;
+const MAX_PAGES = 400, DETAILS_PER_NIGHT = 200, PAUSE = 1200;
 const CATS = [
   ['casas', 'real-estate-for-sale-houses-homes', 'venta'], ['apartamentos', 'real-estate-for-sale-apartments-condos', 'venta'],
   ['terrenos', 'real-estate-for-sale-lots-land', 'venta'], ['fincas', 'real-estate-for-sale-farms', 'venta'],
@@ -107,7 +107,7 @@ async function run({ test }) {
     const seen = new Map(), catOk = {};
     for (let ci = 0; ci < CATS.length; ci++) {
       const cat = CATS[ci]; let url = BASE + cat.slug, n = 0, p = 0;
-      const ids = new Set();
+      const ids = new Set(); let ended = false;
       while (url && p < (test ? 2 : MAX_PAGES)) {
         bar(3 + 72 * (ci + p / 40 / 1) / CATS.length, `${cat.key} · página ${p + 1} · ${seen.size} anuncios`);
         let html; try { html = await getHTML(url); } catch (e) { log(cat.key + ': ' + e.message, 'err'); break; }
@@ -115,14 +115,14 @@ async function run({ test }) {
         const doc = toDoc(html), res = R24.parseList(doc, cat, knownLocs);
         const fresh = res.items.filter(o => !ids.has(o.id));
         if (p === 1) debug.push({ cat: cat.key, url, len: html.length, title: (doc.title || '').slice(0, 120), found: res.items.length, next: res.next,
-          sample: res.items.slice(0, 2), card: fresh.length ? '' : html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/gi, '').slice(0, 6000) });
-        if (!fresh.length) break;
+          sample: res.items.slice(0, 2), cardHtml: (() => { const a = doc.querySelector('a[href*="/' + cat.slug + '/"]'); let e = a; for (let i = 0; e && i < 6; i++) e = e.parentElement; return e ? e.outerHTML.replace(/\s+/g, ' ').slice(0, 5000) : ''; })(), card: fresh.length ? '' : html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/gi, '').slice(0, 6000) });
+        if (!fresh.length) { ended = true; break; }
         fresh.forEach(o => { ids.add(o.id); seen.set(o.id, o); }); n += fresh.length;
-        url = res.next && res.next !== url ? res.next : null;
+        url = res.next && res.next !== url ? res.next : null; if (!url) ended = true;
         await sleep(PAUSE + Math.random() * 600);
       }
       const prev = prevActive[cat.key] || 0;
-      catOk[cat.key] = !test && n > 0 && (prev < 20 || n >= prev * 0.6);   // finished well enough to mark missing ones as gone
+      catOk[cat.key] = !test && ended && n > 0 && (prev < 20 || n >= prev * 0.8);   // only if it reached the LAST page   // finished well enough to mark missing ones as gone
       log(`${cat.key}: ${n} anuncios en ${p} pág.${prev ? ' (ayer ' + prev + ')' : ''}${catOk[cat.key] || test ? '' : ' ⚠️ incompleto: no marco salidas'}`, n ? (catOk[cat.key] || test ? '' : 'warn') : 'err');
     }
     const total = seen.size, prevTotal = Object.values(prevActive).reduce((a, b) => a + b, 0);
@@ -133,7 +133,7 @@ async function run({ test }) {
     // safety net: if the site changed and the parser broke, keep yesterday's data and report the problem
     if (total < Math.max(500, prevTotal * 0.3) || priced < 0.5) {
       const err = `Lectura rara: ${total} anuncios (ayer ${prevTotal}), ${(priced * 100).toFixed(0)}% con precio. No toqué los datos de ayer.`;
-      await commit({ 'data/status.json': JSON.stringify({ ok: false, at: new Date().toISOString(), day: M.day, tried: D, err, pages, rows: total, active: prevTotal, test: false, robot: '2.0.1' }),
+      await commit({ 'data/status.json': JSON.stringify({ ok: false, at: new Date().toISOString(), day: M.day, tried: D, err, pages, rows: total, active: prevTotal, test: false, robot: '2.0.2' }),
         'data/robot-debug.json': JSON.stringify({ at: new Date().toISOString(), debug }, null, 1) }, 'Robot: ERROR ' + D, branch);
       throw new Error(err + ' Subí data/robot-debug.json para que Claude arregle el lector.');
     }
@@ -147,7 +147,7 @@ async function run({ test }) {
         ['m2', 'bd', 'ba', 'pk'].forEach(k => { if (s[k] != null) n[k] = s[k]; }); old.set(id, n); nNew++; continue; }
       o.a = 1; o.ls = D; o.rs = runId; delete o.gd; o.c = s.c; o.url = s.url || o.url;
       if (s.t) o.t = s.t; if (s.img) o.img = s.img; if (s.loc) o.loc = s.loc; if (s.sel) o.sel = s.sel;
-      o.tag = s.tag || ''; o.red = s.red || 0;
+      if (s.tag) o.tag = s.tag; o.red = s.red || 0;   // keep yesterday's label if today's card didn't show one
       ['m2', 'bd', 'ba', 'pk'].forEach(k => { if (s[k] != null) o[k] = s[k]; });
       if (s.p > 0) { if (s.p !== o.p) { o.ph = o.ph || []; if (o.ph.length && o.ph[o.ph.length - 1][0] === D) o.ph[o.ph.length - 1][1] = s.p; else o.ph.push([D, s.p]); nPrice++; } o.p = s.p; o.cur = s.cur || o.cur; }
     }
@@ -182,10 +182,10 @@ async function run({ test }) {
     const H2 = H.filter(h => h.d !== D).concat([{ cats, d: D }]).slice(-400);
     const active = listings.filter(o => o.a === 1).length;
     const M2 = { updated: new Date().toISOString(), day: D, test: false, photoPrefix: 'https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/', urlPrefix: BASE, cats: CATS, listings };
-    const status = { ok: true, at: new Date().toISOString(), day: D, pages, rows: total, active, test: false, robot: '2.0.1', nuevos: nNew, salieron: nGone, precio: nPrice, detalles: dOk };
+    const status = { ok: true, at: new Date().toISOString(), day: D, pages, rows: total, active, test: false, robot: '2.0.2', nuevos: nNew, salieron: nGone, precio: nPrice, detalles: dOk };
 
     bar(96, 'Subiendo a GitHub…');
-    const sha = await commit({ 'data/market.json': JSON.stringify(M2), 'data/history.json': JSON.stringify(H2), 'data/status.json': JSON.stringify(status) }, 'Robot: datos ' + D, branch);
+    const sha = await commit({ 'data/robot-debug.json': JSON.stringify({ at: new Date().toISOString(), robot: '2.0.2', debug: debug.filter(d => ['casas', 'fincas', 'renta_casas'].includes(d.cat)) }, null, 1), 'data/market.json': JSON.stringify(M2), 'data/history.json': JSON.stringify(H2), 'data/status.json': JSON.stringify(status) }, 'Robot: datos ' + D, branch);
     log(`✅ Subido (${sha.slice(0, 7)}). La app ya tiene los datos de hoy: ${active} activos.`, 'ok');
     // if the Broker already worked with yesterday's data, ask the dispatcher to run it again
     if (new Date().getHours() >= 7) { try { await gh('/issues', { method: 'POST', body: JSON.stringify({ title: '[RUN] broker — Robot: datos nuevos ' + D + ' (el robot corrió tarde)', body: 'El robot terminó a las ' + new Date().toLocaleTimeString() + '. Corre el Broker con los datos de hoy.' }) }); log('Pedí al Broker que corra otra vez con los datos nuevos.'); } catch (e) { log('No pude crear la orden para el Broker: ' + e.message, 'warn'); } }
