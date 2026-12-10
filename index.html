@@ -365,6 +365,7 @@ table.tk tr{cursor:pointer}
 .rtabs button{flex:1;background:var(--recard);color:var(--remut);border:none;padding:8px 4px;font-size:12px}
 .rtabs button.on{background:var(--retxt);color:var(--rebg);font-weight:700}
 .dsum{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+#fSum{grid-template-columns:repeat(4,1fr)}
 .dsum div{background:var(--recard);border:1px solid var(--reline);border-radius:6px;padding:7px;text-align:center}
 .dsum b{display:block;font-size:16px}.dsum span{font-size:10px;color:var(--remut)}
 .verdict{border-radius:8px;padding:10px 12px;font-weight:700;margin-top:6px}
@@ -692,6 +693,25 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
   <div id="dList"></div>
 </section>
 
+<section id="r-find" class="rview">
+  <div class="rc" style="margin-top:6px"><h3>🔎 Buscar propiedades <span class="mu" id="fNote"></span></h3>
+    <input class="rinput" id="fQ" placeholder="Lugar o palabra (ej. Chontales, río, Rivas…)" style="margin:4px 0 2px">
+    <div class="rpl" style="margin-top:8px">🏷 Tipo <span class="mu">(toca varios)</span></div>
+    <div class="rchips" id="fCats" style="flex-wrap:wrap"></div>
+    <div class="rpl" style="margin-top:8px">💲 Precio <span id="fPLbl" class="mu"></span></div>
+    <div class="rchips" id="fPresets"></div>
+    <div class="rpin"><input id="fMin" type="number" inputmode="numeric" placeholder="Mín $"><span>–</span><input id="fMax" type="number" inputmode="numeric" placeholder="Máx $"></div>
+    <div class="rpl" style="margin-top:8px">📐 Tamaño <span id="fSLbl" class="mu"></span></div>
+    <div class="rpin"><input id="fSMin" type="number" inputmode="decimal" placeholder="Mín"><span>–</span><input id="fSMax" type="number" inputmode="decimal" placeholder="Máx"></div>
+    <div class="rpl" style="margin-top:8px">↕️ Ordenar</div>
+    <div class="rchips" id="fSort"></div>
+    <div style="display:flex;gap:6px;margin-top:6px"><button class="rchip" id="fGo" style="flex:1;background:var(--up);color:#fff;border:0;font-weight:600">Buscar</button><button class="rchip" id="fClr">Limpiar</button></div>
+  </div>
+  <div class="dsum" id="fSum"></div>
+  <div id="fList"></div>
+  <button class="rbtn gh full" id="fMore" style="display:none;margin:10px 0">Ver más</button>
+</section>
+
 <section id="r-moves" class="rview">
   <div class="rchips" id="mvMode"></div>
   <div class="rchips" id="mvDays"></div>
@@ -782,11 +802,12 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 
 <nav id="reNav">
   <button data-r="mkt" class="on"><b>📈</b>Mercado</button>
+  <button data-r="find"><b>🔎</b>Buscar</button>
   <button data-r="deals"><b>🔥</b>Gangas</button>
   <button data-r="moves"><b>🔄</b>Salieron</button>
   <button data-r="map"><b>🗺</b>Mapa</button>
   <button data-r="watch"><b>⭐</b>Watchlist</button>
-  <button data-r="tools"><b>🧰</b>Herramientas</button>
+  <button data-r="tools"><b>🧰</b>Útiles</button>
 </nav>
 
 <!-- ===== R∞ ARQUITECTURA (The Builder) ===== -->
@@ -834,7 +855,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-07-1';
+  const APP_VER = '2026-12-10-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -2724,6 +2745,7 @@ function card(o){
   const af = affordOf(o); if (af) pills.push(`<span class="pill"><span class="light" style="background:${af.col}"></span>${af.short}</span>`);
   if (seen[o.id]) pills.push(`<span class="pill mu">✓ revisada</span>`);
   if (o.red) pills.push(`<span class="pill r">−${o.red}% rebaja</span>`); else if (drop < 0) pills.push(`<span class="pill r">${drop.toFixed(0)}% bajó</span>`);
+  if (o.c === 'fincas' && o.m2 >= 5 * MZ && usd(o) < 25000 && usd(o) >= 300) pills.push(`<span class="pill y">⚠️ ¿precio por manzana? total ≈ ${fmt$(usd(o) * o.m2 / MZ)}</span>`);
   if (o.tag) pills.push(`<span class="pill y">${esc(o.tag)}</span>`);
   (o.f || []).filter(x => x === 'motivado' || x === 'remodelar').forEach(x => pills.push(`<span class="pill y">${x}</span>`));
   if (e.light) pills.push(`<span class="pill"><span class="light" style="background:${e.light}"></span>renta ${e.rentPct.toFixed(2)}%</span>`);
@@ -3437,12 +3459,61 @@ function renderCardone(){
 }
 function renderTools(){ $('fxRate').value = cfg.fx; $('dealPct').value = cfg.deal; renderAffTool(); renderCardone(); cashflow(); renderBuild(); renderCompare(); }
 
+// ---------- 🔎 Buscar: todas las propiedades por precio / tipo / tamaño / lugar ----------
+let FS = ld('re.find', {cats:['fincas'], min:null, max:null, smin:null, smax:null, q:'', sort:'up'}), fShow = 40;
+const F_SORT = [['up','Precio ↑'],['down','Precio ↓'],['ppm','$/m² ↑'],['big','Más grande'],['new','Más nuevas']];
+const normS = s => strip2(s || '').toLowerCase();
+function fOnlyFincas(){ return FS.cats.length === 1 && FS.cats[0] === 'fincas'; }
+function fRent(){ return FS.cats.length > 0 && FS.cats.every(c => CAT[c].rent); }
+function findList(){
+  const q = normS(FS.q).trim(), mz = fOnlyFincas(), cats = new Set(FS.cats.length ? FS.cats : Object.keys(CAT).filter(c => !CAT[c].rent));
+  const r = M.listings.filter(o => {
+    if (o.a !== 1 || !cats.has(o.c)) return false;
+    const p = usd(o); if (!(p >= (CAT[o.c].rent ? 50 : 1000))) return false;   // fuera precios basura ($1, $10)
+    if (FS.min && p < FS.min) return false; if (FS.max && p > FS.max) return false;
+    if (FS.smin || FS.smax) { if (!o.m2) return false; const sz = mz ? o.m2 / MZ : o.m2; if (FS.smin && sz < FS.smin) return false; if (FS.smax && sz > FS.smax) return false; }
+    if (q && !normS(o.loc + ' ' + o.t).includes(q)) return false;
+    return true; });
+  const S = {up:(a,b) => usd(a) - usd(b), down:(a,b) => usd(b) - usd(a), ppm:(a,b) => (ppmOf(a) ?? 1e12) - (ppmOf(b) ?? 1e12), big:(a,b) => (b.m2 || 0) - (a.m2 || 0), new:(a,b) => (b.fs > a.fs ? 1 : b.fs < a.fs ? -1 : 0)};
+  return r.sort(S[FS.sort] || S.up);
+}
+function renderFind(){
+  if (!M) { $('fList').innerHTML = banner(); return; }
+  const all = Object.keys(CAT), sel = new Set(FS.cats);
+  $('fCats').innerHTML = `<button class="rchip ${sel.size === 0 ? 'on' : ''}" data-c="">Todas (venta)</button>` + all.filter(c => stats[c]).map(c => `<button class="rchip ${sel.has(c) ? 'on' : ''}" data-c="${c}">${c === 'fincas' ? '🐄 ' : ''}${CAT[c].n} <small class="mu">${stats[c].n.toLocaleString('en-US')}</small></button>`).join('');
+  $('fCats').querySelectorAll('button').forEach(b => b.onclick = () => { const c = b.dataset.c;
+    if (!c) FS.cats = []; else { const i = FS.cats.indexOf(c); if (i >= 0) FS.cats.splice(i, 1); else FS.cats.push(c);
+      const r = CAT[c].rent; FS.cats = FS.cats.filter(x => !!CAT[x].rent === !!r); }   // no mezclar venta y alquiler
+    FS.min = FS.max = null; fShow = 40; saveFind(); renderFind(); });
+  const rent = fRent(), pre = PRESETS[rent ? 'rent' : 'sale'].concat(rent ? [] : [[null,50000,'< $50k']]).sort((a,b) => (a[1] ?? 9e15) - (b[1] ?? 9e15) || (a[0] ?? 0) - (b[0] ?? 0));
+  $('fPLbl').textContent = rent ? 'US$ al mes' : 'US$';
+  $('fPresets').innerHTML = pre.map(([a,b,l]) => `<button class="rchip ${(FS.min ?? null) === a && (FS.max ?? null) === b ? 'on' : ''}" data-a="${a ?? ''}" data-b="${b ?? ''}">${l}</button>`).join('');
+  $('fPresets').querySelectorAll('button').forEach(b => b.onclick = () => { FS.min = b.dataset.a ? +b.dataset.a : null; FS.max = b.dataset.b ? +b.dataset.b : null; fShow = 40; saveFind(); renderFind(); });
+  $('fMin').value = FS.min ?? ''; $('fMax').value = FS.max ?? ''; $('fSMin').value = FS.smin ?? ''; $('fSMax').value = FS.smax ?? ''; $('fQ').value = FS.q || '';
+  $('fSLbl').textContent = fOnlyFincas() ? 'manzanas' : 'm²';
+  $('fSMin').placeholder = fOnlyFincas() ? 'Mín mz' : 'Mín m²'; $('fSMax').placeholder = fOnlyFincas() ? 'Máx mz' : 'Máx m²';
+  $('fSort').innerHTML = F_SORT.map(([k,l]) => `<button class="rchip ${FS.sort === k ? 'on' : ''}" data-k="${k}">${k === 'ppm' && fOnlyFincas() ? '$/mz ↑' : l}</button>`).join('');
+  $('fSort').querySelectorAll('button').forEach(b => b.onclick = () => { FS.sort = b.dataset.k; fShow = 40; saveFind(); renderFind(); });
+  const go = () => { const n = id => { const v = parseFloat($(id).value); return v > 0 ? v : null; };
+    FS.min = n('fMin'); FS.max = n('fMax'); FS.smin = n('fSMin'); FS.smax = n('fSMax'); FS.q = $('fQ').value.trim(); fShow = 40; saveFind(); renderFind(); };
+  $('fGo').onclick = go; ['fMin','fMax','fSMin','fSMax','fQ'].forEach(id => $(id).onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $(id).blur(); go(); } });
+  $('fClr').onclick = () => { FS = {cats:[], min:null, max:null, smin:null, smax:null, q:'', sort:'up'}; fShow = 40; saveFind(); renderFind(); };
+  const L = findList(), ps = L.map(usd), med = median(ps), mzOnly = fOnlyFincas();
+  const ppmz = mzOnly ? median(L.map(o => o.m2 ? usd(o) / (o.m2 / MZ) : null).filter(v => v > 0)) : median(L.map(ppmOf).filter(v => v != null));
+  $('fNote').textContent = 'datos del ' + (M.day || '');
+  $('fSum').innerHTML = L.length ? `<div><b class="num">${L.length.toLocaleString('en-US')}</b><span>resultados</span></div><div><b class="num">${fmt$(Math.min(...ps))}</b><span>más barata</span></div><div><b class="num">${fmt$(med)}</b><span>mediana</span></div><div><b class="num">${ppmz ? fmt$(ppmz) : '—'}</b><span>${mzOnly ? 'mediana $/mz' : 'mediana $/m²'}</span></div>` : '<div style="grid-column:1/-1"><span>Nada con esos filtros. Prueba un rango de precio más amplio.</span></div>';
+  $('fList').innerHTML = L.slice(0, fShow).map(card).join(''); bindCards($('fList'));
+  $('fMore').style.display = L.length > fShow ? '' : 'none'; $('fMore').textContent = `Ver más (${(L.length - fShow).toLocaleString('en-US')} restantes)`;
+  $('fMore').onclick = () => { fShow += 60; renderFind(); };
+}
+function saveFind(){ sv('re.find', FS); }
+
 // ---------- navegación ----------
 async function render(){
   document.querySelectorAll('#reNav button').forEach(b => b.classList.toggle('on', b.dataset.r === rView));
   document.querySelectorAll('.rview').forEach(v => v.classList.toggle('on', v.id === 'r-' + rView));
   if (!M && !loadErr) { $('reBanner').innerHTML = '<div class="banner">Cargando datos del robot…</div>'; await load(); }
-  ({mkt:renderMkt, deals:renderDeals, moves:renderMoves, map:renderMap, watch:renderWatch, tools:renderTools})[rView]();
+  ({mkt:renderMkt, find:renderFind, deals:renderDeals, moves:renderMoves, map:renderMap, watch:renderWatch, tools:renderTools})[rView]();
 }
 document.querySelectorAll('#reNav button').forEach(b => b.onclick = () => { rView = b.dataset.r; window.scrollTo(0,0); render(); });
 
@@ -4557,6 +4628,12 @@ const I18N_EXACT = {
 'Respaldar por correo (Excel)':['Back up by email (Excel)','Backup por e-mail (Excel)'],'CSV con columnas: Nombre, Capa, Area, Pais, Tie, Ultima, Creado. O un respaldo .json.':['CSV with columns: Nombre, Capa, Area, Pais, Tie, Ultima, Creado. Or a .json backup.','CSV com colunas: Nombre, Capa, Area, Pais, Tie, Ultima, Creado. Ou um backup .json.'],
 '¿De qué hablaron? ¿Qué quedó pendiente?':['What did you talk about? What is pending?','Do que falaram? O que ficou pendente?'],'Configurar ahora':['Set up now','Configurar agora'],
 // ---- real estate
+'Buscar':['Search','Buscar'],'Útiles':['Tools','Ferramentas'],'Buscar propiedades':['Search properties','Buscar imóveis'],'Lugar o palabra (ej. Chontales, río, Rivas…)':['Place or word (e.g. Chontales, river, Rivas…)','Lugar ou palavra (ex. Chontales, rio, Rivas…)'],
+'Tipo':['Type','Tipo'],'(toca varios)':['(tap several)','(toque vários)'],'Precio':['Price','Preço'],'Tamaño':['Size','Tamanho'],'manzanas':['manzanas','manzanas'],'Ordenar':['Sort','Ordenar'],'Limpiar':['Clear','Limpar'],
+'Todas (venta)':['All (for sale)','Todas (venda)'],'Precio ↑':['Price ↑','Preço ↑'],'Precio ↓':['Price ↓','Preço ↓'],'Más grande':['Biggest','Maior'],'Más nuevas':['Newest','Mais novas'],
+'resultados':['results','resultados'],'más barata':['cheapest','mais barata'],'mediana':['median','mediana'],'mediana $/mz':['median $/mz','mediana $/mz'],'mediana $/m²':['median $/m²','mediana $/m²'],
+'Nada con esos filtros. Prueba un rango de precio más amplio.':['Nothing with those filters. Try a wider price range.','Nada com esses filtros. Tente uma faixa de preço maior.'],
+'Mín mz':['Min mz','Mín mz'],'Máx mz':['Max mz','Máx mz'],'Mín m²':['Min m²','Mín m²'],'Máx m²':['Max m²','Máx m²'],
 'Mercado':['Market','Mercado'],'Gangas':['Deals','Oportunidades'],'Salieron':['Gone','Saíram'],'Mapa':['Map','Mapa'],'Watchlist':['Watchlist','Watchlist'],'Herramientas':['Tools','Ferramentas'],
 'Activos':['Active','Ativos'],'Nuevos hoy':['New today','Novos hoje'],'Salieron hoy':['Gone today','Saíram hoje'],'Índices Nicaragua':['Nicaragua indexes','Índices Nicarágua'],'Esta semana':['This week','Esta semana'],
 'Barrios como acciones':['Neighborhoods as stocks','Bairros como ações'],'Ticker':['Ticker','Ticker'],'Casas':['Houses','Casas'],'Apartamentos':['Apartments','Apartamentos'],'Terrenos':['Land','Terrenos'],'Fincas':['Farms','Fazendas'],

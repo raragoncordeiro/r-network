@@ -35,6 +35,12 @@ const I18N_EXACT = {
 'Respaldar por correo (Excel)':['Back up by email (Excel)','Backup por e-mail (Excel)'],'CSV con columnas: Nombre, Capa, Area, Pais, Tie, Ultima, Creado. O un respaldo .json.':['CSV with columns: Nombre, Capa, Area, Pais, Tie, Ultima, Creado. Or a .json backup.','CSV com colunas: Nombre, Capa, Area, Pais, Tie, Ultima, Creado. Ou um backup .json.'],
 '¿De qué hablaron? ¿Qué quedó pendiente?':['What did you talk about? What is pending?','Do que falaram? O que ficou pendente?'],'Configurar ahora':['Set up now','Configurar agora'],
 // ---- real estate
+'Buscar':['Search','Buscar'],'Útiles':['Tools','Ferramentas'],'Buscar propiedades':['Search properties','Buscar imóveis'],'Lugar o palabra (ej. Chontales, río, Rivas…)':['Place or word (e.g. Chontales, river, Rivas…)','Lugar ou palavra (ex. Chontales, rio, Rivas…)'],
+'Tipo':['Type','Tipo'],'(toca varios)':['(tap several)','(toque vários)'],'Precio':['Price','Preço'],'Tamaño':['Size','Tamanho'],'manzanas':['manzanas','manzanas'],'Ordenar':['Sort','Ordenar'],'Limpiar':['Clear','Limpar'],
+'Todas (venta)':['All (for sale)','Todas (venda)'],'Precio ↑':['Price ↑','Preço ↑'],'Precio ↓':['Price ↓','Preço ↓'],'Más grande':['Biggest','Maior'],'Más nuevas':['Newest','Mais novas'],
+'resultados':['results','resultados'],'más barata':['cheapest','mais barata'],'mediana':['median','mediana'],'mediana $/mz':['median $/mz','mediana $/mz'],'mediana $/m²':['median $/m²','mediana $/m²'],
+'Nada con esos filtros. Prueba un rango de precio más amplio.':['Nothing with those filters. Try a wider price range.','Nada com esses filtros. Tente uma faixa de preço maior.'],
+'Mín mz':['Min mz','Mín mz'],'Máx mz':['Max mz','Máx mz'],'Mín m²':['Min m²','Mín m²'],'Máx m²':['Max m²','Máx m²'],
 'Mercado':['Market','Mercado'],'Gangas':['Deals','Oportunidades'],'Salieron':['Gone','Saíram'],'Mapa':['Map','Mapa'],'Watchlist':['Watchlist','Watchlist'],'Herramientas':['Tools','Ferramentas'],
 'Activos':['Active','Ativos'],'Nuevos hoy':['New today','Novos hoje'],'Salieron hoy':['Gone today','Saíram hoje'],'Índices Nicaragua':['Nicaragua indexes','Índices Nicarágua'],'Esta semana':['This week','Esta semana'],
 'Barrios como acciones':['Neighborhoods as stocks','Bairros como ações'],'Ticker':['Ticker','Ticker'],'Casas':['Houses','Casas'],'Apartamentos':['Apartments','Apartamentos'],'Terrenos':['Land','Terrenos'],'Fincas':['Farms','Fazendas'],
