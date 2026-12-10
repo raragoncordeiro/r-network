@@ -1,0 +1,717 @@
+{
+ "date": "2026-12-10",
+ "hook": "Hey R, across 910 cows and 933 calves over 3 years in Brazil, deworming the cows before calving changed nothing, but one long-acting ivermectin dose to calves at 3–5 months gave ~7 kg more at weaning (P<0.0001). Spend the dewormer on calves, not cows — and test it at La Cruz first.",
+ "papers": [
+  {
+   "title": "Tratamento Antihelmíntico de Matrizes e de Bezerros Antes do Desmame em Sistema de Produção de Bovinos de Corte",
+   "authors": "Catto JB, Bianchin I",
+   "year": 2004,
+   "journal": "Embrapa Gado de Corte, Comunicado Técnico 88 (Campo Grande, MS)",
+   "lang": "pt",
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/326136/1/Tratamentoantihelminticodematrizes.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Campo Grande, MS)",
+   "climate": "tropical",
+   "topic": "animal health & parasites (strategic deworming)",
+   "finding": "On 2 beef farms in Campo Grande (2000–2003, 3 cycles; 910 Brangus and Canchim×Nelore cows, 933 calves), cows given ivermectin 1% in Jul–Sep before calving had the same egg counts (OPG 10–322) and the same weight loss (−26.2 vs −26.5 kg) as untreated cows. Calves treated in Feb/Mar at 3–5 months and weaned 84–108 days later: long-acting ivermectin 3.15% gained 7.1 kg more than untreated (P<0.0001) and 4.2 kg more than ivermectin 1% (P=0.0003); ivermectin 1% vs untreated +2.9 kg (NS). Gain to weaning (Table 4, best-effort reading): females 61.3 / 56.7 / 54.4 kg, males 65.0 / 61.2 / 58.2 kg (long-acting / 1% / none). No costs; the authors say it fits short-cycle systems weaning ~200 kg at 6–8 months — in long-cycle systems compensatory gain may cancel it.",
+   "simple": "Deworming cows before calving: 0 kg gained. One long-acting ivermectin dose to calves at 3–5 months: +7 kg at weaning vs untreated. The cheap short-acting dose: +3 kg, not significant. 910 cows, 3 years.",
+   "analogy": "Like fixing the tires on the new truck instead of the old one: the money goes where it still changes the trip.",
+   "chart": {
+    "type": "bars",
+    "title": "Calf gain to weaning by treatment at 3–5 months (males)",
+    "labels": [
+     "Untreated",
+     "Ivermectin 1%",
+     "Long-acting ivermectin 3.15%"
+    ],
+    "values": [
+     58.2,
+     61.2,
+     65.0
+    ],
+    "unit": "kg gained to weaning",
+    "highlight": 2,
+    "note": "Table 4, overall means for males (OCR best-effort; females 54.4 / 56.7 / 61.3)"
+   },
+   "apply": {
+    "finca": "Stop routine deworming of adult cows; at La Cruz give calves one long-acting dose at 3–5 months on half the calves first and compare.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Clean design example: large n (933 calves), 3 cycles, 2 farms, and a null result for cows reported honestly."
+   },
+   "links": [
+    "Fits Castañeda 2021 (ticks, Veracruz): parasites cost young stock kilos — treat by counts and age, not by calendar for all.",
+    "Unlike the Florida/Brazil supplement papers, this input costs a few dollars per calf, so even +7 kg pays at ~US$2/kg."
+   ],
+   "quiz": [
+    {
+     "q": "How many extra kg at weaning did the long-acting ivermectin dose give calves vs untreated?",
+     "options": [
+      "~7 kg",
+      "~25 kg",
+      "0 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did deworming the cows before calving do to cow weight?",
+     "options": [
+      "Nothing (−26.2 vs −26.5 kg)",
+      "+20 kg",
+      "+7 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where should R test the calf dose first?",
+     "options": [
+      "La Cruz (wet, more worms)",
+      "Aposentillo in the dry season",
+      "On the adult cows"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "One long-acting ivermectin 3.15% dose (1 mL/50 kg) to calves at 3–5 months instead of deworming cows",
+    "result": "+7.1 kg per calf at weaning vs untreated (+4.2 kg vs short-acting 1%); cows: no gain",
+    "cost": "Not reported (estimate US$1–2 per calf dose) → ~7 kg × ~US$2/kg ≈ US$14 return (estimate)",
+    "confidence": "medium — 933 calves, 3 cycles, 2 farms; one product; no costs; Results say 7.1 kg, Discussion 6.9 kg"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz (wet, high worm pressure): test the calf dose on half the calves with a fecal egg-count reduction test first (resistance). Aposentillo: the long dry season kills pasture larvae — expect less; at most one dose at the start of the rains. Adult cows: skip routine deworming on both farms."
+   },
+   "evidence": "B",
+   "caveat": "Brazilian Cerrado herds with low worm loads, one long-acting product, no costs; long-acting macrocyclic lactones speed up resistance (already common in Latin America) and the authors warn compensatory gain can erase the 7 kg in long-cycle systems.",
+   "transfer": "medium",
+   "trial": "La Cruz: next calf crop, half get long-acting ivermectin at 3–5 months, half nothing; fecal egg counts at day 0 and 14 (resistance), tape-weigh both groups at weaning."
+  },
+  {
+   "title": "Efecto de suplementación de miel urea al 10 % versus concentrado El Ranchero al 16% en novillos de finalización en comarca Coyanchigue, Camoapa, Boaco",
+   "authors": "Jirón Aragón DA, Bravo ME",
+   "year": 2015,
+   "journal": "Universidad Nacional Agraria (UNA), Sede Regional Camoapa — licentiate thesis (Medicina Veterinaria)",
+   "lang": "es",
+   "url": "https://cenida.una.edu.ni/Tesis/tnl02j61e.pdf",
+   "open_access": true,
+   "region": "Central America – Nicaragua (Camoapa, Boaco)",
+   "climate": "tropical (dry-season trial, ~500 m, 1,200–2,000 mm)",
+   "topic": "supplementation (dry-season finishing)",
+   "finding": "18 finishing steers (9/group, 290–320 kg, breed not stated, all dewormed and implanted) at the ASOGACAM farm, Camoapa: 18-day urea adaptation then 50 days. Group A got molasses-urea (0.66 kg molasses + 180 g urea in 4 L water, 1.55 lb oats, 60 g salt + 60 g mineral salt) and grazed from 11 am; group B got 2.7 kg/day of a commercial 16% concentrate (El Ranchero). Daily gain 1.25 vs 1.46 kg (Cuadro 2, P=0.03); final weight 366.9 vs 382.6 kg (P=0.09 in results, NS). Ration cost C$12.30 vs 27.60 per animal per day (≈US$0.46 vs 1.02 at C$27/US$, 2015); the thesis' benefit/cost 2.82 vs 1.43 mixes per-day and per-period costs.",
+   "simple": "Molasses-urea: 1.25 kg/day. Commercial concentrate: 1.46 kg/day. But the concentrate ration cost 2.2× more (US$1.02 vs 0.46/steer/day) → feed per kg gained ≈ US$0.36 vs 0.70 (derived). Nicaraguan trial, 18 steers, 50 days.",
+   "analogy": "Like a pickup vs a truck for a short haul: the truck carries 17% more, but burns twice the fuel per trip.",
+   "chart": {
+    "type": "bars",
+    "title": "Ration cost per kg gained (finishing steers, Camoapa 2015)",
+    "labels": [
+     "Molasses-urea 10%",
+     "Concentrate 16% (2.7 kg/d)"
+    ],
+    "values": [
+     0.36,
+     0.7
+    ],
+    "unit": "US$ feed / kg gained (derived)",
+    "highlight": 0,
+    "note": "Cuadro 3 ration cost C$12.30 vs 27.60/day ÷ ADG 1.25 vs 1.46 kg (Cuadro 2) ÷ C$27/US$"
+   },
+   "apply": {
+    "finca": "Aposentillo dry season: molasses-urea for steers being finished on dry pasture, with a 2–3 week urea build-up; re-cost with today's molasses and concentrate prices; swap oats for local sorghum or cottonseed.",
+    "dairy": "",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Bicalho 2014 (Cerrado): cheap dry-season supplements beat expensive concentrate on profit per head, even if gain per day is a bit lower.",
+    "Second Pacific-dry-season Central America paper after Arguedas 2025 (Costa Rica sorghum silage): both cut daily feed cost, both small n."
+   ],
+   "quiz": [
+    {
+     "q": "Feed cost per kg gained: molasses-urea vs concentrate (derived)?",
+     "options": [
+      "≈US$0.36 vs 0.70",
+      "≈US$0.70 vs 0.36",
+      "The same"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much more daily gain did the concentrate give?",
+     "options": [
+      "+0.21 kg/day (1.46 vs 1.25)",
+      "+1 kg/day",
+      "None"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What must R do before feeding 180 g urea/day?",
+     "options": [
+      "Adapt the steers over 2–3 weeks and always mix it in molasses",
+      "Nothing, give it all on day 1",
+      "Give it dry on the ground"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Molasses-urea (0.66 kg molasses + 180 g urea + salts) + grazing instead of 2.7 kg/day commercial 16% concentrate",
+    "result": "1.25 vs 1.46 kg/day ADG (−0.21 kg/day) but feed cost per kg gained ≈ −50%",
+    "cost": "Ration C$12.30 vs 27.60/steer/day (≈US$0.46 vs 1.02, 2015)",
+    "confidence": "low-medium — Nicaraguan trial (no transfer gap) but 9 steers/group, breed not stated, 50 days, cost table mixes per-day and per-period figures"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Done in Nicaragua — the transfer gap is small. Aposentillo: use/test as the dry-season finishing supplement for steers. La Cruz: less needed (pasture most of the year) and humidity makes molasses-urea harder to store and dose."
+   },
+   "evidence": "C",
+   "caveat": "Only 9 steers per group, breed and dates not stated, final weight not significant, conflicting P-values; 180 g urea/day is close to the toxic range without a gradual build-up; prices are 2015 and oats are an unusual input in Nicaragua.",
+   "transfer": "high",
+   "trial": "Aposentillo dry season: 10 steers molasses-urea vs 10 on concentrate for 60 days; weigh at 0/30/60; record kg of feed and price → cost per kg gained."
+  },
+  {
+   "title": "Artificial shade as a heat abatement strategy to grazing beef cow-calf pairs in a subtropical climate",
+   "authors": "Silva GM et al.",
+   "year": 2023,
+   "journal": "PLOS ONE 18(7):e0288738",
+   "lang": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10355427",
+   "open_access": true,
+   "region": "Florida – Marianna (NFREC)",
+   "climate": "subtropical humid (summer, THI ~79)",
+   "topic": "heat stress & shade (grazing cow-calf)",
+   "finding": "24 Angus and 24 Brangus cows with heifer calves grazed 12 bahiagrass pastures (1.3 ha, 4 pairs each, 3 pastures per treatment) with or without 80% shade cloth (10.3 m²/animal) for 56 days in summer 2019 (mean THI 79). Calf gain per hectare 67.7 vs 56.3 kg/ha (P=0.09); calf ADG 0.82 vs 0.68 kg/d (P=0.10). Cow ADG depended on breed (P=0.004): Brangus with shade 0.39 kg/d vs −0.18 without; Angus 0.00 vs 0.06 (no effect). Final BCS Brangus 5.2 vs 4.7. Shade lowered peak vaginal temperature by only ~0.3 °C. No costs reported.",
+   "simple": "Shade cloth on pasture: calves +0.14 kg/day (0.82 vs 0.68), +11 kg calf per hectare. Brangus cows gained 0.39 kg/day with shade vs lost 0.18 without; Angus no change. Only trends (P≈0.1), 3 pastures per group.",
+   "analogy": "Like a porch on a hot farmhouse: the family still lives the same, but the kids play more and the cook doesn't lose weight.",
+   "chart": {
+    "type": "bars",
+    "title": "Cow daily gain with vs without shade, by breed (56 d summer)",
+    "labels": [
+     "Brangus – no shade",
+     "Brangus – shade",
+     "Angus – no shade",
+     "Angus – shade"
+    ],
+    "values": [
+     -0.18,
+     0.39,
+     0.06,
+     0.0
+    ],
+    "unit": "kg/day",
+    "highlight": 1,
+    "note": "breed × shade interaction P=0.004, SEM 0.081"
+   },
+   "apply": {
+    "finca": "At Aposentillo give shade (trees first; portable cloth only where no trees) to paddocks with dairy-cross cows and young calves in the hot months; pure Brahman herd is lower priority.",
+    "dairy": "Milking crosses (Holstein/Brown Swiss × Brahman) will respond more than Brahman — shade belongs in the dairy paddocks first.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Clashes in part with Ferro 2016 (Goiás feedlot, pure Nelore): no gain from shade there — here crossbred (Brangus) cows did respond on pasture in humid heat.",
+    "Agrees with Rodrigues 2010: shade pays most where the animal carries taurine genes and is producing (milk or a calf)."
+   ],
+   "quiz": [
+    {
+     "q": "How much did shade change Brangus cow daily gain?",
+     "options": [
+      "+0.39 vs −0.18 kg/day",
+      "No change",
+      "−0.5 kg/day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Calf gain per hectare with vs without shade?",
+     "options": [
+      "67.7 vs 56.3 kg/ha",
+      "100 vs 50 kg/ha",
+      "Equal"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which of R's animals should get shade first?",
+     "options": [
+      "Dairy-cross cows with calves",
+      "Pure Brahman steers",
+      "Dry adult bulls"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "80% shade cloth, 10.3 m²/animal, on summer bahiagrass pasture",
+    "result": "Calves +0.14 kg/day (P=0.10), +11.4 kg calf/ha (P=0.09); Brangus cows +0.57 kg/day swing (0.39 vs −0.18); Angus cows no effect",
+    "cost": "Not reported (estimate: shade cloth + posts ~US$5–10/m² → ~US$50–100 per animal; trees much cheaper over time)",
+    "confidence": "low-medium — replicated pastures but only 3 per treatment, main effects are trends, breed effect from a small subgroup"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Heat at Aposentillo is equal or worse than Florida's summer. Test tree/portable shade on dairy-cross cow-calf paddocks in the hot dry months; at La Cruz use trees (cloth tears in Caribbean wind and rain). Pure Brahman: skip."
+   },
+   "evidence": "C",
+   "caveat": "3 pastures per treatment, the main effects are only trends (P≈0.1) and the cow effect appears in one breed subgroup; Brahman-type cattle tolerate heat better than Brangus, so R's Brahman herd may gain less; no costs, and shade cloth does not last in Caribbean storms.",
+   "transfer": "medium",
+   "trial": "Aposentillo, Mar–May: two similar dairy-cross cow-calf groups, one with shade (trees or 10 m²/animal cloth), one without; tape-weigh calves and score cows at 0/30/60 d; breaths/min at 2 pm."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Reproduction — FTAI (IATF) in Bos indicus cows: eCG and protocol tweaks → pregnancy per AI, cost per pregnancy (Brazil, PT)",
+   "why": "Reproduction has 2 observational papers (Florida, Argentina); R's Brahman-type cows had 28–37% per FTAI — need a controlled number for what raises it and what it costs.",
+   "found": "Brazilian theses/articles on eCG in Nelore FTAI found by search (not opened).",
+   "next": "Keep P/AI with vs without eCG, dose, cows/group, cost per extra pregnancy.",
+   "sources": [
+    {
+     "t": "UnB — diferentes doses (candidate)",
+     "u": "https://www.repositorio.unb.br/bitstream/10482/29864/1/ARTIGO_Avaliacao%20DiferentesDoses.pdf"
+    },
+    {
+     "t": "Redalyc 445744667016 (candidate)",
+     "u": "https://www.redalyc.org/pdf/4457/445744667016.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Texas / drought — protein supplementation of cows on dormant forage → BCS, pregnancy, cost (EN)",
+   "why": "Texas has 1 paper; Aposentillo's 6-month dry season is the same problem as dormant range — how much protein, what it returns.",
+   "found": "USDA-ARS / J Anim Sci PDFs found by search (not opened); check region (NM/TX).",
+   "next": "Keep supplement kg/day, CP%, BCS change, pregnancy %, cost per cow.",
+   "sources": [
+    {
+     "t": "Mulliniks 2012 J Anim Sci 90:5099 (candidate)",
+     "u": "https://ars.usda.gov/ARSUserFiles/30300500/Publications/JAS_2012_-90-5099-106_Mulliniks.pdf"
+    },
+    {
+     "t": "TAMU OAKTrust pdf_62 (candidate)",
+     "u": "https://oaktrust.library.tamu.edu/bitstream/1969.1/87723/1/pdf_62.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Dairy yield — concentrate level for Girolando/crossbred cows on tropical pasture → kg milk per kg concentrate, margin (Brazil, PT)",
+   "why": "Dairy yield has only 1 paper (genetics); R's dairy company needs the milk response and break-even concentrate price.",
+   "found": "SciELO ABMVZ / RBZ candidates found by search (not opened).",
+   "next": "Keep milk kg/day per concentrate level, marginal response, milk:concentrate price ratio.",
+   "sources": [
+    {
+     "t": "ABMVZ NNWM3yX (candidate)",
+     "u": "https://www.scielo.br/j/abmvz/a/NNWM3yXZwwc5BYT9WtZy4SG/?format=pdf"
+    },
+    {
+     "t": "ABMVZ qpSyPP4 (candidate)",
+     "u": "https://www.scielo.br/j/abmvz/a/qpSyPP4mtgHbp5Yg93pzgND/?format=pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, con 910 vacas y 933 terneros durante 3 años en Brasil, desparasitar a las vacas antes del parto no cambió nada, pero una dosis de ivermectina de larga acción a los terneros a los 3–5 meses dio ~7 kg más al destete (P<0,0001). Gasta el desparasitante en los terneros, no en las vacas — y pruébalo primero en La Cruz.",
+   "papers": [
+    {
+     "finding": "En 2 fincas de carne en Campo Grande (2000–2003, 3 ciclos; 910 vacas Brangus y Canchim×Nelore, 933 terneros), las vacas tratadas con ivermectina 1% en jul–sep antes del parto tuvieron los mismos huevos en heces (OPG 10–322) y la misma pérdida de peso (−26,2 vs −26,5 kg) que las no tratadas. Terneros tratados en feb/mar a los 3–5 meses y destetados 84–108 días después: la ivermectina de larga acción 3,15% ganó 7,1 kg más que los no tratados (P<0,0001) y 4,2 kg más que la ivermectina 1% (P=0,0003); ivermectina 1% vs sin tratar +2,9 kg (NS). Ganancia al destete (Tabla 4, lectura aproximada): hembras 61,3 / 56,7 / 54,4 kg, machos 65,0 / 61,2 / 58,2 kg (larga acción / 1% / nada). Sin costos; los autores dicen que sirve en sistemas de ciclo corto que destetan ~200 kg a los 6–8 meses — en ciclos largos la ganancia compensatoria puede borrarlo.",
+     "simple": "Desparasitar vacas antes del parto: 0 kg. Una dosis de ivermectina de larga acción a los terneros de 3–5 meses: +7 kg al destete vs sin tratar. La dosis corta barata: +3 kg, no significativo. 910 vacas, 3 años.",
+     "analogy": "Como cambiar las llantas del camión nuevo y no las del viejo: el dinero va donde todavía cambia el viaje.",
+     "chart": {
+      "title": "Ganancia del ternero al destete según el tratamiento a los 3–5 meses (machos)",
+      "labels": [
+       "Sin tratar",
+       "Ivermectina 1%",
+       "Ivermectina larga acción 3,15%"
+      ]
+     },
+     "apply": {
+      "finca": "Deja la desparasitación de rutina de las vacas adultas; en La Cruz da a los terneros una dosis de larga acción a los 3–5 meses, primero a la mitad y compara.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Buen diseño de ejemplo: n grande (933 terneros), 3 ciclos, 2 fincas y un resultado nulo en vacas reportado con honestidad."
+     },
+     "links": [
+      "Coincide con Castañeda 2021 (garrapatas, Veracruz): los parásitos le roban kilos a los animales jóvenes — trata por conteo y edad, no por calendario a todos.",
+      "A diferencia de los papers de suplementos, este insumo cuesta pocos dólares por ternero, así que incluso +7 kg paga a ~US$2/kg."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuántos kg extra al destete dio la ivermectina de larga acción a los terneros vs sin tratar?",
+       "options": [
+        "~7 kg",
+        "~25 kg",
+        "0 kg"
+       ]
+      },
+      {
+       "q": "¿Qué hizo la desparasitación de las vacas antes del parto con su peso?",
+       "options": [
+        "Nada (−26,2 vs −26,5 kg)",
+        "+20 kg",
+        "+7 kg"
+       ]
+      },
+      {
+       "q": "¿Dónde debería R probar primero la dosis en terneros?",
+       "options": [
+        "La Cruz (húmeda, más parásitos)",
+        "Aposentillo en la seca",
+        "En las vacas adultas"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Una dosis de ivermectina 3,15% de larga acción (1 mL/50 kg) a los terneros de 3–5 meses en vez de desparasitar a las vacas",
+      "result": "+7,1 kg por ternero al destete vs sin tratar (+4,2 kg vs ivermectina 1%); vacas: sin ganancia",
+      "cost": "No reportado (estimado US$1–2 por dosis) → ~7 kg × ~US$2/kg ≈ US$14 de retorno (estimado)",
+      "confidence": "media — 933 terneros, 3 ciclos, 2 fincas; un solo producto; sin costos; Resultados dicen 7,1 kg y Discusión 6,9 kg"
+     },
+     "nicaragua": {
+      "why": "La Cruz (húmeda, mucha carga parasitaria): prueba la dosis en la mitad de los terneros con una prueba de reducción de huevos primero (resistencia). Aposentillo: la seca larga mata las larvas del pasto — espera menos; como mucho una dosis al inicio de las lluvias. Vacas adultas: sin desparasitación de rutina en ambas fincas."
+     },
+     "caveat": "Hatos del Cerrado brasileño con poca carga parasitaria, un solo producto, sin costos; las lactonas macrocíclicas de larga acción aceleran la resistencia (ya común en Latinoamérica) y los autores advierten que la ganancia compensatoria puede borrar los 7 kg en ciclos largos.",
+     "trial": "La Cruz: en la próxima parición, la mitad de los terneros recibe ivermectina de larga acción a los 3–5 meses y la otra mitad nada; conteo de huevos día 0 y 14 (resistencia), pesar con cinta ambos grupos al destete."
+    },
+    {
+     "finding": "18 novillos de finalización (9/grupo, 290–320 kg, raza no indicada, todos desparasitados e implantados) en la finca de ASOGACAM, Camoapa: 18 días de adaptación a la urea y luego 50 días. El grupo A recibió miel-urea (0,66 kg de melaza + 180 g de urea en 4 L de agua, 1,55 lb de avena, 60 g de sal + 60 g de sal mineral) y pastoreó desde las 11 am; el grupo B recibió 2,7 kg/día de concentrado comercial 16% (El Ranchero). Ganancia diaria 1,25 vs 1,46 kg (Cuadro 2, P=0,03); peso final 366,9 vs 382,6 kg (P=0,09 en resultados, NS). Costo de ración C$12,30 vs 27,60 por animal por día (≈US$0,46 vs 1,02 a C$27/US$, 2015); el beneficio/costo de la tesis (2,82 vs 1,43) mezcla costos por día y por período.",
+     "simple": "Miel-urea: 1,25 kg/día. Concentrado comercial: 1,46 kg/día. Pero la ración de concentrado costó 2,2× más (US$1,02 vs 0,46/novillo/día) → alimento por kg ganado ≈ US$0,36 vs 0,70 (derivado). Ensayo nicaragüense, 18 novillos, 50 días.",
+     "analogy": "Como una camioneta vs un camión para un viaje corto: el camión carga 17% más, pero quema el doble de combustible por viaje.",
+     "chart": {
+      "title": "Costo de ración por kg ganado (novillos de finalización, Camoapa 2015)",
+      "labels": [
+       "Miel-urea 10%",
+       "Concentrado 16% (2,7 kg/d)"
+      ]
+     },
+     "apply": {
+      "finca": "Seca en Aposentillo: miel-urea para los novillos que se terminan en pasto seco, con 2–3 semanas de adaptación a la urea; recalcula con los precios de hoy de melaza y concentrado; cambia la avena por sorgo o semilla de algodón local.",
+      "dairy": "",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Bicalho 2014 (Cerrado): los suplementos baratos de seca le ganan al concentrado caro en ganancia por cabeza, aunque la ganancia diaria sea algo menor.",
+      "Segundo paper del Pacífico seco centroamericano después de Arguedas 2025 (ensilaje de sorgo en Costa Rica): ambos bajan el costo diario, ambos con pocos animales."
+     ],
+     "quiz": [
+      {
+       "q": "Costo de alimento por kg ganado: miel-urea vs concentrado (derivado)",
+       "options": [
+        "≈US$0,36 vs 0,70",
+        "≈US$0,70 vs 0,36",
+        "Igual"
+       ]
+      },
+      {
+       "q": "¿Cuánta ganancia diaria extra dio el concentrado?",
+       "options": [
+        "+0,21 kg/día (1,46 vs 1,25)",
+        "+1 kg/día",
+        "Ninguna"
+       ]
+      },
+      {
+       "q": "¿Qué debe hacer R antes de dar 180 g de urea/día?",
+       "options": [
+        "Adaptar a los novillos en 2–3 semanas y siempre mezclarla en la melaza",
+        "Nada, darla toda el primer día",
+        "Darla seca en el suelo"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Miel-urea (0,66 kg de melaza + 180 g de urea + sales) + pastoreo en vez de 2,7 kg/día de concentrado comercial 16%",
+      "result": "1,25 vs 1,46 kg/día (−0,21 kg/día) pero costo de alimento por kg ganado ≈ −50%",
+      "cost": "Ración C$12,30 vs 27,60/novillo/día (≈US$0,46 vs 1,02, 2015)",
+      "confidence": "baja-media — ensayo en Nicaragua (sin brecha de transferencia) pero 9 novillos/grupo, raza no indicada, 50 días, la tabla de costos mezcla cifras por día y por período"
+     },
+     "nicaragua": {
+      "why": "Hecho en Nicaragua — la brecha de transferencia es pequeña. Aposentillo: úsalo/pruébalo como suplemento de finalización en la seca. La Cruz: menos necesario (pasto casi todo el año) y la humedad complica guardar y dosificar la miel-urea."
+     },
+     "caveat": "Solo 9 novillos por grupo, sin raza ni fechas, peso final no significativo, valores P contradictorios; 180 g de urea/día está cerca del rango tóxico sin adaptación gradual; precios de 2015 y la avena es un insumo raro en Nicaragua.",
+     "trial": "Seca en Aposentillo: 10 novillos con miel-urea vs 10 con concentrado durante 60 días; pesar a 0/30/60; anotar kg de alimento y precio → costo por kg ganado."
+    },
+    {
+     "finding": "24 vacas Angus y 24 Brangus con sus terneras pastorearon 12 potreros de bahiagrass (1,3 ha, 4 pares cada uno, 3 potreros por tratamiento) con o sin malla de sombra 80% (10,3 m²/animal) durante 56 días en el verano de 2019 (ITH medio 79). Ganancia de ternero por hectárea 67,7 vs 56,3 kg/ha (P=0,09); ganancia diaria del ternero 0,82 vs 0,68 kg/d (P=0,10). La ganancia de las vacas dependió de la raza (P=0,004): Brangus con sombra 0,39 kg/d vs −0,18 sin sombra; Angus 0,00 vs 0,06 (sin efecto). Condición corporal final Brangus 5,2 vs 4,7. La sombra bajó la temperatura vaginal máxima solo ~0,3 °C. Sin costos.",
+     "simple": "Malla de sombra en el potrero: terneros +0,14 kg/día (0,82 vs 0,68), +11 kg de ternero por hectárea. Las vacas Brangus ganaron 0,39 kg/día con sombra vs perdieron 0,18 sin ella; Angus sin cambio. Solo tendencias (P≈0,1), 3 potreros por grupo.",
+     "analogy": "Como un corredor en una casa de campo caliente: la familia vive igual, pero los niños juegan más y la cocinera no adelgaza.",
+     "chart": {
+      "title": "Ganancia diaria de la vaca con vs sin sombra, por raza (56 d de verano)",
+      "labels": [
+       "Brangus – sin sombra",
+       "Brangus – sombra",
+       "Angus – sin sombra",
+       "Angus – sombra"
+      ]
+     },
+     "apply": {
+      "finca": "En Aposentillo da sombra (primero árboles; malla portátil solo donde no hay árboles) a los potreros con vacas de cruce lechero y terneros pequeños en los meses calientes; el hato Brahman puro es menor prioridad.",
+      "dairy": "Las vacas de ordeño cruzadas (Holstein/Pardo Suizo × Brahman) responderán más que las Brahman — la sombra va primero en los potreros de lechería.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Choca en parte con Ferro 2016 (corral de engorde en Goiás, Nelore puro): ahí la sombra no dio ganancia — aquí las vacas cruzadas (Brangus) sí respondieron en pasto con calor húmedo.",
+      "Coincide con Rodrigues 2010: la sombra paga más donde el animal tiene genes taurinos y está produciendo (leche o un ternero)."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto cambió la sombra la ganancia diaria de las vacas Brangus?",
+       "options": [
+        "+0,39 vs −0,18 kg/día",
+        "Sin cambio",
+        "−0,5 kg/día"
+       ]
+      },
+      {
+       "q": "¿Ganancia de ternero por hectárea con vs sin sombra?",
+       "options": [
+        "67,7 vs 56,3 kg/ha",
+        "100 vs 50 kg/ha",
+        "Igual"
+       ]
+      },
+      {
+       "q": "¿Qué animales de R deberían recibir sombra primero?",
+       "options": [
+        "Vacas de cruce lechero con terneros",
+        "Novillos Brahman puros",
+        "Toros adultos secos"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Malla de sombra 80%, 10,3 m²/animal, en pasto bahiagrass de verano",
+      "result": "Terneros +0,14 kg/día (P=0,10), +11,4 kg de ternero/ha (P=0,09); vacas Brangus +0,57 kg/día de diferencia (0,39 vs −0,18); vacas Angus sin efecto",
+      "cost": "No reportado (estimado: malla + postes ~US$5–10/m² → ~US$50–100 por animal; los árboles salen mucho más baratos con el tiempo)",
+      "confidence": "baja-media — potreros replicados pero solo 3 por tratamiento, efectos principales son tendencias, efecto de raza en un subgrupo pequeño"
+     },
+     "nicaragua": {
+      "why": "El calor de Aposentillo es igual o peor que el verano de Florida. Prueba sombra de árboles o portátil en potreros de vacas de cruce lechero con terneros en los meses secos calientes; en La Cruz usa árboles (la malla se rompe con el viento y la lluvia del Caribe). Brahman puro: no."
+     },
+     "caveat": "3 potreros por tratamiento, los efectos principales son solo tendencias (P≈0,1) y el efecto en vacas aparece en un subgrupo de raza; el ganado tipo Brahman tolera el calor mejor que el Brangus, así que el hato Brahman de R puede ganar menos; sin costos, y la malla no dura en las tormentas del Caribe.",
+     "trial": "Aposentillo, mar–may: dos grupos parecidos de vacas de cruce lechero con terneros, uno con sombra (árboles o malla de 10 m²/animal), otro sin; pesar terneros con cinta y calificar vacas a 0/30/60 d; respiraciones/min a las 2 pm."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Reproducción — IATF en vacas cebuinas: eCG y ajustes de protocolo → preñez por IA, costo por preñez (Brasil, PT)",
+     "why": "Reproducción tiene 2 papers observacionales; las vacas tipo Brahman de R dieron 28–37% por IATF — falta un número controlado de qué lo sube y cuánto cuesta.",
+     "next": "Buscar preñez con vs sin eCG, dosis, vacas por grupo, costo por preñez extra."
+    },
+    {
+     "topic": "Texas / sequía — suplemento proteico a vacas en pasto seco → condición, preñez, costo (EN)",
+     "why": "Texas tiene 1 paper; la seca de 6 meses de Aposentillo es el mismo problema que el pasto seco del range.",
+     "next": "Buscar kg/día de suplemento, % PC, cambio de condición, % preñez, costo por vaca."
+    },
+    {
+     "topic": "Lechería — nivel de concentrado en vacas Girolando/cruzadas en pasto tropical → kg de leche por kg de concentrado, margen (Brasil, PT)",
+     "why": "Lechería tiene solo 1 paper (genética); la empresa láctea de R necesita la respuesta en leche y el precio de equilibrio del concentrado.",
+     "next": "Buscar kg leche/día por nivel, respuesta marginal, relación precio leche:concentrado."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, com 910 vacas e 933 bezerros em 3 anos no Brasil, vermifugar as vacas antes do parto não mudou nada, mas uma dose de ivermectina de longa ação nos bezerros aos 3–5 meses deu ~7 kg a mais na desmama (P<0,0001). Gaste o vermífugo nos bezerros, não nas vacas — e teste primeiro em La Cruz.",
+   "papers": [
+    {
+     "finding": "Em 2 fazendas de corte em Campo Grande (2000–2003, 3 ciclos; 910 vacas Brangus e Canchim×Nelore, 933 bezerros), as vacas tratadas com ivermectina 1% em jul–set antes do parto tiveram o mesmo OPG (10–322) e a mesma perda de peso (−26,2 vs −26,5 kg) que as não tratadas. Bezerros tratados em fev/mar aos 3–5 meses e desmamados 84–108 dias depois: a ivermectina de longa ação 3,15% ganhou 7,1 kg a mais que os não tratados (P<0,0001) e 4,2 kg a mais que a ivermectina 1% (P=0,0003); ivermectina 1% vs não tratados +2,9 kg (NS). Ganho até a desmama (Tabela 4, leitura aproximada): fêmeas 61,3 / 56,7 / 54,4 kg, machos 65,0 / 61,2 / 58,2 kg (longa ação / 1% / nada). Sem custos; os autores dizem que serve em sistemas de ciclo curto que desmamam ~200 kg aos 6–8 meses — em ciclos longos o ganho compensatório pode anular.",
+     "simple": "Vermifugar vacas antes do parto: 0 kg. Uma dose de ivermectina de longa ação nos bezerros de 3–5 meses: +7 kg na desmama vs não tratados. A dose curta barata: +3 kg, não significativo. 910 vacas, 3 anos.",
+     "analogy": "Como trocar os pneus do caminhão novo e não do velho: o dinheiro vai onde ainda muda a viagem.",
+     "chart": {
+      "title": "Ganho do bezerro até a desmama por tratamento aos 3–5 meses (machos)",
+      "labels": [
+       "Não tratados",
+       "Ivermectina 1%",
+       "Ivermectina longa ação 3,15%"
+      ]
+     },
+     "apply": {
+      "finca": "Pare a vermifugação de rotina das vacas adultas; em La Cruz dê aos bezerros uma dose de longa ação aos 3–5 meses, primeiro na metade, e compare.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Bom exemplo de delineamento: n grande (933 bezerros), 3 ciclos, 2 fazendas e um resultado nulo nas vacas relatado com honestidade."
+     },
+     "links": [
+      "Bate com Castañeda 2021 (carrapatos, Veracruz): parasitas roubam quilos dos animais jovens — trate por contagem e idade, não pelo calendário para todos.",
+      "Ao contrário dos artigos de suplemento, este insumo custa poucos dólares por bezerro, então mesmo +7 kg paga a ~US$2/kg."
+     ],
+     "quiz": [
+      {
+       "q": "Quantos kg a mais na desmama a ivermectina de longa ação deu aos bezerros vs não tratados?",
+       "options": [
+        "~7 kg",
+        "~25 kg",
+        "0 kg"
+       ]
+      },
+      {
+       "q": "O que a vermifugação das vacas antes do parto fez com o peso delas?",
+       "options": [
+        "Nada (−26,2 vs −26,5 kg)",
+        "+20 kg",
+        "+7 kg"
+       ]
+      },
+      {
+       "q": "Onde R deveria testar primeiro a dose nos bezerros?",
+       "options": [
+        "La Cruz (úmida, mais vermes)",
+        "Aposentillo na seca",
+        "Nas vacas adultas"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Uma dose de ivermectina 3,15% de longa ação (1 mL/50 kg) nos bezerros de 3–5 meses em vez de vermifugar as vacas",
+      "result": "+7,1 kg por bezerro na desmama vs não tratados (+4,2 kg vs ivermectina 1%); vacas: sem ganho",
+      "cost": "Não informado (estimativa US$1–2 por dose) → ~7 kg × ~US$2/kg ≈ US$14 de retorno (estimativa)",
+      "confidence": "média — 933 bezerros, 3 ciclos, 2 fazendas; um só produto; sem custos; Resultados dizem 7,1 kg e Discussão 6,9 kg"
+     },
+     "nicaragua": {
+      "why": "La Cruz (úmida, muita verminose): teste a dose na metade dos bezerros com um teste de redução de OPG antes (resistência). Aposentillo: a seca longa mata as larvas no pasto — espere menos; no máximo uma dose no início das chuvas. Vacas adultas: sem vermifugação de rotina nas duas fazendas."
+     },
+     "caveat": "Rebanhos do Cerrado com baixa carga parasitária, um só produto, sem custos; lactonas macrocíclicas de longa ação aceleram a resistência (já comum na América Latina) e os autores avisam que o ganho compensatório pode apagar os 7 kg em ciclos longos.",
+     "trial": "La Cruz: na próxima parição, metade dos bezerros recebe ivermectina de longa ação aos 3–5 meses e a outra metade nada; OPG no dia 0 e 14 (resistência), pesar com fita os dois grupos na desmama."
+    },
+    {
+     "finding": "18 novilhos de terminação (9/grupo, 290–320 kg, raça não informada, todos vermifugados e implantados) na fazenda da ASOGACAM, Camoapa: 18 dias de adaptação à ureia e depois 50 dias. O grupo A recebeu melaço-ureia (0,66 kg de melaço + 180 g de ureia em 4 L de água, 1,55 lb de aveia, 60 g de sal + 60 g de sal mineral) e pastejou a partir das 11 h; o grupo B recebeu 2,7 kg/dia de concentrado comercial 16% (El Ranchero). Ganho diário 1,25 vs 1,46 kg (Quadro 2, P=0,03); peso final 366,9 vs 382,6 kg (P=0,09 nos resultados, NS). Custo da ração C$12,30 vs 27,60 por animal por dia (≈US$0,46 vs 1,02 a C$27/US$, 2015); o benefício/custo da tese (2,82 vs 1,43) mistura custos por dia e por período.",
+     "simple": "Melaço-ureia: 1,25 kg/dia. Concentrado comercial: 1,46 kg/dia. Mas a ração de concentrado custou 2,2× mais (US$1,02 vs 0,46/novilho/dia) → alimento por kg ganho ≈ US$0,36 vs 0,70 (derivado). Ensaio nicaraguense, 18 novilhos, 50 dias.",
+     "analogy": "Como uma caminhonete vs um caminhão numa viagem curta: o caminhão leva 17% a mais, mas queima o dobro de combustível por viagem.",
+     "chart": {
+      "title": "Custo da ração por kg ganho (novilhos de terminação, Camoapa 2015)",
+      "labels": [
+       "Melaço-ureia 10%",
+       "Concentrado 16% (2,7 kg/d)"
+      ]
+     },
+     "apply": {
+      "finca": "Seca em Aposentillo: melaço-ureia para os novilhos terminados em pasto seco, com 2–3 semanas de adaptação à ureia; refaça a conta com os preços atuais de melaço e concentrado; troque a aveia por sorgo ou caroço de algodão local.",
+      "dairy": "",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Bate com Bicalho 2014 (Cerrado): suplementos baratos na seca ganham do concentrado caro em lucro por cabeça, mesmo com ganho diário um pouco menor.",
+      "Segundo artigo do Pacífico seco centro-americano depois de Arguedas 2025 (silagem de sorgo na Costa Rica): ambos baixam o custo diário, ambos com poucos animais."
+     ],
+     "quiz": [
+      {
+       "q": "Custo de alimento por kg ganho: melaço-ureia vs concentrado (derivado)",
+       "options": [
+        "≈US$0,36 vs 0,70",
+        "≈US$0,70 vs 0,36",
+        "Igual"
+       ]
+      },
+      {
+       "q": "Quanto ganho diário a mais o concentrado deu?",
+       "options": [
+        "+0,21 kg/dia (1,46 vs 1,25)",
+        "+1 kg/dia",
+        "Nenhum"
+       ]
+      },
+      {
+       "q": "O que R deve fazer antes de dar 180 g de ureia/dia?",
+       "options": [
+        "Adaptar os novilhos em 2–3 semanas e sempre misturar no melaço",
+        "Nada, dar tudo no primeiro dia",
+        "Dar seca no chão"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Melaço-ureia (0,66 kg de melaço + 180 g de ureia + sais) + pasto em vez de 2,7 kg/dia de concentrado comercial 16%",
+      "result": "1,25 vs 1,46 kg/dia (−0,21 kg/dia) mas custo de alimento por kg ganho ≈ −50%",
+      "cost": "Ração C$12,30 vs 27,60/novilho/dia (≈US$0,46 vs 1,02, 2015)",
+      "confidence": "baixa-média — ensaio na Nicarágua (sem distância de transferência) mas 9 novilhos/grupo, raça não informada, 50 dias, a tabela de custos mistura valores por dia e por período"
+     },
+     "nicaragua": {
+      "why": "Feito na Nicarágua — a distância de transferência é pequena. Aposentillo: use/teste como suplemento de terminação na seca. La Cruz: menos necessário (pasto quase o ano todo) e a umidade dificulta guardar e dosar o melaço-ureia."
+     },
+     "caveat": "Só 9 novilhos por grupo, sem raça nem datas, peso final não significativo, valores P contraditórios; 180 g de ureia/dia está perto da faixa tóxica sem adaptação gradual; preços de 2015 e a aveia é um insumo incomum na Nicarágua.",
+     "trial": "Seca em Aposentillo: 10 novilhos com melaço-ureia vs 10 com concentrado por 60 dias; pesar a 0/30/60; anotar kg de alimento e preço → custo por kg ganho."
+    },
+    {
+     "finding": "24 vacas Angus e 24 Brangus com suas bezerras pastejaram 12 piquetes de pensacola (bahiagrass) (1,3 ha, 4 pares cada, 3 piquetes por tratamento) com ou sem tela de sombra 80% (10,3 m²/animal) por 56 dias no verão de 2019 (ITU médio 79). Ganho de bezerro por hectare 67,7 vs 56,3 kg/ha (P=0,09); GMD do bezerro 0,82 vs 0,68 kg/d (P=0,10). O ganho das vacas dependeu da raça (P=0,004): Brangus com sombra 0,39 kg/d vs −0,18 sem; Angus 0,00 vs 0,06 (sem efeito). ECC final Brangus 5,2 vs 4,7. A sombra baixou a temperatura vaginal máxima só ~0,3 °C. Sem custos.",
+     "simple": "Tela de sombra no pasto: bezerros +0,14 kg/dia (0,82 vs 0,68), +11 kg de bezerro por hectare. Vacas Brangus ganharam 0,39 kg/dia com sombra vs perderam 0,18 sem; Angus sem mudança. Só tendências (P≈0,1), 3 piquetes por grupo.",
+     "analogy": "Como uma varanda numa casa de fazenda quente: a família vive igual, mas as crianças brincam mais e a cozinheira não emagrece.",
+     "chart": {
+      "title": "Ganho diário da vaca com vs sem sombra, por raça (56 d de verão)",
+      "labels": [
+       "Brangus – sem sombra",
+       "Brangus – sombra",
+       "Angus – sem sombra",
+       "Angus – sombra"
+      ]
+     },
+     "apply": {
+      "finca": "Em Aposentillo dê sombra (árvores primeiro; tela portátil só onde não há árvores) aos piquetes com vacas de cruzamento leiteiro e bezerros novos nos meses quentes; o rebanho Brahman puro é prioridade menor.",
+      "dairy": "As vacas de ordenha cruzadas (Holandês/Pardo Suíço × Brahman) vão responder mais que as Brahman — a sombra vai primeiro nos piquetes do leite.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Choca em parte com Ferro 2016 (confinamento em Goiás, Nelore puro): lá a sombra não deu ganho — aqui as vacas cruzadas (Brangus) responderam no pasto com calor úmido.",
+      "Bate com Rodrigues 2010: a sombra paga mais onde o animal tem genes taurinos e está produzindo (leite ou bezerro)."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto a sombra mudou o ganho diário das vacas Brangus?",
+       "options": [
+        "+0,39 vs −0,18 kg/dia",
+        "Sem mudança",
+        "−0,5 kg/dia"
+       ]
+      },
+      {
+       "q": "Ganho de bezerro por hectare com vs sem sombra?",
+       "options": [
+        "67,7 vs 56,3 kg/ha",
+        "100 vs 50 kg/ha",
+        "Igual"
+       ]
+      },
+      {
+       "q": "Quais animais de R deveriam receber sombra primeiro?",
+       "options": [
+        "Vacas de cruzamento leiteiro com bezerros",
+        "Novilhos Brahman puros",
+        "Touros adultos secos"
+       ]
+      }
+     ],
+     "impact": {
+      "input": "Tela de sombra 80%, 10,3 m²/animal, em pasto de pensacola no verão",
+      "result": "Bezerros +0,14 kg/dia (P=0,10), +11,4 kg de bezerro/ha (P=0,09); vacas Brangus +0,57 kg/dia de diferença (0,39 vs −0,18); vacas Angus sem efeito",
+      "cost": "Não informado (estimativa: tela + postes ~US$5–10/m² → ~US$50–100 por animal; árvores saem bem mais baratas com o tempo)",
+      "confidence": "baixa-média — piquetes replicados mas só 3 por tratamento, efeitos principais são tendências, efeito de raça num subgrupo pequeno"
+     },
+     "nicaragua": {
+      "why": "O calor de Aposentillo é igual ou pior que o verão da Flórida. Teste sombra de árvores ou portátil em piquetes de vacas de cruzamento leiteiro com bezerros nos meses secos quentes; em La Cruz use árvores (a tela rasga com o vento e a chuva do Caribe). Brahman puro: não."
+     },
+     "caveat": "3 piquetes por tratamento, os efeitos principais são só tendências (P≈0,1) e o efeito nas vacas aparece num subgrupo de raça; gado tipo Brahman tolera o calor melhor que o Brangus, então o rebanho Brahman de R pode ganhar menos; sem custos, e a tela não dura nas tempestades do Caribe.",
+     "trial": "Aposentillo, mar–mai: dois grupos parecidos de vacas de cruzamento leiteiro com bezerros, um com sombra (árvores ou tela de 10 m²/animal), outro sem; pesar bezerros com fita e dar escore às vacas a 0/30/60 d; respirações/min às 14 h."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Reprodução — IATF em vacas zebuínas: eCG e ajustes de protocolo → prenhez por IA, custo por prenhez (Brasil, PT)",
+     "why": "Reprodução tem 2 artigos observacionais; as vacas tipo Brahman de R deram 28–37% por IATF — falta um número controlado do que aumenta e quanto custa.",
+     "next": "Buscar prenhez com vs sem eCG, dose, vacas por grupo, custo por prenhez extra."
+    },
+    {
+     "topic": "Texas / seca — suplemento proteico para vacas em pasto seco → ECC, prenhez, custo (EN)",
+     "why": "Texas tem 1 artigo; a seca de 6 meses de Aposentillo é o mesmo problema do pasto dormente.",
+     "next": "Buscar kg/dia de suplemento, % PB, mudança de ECC, % prenhez, custo por vaca."
+    },
+    {
+     "topic": "Leite — nível de concentrado para vacas Girolando/cruzadas em pasto tropical → kg de leite por kg de concentrado, margem (Brasil, PT)",
+     "why": "Leite tem só 1 artigo (genética); o laticínio de R precisa da resposta em leite e do preço de equilíbrio do concentrado.",
+     "next": "Buscar kg leite/dia por nível, resposta marginal, relação de preço leite:concentrado."
+    }
+   ]
+  }
+ }
+}
