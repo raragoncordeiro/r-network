@@ -26,6 +26,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-08: a finca with m² = price can be real — Malacatoya rice farm 32836201 m² 2,107,000 = 301.6 mz, matching a discovernica copy (~303 mz). Check m² ÷ 6,987 against the title/other sources before calling it a field error. [data/market.json, discovernica 14619]
 
 - 2026-12-09: Villa Fontana land has a size discount — interior/unserviced lots ≥1,700 m² ask $45–55/m² (11 listings, e.g. 30917926 2,500 vr² $87.5k), Montecarlo/condominium big lots $78–138, 500–1,000 m² lots median $106/m² (n=22, $65–201). A big lot at $50 is the tier, not a deal; the 'split it in two' gap is the developer margin. Titles in vr² often mis-converted ('740 vr²' filed as 614 m²; '1,000 vr2' as 1,000 m²) → always recompute from the title. [data/market.json, Devil's Advocate]
+- 2026-12-10: mass exits are mostly glitches — 228 of 294 'pending exit' ids (Dec 3–5 pulls) are active again after the Dec 6–8 robot gap (78%). Same night the robot marked 1,093 casas gone (1,073 first seen Nov 30, every big agent) and barrio $/m² 'fell' (Carretera Sur $840 → $738) — a sample change. Rule kept: count an exit only when it is still gone on day 2. [data/market.json, pulled.json]
+- 2026-12-10: Aurora Bienes Raíces/León Realty reposted 64 listings with price $0 on Dec 9 (old 29.4M ids, edificios/terrenos) → exclude p=0 from 'new' counts and medians. [data/market.json, Devil's Advocate]
 
 ## Barrios to watch
 - 2026-12-01 gross rent yield (median rent ×12 ÷ median ask, estimate): Carretera a Masaya 10.2%, Carretera Sur 8.1%, Veracruz 7.9%, Las Colinas ~7.2–7.4%, Villa Fontana 6.9%, Santo Domingo ~6.0%; San Juan del Sur 2.2% (only 7 house rentals). Bolonia 19% is distorted — houses there rent as offices. [data/market.json]
@@ -44,6 +46,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 
 - 2026-12-09: Granada has two house tiers — ordinary 240–310 m² houses mostly $530–600/m² ($145–165k), a few $317–397 ($95–130k), colonial/pool center houses $870–1,200/m² (n=4); 5-bd median $155k (n=7); land 150–1,500 m² median $43/m² (n=13). A blended median makes ordinary houses look 25–30% cheap. RE/MAX: La Calzada (Los Mangos) 5/4.5 289 m² $161k 'motivated owner'. [data/market.json; remax-centralamerica.com 002882822058]
 - 2026-12-09: Laguna de Apoyo prices — big crater/rim land $14–37/m² (>5,000 m² lots), small Catarina rim view lots $79–89/m²; built: $85k (3-bd view, 100 m²) to $320k (Edmundo 4/3 view house ×11 copies); lakefront 'Alchemy on the Lake' 6,960 m² $275k. All inside the natural reserve (Plan de Manejo 2010, crater-lake norm 2010) — use rules first. Aurora Beachfront's batch (3308904x) is mis-filed under 'San Juan del Sur'. [data/market.json; aurorabeachfront.com #3213; justia]
+
+- 2026-12-10: Granada 'lot m²' trap — colonial-style 3-bd 32402344 cut $299.9k → $249k is $630 per LOT m² (395 m²); at a 55–70% built share it is ≈$890–1,130 per built m² = colonial-centre tier. Aurora files central Granada colonials under 'San Juan del Sur' (Casa Xalteva 4/4 $175k 33089237, Casa Cuiscoma 5/5 $119k 33089236). Bolonia floor: independent houses $150–160k (Edmundo 274–387 m²), fix-up 7-bd 203 m² $85k; a $95k 4-bd 333 m² (33356340) is a call-first lead, not a deal. [data/market.json; encuentra24 32402344]
 
 ## Fincas (price per manzana, water, regions)
 - 2026-12-01: $/manzana falls hard with size — median <5 mz $65.2k (n=64), 5–20 mz $26.1k (n=55), 20–100 mz $10.1k (n=42), 100+ mz $2,977 (n=31). Always compare fincas within a size band, not the raw municipio median. [data/market.json]
@@ -68,6 +72,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 
 - 2026-12-09: Malacatoya — discovernica 14669 total $2.905M at $7,000/mz ≈ 415 mz ≈ RE/MAX's 413.75 mz farm (price field $3,600) → probably the same farm, not a half-price neighbour (CORRECTS the 2026-12-08 'probably per mz ≈ $1.49M' reading until RE/MAX confirms). A flat 2-well property (discovernica 14697) is offered for rent at '$2,000 per block' (unit/period not stated). [discovernica.com]
 
+- 2026-12-10: El Timal / Malacatoya (Tipitapa) small fincas: 4–5 mz ask $9.9–11.9k/mz (31287751, 33011710, 33024893), Las Banderas 4.98 mz $3,012/mz; a private 5-mz ad at $10k total (33351969) is 80% below — title check first. Northern coffee land ≈$6.6–14.9k/mz (San Juan del Río Coco 11 mz $9,944, San Ramón 10–14 mz $6.6–9.4k). Carazo 20–25 mz $9.9–12.2k/mz; Jinotepe La Esperanza 21.6 mz with well+river+corrals cut $600k → $400k = $18.5k/mz (still +60–85%). [data/market.json]
+
 ## Orphanage candidates (shortlist, with status)
 - Ometepe finca, 22 manzanas (R liked it; idea: irrigated dairy funds the orphanage).
 - 2026-12-01: Ometepe on the robot = `islas` category (Moyogalpa/Altagracia). 32333825: 22.7 mz lakeside multi-unit, $950k ($41.9k/mz) — likely the one R liked. 32333875: 66.6 mz lakefront, $550k ($8,259/mz), no buildings. Bolonia 7-bd house 31987373 $290k = city option.
@@ -80,6 +86,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-05: central Managua options: Bosques de Bolonia 9 bd/8 ba 426 m² $135k (32914360, risk 3), Bolonia 6 bd/6 ba 378 m² $160k (32638907, risk 2), Bolonia 13 bd/8 ba 508 m² $250k (31837328, risk 3); alt Bolonia 10 bd/6 ba 580 m² $170k (29421736). Rejected Tiscapa/Av. Bolívar 5 bd $75k (3 copies, pins 2.3 km apart, arterial road).
 
 - 2026-12-09: Laguna de Apoyo dorm house 33089048 (Encuentra24 copy 32963871): 2,889 m², 6 bd/3 ba + caretaker house + dorm block (20+ guests), private well, across from public beach access, cut $199k → $145k; inside the reserve → MARENA + MIFAN first (risk 3). Granada La Calzada 5/4.5 $161k (32072360, risk 2, fair price, motivated seller). Dropped Jinotepe 11-bd $90k (32197018, 26 m²/room, Edmundo).
+
+- 2026-12-10: Jinotepe Finca La Esperanza 24429485 (21.6 mz, pozo + río + corrales, $400k after −33% cut, risk 3) — water + town, not cheap. Reparto San Juan KW copy 33323898 left Dec 9; copies 33323348/33317233 still $250k.
 
 ## Agents / sellers
 

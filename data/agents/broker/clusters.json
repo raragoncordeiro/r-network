@@ -1,31 +1,25 @@
 {
- "date": "2026-12-09",
- "market_updated": "2026-12-05T09:22:30.123Z",
+ "date": "2026-12-10",
+ "market_updated": "2026-12-10T08:33:24.757Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
+  "apartamentos": {
+   "with_m2": 121,
+   "clusters": 14,
+   "extra_copies": 24,
+   "dup_share_pct": 19.8
+  },
   "casas": {
-   "with_m2": 4725,
-   "clusters": 674,
-   "extra_copies": 2175,
-   "dup_share_pct": 46.0
+   "with_m2": 3946,
+   "clusters": 528,
+   "extra_copies": 1765,
+   "dup_share_pct": 44.7
   },
-  "renta_casas": {
-   "with_m2": 1382,
-   "clusters": 147,
-   "extra_copies": 1098,
-   "dup_share_pct": 79.5
-  },
-  "terrenos": {
-   "with_m2": 1781,
-   "clusters": 201,
-   "extra_copies": 466,
-   "dup_share_pct": 26.2
-  },
-  "playa": {
-   "with_m2": 141,
-   "clusters": 15,
-   "extra_copies": 27,
-   "dup_share_pct": 19.1
+  "comercial": {
+   "with_m2": 321,
+   "clusters": 30,
+   "extra_copies": 45,
+   "dup_share_pct": 14.0
   },
   "edificios": {
    "with_m2": 94,
@@ -33,95 +27,119 @@
    "extra_copies": 3,
    "dup_share_pct": 3.2
   },
-  "renta_local": {
-   "with_m2": 806,
-   "clusters": 143,
-   "extra_copies": 393,
-   "dup_share_pct": 48.8
-  },
   "fincas": {
-   "with_m2": 239,
-   "clusters": 17,
+   "with_m2": 260,
+   "clusters": 23,
    "extra_copies": 36,
-   "dup_share_pct": 15.1
-  },
-  "comercial": {
-   "with_m2": 332,
-   "clusters": 30,
-   "extra_copies": 46,
-   "dup_share_pct": 13.9
+   "dup_share_pct": 13.8
   },
   "islas": {
-   "with_m2": 17,
+   "with_m2": 15,
    "clusters": 1,
    "extra_copies": 1,
-   "dup_share_pct": 5.9
-  },
-  "apartamentos": {
-   "with_m2": 123,
-   "clusters": 14,
-   "extra_copies": 25,
-   "dup_share_pct": 20.3
-  },
-  "renta_ofic": {
-   "with_m2": 309,
-   "clusters": 51,
-   "extra_copies": 131,
-   "dup_share_pct": 42.4
+   "dup_share_pct": 6.7
   },
   "negocios": {
-   "with_m2": 40,
+   "with_m2": 39,
    "clusters": 2,
    "extra_copies": 2,
-   "dup_share_pct": 5.0
+   "dup_share_pct": 5.1
   },
   "oficinas": {
-   "with_m2": 45,
+   "with_m2": 44,
    "clusters": 5,
    "extra_copies": 5,
-   "dup_share_pct": 11.1
+   "dup_share_pct": 11.4
+  },
+  "playa": {
+   "with_m2": 144,
+   "clusters": 18,
+   "extra_copies": 26,
+   "dup_share_pct": 18.1
   },
   "renta_aptos": {
-   "with_m2": 178,
-   "clusters": 23,
-   "extra_copies": 123,
-   "dup_share_pct": 69.1
+   "with_m2": 198,
+   "clusters": 26,
+   "extra_copies": 136,
+   "dup_share_pct": 68.7
+  },
+  "renta_casas": {
+   "with_m2": 1393,
+   "clusters": 154,
+   "extra_copies": 1090,
+   "dup_share_pct": 78.2
+  },
+  "renta_local": {
+   "with_m2": 767,
+   "clusters": 134,
+   "extra_copies": 362,
+   "dup_share_pct": 47.2
+  },
+  "renta_ofic": {
+   "with_m2": 316,
+   "clusters": 52,
+   "extra_copies": 132,
+   "dup_share_pct": 41.8
+  },
+  "terrenos": {
+   "with_m2": 1816,
+   "clusters": 219,
+   "extra_copies": 470,
+   "dup_share_pct": 25.9
   }
  },
  "picks": [
   {
-   "id": "33089048",
+   "id": "24429485",
    "section": "orphanage",
-   "loc": "San Juan del Sur",
-   "price": 145000,
-   "m2": null,
-   "bd": 10,
-   "ba": 5,
-   "sel": "Aurora Beachfront Realty",
+   "loc": "Jinotepe",
+   "price": 400000,
+   "m2": 150993.56,
+   "bd": null,
+   "ba": null,
+   "sel": "[email protected]",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    145000,
-    145000
+    400000,
+    400000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "32072360",
-   "section": "orphanage",
-   "loc": "Granada",
-   "price": 161000,
-   "m2": 289,
-   "bd": 5,
-   "ba": 4.5,
-   "sel": "RE/MAX NICARAGUA",
+   "id": "33351969",
+   "section": "fincas",
+   "loc": "Tipitapa",
+   "price": 10000,
+   "m2": 35130,
+   "bd": null,
+   "ba": null,
+   "sel": "Apolonio Lopez Guido",
    "exact_copies": [],
    "near_same_loc": [],
-   "near_other_loc": 2,
+   "near_other_loc": 1,
    "cluster_price_range": [
-    161000,
-    161000
+    10000,
+    10000
+   ],
+   "is_cheapest_copy": true
+  },
+  {
+   "id": "33353944",
+   "section": "fincas",
+   "loc": "San Juan del Río Coco",
+   "price": 110000,
+   "m2": 77286,
+   "bd": null,
+   "ba": null,
+   "sel": "Itza Orellana",
+   "exact_copies": [],
+   "near_same_loc": [],
+   "near_other_loc": 0,
+   "cluster_price_range": [
+    110000,
+    110000
    ],
    "is_cheapest_copy": true
   }

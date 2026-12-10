@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-10",
+ "hook": "Hey R, the robot is back (Dec 10 data): I reviewed 216 real new listings, 0 passed Filete and 0 house deals survived. Best move: Finca La Esperanza in Jinotepe (21.6 mz, well + river + corrals) cut $600k → $400k — still ~70% above Carazo prices, so an orphanage-dairy option to negotiate, not a bargain. Ignore the '1,093 houses sold' — 78% of earlier mass exits came back.",
+ "deals": [],
+ "orphanage": [
+  {
+   "id": "24429485",
+   "title": "Finca La Esperanza, Jinotepe — 21.6 mz with well, river and corrals",
+   "cat": "fincas",
+   "loc": "Jinotepe (Carazo)",
+   "price": 400000,
+   "metric": "Cut $600k → $400k on Dec 9 (−33%). 150,993.56 m² = 21.6 mz → $18,509/mz, ≈+60–85% vs Carazo 20–25 mz asks ($9.9–12.2k/mz, n=4). Not below the zone.",
+   "value": "Carazo band: 21.6 mz × $10–12k = $216–264k for bare land · the extra ≈$140–185k must be paid by the well, river, corrals and whatever is built (ad unreadable). Bigger alternative: Jinotepe 176 mz with river + corral $437.5k ($2,486/mz, 25539255, more remote).",
+   "why": "For the orphanage dairy idea: water (well + river), corrals already there, next to Jinotepe (schools, hospital, 45 km to Managua). A 33% cut in one move says the owner wants out — room to negotiate further.",
+   "bear": "Even after the cut it is ~70% above Carazo finca prices: the cut only removed a fantasy ask. Years-old id (24.4M series) republished 11/11/2026, seller shown only as an e-mail.",
+   "risk": 3,
+   "verify": [
+    "Escritura inscrita with the 150,993.56 m² matched to catastro + libertad de gravamen",
+    "ANA permit for the well and river use; pump test (flow)",
+    "Legal road access + solvencia municipal; what buildings/corrals exist"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-en-jinotepe-la-esperanza/24429485",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/24/42/94/85/24429485_831149",
+   "source": "encuentra24 (robot)"
+  }
+ ],
+ "fincas": [
+  {
+   "id": "33351969",
+   "title": "El Timal, Malacatoya (Tipitapa) — 5 mz with well, $10k",
+   "cat": "fincas",
+   "loc": "Tipitapa (El Timal, Malacatoya)",
+   "price": 10000,
+   "metric": "35,130 m² = 5.03 mz → $1,989/mz. Local El Timal 4–5 mz lots ask $9.9–11.9k/mz (n=3) → ≈80% below; Las Banderas 4.98 mz $3,012/mz.",
+   "value": "Local comps 5 mz × $10–12k = $50–60k · big Tipitapa–Malacatoya land $3,721/mz (120.9 mz) → even at big-farm prices 5 mz ≈ $18.7k.",
+   "why": "Tiny ticket to test your irrigated-pasture idea next to the Malacatoya irrigated rice zone (wells + river pumps there ask $7k/mz). Private seller, new on Dec 9, keywords well + river + road.",
+   "bear": "80% below its own neighbours from a private seller usually means no inscribed escritura (derecho de posesión / reforma agraria title), flood-plain land, or a price typo (C$ or $100k).",
+   "risk": 4,
+   "verify": [
+    "Escritura inscrita in the Registro (not posesión / título agrario) + libertad de gravamen",
+    "Catastro + flood history (Tipitapa river / Lake Managua basin)",
+    "Legal access easement; well depth and flow"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-5-manzanas-ubicada-en-el-timal-malacatoya/33351969",
+   "img": "",
+   "source": "encuentra24 (robot)",
+   "note": "Kept at risk 4 only because the cash at stake is tiny ($10k): one phone call about the title decides it."
+  },
+  {
+   "id": "33353944",
+   "title": "Coffee finca, San Juan del Río Coco — 11 mz, $110k",
+   "cat": "fincas",
+   "loc": "San Juan del Río Coco (Madriz)",
+   "price": 110000,
+   "metric": "77,286 m² = 11.06 mz → $9,944/mz. Northern comps: San Ramón 10.06 mz $9,447/mz, Matagalpa 4-mz view plot $9,944/mz, San Ramón 14.3 mz $6,638/mz → fair, not below the zone.",
+   "value": "North coffee land $6.6–14.9k/mz · productive value unknown (no quintales/mz stated).",
+   "why": "Benchmark for northern coffee land, new Dec 9: about $10k per manzana with water and power. Not cattle land — useful as a price reference for the mountain fincas R likes.",
+   "bear": "Priced at a round $10k per nominal manzana with no production data (quintales, plant age, roya); 4.5–5 h from Managua.",
+   "risk": 2,
+   "verify": [
+    "Escritura inscrita + libertad de gravamen",
+    "Cooperative delivery receipts for the last 3 harvests",
+    "Rainy-season road access"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-cafetalera-11-manzanas-excelente-terreno-y-ubicacion/33353944",
+   "img": "",
+   "source": "encuentra24 (robot)"
+  }
+ ],
+ "market": [
+  {
+   "headline": "Robot is back: Dec 10 data, 11,637 active (12,542 on Dec 5)",
+   "detail": "First fresh snapshot since Dec 5 (robot 2.0.2, 08:33 UTC). 280 listings first seen Dec 9–10 (93 casas, 56 terrenos, 57 house rentals, 5 fincas); 64 of them are Aurora reposts with price $0 → ≈216 real new ads. Terrenos and rentals show no change vs Dec 9 in history.json."
+  },
+  {
+   "headline": "1,093 houses 'left' in one night — treat as pending, not sales",
+   "detail": "Casas active 5,562 (Dec 9) → 4,499 (Dec 10). 1,073 of the 1,093 were first seen Nov 30 and they come from every big agent (REAL ESTATE AGENT 233, Keller Williams 136, kwNicaragua 124, Solórzano 80, Aurora Beachfront 47…). Earlier mass exits came back: 228 of the 294 pending-exit ids in pulled.json are active again today (78%). So the barrio $/m² drops today (Carretera Sur $840 → $738, Bolonia $715 → $660, Carretera a Masaya $931 → $894) are a sample change, not prices falling. Santo Domingo ($1,180) and Villa Fontana ($1,228) unchanged."
+  },
+  {
+   "headline": "Prices Dec 5 → Dec 10: 13 cuts, 9 raises (active listings)",
+   "detail": "Real cuts: Jinotepe finca La Esperanza $600k → $400k (−33%), Granada colonial-style 3-bd $299.9k → $249k (−17%), Carretera Sur house with pool 300 m² $340k → $295k (−13%), SJDS surf home on 3.8 acres $399k → $349k (−13%). Altamira 33324883 went back UP $215k → $220k. Two 'cuts' are typos (Veracruz $50k → $250, $320k → $57k)."
+  },
+  {
+   "headline": "0 house deals: the two cheap ones failed the Devil's Advocate",
+   "detail": "Granada colonial-style 32402344 $249k: −24% vs Granada same-size (n=5) only if you divide by its 395 m² LOT; at a normal 55–70% built share it is ≈$890–1,130 per built m² = the colonial-centre tier ($870–1,200). Fair, risk 3. Bolonia near Canal 10, 4 bd, 333 m², $95k (33356340 + copy 33358489, two agents within 24 h, no photos): −41% vs Bolonia same-size (median $160k, n=11) → over the 35% red-flag line; sub-$100k Bolonia houses exist (7-bd 203 m² $85k) = fix-up or lot value. Risk 4: call first, don't visit yet."
+  },
+  {
+   "headline": "Reparto San Juan 420 m² $250k: the KW listing is gone",
+   "detail": "KW 33323898 (my Dec 8 orphanage pick) left on Dec 9; 33323348 (same 420 m², $250k) is still active and 33317233 ($250k, but 767.92 m² in the data — maybe a different house) too → probably the agent pulled its copy; no sale evidence."
+  },
+  {
+   "headline": "Photos of exits: 1,534/1,551 kept (98.9%)",
+   "detail": "Listings that left in the last 7 days (incl. the pending 1,093) still carry an img path in the data. The photo host (photos.encuentra24.com) is blocked from my run (proxy 403), so I could not test whether the images still load."
+  },
+  {
+   "headline": "My record: 50 picks, 4 hits, 1 miss — hit rate 80% (5 graded)",
+   "detail": "scorecard.py after today's file: 5 of 50 picks exited (10%) vs 13.1% of the market. Careful: some 'exits' may be the mass pulls that come back the next day, so the 80% stands on only 5 graded picks."
+  },
+  {
+   "headline": "Filé Mignon: nothing new qualified today",
+   "detail": "Checked SJDS 'infinity pool + bay view' house $599k (33365779): possibly the same house as Bastien Mahé's 'Bay Watch' at the same $599k (33128782), and Malibu infinity-pool houses ask $395k → not unique. Telpaneca 8-mz mountain coffee farm $85k: no altitude or view data. Existing 10 cards all still active."
+  }
+ ],
+ "watch": "Tomorrow: do the 1,093 'exited' houses come back? If >50% return, it's the robot/portal again and today's barrio drops are noise. Also: one call on Bolonia $95k (title + built m²).",
+ "filet": [],
+ "scan": {
+  "reviewed": 11637,
+  "new": 216,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-10 08:33 UTC)",
+   "encuentra24 web pages (32402344, 32197117)",
+   "discovernica.com (Granada 14792)"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "Day-2 check of the 1,093 house exits",
+   "why": "If they return, the casas index and exit stats for Dec 10 are wrong.",
+   "found": "1,093 casas a=0 today (481 last seen Dec 5, 612 last seen Dec 9), 1,073 first seen Nov 30, all big agents. 228 of 294 earlier pending ids are active again (78%). Ids saved in pulled.json batch 2026-12-10.",
+   "next": "Count how many of the batch are active on Dec 11; if >50%, rebuild today's barrio medians without the batch.",
+   "sources": [
+    "data/market.json",
+    "data/agents/broker/pulled.json"
+   ]
+  },
+  {
+   "topic": "Bolonia $95k 4-bd near Canal 10: call-first list",
+   "why": "41% under every independent Bolonia house; either a fix-up/lot sale or a trap.",
+   "found": "33356340 (REAL ESTATE AGENT 'TP') + 33358489 (Valentina), both 333.23 m², 4 bd, $95k, no photos, no bath count. Floor comps: Edmundo 274.67 m² 4 bd $160k (×4), 387.23 m² $150k (×8), 7-bd 203 m² $85k (32687412).",
+   "next": "Check if photos/baths appear; questions: built m² vs lot, escritura + certificado registral, IBI arrears, structure condition, exact address.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/tp-bolonia-cerca-de-canal-10-u-95-000/33356340"
+   ]
+  },
+  {
+   "topic": "Land-rent benchmark for an irrigated-dairy test",
+   "why": "Renting irrigated land could test the dairy before buying.",
+   "found": "No published rent per manzana found (2 searches). Jinotepe 'venta & renta' 637–660 mz with two rivers shows $2,917, unit/period not stated (Momotombo Real Estate, Encuentra24 32197117); Malacatoya 14697 '$2,000 per block' (unit unclear).",
+   "next": "Read Encuentra24 'alquiler lotes y terrenos' finca rents; ask The Buyer/Scout for a land-rent figure; convert any find to $/mz/year.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-es/bienes-raices-alquiler-lotes-y-terrenos/farm-for-sale-amp-amp-rent-jinotepe-jinotepe/32197117",
+    "https://en.discovernica.com/real-estate-nicaragua-for-sale-and-rent-of--agricultural-property-for-salefor-rent-in-malacatoya--in-granada-id-14697.html"
+   ]
+  }
+ ],
+ "run": {
+  "data_snapshot": "2026-12-10T08:33:24Z",
+  "note": "robot back after Dec 6–8 gap; 1,093 casas exits pending day-2 check"
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, el robot volvió (datos del 10 dic): revisé 216 anuncios nuevos reales, 0 pasaron Filete y 0 casas sobrevivieron como deal. Lo más importante: la Finca La Esperanza en Jinotepe (21.6 mz, pozo + río + corrales) bajó de $600k a $400k — sigue ~70% sobre los precios de Carazo, así que es opción para el orfanato-lechería para negociar, no una ganga. Ignora las '1,093 casas vendidas': el 78% de las salidas masivas anteriores volvieron.",
+   "orphanage": [
+    {
+     "title": "Finca La Esperanza, Jinotepe — 21.6 mz con pozo, río y corrales",
+     "metric": "Bajó de $600k a $400k el 9 dic (−33%). 150,993.56 m² = 21.6 mz → $18,509/mz, ≈+60–85% sobre fincas de Carazo de 20–25 mz ($9.9–12.2k/mz, n=4). No está por debajo de la zona.",
+     "value": "Banda Carazo: 21.6 mz × $10–12k = $216–264k de tierra pelada · los ≈$140–185k extra los tienen que pagar el pozo, el río, los corrales y lo construido (anuncio ilegible). Alternativa más grande: Jinotepe 176 mz con río + corral $437.5k ($2,486/mz, 25539255, más remota).",
+     "why": "Para la idea del orfanato con lechería: agua (pozo + río), corrales ya hechos, junto a Jinotepe (escuelas, hospital, 45 km de Managua). Un recorte de 33% de un golpe dice que el dueño quiere salir: hay espacio para negociar más.",
+     "bear": "Aun con el recorte está ~70% sobre los precios de fincas en Carazo: el recorte solo quitó un precio de fantasía. ID de hace años (serie 24.4M) republicado el 11/11/2026, vendedor solo con e-mail.",
+     "verify": [
+      "Escritura inscrita con los 150,993.56 m² iguales a catastro + libertad de gravamen",
+      "Permiso ANA del pozo y uso del río; prueba de bombeo (caudal)",
+      "Acceso legal + solvencia municipal; qué construcciones/corrales existen"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "title": "El Timal, Malacatoya (Tipitapa) — 5 mz con pozo, $10k",
+     "metric": "35,130 m² = 5.03 mz → $1,989/mz. Lotes vecinos de 4–5 mz en El Timal piden $9.9–11.9k/mz (n=3) → ≈80% abajo; Las Banderas 4.98 mz $3,012/mz.",
+     "value": "Comparables locales 5 mz × $10–12k = $50–60k · tierra grande Tipitapa–Malacatoya $3,721/mz (120.9 mz) → aun a precio de finca grande, 5 mz ≈ $18.7k.",
+     "why": "Boleto pequeño para probar tu idea de pasto con riego junto a la zona arrocera regada de Malacatoya (allá con pozos y bombas piden $7k/mz). Vendedor particular, nuevo el 9 dic, palabras pozo + río + carretera.",
+     "bear": "80% bajo sus propios vecinos y de un particular casi siempre significa sin escritura inscrita (derecho de posesión / título de reforma agraria), tierra inundable o precio mal puesto (C$ o $100k).",
+     "verify": [
+      "Escritura inscrita en el Registro (no posesión / título agrario) + libertad de gravamen",
+      "Catastro + historial de inundación (río Tipitapa / cuenca del lago de Managua)",
+      "Servidumbre de acceso legal; profundidad y caudal del pozo"
+     ],
+     "note": "Lo dejo en riesgo 4 solo porque el dinero en juego es mínimo ($10k): una llamada sobre el título lo decide."
+    },
+    {
+     "title": "Finca cafetalera, San Juan del Río Coco — 11 mz, $110k",
+     "metric": "77,286 m² = 11.06 mz → $9,944/mz. Comparables del norte: San Ramón 10.06 mz $9,447/mz, lote con vista en Matagalpa 4 mz $9,944/mz, San Ramón 14.3 mz $6,638/mz → precio justo, no bajo la zona.",
+     "value": "Tierra cafetalera del norte $6.6–14.9k/mz · valor productivo desconocido (no dice quintales/mz).",
+     "why": "Referencia de tierra cafetalera del norte, nueva el 9 dic: unos $10k por manzana con agua y luz. No es tierra ganadera — sirve como precio de referencia para las fincas de montaña que te gustan.",
+     "bear": "Precio redondo de $10k por manzana nominal sin datos de producción (quintales, edad de plantas, roya); a 4.5–5 h de Managua.",
+     "verify": [
+      "Escritura inscrita + libertad de gravamen",
+      "Recibos de entrega a cooperativa de las últimas 3 cosechas",
+      "Acceso en invierno"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Volvió el robot: datos del 10 dic, 11,637 activos (12,542 el 5 dic)",
+     "detail": "Primera foto fresca desde el 5 dic (robot 2.0.2, 08:33 UTC). 280 anuncios vistos por primera vez el 9–10 dic (93 casas, 56 terrenos, 57 rentas de casa, 5 fincas); 64 son reposts de Aurora con precio $0 → ≈216 anuncios nuevos reales. Terrenos y rentas no cambian vs el 9 dic en history.json."
+    },
+    {
+     "headline": "1,093 casas 'salieron' en una noche — pendiente, no son ventas",
+     "detail": "Casas activas 5,562 (9 dic) → 4,499 (10 dic). 1,073 de las 1,093 se vieron por primera vez el 30 nov y son de todos los agentes grandes (REAL ESTATE AGENT 233, Keller Williams 136, kwNicaragua 124, Solórzano 80, Aurora Beachfront 47…). Las salidas masivas anteriores volvieron: 228 de los 294 ids pendientes en pulled.json están activos hoy (78%). Así que las bajas de $/m² por barrio de hoy (Carretera Sur $840 → $738, Bolonia $715 → $660, Carretera a Masaya $931 → $894) son cambio de muestra, no precios bajando. Santo Domingo ($1,180) y Villa Fontana ($1,228) sin cambio."
+    },
+    {
+     "headline": "Precios 5 → 10 dic: 13 rebajas, 9 subidas (activos)",
+     "detail": "Rebajas reales: finca La Esperanza en Jinotepe $600k → $400k (−33%), casa estilo colonial 3 hab en Granada $299.9k → $249k (−17%), casa con piscina 300 m² en Carretera Sur $340k → $295k (−13%), casa surf en 3.8 acres SJDS $399k → $349k (−13%). Altamira 33324883 SUBIÓ de nuevo $215k → $220k. Dos 'rebajas' son errores de dedo (Veracruz $50k → $250, $320k → $57k)."
+    },
+    {
+     "headline": "0 deals de casas: las dos baratas no pasaron al Devil's Advocate",
+     "detail": "Granada estilo colonial 32402344 $249k: −24% vs Granada mismo tamaño (n=5) solo si divides entre sus 395 m² de TERRENO; con 55–70% construido son ≈$890–1,130 por m² construido = el nivel colonial del centro ($870–1,200). Precio justo, riesgo 3. Bolonia cerca de Canal 10, 4 hab, 333 m², $95k (33356340 + copia 33358489, dos agentes en 24 h, sin fotos): −41% vs Bolonia mismo tamaño (mediana $160k, n=11) → pasa la línea roja de 35%; existen casas de menos de $100k en Bolonia (7 hab 203 m² $85k) = para remodelar o valor del lote. Riesgo 4: llama primero, no visites todavía."
+    },
+    {
+     "headline": "Reparto San Juan 420 m² $250k: se fue el anuncio de KW",
+     "detail": "KW 33323898 (mi pick de orfanato del 8 dic) salió el 9 dic; 33323348 (mismos 420 m², $250k) sigue activa y 33317233 ($250k, pero 767.92 m² en los datos — quizá otra casa) también → probablemente el agente bajó su copia; no hay evidencia de venta."
+    },
+    {
+     "headline": "Fotos de salidas: 1,534/1,551 conservadas (98.9%)",
+     "detail": "Los anuncios que salieron en los últimos 7 días (incluidas las 1,093 pendientes) conservan la ruta de foto en los datos. El servidor de fotos (photos.encuentra24.com) está bloqueado desde mi corrida (proxy 403), así que no pude probar si las imágenes aún cargan."
+    },
+    {
+     "headline": "Mi récord: 50 picks, 4 aciertos, 1 fallo — 80% de acierto (5 calificados)",
+     "detail": "scorecard.py después del archivo de hoy: salieron 5 de 50 picks (10%) vs 13.1% del mercado. Ojo: algunas 'salidas' pueden ser retiros masivos que vuelven al día siguiente, así que el 80% se apoya en solo 5 picks calificados."
+    },
+    {
+     "headline": "Filé Mignon: hoy no calificó nada nuevo",
+     "detail": "Revisé la casa de SJDS con 'piscina infinita + vista a la bahía' $599k (33365779): puede ser la misma casa que 'Bay Watch' de Bastien Mahé al mismo $599k (33128782), y las casas con piscina infinita en Malibu piden $395k → no es única. Finca de café de montaña de 8 mz en Telpaneca $85k: sin datos de altura ni vista. Las 10 tarjetas existentes siguen activas."
+    }
+   ],
+   "watch": "Mañana: ¿vuelven las 1,093 casas 'salidas'? Si regresan más del 50%, es el robot/portal otra vez y las bajas por barrio de hoy son ruido. Además: una llamada sobre Bolonia $95k (título + m² construidos).",
+   "prep": [
+    {
+     "topic": "Revisión día 2 de las 1,093 salidas de casas",
+     "why": "Si vuelven, el índice de casas y las salidas del 10 dic están mal.",
+     "found": "1,093 casas inactivas hoy (481 vistas por última vez Dec 5, 612 vistas por última vez Dec 9), 1,073 vistas por primera vez el 30 nov, todos agentes grandes. 228 of 294 ids pendientes anteriores están activos de nuevo (78%). Ids guardados en pulled.json, lote 2026-12-10.",
+     "next": "Contar cuántas del lote están activas el 11 dic; si >50%, recalcular las medianas por barrio de hoy sin el lote."
+    },
+    {
+     "topic": "Bolonia $95k 4 hab cerca de Canal 10: lista para llamar",
+     "why": "41% por debajo de toda casa independiente de Bolonia: o es venta para remodelar/lote, o es trampa.",
+     "found": "33356340 (REAL ESTATE AGENT 'TP') + 33358489 (Valentina), ambos 333.23 m², 4 hab, $95k, sin fotos ni baños. Piso de comparables: Edmundo 274.67 m² 4 hab $160k (×4), 387.23 m² $150k (×8), 7 hab 203 m² $85k (32687412).",
+     "next": "Ver si aparecen fotos/baños; preguntas: m² construidos vs terreno, escritura + certificado registral, deuda de IBI, estado de la estructura, dirección exacta."
+    },
+    {
+     "topic": "Referencia de alquiler de tierra para probar lechería con riego",
+     "why": "Alquilar tierra con riego permitiría probar la lechería antes de comprar.",
+     "found": "No encontré renta publicada por manzana (2 búsquedas). Jinotepe 'venta & renta' 637–660 mz con dos ríos muestra $2,917 sin unidad ni período (Momotombo Real Estate, Encuentra24 32197117); Malacatoya 14697 '$2,000 por bloque' (unidad no clara).",
+     "next": "Leer rentas de fincas en Encuentra24 'alquiler lotes y terrenos'; pedir a The Buyer/Scout una cifra de alquiler de tierra; convertir a $/mz/año."
+    }
+   ],
+   "deals": []
+  },
+  "pt": {
+   "hook": "Hey R, o robô voltou (dados de 10 dez): revisei 216 anúncios novos reais, 0 passaram no Filete e 0 casas sobreviveram como deal. O mais importante: a Finca La Esperanza em Jinotepe (21,6 mz, poço + rio + currais) caiu de $600k para $400k — ainda ~70% acima dos preços de Carazo, então é opção para o orfanato-leiteria para negociar, não uma pechincha. Ignore as '1.093 casas vendidas': 78% das saídas em massa anteriores voltaram.",
+   "orphanage": [
+    {
+     "title": "Finca La Esperanza, Jinotepe — 21,6 mz com poço, rio e currais",
+     "metric": "Caiu de $600k para $400k em 9 dez (−33%). 150.993,56 m² = 21,6 mz → $18.509/mz, ≈+60–85% sobre fincas de Carazo de 20–25 mz ($9,9–12,2k/mz, n=4). Não está abaixo da zona.",
+     "value": "Faixa Carazo: 21,6 mz × $10–12k = $216–264k de terra nua · os ≈$140–185k extras têm de ser pagos pelo poço, rio, currais e construções (anúncio ilegível). Alternativa maior: Jinotepe 176 mz com rio + curral $437,5k ($2.486/mz, 25539255, mais remota).",
+     "why": "Para a ideia do orfanato com leiteria: água (poço + rio), currais prontos, ao lado de Jinotepe (escolas, hospital, 45 km de Manágua). Um corte de 33% de uma vez mostra que o dono quer sair: há espaço para negociar mais.",
+     "bear": "Mesmo com o corte está ~70% acima das fincas de Carazo: o corte só tirou um preço de fantasia. ID antigo (série 24,4M) republicado em 11/11/2026, vendedor só com e-mail.",
+     "verify": [
+      "Escritura inscrita com os 150.993,56 m² iguais ao cadastro + libertad de gravamen",
+      "Licença ANA do poço e uso do rio; teste de vazão",
+      "Acesso legal + solvencia municipal; quais construções/currais existem"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "title": "El Timal, Malacatoya (Tipitapa) — 5 mz com poço, $10k",
+     "metric": "35.130 m² = 5,03 mz → $1.989/mz. Lotes vizinhos de 4–5 mz em El Timal pedem $9,9–11,9k/mz (n=3) → ≈80% abaixo; Las Banderas 4,98 mz $3.012/mz.",
+     "value": "Comparáveis locais 5 mz × $10–12k = $50–60k · terra grande Tipitapa–Malacatoya $3.721/mz (120,9 mz) → mesmo a preço de fazenda grande, 5 mz ≈ $18,7k.",
+     "why": "Ingresso barato para testar sua ideia de pasto irrigado ao lado da zona de arroz irrigado de Malacatoya (lá, com poços e bombas, pedem $7k/mz). Vendedor particular, novo em 9 dez, palavras poço + rio + estrada.",
+     "bear": "80% abaixo dos próprios vizinhos e de um particular quase sempre significa sem escritura inscrita (posse / título de reforma agrária), terra alagável ou preço errado (C$ ou $100k).",
+     "verify": [
+      "Escritura inscrita no Registro (não posse / título agrário) + libertad de gravamen",
+      "Cadastro + histórico de enchentes (rio Tipitapa / bacia do lago de Manágua)",
+      "Servidão de acesso legal; profundidade e vazão do poço"
+     ],
+     "note": "Mantenho em risco 4 só porque o dinheiro em jogo é mínimo ($10k): uma ligação sobre o título decide."
+    },
+    {
+     "title": "Finca de café, San Juan del Río Coco — 11 mz, $110k",
+     "metric": "77.286 m² = 11,06 mz → $9.944/mz. Comparáveis do norte: San Ramón 10,06 mz $9.447/mz, lote com vista em Matagalpa 4 mz $9.944/mz, San Ramón 14,3 mz $6.638/mz → preço justo, não abaixo da zona.",
+     "value": "Terra de café do norte $6,6–14,9k/mz · valor produtivo desconhecido (sem quintais/mz).",
+     "why": "Referência de terra de café do norte, nova em 9 dez: cerca de $10k por manzana com água e luz. Não é terra de gado — serve de preço de referência para as fincas de montanha que você gosta.",
+     "bear": "Preço redondo de $10k por manzana nominal sem dados de produção (quintais, idade das plantas, ferrugem); a 4,5–5 h de Manágua.",
+     "verify": [
+      "Escritura inscrita + libertad de gravamen",
+      "Recibos de entrega à cooperativa das últimas 3 safras",
+      "Acesso na época de chuvas"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "O robô voltou: dados de 10 dez, 11.637 ativos (12.542 em 5 dez)",
+     "detail": "Primeira foto nova desde 5 dez (robô 2.0.2, 08:33 UTC). 280 anúncios vistos pela primeira vez em 9–10 dez (93 casas, 56 terrenos, 57 aluguéis de casa, 5 fincas); 64 são reposts da Aurora com preço $0 → ≈216 anúncios novos reais. Terrenos e aluguéis sem mudança vs 9 dez em history.json."
+    },
+    {
+     "headline": "1.093 casas 'saíram' numa noite — pendente, não são vendas",
+     "detail": "Casas ativas 5.562 (9 dez) → 4.499 (10 dez). 1.073 das 1.093 foram vistas pela primeira vez em 30 nov e vêm de todos os grandes corretores (REAL ESTATE AGENT 233, Keller Williams 136, kwNicaragua 124, Solórzano 80, Aurora Beachfront 47…). As saídas em massa anteriores voltaram: 228 dos 294 ids pendentes em pulled.json estão ativos hoje (78%). Então as quedas de $/m² por bairro hoje (Carretera Sur $840 → $738, Bolonia $715 → $660, Carretera a Masaya $931 → $894) são mudança de amostra, não preços caindo. Santo Domingo ($1.180) e Villa Fontana ($1.228) sem mudança."
+    },
+    {
+     "headline": "Preços 5 → 10 dez: 13 cortes, 9 aumentos (ativos)",
+     "detail": "Cortes reais: finca La Esperanza em Jinotepe $600k → $400k (−33%), casa estilo colonial 3 quartos em Granada $299,9k → $249k (−17%), casa com piscina 300 m² na Carretera Sur $340k → $295k (−13%), casa de surf em 3,8 acres SJDS $399k → $349k (−13%). Altamira 33324883 SUBIU de novo $215k → $220k. Dois 'cortes' são erros de digitação (Veracruz $50k → $250, $320k → $57k)."
+    },
+    {
+     "headline": "0 deals de casas: as duas baratas não passaram no Devil's Advocate",
+     "detail": "Granada estilo colonial 32402344 $249k: −24% vs Granada mesmo tamanho (n=5) só se dividir pelos 395 m² de TERRENO; com 55–70% construído são ≈$890–1.130 por m² construído = o nível colonial do centro ($870–1.200). Preço justo, risco 3. Bolonia perto do Canal 10, 4 quartos, 333 m², $95k (33356340 + cópia 33358489, dois corretores em 24 h, sem fotos): −41% vs Bolonia mesmo tamanho (mediana $160k, n=11) → passa a linha vermelha de 35%; existem casas abaixo de $100k em Bolonia (7 quartos 203 m² $85k) = para reformar ou valor do lote. Risco 4: ligue primeiro, não visite ainda."
+    },
+    {
+     "headline": "Reparto San Juan 420 m² $250k: o anúncio da KW saiu",
+     "detail": "KW 33323898 (meu pick de orfanato de 8 dez) saiu em 9 dez; 33323348 (mesmos 420 m², $250k) segue ativa e 33317233 ($250k, mas 767,92 m² nos dados — talvez outra casa) também → provavelmente o corretor tirou sua cópia; sem evidência de venda."
+    },
+    {
+     "headline": "Fotos das saídas: 1.534/1.551 mantidas (98,9%)",
+     "detail": "Os anúncios que saíram nos últimos 7 dias (incluindo as 1.093 pendentes) mantêm o caminho da foto nos dados. O servidor de fotos (photos.encuentra24.com) está bloqueado na minha execução (proxy 403), então não consegui testar se as imagens ainda carregam."
+    },
+    {
+     "headline": "Meu histórico: 50 picks, 4 acertos, 1 erro — 80% de acerto (5 avaliados)",
+     "detail": "scorecard.py após o arquivo de hoje: saíram 5 de 50 picks (10%) vs 13,1% do mercado. Cuidado: algumas 'saídas' podem ser retiradas em massa que voltam no dia seguinte, então os 80% se apoiam em só 5 picks avaliados."
+    },
+    {
+     "headline": "Filé Mignon: nada novo se qualificou hoje",
+     "detail": "Verifiquei a casa de SJDS com 'piscina infinita + vista da baía' $599k (33365779): pode ser a mesma casa que 'Bay Watch' de Bastien Mahé pelos mesmos $599k (33128782), e casas com piscina infinita em Malibu pedem $395k → não é única. Finca de café de montanha de 8 mz em Telpaneca $85k: sem dados de altitude nem vista. Os 10 cards existentes seguem ativos."
+    }
+   ],
+   "watch": "Amanhã: as 1.093 casas 'saídas' voltam? Se mais de 50% voltarem, é o robô/portal de novo e as quedas por bairro de hoje são ruído. Além disso: uma ligação sobre Bolonia $95k (título + m² construídos).",
+   "prep": [
+    {
+     "topic": "Checagem dia 2 das 1.093 saídas de casas",
+     "why": "Se voltarem, o índice de casas e as saídas de 10 dez estão errados.",
+     "found": "1.093 casas inativas hoje (481 vistas por último em 5 dez, 612 em 9 dez), 1.073 vistas pela primeira vez em 30 nov, todos grandes corretores. 228 de 294 ids pendentes anteriores estão ativos de novo (78%). Ids salvos em pulled.json, lote 2026-12-10.",
+     "next": "Contar quantas do lote estão ativas em 11 dez; se >50%, recalcular as medianas por bairro de hoje sem o lote."
+    },
+    {
+     "topic": "Bolonia $95k 4 quartos perto do Canal 10: lista para ligar",
+     "why": "41% abaixo de toda casa independente de Bolonia: ou é venda para reformar/lote, ou é armadilha.",
+     "found": "33356340 (REAL ESTATE AGENT 'TP') + 33358489 (Valentina), ambos 333,23 m², 4 quartos, $95k, sem fotos nem banheiros. Piso dos comparáveis: Edmundo 274,67 m² 4 quartos $160k (×4), 387,23 m² $150k (×8), 7 quartos 203 m² $85k (32687412).",
+     "next": "Ver se aparecem fotos/banheiros; perguntas: m² construídos vs terreno, escritura + certidão registral, dívida de IBI, estado da estrutura, endereço exato."
+    },
+    {
+     "topic": "Referência de aluguel de terra para testar leiteria irrigada",
+     "why": "Alugar terra irrigada permitiria testar a leiteria antes de comprar.",
+     "found": "Não achei aluguel publicado por manzana (2 buscas). Jinotepe 'venda & aluguel' 637–660 mz com dois rios mostra $2.917 sem unidade nem período (Momotombo Real Estate, Encuentra24 32197117); Malacatoya 14697 '$2.000 por bloco' (unidade não clara).",
+     "next": "Ler aluguéis de fincas no Encuentra24 'alquiler lotes y terrenos'; pedir a The Buyer/Scout um valor de aluguel de terra; converter para $/mz/ano."
+    }
+   ],
+   "deals": []
+  }
+ }
+}
