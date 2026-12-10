@@ -37,3 +37,5 @@ To find (2026-12-04: searched piedra cantera / bolón / cemento prices — Encue
 Still to find (2026-12-08): piedra laja / cantera floor tiles per m² in Nicaragua, flamed or bush-hammered stone, polyurethane joint sealant price (SINSA/Lacayo not reachable from the run).
 
 Still to find (2026-12-09): silane/siloxane penetrating water repellent price in Nicaragua (Sika Nicaragua / SINSA / Lacayo) per litre.
+
+Still to find (2026-12-10): current piedra cantera price per piece (UNAN 2012 thesis gives only 2011 quarry vs retail prices per piece — outdated), basalt/dense stone per m³ delivered to Aposentillo and La Cruz, lab cost of an ASTM C97 absorption test in Managua (UNI/CIGEO?). INIDE IPMC May 2026: construction-materials index +0.51% m/m, +5.26% y/y; cement & derivatives +7.56% y/y (La Prensa 2026-07-15) — index only, no unit prices.

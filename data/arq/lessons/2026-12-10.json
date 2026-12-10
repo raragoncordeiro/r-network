@@ -1,0 +1,616 @@
+{
+ "id": "2026-12-10",
+ "date": "2026-12-10",
+ "week": 2,
+ "theme": "Stone & rock",
+ "title": "Weigh it dry, weigh it wet: the 48-hour bucket test that tells you which stone goes in the ground, which goes in the wall, and which goes back on the truck",
+ "hook": "Hey Ricardo, two volcanic stones that look alike can drink 7% or 16% of their own weight in water (Canary ignimbrites, Valido 2023), and a soaked tuff can lose about a third of its strength (Naples tuff: wet/dry ratio 0.63, Heap 2018). A kitchen scale, a bucket and two days tell you which stone belongs below the plinth and which only above it — before you pay for a single truckload.",
+ "hotspots": [
+  "foundation",
+  "walls",
+  "seismic"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "Stone is a sponge with a number on it",
+   "text": "The US stone standards put a ceiling on how much water a building stone may absorb, measured by ASTM C97: granite max 0.40% of its dry weight, quartzite 1%, high-density limestone and quartzitic sandstone 3%, medium limestone 7.5%, sandstone 8%, low-density limestone 12% (MIA Dimension Stone Design Manual; Jim Mann). Nicaraguan cantera is a volcanic ignimbrite/tuff — 'alta porosidad', density listed as 2.4 g/cm³ (thesis data sheet; likely the solid grain, not the porous block), quarried in Managua, Masaya, Carazo, Granada and Boaco (UNAN-Managua thesis, 2012) — and it is about 10% of the external wall material in Nicaraguan housing (INIDE 2022, cited in Tecnología en Marcha 2025). No ASTM spec covers tuff, and published Nicaraguan absorption numbers are scarce and inconsistent, so you measure your own. For scale: two Canary Islands ignimbrites (same rock family) absorb about 7% and 16% (Valido et al. 2023), while crushed Nicaraguan basalt gravel absorbs 2.33% and pumice 65.2% (iyA 2025). Why it matters: the MIA manual says higher-absorption stone 'will also tend to absorb liquid stains more readily', and water carries salt into the stone.",
+   "sources": [
+    {
+     "t": "Marble Institute of America — Dimension Stone Design Manual (ASTM C97 method + granite/limestone requirement tables)",
+     "u": "https://republicelite.com/wp-content/uploads/2020/11/dimensional-stone-manual.pdf"
+    },
+    {
+     "t": "Jim Mann — The 4 Basic Keys to Successful Stone Selection (ASTM absorption maxima table)",
+     "u": "https://static1.squarespace.com/static/56220c75e4b06d615c91775b/t/577483e15016e151e8c641f9/1467253729954/The_4_Basic_Keys_To_Successful_Stone_Selection.pdf"
+    },
+    {
+     "t": "Duquesne Carrillo 2012 — Estudio comparativo de piedras canteras en Las Banderas y Diriamba (UNAN-Managua thesis)",
+     "u": "https://repositorio.unan.edu.ni/5116/1/89640..pdf"
+    },
+    {
+     "t": "Hernández & Manzanarez-Alvarado 2025 — Resistencia a la compresión del concreto: caso Nicaragua (Tecnología en Marcha 38:1)",
+     "u": "https://revistas.tec.ac.cr/index.php/tec_marcha/article/download/7149/7693/28171"
+    },
+    {
+     "t": "Valido et al. 2023 — Effect of salt mist ageing on two ignimbrites from the Canary Islands (Materials 16:7061)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10672296"
+    },
+    {
+     "t": "Hernández et al. 2025 — Concreto con piedra pómez como agregado grueso (iyA 4:4; basalt gravel absorption 2.33%, pumice 65.2%)",
+     "u": "https://portalderevistas.uam.edu.ni/index.php/iyA/es/article/download/289/265/519"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "The 48-hour bucket test (field version of ASTM C97)",
+   "text": "ASTM C97 is simple: weigh dry, soak 48 hours, wipe, weigh again; 'the difference in weights is divided by the dry weight and multiplied by 100' (MIA). Do it on site: take 3–5 pieces of 1–2 kg from each quarry or truckload (estimate; Skeptic: one rock doesn't represent a quarry). Dry them on a hot comal or in an oven until two weighings an hour apart stop dropping — sun-drying in Caribbean humidity never gets truly dry (estimate). Weigh on a 1 g kitchen scale; at 1,500 g, 1 g = 0.07%, enough to separate 1% from 3%. Soak 48 h in clean water, wipe with a damp (not dry) cloth — the MIA manual warns 'a dryer wet specimen will result in a lower absorption number' — weigh at once. Grade the load by its WORST piece, not the average. One afternoon of work sorts every stone on the job.",
+   "roi": {
+    "cost": "C$0 + a kitchen scale ≈ C$400–800 (estimate) + one afternoon",
+    "result": "Every load sorted into ground / wall / reject before it's laid",
+    "avoid": "Thirsty stone in footings or the splash zone that stays wet, weakens and pulls salt",
+    "standout": 3,
+    "verdict": "Always do it"
+   },
+   "sources": [
+    {
+     "t": "Marble Institute of America — Dimension Stone Design Manual (ASTM C97 method + granite/limestone requirement tables)",
+     "u": "https://republicelite.com/wp-content/uploads/2020/11/dimensional-stone-manual.pdf"
+    },
+    {
+     "t": "Jim Mann — The 4 Basic Keys to Successful Stone Selection (ASTM absorption maxima table)",
+     "u": "https://static1.squarespace.com/static/56220c75e4b06d615c91775b/t/577483e15016e151e8c641f9/1467253729954/The_4_Basic_Keys_To_Successful_Stone_Selection.pdf"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "Naples and the Canaries: what water and sea salt do to tuff",
+   "text": "Naples is built of Neapolitan Yellow Tuff, its most widely used building stone. Heap et al. (2018) tested 28 samples with ~46% connected porosity: average dry strength 5.58 MPa, wet 3.50 MPa — 'the ratio of wet to dry strength is 0.63', i.e. about 37% weaker when soaked. In the Canary Islands, two ignimbrites went through 60 salt-mist cycles (EN 14147, 100 g/L NaCl): 'with the exception of apparent density, the other properties show a decrease between 5% and 30%', and open porosity rose (Valido et al. 2023). Lesson for Aposentillo: a porous volcanic stone that sits wet and breathes salt air gets weaker and more open every year. Dense stone at the bottom and on the sea side; tuff up high, dry and shaded.",
+   "sources": [
+    {
+     "t": "Heap et al. 2018 — The influence of water on the strength of Neapolitan Yellow Tuff (Bull. Volcanol. 80:51)",
+     "u": "https://jifarquharson.github.io/research-papers/2018/Heap_et_al_2017_Bull_Vol_Tuff.pdf"
+    },
+    {
+     "t": "Valido et al. 2023 — Effect of salt mist ageing on two ignimbrites from the Canary Islands (Materials 16:7061)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10672296"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Three ways to waste good stone money",
+   "text": "1) Porous cantera in footings, plinths or retaining walls: that is where it stays wettest, and wet tuff loses strength (0.63 ratio above). 2) Stone stored on the beach or set with beach sand: salt goes in with the water. The US GSA desalination method — attapulgite/sepiolite clay poultice with distilled water, 'no more than 1 inch thick', left 'about 1 month', repeated 'as needed' — shows how slow salt is to get out, and the Getty warns salts can 'come back quickly' or be 'pushed deep into the stone'. After the bucket test, let the samples dry: white bloom = salty load, reject it (Skeptic). 3) Trusting the label: absorption doesn't measure everything. BGS: saturation coefficient alone 'is not a reliable guide to durability' — also scratch the soaked stone with a knife and reject pieces that crumble, smell of clay or split in layers (UNAN thesis: flaky stone lets 'la humedad penetra con facilidad').",
+   "sources": [
+    {
+     "t": "Heap et al. 2018 — The influence of water on the strength of Neapolitan Yellow Tuff (Bull. Volcanol. 80:51)",
+     "u": "https://jifarquharson.github.io/research-papers/2018/Heap_et_al_2017_Bull_Vol_Tuff.pdf"
+    },
+    {
+     "t": "US GSA — Removing soluble salts from within brick and stone masonry",
+     "u": "https://gsa.gov/real-estate/historic-preservation/historic-preservation-policy-tools/preservation-tools-resources/technical-procedures/removing-soluble-salts-from-within-brick-and-stone-masonry"
+    },
+    {
+     "t": "Getty Conservation Institute — Treatment of salt weathering (desalination of porous building materials)",
+     "u": "https://www.getty.edu/projects/desalination-porous-building-materials/treatment-of-salt-weathering"
+    },
+    {
+     "t": "British Geological Survey — Building stones of Edinburgh: tests and properties",
+     "u": "https://earthwise.bgs.ac.uk/index.php/Building_stones_of_Edinburgh:_tests_and_properties"
+    },
+    {
+     "t": "Duquesne Carrillo 2012 — Estudio comparativo de piedras canteras en Las Banderas y Diriamba (UNAN-Managua thesis)",
+     "u": "https://repositorio.unan.edu.ni/5116/1/89640..pdf"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Pay for dense stone where water lives",
+   "text": "Split the job by zone. Footing, plinth (≥30 cm above ground, lesson 2026-12-05), splash zone and sea-facing walls: only stone that tests ≤3% (The Builder's band, from ASTM's 3% ceiling for high-density limestone/quartzitic sandstone; estimate). Walls above the plinth, under a 1 m overhang (E.080, lesson 2026-12-05), limewashed: 3–8% is acceptable (sandstone ceiling 8%). Above 8%: sheltered or decorative only; above 12% (low-density limestone ceiling): never outdoors. Dense basalt costs more to haul than cantera (heavier; price not found — estimate), so get delivered prices to each site and compare with a reinforced-concrete plinth faced with thin stone (Skeptic). A lab C97 test on 3 samples per quarry is cheap insurance before buying hundreds of pieces (lab price not found — estimate).",
+   "roi": {
+    "cost": "Extra haul for dense stone on ~15–25% of the wall volume (footing + plinth, estimate); lab test per quarry, price not found",
+    "result": "The wettest 30–60 cm of every wall (estimate) stays strong and salt-free",
+    "avoid": "Crumbling, salt-flaking plinths and a tuff wall base ~37% weaker when soaked (Naples tuff, Heap 2018)",
+    "standout": 2,
+    "verdict": "Worth it on both sites; mandatory on the Caribbean side"
+   },
+   "sources": [
+    {
+     "t": "Jim Mann — The 4 Basic Keys to Successful Stone Selection (ASTM absorption maxima table)",
+     "u": "https://static1.squarespace.com/static/56220c75e4b06d615c91775b/t/577483e15016e151e8c641f9/1467253729954/The_4_Basic_Keys_To_Successful_Stone_Selection.pdf"
+    },
+    {
+     "t": "Heap et al. 2018 — The influence of water on the strength of Neapolitan Yellow Tuff (Bull. Volcanol. 80:51)",
+     "u": "https://jifarquharson.github.io/research-papers/2018/Heap_et_al_2017_Bull_Vol_Tuff.pdf"
+    },
+    {
+     "t": "RGPV — Building stones: tests (24 h absorption ≤5%, attrition, crushing)",
+     "u": "https://www.rgpv.ac.in/campus/CE/Unit-1_BT-204_%20Stones.pdf"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Bucket-test farm, river and quarry stone; three piles (≤3% ground, 3–8% walls, 8–12% sheltered/garden, >12% reject outdoors); grade each load by its worst piece.",
+  "smart": "Dense basalt or compact cantera tested ≤3% for footing, plinth and sea-facing faces; porous cantera only above the plinth under 1 m eaves (E.080) with limewash; samples from every new load; stone stored off the beach.",
+  "premium": "Lab ASTM C97 absorption plus wet compressive strength (C170) and a salt-crystallisation test on samples from each quarry; engineer-designed confined masonry with stone as facing."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Adapt",
+   "why": "Salt air is the enemy: 60 salt-mist cycles cut most properties of two ignimbrites by 5–30% (Valido 2023). Use ≤3% stone for plinth and seaward walls, keep cantera above the plinth and under the overhang, never store stone on the beach or use beach sand, and reject loads that bloom white after the soak test."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Stone stays wet for months here, so the wet strength is the real strength (tuff ≈0.63 of dry, Heap 2018). Only ≤3% stone in footings and plinths; dense river stone is fine as hearting or gabion fill but round faces don't lock. Compare the delivered price of dense stone with a concrete plinth — trucking heavy stone to La Cruz may lose."
+  }
+ },
+ "safety": "A low-absorption stone is not an earthquake-safe wall. In Nicaragua, load-bearing walls must follow RNC-07: reinforced footings and confined masonry with tie-columns and a collar beam; unreinforced stone holding up a roof is dangerous in Chinandega whatever the test says (Skeptic). Porous tuff loses about a third of its strength when soaked (Heap 2018), so never use it in footings or retaining walls without an engineer. Cutting stone makes fine dust that can contain crystalline silica: cut wet, wear an N95/P2 mask and eye protection. Cantera blocks are heavy — two-person lifts, gloves, safety boots. Kitchen ovens used for drying samples: never reuse that tray for food. Hurricanes (Caribbean site): loose stone facing and unbonded top courses can be torn off by wind and wind-driven rain — bond or tie facing stone into the wall, finish walls under a collar beam and tie the roof to it (estimate; engineer to detail).",
+ "steps": [
+  "Before buying, ask each quarry or truck for 3–5 pieces of 1–2 kg each (estimate); number them with a marker.",
+  "Dry them on a hot comal or in an oven until two weighings an hour apart stop dropping (estimate). Let them cool in a closed bag.",
+  "Weigh each dry piece on a 1 g kitchen scale and write it down.",
+  "Soak in clean (not salty) water for 48 hours, fully covered (ASTM C97 soak time, MIA manual).",
+  "Wipe with a damp cloth, same person every time, and weigh at once.",
+  "Absorption % = (wet − dry) ÷ dry × 100. Grade the load by the worst piece: ≤3% ground/plinth/sea side; 3–8% walls above the plinth; >8% sheltered only; >12% reject outdoors (bands = estimate from ASTM maxima).",
+  "Scratch the soaked piece with a knife and let it dry for a week: reject if it crumbles, splits in layers or shows white salt bloom.",
+  "Write the result on the quarry list and repeat for every new load — quarries change bed to bed."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\">\n<text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">How much water stone drinks (% of its dry weight)</text>\n<rect x=\"10\" y=\"26\" width=\"3.6\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"17.6\" y=\"35\" fill=\"#ecebe4\" font-size=\"8\">0.4% granite, ASTM max</text>\n<rect x=\"10\" y=\"42\" width=\"9.1\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"23.1\" y=\"51\" fill=\"#ecebe4\" font-size=\"8\">1.0% quartzite, ASTM max</text>\n<rect x=\"10\" y=\"58\" width=\"27.4\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"41.4\" y=\"67\" fill=\"#ecebe4\" font-size=\"8\">3.0% quartzitic sandstone, ASTM max</text>\n<rect x=\"10\" y=\"74\" width=\"65.2\" height=\"11\" fill=\"#d9a54a\" opacity=\"0.85\"/>\n<text x=\"79.2\" y=\"83\" fill=\"#ecebe4\" font-size=\"8\">7.15% ignimbrite LT (Canaries)</text>\n<rect x=\"10\" y=\"90\" width=\"72.9\" height=\"11\" fill=\"#d9a54a\" opacity=\"0.85\"/>\n<text x=\"86.9\" y=\"99\" fill=\"#ecebe4\" font-size=\"8\">8.0% sandstone, ASTM max</text>\n<rect x=\"10\" y=\"106\" width=\"109.4\" height=\"11\" fill=\"#d9774a\" opacity=\"0.85\"/>\n<text x=\"123.4\" y=\"115\" fill=\"#ecebe4\" font-size=\"8\">12.0% low-density limestone, ASTM max</text>\n<rect x=\"10\" y=\"122\" width=\"150.0\" height=\"11\" fill=\"#d9774a\" opacity=\"0.85\"/>\n<text x=\"164.0\" y=\"131\" fill=\"#ecebe4\" font-size=\"8\">16.45% ignimbrite MR (Canaries)</text>\n<line x1=\"10\" y1=\"142\" x2=\"350\" y2=\"142\" stroke=\"#ecebe4\" stroke-width=\"0.5\" stroke-dasharray=\"3 3\"/>\n<rect x=\"10\" y=\"152\" width=\"10\" height=\"10\" fill=\"#6fbf73\"/>\n<text x=\"26\" y=\"161\" fill=\"#ecebe4\" font-size=\"8.5\">≤3%: footing, plinth, splash zone, sea side, floors</text>\n<rect x=\"10\" y=\"167\" width=\"10\" height=\"10\" fill=\"#d9a54a\"/>\n<text x=\"26\" y=\"176\" fill=\"#ecebe4\" font-size=\"8.5\">3–8%: walls above plinth, under overhang</text>\n<rect x=\"10\" y=\"182\" width=\"10\" height=\"10\" fill=\"#d9774a\"/>\n<text x=\"26\" y=\"191\" fill=\"#ecebe4\" font-size=\"8.5\">>8%: sheltered only · >12% reject outdoors</text>\n<text x=\"10\" y=\"203\" fill=\"#ecebe4\" font-size=\"8\" opacity=\"0.8\">Bands = estimate from ASTM maxima. Test 3–5 pieces/load.</text>\n</svg>",
+ "videos": [
+  {
+   "t": "Nicaragua: precio real de la piedra cantera",
+   "u": "https://www.youtube.com/watch?v=1BT9Yae24qg"
+  },
+  {
+   "t": "Cantera y proceso de extracción",
+   "u": "https://www.youtube.com/watch?v=GAcf5eyfno4"
+  },
+  {
+   "t": "Gravedad específica y porcentaje de absorción de agregado grueso (lab version of the soak-and-weigh test)",
+   "u": "https://www.youtube.com/watch?v=PTl1Razvl10"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Marble Institute of America — Dimension Stone Design Manual (ASTM C97 method + granite/limestone requirement tables)",
+   "u": "https://republicelite.com/wp-content/uploads/2020/11/dimensional-stone-manual.pdf"
+  },
+  {
+   "t": "Heap et al. 2018 — The influence of water on the strength of Neapolitan Yellow Tuff (Bull. Volcanol. 80:51)",
+   "u": "https://jifarquharson.github.io/research-papers/2018/Heap_et_al_2017_Bull_Vol_Tuff.pdf"
+  },
+  {
+   "t": "US GSA — Removing soluble salts from within brick and stone masonry",
+   "u": "https://gsa.gov/real-estate/historic-preservation/historic-preservation-policy-tools/preservation-tools-resources/technical-procedures/removing-soluble-salts-from-within-brick-and-stone-masonry"
+  }
+ ],
+ "crew_es": [
+  "De cada viaje de piedra, aparta 3 a 5 piedras de 1 a 2 kilos. Ponles número.",
+  "Sécalas en el comal o en el horno hasta que el peso ya no baje.",
+  "Pésalas en la pesa de cocina y apunta el peso seco.",
+  "Mételas 2 días completos en agua limpia, nunca agua de mar.",
+  "Sácalas, pásales un trapo húmedo (siempre la misma persona) y pésalas de una vez.",
+  "Resta mojado menos seco, divide entre seco, por 100. Si da 3 o menos: va al cimiento y al zócalo. De 3 a 8: solo paredes arriba del zócalo. De 8 a 12: solo bajo techo o de adorno. Más de 12: nunca afuera.",
+  "Si la piedra mojada se desmorona con el cuchillo, se abre en capas o sale blanca al secarse: se devuelve el viaje. Nunca guardes la piedra en la playa ni uses arena de mar.",
+  "Al cortar piedra, mójala y usa mascarilla y lentes. Los bloques se cargan entre dos."
+ ],
+ "materials": [
+  {
+   "name": "Basalt / dense volcanic stone",
+   "cost": "Price not found in Nicaragua; heavy to haul (estimate: higher delivered cost than cantera)",
+   "life": "Very long if ≤1–3% absorption; basalt gravel 2.33% (iyA 2025)",
+   "use": "Footings, plinths, splash zone, sea-facing faces, steps"
+  },
+  {
+   "name": "Piedra cantera (ignimbrite / tuff)",
+   "cost": "UNAN 2012 thesis listed quarry vs. retail prices per piece (2011 data, outdated); current price not found",
+   "life": "Long when kept dry above the plinth; weakens when wet (tuff wet/dry 0.63) and in salt air",
+   "use": "Walls above the plinth, under deep eaves, limewashed; never footings or retaining walls"
+  },
+  {
+   "name": "River stone (cantos rodados)",
+   "cost": "Often free on the farm (estimate)",
+   "life": "Dense, but rounded faces don't lock and hold less mortar",
+   "use": "Hearting, gabion fill, drains, garden walls ≤1.2 m (estimate, lesson 2026-12-04)"
+  },
+  {
+   "name": "Kitchen scale 1 g / 5 kg + bucket",
+   "cost": "≈ C$400–800 (estimate)",
+   "life": "Years",
+   "use": "Absorption test of every load"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/03/97/57/3975751_b5fa1533.jpg",
+   "page": "https://www.geograph.org.uk/photo/3975751",
+   "author": "Anne Burgess",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Basalt columns sitting on sandstone on the Isle of Eigg: two very different stones side by side — the dense one and the thirsty one need different jobs in a house."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/07/09/76/7097649_ddc1a8c4.jpg",
+   "page": "https://www.geograph.org.uk/photo/7097649",
+   "author": "N Chadwick",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Basalt columns on the Antrim coast, standing in salt spray: dense volcanic stone is what you want at the base and on the sea side."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/08/36/65/8366596_ea9e6916.jpg",
+   "page": "https://www.geograph.org.uk/photo/8366596",
+   "author": "Adrian Taylor",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "A volcanic boulder built into a field wall in Cumbria: farm stone is free — test it before deciding where it goes."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/06/42/43/6424310_28fa90b1.jpg",
+   "page": "https://www.geograph.org.uk/photo/6424310",
+   "author": "John S Turner",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "A cut mark worn away on a sea-facing sandstone wall on the Wirral: porous stone facing salt wind loses its surface."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/06/20/08/6200823_449ac0d6.jpg",
+   "page": "https://www.geograph.org.uk/photo/6200823",
+   "author": "Bob Harvey",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "White efflorescence on new brickwork: the salt bloom to look for when your soaked test stones dry out — on a load of stone, it means reject."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Nicaragua: precio real de la piedra cantera",
+   "u": "https://www.youtube.com/watch?v=1BT9Yae24qg"
+  },
+  {
+   "t": "Cantera y proceso de extracción",
+   "u": "https://www.youtube.com/watch?v=GAcf5eyfno4"
+  },
+  {
+   "t": "Gravedad específica y porcentaje de absorción de agregado grueso (lab version of the soak-and-weigh test)",
+   "u": "https://www.youtube.com/watch?v=PTl1Razvl10"
+  },
+  {
+   "t": "Cómo construir muros de mampostería con piedra",
+   "u": "https://www.youtube.com/watch?v=uDdU82A8Nd8"
+  },
+  {
+   "t": "Como escolher o melhor tipo de pedra para minha obra?",
+   "u": "https://www.youtube.com/watch?v=3erSXXfqhUc"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Marble Institute of America — Dimension Stone Design Manual (ASTM C97 method + granite/limestone requirement tables)",
+   "u": "https://republicelite.com/wp-content/uploads/2020/11/dimensional-stone-manual.pdf"
+  },
+  {
+   "t": "Jim Mann — The 4 Basic Keys to Successful Stone Selection (ASTM absorption maxima table)",
+   "u": "https://static1.squarespace.com/static/56220c75e4b06d615c91775b/t/577483e15016e151e8c641f9/1467253729954/The_4_Basic_Keys_To_Successful_Stone_Selection.pdf"
+  },
+  {
+   "t": "Heap et al. 2018 — The influence of water on the strength of Neapolitan Yellow Tuff (Bull. Volcanol. 80:51)",
+   "u": "https://jifarquharson.github.io/research-papers/2018/Heap_et_al_2017_Bull_Vol_Tuff.pdf"
+  },
+  {
+   "t": "Valido et al. 2023 — Effect of salt mist ageing on two ignimbrites from the Canary Islands (Materials 16:7061)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10672296"
+  },
+  {
+   "t": "Duquesne Carrillo 2012 — Estudio comparativo de piedras canteras en Las Banderas y Diriamba (UNAN-Managua thesis)",
+   "u": "https://repositorio.unan.edu.ni/5116/1/89640..pdf"
+  },
+  {
+   "t": "Hernández & Manzanarez-Alvarado 2025 — Resistencia a la compresión del concreto: caso Nicaragua (Tecnología en Marcha 38:1)",
+   "u": "https://revistas.tec.ac.cr/index.php/tec_marcha/article/download/7149/7693/28171"
+  },
+  {
+   "t": "Hernández et al. 2025 — Concreto con piedra pómez como agregado grueso (iyA 4:4; basalt gravel absorption 2.33%, pumice 65.2%)",
+   "u": "https://portalderevistas.uam.edu.ni/index.php/iyA/es/article/download/289/265/519"
+  },
+  {
+   "t": "US GSA — Removing soluble salts from within brick and stone masonry",
+   "u": "https://gsa.gov/real-estate/historic-preservation/historic-preservation-policy-tools/preservation-tools-resources/technical-procedures/removing-soluble-salts-from-within-brick-and-stone-masonry"
+  },
+  {
+   "t": "Getty Conservation Institute — Treatment of salt weathering (desalination of porous building materials)",
+   "u": "https://www.getty.edu/projects/desalination-porous-building-materials/treatment-of-salt-weathering"
+  },
+  {
+   "t": "British Geological Survey — Building stones of Edinburgh: tests and properties",
+   "u": "https://earthwise.bgs.ac.uk/index.php/Building_stones_of_Edinburgh:_tests_and_properties"
+  },
+  {
+   "t": "RGPV — Building stones: tests (24 h absorption ≤5%, attrition, crushing)",
+   "u": "https://www.rgpv.ac.in/campus/CE/Unit-1_BT-204_%20Stones.pdf"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Piedra y roca",
+   "title": "Pésala seca, pésala mojada: la prueba del balde de 48 horas que te dice qué piedra va al suelo, cuál a la pared y cuál se devuelve en el camión",
+   "hook": "Hey Ricardo, dos piedras volcánicas que se ven iguales pueden beber 7% o 16% de su propio peso en agua (ignimbritas de Canarias, Valido 2023), y una toba empapada puede perder cerca de un tercio de su resistencia (toba de Nápoles: relación mojada/seca 0.63, Heap 2018). Una pesa de cocina, un balde y dos días te dicen qué piedra va debajo del zócalo y cuál solo arriba — antes de pagar un solo viaje.",
+   "segments": [
+    {
+     "title": "La piedra es una esponja con número",
+     "text": "Las normas de piedra de EE. UU. ponen un techo a cuánta agua puede absorber una piedra de construcción, medida con ASTM C97: granito máx. 0.40% de su peso seco, cuarcita 1%, caliza de alta densidad y arenisca cuarzosa 3%, caliza media 7.5%, arenisca 8%, caliza de baja densidad 12% (Manual de Piedra Dimensional MIA; Jim Mann). La piedra cantera nicaragüense es una ignimbrita/toba volcánica — 'alta porosidad', densidad listada de 2.4 g/cm³ (ficha de la tesis; probablemente del grano sólido, no del bloque poroso), extraída en Managua, Masaya, Carazo, Granada y Boaco (tesis UNAN-Managua, 2012) — y es cerca del 10% del material de paredes exteriores de las viviendas en Nicaragua (INIDE 2022, citado en Tecnología en Marcha 2025). Ninguna norma ASTM cubre la toba y los datos nicaragüenses publicados de absorción son escasos e inconsistentes, así que mides la tuya. Para comparar: dos ignimbritas de Canarias (misma familia) absorben cerca de 7% y 16% (Valido et al. 2023), mientras la grava de basalto triturado nicaragüense absorbe 2.33% y la piedra pómez 65.2% (iyA 2025). Por qué importa: el manual MIA dice que la piedra más absorbente 'tiende a absorber manchas líquidas más fácilmente', y el agua mete sal en la piedra."
+    },
+    {
+     "title": "La prueba del balde de 48 horas (versión de campo de ASTM C97)",
+     "text": "ASTM C97 es simple: pesar seca, remojar 48 horas, secar la superficie, pesar de nuevo; 'la diferencia de pesos se divide entre el peso seco y se multiplica por 100' (MIA). Hazlo en obra: toma 3–5 piezas de 1–2 kg de cada cantera o viaje (estimación; Skeptic: una piedra no representa una cantera). Sécalas en un comal caliente o en el horno hasta que dos pesadas con una hora de diferencia dejen de bajar — al sol, con la humedad del Caribe, nunca quedan secas de verdad (estimación). Pesa en una pesa de cocina de 1 g; con 1,500 g, 1 g = 0.07%, suficiente para separar 1% de 3%. Remoja 48 h en agua limpia, pasa un trapo húmedo (no seco) — el manual MIA advierte que 'una muestra mojada más seca da un número de absorción menor' — y pesa de una vez. Califica el viaje por su PEOR pieza, no por el promedio. Una tarde de trabajo clasifica toda la piedra de la obra.",
+     "roi": {
+      "cost": "C$0 + una pesa de cocina ≈ C$400–800 (estimación) + una tarde",
+      "result": "Cada viaje clasificado en suelo / pared / rechazo antes de colocarlo",
+      "avoid": "Piedra sedienta en cimientos o zona de salpique que se queda mojada, se debilita y jala sal",
+      "verdict": "Siempre hazlo"
+     }
+    },
+    {
+     "title": "Nápoles y Canarias: lo que el agua y la sal de mar le hacen a la toba",
+     "text": "Nápoles está construida con Toba Amarilla Napolitana, su piedra de construcción más usada. Heap et al. (2018) probaron 28 muestras con ~46% de porosidad conectada: resistencia media seca 5.58 MPa, mojada 3.50 MPa — 'la relación entre resistencia mojada y seca es 0.63', o sea cerca de 37% más débil empapada. En Canarias, dos ignimbritas pasaron 60 ciclos de niebla salina (EN 14147, 100 g/L de NaCl): 'con excepción de la densidad aparente, las demás propiedades bajan entre 5% y 30%', y la porosidad abierta subió (Valido et al. 2023). Lección para Aposentillo: una piedra volcánica porosa que está mojada y respira aire salado se pone más débil y más abierta cada año. Piedra densa abajo y del lado del mar; la toba arriba, seca y en sombra."
+    },
+    {
+     "title": "Tres maneras de botar la plata de la piedra",
+     "text": "1) Cantera porosa en cimientos, zócalos o muros de contención: ahí es donde más mojada se queda, y la toba mojada pierde resistencia (relación 0.63). 2) Piedra guardada en la playa o pegada con arena de mar: la sal entra con el agua. El método de desalinización de la GSA de EE. UU. — cataplasma de arcilla atapulgita/sepiolita con agua destilada, 'no más de 1 pulgada de grueso', dejada 'cerca de 1 mes', repetida 'según sea necesario' — muestra lo lento que sale la sal, y el Getty advierte que las sales pueden 'regresar rápido' o 'empujarse más adentro de la piedra'. Después de la prueba del balde, deja secar las muestras: florescencia blanca = viaje salado, recházalo (Skeptic). 3) Confiar en la etiqueta: la absorción no lo mide todo. BGS: el coeficiente de saturación solo 'no es una guía confiable de durabilidad' — raya también la piedra mojada con un cuchillo y rechaza piezas que se desmoronan, huelen a barro o se abren en capas (tesis UNAN: en la piedra laminada 'la humedad penetra con facilidad')."
+    },
+    {
+     "title": "Paga por piedra densa donde vive el agua",
+     "text": "Divide la obra por zonas. Cimiento, zócalo (≥30 cm sobre el suelo, lección 2026-12-05), zona de salpique y paredes que miran al mar: solo piedra que dé ≤3% (rango de The Builder, a partir del techo ASTM de 3% para caliza de alta densidad/arenisca cuarzosa; estimación). Paredes sobre el zócalo, bajo un alero de 1 m (E.080, lección 2026-12-05), con lechada de cal: 3–8% es aceptable (techo de la arenisca 8%). Más de 8%: solo protegida o decorativa; más de 12% (techo de caliza de baja densidad): nunca afuera. El basalto denso cuesta más de acarrear que la cantera (más pesado; precio no encontrado — estimación), así que pide precios puestos en cada sitio y compara con un zócalo de concreto reforzado enchapado con piedra delgada (Skeptic). Una prueba C97 de laboratorio con 3 muestras por cantera es un seguro barato antes de comprar cientos de piezas (precio de laboratorio no encontrado — estimación).",
+     "roi": {
+      "cost": "Acarreo extra de piedra densa para ~15–25% del volumen de pared (cimiento + zócalo, estimación); prueba de laboratorio por cantera, precio no encontrado",
+      "result": "Los 30–60 cm más mojados de cada pared (estimación) se quedan fuertes y sin sal",
+      "avoid": "Zócalos que se desmoronan y se descascaran por sal, y una base de toba ~37% más débil empapada (toba de Nápoles, Heap 2018)",
+      "verdict": "Vale la pena en los dos sitios; obligatorio en el Caribe"
+     }
+    }
+   ],
+   "tiers": {
+    "cheap": "Prueba del balde a la piedra de finca, de río y de cantera; tres montones (≤3% suelo, 3–8% paredes, 8–12% bajo techo/jardín, >12% rechazo afuera); califica cada viaje por su peor pieza.",
+    "smart": "Basalto denso o cantera compacta probada ≤3% para cimiento, zócalo y caras hacia el mar; cantera porosa solo sobre el zócalo bajo aleros de 1 m (E.080) con lechada de cal; muestras de cada viaje nuevo; piedra guardada lejos de la playa.",
+    "premium": "Prueba de laboratorio ASTM C97 más resistencia a compresión mojada (C170) y prueba de cristalización de sales en muestras de cada cantera; mampostería confinada diseñada por ingeniero con la piedra como enchape."
+   },
+   "sites": {
+    "pacific": {
+     "why": "El aire salado es el enemigo: 60 ciclos de niebla salina bajaron 5–30% la mayoría de propiedades de dos ignimbritas (Valido 2023). Usa piedra ≤3% en zócalo y paredes hacia el mar, deja la cantera sobre el zócalo y bajo el alero, nunca guardes piedra en la playa ni uses arena de mar, y rechaza viajes que salgan blancos después de la prueba."
+    },
+    "caribbean": {
+     "why": "Aquí la piedra pasa mojada meses, así que la resistencia mojada es la resistencia real (toba ≈0.63 de la seca, Heap 2018). Solo piedra ≤3% en cimientos y zócalos; la piedra de río densa sirve de relleno o para gaviones, pero sus caras redondas no traban. Compara el precio puesto de la piedra densa con un zócalo de concreto — acarrear piedra pesada a La Cruz puede salir perdiendo."
+    }
+   },
+   "safety": "Una piedra que absorbe poco no hace una pared sismo-resistente. En Nicaragua, las paredes de carga deben seguir el RNC-07: cimientos reforzados y mampostería confinada con columnas de amarre y viga corona; piedra sin refuerzo cargando un techo es peligrosa en Chinandega diga lo que diga la prueba (Skeptic). La toba porosa pierde cerca de un tercio de su resistencia empapada (Heap 2018): nunca la uses en cimientos o muros de contención sin ingeniero. Cortar piedra levanta polvo fino que puede contener sílice cristalina: corta en mojado, usa mascarilla N95/P2 y lentes. Los bloques de cantera pesan — se cargan entre dos, con guantes y botas. Si secas muestras en un horno de cocina, no vuelvas a usar esa bandeja para comida. Huracanes (sitio del Caribe): el enchape de piedra suelto y las hiladas de arriba sin trabar se los puede llevar el viento y la lluvia con viento — traba o amarra el enchape a la pared, remata las paredes bajo una viga corona y amarra el techo a ella (estimación; que lo detalle el ingeniero).",
+   "steps": [
+    "Antes de comprar, pide a cada cantera o camión 3–5 piezas de 1–2 kg (estimación); numéralas con marcador.",
+    "Sécalas en un comal caliente o en el horno hasta que dos pesadas con una hora de diferencia dejen de bajar (estimación). Déjalas enfriar en una bolsa cerrada.",
+    "Pesa cada pieza seca en una pesa de cocina de 1 g y apúntalo.",
+    "Remoja 48 horas en agua limpia (no salada), bien cubiertas (tiempo de remojo ASTM C97, manual MIA).",
+    "Pasa un trapo húmedo, siempre la misma persona, y pesa de una vez.",
+    "Absorción % = (mojada − seca) ÷ seca × 100. Califica el viaje por la peor pieza: ≤3% suelo/zócalo/lado mar; 3–8% paredes sobre el zócalo; >8% solo protegida; >12% rechazo afuera (rangos = estimación a partir de máximos ASTM).",
+    "Raya la pieza mojada con un cuchillo y déjala secar una semana: recházala si se desmorona, se abre en capas o sale florescencia blanca.",
+    "Anota el resultado en la lista de canteras y repite con cada viaje nuevo — la cantera cambia de capa en capa."
+   ],
+   "materials": [
+    {
+     "name": "Basalto / piedra volcánica densa",
+     "cost": "Precio no encontrado en Nicaragua; pesada de acarrear (estimación: más cara puesta que la cantera)",
+     "life": "Muy larga si absorbe ≤1–3%; grava de basalto 2.33% (iyA 2025)",
+     "use": "Cimientos, zócalos, zona de salpique, caras hacia el mar, gradas"
+    },
+    {
+     "name": "Piedra cantera (ignimbrita / toba)",
+     "cost": "La tesis UNAN 2012 dio precios por pieza en cantera vs. venta (datos de 2011, desactualizados); precio actual no encontrado",
+     "life": "Larga si se mantiene seca sobre el zócalo; se debilita mojada (toba 0.63) y con aire salado",
+     "use": "Paredes sobre el zócalo, bajo aleros profundos, con lechada de cal; nunca cimientos ni muros de contención"
+    },
+    {
+     "name": "Piedra de río (cantos rodados)",
+     "cost": "Muchas veces gratis en la finca (estimación)",
+     "life": "Densa, pero sus caras redondas no traban y agarran menos mezcla",
+     "use": "Relleno, gaviones, drenajes, muros de jardín ≤1.2 m (estimación, lección 2026-12-04)"
+    },
+    {
+     "name": "Pesa de cocina 1 g / 5 kg + balde",
+     "cost": "≈ C$400–800 (estimación)",
+     "life": "Años",
+     "use": "Prueba de absorción de cada viaje"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Columnas de basalto sobre arenisca en la isla de Eigg: dos piedras muy distintas lado a lado — la densa y la sedienta necesitan trabajos distintos en una casa."
+    },
+    {
+     "caption": "Columnas de basalto en la costa de Antrim, bajo la brisa salada: piedra volcánica densa es lo que quieres en la base y del lado del mar."
+    },
+    {
+     "caption": "Una roca volcánica metida en un muro de finca en Cumbria: la piedra de la finca es gratis — pruébala antes de decidir dónde va."
+    },
+    {
+     "caption": "Una marca tallada borrada en un muro de arenisca frente al mar en Wirral: la piedra porosa que mira al viento salado pierde su superficie."
+    },
+    {
+     "caption": "Florescencia blanca en ladrillo nuevo: la sal que debes buscar cuando tus piedras de prueba se sequen — en un viaje de piedra, significa rechazo."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Nicaragua: precio real de la piedra cantera"
+    },
+    {
+     "t": "Cantera y proceso de extracción"
+    },
+    {
+     "t": "Gravedad específica y porcentaje de absorción de agregado grueso (versión de laboratorio de la prueba de remojar y pesar)"
+    },
+    {
+     "t": "Cómo construir muros de mampostería con piedra"
+    },
+    {
+     "t": "Cómo elegir el mejor tipo de piedra para mi obra (en portugués)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\">\n<text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">Cuánta agua bebe la piedra (% de su peso seco)</text>\n<rect x=\"10\" y=\"26\" width=\"3.6\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"17.6\" y=\"35\" fill=\"#ecebe4\" font-size=\"8\">0.4% granito, máx. ASTM</text>\n<rect x=\"10\" y=\"42\" width=\"9.1\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"23.1\" y=\"51\" fill=\"#ecebe4\" font-size=\"8\">1.0% cuarcita, máx. ASTM</text>\n<rect x=\"10\" y=\"58\" width=\"27.4\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"41.4\" y=\"67\" fill=\"#ecebe4\" font-size=\"8\">3.0% arenisca cuarzosa, máx. ASTM</text>\n<rect x=\"10\" y=\"74\" width=\"65.2\" height=\"11\" fill=\"#d9a54a\" opacity=\"0.85\"/>\n<text x=\"79.2\" y=\"83\" fill=\"#ecebe4\" font-size=\"8\">7.15% ignimbrita LT (Canarias)</text>\n<rect x=\"10\" y=\"90\" width=\"72.9\" height=\"11\" fill=\"#d9a54a\" opacity=\"0.85\"/>\n<text x=\"86.9\" y=\"99\" fill=\"#ecebe4\" font-size=\"8\">8.0% arenisca, máx. ASTM</text>\n<rect x=\"10\" y=\"106\" width=\"109.4\" height=\"11\" fill=\"#d9774a\" opacity=\"0.85\"/>\n<text x=\"123.4\" y=\"115\" fill=\"#ecebe4\" font-size=\"8\">12.0% caliza baja densidad, máx. ASTM</text>\n<rect x=\"10\" y=\"122\" width=\"150.0\" height=\"11\" fill=\"#d9774a\" opacity=\"0.85\"/>\n<text x=\"164.0\" y=\"131\" fill=\"#ecebe4\" font-size=\"8\">16.45% ignimbrita MR (Canarias)</text>\n<line x1=\"10\" y1=\"142\" x2=\"350\" y2=\"142\" stroke=\"#ecebe4\" stroke-width=\"0.5\" stroke-dasharray=\"3 3\"/>\n<rect x=\"10\" y=\"152\" width=\"10\" height=\"10\" fill=\"#6fbf73\"/>\n<text x=\"26\" y=\"161\" fill=\"#ecebe4\" font-size=\"8.5\">≤3%: cimiento, zócalo, zona de salpique, lado mar, pisos</text>\n<rect x=\"10\" y=\"167\" width=\"10\" height=\"10\" fill=\"#d9a54a\"/>\n<text x=\"26\" y=\"176\" fill=\"#ecebe4\" font-size=\"8.5\">3–8%: paredes sobre el zócalo, bajo el alero</text>\n<rect x=\"10\" y=\"182\" width=\"10\" height=\"10\" fill=\"#d9774a\"/>\n<text x=\"26\" y=\"191\" fill=\"#ecebe4\" font-size=\"8.5\">>8%: solo protegida · >12% no afuera</text>\n<text x=\"10\" y=\"203\" fill=\"#ecebe4\" font-size=\"8\" opacity=\"0.8\">Rangos = estimación desde máximos ASTM. 3–5 piezas/viaje.</text>\n</svg>"
+  },
+  "pt": {
+   "theme": "Pedra e rocha",
+   "title": "Pese seca, pese molhada: o teste do balde de 48 horas que diz qual pedra vai no chão, qual vai na parede e qual volta no caminhão",
+   "hook": "Hey Ricardo, duas pedras vulcânicas que parecem iguais podem beber 7% ou 16% do próprio peso em água (ignimbritos das Canárias, Valido 2023), e um tufo encharcado pode perder cerca de um terço da resistência (tufo de Nápoles: razão molhado/seco 0,63, Heap 2018). Uma balança de cozinha, um balde e dois dias dizem qual pedra vai abaixo do embasamento e qual só acima — antes de pagar uma única carga.",
+   "segments": [
+    {
+     "title": "A pedra é uma esponja com número",
+     "text": "As normas americanas de pedra limitam quanta água uma pedra de construção pode absorver, medida pela ASTM C97: granito máx. 0,40% do peso seco, quartzito 1%, calcário de alta densidade e arenito quartzoso 3%, calcário médio 7,5%, arenito 8%, calcário de baixa densidade 12% (Manual de Pedra Dimensional MIA; Jim Mann). A piedra cantera nicaraguense é um ignimbrito/tufo vulcânico — 'alta porosidade', densidade listada de 2,4 g/cm³ (ficha da tese; provavelmente do grão sólido, não do bloco poroso), extraída em Manágua, Masaya, Carazo, Granada e Boaco (tese UNAN-Manágua, 2012) — e é cerca de 10% do material das paredes externas das moradias na Nicarágua (INIDE 2022, citado em Tecnología en Marcha 2025). Nenhuma norma ASTM cobre o tufo e os dados nicaraguenses publicados de absorção são escassos e inconsistentes, então você mede a sua. Para comparar: dois ignimbritos das Canárias (mesma família) absorvem cerca de 7% e 16% (Valido et al. 2023), enquanto a brita de basalto nicaraguense absorve 2,33% e a pedra-pomes 65,2% (iyA 2025). Por que importa: o manual MIA diz que pedra mais absorvente 'tende a absorver manchas líquidas com mais facilidade', e a água leva sal para dentro da pedra."
+    },
+    {
+     "title": "O teste do balde de 48 horas (versão de campo da ASTM C97)",
+     "text": "A ASTM C97 é simples: pesar seca, imergir 48 horas, enxugar, pesar de novo; 'a diferença de pesos é dividida pelo peso seco e multiplicada por 100' (MIA). Faça na obra: pegue 3–5 peças de 1–2 kg de cada pedreira ou carga (estimativa; Skeptic: uma pedra não representa uma pedreira). Seque numa chapa quente ou no forno até duas pesagens com uma hora de intervalo pararem de cair — ao sol, com a umidade do Caribe, nunca ficam secas de verdade (estimativa). Pese numa balança de cozinha de 1 g; com 1.500 g, 1 g = 0,07%, suficiente para separar 1% de 3%. Imerja 48 h em água limpa, passe um pano úmido (não seco) — o manual MIA avisa que 'uma amostra molhada mais seca dá um número de absorção menor' — e pese na hora. Classifique a carga pela PIOR peça, não pela média. Uma tarde de trabalho separa toda a pedra da obra.",
+     "roi": {
+      "cost": "C$0 + uma balança de cozinha ≈ C$400–800 (estimativa) + uma tarde",
+      "result": "Cada carga separada em chão / parede / rejeitar antes de assentar",
+      "avoid": "Pedra sedenta na fundação ou na zona de respingo que fica molhada, enfraquece e puxa sal",
+      "verdict": "Sempre faça"
+     }
+    },
+    {
+     "title": "Nápoles e Canárias: o que a água e o sal do mar fazem ao tufo",
+     "text": "Nápoles é construída com Tufo Amarelo Napolitano, sua pedra de construção mais usada. Heap et al. (2018) testaram 28 amostras com ~46% de porosidade conectada: resistência média seca 5,58 MPa, molhada 3,50 MPa — 'a razão entre resistência molhada e seca é 0,63', ou seja, cerca de 37% mais fraca encharcada. Nas Canárias, dois ignimbritos passaram por 60 ciclos de névoa salina (EN 14147, 100 g/L de NaCl): 'com exceção da densidade aparente, as demais propriedades caem entre 5% e 30%', e a porosidade aberta subiu (Valido et al. 2023). Lição para Aposentillo: uma pedra vulcânica porosa que fica molhada e respira ar salgado fica mais fraca e mais aberta a cada ano. Pedra densa embaixo e do lado do mar; o tufo em cima, seco e na sombra."
+    },
+    {
+     "title": "Três jeitos de jogar fora o dinheiro da pedra",
+     "text": "1) Cantera porosa em fundações, embasamentos ou muros de arrimo: é onde ela fica mais molhada, e o tufo molhado perde resistência (razão 0,63). 2) Pedra guardada na praia ou assentada com areia de praia: o sal entra com a água. O método de dessalinização da GSA americana — cataplasma de argila atapulgita/sepiolita com água destilada, 'no máximo 1 polegada de espessura', deixado 'cerca de 1 mês', repetido 'conforme necessário' — mostra como o sal demora a sair, e o Getty avisa que os sais podem 'voltar rápido' ou ser 'empurrados mais fundo na pedra'. Depois do teste do balde, deixe as amostras secarem: eflorescência branca = carga salgada, rejeite (Skeptic). 3) Confiar no rótulo: a absorção não mede tudo. BGS: o coeficiente de saturação sozinho 'não é um guia confiável de durabilidade' — risque também a pedra molhada com uma faca e rejeite peças que esfarelam, cheiram a barro ou abrem em camadas (tese UNAN: na pedra laminada 'a umidade penetra com facilidade')."
+    },
+    {
+     "title": "Pague por pedra densa onde a água mora",
+     "text": "Divida a obra por zonas. Fundação, embasamento (≥30 cm acima do chão, lição 2026-12-05), zona de respingo e paredes voltadas para o mar: só pedra que dê ≤3% (faixa do The Builder, a partir do teto ASTM de 3% para calcário de alta densidade/arenito quartzoso; estimativa). Paredes acima do embasamento, sob beiral de 1 m (E.080, lição 2026-12-05), com caiação: 3–8% é aceitável (teto do arenito 8%). Acima de 8%: só protegida ou decorativa; acima de 12% (teto do calcário de baixa densidade): nunca ao ar livre. O basalto denso custa mais para transportar que a cantera (mais pesado; preço não encontrado — estimativa), então peça preços entregues em cada local e compare com um embasamento de concreto armado revestido com pedra fina (Skeptic). Um teste C97 de laboratório com 3 amostras por pedreira é um seguro barato antes de comprar centenas de peças (preço de laboratório não encontrado — estimativa).",
+     "roi": {
+      "cost": "Frete extra de pedra densa para ~15–25% do volume de parede (fundação + embasamento, estimativa); teste de laboratório por pedreira, preço não encontrado",
+      "result": "Os 30–60 cm mais molhados de cada parede (estimativa) ficam fortes e sem sal",
+      "avoid": "Embasamentos esfarelando e descascando por sal, e uma base de tufo ~37% mais fraca encharcada (tufo de Nápoles, Heap 2018)",
+      "verdict": "Vale a pena nos dois locais; obrigatório no Caribe"
+     }
+    }
+   ],
+   "tiers": {
+    "cheap": "Teste do balde na pedra da fazenda, de rio e de pedreira; três montes (≤3% chão, 3–8% paredes, 8–12% protegida/jardim, >12% rejeitar ao ar livre); classifique cada carga pela pior peça.",
+    "smart": "Basalto denso ou cantera compacta testada ≤3% para fundação, embasamento e faces voltadas ao mar; cantera porosa só acima do embasamento sob beirais de 1 m (E.080) com caiação; amostras de cada carga nova; pedra guardada longe da praia.",
+    "premium": "Teste de laboratório ASTM C97 mais resistência à compressão molhada (C170) e teste de cristalização de sais em amostras de cada pedreira; alvenaria confinada projetada por engenheiro com a pedra como revestimento."
+   },
+   "sites": {
+    "pacific": {
+     "why": "O ar salgado é o inimigo: 60 ciclos de névoa salina reduziram 5–30% a maioria das propriedades de dois ignimbritos (Valido 2023). Use pedra ≤3% no embasamento e nas paredes voltadas ao mar, deixe a cantera acima do embasamento e sob o beiral, nunca guarde pedra na praia nem use areia de praia, e rejeite cargas que fiquem brancas depois do teste."
+    },
+    "caribbean": {
+     "why": "Aqui a pedra fica molhada por meses, então a resistência molhada é a resistência real (tufo ≈0,63 da seca, Heap 2018). Só pedra ≤3% em fundações e embasamentos; pedra de rio densa serve de enchimento ou para gabiões, mas as faces redondas não travam. Compare o preço entregue da pedra densa com um embasamento de concreto — levar pedra pesada até La Cruz pode não compensar."
+    }
+   },
+   "safety": "Uma pedra que absorve pouco não faz uma parede resistente a terremoto. Na Nicarágua, paredes portantes devem seguir o RNC-07: fundações armadas e alvenaria confinada com pilaretes e cinta de amarração; pedra sem armadura segurando um telhado é perigosa em Chinandega, diga o teste o que disser (Skeptic). O tufo poroso perde cerca de um terço da resistência encharcado (Heap 2018): nunca use em fundações ou muros de arrimo sem engenheiro. Cortar pedra levanta pó fino que pode conter sílica cristalina: corte a úmido, use máscara N95/PFF2 e óculos. Blocos de cantera são pesados — carregue em dupla, com luvas e botas. Se secar amostras no forno de cozinha, não reutilize essa assadeira para comida. Furacões (local do Caribe): revestimento de pedra solto e fiadas superiores sem amarração podem ser arrancados pelo vento e pela chuva com vento — trave ou ancore o revestimento na parede, termine as paredes sob uma cinta de amarração e amarre o telhado a ela (estimativa; o engenheiro detalha).",
+   "steps": [
+    "Antes de comprar, peça a cada pedreira ou caminhão 3–5 peças de 1–2 kg (estimativa); numere com marcador.",
+    "Seque numa chapa quente ou no forno até duas pesagens com uma hora de intervalo pararem de cair (estimativa). Deixe esfriar num saco fechado.",
+    "Pese cada peça seca numa balança de cozinha de 1 g e anote.",
+    "Imerja 48 horas em água limpa (não salgada), bem coberta (tempo de imersão ASTM C97, manual MIA).",
+    "Passe um pano úmido, sempre a mesma pessoa, e pese na hora.",
+    "Absorção % = (molhada − seca) ÷ seca × 100. Classifique a carga pela pior peça: ≤3% chão/embasamento/lado mar; 3–8% paredes acima do embasamento; >8% só protegida; >12% rejeitar ao ar livre (faixas = estimativa a partir dos máximos ASTM).",
+    "Risque a peça molhada com uma faca e deixe secar uma semana: rejeite se esfarelar, abrir em camadas ou mostrar eflorescência branca.",
+    "Anote o resultado na lista de pedreiras e repita a cada carga nova — a pedreira muda de camada em camada."
+   ],
+   "materials": [
+    {
+     "name": "Basalto / pedra vulcânica densa",
+     "cost": "Preço não encontrado na Nicarágua; pesada de transportar (estimativa: mais cara entregue que a cantera)",
+     "life": "Muito longa se absorve ≤1–3%; brita de basalto 2,33% (iyA 2025)",
+     "use": "Fundações, embasamentos, zona de respingo, faces voltadas ao mar, degraus"
+    },
+    {
+     "name": "Piedra cantera (ignimbrito / tufo)",
+     "cost": "A tese UNAN 2012 deu preços por peça na pedreira vs. varejo (dados de 2011, desatualizados); preço atual não encontrado",
+     "life": "Longa se mantida seca acima do embasamento; enfraquece molhada (tufo 0,63) e com ar salgado",
+     "use": "Paredes acima do embasamento, sob beirais fundos, caiadas; nunca fundações nem muros de arrimo"
+    },
+    {
+     "name": "Pedra de rio (seixos rolados)",
+     "cost": "Muitas vezes grátis na fazenda (estimativa)",
+     "life": "Densa, mas as faces redondas não travam e seguram menos argamassa",
+     "use": "Enchimento, gabiões, drenos, muros de jardim ≤1,2 m (estimativa, lição 2026-12-04)"
+    },
+    {
+     "name": "Balança de cozinha 1 g / 5 kg + balde",
+     "cost": "≈ C$400–800 (estimativa)",
+     "life": "Anos",
+     "use": "Teste de absorção de cada carga"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Colunas de basalto sobre arenito na ilha de Eigg: duas pedras muito diferentes lado a lado — a densa e a sedenta precisam de trabalhos diferentes numa casa."
+    },
+    {
+     "caption": "Colunas de basalto na costa de Antrim, sob a maresia: pedra vulcânica densa é o que você quer na base e do lado do mar."
+    },
+    {
+     "caption": "Um bloco vulcânico num muro de campo em Cumbria: a pedra da fazenda é grátis — teste antes de decidir onde vai."
+    },
+    {
+     "caption": "Uma marca talhada apagada num muro de arenito de frente para o mar em Wirral: pedra porosa exposta ao vento salgado perde a superfície."
+    },
+    {
+     "caption": "Eflorescência branca em tijolo novo: o sal a procurar quando suas pedras de teste secarem — numa carga de pedra, significa rejeitar."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Nicarágua: preço real da piedra cantera (em espanhol)"
+    },
+    {
+     "t": "Pedreira e processo de extração (em espanhol)"
+    },
+    {
+     "t": "Massa específica e absorção de agregado graúdo (versão de laboratório do teste de imergir e pesar, em espanhol)"
+    },
+    {
+     "t": "Como construir muros de alvenaria de pedra (em espanhol)"
+    },
+    {
+     "t": "Como escolher o melhor tipo de pedra para minha obra?"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\">\n<text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">Quanta água a pedra bebe (% do peso seco)</text>\n<rect x=\"10\" y=\"26\" width=\"3.6\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"17.6\" y=\"35\" fill=\"#ecebe4\" font-size=\"8\">0,4% granito, máx. ASTM</text>\n<rect x=\"10\" y=\"42\" width=\"9.1\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"23.1\" y=\"51\" fill=\"#ecebe4\" font-size=\"8\">1,0% quartzito, máx. ASTM</text>\n<rect x=\"10\" y=\"58\" width=\"27.4\" height=\"11\" fill=\"#6fbf73\" opacity=\"0.85\"/>\n<text x=\"41.4\" y=\"67\" fill=\"#ecebe4\" font-size=\"8\">3,0% arenito quartzoso, máx. ASTM</text>\n<rect x=\"10\" y=\"74\" width=\"65.2\" height=\"11\" fill=\"#d9a54a\" opacity=\"0.85\"/>\n<text x=\"79.2\" y=\"83\" fill=\"#ecebe4\" font-size=\"8\">7,15% ignimbrito LT (Canárias)</text>\n<rect x=\"10\" y=\"90\" width=\"72.9\" height=\"11\" fill=\"#d9a54a\" opacity=\"0.85\"/>\n<text x=\"86.9\" y=\"99\" fill=\"#ecebe4\" font-size=\"8\">8,0% arenito, máx. ASTM</text>\n<rect x=\"10\" y=\"106\" width=\"109.4\" height=\"11\" fill=\"#d9774a\" opacity=\"0.85\"/>\n<text x=\"123.4\" y=\"115\" fill=\"#ecebe4\" font-size=\"8\">12,0% calcário baixa densidade, máx. ASTM</text>\n<rect x=\"10\" y=\"122\" width=\"150.0\" height=\"11\" fill=\"#d9774a\" opacity=\"0.85\"/>\n<text x=\"164.0\" y=\"131\" fill=\"#ecebe4\" font-size=\"8\">16,45% ignimbrito MR (Canárias)</text>\n<line x1=\"10\" y1=\"142\" x2=\"350\" y2=\"142\" stroke=\"#ecebe4\" stroke-width=\"0.5\" stroke-dasharray=\"3 3\"/>\n<rect x=\"10\" y=\"152\" width=\"10\" height=\"10\" fill=\"#6fbf73\"/>\n<text x=\"26\" y=\"161\" fill=\"#ecebe4\" font-size=\"8.5\">≤3%: fundação, embasamento, respingo, lado mar, pisos</text>\n<rect x=\"10\" y=\"167\" width=\"10\" height=\"10\" fill=\"#d9a54a\"/>\n<text x=\"26\" y=\"176\" fill=\"#ecebe4\" font-size=\"8.5\">3–8%: paredes acima do embasamento, sob o beiral</text>\n<rect x=\"10\" y=\"182\" width=\"10\" height=\"10\" fill=\"#d9774a\"/>\n<text x=\"26\" y=\"191\" fill=\"#ecebe4\" font-size=\"8.5\">>8%: só protegida · >12% nunca fora</text>\n<text x=\"10\" y=\"203\" fill=\"#ecebe4\" font-size=\"8\" opacity=\"0.8\">Faixas = estimativa dos máximos ASTM. 3–5 peças/carga.</text>\n</svg>"
+  }
+ },
+ "prep": [
+  {
+   "topic": "Week 2 weekly synthesis — stone selection → wall → floor → seal chain",
+   "why": "Friday 2026-12-11 weekly (Stone & rock): merge the 6 Week-2 lessons into one guide + quiz.",
+   "found": "Chain for the guide: test stone (≤3% ground / 3–8% walls / >8% sheltered, estimate from ASTM maxima; tuff wet/dry 0.63, Heap 2018) → dry-stone H/B ≤2 → plinth ≥30 cm (E.080) → 1:1:6 lime mortar above plinth → full-bed floors 1:80 falls, joints 2.44–3.66 m → drop test before sealing, silane only. Quiz candidates: ASTM granite 0.40%; 48 h soak; wet/dry 0.63; PTV ≥36; 95% coverage.",
+   "links": [
+    "https://jifarquharson.github.io/research-papers/2018/Heap_et_al_2017_Bull_Vol_Tuff.pdf",
+    "https://static1.squarespace.com/static/56220c75e4b06d615c91775b/t/577483e15016e151e8c641f9/1467253729954/The_4_Basic_Keys_To_Successful_Stone_Selection.pdf"
+   ]
+  },
+  {
+   "topic": "Week 3 lead — couch frame joints",
+   "why": "Week 3 (Tropical furniture) starts with the couch frame.",
+   "found": "Uysal 2024 (BioResources 19:3, beech sofa frame): moment capacity mortise-and-tenon 204.29 Nm, dowel 153.53, glued staples 104–121, non-glued staples 77–90; frame reliability M&T and dowel >99.99%, non-glued staples 65.74–86.51%. → staples alone = weakest; M&T or dowel + glue for tropical couches. Next: species (teak/cedro/laurel), corner blocks, humidity cycling.",
+   "links": [
+    "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2024/07/BioRes_19_3_6120_Uysal_Reliability_Measurement_Furnitur_Frame_Joint_Types_23680.pdf"
+   ]
+  },
+  {
+   "topic": "Week 3 lead — cushion foam that doesn't mould",
+   "why": "Couch/veranda cushions in Caribbean humidity.",
+   "found": "Sailrite: reticulated 'Dry Fast' foam — 'water passes right through', occasional use, 1–3 yr life; antimicrobial PU 1.8 PCF 'will soak up water like a sponge', 3–5 yr, wrap in film; indoor HR/premium foams 10–20 yrs but 'not outdoor foams'. eFoam: reticulated drains 'in minutes', dries in hours; seat cushions 75–100 mm; standard foam 'will hold water and go mouldy'. Next: foam/fabric availability + prices in Nicaragua; solution-dyed acrylic vs olefin.",
+   "links": [
+    "https://www.sailrite.com/outdoor-foam-buying-guide",
+    "https://www.efoam.co.uk/garden-furniture-cushions.php"
+   ]
+  }
+ ],
+ "inspected": true
+}
