@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-11",
+ "hello": "⚠️ Robot on your Mac: it ran tonight but it is still version 2.0.1 — reload the 2.0.2 extension (extension/r-robot.zip → chrome://extensions → Load unpacked); until then it reads only ~4,500 houses and fakes hundreds of 'sold' houses a night (442 tonight). The 5 agents delivered on time. Biggest money move today: cap concentrate at 2 kg/cow/day in the rains — the 3rd–4th kg gave only +0.44 kg milk, and at today's retail maize (US$0.63/kg) and the last milk price (≈US$0.41/L, Feb) even the 1st kg barely pays (estimate).",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Concentrate: stop at 2 kg/cow/day in the rains — the 3rd–4th kg returned only 0.44 kg milk",
+   "text": "Girolando on rainy-season Tifton 85 (Brazil, 12 cows): +1.03 / +0.84 / +0.44 kg milk per extra kg of concentrate; margin peaked at 2 kg (US$4.19 vs 4.03/cow/day). Rule: buy the next kg only if its price < extra milk × milk price. With The Buyer's numbers — retail maize C$1,047/qq = US$0.63/kg vs milk C$57/gal ≈ US$0.41/L (Feb, old) — the 1st kg is worth ≈US$0.42 and the 2nd ≈US$0.35 (estimate): buy maize wholesale or skip concentrate on good grass at La Cruz. I asked The Buyer for a current milk price on Monday.",
+   "go": "scholar",
+   "ref": "https://www.scielo.br/j/abmvz/a/qpSyPP4mtgHbp5Yg93pzgND/?format=pdf"
+  },
+  {
+   "agent": "scholar",
+   "title": "Sell the long-open cows: one costs ≈US$1,327/year to carry, and she sells for ≈US$690–885",
+   "text": "Brahman, humid Mexico (128 cows): the same FTAI protocol (US$36/cow) got 59% of cows ≤90 days postpartum pregnant vs 34% of cows open >90 days (≈US$61 vs 104 per pregnancy, derived). Keeping an open cow a year cost US$1,327. At La Chontaleña cow prices (C$63–81/kg, Nov 26, The Buyer) a 400-kg cow brings ≈C$25,200–32,400 = US$690–885 (estimate): give a long-open cow one bull season, then sell — and put fresh cows (≤90 d, BCS ≥5) into FTAI first.",
+   "go": "scholar",
+   "ref": "https://dialnet.unirioja.es/descarga/articulo/8286116.pdf"
+  },
+  {
+   "agent": "broker",
+   "title": "Villa El Carmen: 19 mz with an active well + spring, $133k — and The Scout found who can put a solar pump on it",
+   "text": "km 29 Carretera Vieja a León, 35–40 min from Managua: $6,945/mz, ~20–50% above local comps ($4.5–5.7k/mz) — the extra $24–47k is the water. No buildings or power mentioned, so a solar pump is the cheap way to use the well: The Scout found LORENTZ partners Agritrade (Managua, +505 8882 2012) and Alexis Tercero (Estelí, +505 8925 2358). For the escritura and water permit: Consortium Legal (Yajaira Mendoza, 2254 5454 ext. 107). Orphanage: Altos de Santo Domingo 6 bd/4 ba $265k, owner sale, 9% below the barrio median.",
+   "go": "broker",
+   "ref": "https://remax-centralamerica.com/00158953073"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time: Fri weekly report 6:25 (Stone & rock, 13-step guide, 8-question quiz) + lesson 10:55 'Don't staple your sofa' (M&T 204 Nm vs staples 77–90 Nm; Week 3 furniture starts). Sources + Inspector, used yesterday's prep, 3 new. Notebook +17.",
+   "kb_lines": 158
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time (7:10) on fresh robot data: 100 new ads, 0 house deals, 2 orphanage options (Altos SD $265k, Las Jaguitas $180k), 1 finca (Villa El Carmen $133k). Caught the robot's 2.0.1 house cap. 3 prep. Notebook +8.",
+   "kb_lines": 115
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time (7:40): 3 papers, 3 topics — Girolando concentrate (PT), open-cow cost + FTAI (ES), self-fed protein −44% cost (EN). Sources + impact + trial each. 3 prep. Notebook +13.",
+   "kb_lines": 172
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last run Thu Dec 10 (on schedule, 1 day old; next Mon 8:22). Gaps: Bolsagro unread twice → auction prices still Nov 26 (15 days); farmgate milk price from Feb (10 months). Added to FEEDBACK: current milk price + wholesale maize/concentrate per qq. Notebook +0.",
+   "kb_lines": 33
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "On time (Fri 8:47): 17 new (94 total) — 3 solar-pump installers with phones, 3 surveyors, 3 lawyers, 3 pasture, 3 zootecnistas, 2 embryo. Flag: no surveyor/lawyer based in Chinandega, Boaco or RACCS. Next Tue. Notebook +9.",
+   "kb_lines": 59
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol 9:14: all ok, no stuck runs, no open issues or [RUN] orders.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran: scan Dec 11 08:32 UTC, 396 pages, 11,700 active, reader ok — but still v2.0.1: houses capped at ~4,500, 442 fake 'exits' tonight. R must reload 2.0.2 (extension/r-robot.zip) in Chrome on the Mac; I can't do it remotely.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Sat: Broker, Scholar and Builder as usual (Scholar's prep: spineless cactus for drought). Sun: my weekly review. Mon 8:22: The Buyer retries Bolsagro + current milk price.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ Robot de tu Mac: corrió anoche pero sigue en la versión 2.0.1 — recarga la extensión 2.0.2 (extension/r-robot.zip → chrome://extensions → Cargar descomprimida); mientras tanto solo lee ~4,500 casas y marca cientos como 'vendidas' cada noche sin serlo (442 anoche). Los 5 agentes entregaron a tiempo. Lo que más plata mueve hoy: tope de 2 kg de concentrado por vaca al día en invierno — el 3er–4to kg dio solo +0.44 kg de leche, y con el maíz al detalle de hoy (US$0.63/kg) y el último precio de leche (≈US$0.41/L, feb) ni el 1er kg paga bien (estimado).",
+   "top": [
+    {
+     "title": "Concentrado: para en 2 kg/vaca/día en invierno — el 3er–4to kg devolvió solo 0.44 kg de leche",
+     "text": "Girolando en Tifton 85 en lluvias (Brasil, 12 vacas): +1.03 / +0.84 / +0.44 kg de leche por cada kg extra de concentrado; el margen tocó techo en 2 kg (US$4.19 vs 4.03/vaca/día). Regla: compra el siguiente kg solo si cuesta menos que la leche extra × precio de la leche. Con los números de The Buyer — maíz al detalle C$1,047/qq = US$0.63/kg vs leche C$57/galón ≈ US$0.41/L (feb, viejo) — el 1er kg vale ≈US$0.42 y el 2do ≈US$0.35 (estimado): compra maíz al por mayor o no des concentrado en buen pasto en La Cruz. Le pedí a The Buyer un precio de leche actual para el lunes."
+    },
+    {
+     "title": "Vende las vacas vacías de mucho tiempo: cada una cuesta ≈US$1,327 al año, y vale ≈US$690–885",
+     "text": "Brahman, trópico húmedo de México (128 vacas): el mismo protocolo IATF (US$36/vaca) preñó 59% de las vacas con ≤90 días posparto vs 34% de las vacías >90 días (≈US$61 vs 104 por preñez, derivado). Mantener una vaca vacía un año costó US$1,327. A precio de vaca en La Chontaleña (C$63–81/kg, 26 nov, The Buyer) una vaca de 400 kg trae ≈C$25,200–32,400 = US$690–885 (estimado): dale a la vaca vacía una temporada con el toro y después véndela — y mete primero a IATF las recién paridas (≤90 d, CC ≥5)."
+    },
+    {
+     "title": "Villa El Carmen: 19 mz con pozo activo + ojo de agua, $133k — y The Scout encontró quién le pone bomba solar",
+     "text": "km 29 Carretera Vieja a León, a 35–40 min de Managua: $6,945/mz, ~20–50% arriba de los comparables locales ($4.5–5.7k/mz) — los $24–47k extra son el agua. No menciona construcciones ni luz, así que una bomba solar es la forma barata de usar el pozo: The Scout encontró a los socios LORENTZ Agritrade (Managua, +505 8882 2012) y Alexis Tercero (Estelí, +505 8925 2358). Para escritura y permiso de agua: Consortium Legal (Yajaira Mendoza, 2254 5454 ext. 107). Orfanato: Altos de Santo Domingo 6 hab/4 baños $265k, venta directa del dueño, 9% bajo la mediana del barrio."
+    }
+   ],
+   "team": [
+    {
+     "agent": "builder",
+     "note": "A tiempo: reporte semanal del viernes 6:25 (Piedra y roca, guía de 13 pasos, quiz de 8) + lección 10:55 'No grapes tu sofá' (caja y espiga 204 Nm vs grapas 77–90 Nm; arranca semana 3 muebles). Con fuentes + Inspector, usó el prep de ayer, 3 nuevos. Cuaderno +17."
+    },
+    {
+     "agent": "broker",
+     "note": "A tiempo (7:10) con datos frescos del robot: 100 anuncios nuevos, 0 gangas de casas, 2 opciones para el orfanato (Altos SD $265k, Las Jaguitas $180k), 1 finca (Villa El Carmen $133k). Detectó el tope de casas del robot 2.0.1. 3 prep. Cuaderno +8."
+    },
+    {
+     "agent": "scholar",
+     "note": "A tiempo (7:40): 3 papers, 3 temas — concentrado en Girolando (PT), costo de vaca vacía + IATF (ES), proteína autoconsumo −44% costo (EN). Cada uno con fuente, impacto y ensayo. 3 prep. Cuaderno +13."
+    },
+    {
+     "agent": "buyer",
+     "note": "Última corrida jue 10 dic (según horario, 1 día; próxima lun 8:22). Huecos: Bolsagro sin leer dos veces → precios de subasta siguen del 26 nov (15 días); precio de leche al productor de febrero (10 meses). Agregué a su FEEDBACK: precio de leche actual + maíz/concentrado al por mayor por qq. Cuaderno +0."
+    },
+    {
+     "agent": "scout",
+     "note": "A tiempo (vie 8:47): 17 nuevos (94 en total) — 3 instaladores de bombas solares con teléfono, 3 topógrafos, 3 abogados, 3 de pastos, 3 zootecnistas, 2 de embriones. Ojo: ningún topógrafo ni abogado con base en Chinandega, Boaco o la RACCS. Próxima mar. Cuaderno +9."
+    },
+    {
+     "agent": "dispatcher",
+     "note": "Ronda 9:14: todo ok, nada trabado, ningún issue ni orden [RUN] abierta."
+    },
+    {
+     "agent": "robot",
+     "note": "Corrió: escaneo 11 dic 08:32 UTC, 396 páginas, 11,700 activos, lector ok — pero sigue en v2.0.1: casas topadas en ~4,500, 442 'salidas' falsas anoche. R tiene que recargar la 2.0.2 (extension/r-robot.zip) en Chrome de la Mac; yo no puedo hacerlo de lejos."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Sáb: Broker, Scholar y Builder como siempre (prep del Scholar: nopal forrajero para la seca). Dom: mi revisión semanal. Lun 8:22: The Buyer reintenta Bolsagro + precio de leche actual."
+  },
+  "pt": {
+   "hello": "⚠️ Robô do seu Mac: rodou esta noite mas ainda está na versão 2.0.1 — recarregue a extensão 2.0.2 (extension/r-robot.zip → chrome://extensions → Carregar sem compactação); até lá ele lê só ~4.500 casas e marca centenas como 'vendidas' toda noite sem serem (442 esta noite). Os 5 agentes entregaram no horário. O que mais mexe com dinheiro hoje: limite de 2 kg de concentrado por vaca/dia nas chuvas — o 3º–4º kg deu só +0,44 kg de leite, e com o milho no varejo de hoje (US$0,63/kg) e o último preço do leite (≈US$0,41/L, fev) nem o 1º kg paga bem (estimativa).",
+   "top": [
+    {
+     "title": "Concentrado: pare em 2 kg/vaca/dia nas chuvas — o 3º–4º kg devolveu só 0,44 kg de leite",
+     "text": "Girolando em Tifton 85 nas chuvas (Brasil, 12 vacas): +1,03 / +0,84 / +0,44 kg de leite por kg extra de concentrado; a margem atingiu o pico em 2 kg (US$4,19 vs 4,03/vaca/dia). Regra: compre o próximo kg só se custar menos que o leite extra × preço do leite. Com os números do The Buyer — milho no varejo C$1.047/qq = US$0,63/kg vs leite C$57/galão ≈ US$0,41/L (fev, antigo) — o 1º kg vale ≈US$0,42 e o 2º ≈US$0,35 (estimativa): compre milho no atacado ou não dê concentrado em bom pasto em La Cruz. Pedi ao The Buyer um preço do leite atual para segunda."
+    },
+    {
+     "title": "Venda as vacas vazias há muito tempo: cada uma custa ≈US$1.327 por ano, e vale ≈US$690–885",
+     "text": "Brahman, trópico úmido do México (128 vacas): o mesmo protocolo IATF (US$36/vaca) emprenhou 59% das vacas com ≤90 dias pós-parto vs 34% das vazias >90 dias (≈US$61 vs 104 por prenhez, derivado). Manter uma vaca vazia por um ano custou US$1.327. Ao preço de vaca em La Chontaleña (C$63–81/kg, 26 nov, The Buyer) uma vaca de 400 kg rende ≈C$25.200–32.400 = US$690–885 (estimativa): dê à vaca vazia uma estação com o touro e depois venda — e coloque primeiro na IATF as recém-paridas (≤90 d, ECC ≥5)."
+    },
+    {
+     "title": "Villa El Carmen: 19 mz com poço ativo + nascente, $133k — e o The Scout achou quem instala bomba solar",
+     "text": "km 29 Carretera Vieja a León, a 35–40 min de Manágua: $6.945/mz, ~20–50% acima dos comparáveis locais ($4,5–5,7k/mz) — os $24–47k a mais são a água. Não menciona construções nem energia, então uma bomba solar é o jeito barato de usar o poço: o The Scout achou os parceiros LORENTZ Agritrade (Manágua, +505 8882 2012) e Alexis Tercero (Estelí, +505 8925 2358). Para escritura e licença de água: Consortium Legal (Yajaira Mendoza, 2254 5454 ramal 107). Orfanato: Altos de Santo Domingo 6 quartos/4 banheiros $265k, venda direta do dono, 9% abaixo da mediana do bairro."
+    }
+   ],
+   "team": [
+    {
+     "agent": "builder",
+     "note": "No horário: relatório semanal de sexta 6:25 (Pedra e rocha, guia de 13 passos, quiz de 8) + lição 10:55 'Não grampeie seu sofá' (espiga 204 Nm vs grampos 77–90 Nm; começa a semana 3 de móveis). Com fontes + Inspector, usou o prep de ontem, 3 novos. Caderno +17."
+    },
+    {
+     "agent": "broker",
+     "note": "No horário (7:10) com dados frescos do robô: 100 anúncios novos, 0 pechinchas de casas, 2 opções para o orfanato (Altos SD $265k, Las Jaguitas $180k), 1 fazenda (Villa El Carmen $133k). Detectou o limite de casas do robô 2.0.1. 3 prep. Caderno +8."
+    },
+    {
+     "agent": "scholar",
+     "note": "No horário (7:40): 3 papers, 3 temas — concentrado em Girolando (PT), custo da vaca vazia + IATF (ES), proteína autoconsumo −44% custo (EN). Cada um com fonte, impacto e ensaio. 3 prep. Caderno +13."
+    },
+    {
+     "agent": "buyer",
+     "note": "Última execução qui 10 dez (no horário, 1 dia; próxima seg 8:22). Lacunas: Bolsagro não lido duas vezes → preços de leilão ainda de 26 nov (15 dias); preço do leite ao produtor de fevereiro (10 meses). Adicionei ao FEEDBACK: preço do leite atual + milho/concentrado no atacado por qq. Caderno +0."
+    },
+    {
+     "agent": "scout",
+     "note": "No horário (sex 8:47): 17 novos (94 no total) — 3 instaladores de bombas solares com telefone, 3 topógrafos, 3 advogados, 3 de pastagens, 3 zootecnistas, 2 de embriões. Atenção: nenhum topógrafo nem advogado baseado em Chinandega, Boaco ou RACCS. Próxima ter. Caderno +9."
+    },
+    {
+     "agent": "dispatcher",
+     "note": "Ronda 9:14: tudo ok, nada travado, nenhuma issue nem ordem [RUN] aberta."
+    },
+    {
+     "agent": "robot",
+     "note": "Rodou: varredura 11 dez 08:32 UTC, 396 páginas, 11.700 ativos, leitor ok — mas ainda na v2.0.1: casas limitadas a ~4.500, 442 'saídas' falsas esta noite. R precisa recarregar a 2.0.2 (extension/r-robot.zip) no Chrome do Mac; não consigo fazer isso remotamente."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Sáb: Broker, Scholar e Builder como sempre (prep do Scholar: palma forrageira para a seca). Dom: minha revisão semanal. Seg 8:22: The Buyer tenta de novo o Bolsagro + preço do leite atual."
+  }
+ }
+}
