@@ -1,0 +1,731 @@
+{
+ "date": "2026-12-11",
+ "hook": "Hey R, Girolando cows on good rainy-season grass gave +1.03 kg milk for the 1st kg of concentrate, +0.84 for the 2nd and only +0.44 for the 3rd–4th — profit peaked at 2 kg/cow/day and was gone at 4. Buy the next kilo only if its price is below the extra milk it makes.",
+ "papers": [
+  {
+   "title": "Respostas produtivas, marginais e econômicas de vacas Girolando sob pastejo de Tifton 85 recebendo diferentes concentrados",
+   "authors": "Teixeira RMA, Benfica LF, Alessi KC et al.",
+   "year": 2018,
+   "journal": "Arq. Bras. Med. Vet. Zootec. 70(5):1605-1614",
+   "lang": "pt",
+   "url": "https://www.scielo.br/j/abmvz/a/qpSyPP4mtgHbp5Yg93pzgND/?format=pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (Uberaba, Minas Gerais)",
+   "climate": "tropical (rainy season)",
+   "topic": "dairy yield (concentrate level for Girolando on pasture)",
+   "finding": "12 Girolando cows (519 kg, 15 kg milk at start, 58–141 days in milk) grazing Tifton 85 in the rainy season (Dec 2014–Feb 2015), three 4×4 Latin squares with 15-day periods. Mineral only vs 1 kg/d protein concentrate vs 2 kg/d protein-energy vs 4 kg/d energy concentrate (as-fed). Milk 11.97 / 13.00 / 13.84 / 14.73 kg/d (P<0.0001); marginal response 1.03 / 0.84 / 0.44 kg milk per extra kg (Table 4); fat fell 3.86 → 3.20% (P=0.0145) and 3.5% fat-corrected milk did not differ (P=0.35). Margin over feed (Table 5, milk US$0.37/L): US$4.03 / 4.14 / 4.19 / 4.02 per cow/day — best at 2 kg; the authors' break-even price for the protein-energy supplement (marginal 0.84 × US$0.37) is US$0.31/kg (text, not table).",
+   "simple": "Girolando cows on good rainy-season grass: 1st kg of concentrate → +1.03 kg milk, 2nd kg → +0.84, 3rd–4th kg → +0.44 each. Profit peaked at 2 kg/day (US$4.19 vs 4.03/cow/day); at 4 kg it was gone. Extra milk carried less fat.",
+   "analogy": "Like adding workers to a small milking parlor: the first two speed things up, the fourth just stands around getting paid.",
+   "chart": {
+    "type": "bars",
+    "title": "Extra milk per extra kg of concentrate (marginal response)",
+    "labels": [
+     "1st kg (0→1)",
+     "2nd kg (1→2)",
+     "3rd–4th kg (2→4)"
+    ],
+    "values": [
+     1.03,
+     0.84,
+     0.44
+    ],
+    "unit": "kg milk per kg concentrate",
+    "highlight": 1,
+    "note": "Table 4, RPMa; rainy season, Tifton 85"
+   },
+   "apply": {
+    "finca": "In the rains at La Cruz, cap concentrate at ~2 kg/cow/day for Girolando-type cows on good grass; above that you buy milk at a loss.",
+    "dairy": "Pay on solids (fat + protein) and the case for high concentrate gets weaker: the 4 kg cows gave +23% milk but fat fell 0.66 pt (3.5% FCM NS).",
+    "broker": "",
+    "msc": "Use marginal (step) response, not average response vs control: 0.69 average hides that the last 2 kg returned only 0.44."
+   },
+   "links": [
+    "Agrees with Arguedas Arce 2025 (Costa Rica): replacing part of the concentrate barely moved milk — the last kilos of concentrate are the cheapest to cut.",
+    "Dry-season sister trial (Teixeira 2019, same farm): 2.5 kg of 40% CP supplement gave +2.67 kg milk (1.07 kg/kg) when grass was short — response is higher when forage protein is the limit."
+   ],
+   "quiz": [
+    {
+     "q": "How much extra milk did the 3rd and 4th kg of concentrate give, per kg?",
+     "options": [
+      "0.44 kg",
+      "1.03 kg",
+      "2.0 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "At which concentrate level was the margin over feed highest?",
+     "options": [
+      "2 kg/day (US$4.19/cow/day)",
+      "4 kg/day",
+      "0 kg (mineral only)"
+     ],
+     "a": 0
+    },
+    {
+     "q": "If R's processor pays on fat, what happened to fat at 4 kg?",
+     "options": [
+      "Fell from 3.86% to 3.20%",
+      "Rose to 4.5%",
+      "No change"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Concentrate 0 → 1 → 2 → 4 kg/cow/day for Girolando on rainy-season Tifton 85",
+    "result": "+1.03 / +1.87 / +2.76 kg milk/day vs mineral only; margin over feed +US$0.11 / +0.16 / −0.01 per cow/day",
+    "cost": "Supplements US$0.36 / 0.31 / 0.28 per kg (2015); rule: buy the next kg only if its price < marginal kg milk × milk price (e.g. 0.84 × US$0.45/L ≈ US$0.38/kg — Nicaragua milk price is an estimate)",
+    "confidence": "low-medium — 12 cows, 15-d periods, one season; margins not tested statistically"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz (wet, grass rarely short): test 0 vs 1–2 kg on Girolando-type cows with your own milk and feed prices. Aposentillo: use only for the rains; the dry season is a different question (short forage → protein first, higher response)."
+   },
+   "evidence": "C",
+   "caveat": "Margin differences are cents per cow per day, untested statistically, at 2015 Brazilian prices; much of the extra milk is diluted fat, worth less to a cheese or solids-paying processor; each step also changed supplement type (protein → protein-energy → energy).",
+   "transfer": "medium",
+   "trial": "La Cruz rainy season: 2 lots of 8 Girolando-type cows, 1 kg vs 2 kg concentrate for 30 days, then swap; weigh milk daily and send 2 fat samples per lot; buy the 2nd kg only if extra liters × price beats its cost."
+  },
+  {
+   "title": "Evaluación reproductiva y costos en programas de empadre estacional con Bos indicus en trópico mexicano",
+   "authors": "Martínez JF, Galina CS, Rubio I, Balam WL, Corro MD",
+   "year": 2021,
+   "journal": "Rev. MVZ Córdoba 26(2):e2130",
+   "lang": "es",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/8286116.pdf",
+   "open_access": true,
+   "region": "Mexico – humid tropics (Tlapacoyan, Veracruz)",
+   "climate": "tropical (humid)",
+   "topic": "reproduction (FTAI with eCG + cost of an open cow)",
+   "finding": "128 multiparous Brahman cows, one breeding season: FTAI (benzoate + CIDR day 0; day 8 CIDR out + 400 IU eCG + PGF; 1 mg BE day 9; AI 56 h), then AI on detected heats (days 11–45), then bulls (days 46–90). Cows ≤90 d postpartum got pregnant to FTAI at 58.6% (51/87) vs 34.1% (14/41) for cows open >90 d carried over (P=0.0093, Table 1); later phases NS; season total 80%. Costs (Table 2, USD): FTAI program US$35.61/cow; keeping an open cow one year US$1,327.02; authors: keeping a cow open a year or more is not economically feasible.",
+   "simple": "Same FTAI protocol, two kinds of Brahman cows: recently calved 59% pregnant, long-open cows 34%. FTAI cost US$36/cow → ~US$61 per pregnancy vs ~US$104 in open cows (derived). Carrying an open cow a year cost US$1,327.",
+   "analogy": "Like a rental truck parked in the yard: every month it doesn't haul, you still pay the lease.",
+   "chart": {
+    "type": "bars",
+    "title": "FTAI pregnancy: recently calved vs long-open Brahman cows",
+    "labels": [
+     "Postpartum ≤90 d",
+     "Open >90 d"
+    ],
+    "values": [
+     58.6,
+     34.1
+    ],
+    "unit": "% pregnant to FTAI",
+    "highlight": 0,
+    "note": "Table 1, phase 1 (P=0.0093)"
+   },
+   "apply": {
+    "finca": "Put recently calved cows (≤90 d, BCS ≥5) into FTAI; give a long-open cow one season with the bull, then sell her instead of paying for another protocol.",
+    "dairy": "Every open month is a month with no calf and no new lactation — calving interval is the dairy's real production line.",
+    "broker": "",
+    "msc": "Observational contrast (not randomized) — a nice example of selection bias: open cows are open for a reason."
+   },
+   "links": [
+    "Fits Martins 2022 (Florida): Brahman-type cows do poorly on blind FTAI alone (~28–37%); this herd still reached 80% only by adding heat-detection AI and bulls.",
+    "Adds the cost side missing from Saporitti 2016 (Argentina heifers): the expensive animal is the open cow, not the hormones."
+   ],
+   "quiz": [
+    {
+     "q": "FTAI pregnancy in recently calved vs long-open Brahman cows?",
+     "options": [
+      "58.6% vs 34.1%",
+      "34% vs 59%",
+      "Same (~50%)"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Approximate FTAI cost per pregnancy in recently calved cows (US$35.61 ÷ 0.586)?",
+     "options": [
+      "~US$61",
+      "~US$300",
+      "~US$12"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the paper say about a cow kept open a year?",
+     "options": [
+      "It cost US$1,327 — not economically feasible",
+      "It pays if she calves later",
+      "It has no cost"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Breed cows early (≤90 d postpartum) with FTAI (CIDR + 400 IU eCG) and don't carry open cows",
+    "result": "58.6% vs 34.1% pregnant to FTAI (+24.5 pts); avoid US$1,327/yr per open cow kept",
+    "cost": "FTAI US$35.61/cow (hormones, semen, AI, labor) → ~US$61 vs ~US$104 per FTAI pregnancy (derived)",
+    "confidence": "low-medium — observational, 128 cows, one season, one ranch; open-cow cost is an accounting estimate"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "La Cruz (Brahman in humid tropics, close match): use the rule now — breed early postpartum, cull chronically open cows; test FTAI only on cows ≤90 d with BCS ≥5. Aposentillo: time FTAI to the rains; dry-season condition will sink pregnancy whatever the protocol."
+   },
+   "evidence": "D",
+   "caveat": "Groups not randomized: cows open >90 d were probably thin, sick or subfertile, so the 34% may describe the cow, not the timing; US$1,327 is a modelled cost, likely lower in Nicaragua.",
+   "transfer": "high",
+   "trial": "Next breeding season at La Cruz: list every cow with days since calving and BCS; FTAI only cows ≤90 d and BCS ≥5; palpate at 45–60 d; cost per pregnancy = protocol cost ÷ pregnant cows; sell cows still open after the bull."
+  },
+  {
+   "title": "Winter protein management during late gestation alters range cow and steer progeny performance",
+   "authors": "Mulliniks JT, Sawyer JE, Mathis CP, Cox SH, Petersen MK",
+   "year": 2012,
+   "journal": "J. Anim. Sci. 90:5099-5106",
+   "lang": "en",
+   "url": "https://ars.usda.gov/ARSUserFiles/30300500/Publications/JAS_2012_-90-5099-106_Mulliniks.pdf",
+   "open_access": true,
+   "region": "US Southwest – New Mexico (semi-arid range, Corona)",
+   "climate": "semi-arid (cold winter, 1,900 m)",
+   "topic": "supplementation (protein on dormant forage)",
+   "finding": "333 Angus/Angus-cross cows, 4 years, 2 pastures/treatment/yr, last trimester on dormant range. CSM = 36% CP cottonseed-meal cubes hand-fed 3×/wk (0.65 kg/d mean); SMP = self-fed 50% animal protein (blood + feather meal, high bypass) + 50% mineral, 202 g/d; VAR = cubes only in storms (0.04 kg/d). Cow BW change +6 / +2 / −14 kg (P=0.01), BCS +0.1 / 0.0 / −0.5 (P=0.05); pregnancy 95 / 94 / 94% (P=0.98); calf weaning 252 / 253 / 253 kg (Table 3–4). Winter supplement US$16.39 / 9.19 / 3.31 per cow (Table 6); calf value minus supplement NS (P=0.19). Steers from SMP dams treated for sickness 16% vs 48/37% (P=0.03). All cows got 908 g/d cubes for 55 d after calving.",
+   "simple": "200 g/day of a self-fed bypass-protein mix held cow weight and condition as well as 650 g of cottonseed cubes, at 56% of the cost (US$9 vs 16/cow). Skipping supplement lost 14 kg and 0.5 BCS — but pregnancy stayed 94–95% in all.",
+   "analogy": "Like sending a small, concentrated part instead of a whole new engine: the truck runs the same and the bill is half.",
+   "chart": {
+    "type": "bars",
+    "title": "Winter supplement cost per cow (same pregnancy 94–95%)",
+    "labels": [
+     "Cottonseed cubes 0.65 kg/d",
+     "Self-fed bypass protein 0.2 kg/d",
+     "Only in storms"
+    ],
+    "values": [
+     16.39,
+     9.19,
+     3.31
+    ],
+    "unit": "US$/cow/winter",
+    "highlight": 1,
+    "note": "Table 6; cow BW change +6 / +2 / −14 kg (Table 3)"
+   },
+   "apply": {
+    "finca": "Aposentillo dry season: a small self-fed protein-mineral (salt-limited) can hold late-pregnant cows' condition cheaper than hand-fed meal — test it before buying tons of cake.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Good design for a range trial (4 years, pasture as unit); note the post-calving supplement that all groups shared — it can mask pregnancy effects."
+   },
+   "links": [
+    "Agrees with Bicalho 2014 (Cerrado): supplement money should target the season and the animal that needs it — here the cheapest strategy that held condition won.",
+    "Contrasts with de Waal 1996 (South Africa): where a nutrient is truly deficient (P), supplementing raised calves weaned; here cows in BCS 5 had room to lose and pregnancy didn't move."
+   ],
+   "quiz": [
+    {
+     "q": "What did the self-fed bypass-protein mix cost vs cottonseed cubes per cow per winter?",
+     "options": [
+      "US$9.19 vs 16.39",
+      "Same price",
+      "US$3.31 vs 9.19"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much weight did cows with almost no supplement lose?",
+     "options": [
+      "−14 kg (−0.5 BCS)",
+      "−60 kg",
+      "Nothing"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where would R test this first?",
+     "options": [
+      "Aposentillo, late-pregnant cows in the dry season",
+      "La Cruz in the rains",
+      "On weaned calves"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Self-fed high-bypass protein-mineral 200 g/cow/day instead of hand-fed cottonseed cubes 0.65 kg/day, last trimester on dormant forage",
+    "result": "Same cow weight (+2 vs +6 kg), BCS, pregnancy (94 vs 95%) and weaning weight (253 vs 252 kg); no supplement: −14 kg, −0.5 BCS",
+    "cost": "US$9.19 vs 16.39 per cow per winter (−44%); hand-feeding labor 3×/week saved (not costed)",
+    "confidence": "medium — 333 cows, 4 years, but only 2 pastures/treatment/yr; Angus in cold range; all cows fed cubes after calving"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo (long dry season, dry grass often <5% CP): test a self-fed protein-mineral on late-pregnant cows — but the cows there may need degradable protein (urea) more than bypass protein. La Cruz: skip — no dormant-forage gap."
+   },
+   "evidence": "B",
+   "caveat": "Pregnancy was equal partly because every cow got 908 g/d cottonseed meal for 55 days after calving; without that, zebu-cross cows losing 0.5 BCS in a long Pacific dry season could rebreed late.",
+   "transfer": "low",
+   "trial": "Aposentillo, last 90 days before calving: half the pregnant cows on a self-fed protein-mineral (~200–300 g/d, salt-limited), half on current practice; BCS at start and at calving; days from calving to pregnancy; cost per cow."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Drought feeding — spineless cactus (palma forrageira) for dairy cows in the semi-arid Nordeste (PT): milk/cow, cost vs silage",
+   "why": "Aposentillo's dry season resembles the Nordeste; drought management has 1 paper (Montana) and cactus is a drought feed R could grow.",
+   "found": "Candidates found by search (not opened): SciELO Rev Caatinga article and an Embrapa note on lactating cows.",
+   "next": "Keep milk/cow with vs without cactus, % of diet, water saved, cost per kg DM vs silage.",
+   "sources": [
+    {
+     "t": "Rev Caatinga (candidate)",
+     "u": "https://www.scielo.br/j/rcaat/a/P8w4p5xdjkShjxcdrKSwmpc/?lang=en"
+    },
+    {
+     "t": "Embrapa — manejo nutricional de vacas em lactação (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578878/1/Manejonutricionaldevacasemlactacao.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Water quality — sulfate in drinking water → ADG, intake, polioencephalomalacia (Montana, EN)",
+   "why": "Water has only 2 papers; Aposentillo wells can be high in salts/sulfate and sulfate is the salt that kills cattle.",
+   "found": "Montana State thesis and core.ac.uk reports found by search (not opened).",
+   "next": "Keep ADG and intake by sulfate mg/L, threshold where losses start, cost of treatment or alternative source.",
+   "sources": [
+    {
+     "t": "Montana State ScholarWorks (candidate)",
+     "u": "https://scholarworks.montana.edu/server/api/core/bitstreams/4743b321-507b-4d0a-9077-d3c25ebc6e40/content"
+    },
+    {
+     "t": "core.ac.uk 215578029 (candidate)",
+     "u": "https://core.ac.uk/download/215578029.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Forage banks — Cratylia / sugarcane banks for the dry season: labor hours and profitability (Esparza, Pacific Costa Rica, ES)",
+   "why": "Same climate as Aposentillo; gives labor demand and return per ha, the missing piece for dry-season feed plans.",
+   "found": "Acta Agronómica article found by search (not opened).",
+   "next": "Keep t DM/ha, labor days/ha, cost per kg DM, milk or gain response, payback.",
+   "sources": [
+    {
+     "t": "Acta Agronómica — bancos forrajeros Esparza (candidate)",
+     "u": "https://revistas.unal.edu.co/index.php/acta_agronomica/article/view/17666/18539"
+    },
+    {
+     "t": "core.ac.uk 35143032 (candidate)",
+     "u": "https://core.ac.uk/download/35143032.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, vacas Girolando en buen pasto de lluvias dieron +1,03 kg de leche por el 1er kg de concentrado, +0,84 por el 2º y solo +0,44 por el 3º–4º — la ganancia tocó techo en 2 kg/vaca/día y desapareció en 4. Compra el siguiente kilo solo si cuesta menos que la leche extra que produce.",
+   "papers": [
+    {
+     "finding": "12 vacas Girolando (519 kg, 15 kg de leche al inicio) en Tifton 85 en época de lluvias, tres cuadrados latinos 4×4 de 15 días. Solo mineral vs 1 kg/d proteico vs 2 kg/d proteico-energético vs 4 kg/d energético. Leche 11,97 / 13,00 / 13,84 / 14,73 kg/d (P<0,0001); respuesta marginal 1,03 / 0,84 / 0,44 kg de leche por kg extra (Cuadro 4); grasa 3,86 → 3,20% (P=0,0145) y leche corregida por grasa sin diferencia. Margen sobre alimento (leche US$0,37/L): US$4,03 / 4,14 / 4,19 / 4,02 por vaca/día — mejor en 2 kg; precio de equilibrio del suplemento proteico-energético (marginal 0,84 × US$0,37) US$0,31/kg.",
+     "simple": "Vacas Girolando en buen pasto de lluvias: el 1er kg de concentrado → +1,03 kg de leche, el 2º → +0,84, el 3º–4º → +0,44 cada uno. La ganancia tocó techo en 2 kg/día (US$4,19 vs 4,03/vaca/día); en 4 kg se esfumó. La leche extra traía menos grasa.",
+     "analogy": "Como meter trabajadores en una sala de ordeño chica: los dos primeros aceleran, el cuarto solo estorba y cobra.",
+     "chart": {
+      "title": "Leche extra por cada kg extra de concentrado (respuesta marginal)",
+      "labels": [
+       "1er kg (0→1)",
+       "2º kg (1→2)",
+       "3º–4º kg (2→4)"
+      ]
+     },
+     "apply": {
+      "finca": "En lluvias en La Cruz, tope de ~2 kg/vaca/día de concentrado para vacas tipo Girolando en buen pasto; arriba de eso compras leche a pérdida.",
+      "dairy": "Si pagas por sólidos (grasa + proteína), el concentrado alto pierde: con 4 kg hubo +23% de leche pero la grasa cayó 0,66 puntos.",
+      "broker": "",
+      "msc": "Usa la respuesta marginal (paso a paso), no la promedio vs control: el 0,69 promedio esconde que los últimos 2 kg dieron solo 0,44."
+     },
+     "links": [
+      "Coincide con Arguedas Arce 2025 (Costa Rica): quitar parte del concentrado casi no movió la leche — los últimos kilos son los más fáciles de recortar.",
+      "Ensayo hermano en seca (Teixeira 2019, misma finca): 2,5 kg de suplemento 40% PB dio +2,67 kg de leche (1,07 kg/kg) con pasto escaso — la respuesta sube cuando falta proteína en el pasto."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta leche extra dio cada kg del 3º y 4º kg de concentrado?",
+       "options": [
+        "0,44 kg",
+        "1,03 kg",
+        "2,0 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Con qué nivel de concentrado fue mayor el margen sobre alimento?",
+       "options": [
+        "2 kg/día (US$4,19/vaca/día)",
+        "4 kg/día",
+        "0 kg (solo mineral)"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Si la planta paga por grasa, ¿qué pasó con la grasa a 4 kg?",
+       "options": [
+        "Bajó de 3,86% a 3,20%",
+        "Subió a 4,5%",
+        "Sin cambio"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Concentrado 0 → 1 → 2 → 4 kg/vaca/día, Girolando en Tifton 85 en lluvias",
+      "result": "+1,03 / +1,87 / +2,76 kg de leche/día vs solo mineral; margen sobre alimento +US$0,11 / +0,16 / −0,01 por vaca/día",
+      "cost": "Suplementos US$0,36 / 0,31 / 0,28 por kg (2015); regla: compra el siguiente kg solo si cuesta menos que kg de leche marginal × precio (p. ej. 0,84 × US$0,45/L ≈ US$0,38/kg — precio de leche en Nicaragua es estimado)",
+      "confidence": "baja-media — 12 vacas, periodos de 15 días, una época; márgenes sin estadística"
+     },
+     "nicaragua": {
+      "why": "La Cruz (húmeda, pasto rara vez escaso): prueba 0 vs 1–2 kg en vacas tipo Girolando con tus precios de leche y alimento. Aposentillo: solo para lluvias; la seca es otra pregunta (pasto escaso → proteína primero, respuesta mayor)."
+     },
+     "caveat": "Las diferencias de margen son centavos por vaca al día, sin prueba estadística y a precios brasileños de 2015; buena parte de la leche extra es grasa diluida, que vale menos para quesería o pago por sólidos; cada paso también cambió el tipo de suplemento (proteico → proteico-energético → energético).",
+     "trial": "La Cruz en lluvias: 2 lotes de 8 vacas tipo Girolando, 1 kg vs 2 kg de concentrado por 30 días y luego intercambias; pesa la leche diario y manda 2 muestras de grasa por lote; compra el 2º kg solo si los litros extra × precio superan su costo."
+    },
+    {
+     "finding": "128 vacas Brahman multíparas, una temporada: IATF (benzoato + CIDR día 0; día 8 retiro + 400 UI eCG + PGF; 1 mg BE día 9; IA a 56 h), luego IA a celo (días 11–45) y toro (días 46–90). Vacas ≤90 días posparto preñaron a la IATF 58,6% (51/87) vs 34,1% (14/41) en vacas vacías >90 días arrastradas (P=0,0093, Cuadro 1); fases siguientes NS; total de la temporada 80%. Costos (Cuadro 2): programa IATF US$35,61/vaca; mantener una vaca vacía un año US$1.327,02; los autores concluyen que no es económicamente factible.",
+     "simple": "Mismo protocolo IATF, dos tipos de vaca Brahman: recién paridas 59% preñadas, vacías viejas 34%. IATF a US$36/vaca → ~US$61 por preñez vs ~US$104 en vacías (derivado). Mantener una vaca vacía un año costó US$1.327.",
+     "analogy": "Como un camión alquilado parqueado en el patio: cada mes que no carga, igual pagas la renta.",
+     "chart": {
+      "title": "Preñez a IATF: vacas Brahman recién paridas vs vacías viejas",
+      "labels": [
+       "Posparto ≤90 d",
+       "Vacías >90 d"
+      ]
+     },
+     "apply": {
+      "finca": "Mete a IATF a las recién paridas (≤90 d, CC ≥5); a una vaca vacía vieja dale una temporada con el toro y luego véndela en vez de pagarle otro protocolo.",
+      "dairy": "Cada mes vacía es un mes sin ternero ni nueva lactancia — el intervalo entre partos es la verdadera línea de producción de la lechería.",
+      "broker": "",
+      "msc": "Contraste observacional (no aleatorio) — buen ejemplo de sesgo de selección: las vacías lo están por algo."
+     },
+     "links": [
+      "Coincide con Martins 2022 (Florida): las vacas tipo Brahman rinden poco solo con IATF a ciegas (~28–37%); este hato llegó a 80% solo sumando IA a celo y toros.",
+      "Agrega el costo que faltaba en Saporitti 2016 (vaquillas, Argentina): el animal caro es la vaca vacía, no las hormonas."
+     ],
+     "quiz": [
+      {
+       "q": "¿Preñez a IATF en vacas recién paridas vs vacías viejas?",
+       "options": [
+        "58,6% vs 34,1%",
+        "34% vs 59%",
+        "Igual (~50%)"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Costo aproximado de IATF por preñez en recién paridas (US$35,61 ÷ 0,586)?",
+       "options": [
+        "~US$61",
+        "~US$300",
+        "~US$12"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué dice el paper de una vaca vacía un año?",
+       "options": [
+        "Costó US$1.327 — no es factible",
+        "Paga si pare después",
+        "No cuesta nada"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Servir temprano (≤90 d posparto) con IATF (CIDR + 400 UI eCG) y no arrastrar vacas vacías",
+      "result": "58,6% vs 34,1% preñez a IATF (+24,5 puntos); evitas US$1.327/año por vaca vacía",
+      "cost": "IATF US$35,61/vaca (hormonas, semen, IA, mano de obra) → ~US$61 vs ~US$104 por preñez a IATF (derivado)",
+      "confidence": "baja-media — observacional, 128 vacas, una temporada, un rancho; costo de vaca vacía es estimación contable"
+     },
+     "nicaragua": {
+      "why": "La Cruz (Brahman en trópico húmedo, muy parecido): usa la regla ya — servir temprano posparto y descartar vacas vacías crónicas; prueba IATF solo en vacas ≤90 d con CC ≥5. Aposentillo: programa la IATF en lluvias; la condición de la seca hunde la preñez con cualquier protocolo."
+     },
+     "caveat": "Grupos no aleatorios: las vacas vacías >90 d probablemente estaban flacas, enfermas o subfértiles, así que el 34% puede describir a la vaca, no el momento; los US$1.327 son un costo modelado, probablemente menor en Nicaragua.",
+     "trial": "Próxima temporada en La Cruz: lista de cada vaca con días desde el parto y CC; IATF solo a ≤90 d y CC ≥5; palpa a 45–60 d; costo por preñez = costo del protocolo ÷ vacas preñadas; vende las que sigan vacías tras el toro."
+    },
+    {
+     "finding": "333 vacas Angus/cruza Angus, 4 años, 2 potreros/tratamiento/año, último tercio de gestación en pastizal seco. CSM = cubos de harina de algodón 36% PB a mano 3×/semana (0,65 kg/d); SMP = autoconsumo 50% proteína animal (sangre + pluma, alta sobrepasante) + 50% mineral, 202 g/d; VAR = cubos solo en tormentas (0,04 kg/d). Cambio de peso +6 / +2 / −14 kg (P=0,01), CC +0,1 / 0,0 / −0,5 (P=0,05); preñez 95 / 94 / 94% (P=0,98); destete 252 / 253 / 253 kg. Suplemento de invierno US$16,39 / 9,19 / 3,31 por vaca; valor del ternero menos suplemento NS (P=0,19). Novillos de madres SMP tratados por enfermedad 16% vs 48/37% (P=0,03). Todas recibieron 908 g/d de cubos 55 días posparto.",
+     "simple": "200 g/día de una mezcla de proteína sobrepasante en autoconsumo mantuvo el peso y la condición igual que 650 g de cubos de algodón, al 56% del costo (US$9 vs 16/vaca). Sin suplemento perdieron 14 kg y 0,5 de CC — pero la preñez quedó en 94–95% en todas.",
+     "analogy": "Como mandar una pieza pequeña y concentrada en vez de un motor nuevo: el camión anda igual y la factura es la mitad.",
+     "chart": {
+      "title": "Costo de suplemento de invierno por vaca (misma preñez 94–95%)",
+      "labels": [
+       "Cubos de algodón 0,65 kg/d",
+       "Proteína sobrepasante autoconsumo 0,2 kg/d",
+       "Solo en tormentas"
+      ]
+     },
+     "apply": {
+      "finca": "Seca en Aposentillo: un poco de proteína-mineral en autoconsumo (limitado con sal) puede sostener la condición de vacas preñadas más barato que torta a mano — pruébalo antes de comprar toneladas.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Buen diseño de pastizal (4 años, potrero como unidad); ojo con el suplemento posparto que tuvieron todos — puede esconder efectos en preñez."
+     },
+     "links": [
+      "Coincide con Bicalho 2014 (Cerrado): el dinero del suplemento va a la época y al animal que lo necesita — aquí ganó la estrategia más barata que sostuvo la condición.",
+      "Contrasta con de Waal 1996 (Sudáfrica): donde falta de verdad un nutriente (P), suplementar subió terneros destetados; aquí vacas en CC 5 tenían margen para perder y la preñez no se movió."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto costó la mezcla de proteína sobrepasante vs cubos de algodón por vaca por invierno?",
+       "options": [
+        "US$9,19 vs 16,39",
+        "Igual",
+        "US$3,31 vs 9,19"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuánto peso perdieron las vacas casi sin suplemento?",
+       "options": [
+        "−14 kg (−0,5 CC)",
+        "−60 kg",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Dónde lo probaría R primero?",
+       "options": [
+        "Aposentillo, vacas preñadas en la seca",
+        "La Cruz en lluvias",
+        "En terneros destetados"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Proteína sobrepasante + mineral en autoconsumo 200 g/vaca/día en vez de cubos de algodón 0,65 kg/día a mano, último tercio en pasto seco",
+      "result": "Mismo peso (+2 vs +6 kg), CC, preñez (94 vs 95%) y destete (253 vs 252 kg); sin suplemento: −14 kg, −0,5 CC",
+      "cost": "US$9,19 vs 16,39 por vaca por invierno (−44%); ahorra dar de comer a mano 3×/semana (no costeado)",
+      "confidence": "media — 333 vacas, 4 años, pero solo 2 potreros/tratamiento/año; Angus en pastizal frío; todas con cubos posparto"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (seca larga, pasto seco a menudo <5% PB): prueba proteína-mineral en autoconsumo en vacas al final de la preñez — aunque allí quizá falte más proteína degradable (urea) que sobrepasante. La Cruz: no aplica, no hay bache de pasto seco."
+     },
+     "caveat": "La preñez salió igual en parte porque todas las vacas recibieron 908 g/d de harina de algodón 55 días después del parto; sin eso, cruces cebú que pierden 0,5 de CC en una seca larga del Pacífico podrían preñar tarde.",
+     "trial": "Aposentillo, últimos 90 días antes del parto: la mitad de las preñadas con proteína-mineral en autoconsumo (~200–300 g/d, limitado con sal), la otra mitad como siempre; CC al inicio y al parto; días del parto a la preñez; costo por vaca."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Sequía — palma forrajera (nopal sin espinas) para vacas lecheras en el semiárido brasileño (PT): leche/vaca, costo vs ensilaje",
+     "why": "La seca de Aposentillo se parece al Nordeste; sequía tiene 1 paper y el nopal es un forraje que R podría sembrar.",
+     "next": "Leche/vaca con vs sin nopal, % de la dieta, agua ahorrada, costo por kg MS vs ensilaje."
+    },
+    {
+     "topic": "Calidad del agua — sulfatos en el agua → ganancia diaria, consumo, polioencefalomalacia (Montana, EN)",
+     "why": "Agua tiene solo 2 papers; los pozos de Aposentillo pueden tener muchas sales/sulfatos y el sulfato es la sal que mata ganado.",
+     "next": "Ganancia y consumo según mg/L de sulfato, umbral donde empiezan las pérdidas, costo de tratar o cambiar de fuente."
+    },
+    {
+     "topic": "Bancos forrajeros — Cratylia / caña para la seca: horas de mano de obra y rentabilidad (Esparza, Pacífico de Costa Rica, ES)",
+     "why": "Mismo clima que Aposentillo; da mano de obra y retorno por ha, lo que falta para planificar la seca.",
+     "next": "t MS/ha, jornales/ha, costo por kg MS, respuesta en leche o ganancia, recuperación."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, vacas Girolando em bom pasto das águas deram +1,03 kg de leite pelo 1º kg de concentrado, +0,84 pelo 2º e só +0,44 pelo 3º–4º — o lucro chegou ao máximo com 2 kg/vaca/dia e sumiu com 4. Compre o próximo quilo só se ele custar menos que o leite extra que produz.",
+   "papers": [
+    {
+     "finding": "12 vacas Girolando (519 kg, 15 kg de leite no início) em Tifton 85 nas águas, três quadrados latinos 4×4 de 15 dias. Só mineral vs 1 kg/d proteico vs 2 kg/d proteico-energético vs 4 kg/d energético. Leite 11,97 / 13,00 / 13,84 / 14,73 kg/d (P<0,0001); resposta marginal 1,03 / 0,84 / 0,44 kg de leite por kg a mais (Tabela 4); gordura 3,86 → 3,20% (P=0,0145) e leite corrigido para gordura sem diferença. Margem sobre alimentação (leite US$0,37/L): US$4,03 / 4,14 / 4,19 / 4,02 por vaca/dia — melhor com 2 kg; preço de equilíbrio do suplemento proteico-energético (marginal 0,84 × US$0,37) US$0,31/kg.",
+     "simple": "Vacas Girolando em bom pasto das águas: 1º kg de concentrado → +1,03 kg de leite, 2º → +0,84, 3º–4º → +0,44 cada. O lucro chegou ao máximo com 2 kg/dia (US$4,19 vs 4,03/vaca/dia); com 4 kg sumiu. O leite extra veio com menos gordura.",
+     "analogy": "Como pôr gente numa sala de ordenha pequena: os dois primeiros aceleram, o quarto só atrapalha e recebe.",
+     "chart": {
+      "title": "Leite extra por kg extra de concentrado (resposta marginal)",
+      "labels": [
+       "1º kg (0→1)",
+       "2º kg (1→2)",
+       "3º–4º kg (2→4)"
+      ]
+     },
+     "apply": {
+      "finca": "Nas águas em La Cruz, teto de ~2 kg/vaca/dia de concentrado para vacas tipo Girolando em bom pasto; acima disso você compra leite com prejuízo.",
+      "dairy": "Se você paga por sólidos (gordura + proteína), concentrado alto perde: com 4 kg houve +23% de leite mas a gordura caiu 0,66 ponto.",
+      "broker": "",
+      "msc": "Use a resposta marginal (passo a passo), não a média vs controle: o 0,69 médio esconde que os últimos 2 kg deram só 0,44."
+     },
+     "links": [
+      "Concorda com Arguedas Arce 2025 (Costa Rica): tirar parte do concentrado quase não mexeu no leite — os últimos quilos são os mais fáceis de cortar.",
+      "Ensaio irmão na seca (Teixeira 2019, mesma fazenda): 2,5 kg de suplemento 40% PB deu +2,67 kg de leite (1,07 kg/kg) com pasto escasso — a resposta sobe quando falta proteína no pasto."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto leite extra deu cada kg do 3º e 4º kg de concentrado?",
+       "options": [
+        "0,44 kg",
+        "1,03 kg",
+        "2,0 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Com qual nível de concentrado a margem sobre alimentação foi maior?",
+       "options": [
+        "2 kg/dia (US$4,19/vaca/dia)",
+        "4 kg/dia",
+        "0 kg (só mineral)"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Se o laticínio paga por gordura, o que aconteceu com a gordura com 4 kg?",
+       "options": [
+        "Caiu de 3,86% para 3,20%",
+        "Subiu para 4,5%",
+        "Sem mudança"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Concentrado 0 → 1 → 2 → 4 kg/vaca/dia, Girolando em Tifton 85 nas águas",
+      "result": "+1,03 / +1,87 / +2,76 kg de leite/dia vs só mineral; margem sobre alimentação +US$0,11 / +0,16 / −0,01 por vaca/dia",
+      "cost": "Suplementos US$0,36 / 0,31 / 0,28 por kg (2015); regra: compre o próximo kg só se custar menos que kg de leite marginal × preço (ex. 0,84 × US$0,45/L ≈ US$0,38/kg — preço do leite na Nicarágua é estimativa)",
+      "confidence": "baixa-média — 12 vacas, períodos de 15 dias, uma estação; margens sem estatística"
+     },
+     "nicaragua": {
+      "why": "La Cruz (úmida, pasto raramente escasso): teste 0 vs 1–2 kg em vacas tipo Girolando com seus preços de leite e ração. Aposentillo: só nas águas; a seca é outra pergunta (pasto escasso → proteína primeiro, resposta maior)."
+     },
+     "caveat": "As diferenças de margem são centavos por vaca por dia, sem teste estatístico e a preços brasileiros de 2015; boa parte do leite extra é gordura diluída, que vale menos para queijaria ou pagamento por sólidos; cada passo também mudou o tipo de suplemento (proteico → proteico-energético → energético).",
+     "trial": "La Cruz nas águas: 2 lotes de 8 vacas tipo Girolando, 1 kg vs 2 kg de concentrado por 30 dias e depois troca; pese o leite diariamente e mande 2 amostras de gordura por lote; compre o 2º kg só se os litros extras × preço superarem o custo."
+    },
+    {
+     "finding": "128 vacas Brahman multíparas, uma estação: IATF (benzoato + CIDR dia 0; dia 8 retirada + 400 UI eCG + PGF; 1 mg BE dia 9; IA a 56 h), depois IA no cio (dias 11–45) e touro (dias 46–90). Vacas ≤90 dias pós-parto emprenharam na IATF 58,6% (51/87) vs 34,1% (14/41) nas vazias >90 dias (P=0,0093, Quadro 1); fases seguintes NS; total da estação 80%. Custos (Quadro 2): programa IATF US$35,61/vaca; manter uma vaca vazia um ano US$1.327,02; os autores concluem que não é economicamente viável.",
+     "simple": "Mesmo protocolo de IATF, dois tipos de vaca Brahman: recém-paridas 59% prenhes, vazias antigas 34%. IATF a US$36/vaca → ~US$61 por prenhez vs ~US$104 nas vazias (derivado). Manter uma vaca vazia um ano custou US$1.327.",
+     "analogy": "Como um caminhão alugado parado no pátio: cada mês sem carga você paga o aluguel igual.",
+     "chart": {
+      "title": "Prenhez na IATF: vacas Brahman recém-paridas vs vazias antigas",
+      "labels": [
+       "Pós-parto ≤90 d",
+       "Vazias >90 d"
+      ]
+     },
+     "apply": {
+      "finca": "Coloque na IATF as recém-paridas (≤90 d, ECC ≥5); a vaca vazia antiga ganha uma estação com o touro e depois é vendida, em vez de pagar outro protocolo.",
+      "dairy": "Cada mês vazia é um mês sem bezerro nem nova lactação — o intervalo entre partos é a verdadeira linha de produção do laticínio.",
+      "broker": "",
+      "msc": "Contraste observacional (não aleatório) — bom exemplo de viés de seleção: as vazias estão vazias por algum motivo."
+     },
+     "links": [
+      "Concorda com Martins 2022 (Flórida): vacas tipo Brahman rendem pouco só com IATF às cegas (~28–37%); este rebanho chegou a 80% só somando IA no cio e touros.",
+      "Acrescenta o custo que faltava em Saporitti 2016 (novilhas, Argentina): o animal caro é a vaca vazia, não os hormônios."
+     ],
+     "quiz": [
+      {
+       "q": "Prenhez na IATF em recém-paridas vs vazias antigas?",
+       "options": [
+        "58,6% vs 34,1%",
+        "34% vs 59%",
+        "Igual (~50%)"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Custo aproximado de IATF por prenhez nas recém-paridas (US$35,61 ÷ 0,586)?",
+       "options": [
+        "~US$61",
+        "~US$300",
+        "~US$12"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que o artigo diz de uma vaca vazia por um ano?",
+       "options": [
+        "Custou US$1.327 — não é viável",
+        "Compensa se parir depois",
+        "Não custa nada"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Servir cedo (≤90 d pós-parto) com IATF (CIDR + 400 UI eCG) e não carregar vacas vazias",
+      "result": "58,6% vs 34,1% de prenhez na IATF (+24,5 pontos); evita US$1.327/ano por vaca vazia",
+      "cost": "IATF US$35,61/vaca (hormônios, sêmen, IA, mão de obra) → ~US$61 vs ~US$104 por prenhez na IATF (derivado)",
+      "confidence": "baixa-média — observacional, 128 vacas, uma estação, uma fazenda; custo da vaca vazia é estimativa contábil"
+     },
+     "nicaragua": {
+      "why": "La Cruz (Brahman no trópico úmido, muito parecido): use a regra já — servir cedo no pós-parto e descartar vazias crônicas; teste IATF só em vacas ≤90 d com ECC ≥5. Aposentillo: faça a IATF nas águas; a condição da seca derruba a prenhez com qualquer protocolo."
+     },
+     "caveat": "Grupos não aleatórios: as vazias >90 d provavelmente estavam magras, doentes ou subférteis, então os 34% podem descrever a vaca, não o momento; os US$1.327 são custo modelado, provavelmente menor na Nicarágua.",
+     "trial": "Próxima estação em La Cruz: lista de cada vaca com dias desde o parto e ECC; IATF só ≤90 d e ECC ≥5; palpe aos 45–60 d; custo por prenhez = custo do protocolo ÷ vacas prenhes; venda as que continuarem vazias após o touro."
+    },
+    {
+     "finding": "333 vacas Angus/cruza Angus, 4 anos, 2 pastos/tratamento/ano, terço final da gestação em pasto seco. CSM = cubos de farelo de algodão 36% PB no cocho 3×/semana (0,65 kg/d); SMP = autoconsumo 50% proteína animal (sangue + pena, alta passante) + 50% mineral, 202 g/d; VAR = cubos só em tempestades (0,04 kg/d). Variação de peso +6 / +2 / −14 kg (P=0,01), ECC +0,1 / 0,0 / −0,5 (P=0,05); prenhez 95 / 94 / 94% (P=0,98); desmama 252 / 253 / 253 kg. Suplemento de inverno US$16,39 / 9,19 / 3,31 por vaca; valor do bezerro menos suplemento NS (P=0,19). Novilhos de mães SMP tratados por doença 16% vs 48/37% (P=0,03). Todas receberam 908 g/d de cubos 55 dias pós-parto.",
+     "simple": "200 g/dia de uma mistura de proteína passante em autoconsumo manteve peso e condição igual a 650 g de cubos de algodão, a 56% do custo (US$9 vs 16/vaca). Sem suplemento perderam 14 kg e 0,5 de ECC — mas a prenhez ficou em 94–95% em todas.",
+     "analogy": "Como mandar uma peça pequena e concentrada em vez de um motor novo: o caminhão anda igual e a conta é a metade.",
+     "chart": {
+      "title": "Custo do suplemento de inverno por vaca (mesma prenhez 94–95%)",
+      "labels": [
+       "Cubos de algodão 0,65 kg/d",
+       "Proteína passante autoconsumo 0,2 kg/d",
+       "Só em tempestades"
+      ]
+     },
+     "apply": {
+      "finca": "Seca em Aposentillo: um pouco de proteinado-mineral em autoconsumo (limitado com sal) pode segurar a condição das vacas prenhes mais barato que torta no cocho — teste antes de comprar toneladas.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Bom desenho de pastagem (4 anos, pasto como unidade); atenção ao suplemento pós-parto que todas receberam — pode esconder efeitos na prenhez."
+     },
+     "links": [
+      "Concorda com Bicalho 2014 (Cerrado): o dinheiro do suplemento vai para a estação e o animal que precisam — aqui ganhou a estratégia mais barata que segurou a condição.",
+      "Contrasta com de Waal 1996 (África do Sul): onde falta de verdade um nutriente (P), suplementar aumentou bezerros desmamados; aqui vacas com ECC 5 tinham margem para perder e a prenhez não mudou."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto custou a mistura de proteína passante vs cubos de algodão por vaca por inverno?",
+       "options": [
+        "US$9,19 vs 16,39",
+        "Igual",
+        "US$3,31 vs 9,19"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quanto peso perderam as vacas quase sem suplemento?",
+       "options": [
+        "−14 kg (−0,5 ECC)",
+        "−60 kg",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Onde R testaria primeiro?",
+       "options": [
+        "Aposentillo, vacas prenhes na seca",
+        "La Cruz nas águas",
+        "Em bezerros desmamados"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Proteína passante + mineral em autoconsumo 200 g/vaca/dia em vez de cubos de algodão 0,65 kg/dia no cocho, terço final em pasto seco",
+      "result": "Mesmo peso (+2 vs +6 kg), ECC, prenhez (94 vs 95%) e desmama (253 vs 252 kg); sem suplemento: −14 kg, −0,5 ECC",
+      "cost": "US$9,19 vs 16,39 por vaca por inverno (−44%); economiza trato manual 3×/semana (não custeado)",
+      "confidence": "média — 333 vacas, 4 anos, mas só 2 pastos/tratamento/ano; Angus em pastagem fria; todas com cubos pós-parto"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (seca longa, pasto seco muitas vezes <5% PB): teste proteinado-mineral em autoconsumo em vacas no fim da prenhez — mas lá talvez falte mais proteína degradável (ureia) do que passante. La Cruz: não se aplica, sem vazio de pasto seco."
+     },
+     "caveat": "A prenhez saiu igual em parte porque todas as vacas receberam 908 g/d de farelo de algodão por 55 dias após o parto; sem isso, cruzadas zebu que perdem 0,5 de ECC numa seca longa do Pacífico podem emprenhar tarde.",
+     "trial": "Aposentillo, últimos 90 dias antes do parto: metade das prenhes com proteinado-mineral em autoconsumo (~200–300 g/d, limitado com sal), metade como sempre; ECC no início e no parto; dias do parto à prenhez; custo por vaca."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Seca — palma forrageira para vacas leiteiras no semiárido (PT): leite/vaca, custo vs silagem",
+     "why": "A seca de Aposentillo parece o Nordeste; seca tem 1 artigo e a palma é um volumoso que R poderia plantar.",
+     "next": "Leite/vaca com vs sem palma, % da dieta, água economizada, custo por kg MS vs silagem."
+    },
+    {
+     "topic": "Qualidade da água — sulfato na água → ganho diário, consumo, polioencefalomalácia (Montana, EN)",
+     "why": "Água tem só 2 artigos; os poços de Aposentillo podem ter muitos sais/sulfato e o sulfato é o sal que mata gado.",
+     "next": "Ganho e consumo por mg/L de sulfato, limite onde começam as perdas, custo de tratar ou trocar a fonte."
+    },
+    {
+     "topic": "Bancos de forragem — Cratylia / cana para a seca: horas de mão de obra e rentabilidade (Esparza, Pacífico da Costa Rica, ES)",
+     "why": "Mesmo clima de Aposentillo; dá mão de obra e retorno por ha, o que falta para planejar a seca.",
+     "next": "t MS/ha, diárias/ha, custo por kg MS, resposta em leite ou ganho, retorno."
+    }
+   ]
+  }
+ }
+}

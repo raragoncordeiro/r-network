@@ -1,6 +1,28 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "hook": "Hey R, Girolando cows on good rainy-season grass gave +1.03 kg milk for the 1st kg of concentrate, +0.84 for the 2nd and only +0.44 for the 3rd–4th — profit peaked at 2 kg/cow/day and was gone at 4. Buy the next kilo only if its price is below the extra milk it makes.",
+   "tr": {
+    "es": {
+     "hook": "Hola R, vacas Girolando en buen pasto de lluvias dieron +1,03 kg de leche por el 1er kg de concentrado, +0,84 por el 2º y solo +0,44 por el 3º–4º — la ganancia tocó techo en 2 kg/vaca/día y desapareció en 4. Compra el siguiente kilo solo si cuesta menos que la leche extra que produce."
+    },
+    "pt": {
+     "hook": "Oi R, vacas Girolando em bom pasto das águas deram +1,03 kg de leite pelo 1º kg de concentrado, +0,84 pelo 2º e só +0,44 pelo 3º–4º — o lucro chegou ao máximo com 2 kg/vaca/dia e sumiu com 4. Compre o próximo quilo só se ele custar menos que o leite extra que produz."
+    }
+   },
+   "topics": [
+    "dairy yield",
+    "reproduction",
+    "supplementation"
+   ],
+   "regions": [
+    "Brazil – tropical",
+    "Mexico",
+    "US Southwest – New Mexico"
+   ]
+  },
+  {
    "date": "2026-12-10",
    "hook": "Hey R, across 910 cows and 933 calves over 3 years in Brazil, deworming the cows before calving changed nothing, but one long-acting ivermectin dose to calves at 3–5 months gave ~7 kg more at weaning (P<0.0001). Spend the dewormer on calves, not cows — and test it at La Cruz first.",
    "tr": {
