@@ -92,6 +92,15 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Drywood termites (West Indian, Cryptotermes brevis — native range coastal Peru/Chile, now pantropical): infest wood shielded from rain and furniture, prefer sapwood; signs = kick-out holes ~1–2 mm and hexagonal pellets; colonies make alates at ~5 yrs and live >10 yrs; borate spray/foam on raw wood listed as preventive; isolated items (a door) can be removed/replaced. [UF/IFAS IN236]
 - Fasteners: Simpson rates 316/304 stainless, copper, silicon bronze and hot-dip galvanized (Class C) as highly effective; 316 is best for salt marine air; never mix hot-dip galvanized fasteners with stainless connectors (galvanic). [Simpson Strong-Tie, Keep Corrosion in Check]
 
+## Furniture
+- Correction 2026-12-11: Caribbean-site furniture EMC target is ~17–20% (Purdue table at Bluefields-type 84–90% RH), not ~14–17% as lesson 2026-12-02 estimated; Pacific stays ~12–15%. (estimates)
+- Frame joint ranking (Uysal 2024, BioResources 19(3); beech, static lab): moment capacity mortise-and-tenon 204 Nm, glued 10 mm dowel 154, glued staples 104–121, non-glued staples 77–90; in a 3-seat sofa frame (450 N back posts, 1350 N rails, 1000 N arms) reliability M&T/dowel >99.99% vs non-glued staples 66–87%. Gluing staples adds 34–56%. Use as a ranking, not absolute numbers for tropical woods. [bioresources.cnr.ncsu.edu]
+- GSA upholstered-furniture test FNAE 80-214 (Eckelman & Erdil, Purdue FNR-176): cyclic loads at 20 cycles/min, 25,000 cycles per level, rated by highest level passed; medium-duty acceptance e.g. seat 250+125 lb, side load on arms 150 lb, front-to-back on back leg 200 lb, side load on legs 250 lb. Gives a target for a prototype test. [extension.purdue.edu FNR-176]
+- Bolt-and-nut corner connectors (Chen et al. 2022, beech): 4,390 N max bending vs 1,920 N for a plug-reinforced M&T, stiffness 113 vs 73.6 N/mm (~1.5×). Knock-down bolts = stronger and re-tightenable after a wet season. [BioResources 17(2)]
+- Corner blocks: short (5–8 cm / 2–3 in), grain oriented like the part they're glued to, rub-glued with an occasional screw; short blocks are less affected by wood movement than long screws. No quantitative strength data found yet. [Garrett Hack, FWW #176]
+- West Indian drywood termite 'is prone to attack small furniture' and is easily transported with it; signs = 1–2 mm kick-out holes, six-sided barrel pellets, blistered surface, hollow sound. Small infestations (furniture, frames) → local non-repellent injections/foams; whole-structure heat ~50–65°C; UC IPM: 120°F (49°C) core for ≥33 min; home-use products not effective on whole infestations. [UF/IFAS IG098; UC IPM 7440]
+- Jepara, Indonesia (~12,000 furniture SMEs): air-dried stock 18% to >30% MC vs kiln 6–16% (target 8–12% for export) → warping and cracked joints; outdoor furniture adhesives isocyanate/resorcinol, PVAc/UF indoor only (from summary of the ACIAR report — verify full text). [ACIAR FST/2006/117]
+
 ## Regional techniques (by country)
 | Country / region | Technique | Why it works | Fit for Nicaragua |
 |---|---|---|---|
@@ -110,6 +119,8 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 | Germany (7 outdoor exposure sites, 1986–2016; Orlowsky et al. 2020) | 30-yr outdoor exposure of silane/siloxane-treated sandstone, re-tested at 2, 24, 30 yrs | Gives real-world service life of water repellents instead of lab claims | Adapt — use as evidence that sealers are a 2–5 yr maintenance item; recheck yearly by drop test |
 | Italy (Naples, Neapolitan Yellow Tuff) | City built of soft porous tuff (~46% porosity) | Easy to cut, light; but wet/dry strength 0.63 (Heap 2018) | Adapt — cantera only above a dense plinth, under eaves; never in footings |
 | Spain (Canary Islands ignimbrites) | Volcanic ignimbrite façades in salt-laden coastal air | Tested: 60 salt-mist cycles cut most properties 5–30% (Valido 2023) | Adapt — Aposentillo: dense stone seaward, test absorption, no beach sand |
+| Nicaragua (Masaya) | Solid-wood rocking chair with hand-woven cord seat and back (MasayaCo: reforested teak + polyester cord, indoor/covered use) | No foam to hold water; air on both sides of the body; light, repairable | Build — veranda seating at both sites; keep under roof (cord fades in sun) |
+| Indonesia (Jepara) | Teak/mahogany furniture cluster; kiln drying to ≤10% MC + proper stacking cut drying defects ~30% per batch (ACIAR summary) | Shows that drying control, not species, decides warping and joint cracks | Adapt — dry to site EMC (12–17%), not export 8–12% |
 
 ## Open questions to research next
 - Which RNC-07 seismic zone are Aposentillo and La Cruz de Río Grande in (map figure)? Soil type at each site?
@@ -142,3 +153,6 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Local pozzolans (volcanic ash/pumice from Nicaragua's Pacific volcanoes) for lime mortar — any tests?
 - Salt-crystallisation (EN 12370) results for Central American tuffs; does cantera with ~7% vs ~16% absorption behave differently in coastal air?
 - Delivered price of dense stone (basalt) vs reinforced-concrete plinth at La Cruz de Río Grande.
+- Quantitative strength of glued corner blocks in sofa/seat frames (Eckelman/Purdue publications?), and of drawbored M&T in tropical hardwoods (teak, guanacaste, cedro) after humid cycling.
+- Local price of hardwood dowels, 316 stainless bolts/threaded inserts and polyester cord in Nicaragua; price of a Masaya-made sofa frame (cedro vs teak).
+- How long a Masaya-style woven seat (polyester/nylon cord) lasts under a veranda roof at 12°N; UV-stable cord options.

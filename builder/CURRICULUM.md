@@ -1,12 +1,12 @@
 # Curriculum — one theme per week, daily lessons go deeper each cycle
 
-Current week: **3** (starts Sat 2026-12-12)
+Current week: **3** (started early: first daily 2026-12-11)
 
 | Week | Theme | Daily lesson ideas | Status |
 |---|---|---|---|
 | 1 | Wood: doors & furniture | Door treatment & sealing → Nicaraguan species → drying → joinery that survives humidity → finishes | ✅ done (weekly 2026-12-04) |
 | 2 | Stone & rock | Dry-stone walls → stone plinths → lime mortar → stone floors → sealing | ✅ done (weekly 2026-12-11; dailies 2026-12-04/05/07/08/09/10) |
-| 3 | Tropical furniture | Couch frame → outdoor table → beds → shelving → fabrics that resist mold | ▶ current |
+| 3 | Tropical furniture | Couch frame → outdoor table → beds → shelving → fabrics that resist mold | ▶ current (couch frame 2026-12-11) |
 | 4 | Roofs & ventilation | Pitch for heavy rain → overhangs → insulation under zinc → high vents → gutters | |
 | 5 | Lot layout & house form | Sun/wind orientation → L-shaped & courtyard plans → zones → avoiding McMansions | |
 | 6 | Master architects | Bawa, Kéré, Laurie Baker, Lelé, Severiano Porto, Lina Bo Bardi — what to steal | |

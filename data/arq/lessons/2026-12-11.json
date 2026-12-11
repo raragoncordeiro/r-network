@@ -1,0 +1,643 @@
+{
+ "id": "2026-12-11",
+ "date": "2026-12-11",
+ "week": 3,
+ "theme": "Tropical furniture",
+ "title": "Don't staple your sofa: build it like a door — pegged joints, an open belly and legs off the floor",
+ "hook": "Hey Ricardo, in a three-seat sofa test a mortise-and-tenon joint held 204 Nm while a non-glued staple joint held only 77–90 Nm, with 66–87% reliability vs over 99.99% (Uysal 2024). Build it like a door — pegs, glued dowels, corner blocks and an open underside — and your sofa lasts decades instead of creaking by the second rainy season.",
+ "hotspots": [
+  "couch",
+  "outdoor-furniture",
+  "termites-mold"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "A staple joint is half a joint",
+   "text": "Uysal (2024) built T-joints in beech and calculated them inside a real three-seat sofa frame (650×920×1820 mm) loaded with 450 N on the back posts, 1350 N on the rails and 1000 N on the arms. Average moment capacity: mortise-and-tenon 204 Nm, glued dowel 154 Nm, glued staples 104–121 Nm, non-glued staples 77–90 Nm. Reliability in the frame: M&T and dowel over 99.99%; non-glued staples only 66–87%. Glue alone lifted staple joints 34–56%. Many cheap store sofas are stapled — a big reason they creak early (estimate, workshop observation). Caveat (The Skeptic): beech, dry lab, static load — use it as a ranking, not a promise for tropical wood.",
+   "sources": [
+    {
+     "t": "Uysal 2024 — Reliability measurements of furniture frames with selected joint types (BioResources 19(3))",
+     "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2024/07/BioRes_19_3_6120_Uysal_Reliability_Measurement_Furnitur_Frame_Joint_Types_23680.pdf"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Dowels + glue + corner blocks on every frame joint",
+   "text": "Tell the carpenter: no staples or nails in the frame — staples are for fabric only. Every rail-to-post joint gets two glued hardwood dowels (Uysal used 10 mm grooved dowels, 25 mm deep), and every inside corner under the seat gets a glued corner block. Garrett Hack (Fine Woodworking) keeps blocks short (5–8 cm / 2–3 in) and orients their grain like the piece they're glued to, so wood movement doesn't pop them. Use exterior-class glue: D3 (Pegaforte D3 at SINSA, C$1,264.01) or Titebond III (ANSI Type I, ~US$35.99/gal US retail). For a 3-seat frame with ~16 joints that's maybe 40 dowels and half a litre of glue (estimate).",
+   "roi": {
+    "cost": "≈C$600–1,200 extra per sofa in dowels, glue and 2 hours of labour (estimate)",
+    "result": "Joint capacity ≈1.7–2× a stapled joint (154 vs 77–90 Nm, Uysal 2024)",
+    "avoid": "Wobbly, creaking frames that split at the back post in 2–3 years (estimate)",
+    "standout": 2,
+    "verdict": "Always do it"
+   },
+   "sources": [
+    {
+     "t": "Uysal 2024 — Reliability measurements of furniture frames with selected joint types (BioResources 19(3))",
+     "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2024/07/BioRes_19_3_6120_Uysal_Reliability_Measurement_Furnitur_Frame_Joint_Types_23680.pdf"
+    },
+    {
+     "t": "Garrett Hack — Fortify your joinery (Fine Woodworking #176)",
+     "u": "https://www.finewoodworking.com/2005/03/01/fortify-your-joinery"
+    },
+    {
+     "t": "SINSA — Pegaforte D3 exterior wood glue (Sur), C$1,264.01",
+     "u": "https://www.sinsa.com.ni/adhesivo-para-madera-exterior-pegaforte-d3-amarillo-100698258/p"
+    },
+    {
+     "t": "Woodcraft — Titebond III prices (1 gallon US$35.99)",
+     "u": "https://www.woodcraft.com/products/titebond-iii-waterproof-glue-16-oz"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Heartwood + pegged mortise-and-tenon + stainless knock-down bolts",
+   "text": "For the beach-house sofa, pay for the joint the furniture industry skips: mortise-and-tenon at the three joints that carry the most moment (back post to seat rail, arm to front post, back rail to back post), pegged (drawbored) so it holds even if the glue fails in heat — the MINED Nicaragua furniture manual already teaches caja y espiga with espiches. Make the back a separate unit bolted to the seat with bolts and nuts: Chen et al. (2022) measured a bolt-and-nut corner joint at 4,390 N vs 1,920 N for a plug-reinforced M&T, ~1.5× stiffer — and bolts can be retightened after the first rainy season. Near the sea use 316 stainless (Simpson: salt spray drops sharply 90–900 m from shore). Wood: heartwood only, dried to the room's EMC (~12–15% Pacific, ~17–20% Caribbean, estimates from the Purdue EMC table).",
+   "roi": {
+    "cost": "≈1.5–2× the labour of a dowelled frame + C$1,500–3,000 in 316 bolts and teak/guanacaste heartwood premium (estimate)",
+    "result": "Highest-capacity joint in the test (204 Nm) + a frame that can be tightened, moved and repaired",
+    "avoid": "A sofa that racks loose after two wet seasons and can't be fixed without rebuilding (estimate)",
+    "standout": 3,
+    "verdict": "Do it for the main house"
+   },
+   "sources": [
+    {
+     "t": "Uysal 2024 — Reliability measurements of furniture frames with selected joint types (BioResources 19(3))",
+     "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2024/07/BioRes_19_3_6120_Uysal_Reliability_Measurement_Furnitur_Frame_Joint_Types_23680.pdf"
+    },
+    {
+     "t": "Chen et al. 2022 — Design and evaluation of 3D corner joints in wooden furniture frames (BioResources 17(2))",
+     "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2022/02/BioRes_17_2_2143_Chen_XH_19697_Design_Evaluation_3D_Corner_Joints_Wood_Furniture_Frames.pdf"
+    },
+    {
+     "t": "MINED Nicaragua — Manual de muebles de madera (caja y espiga, espiches)",
+     "u": "https://www.mined.gob.ni/biblioteca/wp-content/uploads/2025/10/1Manual-de-Muebles-de-Madera.pdf"
+    },
+    {
+     "t": "Simpson Strong-Tie — Corrosion in coastal environments",
+     "u": "https://seblog.strongtie.com/2012/08/corrosion-in-coastal-environments/"
+    },
+    {
+     "t": "Purdue FNR-403-W — Wood and moisture (EMC table)",
+     "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "The closed box: particleboard deck, hidden sapwood, wet wood",
+   "text": "The classic tropical sofa failure isn't the fabric — it's what you can't see. A closed bottom and a particleboard deck trap humid air under the cushion and hide insects. UF/IFAS warns that the West Indian drywood termite 'is prone to attack small furniture' and 'is easily transported' with it; look for 1–2 mm kick-out holes and six-sided, sand-like pellets. Sapwood is their favourite (see lesson 2026-12-01-2). And wet wood: in Jepara, Indonesia — 12,000 furniture workshops — ACIAR found air-dried stock at 18% to over 30% moisture, the main cause of warping and cracked joints. Build open: slatted deck, no dust cover, legs off the floor, so you can see and smell trouble.",
+   "sources": [
+    {
+     "t": "UF/IFAS EDIS IG098 — Drywood termites",
+     "u": "https://edis.ifas.ufl.edu/publication/IG098"
+    },
+    {
+     "t": "UC IPM Pest Note 7440 — Drywood termites",
+     "u": "https://ipm.ucanr.edu/home-and-landscape/drywood-termites/"
+    },
+    {
+     "t": "ACIAR FST/2006/117 final report — Jepara (Indonesia) furniture industry",
+     "u": "https://aciar.gov.au/sites/default/files/project-page-docs/final_report_fst.2006.117.pdf"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "Masaya already solved half of this",
+   "text": "Nicaragua's own Masaya rocking chair is the tropical sofa logic in one piece: a solid-wood frame with a hand-woven cord seat and back — no foam to rot, air on both sides of your body. MasayaCo builds them from reforested teak with polyester cord ('#10 V-braid'), rated for indoor or covered areas. Steal the idea for the veranda sofa: a woven or slatted seat and back on a pegged frame, with thin removable cushions you bring in when the rains start.",
+   "sources": [
+    {
+     "t": "MasayaCo — Rocking chairs, the art of rocking (Masaya, Nicaragua)",
+     "u": "https://www.masayaco.com/blogs/sustainable-home-journal/masayaco-rocking-chairs-the-art-of-rocking"
+    },
+    {
+     "t": "MasayaCo — Masaya rocking chair spec sheet (solid wood + polyester cord)",
+     "u": "https://cdn.shopify.com/s/files/1/1026/2987/files/5016_Masaya_Rocking_Chair___San_Geronimo_Pattern_B2C.pdf"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Laurel or pine frame (heartwood edges only), glued dowels + corner blocks at every joint, slatted seat, borate on all hidden faces, legs 10 cm (estimate). Fine for worker houses.",
+  "smart": "Cedro or guanacaste heartwood, M&T at the 3 big-moment joints + dowels elsewhere, D3 glue, bolted-on back, open underside, legs 10–15 cm, pigmented finish (estimate).",
+  "premium": "Teak heartwood, drawbored M&T throughout, 316 stainless bolts with threaded inserts, woven Masaya-style seat/back, removable acrylic-fabric cushions."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Dry season lets wood reach ~12–15% EMC (estimate); dowel/M&T frames hold well. Near the beach, use 316 stainless bolts only and keep the sofa under the veranda roof, out of salt spray and sun."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Air at ~84–90% RH keeps wood near 17–20% EMC (estimate) — build only with wood stabilised on site for weeks, borate every hidden face, open slatted deck, legs ≥15 cm, and pegs so joints don't depend on glue. Cushions must be removable and stored dry in the wettest months."
+  }
+ },
+ "safety": "Not structural, but: (1) Hurricanes — veranda furniture becomes a projectile; bring it inside or tie it down before a storm warning (Caribbean side especially). (2) Earthquakes — don't hang shelves or heavy frames above a sofa. (3) Termite fumigation and injected termiticides are for licensed applicators (UC IPM: home-use products are not effective for whole infestations); borate solutions: gloves and eye protection. (4) Dust from teak and tropical hardwoods irritates lungs and skin — mask when sanding. (5) The Skeptic's point: tropical heat can soften ordinary glue, so peg the critical joints — never let a sofa depend on glue alone.",
+ "steps": [
+  "Measure wood moisture before cutting: stack boards under the site roof with spacers until the meter reads steady near the room's EMC for about 2 weeks (~12–15% Pacific, ~17–20% Caribbean — all estimates).",
+  "Reject sapwood (pale edges) and any board with 1–2 mm holes or sand-like pellets.",
+  "Cut M&T at back-post/seat-rail, arm/front-post and back-rail/back-post; mortise about ⅔ of the part's width deep (estimate, following MINED manual guidance), fit snug — no gap filled with glue.",
+  "Drawbore and peg those joints with heartwood pegs; dowel (2 × 10 mm) every other rail joint.",
+  "Borate-treat all hidden faces before assembly; let dry; then glue with D3/Type I glue and clamp.",
+  "Glue and screw corner blocks (5–8 cm, grain matching the rail) inside every seat corner.",
+  "Fit a slatted seat deck with gaps, no closed dust cover, legs 10–15 cm (estimate); bolt the back on with 316 stainless near the sea.",
+  "Prototype test: two adults sit and rock side to side and front to back for 5 minutes; any creak = fix that joint before building more (crew rule, estimate)."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\">\n<text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">Sofa frame built like a door (front view)</text>\n<rect x=\"60\" y=\"40\" width=\"14\" height=\"120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<rect x=\"286\" y=\"40\" width=\"14\" height=\"120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<rect x=\"74\" y=\"40\" width=\"212\" height=\"10\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/>\n<rect x=\"74\" y=\"118\" width=\"212\" height=\"16\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<line x1=\"95\" y1=\"110\" x2=\"95\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"125\" y1=\"110\" x2=\"125\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"155\" y1=\"110\" x2=\"155\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"185\" y1=\"110\" x2=\"185\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"215\" y1=\"110\" x2=\"215\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"245\" y1=\"110\" x2=\"245\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"270\" y1=\"110\" x2=\"270\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<rect x=\"80\" y=\"104\" width=\"200\" height=\"6\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n<polygon points=\"74,134 90,134 74,150\" fill=\"#d9774a\" opacity=\"0.9\"/>\n<polygon points=\"286,134 270,134 286,150\" fill=\"#d9774a\" opacity=\"0.9\"/>\n<rect x=\"66\" y=\"122\" width=\"22\" height=\"8\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/>\n<rect x=\"272\" y=\"122\" width=\"22\" height=\"8\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/>\n<line x1=\"60\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#ecebe4\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/>\n<line x1=\"310\" y1=\"160\" x2=\"310\" y2=\"185\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<line x1=\"305\" y1=\"160\" x2=\"315\" y2=\"160\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<line x1=\"305\" y1=\"185\" x2=\"315\" y2=\"185\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<text x=\"316\" y=\"170\" fill=\"#6fbf73\" font-size=\"8\">legs</text>\n<text x=\"316\" y=\"180\" fill=\"#6fbf73\" font-size=\"8\">10–15 cm*</text>\n<text x=\"180\" y=\"34\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">back rail</text>\n<text x=\"180\" y=\"98\" fill=\"#6fbf73\" font-size=\"8.5\" text-anchor=\"middle\">slats with gaps — air under the cushion</text>\n<text x=\"180\" y=\"130\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">seat rail</text>\n<text x=\"8\" y=\"100\" fill=\"#d9774a\" font-size=\"8\">M&amp;T +</text>\n<text x=\"8\" y=\"110\" fill=\"#d9774a\" font-size=\"8\">peg</text>\n<text x=\"96\" y=\"148\" fill=\"#d9774a\" font-size=\"8\">glued corner block</text>\n<text x=\"180\" y=\"176\" fill=\"#6fbf73\" font-size=\"8.5\" text-anchor=\"middle\">open underside: no closed bottom, easy to inspect</text>\n<text x=\"180\" y=\"202\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">Uysal 2024 (beech): M&amp;T 204 Nm · dowel 154 · glued staple 104–121</text>\n<text x=\"180\" y=\"214\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">non-glued staple 77–90 Nm      *estimate</text>\n</svg>",
+ "videos": [
+  {
+   "t": "Así se fabrica la estructura de un sofá PROFESIONAL (clase completa)",
+   "u": "https://www.youtube.com/watch?v=snUcSjeOsr4"
+  },
+  {
+   "t": "Cómo hacer la estructura de un sofá de madera paso a paso",
+   "u": "https://www.youtube.com/watch?v=JlsZqbXBnrk"
+  },
+  {
+   "t": "Así se hace un sofá: el ensamblaje de madera",
+   "u": "https://www.youtube.com/watch?v=Lqei2GfDFx8"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Uysal 2024 — Reliability measurements of furniture frames with selected joint types (BioResources 19(3))",
+   "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2024/07/BioRes_19_3_6120_Uysal_Reliability_Measurement_Furnitur_Frame_Joint_Types_23680.pdf"
+  },
+  {
+   "t": "Eckelman & Erdil — GSA Upholstered Furniture Test Method FNAE 80-214 (Purdue FNR-176)",
+   "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR-176.pdf"
+  },
+  {
+   "t": "MINED Nicaragua — Manual de muebles de madera (caja y espiga, espiches)",
+   "u": "https://www.mined.gob.ni/biblioteca/wp-content/uploads/2025/10/1Manual-de-Muebles-de-Madera.pdf"
+  }
+ ],
+ "crew_es": [
+  "Nada de grapas ni clavos en el marco. Las grapas solo para la tela.",
+  "Mide la humedad de la madera antes de cortar. Si está mojada, no se corta.",
+  "Bota la albura (orilla clara) y cualquier tabla con hoyitos o polvito.",
+  "Caja y espiga con clavija en las uniones del respaldo y los brazos. Que entre justa, no rellenes con cola.",
+  "Dos tarugos de 10 mm con cola en las demás uniones.",
+  "Taco esquinero encolado y atornillado en cada esquina del asiento.",
+  "Bórax en todas las caras escondidas antes de armar. Usa guantes.",
+  "Fondo abierto, tablillas con espacio y patas de 10–15 cm. Después que dos personas se sienten y se mezan: si cruje, se arregla."
+ ],
+ "materials": [
+  {
+   "name": "Hardwood dowels 10 mm (grooved)",
+   "cost": "Price not found in Nicaragua; ≈C$5–15 each or shop-made from offcuts (estimate)",
+   "life": "As long as the frame if heartwood and glued",
+   "use": "Every secondary rail joint, 2 per joint"
+  },
+  {
+   "name": "Exterior glue D3 / Type I (Pegaforte D3, Titebond III)",
+   "cost": "Pegaforte D3 C$1,264.01 (SINSA, size not shown); Titebond III ~US$35.99/gal (US retail)",
+   "life": "Good indoors and under roof; creeps under heat and constant wetting (USDA FPL)",
+   "use": "All glued joints and corner blocks — never the only thing holding a joint"
+  },
+  {
+   "name": "316 stainless bolts + nuts / threaded inserts",
+   "cost": "Not priced locally yet; stainless 5–10× galvanized (Simpson)",
+   "life": "Decades in salt air",
+   "use": "Bolted-on back and arms, beach house"
+  },
+  {
+   "name": "Heartwood teak / guanacaste / cedro",
+   "cost": "See COSTS.md (local price per pulgada still open)",
+   "life": "Teak Class 1 above ground; cedro moderate; guanacaste resists drywood termites (sources in lesson 2026-12-01-2)",
+   "use": "All frame parts; pegs from straight-grained offcuts"
+  },
+  {
+   "name": "Polyester or nylon cord (Masaya-style weave)",
+   "cost": "Not priced locally (estimate: cheaper than foam + fabric)",
+   "life": "Colours fade with sun (MasayaCo sheet); keep under roof",
+   "use": "Veranda seat and back instead of foam cushions"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/5469/8867558697_98c4e8a132_b.jpg",
+   "page": "https://www.flickr.com/photos/60593710@N06/8867558697",
+   "author": "Newsy Preservation Paris",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A mortise-and-tenon joint: the tenon's shoulders resist the racking a sofa back takes every time someone leans back — the joint type that scored highest (204 Nm) in the sofa-frame test."
+  },
+  {
+   "src": "https://live.staticflickr.com/4064/4646523746_04599949ba_b.jpg",
+   "page": "https://www.flickr.com/photos/85638163@N00/4646523746",
+   "author": "Sh4rp_i",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Pocket-hole screws: fast, but end-grain screw joints are the weak link in a seat frame — use them only where nothing pries the joint open."
+  },
+  {
+   "src": "https://live.staticflickr.com/3897/14802965103_f1b8530439_b.jpg",
+   "page": "https://www.flickr.com/photos/internetarchivebookimages/14802965103",
+   "author": "Internet Archive Book Images (from P. Nicholson, Mechanical Exercises, 1812)",
+   "license": "No known copyright restrictions (Flickr Commons)",
+   "license_url": "https://www.flickr.com/commons/usage/",
+   "caption": "An 1812 joiner's kit: chisels, tenon saw, square and gauge are all a Masaya carpenter needs to cut pegged mortise-and-tenon sofa joints."
+  },
+  {
+   "src": "https://live.staticflickr.com/65535/48826856013_21e07103e5_b.jpg",
+   "page": "https://www.flickr.com/photos/mauroguanandi/48826856013",
+   "author": "mauro halpern",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Cedro (Cedrela odorata): light and easy to work — a good indoor sofa-frame wood, but heartwood only and borate the hidden faces."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Termite_damage.JPG?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Termite_damage.JPG",
+   "author": "Alton",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "Termite galleries inside wood: in a closed sofa box you would never see this until the frame breaks — build furniture open."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Así se fabrica la estructura de un sofá PROFESIONAL (clase completa)",
+   "u": "https://www.youtube.com/watch?v=snUcSjeOsr4"
+  },
+  {
+   "t": "Cómo hacer la estructura de un sofá de madera paso a paso",
+   "u": "https://www.youtube.com/watch?v=JlsZqbXBnrk"
+  },
+  {
+   "t": "Así se hace un sofá: el ensamblaje de madera",
+   "u": "https://www.youtube.com/watch?v=Lqei2GfDFx8"
+  },
+  {
+   "t": "Hacer un sofá moderno de madera — interior o exterior",
+   "u": "https://www.youtube.com/watch?v=4UVMadJsZbw"
+  },
+  {
+   "t": "Sofá em madeira para ambientes internos ou externos — projeto completo",
+   "u": "https://www.youtube.com/watch?v=VMefO41c7T4"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Muebles tropicales",
+   "title": "No grapes tu sofá: hazlo como una puerta — uniones con clavija, fondo abierto y patas arriba del piso",
+   "hook": "Ricardo, en una prueba de un sofá de tres puestos, una unión de caja y espiga aguantó 204 Nm y una de grapas sin cola solo 77–90 Nm, con 66–87% de confiabilidad contra más de 99.99% (Uysal 2024). Hecho como una puerta — clavijas, tarugos con cola, tacos esquineros y fondo abierto — tu sofá dura décadas en vez de crujir al segundo invierno.",
+   "segments": [
+    {
+     "title": "Una unión de grapas es media unión",
+     "text": "Uysal (2024) probó uniones en T de haya y las calculó dentro de un sofá real de tres puestos (650×920×1820 mm) con 450 N en los postes del respaldo, 1350 N en los travesaños y 1000 N en los brazos. Capacidad promedio: caja y espiga 204 Nm, tarugo encolado 154 Nm, grapas encoladas 104–121 Nm, grapas sin cola 77–90 Nm. Confiabilidad en el marco: caja-espiga y tarugo más de 99.99%; grapas sin cola solo 66–87%. Solo la cola subió las uniones de grapa 34–56%. Muchos sofás baratos de tienda van grapados — gran razón por la que crujen pronto (estimación, observación de taller). Ojo (The Skeptic): haya, laboratorio seco, carga estática — úsalo como ranking, no como promesa para madera tropical."
+    },
+    {
+     "title": "Tarugos + cola + tacos esquineros en cada unión del marco",
+     "text": "Dile al carpintero: nada de grapas ni clavos en el marco — las grapas son solo para la tela. Cada unión de travesaño con poste lleva dos tarugos de madera dura con cola (Uysal usó tarugos estriados de 10 mm, 25 mm de profundidad), y cada esquina interior bajo el asiento lleva un taco esquinero encolado. Garrett Hack (Fine Woodworking) hace los tacos cortos (5–8 cm) con la veta igual a la pieza donde se pegan, para que el movimiento de la madera no los despegue. Usa cola clase exterior: D3 (Pegaforte D3 en SINSA, C$1,264.01) o Titebond III (ANSI Tipo I, ~US$35.99/galón en EE. UU.). Para un marco de tres puestos con ~16 uniones son unos 40 tarugos y medio litro de cola (estimación).",
+     "roi": {
+      "cost": "≈C$600–1,200 extra por sofá en tarugos, cola y 2 horas de mano de obra (estimación)",
+      "result": "Capacidad de unión ≈1.7–2× la de una unión grapada (154 vs 77–90 Nm, Uysal 2024)",
+      "avoid": "Marcos flojos que crujen y se rajan en el poste del respaldo en 2–3 años (estimación)",
+      "verdict": "Hazlo siempre"
+     }
+    },
+    {
+     "title": "Duramen + caja y espiga con clavija + pernos inoxidables desarmables",
+     "text": "Para el sofá de la casa de playa, paga la unión que la industria se salta: caja y espiga en las tres uniones con más momento (poste del respaldo con travesaño del asiento, brazo con poste delantero, travesaño del respaldo con poste), con clavija (drawbore) para que aguante aunque la cola falle con el calor — el manual de muebles del MINED de Nicaragua ya enseña caja y espiga con espiches. Haz el respaldo como pieza aparte atornillada al asiento con pernos y tuercas: Chen et al. (2022) midieron una esquina de perno y tuerca en 4,390 N contra 1,920 N de una caja-espiga reforzada, ~1.5× más rígida — y los pernos se reaprietan después del primer invierno. Cerca del mar usa inoxidable 316 (Simpson: el rocío salino baja fuerte entre 90 y 900 m de la costa). Madera: solo duramen, secada a la humedad de equilibrio del cuarto (~12–15% Pacífico, ~17–20% Caribe, estimaciones de la tabla de Purdue).",
+     "roi": {
+      "cost": "≈1.5–2× la mano de obra de un marco con tarugos + C$1,500–3,000 en pernos 316 y sobreprecio de duramen de teca/guanacaste (estimación)",
+      "result": "La unión más fuerte de la prueba (204 Nm) + un marco que se aprieta, se mueve y se repara",
+      "avoid": "Un sofá que se afloja después de dos inviernos y no se arregla sin rehacerlo (estimación)",
+      "verdict": "Hazlo en la casa principal"
+     }
+    },
+    {
+     "title": "La caja cerrada: fondo de aglomerado, albura escondida, madera mojada",
+     "text": "La falla clásica del sofá tropical no es la tela — es lo que no ves. Un fondo cerrado y una base de aglomerado atrapan aire húmedo bajo el cojín y esconden insectos. UF/IFAS advierte que el comején de madera seca de las Indias Occidentales 'tiende a atacar muebles pequeños' y 'se transporta fácilmente' con ellos; busca hoyitos de 1–2 mm y bolitas de seis caras como arena. La albura es su favorita (ver lección 2026-12-01-2). Y la madera mojada: en Jepara, Indonesia — 12,000 talleres de muebles — ACIAR encontró madera secada al aire con 18% a más de 30% de humedad, la causa principal de alabeos y uniones rajadas. Construye abierto: base de tablillas, sin forro abajo, patas arriba del piso, para que veas y huelas el problema."
+    },
+    {
+     "title": "Masaya ya resolvió la mitad de esto",
+     "text": "La mecedora de Masaya es la lógica del sofá tropical en una sola pieza: marco de madera sólida con asiento y respaldo tejidos a mano — sin espuma que se pudra, con aire por los dos lados del cuerpo. MasayaCo las hace de teca reforestada con cuerda de poliéster ('trenza V #10'), para interiores o áreas techadas. Roba la idea para el sofá del corredor: asiento y respaldo tejidos o de tablillas sobre un marco con clavijas, con cojines delgados removibles que guardas cuando entran las lluvias."
+    }
+   ],
+   "tiers": {
+    "cheap": "Marco de laurel o pino (sin albura en las orillas), tarugos con cola + tacos esquineros en cada unión, asiento de tablillas, bórax en todas las caras escondidas, patas de 10 cm (estimación). Bien para las casas de trabajadores.",
+    "smart": "Duramen de cedro o guanacaste, caja y espiga en las 3 uniones de más momento + tarugos en las demás, cola D3, respaldo atornillado, fondo abierto, patas de 10–15 cm, acabado con pigmento (estimación).",
+    "premium": "Duramen de teca, caja y espiga con clavija en todo, pernos inoxidables 316 con insertos roscados, asiento/respaldo tejido estilo Masaya, cojines removibles de tela acrílica."
+   },
+   "sites": {
+    "pacific": {
+     "why": "El verano deja la madera en ~12–15% de humedad de equilibrio (estimación); los marcos con tarugos o caja-espiga aguantan bien. Cerca de la playa, solo pernos inoxidables 316, y el sofá bajo el techo del corredor, lejos del rocío salino y del sol."
+    },
+    "caribbean": {
+     "why": "Aire con ~84–90% de humedad deja la madera cerca de 17–20% (estimación) — construye solo con madera estabilizada en obra por semanas, bórax en toda cara escondida, base de tablillas abierta, patas ≥15 cm y clavijas para que las uniones no dependan de la cola. Los cojines deben ser removibles y guardarse secos en los meses más lluviosos."
+    }
+   },
+   "safety": "No es estructural, pero: (1) Huracanes — los muebles del corredor se vuelven proyectiles; mételos o amárralos antes de una alerta (sobre todo en el Caribe). (2) Terremotos — no cuelgues repisas ni cuadros pesados sobre el sofá. (3) La fumigación y los termiticidas inyectados son para aplicadores con licencia (UC IPM: los productos caseros no sirven para infestaciones completas); bórax: guantes y lentes. (4) El polvo de teca y maderas duras tropicales irrita pulmones y piel — mascarilla al lijar. (5) El punto de The Skeptic: el calor tropical puede ablandar la cola común, así que pon clavija en las uniones críticas — nunca dejes que un sofá dependa solo de la cola.",
+   "steps": [
+    "Mide la humedad antes de cortar: apila las tablas bajo el techo de la obra con separadores hasta que el medidor marque estable cerca de la humedad de equilibrio del cuarto por unas 2 semanas (~12–15% Pacífico, ~17–20% Caribe — todo estimación).",
+    "Rechaza la albura (orillas claras) y toda tabla con hoyitos de 1–2 mm o bolitas como arena.",
+    "Corta caja y espiga en poste-respaldo/travesaño-asiento, brazo/poste-delantero y travesaño-respaldo/poste; caja de unos ⅔ del ancho de la pieza (estimación, siguiendo el manual MINED), ajuste justo — sin huecos rellenos de cola.",
+    "Pon clavija (drawbore) en esas uniones con clavijas de duramen; tarugos (2 × 10 mm) en las demás uniones de travesaños.",
+    "Trata con bórax todas las caras escondidas antes de armar; deja secar; luego encola con cola D3/Tipo I y prensa.",
+    "Encola y atornilla tacos esquineros (5–8 cm, veta igual al travesaño) dentro de cada esquina del asiento.",
+    "Pon base de tablillas con separación, sin forro cerrado abajo, patas de 10–15 cm (estimación); atornilla el respaldo con inoxidable 316 cerca del mar.",
+    "Prueba del prototipo: dos adultos sentados se mecen de lado a lado y de adelante a atrás 5 minutos; si cruje, se arregla esa unión antes de hacer más (regla de cuadrilla, estimación)."
+   ],
+   "materials": [
+    {
+     "name": "Tarugos de madera dura 10 mm (estriados)",
+     "cost": "Precio no encontrado en Nicaragua; ≈C$5–15 c/u o hechos en el taller con recortes (estimación)",
+     "life": "Lo que dure el marco si son de duramen y van encolados",
+     "use": "Cada unión secundaria de travesaño, 2 por unión"
+    },
+    {
+     "name": "Cola exterior D3 / Tipo I (Pegaforte D3, Titebond III)",
+     "cost": "Pegaforte D3 C$1,264.01 (SINSA, tamaño no indicado); Titebond III ~US$35.99/galón (EE. UU.)",
+     "life": "Buena adentro y bajo techo; cede con calor y mojado constante (USDA FPL)",
+     "use": "Todas las uniones encoladas y tacos — nunca lo único que sostiene una unión"
+    },
+    {
+     "name": "Pernos + tuercas inoxidables 316 / insertos roscados",
+     "cost": "Sin precio local todavía; el inoxidable cuesta 5–10× el galvanizado (Simpson)",
+     "life": "Décadas en aire salino",
+     "use": "Respaldo y brazos atornillados, casa de playa"
+    },
+    {
+     "name": "Duramen de teca / guanacaste / cedro",
+     "cost": "Ver COSTS.md (precio local por pulgada aún pendiente)",
+     "life": "Teca Clase 1 sobre suelo; cedro moderado; guanacaste resiste comején de madera seca (fuentes en la lección 2026-12-01-2)",
+     "use": "Todas las piezas del marco; clavijas de recortes de veta recta"
+    },
+    {
+     "name": "Cuerda de poliéster o nylon (tejido estilo Masaya)",
+     "cost": "Sin precio local (estimación: más barato que espuma + tela)",
+     "life": "Los colores se destiñen al sol (ficha MasayaCo); mantener bajo techo",
+     "use": "Asiento y respaldo del corredor en vez de cojines de espuma"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Una unión de caja y espiga: los hombros de la espiga resisten el empuje que recibe un respaldo cada vez que alguien se recuesta — el tipo de unión que sacó más (204 Nm) en la prueba del sofá."
+    },
+    {
+     "caption": "Tornillos en bolsillo (pocket-hole): rápidos, pero los tornillos en la testa son el punto débil de un marco de asiento — úsalos solo donde nada haga palanca."
+    },
+    {
+     "caption": "Herramientas de ebanista de 1812: formones, serrucho de costilla, escuadra y gramil es todo lo que un carpintero de Masaya necesita para cortar caja y espiga con clavija."
+    },
+    {
+     "caption": "Cedro (Cedrela odorata): liviano y fácil de trabajar — buena madera para marcos de sofá de interior, pero solo duramen y con bórax en las caras escondidas."
+    },
+    {
+     "caption": "Galerías de comején dentro de la madera: en un sofá de caja cerrada no lo verías hasta que el marco se quiebre — haz los muebles abiertos."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Así se fabrica la estructura de un sofá PROFESIONAL (clase completa)"
+    },
+    {
+     "t": "Cómo hacer la estructura de un sofá de madera paso a paso"
+    },
+    {
+     "t": "Así se hace un sofá: el ensamblaje de madera"
+    },
+    {
+     "t": "Hacer un sofá moderno de madera — interior o exterior"
+    },
+    {
+     "t": "Sofá de madera para interior o exterior — proyecto completo (en portugués)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\">\n<text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">Marco de sofá hecho como una puerta (vista frontal)</text>\n<rect x=\"60\" y=\"40\" width=\"14\" height=\"120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<rect x=\"286\" y=\"40\" width=\"14\" height=\"120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<rect x=\"74\" y=\"40\" width=\"212\" height=\"10\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/>\n<rect x=\"74\" y=\"118\" width=\"212\" height=\"16\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<line x1=\"95\" y1=\"110\" x2=\"95\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"125\" y1=\"110\" x2=\"125\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"155\" y1=\"110\" x2=\"155\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"185\" y1=\"110\" x2=\"185\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"215\" y1=\"110\" x2=\"215\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"245\" y1=\"110\" x2=\"245\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"270\" y1=\"110\" x2=\"270\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<rect x=\"80\" y=\"104\" width=\"200\" height=\"6\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n<polygon points=\"74,134 90,134 74,150\" fill=\"#d9774a\" opacity=\"0.9\"/>\n<polygon points=\"286,134 270,134 286,150\" fill=\"#d9774a\" opacity=\"0.9\"/>\n<rect x=\"66\" y=\"122\" width=\"22\" height=\"8\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/>\n<rect x=\"272\" y=\"122\" width=\"22\" height=\"8\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/>\n<line x1=\"60\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#ecebe4\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/>\n<line x1=\"310\" y1=\"160\" x2=\"310\" y2=\"185\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<line x1=\"305\" y1=\"160\" x2=\"315\" y2=\"160\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<line x1=\"305\" y1=\"185\" x2=\"315\" y2=\"185\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<text x=\"316\" y=\"170\" fill=\"#6fbf73\" font-size=\"8\">patas</text>\n<text x=\"316\" y=\"180\" fill=\"#6fbf73\" font-size=\"8\">10–15 cm*</text>\n<text x=\"180\" y=\"34\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">travesaño del respaldo</text>\n<text x=\"180\" y=\"98\" fill=\"#6fbf73\" font-size=\"8.5\" text-anchor=\"middle\">tablillas con separación — aire bajo el cojín</text>\n<text x=\"180\" y=\"130\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">travesaño del asiento</text>\n<text x=\"8\" y=\"100\" fill=\"#d9774a\" font-size=\"8\">caja-espiga</text>\n<text x=\"8\" y=\"110\" fill=\"#d9774a\" font-size=\"8\">+ clavija</text>\n<text x=\"96\" y=\"148\" fill=\"#d9774a\" font-size=\"8\">taco esquinero encolado</text>\n<text x=\"180\" y=\"176\" fill=\"#6fbf73\" font-size=\"8.5\" text-anchor=\"middle\">bajo abierto: sin fondo cerrado, fácil de revisar</text>\n<text x=\"180\" y=\"202\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">Uysal 2024 (haya): caja-espiga 204 Nm · tarugo 154 · grapa+cola 104–121</text>\n<text x=\"180\" y=\"214\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">grapa sin cola 77–90 Nm      *estimación</text>\n</svg>"
+  },
+  "pt": {
+   "theme": "Móveis tropicais",
+   "title": "Não grampeie seu sofá: faça como uma porta — juntas com cavilha, fundo aberto e pés acima do piso",
+   "hook": "Ricardo, num teste de sofá de três lugares, uma junta de malhete (espiga e mortise) aguentou 204 Nm e uma de grampos sem cola só 77–90 Nm, com 66–87% de confiabilidade contra mais de 99,99% (Uysal 2024). Feito como uma porta — cavilhas, cavilhas coladas, tacos de canto e fundo aberto — seu sofá dura décadas em vez de ranger no segundo inverno.",
+   "segments": [
+    {
+     "title": "Uma junta de grampo é meia junta",
+     "text": "Uysal (2024) testou juntas em T de faia e as calculou dentro de um sofá real de três lugares (650×920×1820 mm) com 450 N nos postes do encosto, 1350 N nas travessas e 1000 N nos braços. Capacidade média: malhete 204 Nm, cavilha colada 154 Nm, grampos colados 104–121 Nm, grampos sem cola 77–90 Nm. Confiabilidade na estrutura: malhete e cavilha acima de 99,99%; grampos sem cola só 66–87%. Só a cola aumentou as juntas de grampo em 34–56%. Muitos sofás baratos de loja são grampeados — grande motivo para rangerem cedo (estimativa, observação de oficina). Atenção (The Skeptic): faia, laboratório seco, carga estática — use como ranking, não como promessa para madeira tropical."
+    },
+    {
+     "title": "Cavilhas + cola + tacos de canto em toda junta da estrutura",
+     "text": "Diga ao marceneiro: nada de grampos nem pregos na estrutura — grampo é só para o tecido. Cada junta de travessa com poste leva duas cavilhas de madeira dura coladas (Uysal usou cavilhas estriadas de 10 mm, 25 mm de profundidade), e cada canto interno sob o assento leva um taco de canto colado. Garrett Hack (Fine Woodworking) faz os tacos curtos (5–8 cm) com o veio igual ao da peça onde são colados, para o movimento da madeira não soltá-los. Use cola de classe externa: D3 (Pegaforte D3 na SINSA, C$1.264,01) ou Titebond III (ANSI Tipo I, ~US$35,99/galão nos EUA). Para uma estrutura de três lugares com ~16 juntas são umas 40 cavilhas e meio litro de cola (estimativa).",
+     "roi": {
+      "cost": "≈C$600–1.200 a mais por sofá em cavilhas, cola e 2 horas de mão de obra (estimativa)",
+      "result": "Capacidade da junta ≈1,7–2× a de uma junta grampeada (154 vs 77–90 Nm, Uysal 2024)",
+      "avoid": "Estruturas bambas que rangem e racham no poste do encosto em 2–3 anos (estimativa)",
+      "verdict": "Faça sempre"
+     }
+    },
+    {
+     "title": "Cerne + malhete com cavilha + parafusos inox desmontáveis",
+     "text": "Para o sofá da casa de praia, pague pela junta que a indústria pula: malhete nas três juntas de maior momento (poste do encosto com travessa do assento, braço com poste dianteiro, travessa do encosto com poste), com cavilha (drawbore) para segurar mesmo se a cola falhar no calor — o manual de móveis do MINED da Nicarágua já ensina caixa e espiga com cavilhas. Faça o encosto como peça separada parafusada ao assento com parafusos e porcas: Chen et al. (2022) mediram um canto de parafuso e porca em 4.390 N contra 1.920 N de um malhete reforçado, ~1,5× mais rígido — e parafusos se reapertam depois da primeira estação chuvosa. Perto do mar use inox 316 (Simpson: a névoa salina cai muito entre 90 e 900 m da costa). Madeira: só cerne, seca até a umidade de equilíbrio do cômodo (~12–15% Pacífico, ~17–20% Caribe, estimativas da tabela de Purdue).",
+     "roi": {
+      "cost": "≈1,5–2× a mão de obra de uma estrutura com cavilhas + C$1.500–3.000 em parafusos 316 e sobrepreço de cerne de teca/guanacaste (estimativa)",
+      "result": "A junta mais forte do teste (204 Nm) + uma estrutura que se aperta, se move e se conserta",
+      "avoid": "Um sofá que se solta depois de duas estações chuvosas e não tem conserto sem refazer (estimativa)",
+      "verdict": "Faça na casa principal"
+     }
+    },
+    {
+     "title": "A caixa fechada: fundo de aglomerado, alburno escondido, madeira molhada",
+     "text": "A falha clássica do sofá tropical não é o tecido — é o que você não vê. Um fundo fechado e uma base de aglomerado prendem ar úmido sob a almofada e escondem insetos. A UF/IFAS alerta que o cupim-de-madeira-seca das Índias Ocidentais 'tende a atacar móveis pequenos' e 'é facilmente transportado' com eles; procure furinhos de 1–2 mm e bolinhas de seis faces como areia. O alburno é o preferido deles (ver lição 2026-12-01-2). E a madeira molhada: em Jepara, Indonésia — 12.000 oficinas de móveis — a ACIAR encontrou madeira seca ao ar com 18% a mais de 30% de umidade, a principal causa de empenos e juntas rachadas. Construa aberto: base de ripas, sem forro embaixo, pés acima do piso, para ver e cheirar o problema."
+    },
+    {
+     "title": "Masaya já resolveu metade disso",
+     "text": "A cadeira de balanço de Masaya é a lógica do sofá tropical numa peça só: estrutura de madeira maciça com assento e encosto trançados à mão — sem espuma para apodrecer, com ar dos dois lados do corpo. A MasayaCo faz as cadeiras de teca reflorestada com cordão de poliéster ('trança V nº 10'), para interiores ou áreas cobertas. Roube a ideia para o sofá da varanda: assento e encosto trançados ou de ripas sobre uma estrutura com cavilhas, com almofadas finas removíveis que você guarda quando chegam as chuvas."
+    }
+   ],
+   "tiers": {
+    "cheap": "Estrutura de laurel ou pinus (sem alburno nas bordas), cavilhas coladas + tacos de canto em toda junta, assento de ripas, borato em todas as faces escondidas, pés de 10 cm (estimativa). Bom para as casas dos trabalhadores.",
+    "smart": "Cerne de cedro ou guanacaste, malhete nas 3 juntas de maior momento + cavilhas nas demais, cola D3, encosto parafusado, fundo aberto, pés de 10–15 cm, acabamento pigmentado (estimativa).",
+    "premium": "Cerne de teca, malhete com cavilha em tudo, parafusos inox 316 com insertos roscados, assento/encosto trançado estilo Masaya, almofadas removíveis de tecido acrílico."
+   },
+   "sites": {
+    "pacific": {
+     "why": "A estação seca deixa a madeira em ~12–15% de umidade de equilíbrio (estimativa); estruturas com cavilha ou malhete seguram bem. Perto da praia, só parafusos inox 316, e o sofá sob o telhado da varanda, longe da névoa salina e do sol."
+    },
+    "caribbean": {
+     "why": "Ar com ~84–90% de umidade deixa a madeira perto de 17–20% (estimativa) — construa só com madeira estabilizada na obra por semanas, borato em toda face escondida, base de ripas aberta, pés ≥15 cm e cavilhas para as juntas não dependerem da cola. As almofadas devem ser removíveis e guardadas secas nos meses mais chuvosos."
+    }
+   },
+   "safety": "Não é estrutural, mas: (1) Furacões — móveis de varanda viram projéteis; recolha ou amarre antes de um alerta (principalmente no Caribe). (2) Terremotos — não pendure prateleiras nem quadros pesados sobre o sofá. (3) Fumigação e cupinicidas injetados são para aplicadores licenciados (UC IPM: produtos caseiros não resolvem infestações inteiras); borato: luvas e óculos. (4) O pó de teca e de madeiras duras tropicais irrita pulmões e pele — máscara ao lixar. (5) O ponto do The Skeptic: o calor tropical pode amolecer a cola comum, então ponha cavilha nas juntas críticas — nunca deixe um sofá depender só da cola.",
+   "steps": [
+    "Meça a umidade antes de cortar: empilhe as tábuas sob o telhado da obra com separadores até o medidor ficar estável perto da umidade de equilíbrio do cômodo por umas 2 semanas (~12–15% Pacífico, ~17–20% Caribe — tudo estimativa).",
+    "Rejeite o alburno (bordas claras) e toda tábua com furinhos de 1–2 mm ou bolinhas como areia.",
+    "Corte malhetes em poste-encosto/travessa-assento, braço/poste-dianteiro e travessa-encosto/poste; mortise de uns ⅔ da largura da peça (estimativa, seguindo o manual MINED), encaixe justo — sem folga preenchida com cola.",
+    "Ponha cavilha (drawbore) nessas juntas com cavilhas de cerne; cavilhas (2 × 10 mm) nas demais juntas de travessas.",
+    "Trate com borato todas as faces escondidas antes de montar; deixe secar; depois cole com cola D3/Tipo I e grampeie com sargentos.",
+    "Cole e parafuse tacos de canto (5–8 cm, veio igual ao da travessa) em cada canto interno do assento.",
+    "Coloque base de ripas com folga, sem forro fechado embaixo, pés de 10–15 cm (estimativa); parafuse o encosto com inox 316 perto do mar.",
+    "Teste do protótipo: dois adultos sentados balançam de lado a lado e de frente para trás por 5 minutos; se ranger, conserte essa junta antes de fazer mais (regra de equipe, estimativa)."
+   ],
+   "materials": [
+    {
+     "name": "Cavilhas de madeira dura 10 mm (estriadas)",
+     "cost": "Preço não encontrado na Nicarágua; ≈C$5–15 cada ou feitas na oficina com sobras (estimativa)",
+     "life": "O quanto durar a estrutura se forem de cerne e coladas",
+     "use": "Cada junta secundária de travessa, 2 por junta"
+    },
+    {
+     "name": "Cola externa D3 / Tipo I (Pegaforte D3, Titebond III)",
+     "cost": "Pegaforte D3 C$1.264,01 (SINSA, tamanho não indicado); Titebond III ~US$35,99/galão (EUA)",
+     "life": "Boa dentro de casa e sob telhado; cede com calor e molhado constante (USDA FPL)",
+     "use": "Todas as juntas coladas e tacos — nunca a única coisa que segura uma junta"
+    },
+    {
+     "name": "Parafusos + porcas inox 316 / insertos roscados",
+     "cost": "Sem preço local ainda; inox custa 5–10× o galvanizado (Simpson)",
+     "life": "Décadas em ar salino",
+     "use": "Encosto e braços parafusados, casa de praia"
+    },
+    {
+     "name": "Cerne de teca / guanacaste / cedro",
+     "cost": "Ver COSTS.md (preço local por polegada ainda pendente)",
+     "life": "Teca Classe 1 acima do solo; cedro moderado; guanacaste resiste ao cupim-de-madeira-seca (fontes na lição 2026-12-01-2)",
+     "use": "Todas as peças da estrutura; cavilhas de sobras de veio reto"
+    },
+    {
+     "name": "Cordão de poliéster ou náilon (trançado estilo Masaya)",
+     "cost": "Sem preço local (estimativa: mais barato que espuma + tecido)",
+     "life": "As cores desbotam ao sol (ficha MasayaCo); manter sob telhado",
+     "use": "Assento e encosto da varanda em vez de almofadas de espuma"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Uma junta de malhete (espiga e mortise): os ombros da espiga resistem ao esforço que um encosto recebe toda vez que alguém se recosta — o tipo de junta que mais aguentou (204 Nm) no teste do sofá."
+    },
+    {
+     "caption": "Parafusos em bolso (pocket-hole): rápidos, mas parafusos no topo da madeira são o ponto fraco de uma estrutura de assento — use só onde nada faça alavanca."
+    },
+    {
+     "caption": "Ferramentas de marceneiro de 1812: formões, serrote de costas, esquadro e graminho é tudo que um marceneiro de Masaya precisa para cortar malhetes com cavilha."
+    },
+    {
+     "caption": "Cedro (Cedrela odorata): leve e fácil de trabalhar — boa madeira para estruturas de sofá internas, mas só cerne e com borato nas faces escondidas."
+    },
+    {
+     "caption": "Galerias de cupim dentro da madeira: num sofá de caixa fechada você só veria isso quando a estrutura quebrasse — faça móveis abertos."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Assim se fabrica a estrutura de um sofá profissional (em espanhol)"
+    },
+    {
+     "t": "Como fazer a estrutura de um sofá de madeira passo a passo (em espanhol)"
+    },
+    {
+     "t": "Assim se faz um sofá: a montagem da madeira (em espanhol)"
+    },
+    {
+     "t": "Fazer um sofá moderno de madeira — interno ou externo (em espanhol)"
+    },
+    {
+     "t": "Sofá em madeira para ambientes internos ou externos — projeto completo"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\">\n<text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">Estrutura de sofá feita como uma porta (vista frontal)</text>\n<rect x=\"60\" y=\"40\" width=\"14\" height=\"120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<rect x=\"286\" y=\"40\" width=\"14\" height=\"120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<rect x=\"74\" y=\"40\" width=\"212\" height=\"10\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/>\n<rect x=\"74\" y=\"118\" width=\"212\" height=\"16\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/>\n<line x1=\"95\" y1=\"110\" x2=\"95\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"125\" y1=\"110\" x2=\"125\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"155\" y1=\"110\" x2=\"155\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"185\" y1=\"110\" x2=\"185\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"215\" y1=\"110\" x2=\"215\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"245\" y1=\"110\" x2=\"245\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<line x1=\"270\" y1=\"110\" x2=\"270\" y2=\"118\" stroke=\"#6fbf73\" stroke-width=\"3\"/>\n<rect x=\"80\" y=\"104\" width=\"200\" height=\"6\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n<polygon points=\"74,134 90,134 74,150\" fill=\"#d9774a\" opacity=\"0.9\"/>\n<polygon points=\"286,134 270,134 286,150\" fill=\"#d9774a\" opacity=\"0.9\"/>\n<rect x=\"66\" y=\"122\" width=\"22\" height=\"8\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/>\n<rect x=\"272\" y=\"122\" width=\"22\" height=\"8\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/>\n<line x1=\"60\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#ecebe4\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/>\n<line x1=\"310\" y1=\"160\" x2=\"310\" y2=\"185\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<line x1=\"305\" y1=\"160\" x2=\"315\" y2=\"160\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<line x1=\"305\" y1=\"185\" x2=\"315\" y2=\"185\" stroke=\"#6fbf73\" stroke-width=\"1.2\"/>\n<text x=\"316\" y=\"170\" fill=\"#6fbf73\" font-size=\"8\">pés</text>\n<text x=\"316\" y=\"180\" fill=\"#6fbf73\" font-size=\"8\">10–15 cm*</text>\n<text x=\"180\" y=\"34\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">travessa do encosto</text>\n<text x=\"180\" y=\"98\" fill=\"#6fbf73\" font-size=\"8.5\" text-anchor=\"middle\">ripas com folga — ar sob a almofada</text>\n<text x=\"180\" y=\"130\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">travessa do assento</text>\n<text x=\"8\" y=\"100\" fill=\"#d9774a\" font-size=\"8\">malhete</text>\n<text x=\"8\" y=\"110\" fill=\"#d9774a\" font-size=\"8\">+ cavilha</text>\n<text x=\"96\" y=\"148\" fill=\"#d9774a\" font-size=\"8\">taco de canto colado</text>\n<text x=\"180\" y=\"176\" fill=\"#6fbf73\" font-size=\"8.5\" text-anchor=\"middle\">fundo aberto: sem forro fechado, fácil de inspecionar</text>\n<text x=\"180\" y=\"202\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">Uysal 2024 (faia): malhete 204 Nm · cavilha 154 · grampo+cola 104–121</text>\n<text x=\"180\" y=\"214\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">grampo sem cola 77–90 Nm      *estimativa</text>\n</svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "Uysal 2024 — Reliability measurements of furniture frames with selected joint types (BioResources 19(3))",
+   "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2024/07/BioRes_19_3_6120_Uysal_Reliability_Measurement_Furnitur_Frame_Joint_Types_23680.pdf"
+  },
+  {
+   "t": "Eckelman & Erdil — GSA Upholstered Furniture Test Method FNAE 80-214 (Purdue FNR-176)",
+   "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR-176.pdf"
+  },
+  {
+   "t": "Chen et al. 2022 — Design and evaluation of 3D corner joints in wooden furniture frames (BioResources 17(2))",
+   "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2022/02/BioRes_17_2_2143_Chen_XH_19697_Design_Evaluation_3D_Corner_Joints_Wood_Furniture_Frames.pdf"
+  },
+  {
+   "t": "Garrett Hack — Fortify your joinery (Fine Woodworking #176)",
+   "u": "https://www.finewoodworking.com/2005/03/01/fortify-your-joinery"
+  },
+  {
+   "t": "WoodWeb — Building a 'club couch' from scratch (upholsterers' forum)",
+   "u": "https://woodweb.com/knowledge_base/Building_a_Club_Couch_from_Scratch.html"
+  },
+  {
+   "t": "UF/IFAS EDIS IG098 — Drywood termites",
+   "u": "https://edis.ifas.ufl.edu/publication/IG098"
+  },
+  {
+   "t": "UC IPM Pest Note 7440 — Drywood termites",
+   "u": "https://ipm.ucanr.edu/home-and-landscape/drywood-termites/"
+  },
+  {
+   "t": "ACIAR FST/2006/117 final report — Jepara (Indonesia) furniture industry",
+   "u": "https://aciar.gov.au/sites/default/files/project-page-docs/final_report_fst.2006.117.pdf"
+  },
+  {
+   "t": "MasayaCo — Rocking chairs, the art of rocking (Masaya, Nicaragua)",
+   "u": "https://www.masayaco.com/blogs/sustainable-home-journal/masayaco-rocking-chairs-the-art-of-rocking"
+  },
+  {
+   "t": "MasayaCo — Masaya rocking chair spec sheet (solid wood + polyester cord)",
+   "u": "https://cdn.shopify.com/s/files/1/1026/2987/files/5016_Masaya_Rocking_Chair___San_Geronimo_Pattern_B2C.pdf"
+  },
+  {
+   "t": "MINED Nicaragua — Manual de muebles de madera (caja y espiga, espiches)",
+   "u": "https://www.mined.gob.ni/biblioteca/wp-content/uploads/2025/10/1Manual-de-Muebles-de-Madera.pdf"
+  },
+  {
+   "t": "SINSA — Pegaforte D3 exterior wood glue (Sur), C$1,264.01",
+   "u": "https://www.sinsa.com.ni/adhesivo-para-madera-exterior-pegaforte-d3-amarillo-100698258/p"
+  },
+  {
+   "t": "Woodcraft — Titebond III prices (1 gallon US$35.99)",
+   "u": "https://www.woodcraft.com/products/titebond-iii-waterproof-glue-16-oz"
+  },
+  {
+   "t": "USDA FPL, Frihart & Hunt — Wood Handbook ch. 10: Wood Adhesives (FPL-GTR-282)",
+   "u": "https://research.fs.usda.gov/download/treesearch/62250.pdf"
+  },
+  {
+   "t": "Purdue FNR-403-W — Wood and moisture (EMC table)",
+   "u": "https://www.extension.purdue.edu/extmedia/FNR/FNR_403_W.pdf"
+  },
+  {
+   "t": "Simpson Strong-Tie — Corrosion in coastal environments",
+   "u": "https://seblog.strongtie.com/2012/08/corrosion-in-coastal-environments/"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Outdoor table top: let it move",
+   "why": "Next Week-3 lesson (outdoor table)",
+   "found": "Woodcraft: seasonal movement ~3/16 in per foot of width (~5 mm per 30 cm); figure-8 fasteners not for tops wider than ~18 in (46 cm); Z-clip groove 1/8 in wide × 3/8 in deep. Core77: screw the top to the apron only on the centreline; cleats/buttons slide in slots. WoodWeb: fix one edge, slot the other; narrower boards move half as much (1/8 → 1/16 in).",
+   "links": [
+    "https://www.woodcraft.com/blogs/cabinetry-furniture-making/tabletop-fasteners",
+    "https://www.core77.com/posts/71864/Designing-for-Wood-Movement-Part-2-Using-Cleats-or-Buttons-to-Attach-a-Tabletop",
+    "https://woodweb.com/knowledge_base/Outdoor_Wood_Table_Ideas.html"
+   ]
+  },
+  {
+   "topic": "Slatted vs solid outdoor tops",
+   "why": "Rain drainage + movement on the veranda",
+   "found": "Jardina (marketing): slatted teak/eucalyptus/acacia tops with 'small gaps' drain rain and let boards move; no gap size given. Need a numeric gap (e.g. decking 5–6 mm) and ROI vs a glued slab top. Our panel-movement formula (KNOWLEDGE: width × tangential shrinkage × ΔMC/28) gives the gap per board.",
+   "links": [
+    "https://jardina.com/blogs/all/why-do-outdoor-wooden-tables-have-slatted-tabletops"
+   ]
+  },
+  {
+   "topic": "Fasteners + glue outdoors",
+   "why": "Table base joints in rain and salt",
+   "found": "WoodWeb: stainless or ceramic-coated screws from below, slotted holes with washers, not over-tightened; ACIAR Jepara: isocyanate or resorcinol adhesives for outdoor furniture, UF/PVAc indoor only (summary of report). Next: SINSA price of stainless screws; resorcinol/epoxy availability in Nicaragua (open question).",
+   "links": [
+    "https://woodweb.com/knowledge_base/Outdoor_Wood_Table_Ideas.html",
+    "https://aciar.gov.au/sites/default/files/project-page-docs/final_report_fst.2006.117.pdf"
+   ]
+  }
+ ],
+ "inspected": true
+}
