@@ -24,12 +24,20 @@
 - **carpintero:** E&N (revistaeyn) company profiles, Houzz Nicaragua pros, NicaSeeker (SJDS trades), Masatepe workshops' blogs. Granada colonial house builders (full houses) not found — only doors/windows/furniture shops.
 - **fósforo (#24):** RAMAC (planta en Corinto), DISAGRO (planta Km 148.5 Corinto), Formunica (16 sucursales), Cisa Agro (Yara). No current published price per quintal; IPSA fertilizer registry list (feb-2025) could show who registers DAP/TSP.
 
+- **topografo (2026-12-11):** Encuentra24 'Negocios & Servicios' (INETER-authorized surveyors with WhatsApp button; individual ad pages often 403); small firm sites (martinezseguramultiserviciosni.com, itdnicaragua.com, geoplanos.com); nexdu.com/ni/q/topografia directory (~39 listings, filters León/Chinandega — not fully explored). None found based in Chinandega/Boaco/RACCS. INETER has an official cadastral fee schedule (2009 resolution on nicaragua.justia.com) — not opened yet.
+- **abogado (2026-12-11):** firm bios at consortiumlegal.com (Yajaira Mendoza: due diligence de fincas rurales + Registros Públicos; Josefina Rojas: 25+ años registral/catastral), García & Bodán (Eduardo Cabrales, San Juan del Sur/Tola), Legal 500/Chambers Nicaragua Real Estate. No notary found with a public page in Chinandega/Boaco/Bluefields.
+- **solar (2026-12-11):** LORENTZ partner list for Nicaragua is the best source (Alexis Tercero publishes his phone). blueEnergy (Bluefields) appears inactive. No Gallagher/Speedrite fence dealer page found. Prices: GRID Alternatives small solar pumping ~US$10,000 (370–880 W + tank); UNA 2014 low-cost design US$2,330 for 6–10 m³/día (https://repositorio.una.edu.ni/3305/1/ppp10q4.pdf).
+- **pastos (2026-12-11):** URACCAN Nueva Guinea (Álvarez Amador & Cruz Pastora: 100 fincas, 77% Brachiaria degradada — best match for the Caribbean ranch); INTA (Camilo Gutiérrez, Engormix profile); CEG/Instituto André Voisin (Nicaragua presence unconfirmed). No Nicaraguan PRV consultant with a public business contact found.
+- **zootecnista (2026-12-11):** UNA Ciencia Animal researchers (Nadir Reyes: GMD con suplemento en terneros Reyna; Bryan Mendieta: Moringa para vacas lecheras); UNA TECNOAGRO diploma materials 2026. Feed-mill nutritionists (ALMESA etc.) have no public named profiles.
+- **embriones (2026-12-11):** INBRA did FIV on 4 farms (3 in Camoapa/Boaco), 37% concepción global (UCC thesis 2025). UNA's planned Laboratorio de Biotecnología Bovina not confirmed operating.
+
 ## Privacy lessons (Inspector)
 - Source PDFs (La Calera, URACCAN, UAM) print authors' personal yahoo/gmail — never copy them; Engormix shows street addresses — never copy.
 - Don't upgrade titles ("Dr. MV", "doctorado") beyond what the page says; check partnership status (La Campesina's Rikolto alliance had ENDED).
 - A thesis cover lists someone as 'Tutor' under the UNI header — that does NOT prove UNI employment. Write 'tutor de tesis en la UNI', not 'docente UNI'.
 - Tutors publish no business contact; route = UNI Ingeniería Agrícola / Fac. Tecnología de la Construcción.
 - Do NOT name students just because they authored a thesis (PDFs also carry carnets/dedications) — reach them via the tutor or faculty.
+- Brochures/firm pages list deputies, personal hotmail/gmail and mobiles — keep only the office line; drop license numbers (SSL…) and honorifics like 'Cro.'.
 - Don't claim affiliation (e.g., "works at INBRA") unless the page says it; one-time news quotes ≠ track record.
 
 ## What R likes (from ratings)
@@ -45,6 +53,7 @@ Tecoloco.com.ni (job board), UNI Ingeniería Agrícola + RIBUNI, UNA Ciencia Ani
 - Mozzarella yield 8–9 kg per 100 L milk at 3.5% fat (MINED/AECID manual, https://www.mined.gob.ni/biblioteca/wp-content/uploads/2025/10/Manual-de-Elaboracion-de-Productos-Lacteos_compressed.pdf).
 
 ## Typical rates (sourced)
+- Topógrafo Encuentra24 ad (Acevedo Urbina, 2026): C$3,500 per levantamiento (base price in ad). Lawyer closing fee reported by a blogger: 1% of price (min US$1,000), due diligence US$500 (https://thewanderinginvestor.com/?p=2367 — one source, estimate).
 - MEM average prices 2020 (C$): piedra cantera C.A 18.13/unidad, C.B 18.00, C.C 15.14; bolón seleccionado 409/m³; triturada 3/4" C.A 442/m³; arena 201/m³; material selecto 108/m³ (https://www.mem.gob.ni/wp-content/uploads/2021/06/Precios-Productos-y-Sub-Productos-No-Metalicos-Enero-Diciembre-2020.pdf). Diriamba quarry 2022: C$18–30/piedra (Despacho 505). Bluefields picapiedras 2021: C$400–500 paid per metro of bolón (Nicaragua Investiga).
 - IPSA lab: antibiotics in milk LC-MS/MS US$150, avermectins in milk US$80 (IPSA residue lab services PDF, 2025).
 - INBRA TE: US$150/embrión transferido (2021, see above).
