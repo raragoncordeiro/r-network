@@ -51,7 +51,7 @@ for f in sorted(glob.glob(f"{D}/2*.json")):
 for pid, p in picks.items():
     o = by.get(pid)
     if not o:
-        p["status"] = "unknown"; continue
+        p["status"] = "unknown"; p["verdict"] = "pending"; continue   # off-robot picks (e.g. RE/MAX)
     p["price_now"] = round(usd(o))
     if p.get("price_flag"):
         p["price_change_pct"] = round((p["price_now"] - float(p["price_flag"])) / float(p["price_flag"]) * 100, 1)

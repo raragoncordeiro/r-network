@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "market_updated": "2026-12-10T08:33:24.757Z",
+ "market_updated": "2026-12-11T08:32:41.432Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
@@ -10,13 +10,13 @@
    "dup_share_pct": 19.8
   },
   "casas": {
-   "with_m2": 3946,
-   "clusters": 528,
-   "extra_copies": 1765,
-   "dup_share_pct": 44.7
+   "with_m2": 3927,
+   "clusters": 524,
+   "extra_copies": 1782,
+   "dup_share_pct": 45.4
   },
   "comercial": {
-   "with_m2": 321,
+   "with_m2": 322,
    "clusters": 30,
    "extra_copies": 45,
    "dup_share_pct": 14.0
@@ -28,10 +28,10 @@
    "dup_share_pct": 3.2
   },
   "fincas": {
-   "with_m2": 260,
+   "with_m2": 259,
    "clusters": 23,
    "extra_copies": 36,
-   "dup_share_pct": 13.8
+   "dup_share_pct": 13.9
   },
   "islas": {
    "with_m2": 15,
@@ -52,10 +52,10 @@
    "dup_share_pct": 11.4
   },
   "playa": {
-   "with_m2": 144,
-   "clusters": 18,
-   "extra_copies": 26,
-   "dup_share_pct": 18.1
+   "with_m2": 159,
+   "clusters": 19,
+   "extra_copies": 27,
+   "dup_share_pct": 17.0
   },
   "renta_aptos": {
    "with_m2": 198,
@@ -64,28 +64,28 @@
    "dup_share_pct": 68.7
   },
   "renta_casas": {
-   "with_m2": 1393,
-   "clusters": 154,
-   "extra_copies": 1090,
+   "with_m2": 1392,
+   "clusters": 152,
+   "extra_copies": 1089,
    "dup_share_pct": 78.2
   },
   "renta_local": {
    "with_m2": 767,
-   "clusters": 134,
-   "extra_copies": 362,
-   "dup_share_pct": 47.2
+   "clusters": 137,
+   "extra_copies": 364,
+   "dup_share_pct": 47.5
   },
   "renta_ofic": {
-   "with_m2": 316,
+   "with_m2": 315,
    "clusters": 52,
-   "extra_copies": 132,
-   "dup_share_pct": 41.8
+   "extra_copies": 130,
+   "dup_share_pct": 41.3
   },
   "terrenos": {
-   "with_m2": 1816,
-   "clusters": 219,
-   "extra_copies": 470,
-   "dup_share_pct": 25.9
+   "with_m2": 1829,
+   "clusters": 220,
+   "extra_copies": 475,
+   "dup_share_pct": 26.0
   }
  },
  "picks": [

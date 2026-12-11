@@ -1,0 +1,378 @@
+{
+ "date": "2026-12-11",
+ "hook": "Hey R, I reviewed 100 new listings: 0 house deals, 0 passed Filete. Most important: the robot on your PC is still 2.0.1, so it reads only ~4,500 houses and marks hundreds as 'sold' every night (442 tonight, 1,093 on Dec 10) — reload the 2.0.2 extension. Best find for the orphanage: Altos de Santo Domingo 6 bd/4 ba, $265k, sold by the owner.",
+ "deals": [],
+ "orphanage": [
+  {
+   "id": "33217365",
+   "title": "Altos de Santo Domingo — 6 bd / 4 ba house, owner sale, $265k",
+   "cat": "casas",
+   "loc": "Santo Domingo (Altos de Santo Domingo), Managua",
+   "price": 265000,
+   "metric": "250 m² → $1,060/m², 9% below the Santo Domingo same-size median $1,163/m² (200–312 m², deduped, n=61). Inside Altos de SD only 3 same-size comps (263–300 m²) ask $1,200–1,293/m² → 12–18% below, but n=3 < 5 → not a deal under your rule.",
+   "value": "Comps: barrio 250 m² × $1,163 = $291k · Altos comps 250 m² × $1,200–1,293 = $300–323k · per bedroom: $44k vs $74k median for 6+ bd Santo Domingo houses (n=5).",
+   "why": "Orphanage city option in an 'área noble': 6 bedrooms + 4 baths for $265k, sold directly by the owner (no agent copies found) → no commission, more room to negotiate. 3 parking spaces.",
+   "bear": "6 bedrooms on 250 m² is ≈42 m² per bedroom: probably 2 storeys on a small lot with little yard. Inside a residencial, HOA rules or neighbours can block group/institutional use.",
+   "risk": 2,
+   "verify": [
+    "Is 250 m² built area or lot? storeys, yard",
+    "Residencial rules on group use + MIFAN licence for a children's home",
+    "Escritura inscrita, libertad de gravamen, solvencia municipal (owner sale)"
+   ],
+   "rent": "red",
+   "rent_note": "Same-size SD rents ≈$6.9–7.0/m² (n=29–49) → ≈$1,600–1,740/mo = 0.60–0.66% of price.",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/hermosa-casa-en-venta-directa-altos-de-santo-domingo/33217365",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/33/21/73/65/33217365_29b77b8",
+   "source": "encuentra24 (robot)"
+  },
+  {
+   "id": "33354628",
+   "title": "Las Jaguitas quinta — 3,795 m² lot, 4 bd, $180k (7 posts, likely one brokerage)",
+   "cat": "casas",
+   "loc": "Las Jaguitas (east Managua)",
+   "price": 180000,
+   "metric": "$47/m² of land with the house included. Las Jaguitas land asks $22–35/m² (3 mz $465k; 22,022 m² $550k; 3,570 m² $126.6k) → land ≈$84–135k, house ≈$45–96k. Fair, not below the zone.",
+   "value": "Land + build: land $84–135k + basic house $45–96k ≈ $180k · local houses are a cheap tier (up to $435/m²).",
+   "why": "Space for children: 0.54 manzana with garden room for a vegetable plot or a few animals, 4 bedrooms, ~20–25 min from Carretera a Masaya. Same $180k on all 7 posts (oldest since Nov 30).",
+   "bear": "Most of the price is land, so the house is probably basic or old; Las Jaguitas is a lower-income peri-urban comarca with a few warehouses (one bodega reposted ~18 times), not a quinta neighbourhood.",
+   "risk": 3,
+   "verify": [
+    "Built m², year, condition; water source (well?)",
+    "Rainy-season access, drainage, truck traffic",
+    "Escritura + libertad de gravamen; why no price move in 7 copies"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/mz-vendo-quinta-privada-en-sector-las-jaguitas/33354628",
+   "img": "",
+   "source": "encuentra24 (robot)",
+   "copies": [
+    "32867992",
+    "33017510",
+    "33106370",
+    "33229421",
+    "33280683",
+    "33310310"
+   ]
+  }
+ ],
+ "fincas": [
+  {
+   "id": "remax-00158953073",
+   "title": "Villa El Carmen (Los Cedros, km 29 Carretera Vieja a León) — 19 mz with active well + spring, $133k",
+   "cat": "fincas",
+   "loc": "Villa El Carmen, Managua",
+   "price": 133000,
+   "metric": "133,803 m² = 19.15 mz → $6,945/mz. Local comps: Nagarote 7–15 mz $4,707–4,741/mz (RE/MAX ×3), Villa El Carmen 6 mz $5,740–6,961, 50.3 mz $3,978 → fair size-adjusted value ≈$4.5–5.7k/mz; this asks ~20–50% MORE.",
+   "value": "Comps: 19.15 mz × $4.5–5.7k = $86–109k · the extra $24–47k is what you pay for the well + spring.",
+   "why": "Water you can see: an active well and a natural spring, fenced pastures, arable soil, 35–40 min from Managua. A small ticket for a dairy/irrigated-pasture test near the city.",
+   "bear": "Not cheap for the plain: no buildings, no power mentioned, 5 km of dirt road, 6-month dry season. Add house, corral, milking shed and a power line before it is a test farm.",
+   "risk": 3,
+   "verify": [
+    "Well pump test (gpm) and does the spring run in April",
+    "Distance to power line; road in October",
+    "Escritura area (19 vs 19.15 mz) + water permit (3–20 ha → basin authority; well permit)"
+   ],
+   "rent": "n/a",
+   "url": "https://remax-centralamerica.com/00158953073",
+   "img": "",
+   "source": "RE/MAX Central America (web)"
+  }
+ ],
+ "market": [
+  {
+   "headline": "🚨 The robot on R's PC is still version 2.0.1 → houses capped at ~4,500",
+   "detail": "data/status.json says robot '2.0.1' (396 pages read). The 2.0.2 fix in the repo reads up to 400 pages per category; 2.0.1 stops at 150 pages ≈ 4,500 houses. Casas active = 4,499 on Dec 10 AND Dec 11: ≈1,060 houses sit beyond the cap (5,562 → 4,499) and each night a different slice falls off and are marked 'gone'. Only 396 of the 1,093 Dec-10 'exits' came back (36.2%) while 442 other houses 'left' tonight (445 of today's 465 exits were first seen Nov 30). Other categories are complete (terrenos 2,045, rentals 2,504). Fix: reload the 2.0.2 extension (extension/r-robot.zip) in Chrome."
+  },
+  {
+   "headline": "Real activity today: 100 new ads, ≈23 real exits, 11 cuts / 14 raises",
+   "detail": "New: 40 casas, 27 house rentals, 14 terrenos, 1 finca, 0 with price $0. Exits outside casas: 23 (2 fincas, 4 terrenos, 1 comercial, 16 rentals). Raises outnumber cuts: Gabanic raised its km-12.5 Carretera a Masaya lot $80k → $90k on 8 copies (one event), Las Colinas house 32705696 $165k → $200k (+21%), Los Robles house $180k → $192.5k ×2. Biggest cut: Av. Jean Paul Genie land $1.4M → $1.2M (−14%). Vistas de Esquipulas house rents cut $800 → $700 on 4 posts (one agent)."
+  },
+  {
+   "headline": "Asking prices flat: house rents $1,600 median, land $50/m², fincas $3.64/m² (≈$25.4k/mz)",
+   "detail": "history.json Dec 9 → 11: terrenos median $120k ($50/m²), house rents $1,600 ($6.67/m²), fincas median $275k → $280k ($3.64/m² ≈ $25.4k/mz). Santo Domingo $1,180/m² and Villa Fontana $1,228/m² unchanged since Nov 30; the moves in Carretera Sur/Bolonia are the robot cap (sample), not prices."
+  },
+  {
+   "headline": "0 house deals: both 'cheap' new houses are their local tier",
+   "detail": "Veracruz 'casa nueva' 33370385 $95k (230.57 m²) looked 30–39% below Veracruz same-size, but 230.57 m² is a standard development lot at km 13–14 that asks $95–110k (Valle Santa María 4/4 $98k, Gabanic $110k, Ana Pérez copy $95k; same group also posts it at $130k). Km 12.8 Carretera a Masaya 3-bd 366 m² $80k (33363792): km 12–13 3-bd houses on 210–213 m² lots ask $80–117k (n=4) → low tier, call-first for built m², not a deal."
+  },
+  {
+   "headline": "Relisting trick: El Crucero 91.5 mz finca reset as a 'new' ad",
+   "detail": "31585412 ('Increíble y Amplia Finca en El Crucero - DC', $800k, 641,560 m² = 91.8 mz — the 'Las Nubes' finca seen Dec 5) left today and 33369719 ('…Finca en venta ubicada en El Crucero - DC', same $800k, 639,366 m² = 91.5 mz, $8,742/mz, Santa Lucía) appeared as new → same finca, days-on-market reset. Unsold since at least Nov 30 at El Crucero's $8.7–9k/mz."
+  },
+  {
+   "headline": "Ometepe 66.6 mz lakefront (Filé Mignon) RAISED $550k → $650k",
+   "detail": "32333875 (Bastien Mahé) +18% today → $9,760/mz. A raise on a trophy listing = the owner tests the top, not a sign it sold. Still the only Ometepe listing over 50 mz."
+  },
+  {
+   "headline": "Land rent benchmark: still no per-year figure",
+   "detail": "Encuentra24 land-for-rent (44 ads) is mostly urban lots ($1,000–3,600 for 1,200–4,500 m²). Farm rents: Jinotepe 660 mz estate $2,917 (if monthly ≈ $53/mz/yr, estimate) and Camino de Bolas 1 mz $1,000 (period not stated). Discovernica Lake Managua 121 mz: 65 dry mz at $10,000/mz + 56 flooded-in-winter mz at $5,000 = $930k."
+  },
+  {
+   "headline": "My record: 53 picks, 4 hits, 1 miss — hit rate 80% (5 graded)",
+   "detail": "scorecard.py after today's file: 4 of 53 picks exited (8%) vs 13.3% of the market. With the robot capping houses, casas 'exits' can't grade picks until 2.0.2 runs."
+  },
+  {
+   "headline": "Photos of exits: 1,532/1,566 kept (97.8%)",
+   "detail": "Listings that left in the last 7 days (incl. the robot-cap 'exits') still carry an img path. Photo host not tested from my run (blocked before)."
+  }
+ ],
+ "watch": "Robot first: reload the 2.0.2 extension (extension/r-robot.zip) so casas go above 4,500 and 'exits' mean something again. Then: one call to the Altos de Santo Domingo owner (built m², yard, residencial rules).",
+ "filet": [],
+ "scan": {
+  "reviewed": 11700,
+  "new": 100,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-11 08:32 UTC)",
+   "remax-centralamerica.com (00158953073)",
+   "discovernica.com (14699)",
+   "encuentra24 land-for-rent search"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "Robot version check",
+   "why": "With robot 2.0.1 every casas exit/median is a crawl-cap artifact.",
+   "found": "status.json robot '2.0.1', 396 pages; casas 4,499 on Dec 10 and 11; 396/1,093 returned, 442 new 'exits'. Ids in pulled.json batch 2026-12-11.",
+   "next": "If status says 2.0.2 and casas >4,500: count returns of the 1,199 pending ids and rebuild barrio medians. If still 2.0.1: keep casas exits out of all stats and say it again.",
+   "sources": [
+    "data/status.json",
+    "data/history.json",
+    "extension/robot/robot.js"
+   ]
+  },
+  {
+   "topic": "Altos de Santo Domingo 6-bd owner sale",
+   "why": "Best orphanage city fit today; need built m² and lot.",
+   "found": "33217365 $265k, 250 m², 6/4, 3 parking, owner Gina Mairena, first seen Dec 5, no copies. Similar 250 m² 6-bd 'Santo Domingo exclusive' 33128442 asks $380k (7 ba). Ad page blocked from my reader.",
+   "next": "Compare photos/fields with 33128442; check price edits; list questions for the owner (built vs lot, storeys, yard, HOA rules).",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/hermosa-casa-en-venta-directa-altos-de-santo-domingo/33217365"
+   ]
+  },
+  {
+   "topic": "Farm rent per manzana per year",
+   "why": "Renting irrigated land is the cheap way to test the dairy idea.",
+   "found": "Jinotepe 660 mz estate $2,917 (period not stated; if monthly ≈ $53/mz/yr); Camino de Bolas 1 mz $1,000 (period not stated); Malacatoya '$2,000 per block'.",
+   "next": "Read the Jinotepe and Camino de Bolas ads for the period; ask The Buyer/Scout for a local land-rent figure.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-rent-land/country-estate-for-rent-in-jinotepe/32730650",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-rent-land/renta-de-terreno/31229722"
+   ]
+  }
+ ],
+ "run": {
+  "data_snapshot": "2026-12-11T08:32:41.432Z",
+  "note": "robot status 2.0.1: casas capped at ~150 pages (4,499); casas exits not real"
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, revisé 100 anuncios nuevos: 0 casas deal, 0 pasaron Filete. Lo más importante: el robot de tu PC sigue en la versión 2.0.1, así que solo lee ~4,500 casas y marca cientos como 'vendidas' cada noche (442 esta noche, 1,093 el 10 dic) — recarga la extensión 2.0.2. Mejor hallazgo para el orfanato: Altos de Santo Domingo 6 hab/4 baños, $265k, lo vende el dueño.",
+   "watch": "Primero el robot: recarga la extensión 2.0.2 (extension/r-robot.zip) para que las casas pasen de 4,500 y las 'salidas' vuelvan a significar algo. Luego: una llamada al dueño de Altos de Santo Domingo (m² construidos, patio, reglas del residencial).",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Altos de Santo Domingo — casa 6 hab / 4 baños, venta directa del dueño, $265k",
+     "metric": "250 m² → $1,060/m², 9% bajo la mediana de Santo Domingo del mismo tamaño $1,163/m² (200–312 m², sin duplicados, n=61). Dentro de Altos de SD solo hay 3 comparables del mismo tamaño (263–300 m²) a $1,200–1,293/m² → 12–18% abajo, pero n=3 < 5 → no es deal según tu regla.",
+     "value": "Comparables: barrio 250 m² × $1,163 = $291k · Altos 250 m² × $1,200–1,293 = $300–323k · por habitación: $44k vs $74k mediana de casas de 6+ hab en Santo Domingo (n=5).",
+     "why": "Opción de ciudad para el orfanato en área noble: 6 habitaciones + 4 baños por $265k, la vende directamente el dueño (sin copias de agentes) → sin comisión, más margen para negociar. 3 parqueos.",
+     "bear": "6 habitaciones en 250 m² son ≈42 m² por cuarto: probablemente 2 plantas en lote pequeño con poco patio. Dentro de un residencial, las reglas o los vecinos pueden bloquear un uso institucional.",
+     "verify": [
+      "¿250 m² es construcción o lote? plantas, patio",
+      "Reglas del residencial sobre uso grupal + licencia MIFAN para hogar de niños",
+      "Escritura inscrita, libertad de gravamen, solvencia municipal (venta del dueño)"
+     ],
+     "rent_note": "Rentas en SD del mismo tamaño ≈$6.9–7.0/m² (n=29–49) → ≈$1,600–1,740/mes = 0.60–0.66% del precio."
+    },
+    {
+     "title": "Quinta en Las Jaguitas — lote 3,795 m², 4 hab, $180k (7 anuncios, probablemente una inmobiliaria)",
+     "metric": "$47/m² de terreno con la casa incluida. El terreno en Las Jaguitas pide $22–35/m² (3 mz $465k; 22,022 m² $550k; 3,570 m² $126.6k) → terreno ≈$84–135k, casa ≈$45–96k. Precio justo, no bajo la zona.",
+     "value": "Terreno + construcción: terreno $84–135k + casa básica $45–96k ≈ $180k · las casas del lugar son un nivel barato (hasta $435/m²).",
+     "why": "Espacio para niños: 0.54 manzana con lugar para huerto o algunos animales, 4 habitaciones, ~20–25 min de Carretera a Masaya. Mismo $180k en los 7 anuncios (el más viejo desde el 30 nov).",
+     "bear": "Casi todo el precio es terreno, así que la casa probablemente es básica o vieja; Las Jaguitas es una comarca periurbana de ingresos bajos con algunas bodegas (una bodega repetida ~18 veces), no un barrio de quintas.",
+     "verify": [
+      "m² construidos, año, estado; fuente de agua (¿pozo?)",
+      "Acceso en invierno, drenaje, tráfico de camiones",
+      "Escritura + libertad de gravamen; por qué no baja de precio en 7 copias"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "title": "Villa El Carmen (Los Cedros, km 29 Carretera Vieja a León) — 19 mz con pozo activo + ojo de agua, $133k",
+     "metric": "133,803 m² = 19.15 mz → $6,945/mz. Comparables locales: Nagarote 7–15 mz $4,707–4,741/mz (RE/MAX ×3), Villa El Carmen 6 mz $5,740–6,961, 50.3 mz $3,978 → valor justo por tamaño ≈$4.5–5.7k/mz; esta pide ~20–50% MÁS.",
+     "value": "Comparables: 19.15 mz × $4.5–5.7k = $86–109k · los $24–47k extra son lo que pagas por el pozo + el ojo de agua.",
+     "why": "Agua que se ve: pozo activo y ojo de agua natural, potreros cercados, suelo cultivable, 35–40 min de Managua. Boleto pequeño para probar lechería/pasto con riego cerca de la ciudad.",
+     "bear": "No es barata para la planicie: sin construcciones, sin luz mencionada, 5 km de camino de tierra, 6 meses de verano. Hay que sumar casa, corral, sala de ordeño y línea eléctrica antes de que sea finca de prueba.",
+     "verify": [
+      "Prueba de bombeo del pozo (gpm) y si el ojo de agua corre en abril",
+      "Distancia a la línea eléctrica; camino en octubre",
+      "Área en escritura (19 vs 19.15 mz) + permiso de agua (3–20 ha → autoridad de cuenca; permiso del pozo)"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "🚨 El robot de tu PC sigue en la versión 2.0.1 → casas topadas en ~4,500",
+     "detail": "data/status.json dice robot '2.0.1' (396 páginas). El arreglo 2.0.2 del repo lee hasta 400 páginas por categoría; la 2.0.1 para en 150 páginas ≈ 4,500 casas. Casas activas = 4,499 el 10 Y el 11 dic: ≈1,060 casas quedan fuera del tope (5,562 → 4,499) y cada noche una tanda distinta queda fuera y se marcan 'salidas'. Solo 396 de las 1,093 'salidas' del 10 dic volvieron (36.2%) mientras otras 442 'salieron' esta noche (445 de las 465 salidas de hoy se vieron por primera vez el 30 nov). Las demás categorías están completas (terrenos 2,045, rentas 2,504). Solución: recargar la extensión 2.0.2 (extension/r-robot.zip) en Chrome."
+    },
+    {
+     "headline": "Actividad real hoy: 100 anuncios nuevos, ≈23 salidas reales, 11 bajas / 14 subidas",
+     "detail": "Nuevos: 40 casas, 27 casas en renta, 14 terrenos, 1 finca, 0 con precio $0. Salidas fuera de casas: 23 (2 fincas, 4 terrenos, 1 comercial, 16 rentas). Hay más subidas que bajas: Gabanic subió su lote del km 12.5 Carretera a Masaya de $80k a $90k en 8 copias (un solo evento), casa en Las Colinas 32705696 de $165k a $200k (+21%), casa en Los Robles de $180k a $192.5k ×2. Mayor baja: terreno en Av. Jean Paul Genie $1.4M → $1.2M (−14%). Rentas en Vistas de Esquipulas bajaron $800 → $700 en 4 anuncios (un agente)."
+    },
+    {
+     "headline": "Precios pedidos planos: renta de casas $1,600 mediana, tierra $50/m², fincas $3.64/m² (≈$25.4k/mz)",
+     "detail": "history.json 9 → 11 dic: terrenos mediana $120k ($50/m²), rentas de casas $1,600 ($6.67/m²), fincas mediana $275k → $280k ($3.64/m² ≈ $25.4k/mz). Santo Domingo $1,180/m² y Villa Fontana $1,228/m² sin cambio desde el 30 nov; los movimientos en Carretera Sur/Bolonia son el tope del robot (muestra), no precios."
+    },
+    {
+     "headline": "0 casas deal: las dos 'baratas' nuevas son su nivel local",
+     "detail": "La 'casa nueva' en Veracruz 33370385 a $95k (230.57 m²) parecía 30–39% bajo Veracruz del mismo tamaño, pero 230.57 m² es un lote estándar de urbanización en km 13–14 que pide $95–110k (Valle Santa María 4/4 $98k, Gabanic $110k, copia de Ana Pérez $95k; el mismo grupo también la publica a $130k). Km 12.8 Carretera a Masaya 3 hab 366 m² $80k (33363792): las casas de 3 hab en km 12–13 en lotes de 210–213 m² piden $80–117k (n=4) → nivel bajo, llamar primero por los m² construidos, no es deal."
+    },
+    {
+     "headline": "Truco de republicar: la finca de El Crucero de ~91.5 mz aparece 'nueva'",
+     "detail": "31585412 ('Increíble y Amplia Finca en El Crucero - DC', $800k, 641,560 m² = 91.8 mz — la finca 'Las Nubes' del 5 dic) salió hoy y 33369719 ('…Finca en venta ubicada en El Crucero - DC', mismo $800k, 639,366 m² = 91.5 mz, $8,742/mz, Santa Lucía) apareció como nueva → misma finca, se reinician los días en el mercado. Sin vender desde al menos el 30 nov al precio de El Crucero de $8.7–9k/mz."
+    },
+    {
+     "headline": "Ometepe 66.6 mz frente al lago (Filé Mignon) SUBIÓ de $550k a $650k",
+     "detail": "32333875 (Bastien Mahé) +18% hoy → $9,760/mz. Una subida en una propiedad trofeo = el dueño prueba el techo, no señal de venta. Sigue siendo el único anuncio de Ometepe de más de 50 mz."
+    },
+    {
+     "headline": "Referencia de renta de tierra: todavía sin cifra por año",
+     "detail": "Terrenos en renta en Encuentra24 (44 anuncios) son casi todos lotes urbanos ($1,000–3,600 por 1,200–4,500 m²). Rentas de fincas: finca de 660 mz en Jinotepe $2,917 (si es mensual ≈ $53/mz/año, estimado) y Camino de Bolas 1 mz $1,000 (periodo no indicado). Discovernica, orilla del Lago de Managua 121 mz: 65 mz secas a $10,000/mz + 56 mz que se inundan en invierno a $5,000 = $930k."
+    },
+    {
+     "headline": "Mi récord: 53 picks, 4 aciertos, 1 fallo — 80% de acierto (5 calificados)",
+     "detail": "scorecard.py tras el archivo de hoy: 4 de 53 picks salieron (8%) vs 13.3% del mercado. Con el robot topando casas, las 'salidas' de casas no pueden calificar picks hasta que corra la 2.0.2."
+    },
+    {
+     "headline": "Fotos de las salidas: 1,532/1,566 conservadas (97.8%)",
+     "detail": "Los anuncios que salieron en los últimos 7 días (incluidas las 'salidas' por el tope del robot) siguen con ruta de foto. No probé el servidor de fotos desde mi corrida (bloqueado antes)."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Revisar versión del robot",
+     "why": "Con el robot 2.0.1 cada salida/mediana de casas es un artefacto del tope.",
+     "found": "status.json robot '2.0.1', 396 páginas; casas 4,499 el 10 y 11 dic; volvieron 396/1,093, 442 'salidas' nuevas. Ids en pulled.json lote 2026-12-11.",
+     "next": "Si status dice 2.0.2 y casas >4,500: contar regresos de los 1,199 ids pendientes y recalcular medianas por barrio. Si sigue 2.0.1: dejar las salidas de casas fuera de toda estadística y repetirlo."
+    },
+    {
+     "topic": "Altos de Santo Domingo 6 hab, venta del dueño",
+     "why": "Mejor opción de ciudad para el orfanato hoy; faltan m² construidos y lote.",
+     "found": "33217365 $265k, 250 m², 6/4, 3 parqueos, dueña Gina Mairena, vista desde el 5 dic, sin copias. Otra de 250 m² 6 hab 'Santo Domingo exclusive' 33128442 pide $380k (7 baños). La página del anuncio está bloqueada para mi lector.",
+     "next": "Comparar fotos/campos con 33128442; revisar cambios de precio; lista de preguntas para la dueña (construcción vs lote, plantas, patio, reglas del residencial)."
+    },
+    {
+     "topic": "Renta de finca por manzana por año",
+     "why": "Rentar tierra con riego es la forma barata de probar la idea de la lechería.",
+     "found": "Finca de 660 mz en Jinotepe $2,917 (periodo no indicado; si es mensual ≈ $53/mz/año); Camino de Bolas 1 mz $1,000 (periodo no indicado); Malacatoya '$2,000 por bloque'.",
+     "next": "Leer los anuncios de Jinotepe y Camino de Bolas para el periodo; pedir a The Buyer/Scout una cifra local de renta de tierra."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, revisei 100 anúncios novos: 0 casas deal, 0 passaram no Filete. O mais importante: o robô do seu PC ainda está na versão 2.0.1, então lê só ~4.500 casas e marca centenas como 'vendidas' toda noite (442 esta noite, 1.093 em 10 dez) — recarregue a extensão 2.0.2. Melhor achado para o orfanato: Altos de Santo Domingo 6 quartos/4 banheiros, $265k, vendida pelo dono.",
+   "watch": "Primeiro o robô: recarregue a extensão 2.0.2 (extension/r-robot.zip) para que as casas passem de 4.500 e as 'saídas' voltem a significar algo. Depois: uma ligação para a dona em Altos de Santo Domingo (m² construídos, quintal, regras do condomínio).",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Altos de Santo Domingo — casa 6 quartos / 4 banheiros, venda direta do dono, $265k",
+     "metric": "250 m² → $1.060/m², 9% abaixo da mediana de Santo Domingo do mesmo tamanho $1.163/m² (200–312 m², sem duplicados, n=61). Dentro de Altos de SD só há 3 comparáveis do mesmo tamanho (263–300 m²) a $1.200–1.293/m² → 12–18% abaixo, mas n=3 < 5 → não é deal pela sua regra.",
+     "value": "Comparáveis: bairro 250 m² × $1.163 = $291k · Altos 250 m² × $1.200–1.293 = $300–323k · por quarto: $44k vs $74k mediana das casas de 6+ quartos em Santo Domingo (n=5).",
+     "why": "Opção urbana para o orfanato em área nobre: 6 quartos + 4 banheiros por $265k, vendida diretamente pela dona (sem cópias de corretores) → sem comissão, mais margem para negociar. 3 vagas.",
+     "bear": "6 quartos em 250 m² são ≈42 m² por quarto: provavelmente 2 andares em lote pequeno com pouco quintal. Dentro de um condomínio, as regras ou os vizinhos podem bloquear uso institucional.",
+     "verify": [
+      "250 m² é construção ou lote? andares, quintal",
+      "Regras do condomínio sobre uso coletivo + licença MIFAN para lar de crianças",
+      "Escritura inscrita, certidão de ônus, quitação municipal (venda do dono)"
+     ],
+     "rent_note": "Aluguéis em SD do mesmo tamanho ≈$6,9–7,0/m² (n=29–49) → ≈$1.600–1.740/mês = 0,60–0,66% do preço."
+    },
+    {
+     "title": "Chácara em Las Jaguitas — lote 3.795 m², 4 quartos, $180k (7 anúncios, provavelmente uma imobiliária)",
+     "metric": "$47/m² de terreno com a casa incluída. O terreno em Las Jaguitas pede $22–35/m² (3 mz $465k; 22.022 m² $550k; 3.570 m² $126,6k) → terreno ≈$84–135k, casa ≈$45–96k. Preço justo, não abaixo da zona.",
+     "value": "Terreno + construção: terreno $84–135k + casa básica $45–96k ≈ $180k · as casas do local são um nível barato (até $435/m²).",
+     "why": "Espaço para crianças: 0,54 manzana com lugar para horta ou alguns animais, 4 quartos, ~20–25 min da Carretera a Masaya. Mesmo $180k nos 7 anúncios (o mais antigo desde 30 nov).",
+     "bear": "Quase todo o preço é terreno, então a casa provavelmente é básica ou velha; Las Jaguitas é uma comarca periurbana de baixa renda com alguns galpões (um galpão repetido ~18 vezes), não um bairro de chácaras.",
+     "verify": [
+      "m² construídos, ano, estado; fonte de água (poço?)",
+      "Acesso na época de chuvas, drenagem, tráfego de caminhões",
+      "Escritura + certidão de ônus; por que o preço não cai em 7 cópias"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "title": "Villa El Carmen (Los Cedros, km 29 Carretera Vieja a León) — 19 mz com poço ativo + nascente, $133k",
+     "metric": "133.803 m² = 19,15 mz → $6.945/mz. Comparáveis locais: Nagarote 7–15 mz $4.707–4.741/mz (RE/MAX ×3), Villa El Carmen 6 mz $5.740–6.961, 50,3 mz $3.978 → valor justo pelo tamanho ≈$4,5–5,7k/mz; esta pede ~20–50% A MAIS.",
+     "value": "Comparáveis: 19,15 mz × $4,5–5,7k = $86–109k · os $24–47k extras são o que você paga pelo poço + nascente.",
+     "why": "Água à vista: poço ativo e nascente natural, pastos cercados, solo cultivável, 35–40 min de Manágua. Ingresso pequeno para testar leite/pasto irrigado perto da cidade.",
+     "bear": "Não é barata para a planície: sem construções, sem luz mencionada, 5 km de estrada de terra, 6 meses de seca. Some casa, curral, sala de ordenha e linha elétrica antes de virar fazenda de teste.",
+     "verify": [
+      "Teste de vazão do poço (gpm) e se a nascente corre em abril",
+      "Distância até a rede elétrica; estrada em outubro",
+      "Área na escritura (19 vs 19,15 mz) + licença de água (3–20 ha → autoridade de bacia; licença do poço)"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "🚨 O robô do seu PC ainda está na versão 2.0.1 → casas limitadas a ~4.500",
+     "detail": "data/status.json diz robô '2.0.1' (396 páginas). A correção 2.0.2 do repositório lê até 400 páginas por categoria; a 2.0.1 para em 150 páginas ≈ 4.500 casas. Casas ativas = 4.499 em 10 E 11 dez: ≈1.060 casas ficam além do limite (5.562 → 4.499) e toda noite uma leva diferente fica de fora e são marcadas como 'saídas'. Só 396 das 1.093 'saídas' de 10 dez voltaram (36,2%) enquanto outras 442 'saíram' esta noite (445 das 465 saídas de hoje foram vistas pela primeira vez em 30 nov). As outras categorias estão completas (terrenos 2.045, aluguéis 2.504). Solução: recarregar a extensão 2.0.2 (extension/r-robot.zip) no Chrome."
+    },
+    {
+     "headline": "Atividade real hoje: 100 anúncios novos, ≈23 saídas reais, 11 quedas / 14 altas",
+     "detail": "Novos: 40 casas, 27 casas para alugar, 14 terrenos, 1 fazenda, 0 com preço $0. Saídas fora de casas: 23 (2 fazendas, 4 terrenos, 1 comercial, 16 aluguéis). Mais altas que quedas: Gabanic subiu seu lote do km 12,5 Carretera a Masaya de $80k para $90k em 8 cópias (um só evento), casa em Las Colinas 32705696 de $165k para $200k (+21%), casa em Los Robles de $180k para $192,5k ×2. Maior queda: terreno na Av. Jean Paul Genie $1,4M → $1,2M (−14%). Aluguéis em Vistas de Esquipulas caíram $800 → $700 em 4 anúncios (um corretor)."
+    },
+    {
+     "headline": "Preços pedidos estáveis: aluguel de casas $1.600 mediana, terra $50/m², fazendas $3,64/m² (≈$25,4k/mz)",
+     "detail": "history.json 9 → 11 dez: terrenos mediana $120k ($50/m²), aluguéis de casas $1.600 ($6,67/m²), fazendas mediana $275k → $280k ($3,64/m² ≈ $25,4k/mz). Santo Domingo $1.180/m² e Villa Fontana $1.228/m² sem mudança desde 30 nov; os movimentos em Carretera Sur/Bolonia são o limite do robô (amostra), não preços."
+    },
+    {
+     "headline": "0 casas deal: as duas 'baratas' novas são o nível local",
+     "detail": "A 'casa nova' em Veracruz 33370385 a $95k (230,57 m²) parecia 30–39% abaixo de Veracruz do mesmo tamanho, mas 230,57 m² é um lote padrão de loteamento no km 13–14 que pede $95–110k (Valle Santa María 4/4 $98k, Gabanic $110k, cópia de Ana Pérez $95k; o mesmo grupo também anuncia a $130k). Km 12,8 Carretera a Masaya 3 quartos 366 m² $80k (33363792): casas de 3 quartos no km 12–13 em lotes de 210–213 m² pedem $80–117k (n=4) → nível baixo, ligar primeiro pelos m² construídos, não é deal."
+    },
+    {
+     "headline": "Truque de republicar: a fazenda de El Crucero de ~91,5 mz aparece 'nova'",
+     "detail": "31585412 ('Increíble y Amplia Finca en El Crucero - DC', $800k, 641.560 m² = 91,8 mz — a fazenda 'Las Nubes' de 5 dez) saiu hoje e 33369719 ('…Finca en venta ubicada en El Crucero - DC', mesmo $800k, 639.366 m² = 91,5 mz, $8.742/mz, Santa Lucía) apareceu como nova → mesma fazenda, os dias no mercado zeram. Sem vender desde pelo menos 30 nov ao preço de El Crucero de $8,7–9k/mz."
+    },
+    {
+     "headline": "Ometepe 66,6 mz à beira do lago (Filé Mignon) SUBIU de $550k para $650k",
+     "detail": "32333875 (Bastien Mahé) +18% hoje → $9.760/mz. Alta em imóvel troféu = o dono testa o teto, não sinal de venda. Continua sendo o único anúncio de Ometepe com mais de 50 mz."
+    },
+    {
+     "headline": "Referência de arrendamento de terra: ainda sem número por ano",
+     "detail": "Terrenos para alugar no Encuentra24 (44 anúncios) são quase todos lotes urbanos ($1.000–3.600 por 1.200–4.500 m²). Arrendamento de fazendas: fazenda de 660 mz em Jinotepe $2.917 (se mensal ≈ $53/mz/ano, estimativa) e Camino de Bolas 1 mz $1.000 (período não informado). Discovernica, margem do Lago de Manágua 121 mz: 65 mz secas a $10.000/mz + 56 mz que alagam no inverno a $5.000 = $930k."
+    },
+    {
+     "headline": "Meu histórico: 53 picks, 4 acertos, 1 erro — 80% de acerto (5 avaliados)",
+     "detail": "scorecard.py após o arquivo de hoje: 4 de 53 picks saíram (8%) vs 13,3% do mercado. Com o robô limitando casas, as 'saídas' de casas não podem avaliar picks até a 2.0.2 rodar."
+    },
+    {
+     "headline": "Fotos das saídas: 1.532/1.566 mantidas (97,8%)",
+     "detail": "Os anúncios que saíram nos últimos 7 dias (incluindo as 'saídas' pelo limite do robô) ainda têm caminho de foto. Não testei o servidor de fotos da minha execução (bloqueado antes)."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Checar versão do robô",
+     "why": "Com o robô 2.0.1 toda saída/mediana de casas é artefato do limite.",
+     "found": "status.json robô '2.0.1', 396 páginas; casas 4.499 em 10 e 11 dez; voltaram 396/1.093, 442 'saídas' novas. Ids em pulled.json lote 2026-12-11.",
+     "next": "Se status disser 2.0.2 e casas >4.500: contar retornos dos 1.199 ids pendentes e recalcular medianas por bairro. Se continuar 2.0.1: deixar saídas de casas fora de toda estatística e repetir o aviso."
+    },
+    {
+     "topic": "Altos de Santo Domingo 6 quartos, venda do dono",
+     "why": "Melhor opção urbana para o orfanato hoje; faltam m² construídos e lote.",
+     "found": "33217365 $265k, 250 m², 6/4, 3 vagas, dona Gina Mairena, vista desde 5 dez, sem cópias. Outra de 250 m² 6 quartos 'Santo Domingo exclusive' 33128442 pede $380k (7 banheiros). A página do anúncio está bloqueada para meu leitor.",
+     "next": "Comparar fotos/campos com 33128442; checar mudanças de preço; lista de perguntas para a dona (construção vs lote, andares, quintal, regras do condomínio)."
+    },
+    {
+     "topic": "Arrendamento de fazenda por manzana por ano",
+     "why": "Arrendar terra irrigada é o jeito barato de testar a ideia do leite.",
+     "found": "Fazenda de 660 mz em Jinotepe $2.917 (período não informado; se mensal ≈ $53/mz/ano); Camino de Bolas 1 mz $1.000 (período não informado); Malacatoya '$2.000 por bloco'.",
+     "next": "Ler os anúncios de Jinotepe e Camino de Bolas para o período; pedir a The Buyer/Scout um número local de arrendamento."
+    }
+   ]
+  }
+ }
+}
