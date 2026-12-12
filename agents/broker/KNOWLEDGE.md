@@ -31,6 +31,9 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-11: the 'mass casas exits' have a cause — data/status.json says the robot on R's PC is still 2.0.1 (MAX_PAGES 150 ≈ 4,500 houses; the 2.0.2 fix in the repo reads 400). Casas active = 4,499 on Dec 10 and 11; 396 of the 1,093 Dec-10 exits came back but 442 others 'left'. Until status says 2.0.2, casas exits and barrio medians outside SD/VF are crawl artifacts — other categories are complete. [data/status.json, extension/robot/robot.js, data/history.json]
 - 2026-12-11: relists reset days-on-market — El Crucero 91.8 mz 'Las Nubes' finca $800k (31585412) left and came back as 33369719 (91.5 mz, same $800k, another agency) the same night. Match new fincas against exits by price + size ±1% before calling either 'new' or 'sold'. [data/market.json]
 
+- 2026-12-12: the 2.0.1 cap hits whole agencies at once — 352 of 620 casas 'exits' tonight were Aurora Beachfront (237) + Aurora León (115), incl. 2 Filé Mignon cards and the Apoyo orphanage pick, while 593 of 1,199 pending ids came back (49%). With the cap, one agency's slice falls off per night; never mark a card 'gone' or a pick 'hit' on a casas exit until robot 2.0.2 confirms day 2. [data/market.json, data/status.json, pulled.json]
+- 2026-12-12: agents moving stock between accounts look like exit + new — kwNicaragua's SJDS Marsella lot $78k and Popoyo lot $72k left and returned the same night as Eric Cornavaca (33375090, 33375115), same titles/prices. Match new ads vs exits by title + price before counting 'new' or 'sold'. [data/market.json]
+
 ## Barrios to watch
 - 2026-12-01 gross rent yield (median rent ×12 ÷ median ask, estimate): Carretera a Masaya 10.2%, Carretera Sur 8.1%, Veracruz 7.9%, Las Colinas ~7.2–7.4%, Villa Fontana 6.9%, Santo Domingo ~6.0%; San Juan del Sur 2.2% (only 7 house rentals). Bolonia 19% is distorted — houses there rent as offices. [data/market.json]
 
@@ -79,6 +82,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-10: El Timal / Malacatoya (Tipitapa) small fincas: 4–5 mz ask $9.9–11.9k/mz (31287751, 33011710, 33024893), Las Banderas 4.98 mz $3,012/mz; a private 5-mz ad at $10k total (33351969) is 80% below — title check first. Northern coffee land ≈$6.6–14.9k/mz (San Juan del Río Coco 11 mz $9,944, San Ramón 10–14 mz $6.6–9.4k). Carazo 20–25 mz $9.9–12.2k/mz; Jinotepe La Esperanza 21.6 mz with well+river+corrals cut $600k → $400k = $18.5k/mz (still +60–85%). [data/market.json]
 
 - 2026-12-11: Villa El Carmen / Nagarote small fincas — RE/MAX Nagarote 7–15 mz agricultural lots $4,707–4,741/mz (one finca split), VEC 6 mz $5,740–6,961, 50.3 mz $3,978; RE/MAX Los Cedros (km 29 Carretera Vieja a León) 19.15 mz with active well + spring $133k = $6,945/mz → water adds ≈20–50% over dry plain land. Lake Managua shore (discovernica 14699): dry mz $10,000, winter-flooded mz $5,000. [remax-centralamerica.com 00158953073; discovernica 14699; data/market.json]
+
+- 2026-12-12: Tipitapa–Masaya road corridor small fincas (3–15 mz) ask $14.9–24.9k/mz, median $18.9k (n=3: 30351854, 32812720, 32901251) — between El Timal/Malacatoya lowland ($2–12k) and the Masaya meseta/Masatepe fruit land ($25–26k/mz, RE/MAX 002883143050, 002883143062). 'Masaya km 34' titles are often Tipitapa municipio; Guanacastillo 5.9 mz $115k (5 posts) = corridor price. The robot's `f` 'rio' tag sits on almost every finca — it is noise; only 'pozo' or ad text proves water. [data/market.json, Devil's Advocate, remax-centralamerica.com]
 
 ## Orphanage candidates (shortlist, with status)
 - Ometepe finca, 22 manzanas (R liked it; idea: irrigated dairy funds the orphanage).

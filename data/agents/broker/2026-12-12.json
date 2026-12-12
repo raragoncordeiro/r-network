@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-12",
+ "hook": "Hey R, I reviewed 74 new listings: 0 house deals, 0 passed Filete. The robot is still 2.0.1 (3rd day): 620 houses 'left' tonight, 352 of them Aurora's — including the Playa Maderas villa you liked — but half of earlier 'exits' came back, so these are not sales. Finca of the day: Guanacastillo 5.9 mz $115k — fair price, not a bargain, and no well.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [
+  {
+   "id": "31939502",
+   "title": "Guanacastillo (Tipitapa–Masaya road, km 34) — 5.9 mz citrus finca, $115k (5 posts)",
+   "cat": "fincas",
+   "loc": "Guanacastillo, Tipitapa (title says 'Masaya km 34')",
+   "price": 115000,
+   "metric": "41,453 m² = 5.93 mz → $19.4k/mz (the ad also says 35,130 m² = 5.03 mz → $22.9k/mz). Right comps = Tipitapa–Masaya road corridor 3–15 mz: $14.9k–24.9k/mz, median $18.9k (n=3) → 2% ABOVE at 5.93 mz, 21% above at 5.03 mz. Only vs the Masaya meseta (Masatepe/Niquinohomo, median ≈$25k, n≈21) does it look 22% cheap — wrong comp set.",
+   "value": "Comps: 5.93 mz × $18.9k = $112k (corridor) · RE/MAX Masatepe fruit land $25–26k/mz (002883143050, 002883143062) → upland is pricier · + a drilled well (≈$10–15k, estimate) before it can irrigate.",
+   "why": "Flat, fenced, fertile citrus/fruit land with power, piped water, a small workers' house, 700 m off the paved Tipitapa–Masaya road, ~35 min from Managua. Small ticket; 5 brokers + a $120k → $115k cut = flexible seller.",
+   "bear": "Fair, not cheap: it sits in the dry corridor, priced like its neighbours on the road. No well (only 2 storage tanks + piped water), so a dairy/irrigation test needs a well first; area disagrees (5.9 vs 5.03 mz).",
+   "risk": 3,
+   "verify": [
+    "Escritura + plano: 5.9 or 5.03 mz? registered in Tipitapa",
+    "Water: existing well? depth to aquifer + drilling quote; ENACAL/community line",
+    "Access easement for the 700 m dirt road in rainy season; which broker holds the mandate"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/se-vende-finca-en-guanacastillo-masaya-km-34/31939502",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/93/95/02/31939502_47acf0a1f9302206d239ba64f62c33e9-bd1882d",
+   "source": "encuentra24 (robot + ad page read) · RE/MAX Central America comps",
+   "copies": [
+    "33373979",
+    "33031306",
+    "33286753",
+    "33333668"
+   ]
+  }
+ ],
+ "market": [
+  {
+   "headline": "🚨 Robot still 2.0.1 (3rd day): 620 houses 'left' tonight — 352 of them Aurora's",
+   "detail": "data/status.json: robot '2.0.1', casas stuck at 4,499 for the 3rd night. 620 casas marked gone (607 first seen Nov 30): Aurora Beachfront 237 + Aurora León 115 = 352. Meanwhile 593 of the 1,199 'pending exits' came back (49%). Among the 620: our Laguna de Apoyo orphanage pick (33089048) and 2 Filé Mignon cards — the Playa Maderas villa you liked (33089146) and Cosigüina (33089414). Treat as pending, not sold, until day 2. Pending list now 1,226 ids (pulled.json)."
+  },
+  {
+   "headline": "Real activity: 74 new ads, 15 real exits, 4 cuts / 3 raises",
+   "detail": "New: 27 casas, 23 house rentals, 10 terrenos, 8 commercial rentals, 4 apartment rentals, 1 comercial, 1 finca (a copy). Real exits outside casas: 15 (5 terrenos, 4 house rentals, 3 office rentals, 1 local rental, 1 comercial, 1 playa). Cuts: Matagalpa 'view plots' $40k → $25k (28,104 m² = 4.0 mz, $0.89/m² — almost surely the price of ONE plot, not the whole); Sabana Grande land 4,935 m² $1.05M → $810k ($164/m², still 4–10× Sabana Grande land at $17–38/m²; map pin at 12.27 N, −85.08 W (Chontales/Boaco, not Managua) = bad data); La Estancia de Santo Domingo 280 m² 3/2 $375k → $350k (same as Indiana Urbina's $350k copy; Estancia 3-bd tier $290–385k → not a deal); Managua offices-warehouse $800k → $700k."
+  },
+  {
+   "headline": "Relisting, not selling: KW's beach lots moved to an agent's own account",
+   "detail": "kwNicaragua's SJDS lot near Marsella ($78k, 33128375) and Popoyo lot ($72k, 33163285) 'left' and reappeared the same night as Eric Cornavaca's 33375090 and 33375115 — same titles, same prices. Matches the pattern: exits that return under a new id reset days-on-market."
+  },
+  {
+   "headline": "Asking prices flat: land $50/m², house rents $1,600, fincas ≈$25.4k/mz",
+   "detail": "history.json Dec 11 → 12: terrenos median $120k ($50.09/m²), house rents $1,600 ($6.67/m²), fincas $280k → $275k ($3.63/m² ≈ $25.4k/mz). Santo Domingo $1,180/m² and Villa Fontana $1,228/m² unchanged since Nov 30. Las Colinas $1,000 → $923/m² and Bolonia $621 → $583 = the robot cap changing the sample, not prices."
+  },
+  {
+   "headline": "0 house deals: every new house sits in its local tier",
+   "detail": "No house first seen or cut since Dec 8 passes both tests (≥15% below barrio ½–2× AND same-size, n≥5). New ones: Monteclara km 13 new 3-bd 216.6 m² $110k ×2 (km 12–14 tier $95–117k); Praderas del Doral 5/3 $89.5k ×3 posts (3-bd there $58–140k, not an 'área noble'); Monseñor Lezcano 3/4.5 $75k (barrio $48–140k); Alamedas Castellanas $300k ×2 (no m²)."
+  },
+  {
+   "headline": "Photos of exits: 1,514/1,557 kept (97.2%)",
+   "detail": "Listings that left in the last 7 days still holding a photo link: 1,514 of 1,557; outside casas 387 of 390. The photo host is blocked from my workspace (HTTP 403), so I can't test whether Encuentra24 deletes photos after removal."
+  },
+  {
+   "headline": "My record: 54 picks, 6 hits, 1 miss — hit rate 86% (provisional)",
+   "detail": "scorecard.json: 9 picks exited, 44 active, 1 rated by you, 1 real sale logged. Careful: with the 2.0.1 cap, a casas 'exit' is not a sale, so hits on houses stay provisional until the robot is fixed."
+  }
+ ],
+ "watch": "Robot first: reload the 2.0.2 extension (extension/r-robot.zip). Tomorrow I check whether Aurora's 352 houses (incl. your 👍 Playa Maderas villa) come back — if they stay gone, it's real.",
+ "filet": [],
+ "scan": {
+  "reviewed": 11732,
+  "new": 74,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-12 08:44 UTC)",
+   "encuentra24 ad page 31939502",
+   "remax-centralamerica.com (002883143050, 002883143062, 002882823016)"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "Aurora's 352 houses: day-2 check",
+   "why": "Includes your 👍 Playa Maderas villa, the Cosigüina card and the Apoyo dorm house — sold or crawl cap?",
+   "found": "Aurora Beachfront 237 + Aurora León 115 casas marked gone Dec 12 (last seen Dec 11); 26 Aurora Beachfront casas still active. All casas → probably the 2.0.1 cap rotating. Ids in pulled.json batch 2026-12-12.",
+   "next": "Count returns tomorrow; if Playa Maderas (33089146) stays gone 2 days with robot 2.0.2, mark it 'gone' in filet.json and tell R.",
+   "sources": [
+    "data/market.json",
+    "data/agents/broker/pulled.json"
+   ]
+  },
+  {
+   "topic": "Robot version check",
+   "why": "Every casas exit/median is unreliable on 2.0.1.",
+   "found": "status.json robot '2.0.1', 397 pages; casas 4,499 on Dec 10, 11 and 12; 593/1,199 pending returned; 620 new 'exits'; pending 1,226.",
+   "next": "If 2.0.2 and casas >4,500: count returns, rebuild barrio medians, re-run scorecard; else keep casas exits out of stats.",
+   "sources": [
+    "data/status.json",
+    "data/history.json"
+   ]
+  },
+  {
+   "topic": "Two Filé Mignon candidates in the mountains",
+   "why": "R likes livable view property; both are new (Dec 9).",
+   "found": "Telpaneca (Madriz) 8 mz coffee-climate farm $85k (32116977, robot flags well + river + power; ≈$10.6k/mz); 'Private hillside pool & mountain views' $385k (33361916, Mike Quinn, filed under Ciudad Managua). Both ad pages unreadable from my run; no photo in the robot data.",
+   "next": "Find altitude (comarca), photos and title; add to filet.json only if views/altitude are confirmed.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/8-manzana-farm-in-the-mountains-of-madriz-ideal-climate-for-coffee/32116977",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/private-hillside-pool-mountain-views-newly-refreshed-terrace-oasis-ready-for-relaxing-entertaining-sunset-dips/33361916"
+   ]
+  }
+ ],
+ "run": {
+  "data_snapshot": "2026-12-12T08:44:46.262Z",
+  "note": "robot status 2.0.1 (3rd day): casas capped at 4,499; casas exits not real. Filé Mignon: nothing new qualified (2 candidates unverified, see prep). No orphanage pick: nothing new fit; no re-features."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, revisé 74 anuncios nuevos: 0 casas deal, 0 pasaron Filete. El robot sigue en 2.0.1 (3er día): esta noche 620 casas 'salieron', 352 de Aurora — incluida la villa de Playa Maderas que te gustó — pero la mitad de las 'salidas' anteriores volvió, así que no son ventas. Finca del día: Guanacastillo 5.9 mz $115k — precio justo, no ganga, y sin pozo.",
+   "watch": "Primero el robot: recarga la extensión 2.0.2 (extension/r-robot.zip). Mañana reviso si vuelven las 352 casas de Aurora (incluida tu villa 👍 de Playa Maderas) — si siguen fuera, es real.",
+   "deals": [],
+   "orphanage": [],
+   "fincas": [
+    {
+     "title": "Guanacastillo (carretera Tipitapa–Masaya, km 34) — finca de cítricos 5.9 mz, $115k (5 publicaciones)",
+     "metric": "41,453 m² = 5.93 mz → $19.4k/mz (el anuncio también dice 35,130 m² = 5.03 mz → $22.9k/mz). Comparables correctos = corredor Tipitapa–Masaya 3–15 mz: $14.9k–24.9k/mz, mediana $18.9k (n=3) → 2% ARRIBA con 5.93 mz, 21% arriba con 5.03 mz. Solo contra la meseta de Masaya (Masatepe/Niquinohomo, mediana ≈$25k, n≈21) parece 22% barata — comparación equivocada.",
+     "value": "Comparables: 5.93 mz × $18.9k = $112k (corredor) · RE/MAX Masatepe tierra frutal $25–26k/mz (002883143050, 002883143062) → la meseta es más cara · + un pozo perforado (≈$10–15k, estimado) antes de poder regar.",
+     "why": "Tierra plana, cercada y fértil con cítricos/frutales, luz, agua potable, casita de trabajadores, a 700 m de la carretera pavimentada Tipitapa–Masaya, ~35 min de Managua. Ticket pequeño; 5 corredores + rebaja de $120k → $115k = vendedor flexible.",
+     "bear": "Justa, no barata: está en el corredor seco, con precio igual al de sus vecinos sobre la carretera. Sin pozo (solo 2 pilas + agua potable), así que una prueba de lechería/riego necesita pozo primero; el área no cuadra (5.9 vs 5.03 mz).",
+     "verify": [
+      "Escritura + plano: ¿5.9 o 5.03 mz? inscrita en Tipitapa",
+      "Agua: ¿hay pozo? profundidad del acuífero + cotización de perforación; línea ENACAL/comunitaria",
+      "Servidumbre de paso de los 700 m de tierra en invierno; qué corredor tiene la exclusiva"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "🚨 El robot sigue en 2.0.1 (3er día): 620 casas 'salieron' esta noche — 352 de Aurora",
+     "detail": "data/status.json: robot '2.0.1', casas trabadas en 4,499 por 3ª noche. 620 casas marcadas como salidas (607 vistas desde el 30 nov): Aurora Beachfront 237 + Aurora León 115 = 352. Mientras tanto volvieron 593 de las 1,199 'salidas pendientes' (49%). Entre las 620: nuestra casa-dormitorio de Laguna de Apoyo para el orfanato (33089048) y 2 tarjetas de Filé Mignon — la villa de Playa Maderas que te gustó (33089146) y Cosigüina (33089414). Pendientes, no vendidas, hasta el día 2. Lista pendiente: 1,226 ids (pulled.json)."
+    },
+    {
+     "headline": "Actividad real: 74 anuncios nuevos, 15 salidas reales, 4 rebajas / 3 subidas",
+     "detail": "Nuevos: 27 casas, 23 casas en renta, 10 terrenos, 8 locales en renta, 4 apartamentos en renta, 1 comercial, 1 finca (copia). Salidas reales fuera de casas: 15 (5 terrenos, 4 casas en renta, 3 oficinas en renta, 1 local en renta, 1 comercial, 1 playa). Rebajas: 'lotes con vista' en Matagalpa $40k → $25k (28,104 m² = 4.0 mz, $0.89/m² — casi seguro es el precio de UN lote, no del total); terreno Sabana Grande 4,935 m² $1.05M → $810k ($164/m², sigue 4–10× la tierra de Sabana Grande a $17–38/m²; el pin del mapa está en 12.27 N, −85.08 O (Chontales/Boaco, no Managua) = dato malo); La Estancia de Santo Domingo 280 m² 3/2 $375k → $350k (igual que la copia de Indiana Urbina a $350k; nivel 3 hab de La Estancia $290–385k → no es deal); oficinas-bodega en Managua $800k → $700k."
+    },
+    {
+     "headline": "Republicar, no vender: los lotes de playa de KW pasaron a la cuenta de un agente",
+     "detail": "El lote de SJDS cerca de Marsella ($78k, 33128375) y el de Popoyo ($72k, 33163285) de kwNicaragua 'salieron' y reaparecieron la misma noche como 33375090 y 33375115 de Eric Cornavaca — mismos títulos, mismos precios. Confirma el patrón: salidas que vuelven con otro id reinician los días en el mercado."
+    },
+    {
+     "headline": "Precios de oferta planos: tierra $50/m², renta de casas $1,600, fincas ≈$25.4k/mz",
+     "detail": "history.json 11 → 12 dic: mediana de terrenos $120k ($50.09/m²), renta de casas $1,600 ($6.67/m²), fincas $280k → $275k ($3.63/m² ≈ $25.4k/mz). Santo Domingo $1,180/m² y Villa Fontana $1,228/m² sin cambio desde el 30 nov. Las Colinas $1,000 → $923/m² y Bolonia $621 → $583 = el tope del robot cambiando la muestra, no los precios."
+    },
+    {
+     "headline": "0 casas deal: cada casa nueva está en su nivel local",
+     "detail": "Ninguna casa nueva o rebajada desde el 8 dic pasa las dos pruebas (≥15% bajo el barrio ½–2× Y mismo tamaño, n≥5). Las nuevas: Monteclara km 13 casa nueva 3 hab 216.6 m² $110k ×2 (nivel km 12–14 $95–117k); Praderas del Doral 5/3 $89.5k ×3 publicaciones (3 hab ahí $58–140k, no es área noble); Monseñor Lezcano 3/4.5 $75k (barrio $48–140k); Alamedas Castellanas $300k ×2 (sin m²)."
+    },
+    {
+     "headline": "Fotos de salidas: 1,514/1,557 conservadas (97.2%)",
+     "detail": "Anuncios que salieron en los últimos 7 días que aún tienen enlace de foto: 1,514 de 1,557; fuera de casas 387 de 390. El servidor de fotos está bloqueado desde mi entorno (HTTP 403), así que no puedo probar si Encuentra24 borra las fotos al retirar el anuncio."
+    },
+    {
+     "headline": "Mi récord: 54 picks, 6 aciertos, 1 fallo — 86% (provisional)",
+     "detail": "scorecard.json: 9 picks salieron, 44 activos, 1 calificado por ti, 1 venta real registrada. Ojo: con el tope de 2.0.1, una 'salida' de casa no es una venta, así que los aciertos en casas son provisionales hasta arreglar el robot."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Las 352 casas de Aurora: revisión del día 2",
+     "why": "Incluye tu villa 👍 de Playa Maderas, la tarjeta de Cosigüina y la casa-dormitorio de Apoyo — ¿vendidas o tope del robot?",
+     "found": "Aurora Beachfront 237 + Aurora León 115 casas marcadas fuera el 12 dic (vistas por última vez el 11); 26 casas de Aurora Beachfront siguen activas. Todas casas → probablemente el tope 2.0.1 rotando. Ids en pulled.json lote 2026-12-12.",
+     "next": "Contar regresos mañana; si Playa Maderas (33089146) sigue fuera 2 días con robot 2.0.2, marcarla 'gone' en filet.json y avisarte."
+    },
+    {
+     "topic": "Revisión de versión del robot",
+     "why": "Toda salida/mediana de casas es poco confiable en 2.0.1.",
+     "found": "status.json robot '2.0.1', 397 páginas; casas 4,499 el 10, 11 y 12 dic; 593/1,199 pendientes volvieron; 620 'salidas' nuevas; pendientes 1,226.",
+     "next": "Si 2.0.2 y casas >4,500: contar regresos, recalcular medianas por barrio, correr el scorecard; si no, dejar las salidas de casas fuera de las estadísticas."
+    },
+    {
+     "topic": "Dos candidatas a Filé Mignon en la montaña",
+     "why": "Te gustan las propiedades habitables con vista; ambas son nuevas (9 dic).",
+     "found": "Telpaneca (Madriz) finca de 8 mz con clima de café $85k (32116977, el robot marca pozo + río + luz; ≈$10.6k/mz); 'Piscina en ladera privada y vista a las montañas' $385k (33361916, Mike Quinn, archivada en Ciudad Managua). No pude leer los anuncios; sin foto en los datos del robot.",
+     "next": "Buscar altura (comarca), fotos y escritura; agregar a filet.json solo si se confirma vista/altura."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, revisei 74 anúncios novos: 0 casas deal, 0 passaram no Filete. O robô continua na 2.0.1 (3º dia): esta noite 620 casas 'saíram', 352 da Aurora — incluindo a villa de Playa Maderas que você curtiu — mas metade das 'saídas' anteriores voltou, então não são vendas. Fazenda do dia: Guanacastillo 5,9 mz $115k — preço justo, não pechincha, e sem poço.",
+   "watch": "Primeiro o robô: recarregue a extensão 2.0.2 (extension/r-robot.zip). Amanhã vejo se as 352 casas da Aurora (incl. sua villa 👍 de Playa Maderas) voltam — se continuarem fora, é real.",
+   "deals": [],
+   "orphanage": [],
+   "fincas": [
+    {
+     "title": "Guanacastillo (estrada Tipitapa–Masaya, km 34) — fazenda de cítricos 5,9 mz, $115k (5 anúncios)",
+     "metric": "41.453 m² = 5,93 mz → $19,4k/mz (o anúncio também diz 35.130 m² = 5,03 mz → $22,9k/mz). Comparáveis certos = corredor Tipitapa–Masaya 3–15 mz: $14,9k–24,9k/mz, mediana $18,9k (n=3) → 2% ACIMA com 5,93 mz, 21% acima com 5,03 mz. Só contra o planalto de Masaya (Masatepe/Niquinohomo, mediana ≈$25k, n≈21) parece 22% barata — comparação errada.",
+     "value": "Comparáveis: 5,93 mz × $18,9k = $112k (corredor) · RE/MAX Masatepe terra frutífera $25–26k/mz (002883143050, 002883143062) → o planalto é mais caro · + um poço perfurado (≈$10–15k, estimativa) antes de poder irrigar.",
+     "why": "Terra plana, cercada e fértil com cítricos/frutíferas, luz, água encanada, casinha de trabalhadores, a 700 m da estrada asfaltada Tipitapa–Masaya, ~35 min de Manágua. Ticket pequeno; 5 corretores + redução de $120k → $115k = vendedor flexível.",
+     "bear": "Justa, não barata: fica no corredor seco, com preço igual ao dos vizinhos na estrada. Sem poço (só 2 caixas d'água + água encanada), então um teste de leite/irrigação precisa de poço primeiro; a área não bate (5,9 vs 5,03 mz).",
+     "verify": [
+      "Escritura + planta: 5,9 ou 5,03 mz? registrada em Tipitapa",
+      "Água: existe poço? profundidade do aquífero + orçamento de perfuração; ligação ENACAL/comunitária",
+      "Servidão de passagem dos 700 m de terra no inverno; qual corretor tem a exclusividade"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "🚨 Robô ainda na 2.0.1 (3º dia): 620 casas 'saíram' esta noite — 352 da Aurora",
+     "detail": "data/status.json: robô '2.0.1', casas travadas em 4.499 pela 3ª noite. 620 casas marcadas como saídas (607 vistas desde 30/nov): Aurora Beachfront 237 + Aurora León 115 = 352. Enquanto isso voltaram 593 das 1.199 'saídas pendentes' (49%). Entre as 620: nossa casa-dormitório da Laguna de Apoyo para o orfanato (33089048) e 2 cartões do Filé Mignon — a villa de Playa Maderas que você curtiu (33089146) e Cosigüina (33089414). Pendentes, não vendidas, até o dia 2. Lista pendente: 1.226 ids (pulled.json)."
+    },
+    {
+     "headline": "Atividade real: 74 anúncios novos, 15 saídas reais, 4 reduções / 3 aumentos",
+     "detail": "Novos: 27 casas, 23 casas para alugar, 10 terrenos, 8 lojas para alugar, 4 apartamentos para alugar, 1 comercial, 1 fazenda (cópia). Saídas reais fora de casas: 15 (5 terrenos, 4 casas para alugar, 3 escritórios para alugar, 1 loja para alugar, 1 comercial, 1 praia). Reduções: 'lotes com vista' em Matagalpa $40k → $25k (28.104 m² = 4,0 mz, $0,89/m² — quase certo é o preço de UM lote, não do total); terreno Sabana Grande 4.935 m² $1,05M → $810k ($164/m², ainda 4–10× a terra de Sabana Grande a $17–38/m²; o pino do mapa está em 12,27 N, −85,08 O (Chontales/Boaco, não Manágua) = dado ruim); La Estancia de Santo Domingo 280 m² 3/2 $375k → $350k (igual à cópia da Indiana Urbina a $350k; faixa 3 quartos da Estancia $290–385k → não é deal); escritórios-galpão em Manágua $800k → $700k."
+    },
+    {
+     "headline": "Republicar, não vender: os lotes de praia da KW foram para a conta de um corretor",
+     "detail": "O lote de SJDS perto de Marsella ($78k, 33128375) e o de Popoyo ($72k, 33163285) da kwNicaragua 'saíram' e reapareceram na mesma noite como 33375090 e 33375115 de Eric Cornavaca — mesmos títulos, mesmos preços. Confirma o padrão: saídas que voltam com outro id zeram os dias no mercado."
+    },
+    {
+     "headline": "Preços pedidos estáveis: terra $50/m², aluguel de casas $1.600, fazendas ≈$25,4k/mz",
+     "detail": "history.json 11 → 12/dez: mediana de terrenos $120k ($50,09/m²), aluguel de casas $1.600 ($6,67/m²), fazendas $280k → $275k ($3,63/m² ≈ $25,4k/mz). Santo Domingo $1.180/m² e Villa Fontana $1.228/m² sem mudança desde 30/nov. Las Colinas $1.000 → $923/m² e Bolonia $621 → $583 = o limite do robô mudando a amostra, não os preços."
+    },
+    {
+     "headline": "0 casas deal: cada casa nova está na sua faixa local",
+     "detail": "Nenhuma casa nova ou reduzida desde 8/dez passa nos dois testes (≥15% abaixo do bairro ½–2× E mesmo tamanho, n≥5). As novas: Monteclara km 13 casa nova 3 qts 216,6 m² $110k ×2 (faixa km 12–14 $95–117k); Praderas del Doral 5/3 $89,5k ×3 anúncios (3 qts lá $58–140k, não é área nobre); Monseñor Lezcano 3/4,5 $75k (bairro $48–140k); Alamedas Castellanas $300k ×2 (sem m²)."
+    },
+    {
+     "headline": "Fotos das saídas: 1.514/1.557 mantidas (97,2%)",
+     "detail": "Anúncios que saíram nos últimos 7 dias que ainda têm link de foto: 1.514 de 1.557; fora de casas 387 de 390. O servidor de fotos está bloqueado no meu ambiente (HTTP 403), então não consigo testar se a Encuentra24 apaga as fotos após a retirada."
+    },
+    {
+     "headline": "Meu placar: 54 picks, 6 acertos, 1 erro — 86% (provisório)",
+     "detail": "scorecard.json: 9 picks saíram, 44 ativos, 1 avaliado por você, 1 venda real registrada. Atenção: com o limite da 2.0.1, uma 'saída' de casa não é venda, então os acertos em casas são provisórios até consertar o robô."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "As 352 casas da Aurora: checagem do dia 2",
+     "why": "Inclui sua villa 👍 de Playa Maderas, o cartão de Cosigüina e a casa-dormitório de Apoyo — vendidas ou limite do robô?",
+     "found": "Aurora Beachfront 237 + Aurora León 115 casas marcadas fora em 12/dez (vistas por último dia 11); 26 casas da Aurora Beachfront seguem ativas. Todas casas → provavelmente o limite 2.0.1 girando. Ids em pulled.json lote 2026-12-12.",
+     "next": "Contar retornos amanhã; se Playa Maderas (33089146) ficar fora 2 dias com robô 2.0.2, marcar 'gone' em filet.json e avisar você."
+    },
+    {
+     "topic": "Checagem da versão do robô",
+     "why": "Toda saída/mediana de casas é pouco confiável na 2.0.1.",
+     "found": "status.json robô '2.0.1', 397 páginas; casas 4.499 em 10, 11 e 12/dez; 593/1.199 pendentes voltaram; 620 'saídas' novas; pendentes 1.226.",
+     "next": "Se 2.0.2 e casas >4.500: contar retornos, recalcular medianas por bairro, rodar o scorecard; senão, manter saídas de casas fora das estatísticas."
+    },
+    {
+     "topic": "Duas candidatas ao Filé Mignon na montanha",
+     "why": "Você gosta de imóveis habitáveis com vista; ambas são novas (9/dez).",
+     "found": "Telpaneca (Madriz) fazenda de 8 mz com clima de café $85k (32116977, o robô marca poço + rio + luz; ≈$10,6k/mz); 'Piscina em encosta privada e vista para as montanhas' $385k (33361916, Mike Quinn, arquivada em Ciudad Managua). Não consegui ler os anúncios; sem foto nos dados do robô.",
+     "next": "Buscar altitude (comarca), fotos e escritura; adicionar ao filet.json só se vista/altitude forem confirmadas."
+    }
+   ]
+  }
+ }
+}
