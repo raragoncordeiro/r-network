@@ -1,0 +1,741 @@
+{
+ "date": "2026-12-12",
+ "hook": "Hey R, spineless cactus at 40% of the dry-season ration kept dairy heifers gaining 1.11 kg/day (vs 1.18) while cutting daily cost 14% and lifting profit 33% — but at 60% gain crashed to 0.78 kg. And test your Aposentillo wells for sulfate: at 4,654 mg/L steers gained 65% less and 1 in 3 died.",
+ "papers": [
+  {
+   "title": "Palma forrageira em dietas de novilhas leiteiras confinadas: desempenho e viabilidade econômica",
+   "authors": "Aguiar MSMA, Silva FF, Donato SLR et al.",
+   "year": 2015,
+   "journal": "Semina: Ciências Agrárias 36(2):1013-1030",
+   "lang": "pt",
+   "url": "https://www.redalyc.org/pdf/4457/445744147040.pdf",
+   "open_access": true,
+   "region": "Brazil – semi-arid (Guanambi, Bahia)",
+   "climate": "semi-arid",
+   "topic": "drought feeding (spineless cactus for dairy heifers)",
+   "finding": "24 confined ¾ Holstein-Zebu heifers (8 months, ~163 kg), 6 per diet, 84 days (Aug–Nov 2010, dry season). Spineless cactus (cv. Gigante) at 0, 200, 400 or 600 g/kg DM replacing sorghum silage and corn. ADG 1.18 / 1.12 / 1.11 / 0.78 kg/d (P=0.0024, Table 7); DM intake 8.04 → 5.16 kg/d; feed conversion did not differ (6.90 / 6.80 / 6.27 / 6.92). Total cost R$5.82 / 5.39 / 5.00 / 4.46 per heifer/day; profit R$1.25 / 1.32 / 1.66 / 0.21; monthly IRR 2.41 / 2.54 / 3.15 / 0.56% (Tables 8–9). Prices: cactus R$0.50, sorghum silage R$0.26, concentrate R$0.88–1.36 per kg DM depending on diet (Table 3); gain valued at R$6.00/kg.",
+   "simple": "Cactus at 40% of the diet: heifers still gained 1.11 kg/day (vs 1.18), daily cost fell from R$5.82 to 5.00 (−14%) and profit rose from R$1.25 to 1.66 (+33%). At 60% cactus, gain crashed to 0.78 kg and profit vanished.",
+   "analogy": "Like cutting your diesel with a cheaper fuel: fine at 40%, but at 60% the engine coughs and the savings disappear.",
+   "chart": {
+    "type": "bars",
+    "title": "Profit per heifer per day by cactus level in the diet",
+    "labels": [
+     "0% cactus",
+     "20%",
+     "40%",
+     "60%"
+    ],
+    "values": [
+     1.25,
+     1.32,
+     1.66,
+     0.21
+    ],
+    "unit": "R$/heifer/day (2010)",
+    "highlight": 2,
+    "note": "Table 8, lucro total por animal; ADG 1.18 / 1.12 / 1.11 / 0.78 kg/d (Table 7)"
+   },
+   "apply": {
+    "finca": "At Aposentillo, a cactus block (Opuntia/Nopalea) could cover up to ~40% of the dry-season ration for weaned heifers, cutting silage + concentrate; never push it to 60%.",
+    "dairy": "Cheaper heifer rearing means cheaper replacements for the future dairy herd: same ~1.1 kg/d gain at −14% daily cost.",
+    "broker": "",
+    "msc": "Price effect, not performance effect: feed conversion did not change (P=0.44); profit came from cactus (R$0.50/kg DM) displacing corn-based concentrate (R$0.88–1.36/kg DM) — note silage (R$0.26) was cheaper than cactus."
+   },
+   "links": [
+    "Fits Jirón 2015 (Camoapa, Nicaragua): cheaper dry-season feed with a small ADG penalty can still win on cost per kg gained.",
+    "Context: in lactating Holsteins at 50% cactus DM (Silva 2005, Pernambuco) milk was 13.35 kg/d with no digestive problems — but 5/8 Holstein-Gir cows lost milk (13.5 → 11.5 kg/d) as cactus went 45 → 60% (Bispo 2009 thesis); same 'cap around 40–50%' message."
+   ],
+   "quiz": [
+    {
+     "q": "With 40% cactus in the diet, how much did profit per heifer per day change?",
+     "options": [
+      "+33% (R$1.25 → 1.66)",
+      "−50%",
+      "No change"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What happened at 60% cactus?",
+     "options": [
+      "ADG fell to 0.78 kg/d and profit to R$0.21",
+      "ADG rose to 1.3 kg/d",
+      "Heifers refused it completely"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Before planting cactus for Aposentillo heifers, what cap should R plan for in the ration?",
+     "options": [
+      "About 40% of DM",
+      "100% of DM",
+      "5% of DM"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Spineless cactus at 40% of DM replacing part of sorghum silage + corn (confined dairy heifers)",
+    "result": "ADG 1.11 vs 1.18 kg/d (−6%); profit R$1.66 vs 1.25/heifer/day (+33%); monthly IRR 3.15 vs 2.41%",
+    "cost": "Daily cost R$5.00 vs 5.82 (−R$0.82/heifer/day ≈ −US$0.47 at 2010 FX, estimate); cactus R$0.50/kg DM vs concentrate R$0.88–1.36",
+    "confidence": "low–medium — controlled trial, 6 heifers per diet, one 84-day dry season; economics depend on local prices"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo (Pacific, long dry season) is cactus country; La Cruz is too wet (cactus rots). Needs 1–2 years to establish a block and cochineal/rot control. Test on weaned heifers before cows."
+   },
+   "evidence": "C",
+   "caveat": "Only 6 heifers per diet in one dry season; the profit gap comes from Bahia 2010 prices (concentrate ~2–3× cactus per kg DM) — R has no cactus planted: 1–2 years to establish plus land, labor and cochineal risk before the R$0.50/kg DM price exists; if corn is cheap the advantage shrinks.",
+   "transfer": "medium",
+   "trial": "Plant 0.5 ha of spineless cactus at Aposentillo; once cutting, feed 10 weaned heifers ~40% cactus (DM basis) vs 10 on the usual ration for 60 days of dry season; tape-weigh 0/30/60; cost per kg gained."
+  },
+  {
+   "title": "Effect of Total Dissolved Solids and Sulfates in Drinking Water for Growing Steers",
+   "authors": "Patterson HH, Johnson PS, Epperson WB, Haigh RD",
+   "year": 2004,
+   "journal": "South Dakota Beef Report 2004 (Beef 2004-05):27-30",
+   "lang": "en",
+   "url": "https://core.ac.uk/download/215578029.pdf",
+   "open_access": true,
+   "region": "US northern plains – South Dakota",
+   "climate": "temperate (summer)",
+   "topic": "water quality (sulfates / TDS)",
+   "finding": "84 crossbred steers (~290 kg), 3 pens of 7 per treatment, 104 summer days in dry lot on hay + wheat middlings; water was the only variable. Actual water: 441 / 1,725 / 2,919 / 4,654 mg/L sulfate (TDS 1,226 / 2,933 / 4,720 / 7,268). ADG 0.81 / 0.75 / 0.67 / 0.28 kg/d (1.78 / 1.65 / 1.48 / 0.61 lb); DM intake 9.4 / 9.4 / 8.6 / 6.0 kg/d; water 57 / 51 / 45 / 36 L/d. At 4,654 mg/L: 48% (10 of 21) polioencephalomalacia and 33% (7 of 21) died; no cases at lower levels. Authors: water above 3,000 mg/L sulfate is potentially lethal.",
+   "simple": "Water sulfate is a silent thief: 441 → 1,725 mg/L cut gain 7%, 2,919 mg/L cut it 17%, and 4,654 mg/L cut it 65% and killed 1 steer in 3 (brain damage, 'polio'). Steers drank less as sulfate rose.",
+   "analogy": "Like a fuel filter slowly clogging: the truck runs, just weaker — until one day it doesn't start.",
+   "chart": {
+    "type": "bars",
+    "title": "Steer gain by sulfate in drinking water",
+    "labels": [
+     "441 mg/L",
+     "1,725 mg/L",
+     "2,919 mg/L",
+     "4,654 mg/L"
+    ],
+    "values": [
+     0.81,
+     0.75,
+     0.67,
+     0.28
+    ],
+    "unit": "kg/day ADG",
+    "highlight": 3,
+    "note": "Table 2 (lb/d converted); 33% mortality at 4,654 mg/L (Table 3)"
+   },
+   "apply": {
+    "finca": "Send one water sample per well/pond at Aposentillo to the lab at the END of the dry season (April), asking for sulfate + TDS, not just 'salinity'. Above ~1,500 mg/L sulfate, plan an alternative source for the young stock; above 3,000, stop using it.",
+    "dairy": "Less water = less milk: steers drank 37% less at the highest level; a milking cow needs even more water, so high-sulfate wells hit the dairy first.",
+    "broker": "When buying land in the dry Pacific, a water lab test (sulfate, TDS) is due diligence — a bad well lowers what the land is worth for cattle.",
+    "msc": "Dose–response with mortality threshold; the effect depends on total sulfur (water + feed): diet S here went 0.26 → 1.1% DM."
+   },
+   "links": [
+    "Extends Revelli 2005 (Argentina, salty water ~ −fat in milk): salinity matters, but sulfate is the toxic part — test it separately.",
+    "Montana counterpoint (Wyffels 2023, Applied Animal Science): up to 1,420 mg/L sulfate did not change forage or water intake in cows on low-sulfur hay — so the danger zone starts above ~1,500–3,000 mg/L."
+   ],
+   "quiz": [
+    {
+     "q": "At 4,654 mg/L sulfate, what happened to the steers?",
+     "options": [
+      "ADG −65% and 33% died of polio",
+      "ADG +10%",
+      "No effect"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which water level do the authors call potentially lethal?",
+     "options": [
+      ">3,000 mg/L sulfate",
+      ">300 mg/L",
+      ">30,000 mg/L"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When should R sample Aposentillo wells to see the worst case?",
+     "options": [
+      "End of the dry season (April)",
+      "Peak of the rains (October)",
+      "Doesn't matter"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Drinking water sulfate 441 vs 1,725 / 2,919 / 4,654 mg/L (growing steers, summer)",
+    "result": "ADG −0.06 / −0.14 / −0.53 kg/d (−7% / −17% / −65%); water intake −37% and 33% mortality at the top level",
+    "cost": "Lab water test ~US$30–60 per sample (estimate); the loss of 0.14 kg/d over 100 days = 14 kg per animal",
+    "confidence": "medium — controlled pen trial, 84 steers but only 3 pens per treatment, one summer; US crossbreds on hay"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Aposentillo wells concentrate salts in the dry season and heat raises water intake (more sulfate swallowed). Test is cheap; La Cruz surface water is probably low risk but sample once."
+   },
+   "evidence": "C",
+   "caveat": "Dry-lot steers on hay + wheat middlings with 3 pens per treatment; grazing animals with low-sulfur pasture may tolerate a bit more, but Nicaraguan heat raises water intake, so the total sulfur dose could be even higher.",
+   "transfer": "high",
+   "trial": "Sample every well and pond in April (sulfate, TDS, nitrates); map them green (<1,000), yellow (1,000–3,000), red (>3,000 mg/L sulfate); move young stock off yellow/red sources and tape-weigh 0/60 days."
+  },
+  {
+   "title": "Demanda de mano de obra y rentabilidad de bancos forrajeros en Esparza, Costa Rica",
+   "authors": "Sánchez Sarmiento LY, Andrade Castañeda HJ, Rojas Molina J",
+   "year": 2010,
+   "journal": "Acta Agronómica 59(3):363-371",
+   "lang": "es",
+   "url": "https://revistas.unal.edu.co/index.php/acta_agronomica/article/view/17666",
+   "open_access": false,
+   "region": "Central America – Pacific Costa Rica (Esparza)",
+   "climate": "tropical (dry season 125 days)",
+   "topic": "forages (fodder banks — Cratylia, sugarcane, Leucaena) & economics",
+   "finding": "Abstract only (full-text PDF could not be opened). Dual-purpose farms in Esparza used fodder banks as dry-season (125-day) supplementation; compared with buying concentrate or chicken litter. Cut-and-carry Cratylia argentea + sugarcane bank: 71.1 man-days/yr; NPV US$1,953.9 (IRR 39%) vs concentrate and US$362.2 (IRR 17%) vs chicken litter. Browsed Leucaena bank: 13 man-days/yr; NPV US$3,619.6 (IRR 35%) vs concentrate and US$1,594.7 (IRR 21%) vs chicken litter. Sensitivity: milk, concentrate, litter and labor prices; high hired-labor cost may limit adoption.",
+   "simple": "A Cratylia + sugarcane bank beat buying concentrate (39% return) but ate 71 man-days a year. A Leucaena bank the cows browse themselves needed only 13 man-days and earned more (NPV US$3,620 vs 1,954 vs concentrate).",
+   "analogy": "Like two gardens: one you cut and carry every day, one where the animals pick it themselves — the second pays more because the labor is free.",
+   "chart": {
+    "type": "bars",
+    "title": "Fodder bank labor and value vs buying concentrate",
+    "labels": [
+     "Cratylia+cane: man-days/yr",
+     "Leucaena browsed: man-days/yr",
+     "Cratylia+cane: NPV (US$×100)",
+     "Leucaena: NPV (US$×100)"
+    ],
+    "values": [
+     71.1,
+     13,
+     19.5,
+     36.2
+    ],
+    "unit": "man-days/yr · NPV in hundreds of US$",
+    "highlight": 3,
+    "note": "Abstract figures; NPV vs concentrate"
+   },
+   "apply": {
+    "finca": "At Aposentillo, start with a browsed Leucaena bank near water (low labor) before a cut-and-carry Cratylia + cane bank; count man-days honestly.",
+    "dairy": "Both banks beat bought concentrate for dry-season milk; the browsed bank keeps labor (the hidden cost) low.",
+    "broker": "",
+    "msc": "Labor is the deciding variable: always run sensitivity on hired-labor price, not only milk price."
+   },
+   "links": [
+    "Agrees with Estrada López 2018 (Michoacán Leucaena SSP): browsed Leucaena carries more cows — but that farm lost 93% of margin in a drought year without irrigation.",
+    "Context (CATIE extension booklet, Holguín & Ibrahim 2005, level E): ~US$1,005/ha to establish Cratylia + cane (2003) and 3.0 → 6.1 L milk/cow/day vs jaragua grass alone."
+   ],
+   "quiz": [
+    {
+     "q": "How many man-days per year did the cut-and-carry Cratylia + sugarcane bank need?",
+     "options": [
+      "71.1",
+      "13",
+      "250"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which bank had the higher NPV vs buying concentrate?",
+     "options": [
+      "Browsed Leucaena (US$3,620)",
+      "Cratylia + cane (US$1,954)",
+      "Neither was profitable"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do the authors say may stop farmers from adopting cut-and-carry banks?",
+     "options": [
+      "High cost of hired labor",
+      "Low milk price only",
+      "Pests"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Fodder bank for 125-day dry season instead of bought concentrate (dual-purpose cows)",
+    "result": "NPV +US$1,954 (Cratylia + cane, IRR 39%) or +US$3,620 (browsed Leucaena, IRR 35%) vs concentrate",
+    "cost": "71.1 vs 13 man-days/yr; establishment ~US$1,005/ha for Cratylia + cane (CATIE booklet, 2003 — context, not this paper)",
+    "confidence": "low — abstract only; farm economic analysis (no controlled milk trial); 2010 prices"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Esparza is Pacific dry tropics like Aposentillo (5-month dry season). Cratylia tolerates acid soils and drought; Leucaena prefers well-drained, non-acid soils. La Cruz has little dry season, so less need."
+   },
+   "evidence": "D",
+   "caveat": "Abstract only and NPVs come from a model, not a replicated trial: farm count, herd size and milk response unknown; results hinge on 2010 Costa Rican labor and concentrate prices — with hired labor the Cratylia bank may not pay, and Leucaena fails on La Cruz's acid soils.",
+   "transfer": "high",
+   "trial": "1 ha browsed Leucaena + 0.5 ha Cratylia/cane at Aposentillo; log every man-day; in the dry season compare liters/cow and concentrate kg vs the previous year."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Reproduction — temporary weaning (nose-flap / 'tablilla', 11–14 d) in cow-calf herds, NE Argentina (ES): pregnancy rate with vs without, calf weight cost",
+   "why": "Argentina has only 2 papers; cheap no-cost tool for thin first-calvers in R's dry season.",
+   "found": "Candidates found by search (not opened): UNNE repository thesis/papers and a UCA review on lactation management.",
+   "next": "Keep pregnancy % with vs without, calf weaning weight difference, BCS at breeding.",
+   "sources": [
+    {
+     "t": "UNNE repository (candidate)",
+     "u": "https://repositorio.unne.edu.ar/bitstreams/c62170be-a276-45a6-903f-e0d7493a2866/download"
+    },
+    {
+     "t": "UCA — manejo de la lactancia (candidate)",
+     "u": "https://repositorio.uca.edu.ar/bitstream/123456789/19637/1/manejo-lactancia-estrategia.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Health — horn fly control in beef cows and calf weaning weight (Texas/Louisiana, EN): kg weaned with vs without, cost per treatment",
+   "why": "Texas has only 1 paper; horn flies are a year-round cost in Nicaragua and resistance is common.",
+   "found": "Candidates found by search (not opened): Texas A&M OAKTrust report and LSU cow-calf horn fly + GI parasite trial.",
+   "next": "Keep weaning weight difference, fly counts, product cost and resistance notes.",
+   "sources": [
+    {
+     "t": "TAMU OAKTrust pdf_1980 (candidate)",
+     "u": "https://oaktrust.library.tamu.edu/bitstream/1969.1/87247/1/pdf_1980.pdf"
+    },
+    {
+     "t": "LSU — horn flies + GI parasites vs cow-calf performance (candidate)",
+     "u": "https://repository.lsu.edu/entomology_pubs/204"
+    }
+   ]
+  },
+  {
+   "topic": "Pasture — forage allowance / stocking on native grassland, Rio Grande do Sul (PT): kg LW/ha and ADG by allowance",
+   "why": "Brazil South has only 2 papers; 'how many kg of grass per 100 kg of animal' is the stocking rule R can apply at La Cruz.",
+   "found": "Candidates found by search (not opened): Embrapa Genro et al. and a Redalyc Ciência Rural article.",
+   "next": "Keep ADG and kg/ha at each forage allowance (% LW), and the best compromise.",
+   "sources": [
+    {
+     "t": "Embrapa — Genro et al. (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/998556/1/Genroetal.pdf"
+    },
+    {
+     "t": "Redalyc 33135525 (candidate)",
+     "u": "https://www.redalyc.org/pdf/331/33135525.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, el nopal forrajero al 40% de la ración de verano mantuvo a las novillas ganando 1,11 kg/día (vs 1,18), bajó el costo diario 14% y subió la utilidad 33% — pero al 60% la ganancia se desplomó a 0,78 kg. Y analiza el sulfato de tus pozos de Aposentillo: con 4.654 mg/L los novillos ganaron 65% menos y murió 1 de cada 3.",
+   "papers": [
+    {
+     "finding": "24 novillas ¾ Holstein-Cebú en confinamiento (8 meses, ~163 kg), 6 por dieta, 84 días (ago–nov 2010, época seca). Nopal forrajero (palma cv. Gigante) a 0, 200, 400 o 600 g/kg MS reemplazando ensilaje de sorgo y maíz. GDP 1,18 / 1,12 / 1,11 / 0,78 kg/d (P=0,0024, Cuadro 7); consumo de MS 8,04 → 5,16 kg/d; conversión alimenticia sin diferencia (6,90 / 6,80 / 6,27 / 6,92). Costo total R$5,82 / 5,39 / 5,00 / 4,46 por novilla/día; ganancia R$1,25 / 1,32 / 1,66 / 0,21; TIR mensual 2,41 / 2,54 / 3,15 / 0,56% (Cuadros 8–9). Precios: palma R$0,50, ensilaje R$0,26, concentrado R$0,88–1,36 por kg MS según la dieta (Cuadro 3); ganancia valorada en R$6,00/kg.",
+     "simple": "Nopal al 40% de la dieta: las novillas siguieron ganando 1,11 kg/día (vs 1,18), el costo diario bajó de R$5,82 a 5,00 (−14%) y la ganancia subió de R$1,25 a 1,66 (+33%). Con 60% de nopal la ganancia de peso se desplomó a 0,78 kg y la utilidad desapareció.",
+     "analogy": "Como mezclar el diésel con un combustible más barato: al 40% anda bien, al 60% el motor tose y el ahorro se pierde.",
+     "chart": {
+      "title": "Utilidad por novilla por día según nivel de nopal en la dieta",
+      "labels": [
+       "0% nopal",
+       "20%",
+       "40%",
+       "60%"
+      ]
+     },
+     "apply": {
+      "finca": "En Aposentillo, un banco de nopal (Opuntia/Nopalea) podría cubrir hasta ~40% de la ración de verano de las novillas destetadas, recortando ensilaje y concentrado; nunca llegues a 60%.",
+      "dairy": "Criar novillas más barato = reemplazos más baratos para la futura lechería: misma ganancia de ~1,1 kg/d con −14% de costo diario.",
+      "broker": "",
+      "msc": "Efecto precio, no de desempeño: la conversión no cambió (P=0,44); la utilidad vino de que el nopal (R$0,50/kg MS) desplazó concentrado a base de maíz (R$0,88–1,36/kg MS) — ojo: el ensilaje (R$0,26) era más barato que el nopal."
+     },
+     "links": [
+      "Cuadra con Jirón 2015 (Camoapa, Nicaragua): un alimento de verano más barato con un poco menos de ganancia puede ganar en costo por kg ganado.",
+      "Contexto: en vacas Holstein lactando con 50% de nopal en la MS (Silva 2005, Pernambuco) hubo 13,35 kg leche/d sin problemas digestivos — pero vacas 5/8 Holstein-Gyr bajaron leche (13,5 → 11,5 kg/d) al pasar de 45 a 60% de nopal (tesis Bispo 2009); mismo mensaje de tope ~40–50%."
+     ],
+     "quiz": [
+      {
+       "q": "Con 40% de nopal en la dieta, ¿cuánto cambió la utilidad por novilla por día?",
+       "options": [
+        "+33% (R$1,25 → 1,66)",
+        "−50%",
+        "Sin cambio"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué pasó con 60% de nopal?",
+       "options": [
+        "La GDP cayó a 0,78 kg/d y la utilidad a R$0,21",
+        "La GDP subió a 1,3 kg/d",
+        "Las novillas no lo comieron"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Antes de sembrar nopal para las novillas de Aposentillo, ¿qué tope en la ración debes planear?",
+       "options": [
+        "Cerca de 40% de la MS",
+        "100% de la MS",
+        "5% de la MS"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Nopal forrajero al 40% de la MS reemplazando parte del ensilaje de sorgo + maíz (novillas lecheras en corral)",
+      "result": "GDP 1,11 vs 1,18 kg/d (−6%); utilidad R$1,66 vs 1,25/novilla/día (+33%); TIR mensual 3,15 vs 2,41%",
+      "cost": "Costo diario R$5,00 vs 5,82 (−R$0,82/novilla/día ≈ −US$0,47 al cambio de 2010, estimado); nopal R$0,50/kg MS vs concentrado R$0,88–1,36",
+      "confidence": "baja–media — ensayo controlado, 6 novillas por dieta, una sola época seca de 84 días; la economía depende de precios locales"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (Pacífico, verano largo) es tierra de nopal; La Cruz es demasiado húmeda (se pudre). Toma 1–2 años establecer el banco y controlar cochinilla/pudrición. Pruébalo primero en novillas destetadas."
+     }
+    },
+    {
+     "finding": "84 novillos cruzados (~290 kg), 3 corrales de 7 por tratamiento, 104 días de verano en corral con heno + afrecho de trigo; solo cambió el agua. Agua real: 441 / 1.725 / 2.919 / 4.654 mg/L de sulfato (SDT 1.226 / 2.933 / 4.720 / 7.268). GDP 0,81 / 0,75 / 0,67 / 0,28 kg/d (1,78 / 1,65 / 1,48 / 0,61 lb); consumo de MS 9,4 / 9,4 / 8,6 / 6,0 kg/d; agua 57 / 51 / 45 / 36 L/d. Con 4.654 mg/L: 48% (10 de 21) polioencefalomalacia y 33% (7 de 21) murieron; ningún caso en los niveles menores. Los autores: agua con más de 3.000 mg/L de sulfato es potencialmente letal.",
+     "simple": "El sulfato del agua es un ladrón silencioso: de 441 a 1.725 mg/L la ganancia bajó 7%, con 2.919 mg/L bajó 17% y con 4.654 mg/L bajó 65% y murió 1 de cada 3 novillos (daño cerebral, 'polio'). A más sulfato, menos tomaban agua.",
+     "analogy": "Como un filtro de combustible que se tapa poco a poco: el camión anda, pero más débil — hasta que un día no arranca.",
+     "chart": {
+      "title": "Ganancia de novillos según sulfato en el agua de bebida",
+      "labels": [
+       "441 mg/L",
+       "1.725 mg/L",
+       "2.919 mg/L",
+       "4.654 mg/L"
+      ]
+     },
+     "apply": {
+      "finca": "Manda una muestra de agua de cada pozo/laguna de Aposentillo al laboratorio AL FINAL del verano (abril), pidiendo sulfato + SDT, no solo 'salinidad'. Arriba de ~1.500 mg/L de sulfato, busca otra fuente para el ganado joven; arriba de 3.000, deja de usarla.",
+      "dairy": "Menos agua = menos leche: los novillos tomaron 37% menos en el nivel más alto; una vaca en ordeño necesita aún más agua, así que un pozo con mucho sulfato pega primero a la lechería.",
+      "broker": "Al comprar tierra en el Pacífico seco, un análisis de agua (sulfato, SDT) es parte de la debida diligencia — un pozo malo baja lo que vale la tierra para ganado.",
+      "msc": "Dosis–respuesta con umbral de mortalidad; el efecto depende del azufre total (agua + alimento): el S de la dieta pasó de 0,26 a 1,1% de la MS."
+     },
+     "links": [
+      "Amplía Revelli 2005 (Argentina, agua salada ~ menos grasa en leche): la salinidad importa, pero el sulfato es la parte tóxica — mídelo aparte.",
+      "Contrapunto de Montana (Wyffels 2023, Applied Animal Science): hasta 1.420 mg/L de sulfato no cambió el consumo de forraje ni de agua en vacas con heno bajo en azufre — la zona de peligro empieza arriba de ~1.500–3.000 mg/L."
+     ],
+     "quiz": [
+      {
+       "q": "Con 4.654 mg/L de sulfato, ¿qué les pasó a los novillos?",
+       "options": [
+        "GDP −65% y murió el 33% de polio",
+        "GDP +10%",
+        "Ningún efecto"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué nivel de agua llaman los autores potencialmente letal?",
+       "options": [
+        ">3.000 mg/L de sulfato",
+        ">300 mg/L",
+        ">30.000 mg/L"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuándo debes muestrear los pozos de Aposentillo para ver el peor caso?",
+       "options": [
+        "Al final del verano (abril)",
+        "En pleno invierno (octubre)",
+        "Da igual"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Sulfato en el agua de bebida 441 vs 1.725 / 2.919 / 4.654 mg/L (novillos en crecimiento, verano)",
+      "result": "GDP −0,06 / −0,14 / −0,53 kg/d (−7% / −17% / −65%); consumo de agua −37% y 33% de mortalidad en el nivel más alto",
+      "cost": "Análisis de agua ~US$30–60 por muestra (estimado); perder 0,14 kg/d durante 100 días = 14 kg por animal",
+      "confidence": "media — ensayo en corrales controlado, 84 novillos pero solo 3 corrales por tratamiento, un verano; cruzados de EE. UU. con heno"
+     },
+     "nicaragua": {
+      "why": "Los pozos de Aposentillo concentran sales en el verano y el calor sube el consumo de agua (más sulfato tragado). El análisis es barato; el agua superficial de La Cruz probablemente es de bajo riesgo, pero muestréala una vez."
+     }
+    },
+    {
+     "finding": "Solo el resumen (no se pudo abrir el PDF completo). Fincas doble propósito en Esparza usaron bancos forrajeros como suplemento de verano (125 días), comparados con comprar concentrado o gallinaza. Banco de corte y acarreo de Cratylia argentea + caña de azúcar: 71,1 jornales/año; VPN US$1.953,9 (TIR 39%) vs concentrado y US$362,2 (TIR 17%) vs gallinaza. Banco de Leucaena para ramoneo: 13 jornales/año; VPN US$3.619,6 (TIR 35%) vs concentrado y US$1.594,7 (TIR 21%) vs gallinaza. Sensibilidad: precios de leche, concentrado, gallinaza y mano de obra; el alto costo de la mano de obra contratada puede limitar la adopción.",
+     "simple": "Un banco de Cratylia + caña le ganó a comprar concentrado (39% de retorno) pero se comió 71 jornales al año. Un banco de Leucaena que las vacas ramonean solas necesitó solo 13 jornales y rindió más (VPN US$3.620 vs 1.954 vs concentrado).",
+     "analogy": "Como dos huertas: una la cortas y acarreas todos los días, la otra los animales la cosechan solos — la segunda paga más porque la mano de obra es gratis.",
+     "chart": {
+      "title": "Mano de obra y valor del banco forrajero vs comprar concentrado",
+      "labels": [
+       "Cratylia+caña: jornales/año",
+       "Leucaena ramoneo: jornales/año",
+       "Cratylia+caña: VPN (US$×100)",
+       "Leucaena: VPN (US$×100)"
+      ]
+     },
+     "apply": {
+      "finca": "En Aposentillo, empieza con un banco de Leucaena para ramoneo cerca del agua (poca mano de obra) antes de un banco de corte de Cratylia + caña; cuenta los jornales de verdad.",
+      "dairy": "Ambos bancos le ganan al concentrado comprado para la leche de verano; el de ramoneo mantiene baja la mano de obra (el costo escondido).",
+      "broker": "",
+      "msc": "La mano de obra decide: siempre corre sensibilidad al precio del jornal contratado, no solo al precio de la leche."
+     },
+     "links": [
+      "Coincide con Estrada López 2018 (SSP de Leucaena en Michoacán): la Leucaena ramoneada carga más vacas — pero esa finca perdió 93% del margen en un año de sequía sin riego.",
+      "Contexto (cartilla CATIE, Holguín & Ibrahim 2005, nivel E): ~US$1.005/ha para establecer Cratylia + caña (2003) y 3,0 → 6,1 L leche/vaca/día vs solo jaragua."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuántos jornales al año necesitó el banco de corte de Cratylia + caña?",
+       "options": [
+        "71,1",
+        "13",
+        "250"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué banco tuvo el mayor VPN frente a comprar concentrado?",
+       "options": [
+        "Leucaena para ramoneo (US$3.620)",
+        "Cratylia + caña (US$1.954)",
+        "Ninguno fue rentable"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Según los autores, ¿qué puede frenar la adopción de los bancos de corte?",
+       "options": [
+        "El alto costo de la mano de obra contratada",
+        "Solo el bajo precio de la leche",
+        "Las plagas"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Banco forrajero para 125 días de verano en lugar de concentrado comprado (vacas doble propósito)",
+      "result": "VPN +US$1.954 (Cratylia + caña, TIR 39%) o +US$3.620 (Leucaena ramoneo, TIR 35%) vs concentrado",
+      "cost": "71,1 vs 13 jornales/año; establecimiento ~US$1.005/ha para Cratylia + caña (cartilla CATIE, 2003 — contexto, no este paper)",
+      "confidence": "baja — solo resumen; análisis económico de fincas (sin ensayo de leche controlado); precios de 2010"
+     },
+     "nicaragua": {
+      "why": "Esparza es trópico seco del Pacífico como Aposentillo (5 meses de verano). Cratylia tolera suelos ácidos y sequía; Leucaena prefiere suelos bien drenados y no ácidos. La Cruz casi no tiene verano, así que lo necesita menos."
+     }
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Reproducción — destete temporario (tablilla nasal, 11–14 d) en vacas de cría, NEA Argentina (ES): preñez con vs sin, costo en peso del ternero",
+     "why": "Argentina tiene solo 2 papers; herramienta casi gratis para vaquillas flacas en el verano de R.",
+     "found": "Candidatos encontrados (sin abrir): repositorio UNNE y una revisión UCA sobre manejo de la lactancia.",
+     "next": "Guardar % de preñez con vs sin, diferencia de peso al destete, condición corporal al servicio."
+    },
+    {
+     "topic": "Sanidad — control de mosca de los cuernos en vacas de carne y peso al destete (Texas/Luisiana, EN): kg destetados con vs sin, costo por tratamiento",
+     "why": "Texas tiene solo 1 paper; la mosca de los cuernos es un costo de todo el año en Nicaragua y la resistencia es común.",
+     "found": "Candidatos encontrados (sin abrir): informe Texas A&M OAKTrust y ensayo LSU de mosca + parásitos en vaca-ternero.",
+     "next": "Guardar diferencia de peso al destete, conteo de moscas, costo del producto y notas de resistencia."
+    },
+    {
+     "topic": "Pasturas — oferta de forraje / carga en campo nativo, Rio Grande do Sul (PT): kg PV/ha y GDP según oferta",
+     "why": "Brasil Sur tiene solo 2 papers; 'cuántos kg de pasto por 100 kg de animal' es la regla de carga que R puede aplicar en La Cruz.",
+     "found": "Candidatos encontrados (sin abrir): Embrapa Genro et al. y un artículo de Ciência Rural en Redalyc.",
+     "next": "Guardar GDP y kg/ha por oferta de forraje (% PV) y el mejor punto medio."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, a palma forrageira a 40% da ração de seca manteve as novilhas ganhando 1,11 kg/dia (vs 1,18), cortou o custo diário em 14% e subiu o lucro em 33% — mas a 60% o ganho despencou para 0,78 kg. E analise o sulfato dos poços de Aposentillo: com 4.654 mg/L os novilhos ganharam 65% menos e 1 em cada 3 morreu.",
+   "papers": [
+    {
+     "finding": "24 novilhas ¾ Holandês-Zebu confinadas (8 meses, ~163 kg), 6 por dieta, 84 dias (ago–nov 2010, seca). Palma forrageira (cv. Gigante) a 0, 200, 400 ou 600 g/kg MS substituindo silagem de sorgo e milho. GMD 1,18 / 1,12 / 1,11 / 0,78 kg/d (P=0,0024, Tabela 7); consumo de MS 8,04 → 5,16 kg/d; conversão alimentar sem diferença (6,90 / 6,80 / 6,27 / 6,92). Custo total R$5,82 / 5,39 / 5,00 / 4,46 por novilha/dia; lucro R$1,25 / 1,32 / 1,66 / 0,21; TIR mensal 2,41 / 2,54 / 3,15 / 0,56% (Tabelas 8–9). Preços: palma R$0,50, silagem R$0,26, concentrado R$0,88–1,36 por kg MS conforme a dieta (Tabela 3); ganho valorado a R$6,00/kg.",
+     "simple": "Palma a 40% da dieta: as novilhas ainda ganharam 1,11 kg/dia (vs 1,18), o custo diário caiu de R$5,82 para 5,00 (−14%) e o lucro subiu de R$1,25 para 1,66 (+33%). Com 60% de palma o ganho despencou para 0,78 kg e o lucro sumiu.",
+     "analogy": "Como misturar o diesel com um combustível mais barato: a 40% roda bem, a 60% o motor engasga e a economia some.",
+     "chart": {
+      "title": "Lucro por novilha por dia conforme o nível de palma na dieta",
+      "labels": [
+       "0% palma",
+       "20%",
+       "40%",
+       "60%"
+      ]
+     },
+     "apply": {
+      "finca": "Em Aposentillo, um palmal (Opuntia/Nopalea) poderia cobrir até ~40% da ração de seca das novilhas desmamadas, cortando silagem e concentrado; nunca chegue a 60%.",
+      "dairy": "Recriar novilhas mais barato = reposição mais barata para o futuro rebanho leiteiro: mesmo ganho de ~1,1 kg/d com −14% de custo diário.",
+      "broker": "",
+      "msc": "Efeito preço, não desempenho: a conversão não mudou (P=0,44); o lucro veio da palma (R$0,50/kg MS) deslocar concentrado à base de milho (R$0,88–1,36/kg MS) — atenção: a silagem (R$0,26) era mais barata que a palma."
+     },
+     "links": [
+      "Combina com Jirón 2015 (Camoapa, Nicarágua): um alimento de seca mais barato com um pouco menos de ganho pode vencer no custo por kg ganho.",
+      "Contexto: em vacas Holandesas em lactação com 50% de palma na MS (Silva 2005, Pernambuco) a produção foi 13,35 kg/d sem distúrbios digestivos — mas vacas 5/8 Holandês-Gir perderam leite (13,5 → 11,5 kg/d) quando a palma foi de 45 a 60% (tese Bispo 2009); mesma mensagem de teto ~40–50%."
+     ],
+     "quiz": [
+      {
+       "q": "Com 40% de palma na dieta, quanto mudou o lucro por novilha por dia?",
+       "options": [
+        "+33% (R$1,25 → 1,66)",
+        "−50%",
+        "Sem mudança"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que aconteceu com 60% de palma?",
+       "options": [
+        "O GMD caiu para 0,78 kg/d e o lucro para R$0,21",
+        "O GMD subiu para 1,3 kg/d",
+        "As novilhas recusaram"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Antes de plantar palma para as novilhas de Aposentillo, que teto na ração você deve planejar?",
+       "options": [
+        "Cerca de 40% da MS",
+        "100% da MS",
+        "5% da MS"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Palma forrageira a 40% da MS substituindo parte da silagem de sorgo + milho (novilhas leiteiras confinadas)",
+      "result": "GMD 1,11 vs 1,18 kg/d (−6%); lucro R$1,66 vs 1,25/novilha/dia (+33%); TIR mensal 3,15 vs 2,41%",
+      "cost": "Custo diário R$5,00 vs 5,82 (−R$0,82/novilha/dia ≈ −US$0,47 no câmbio de 2010, estimativa); palma R$0,50/kg MS vs concentrado R$0,88–1,36",
+      "confidence": "baixa–média — ensaio controlado, 6 novilhas por dieta, uma única seca de 84 dias; a economia depende dos preços locais"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (Pacífico, seca longa) é terra de palma; La Cruz é úmida demais (apodrece). Leva 1–2 anos para formar o palmal e controlar cochonilha/podridão. Teste primeiro em novilhas desmamadas."
+     }
+    },
+    {
+     "finding": "84 novilhos cruzados (~290 kg), 3 baias de 7 por tratamento, 104 dias de verão em confinamento com feno + farelo de trigo; só a água mudou. Água real: 441 / 1.725 / 2.919 / 4.654 mg/L de sulfato (SDT 1.226 / 2.933 / 4.720 / 7.268). GMD 0,81 / 0,75 / 0,67 / 0,28 kg/d (1,78 / 1,65 / 1,48 / 0,61 lb); consumo de MS 9,4 / 9,4 / 8,6 / 6,0 kg/d; água 57 / 51 / 45 / 36 L/d. Com 4.654 mg/L: 48% (10 de 21) de polioencefalomalácia e 33% (7 de 21) morreram; nenhum caso nos níveis menores. Os autores: água acima de 3.000 mg/L de sulfato é potencialmente letal.",
+     "simple": "O sulfato da água é um ladrão silencioso: de 441 para 1.725 mg/L o ganho caiu 7%, com 2.919 mg/L caiu 17% e com 4.654 mg/L caiu 65% e morreu 1 em cada 3 novilhos (lesão cerebral, 'polio'). Quanto mais sulfato, menos bebiam.",
+     "analogy": "Como um filtro de combustível entupindo aos poucos: o caminhão anda, mas fraco — até o dia em que não pega.",
+     "chart": {
+      "title": "Ganho dos novilhos conforme o sulfato na água de bebida",
+      "labels": [
+       "441 mg/L",
+       "1.725 mg/L",
+       "2.919 mg/L",
+       "4.654 mg/L"
+      ]
+     },
+     "apply": {
+      "finca": "Mande uma amostra de cada poço/açude de Aposentillo ao laboratório NO FIM da seca (abril), pedindo sulfato + SDT, não só 'salinidade'. Acima de ~1.500 mg/L de sulfato, arrume outra fonte para os animais jovens; acima de 3.000, pare de usar.",
+      "dairy": "Menos água = menos leite: os novilhos beberam 37% menos no nível mais alto; uma vaca em lactação precisa de ainda mais água, então um poço com muito sulfato atinge primeiro o leite.",
+      "broker": "Ao comprar terra no Pacífico seco, análise de água (sulfato, SDT) é due diligence — um poço ruim reduz o valor da terra para gado.",
+      "msc": "Dose–resposta com limiar de mortalidade; o efeito depende do enxofre total (água + alimento): o S da dieta foi de 0,26 a 1,1% da MS."
+     },
+     "links": [
+      "Amplia Revelli 2005 (Argentina, água salgada ~ menos gordura no leite): a salinidade importa, mas o sulfato é a parte tóxica — meça separado.",
+      "Contraponto de Montana (Wyffels 2023, Applied Animal Science): até 1.420 mg/L de sulfato não mudou o consumo de forragem nem de água em vacas com feno pobre em enxofre — a zona de perigo começa acima de ~1.500–3.000 mg/L."
+     ],
+     "quiz": [
+      {
+       "q": "Com 4.654 mg/L de sulfato, o que aconteceu com os novilhos?",
+       "options": [
+        "GMD −65% e 33% morreram de polio",
+        "GMD +10%",
+        "Nenhum efeito"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Que nível de água os autores chamam de potencialmente letal?",
+       "options": [
+        ">3.000 mg/L de sulfato",
+        ">300 mg/L",
+        ">30.000 mg/L"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quando amostrar os poços de Aposentillo para ver o pior caso?",
+       "options": [
+        "No fim da seca (abril)",
+        "No pico das águas (outubro)",
+        "Tanto faz"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Sulfato na água de bebida 441 vs 1.725 / 2.919 / 4.654 mg/L (novilhos em crescimento, verão)",
+      "result": "GMD −0,06 / −0,14 / −0,53 kg/d (−7% / −17% / −65%); consumo de água −37% e 33% de mortalidade no nível mais alto",
+      "cost": "Análise de água ~US$30–60 por amostra (estimativa); perder 0,14 kg/d por 100 dias = 14 kg por animal",
+      "confidence": "média — ensaio controlado em baias, 84 novilhos mas só 3 baias por tratamento, um verão; cruzados americanos com feno"
+     },
+     "nicaragua": {
+      "why": "Os poços de Aposentillo concentram sais na seca e o calor aumenta o consumo de água (mais sulfato ingerido). A análise é barata; a água superficial de La Cruz provavelmente é de baixo risco, mas amostre uma vez."
+     }
+    },
+    {
+     "finding": "Só o resumo (o PDF completo não abriu). Fazendas de duplo propósito em Esparza usaram bancos de forragem como suplemento de seca (125 dias), comparados com comprar concentrado ou cama de frango. Banco de corte de Cratylia argentea + cana-de-açúcar: 71,1 diárias/ano; VPL US$1.953,9 (TIR 39%) vs concentrado e US$362,2 (TIR 17%) vs cama de frango. Banco de Leucena pastejado: 13 diárias/ano; VPL US$3.619,6 (TIR 35%) vs concentrado e US$1.594,7 (TIR 21%) vs cama de frango. Sensibilidade: preços do leite, concentrado, cama e mão de obra; o alto custo da mão de obra contratada pode limitar a adoção.",
+     "simple": "Um banco de Cratylia + cana bateu a compra de concentrado (retorno de 39%) mas consumiu 71 diárias por ano. Um banco de Leucena que as vacas pastejam sozinhas precisou de só 13 diárias e rendeu mais (VPL US$3.620 vs 1.954 vs concentrado).",
+     "analogy": "Como duas hortas: uma você corta e carrega todo dia, a outra os animais colhem sozinhos — a segunda paga mais porque a mão de obra é de graça.",
+     "chart": {
+      "title": "Mão de obra e valor do banco de forragem vs comprar concentrado",
+      "labels": [
+       "Cratylia+cana: diárias/ano",
+       "Leucena pastejo: diárias/ano",
+       "Cratylia+cana: VPL (US$×100)",
+       "Leucena: VPL (US$×100)"
+      ]
+     },
+     "apply": {
+      "finca": "Em Aposentillo, comece com um banco de Leucena pastejado perto da água (pouca mão de obra) antes de um banco de corte de Cratylia + cana; conte as diárias de verdade.",
+      "dairy": "Os dois bancos batem o concentrado comprado para o leite da seca; o pastejado mantém baixa a mão de obra (o custo escondido).",
+      "broker": "",
+      "msc": "A mão de obra decide: sempre rode sensibilidade ao preço da diária contratada, não só ao preço do leite."
+     },
+     "links": [
+      "Concorda com Estrada López 2018 (SSP de Leucena em Michoacán): a Leucena pastejada suporta mais vacas — mas aquela fazenda perdeu 93% da margem num ano de seca sem irrigação.",
+      "Contexto (cartilha CATIE, Holguín & Ibrahim 2005, nível E): ~US$1.005/ha para implantar Cratylia + cana (2003) e 3,0 → 6,1 L leite/vaca/dia vs só jaraguá."
+     ],
+     "quiz": [
+      {
+       "q": "Quantas diárias por ano o banco de corte de Cratylia + cana exigiu?",
+       "options": [
+        "71,1",
+        "13",
+        "250"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Qual banco teve o maior VPL frente à compra de concentrado?",
+       "options": [
+        "Leucena pastejada (US$3.620)",
+        "Cratylia + cana (US$1.954)",
+        "Nenhum foi rentável"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Segundo os autores, o que pode frear a adoção dos bancos de corte?",
+       "options": [
+        "O alto custo da mão de obra contratada",
+        "Só o preço baixo do leite",
+        "Pragas"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Banco de forragem para 125 dias de seca no lugar de concentrado comprado (vacas de duplo propósito)",
+      "result": "VPL +US$1.954 (Cratylia + cana, TIR 39%) ou +US$3.620 (Leucena pastejada, TIR 35%) vs concentrado",
+      "cost": "71,1 vs 13 diárias/ano; implantação ~US$1.005/ha para Cratylia + cana (cartilha CATIE, 2003 — contexto, não este artigo)",
+      "confidence": "baixa — só o resumo; análise econômica de fazendas (sem ensaio de leite controlado); preços de 2010"
+     },
+     "nicaragua": {
+      "why": "Esparza é trópico seco do Pacífico como Aposentillo (5 meses de seca). Cratylia tolera solos ácidos e seca; Leucena prefere solos bem drenados e não ácidos. La Cruz quase não tem seca, então precisa menos."
+     }
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Reprodução — desmame temporário (tabuleta nasal, 11–14 d) em vacas de cria, NE da Argentina (ES): prenhez com vs sem, custo no peso do bezerro",
+     "why": "Argentina tem só 2 artigos; ferramenta quase de graça para primíparas magras na seca de R.",
+     "found": "Candidatos encontrados (não abertos): repositório UNNE e revisão UCA sobre manejo da lactação.",
+     "next": "Guardar % de prenhez com vs sem, diferença de peso ao desmame, escore corporal na estação."
+    },
+    {
+     "topic": "Sanidade — controle da mosca-dos-chifres em vacas de corte e peso ao desmame (Texas/Louisiana, EN): kg desmamados com vs sem, custo por tratamento",
+     "why": "Texas tem só 1 artigo; a mosca-dos-chifres é custo o ano todo na Nicarágua e a resistência é comum.",
+     "found": "Candidatos encontrados (não abertos): relatório Texas A&M OAKTrust e ensaio LSU de mosca + parasitas em vaca-bezerro.",
+     "next": "Guardar diferença de peso ao desmame, contagem de moscas, custo do produto e notas de resistência."
+    },
+    {
+     "topic": "Pastagem — oferta de forragem / lotação em campo nativo, Rio Grande do Sul (PT): kg PV/ha e GMD por oferta",
+     "why": "Brasil Sul tem só 2 artigos; 'quantos kg de pasto por 100 kg de animal' é a regra de lotação que R pode aplicar em La Cruz.",
+     "found": "Candidatos encontrados (não abertos): Embrapa Genro et al. e artigo da Ciência Rural no Redalyc.",
+     "next": "Guardar GMD e kg/ha por oferta de forragem (% PV) e o melhor ponto de equilíbrio."
+    }
+   ]
+  }
+ }
+}
