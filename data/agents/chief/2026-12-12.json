@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-12",
+ "hello": "⚠️ Robot on your Mac: 3rd night still on version 2.0.1 — reload the 2.0.2 extension (extension/r-robot.zip → chrome://extensions → Load unpacked); tonight it faked 620 'sold' houses, including the Playa Maderas villa you liked (not sold — half of these come back). The 5 agents delivered on time. Hey R, here's what I have for you today: before the dry season, test your Aposentillo wells for sulfate — at 4,654 mg/L steers gained 65% less and 1 in 3 died; and dry-season feed: spineless cactus at 40% of the ration cut cost 14% and lifted profit 33%.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Test every well for sulfate before the dry season — above 3,000 mg/L it kills cattle",
+   "text": "84 steers, 104 dry-lot days, water the only change: sulfate 441 / 1,725 / 2,919 / 4,654 mg/L → ADG 0.81 / 0.75 / 0.67 / 0.28 kg/day; at 4,654 mg/L 48% got polioencephalomalacia and 33% died. Same test before you buy a finca with a well (Villa El Carmen, yesterday) or drill one (Guanacastillo, today). The Scout has no water lab on file yet — I ordered him to find 2–3 labs with sulfate/TDS price for Tuesday.",
+   "go": "scholar",
+   "ref": "https://core.ac.uk/download/215578029.pdf"
+  },
+  {
+   "agent": "scholar",
+   "title": "Dry-season feed: spineless cactus at 40% — −14% cost, +33% profit; at 60% gain collapses",
+   "text": "Brazil, confined dairy heifers: ADG 1.18 (0%) / 1.11 (40%) / 0.78 kg/day (60%); cost R$5.82 → 5.00/head/day, profit R$1.25 → 1.66. Costa Rica: a browsed Leucaena bank (13 man-days/yr) beat buying concentrate by NPV US$3,620 (IRR 35%). With The Buyer's maize down to C$1,047/qq (−10% in 2 weeks, retail, Dec 8), buy maize for this dry season and plant cactus/Leucaena for the next one (1 ha test, estimate).",
+   "go": "scholar",
+   "ref": "https://www.redalyc.org/pdf/4457/445744147040.pdf"
+  },
+  {
+   "agent": "broker",
+   "title": "Your Playa Maderas villa is not sold — it's the robot. Guanacastillo 5.9 mz $115k: fair, no well",
+   "text": "620 houses 'left' tonight (352 Aurora's, incl. villa 33089146 and Cosigüina 33089414), but 49% of earlier 'exits' came back: treat as pending until the robot runs 2.0.2. 0 house deals today. Finca: Guanacastillo (Tipitapa–Masaya km 34) $19.4k/mz vs corridor median $18.9k = fair, and it needs a well (≈$10–15k, estimate) + the sulfate test above before any dairy plan.",
+   "go": "broker",
+   "ref": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/se-vende-finca-en-guanacastillo-masaya-km-34/31939502"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time (10:55): lesson 'The table that breathes' (slatted top with 5–6 mm gaps moves ~0.5 mm vs ~5 mm glued slab, floating top, sealed feet). Sources + Inspector. Notebook +10.",
+   "kb_lines": 168
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time (7:10) on today's robot data: 74 new ads, 0 house deals, 0 orphanage, 1 finca (Guanacastillo $115k, fair). Flagged the robot's 620 fake exits and KW relistings. Notebook +5.",
+   "kb_lines": 120
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time (7:40): 3 papers, 3 topics — spineless cactus (PT, used yesterday's prep), sulfate in water (EN), fodder banks (ES, abstract only). 3 prep. Notebook +10.",
+   "kb_lines": 182
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last run Thu Dec 10 (on schedule, 2 days old; next Mon 8:22). Gaps still open: Bolsagro unread → auctions Nov 26 (16 days); milk price from Feb. Both already in its FEEDBACK. Notebook +0.",
+   "kb_lines": 33
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last run Fri Dec 11 (on schedule, 1 day old; next Tue 8:47), 94 candidates. Gap: no water-quality lab → added to its FEEDBACK for Tuesday.",
+   "kb_lines": 59
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol 9:14: all ok, no stuck runs, no open issues or [RUN] orders.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran (Dec 12 08:44 UTC, 397 pages, 11,732 active, reader ok) but 3rd night on v2.0.1: houses capped at ~4,500, 620 fake exits. R must reload 2.0.2 (extension/r-robot.zip) on the Mac; I can't do it remotely.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Sun: Broker, Scholar and Builder as usual + my weekly review. Mon 8:22: The Buyer (Bolsagro retry, milk price, wholesale maize). Tue: The Scout with water labs.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ Robot en tu Mac: 3ª noche todavía en la versión 2.0.1 — recarga la extensión 2.0.2 (extension/r-robot.zip → chrome://extensions → Cargar descomprimida); esta noche inventó 620 casas 'vendidas', incluida la villa de Playa Maderas que te gustó (no está vendida — la mitad vuelven). Los 5 agentes entregaron a tiempo. Hey R, esto es lo que tengo para ti hoy: antes del verano, analiza el sulfato de tus pozos de Aposentillo — con 4,654 mg/L los novillos ganaron 65% menos y 1 de cada 3 murió; y alimento de verano: nopal sin espinas al 40% de la ración bajó el costo 14% y subió la utilidad 33%.",
+   "top": [
+    {
+     "title": "Analiza el sulfato de cada pozo antes del verano — arriba de 3,000 mg/L mata ganado",
+     "text": "84 novillos, 104 días en corral, solo cambiaba el agua: sulfato 441 / 1,725 / 2,919 / 4,654 mg/L → GDP 0.81 / 0.75 / 0.67 / 0.28 kg/día; con 4,654 mg/L 48% tuvo polioencefalomalacia y 33% murió. La misma prueba antes de comprar una finca con pozo (Villa El Carmen, ayer) o de perforar uno (Guanacastillo, hoy). The Scout no tiene todavía ningún laboratorio de agua — le ordené buscar 2–3 con precio de sulfato/TDS para el martes."
+    },
+    {
+     "title": "Alimento de verano: nopal al 40% — −14% costo, +33% utilidad; al 60% la ganancia se cae",
+     "text": "Brasil, novillas lecheras en corral: GDP 1.18 (0%) / 1.11 (40%) / 0.78 kg/día (60%); costo R$5.82 → 5.00/cabeza/día, utilidad R$1.25 → 1.66. Costa Rica: un banco de Leucaena ramoneado (13 jornales/año) le ganó a comprar concentrado por VAN US$3,620 (TIR 35%). Con el maíz de The Buyer bajando a C$1,047/qq (−10% en 2 semanas, detalle, 8 dic), compra maíz para este verano y siembra nopal/Leucaena para el próximo (prueba de 1 ha, estimado)."
+    },
+    {
+     "title": "Tu villa de Playa Maderas no se vendió — es el robot. Guanacastillo 5.9 mz $115k: precio justo, sin pozo",
+     "text": "620 casas 'salieron' esta noche (352 de Aurora, incl. la villa 33089146 y Cosigüina 33089414), pero 49% de las 'salidas' anteriores volvieron: tómalas como pendientes hasta que el robot corra 2.0.2. 0 gangas de casas hoy. Finca: Guanacastillo (Tipitapa–Masaya km 34) $19.4k/mz vs mediana del corredor $18.9k = justo, y necesita pozo (≈$10–15k, estimado) + la prueba de sulfato de arriba antes de pensar en lechería."
+    }
+   ],
+   "team": [
+    {
+     "note": "A tiempo (10:55): lección 'La mesa que respira' (sobre de reglas con ranuras de 5–6 mm se mueve ~0.5 mm vs ~5 mm de una tabla pegada, sobre flotante, patas selladas). Fuentes + Inspector. Cuaderno +10.",
+     "agent": "builder"
+    },
+    {
+     "note": "A tiempo (7:10) con datos del robot de hoy: 74 anuncios nuevos, 0 gangas de casas, 0 orfanato, 1 finca (Guanacastillo $115k, justa). Señaló las 620 salidas falsas del robot y las re-publicaciones de KW. Cuaderno +5.",
+     "agent": "broker"
+    },
+    {
+     "note": "A tiempo (7:40): 3 papers, 3 temas — nopal sin espinas (PT, usó el prep de ayer), sulfato en agua (EN), bancos forrajeros (ES, solo resumen). 3 prep. Cuaderno +10.",
+     "agent": "scholar"
+    },
+    {
+     "note": "Última corrida jue 10 dic (según horario, 2 días; próxima lun 8:22). Huecos abiertos: Bolsagro sin leer → subastas del 26 nov (16 días); precio de leche de febrero. Ya están en su FEEDBACK. Cuaderno +0.",
+     "agent": "buyer"
+    },
+    {
+     "note": "Última corrida vie 11 dic (según horario, 1 día; próxima mar 8:47), 94 candidatos. Hueco: ningún laboratorio de calidad de agua → lo agregué a su FEEDBACK para el martes.",
+     "agent": "scout"
+    },
+    {
+     "note": "Patrulla 9:14: todo ok, sin corridas trabadas, sin issues ni órdenes [RUN] abiertas.",
+     "agent": "dispatcher"
+    },
+    {
+     "note": "Corrió (12 dic 08:44 UTC, 397 páginas, 11,732 activos, lector ok) pero 3ª noche en v2.0.1: casas topadas en ~4,500, 620 salidas falsas. Tienes que recargar 2.0.2 (extension/r-robot.zip) en la Mac; yo no puedo hacerlo a distancia.",
+     "agent": "robot"
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Dom: Broker, Scholar y Builder como siempre + mi revisión semanal. Lun 8:22: The Buyer (Bolsagro de nuevo, precio de leche, maíz al por mayor). Mar: The Scout con laboratorios de agua."
+  },
+  "pt": {
+   "hello": "⚠️ Robô no seu Mac: 3ª noite ainda na versão 2.0.1 — recarregue a extensão 2.0.2 (extension/r-robot.zip → chrome://extensions → Carregar sem compactação); esta noite ele inventou 620 casas 'vendidas', incluindo a villa de Playa Maderas que você gostou (não foi vendida — metade volta). Os 5 agentes entregaram no horário. Hey R, aqui está o que tenho para você hoje: antes da seca, teste o sulfato dos poços de Aposentillo — com 4.654 mg/L os novilhos ganharam 65% menos e 1 em cada 3 morreu; e comida de seca: palma forrageira a 40% da dieta cortou o custo 14% e aumentou o lucro 33%.",
+   "top": [
+    {
+     "title": "Teste o sulfato de cada poço antes da seca — acima de 3.000 mg/L mata o gado",
+     "text": "84 novilhos, 104 dias em confinamento, só a água mudava: sulfato 441 / 1.725 / 2.919 / 4.654 mg/L → GMD 0,81 / 0,75 / 0,67 / 0,28 kg/dia; com 4.654 mg/L 48% tiveram polioencefalomalácia e 33% morreram. O mesmo teste antes de comprar uma finca com poço (Villa El Carmen, ontem) ou de perfurar um (Guanacastillo, hoje). The Scout ainda não tem nenhum laboratório de água — mandei ele achar 2–3 com preço de sulfato/TDS para terça."
+    },
+    {
+     "title": "Comida de seca: palma a 40% — −14% custo, +33% lucro; a 60% o ganho despenca",
+     "text": "Brasil, novilhas leiteiras confinadas: GMD 1,18 (0%) / 1,11 (40%) / 0,78 kg/dia (60%); custo R$5,82 → 5,00/cabeça/dia, lucro R$1,25 → 1,66. Costa Rica: um banco de Leucena pastejado (13 diárias/ano) ganhou de comprar concentrado por VPL US$3.620 (TIR 35%). Com o milho do The Buyer caindo para C$1.047/qq (−10% em 2 semanas, varejo, 8 dez), compre milho para esta seca e plante palma/Leucena para a próxima (teste de 1 ha, estimativa)."
+    },
+    {
+     "title": "Sua villa de Playa Maderas não foi vendida — é o robô. Guanacastillo 5,9 mz $115k: preço justo, sem poço",
+     "text": "620 casas 'saíram' esta noite (352 da Aurora, incl. a villa 33089146 e Cosigüina 33089414), mas 49% das 'saídas' anteriores voltaram: trate como pendentes até o robô rodar 2.0.2. 0 oportunidades de casas hoje. Finca: Guanacastillo (Tipitapa–Masaya km 34) $19,4k/mz vs mediana do corredor $18,9k = justo, e precisa de poço (≈$10–15k, estimativa) + o teste de sulfato acima antes de qualquer plano de leite."
+    }
+   ],
+   "team": [
+    {
+     "note": "No horário (10:55): lição 'A mesa que respira' (tampo de ripas com folgas de 5–6 mm mexe ~0,5 mm vs ~5 mm de tábua colada, tampo flutuante, pés selados). Fontes + Inspector. Caderno +10.",
+     "agent": "builder"
+    },
+    {
+     "note": "No horário (7:10) com dados do robô de hoje: 74 anúncios novos, 0 oportunidades de casas, 0 orfanato, 1 finca (Guanacastillo $115k, justa). Apontou as 620 saídas falsas do robô e as republicações da KW. Caderno +5.",
+     "agent": "broker"
+    },
+    {
+     "note": "No horário (7:40): 3 papers, 3 temas — palma forrageira (PT, usou o prep de ontem), sulfato na água (EN), bancos forrageiros (ES, só resumo). 3 prep. Caderno +10.",
+     "agent": "scholar"
+    },
+    {
+     "note": "Última execução qui 10 dez (no horário, 2 dias; próxima seg 8:22). Lacunas abertas: Bolsagro não lido → leilões de 26 nov (16 dias); preço do leite de fevereiro. Já estão no FEEDBACK dele. Caderno +0.",
+     "agent": "buyer"
+    },
+    {
+     "note": "Última execução sex 11 dez (no horário, 1 dia; próxima ter 8:47), 94 candidatos. Lacuna: nenhum laboratório de qualidade de água → adicionei ao FEEDBACK dele para terça.",
+     "agent": "scout"
+    },
+    {
+     "note": "Patrulha 9:14: tudo ok, sem execuções travadas, sem issues nem ordens [RUN] abertas.",
+     "agent": "dispatcher"
+    },
+    {
+     "note": "Rodou (12 dez 08:44 UTC, 397 páginas, 11.732 ativos, leitor ok) mas 3ª noite na v2.0.1: casas limitadas a ~4.500, 620 saídas falsas. Você precisa recarregar a 2.0.2 (extension/r-robot.zip) no Mac; eu não consigo fazer isso a distância.",
+     "agent": "robot"
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Dom: Broker, Scholar e Builder como sempre + minha revisão semanal. Seg 8:22: The Buyer (Bolsagro de novo, preço do leite, milho no atacado). Ter: The Scout com laboratórios de água."
+  }
+ }
+}
