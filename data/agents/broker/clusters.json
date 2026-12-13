@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "market_updated": "2026-12-12T08:44:46.262Z",
+ "date": "2026-12-13",
+ "market_updated": "2026-12-13T08:33:01.953Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
@@ -10,9 +10,9 @@
    "dup_share_pct": 19.8
   },
   "casas": {
-   "with_m2": 4177,
-   "clusters": 571,
-   "extra_copies": 1866,
+   "with_m2": 3915,
+   "clusters": 505,
+   "extra_copies": 1750,
    "dup_share_pct": 44.7
   },
   "comercial": {
@@ -28,10 +28,10 @@
    "dup_share_pct": 3.2
   },
   "fincas": {
-   "with_m2": 260,
+   "with_m2": 259,
    "clusters": 24,
    "extra_copies": 37,
-   "dup_share_pct": 14.2
+   "dup_share_pct": 14.3
   },
   "islas": {
    "with_m2": 15,
@@ -40,10 +40,10 @@
    "dup_share_pct": 6.7
   },
   "negocios": {
-   "with_m2": 39,
-   "clusters": 2,
-   "extra_copies": 2,
-   "dup_share_pct": 5.1
+   "with_m2": 40,
+   "clusters": 3,
+   "extra_copies": 3,
+   "dup_share_pct": 7.5
   },
   "oficinas": {
    "with_m2": 44,
@@ -52,28 +52,28 @@
    "dup_share_pct": 11.4
   },
   "playa": {
-   "with_m2": 158,
+   "with_m2": 157,
    "clusters": 19,
    "extra_copies": 27,
-   "dup_share_pct": 17.1
+   "dup_share_pct": 17.2
   },
   "renta_aptos": {
-   "with_m2": 198,
-   "clusters": 26,
-   "extra_copies": 136,
-   "dup_share_pct": 68.7
+   "with_m2": 197,
+   "clusters": 25,
+   "extra_copies": 135,
+   "dup_share_pct": 68.5
   },
   "renta_casas": {
    "with_m2": 1394,
-   "clusters": 152,
+   "clusters": 154,
    "extra_copies": 1090,
    "dup_share_pct": 78.2
   },
   "renta_local": {
    "with_m2": 769,
    "clusters": 137,
-   "extra_copies": 366,
-   "dup_share_pct": 47.6
+   "extra_copies": 367,
+   "dup_share_pct": 47.7
   },
   "renta_ofic": {
    "with_m2": 312,
@@ -82,105 +82,48 @@
    "dup_share_pct": 41.3
   },
   "terrenos": {
-   "with_m2": 1829,
+   "with_m2": 1826,
    "clusters": 219,
-   "extra_copies": 475,
+   "extra_copies": 474,
    "dup_share_pct": 26.0
   }
  },
  "picks": [
   {
-   "id": "33217365",
-   "section": "orphanage",
-   "loc": "Santo Domingo",
-   "price": 265000,
-   "m2": 250,
-   "bd": 6,
-   "ba": 4,
-   "sel": "GINA MAIRENA",
+   "id": "32685976",
+   "section": "fincas",
+   "loc": "Diriamba",
+   "price": 168000,
+   "m2": 196728,
+   "bd": null,
+   "ba": null,
+   "sel": "Luisa Madrigal Carnet N° 0004-2023-A-13",
    "exact_copies": [],
    "near_same_loc": [],
-   "near_other_loc": 1,
+   "near_other_loc": 0,
    "cluster_price_range": [
-    265000,
-    265000
+    168000,
+    168000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "33354628",
-   "section": "orphanage",
-   "loc": "Ciudad Managua",
-   "price": 180000,
-   "m2": 3795.34,
-   "bd": 4,
-   "ba": null,
-   "sel": "Maria Jose Zamora",
-   "exact_copies": [
-    "32867992",
-    "33017510",
-    "33106370",
-    "33229421",
-    "33280683",
-    "33310310"
-   ],
-   "near_same_loc": [
-    {
-     "id": "32867992",
-     "price": 180000,
-     "m2": 3795.34,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Ciudad Managua",
-     "sel": "Ana Pérez",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "33106370",
-     "price": 180000,
-     "m2": 3795.34,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Ciudad Managua",
-     "sel": "Ana Pérez",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "33280683",
-     "price": 180000,
-     "m2": 3795.34,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Ciudad Managua",
-     "sel": "Esteban Boniche",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    },
-    {
-     "id": "33310310",
-     "price": 180000,
-     "m2": 3795.34,
-     "bd": 4,
-     "ba": 4,
-     "loc": "Ciudad Managua",
-     "sel": "Veronica Torres",
-     "same_loc": true,
-     "fs": "2026-11-30"
-    }
-   ],
-   "near_other_loc": 2,
-   "cluster_price_range": [
-    180000,
-    180000
-   ],
-   "is_cheapest_copy": true
-  },
-  {
-   "id": "remax-00158953073",
+   "id": "26002414",
    "section": "fincas",
-   "missing": true
+   "loc": "San Rafael del Sur",
+   "price": 175000,
+   "m2": 805000,
+   "bd": null,
+   "ba": null,
+   "sel": "Rosario Duquestrada",
+   "exact_copies": [],
+   "near_same_loc": [],
+   "near_other_loc": 0,
+   "cluster_price_range": [
+    175000,
+    175000
+   ],
+   "is_cheapest_copy": true
   }
  ]
 }
