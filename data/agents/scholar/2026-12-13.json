@@ -1,0 +1,741 @@
+{
+ "date": "2026-12-13",
+ "hook": "Hey R, a nose flap on the calf for 14–19 days lifted pregnancy from 55% to 65–75% in Brangus cows (Paraguay) — a few dollars of plastic and ~6–10 kg of calf. Plus: match cattle to grass (8% spring → 12% rest of year) gave the best ADG, and fly control added ~16 kg at weaning.",
+ "papers": [
+  {
+   "title": "Efecto del tiempo del destete temporario, con enlatado del ternero, sobre el porcentaje de preñez",
+   "authors": "Brusquetti Cabrera M, Paniagua Alcaraz PL",
+   "year": 2007,
+   "journal": "Investigación Agraria (FCA-UNA, Paraguay) 9(2) — year not printed in the PDF; trial Sep 2006–Apr 2007",
+   "lang": "es",
+   "url": "https://core.ac.uk/download/324183366.pdf",
+   "open_access": true,
+   "region": "Paraguay – Misiones (borders NE Argentina)",
+   "climate": "subtropical humid",
+   "topic": "reproduction (temporary weaning)",
+   "finding": "80 Brangus cows (3/8 and 1/2 blood, 3–8 years), 20 per treatment, calves 60–95 days old, Estancia Guavira'y, San Ignacio, Misiones, Paraguay (Sep 2006–Apr 2007). All calves had 21 days of restricted suckling first; then temporary weaning with a nose flap ('enlatado') for 0, 9, 14 or 19 days. Pregnancy 55 / 60 / 65 / 75% (Table 2; +9, +18, +36% relative). Cow BCS (3.05–3.2) and weight did not differ. Calves with watery diarrhoea ('aguachado'): ~2% at 9 d, >5% at 14 and 19 d (a whitish diarrhoea after flap removal lasted a few days, no treatment needed). No significance test reported for pregnancy (trend line R² 0.91).",
+   "simple": "Nose flap on the calf for 19 days: cows got pregnant 75% vs 55% with no flap (+20 points). 9 days gave +5, 14 days +10. Price: more calves with diarrhoea (>5% at 14–19 d). Only 20 cows per group, no statistics.",
+   "analogy": "Like giving a worn-out truck two weeks off the hauling route: the engine (her ovaries) restarts, but the trailer (the calf) loses a little speed meanwhile.",
+   "chart": {
+    "type": "bars",
+    "title": "Pregnancy % by days of temporary weaning (nose flap)",
+    "labels": [
+     "0 d (control)",
+     "9 d",
+     "14 d",
+     "19 d"
+    ],
+    "values": [
+     55,
+     60,
+     65,
+     75
+    ],
+    "unit": "% pregnant",
+    "highlight": 3,
+    "note": "Table 2, n=20 cows/group; no significance test reported"
+   },
+   "apply": {
+    "finca": "Beef cows at La Cruz/Aposentillo in BCS ≤3 (1–5) at 60–90 d postpartum: nose flap 14 d during breeding season, with clean water + good pasture for the calf.",
+    "dairy": "Not for milking dual-purpose cows (already restricted suckling); useful for the beef cow herd that will supply heifers.",
+    "broker": "",
+    "msc": "Trend only: 20 cows/treatment, chi-square not reported; Argentine pooled data (Sampedro 1999, 1,189 cows) give 72 → 83% — similar direction."
+   },
+   "links": [
+    "Agrees with Martínez 2021 (Veracruz): the problem in Bos indicus-type cows is anestrus after calving — cows open >90 d only 34% FTAI.",
+    "Cheaper and gentler than early weaning (Waterman 2012, Saporitti 2016): the calf stays with the cow."
+   ],
+   "quiz": [
+    {
+     "q": "In this trial, how many points of pregnancy did a 19-day nose flap add vs no flap?",
+     "options": [
+      "+5",
+      "+20",
+      "+40"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the main hidden cost of 14–19 days of nose flap?",
+     "options": [
+      "More calf diarrhoea and a lighter calf",
+      "Cows lose 2 BCS points",
+      "Bulls refuse to work"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which cows should get the flap first at La Cruz?",
+     "options": [
+      "Fat multiparous cows",
+      "Thin cows (BCS ≤3) 60–90 days after calving",
+      "Heifers not yet calved"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Nose flap (tablilla) on the calf 14–19 days at 60–95 d of age",
+    "result": "Pregnancy 55% → 65–75% (+10–20 points); calf weighs ~6–10 kg less at weaning (Argentine data, via Vidal Tito 2021)",
+    "cost": "Flap ~US$1–3 each, reusable (estimate) + ~6–10 kg calf × ~US$2/kg ≈ US$12–20/calf (estimate)",
+    "confidence": "low-medium — 80 cows, 1 season, ~p 0.3 if tested (Skeptic); direction matches 1,189-cow Argentine pooled data"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Works where cows calve thin and stay in anestrus — typical after the Aposentillo dry season. In La Cruz watch calf diarrhoea and screwworm in the nostril wound; use 14 d, not 19."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: only 20 cows/group and no statistics — 55% vs 75% is ~4 extra pregnant cows (Fisher exact p≈0.3); one season; calves lighter and more diarrhoea. Treat as a promising trend, not proof.",
+   "transfer": "medium",
+   "trial": "Next breeding season: 40 thin cows (BCS ≤3) 60–90 d postpartum, half with 14-d nose flap, half without; palpate at 60 d after bulls out; weigh calves at flap-on, flap-off and weaning."
+  },
+  {
+   "title": "Produção animal e de forragem em pastagem nativa submetida a distintas ofertas de forragem",
+   "authors": "Soares AB, Carvalho PCF, Nabinger C et al.",
+   "year": 2005,
+   "journal": "Ciência Rural 35(5):1148-1154",
+   "lang": "pt",
+   "url": "https://www.redalyc.org/pdf/331/33135525.pdf",
+   "open_access": true,
+   "region": "Brazil – South (Porto Alegre, RS)",
+   "climate": "subtropical humid",
+   "topic": "pasture & grazing (forage allowance)",
+   "finding": "Braford-type steers (~2 yr, 260 kg) on native grassland, UFRGS station, continuous grazing with put-and-take stocking, 2 replicates, Oct 2000–Sep 2001. Forage allowance (kg DM per 100 kg LW per day): 8, 12, 16% fixed, or 8% in spring then 12% (8-12), 12-8 and 16-12 (Table 1 header misprints 12-8 as '12-16'). Best annual ADG 0.466 kg/d in 8-12% (abstract); 16% and 16-12% gave the lowest gain per hectare. Seasonal gain/ha (Table 1): spring 116 / 109 / 90 kg/ha at 8 / 12 / 16%; in autumn + winter only 8-12% gained (27.5 + 17.9 kg/ha) while the others lost or stayed flat. Herbage mass stayed higher at 16% (~1,950–2,625 kg DM/ha) — grass left uneaten.",
+   "simple": "Graze tight in spring (8 kg grass per 100 kg cattle), then loosen to 12% for the rest of the year: best yearly gain, 0.47 kg/day, and the only group that still gained in autumn-winter (+45 kg/ha). Too much grass (16%) = least beef per hectare.",
+   "analogy": "Like a store's stock: too little and you run out, too much and it rots on the shelf — adjust the cattle to the season's grass, not the other way round.",
+   "chart": {
+    "type": "bars",
+    "title": "Autumn + winter gain per hectare by forage allowance",
+    "labels": [
+     "8%",
+     "12%",
+     "16%",
+     "8→12%",
+     "12→8%",
+     "16→12%"
+    ],
+    "values": [
+     -2.3,
+     7.7,
+     -7.8,
+     45.4,
+     -28.2,
+     -18.3
+    ],
+    "unit": "kg LW/ha (sum of 2 seasons)",
+    "highlight": 3,
+    "note": "Derived: autumn + winter kg/ha from Table 1"
+   },
+   "apply": {
+    "finca": "Set stocking by grass on offer, not by habit: measure herbage mass monthly (quadrat cuts) and keep ~12 kg DM/100 kg LW/day; graze harder when grass grows fastest (rains), lighter going into the dry season.",
+    "dairy": "",
+    "broker": "Carrying capacity (kg LW/ha) is what a farm's price should be judged on; this method gives a real number per paddock.",
+    "msc": "Classic UFRGS allowance work: Maraschin 1997 optimum 11.5% for gain/ha and 13.5% for ADG; this paper adds that a seasonal 8→12% beats any fixed level."
+   },
+   "links": [
+    "Fits Arthington 2004 (Florida): more cattle on the same grass → more kg/ha, each animal gains a bit less.",
+    "Complements Lenzi 2009 (PRV): the gain in rotation also came from using grass better — allowance is the lever under both."
+   ],
+   "quiz": [
+    {
+     "q": "Which allowance gave the best yearly ADG?",
+     "options": [
+      "16% all year",
+      "8% in spring then 12%",
+      "8% all year"
+     ],
+     "a": 1
+    },
+    {
+     "q": "At 16% allowance, what happened to beef per hectare?",
+     "options": [
+      "Highest",
+      "Lowest",
+      "Same as 8%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "For Aposentillo, when should you graze harder?",
+     "options": [
+      "In the rains when grass grows fast",
+      "At the start of the dry season",
+      "Never"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Adjust stocking to grass on offer: 8 kg DM/100 kg LW in spring, 12% the rest of the year",
+    "result": "ADG 0.466 kg/d (best); only system with positive autumn-winter gain (+45 kg/ha vs −8 to +8)",
+    "cost": "No input cost; needs monthly grass measuring + a place to move extra animals (estimate: labour only)",
+    "confidence": "low-medium — 2 replicates, 1 year, native subtropical grassland (Skeptic: weak transfer to tropical C4 grasses)"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "The principle (match animals to grass, graze hard when it grows, lighten before the dry season) transfers to Aposentillo's 6-month dry season; the exact 8/12% numbers are for native RS grassland, not Brachiaria/Panicum — calibrate locally."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: 2 replicates, 1 year, steers on frosty subtropical native grassland — not tropical C4 pasture; at Aposentillo the dry season leaves little grass to measure, and 'graze harder in rains' is an extrapolation the trial did not test.",
+   "transfer": "medium",
+   "trial": "Clip 10 quadrats (0.25 m²) per paddock monthly at Aposentillo, compute kg DM/100 kg LW offered; keep one group at ~12% and one as usual for a year, weigh every 60 d."
+  },
+  {
+   "title": "Impact of fly control on cattle performance",
+   "authors": "Smythe BG",
+   "year": 2018,
+   "journal": "Proceedings, Applied Reproductive Strategies in Beef Cattle (Ruidoso, NM)",
+   "lang": "en",
+   "url": "https://beefrepro.org/wp-content/uploads/2020/09/Smythe-IMPACT-OF-FLY-CONTROL-ON-CATTLE-PERFORMANCE.pdf",
+   "open_access": true,
+   "region": "US Southwest – New Mexico (Corona Range, near W Texas)",
+   "climate": "semi-arid",
+   "topic": "health & parasites (horn fly)",
+   "finding": "Four-year study at New Mexico State's Corona Range and Livestock Research Center: range cows with insecticide fly control vs untreated controls (product and n not stated; untreated horn fly numbers stayed above the economic threshold). Table 1: cow yearly weight gain 62.40 vs 77.83 kg (+15.44 kg, P=0.049); calf weaning weight 228.99 vs 245.27 kg (+16.28 kg, P=0.068, a trend). Cited background: returns up to US$8.38 per US$1 spent on fly control (Kunz 1984; DeRouen 2003).",
+   "simple": "Fly control on range cows, 4 years: calves weaned 16 kg heavier (229 → 245 kg, a trend) and cows gained 15 kg more per year. Older trials: +5.6 kg (Iowa) to nothing (Louisiana). Treat when flies pass ~200 per cow.",
+   "analogy": "Like a leaky tank: 200 flies on each cow drip away a little blood and grazing time every day — you only notice at the scale at weaning.",
+   "chart": {
+    "type": "bars",
+    "title": "Calf weaning weight: untreated vs fly-controlled cows",
+    "labels": [
+     "Untreated",
+     "Fly control"
+    ],
+    "values": [
+     228.99,
+     245.27
+    ],
+    "unit": "kg",
+    "highlight": 1,
+    "note": "Table 1, 4-year means; P=0.068"
+   },
+   "apply": {
+    "finca": "Count horn flies on 15 cows (one side ×2) weekly in the rains; treat only above ~200/cow and rotate chemical classes (pyrethroid ↔ organophosphate ↔ macrocyclic lactone).",
+    "dairy": "Flies also stress milking cows; same threshold, but respect milk withdrawal times of each product.",
+    "broker": "",
+    "msc": "Mixed literature: Quisenberry & Strohbehn 1984 +5.6 kg WW (P<0.05); Morrison & Foil 1995 Louisiana 82% fewer flies but no WW effect — effect size depends on fly load and season."
+   },
+   "links": [
+    "Same logic as ticks (Veracruz): each parasite costs grams per day — treat by counts, not by calendar.",
+    "Like Catto 2004 worms: target the treatment where it pays (calves for worms, cows for flies)."
+   ],
+   "quiz": [
+    {
+     "q": "How much heavier did calves of fly-controlled cows wean (NM, 4 yr)?",
+     "options": [
+      "+2 kg",
+      "+16 kg",
+      "+50 kg"
+     ],
+     "a": 1
+    },
+    {
+     "q": "At about what count per cow does Texas A&M say to start treating?",
+     "options": [
+      "20 flies",
+      "200 flies",
+      "2,000 flies"
+     ],
+     "a": 1
+    },
+    {
+     "q": "If an ear tag costs ~US$4 and calf sells ~US$2/kg, how many extra kg pay for it?",
+     "options": [
+      "~2 kg",
+      "~20 kg",
+      "~50 kg"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Insecticide fly control on cows through the fly season",
+    "result": "+16.28 kg calf weaning weight (trend, P=0.068) and +15.44 kg cow gain/yr (P=0.049)",
+    "cost": "Not reported; ear tag/pour-on ~US$3–6/cow/season (estimate) vs ~US$30 of extra calf (estimate at US$2/kg)",
+    "confidence": "low — 4-yr proceedings, n and product not stated, P=0.068; older trials range 0 to +6.7 kg"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Horn flies run all year in the tropics (more in the rains), so La Cruz has higher pressure than New Mexico; pyrethroid resistance is common in Latin America — count first, rotate classes, and measure the calves."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: proceedings paper, no n or product given; weaning effect P=0.068 is not significant and older trials go down to zero; the 200-fly threshold comes from taurus cattle in arid range — zebu crosses tolerate flies better.",
+   "transfer": "medium",
+   "trial": "Rainy season at La Cruz: fly-count 2 cow groups weekly; treat one group when >200/cow, leave the other as control (if counts stay low, nothing lost); weigh calves at start and weaning."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Soils/forages — forage legume (Arachis pintoi / Stylosanthes) mixed into Brachiaria replacing N fertilizer (Brazil tropical, PT): kg LW/ha with vs without, cost vs urea",
+   "why": "Soils has 2 papers; a legume could give R's pastures nitrogen without buying urea (urea was the best soil number so far).",
+   "found": "Candidates found by search (not opened): UFG Ciência Animal Brasileira article and Embrapa Acre documents on Arachis-Brachiaria mixes.",
+   "next": "Keep ADG, kg LW/ha, legume % in the sward, persistence, establishment cost.",
+   "sources": [
+    {
+     "t": "Ciência Animal Brasileira 51379 (candidate)",
+     "u": "https://revistas.ufg.br/vet/article/view/51379"
+    },
+    {
+     "t": "Embrapa Acre 26666 (candidate)",
+     "u": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/180718/1/26666.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "South Africa (2 papers) — tick resistance of Nguni vs Bonsmara vs Angus on natural pasture: tick counts → growth, carcass (EN)",
+   "why": "Ticks have only 1 observational paper; a breed comparison tells R how much adapted genetics saves in acaricide and kg.",
+   "found": "Candidates found by search (not opened): PMC open article and a Univ. Pretoria repository thesis.",
+   "next": "Keep ticks/animal by breed, ADG difference, carcass weight, any acaricide cost.",
+   "sources": [
+    {
+     "t": "PMC9615489 (candidate)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9615489"
+    },
+    {
+     "t": "Univ. Pretoria repository (candidate)",
+     "u": "https://repository.up.ac.za/bitstreams/5275c285-a7a1-4bc7-9e26-0d4d22a2174d/download"
+    }
+   ]
+  },
+  {
+   "topic": "Silvopastoral — trees on pasture and milk in Nicaragua (Matiguás/CATIE, ES): milk/cow/day and income per ha with vs without trees",
+   "why": "Central America has only 4 papers and SSP only 2; a Nicaraguan number is the best transfer to R's farms.",
+   "found": "Candidates found by search (not opened): CATIE repository PDF and FAO open-knowledge item.",
+   "next": "Keep tree cover %, milk kg/cow/d, stocking, income/ha, establishment cost.",
+   "sources": [
+    {
+     "t": "CATIE repository A8052e (candidate)",
+     "u": "https://repositorio.catie.ac.cr/bitstream/handle/11554/11027/A8052e.pdf?sequence=1"
+    },
+    {
+     "t": "core.ac.uk 132680209 (candidate)",
+     "u": "https://core.ac.uk/download/132680209.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, una tablilla en la nariz del ternero por 14–19 días subió la preñez de 55% a 65–75% en vacas Brangus (Paraguay) — unos dólares de plástico y ~6–10 kg de ternero. Además: ajustar el ganado al pasto (8% en primavera → 12% el resto del año) dio la mejor ganancia, y controlar la mosca sumó ~16 kg al destete.",
+   "papers": [
+    {
+     "finding": "80 vacas Brangus (3/8 y 1/2 sangre, 3–8 años), 20 por tratamiento, terneros de 60–95 días, Estancia Guavira'y, San Ignacio, Misiones, Paraguay (sep 2006–abr 2007). Todos los terneros tuvieron 21 días de amamantamiento restringido; luego destete temporario con tablilla nasal ('enlatado') por 0, 9, 14 o 19 días. Preñez 55 / 60 / 65 / 75% (Tabla 2; +9, +18, +36% relativo). Condición corporal (3,05–3,2) y peso de la vaca sin diferencias. Terneros con diarrea acuosa ('aguachado'): ~2% a 9 d, >5% a 14 y 19 d (la diarrea blanquecina tras quitar la tablilla duró pocos días, sin tratamiento). No se reporta prueba de significancia para la preñez (línea de tendencia R² 0,91).",
+     "simple": "Tablilla al ternero 19 días: preñez 75% vs 55% sin tablilla (+20 puntos). 9 días dieron +5, 14 días +10. El precio: más diarrea en el ternero (>5% a 14–19 d). Solo 20 vacas por grupo, sin estadística.",
+     "analogy": "Como darle dos semanas de descanso a un camión cansado: el motor (sus ovarios) vuelve a arrancar, pero el remolque (el ternero) pierde un poco de velocidad mientras tanto.",
+     "chart": {
+      "title": "% de preñez según días de destete temporario (tablilla)",
+      "labels": [
+       "0 d (testigo)",
+       "9 d",
+       "14 d",
+       "19 d"
+      ]
+     },
+     "apply": {
+      "finca": "Vacas de carne en La Cruz/Aposentillo con CC ≤3 (1–5) a 60–90 d posparto: tablilla 14 d durante el servicio, con agua limpia y buen pasto para el ternero.",
+      "dairy": "No para vacas de doble propósito en ordeño (ya tienen amamantamiento restringido); sirve en el hato de carne que dará novillas.",
+      "broker": "",
+      "msc": "Solo tendencia: 20 vacas/tratamiento, sin chi-cuadrado reportado; datos argentinos agrupados (Sampedro 1999, 1.189 vacas) dan 72 → 83% — misma dirección."
+     },
+     "links": [
+      "Coincide con Martínez 2021 (Veracruz): el problema en vacas tipo Bos indicus es el anestro posparto — vacas vacías >90 d solo 34% en IATF.",
+      "Más barato y suave que el destete precoz (Waterman 2012, Saporitti 2016): el ternero sigue con la vaca."
+     ],
+     "quiz": [
+      {
+       "q": "En este ensayo, ¿cuántos puntos de preñez sumó la tablilla de 19 días vs sin tablilla?",
+       "options": [
+        "+5",
+        "+20",
+        "+40"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuál es el principal costo oculto de 14–19 días de tablilla?",
+       "options": [
+        "Más diarrea y un ternero más liviano",
+        "La vaca pierde 2 puntos de CC",
+        "Los toros no trabajan"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿A qué vacas de La Cruz les pondrías la tablilla primero?",
+       "options": [
+        "Vacas multíparas gordas",
+        "Vacas flacas (CC ≤3) a 60–90 días del parto",
+        "Novillas sin parir"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Tablilla nasal al ternero 14–19 días a los 60–95 d de edad",
+      "result": "Preñez 55% → 65–75% (+10–20 puntos); el ternero pesa ~6–10 kg menos al destete (datos argentinos, vía Vidal Tito 2021)",
+      "cost": "Tablilla ~US$1–3, reutilizable (estimado) + ~6–10 kg de ternero × ~US$2/kg ≈ US$12–20/ternero (estimado)",
+      "confidence": "baja-media — 80 vacas, 1 temporada, sin prueba de significancia; la dirección coincide con datos argentinos de 1.189 vacas"
+     },
+     "nicaragua": {
+      "why": "Funciona donde las vacas paren flacas y quedan en anestro — típico tras el verano de Aposentillo. En La Cruz cuida la diarrea del ternero y el gusano barrenador en la herida de la nariz; usa 14 d, no 19."
+     }
+    },
+    {
+     "finding": "Novillos tipo Braford (~2 años, 260 kg) en campo nativo, estación de la UFRGS, pastoreo continuo con carga variable, 2 repeticiones, oct 2000–sep 2001. Oferta de forraje (kg MS por 100 kg PV por día): 8, 12, 16% fija, o 8% en primavera y luego 12% (8-12), 12-8 y 16-12. Mejor ganancia anual 0,466 kg/d con 8-12% (resumen); 16% y 16-12% dieron la menor ganancia por hectárea. Ganancia/ha por estación (Tabla 1): primavera 116 / 109 / 90 kg/ha a 8 / 12 / 16%; en otoño + invierno solo 8-12% ganó (27,5 + 17,9 kg/ha) mientras los demás perdieron o quedaron planos. La masa de forraje quedó más alta con 16% (~1.950–2.625 kg MS/ha) — pasto sin comer.",
+     "simple": "Pastorea apretado en primavera (8 kg de pasto por 100 kg de ganado) y luego afloja a 12% el resto del año: mejor ganancia anual, 0,47 kg/día, y el único grupo que siguió ganando en otoño-invierno (+45 kg/ha). Demasiado pasto (16%) = menos carne por hectárea.",
+     "analogy": "Como el inventario de una tienda: muy poco y te quedas sin nada, demasiado y se pudre en el estante — ajusta el ganado al pasto de la temporada, no al revés.",
+     "chart": {
+      "title": "Ganancia por hectárea en otoño + invierno según oferta de forraje",
+      "labels": [
+       "8%",
+       "12%",
+       "16%",
+       "8→12%",
+       "12→8%",
+       "16→12%"
+      ]
+     },
+     "apply": {
+      "finca": "Pon la carga según el pasto disponible, no por costumbre: mide la masa de forraje cada mes (cortes con marco) y mantén ~12 kg MS/100 kg PV/día; carga más cuando el pasto crece rápido (lluvias) y menos al entrar al verano.",
+      "dairy": "",
+      "broker": "La capacidad de carga (kg PV/ha) es con lo que se debe juzgar el precio de una finca; este método da un número real por potrero.",
+      "msc": "Trabajo clásico de oferta de la UFRGS: Maraschin 1997 óptimo 11,5% para ganancia/ha y 13,5% para GMD; este paper agrega que un 8→12% estacional supera cualquier nivel fijo."
+     },
+     "links": [
+      "Coincide con Arthington 2004 (Florida): más ganado en el mismo pasto → más kg/ha, cada animal gana un poco menos.",
+      "Complementa a Lenzi 2009 (PRV): la ganancia en rotación también vino de usar mejor el pasto — la oferta es la palanca debajo de ambos."
+     ],
+     "quiz": [
+      {
+       "q": "¿Qué oferta dio la mejor ganancia diaria anual?",
+       "options": [
+        "16% todo el año",
+        "8% en primavera y luego 12%",
+        "8% todo el año"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Con oferta de 16%, ¿qué pasó con la carne por hectárea?",
+       "options": [
+        "La más alta",
+        "La más baja",
+        "Igual que con 8%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "En Aposentillo, ¿cuándo conviene cargar más?",
+       "options": [
+        "En lluvias, cuando el pasto crece rápido",
+        "Al inicio del verano",
+        "Nunca"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Ajustar la carga al pasto ofrecido: 8 kg MS/100 kg PV en primavera, 12% el resto del año",
+      "result": "GMD 0,466 kg/d (la mejor); único sistema con ganancia positiva en otoño-invierno (+45 kg/ha vs −8 a +8)",
+      "cost": "Sin costo de insumos; requiere medir pasto cada mes + un lugar donde mover el ganado sobrante (estimado: solo mano de obra)",
+      "confidence": "baja-media — 2 repeticiones, 1 año, campo nativo subtropical (transfiere poco a pastos tropicales C4)"
+     },
+     "nicaragua": {
+      "why": "El principio (ajustar animales al pasto, cargar fuerte cuando crece, aliviar antes del verano) sirve para los 6 meses secos de Aposentillo; los números 8/12% son de campo nativo de RS, no de Brachiaria/Panicum — calibra localmente."
+     }
+    },
+    {
+     "finding": "Estudio de cuatro años en el Corona Range and Livestock Research Center (New Mexico State): vacas de pastizal con control de moscas con insecticida vs testigos sin tratar (producto y n no indicados; la mosca de los cuernos en los testigos se mantuvo sobre el umbral económico). Tabla 1: ganancia anual de la vaca 62,40 vs 77,83 kg (+15,44 kg, P=0,049); peso al destete del ternero 228,99 vs 245,27 kg (+16,28 kg, P=0,068, tendencia). Contexto citado: retornos de hasta US$8,38 por US$1 gastado en control (Kunz 1984; DeRouen 2003).",
+     "simple": "Control de moscas en vacas de pastizal, 4 años: los terneros destetaron 16 kg más pesados (229 → 245 kg, tendencia) y las vacas ganaron 15 kg más al año. Ensayos viejos: de +5,6 kg (Iowa) a nada (Luisiana). Trata cuando pasen ~200 moscas por vaca.",
+     "analogy": "Como un tanque con una fuga: 200 moscas por vaca le gotean un poco de sangre y tiempo de pastoreo cada día — solo lo notas en la báscula al destete.",
+     "chart": {
+      "title": "Peso al destete del ternero: vacas sin tratar vs con control de moscas",
+      "labels": [
+       "Sin tratar",
+       "Con control"
+      ]
+     },
+     "apply": {
+      "finca": "Cuenta moscas de los cuernos en 15 vacas (un lado ×2) cada semana en lluvias; trata solo sobre ~200/vaca y rota familias químicas (piretroide ↔ organofosforado ↔ lactona macrocíclica).",
+      "dairy": "Las moscas también estresan a las vacas en ordeño; mismo umbral, pero respeta el retiro en leche de cada producto.",
+      "broker": "",
+      "msc": "Literatura mixta: Quisenberry y Strohbehn 1984 +5,6 kg al destete (P<0,05); Morrison y Foil 1995 Luisiana 82% menos moscas pero sin efecto al destete — el efecto depende de la carga de moscas y la estación."
+     },
+     "links": [
+      "Misma lógica que las garrapatas (Veracruz): cada parásito cuesta gramos por día — trata por conteo, no por calendario.",
+      "Como Catto 2004 con lombrices: pon el tratamiento donde paga (terneros para lombrices, vacas para moscas)."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto más pesados destetaron los terneros de vacas con control de moscas (NM, 4 años)?",
+       "options": [
+        "+2 kg",
+        "+16 kg",
+        "+50 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Con cuántas moscas por vaca recomienda Texas A&M empezar a tratar?",
+       "options": [
+        "20 moscas",
+        "200 moscas",
+        "2.000 moscas"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Si un arete cuesta ~US$4 y el ternero se vende a ~US$2/kg, ¿cuántos kg extra lo pagan?",
+       "options": [
+        "~2 kg",
+        "~20 kg",
+        "~50 kg"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Control de moscas con insecticida en las vacas durante la temporada de moscas",
+      "result": "+16,28 kg de peso al destete del ternero (tendencia, P=0,068) y +15,44 kg de ganancia de la vaca/año (P=0,049)",
+      "cost": "No reportado; arete/pour-on ~US$3–6/vaca/temporada (estimado) vs ~US$30 de ternero extra (estimado a US$2/kg)",
+      "confidence": "baja — proceedings de 4 años, P=0,068, n y producto no indicados; ensayos viejos van de 0 a +6,7 kg"
+     },
+     "nicaragua": {
+      "why": "La mosca de los cuernos está todo el año en el trópico (más en lluvias), así que La Cruz tiene más presión que New Mexico; la resistencia a piretroides es común en Latinoamérica — cuenta primero, rota familias y pesa los terneros."
+     }
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Suelos/forrajes — leguminosa (Arachis pintoi / Stylosanthes) asociada con Brachiaria en vez de nitrógeno (Brasil tropical, PT): kg PV/ha con vs sin, costo vs urea",
+     "why": "Suelos tiene 2 papers; una leguminosa daría nitrógeno a los pastos de R sin comprar urea.",
+     "found": "Candidatos encontrados (sin abrir): artículo de Ciência Animal Brasileira (UFG) y documentos de Embrapa Acre.",
+     "next": "Guardar GMD, kg PV/ha, % de leguminosa, persistencia, costo de establecimiento."
+    },
+    {
+     "topic": "Sudáfrica (2 papers) — resistencia a garrapatas de Nguni vs Bonsmara vs Angus en pasto natural: conteos → crecimiento, canal (EN)",
+     "why": "Garrapatas solo tiene 1 paper observacional; comparar razas dice cuánto ahorra la genética adaptada en garrapaticida y kg.",
+     "found": "Candidatos encontrados (sin abrir): artículo abierto en PMC y tesis de la Universidad de Pretoria.",
+     "next": "Guardar garrapatas/animal por raza, diferencia de GMD, peso de canal, costo de garrapaticida."
+    },
+    {
+     "topic": "Silvopastoril — árboles en potreros y leche en Nicaragua (Matiguás/CATIE, ES): leche/vaca/día e ingreso por ha con vs sin árboles",
+     "why": "Centroamérica tiene solo 4 papers y silvopastoril 2; un número nicaragüense es lo que mejor se transfiere a las fincas de R.",
+     "found": "Candidatos encontrados (sin abrir): PDF del repositorio CATIE y core.ac.uk.",
+     "next": "Guardar % de cobertura arbórea, kg leche/vaca/d, carga, ingreso/ha, costo de establecimiento."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, uma tabuleta no nariz do bezerro por 14–19 dias subiu a prenhez de 55% para 65–75% em vacas Brangus (Paraguai) — uns dólares de plástico e ~6–10 kg de bezerro. Além disso: ajustar o gado ao pasto (8% na primavera → 12% no resto do ano) deu o melhor ganho, e controlar a mosca somou ~16 kg no desmame.",
+   "papers": [
+    {
+     "finding": "80 vacas Brangus (3/8 e 1/2 sangue, 3–8 anos), 20 por tratamento, bezerros de 60–95 dias, Estancia Guavira'y, San Ignacio, Misiones, Paraguai (set 2006–abr 2007). Todos os bezerros tiveram 21 dias de mamada controlada; depois desmame temporário com tabuleta nasal ('enlatado') por 0, 9, 14 ou 19 dias. Prenhez 55 / 60 / 65 / 75% (Tabela 2; +9, +18, +36% relativo). Escore corporal (3,05–3,2) e peso da vaca sem diferença. Bezerros com diarreia aquosa ('aguachado'): ~2% aos 9 d, >5% aos 14 e 19 d (a diarreia esbranquiçada após tirar a tabuleta durou poucos dias, sem tratamento). Sem teste de significância para a prenhez (linha de tendência R² 0,91).",
+     "simple": "Tabuleta no bezerro por 19 dias: prenhez 75% vs 55% sem tabuleta (+20 pontos). 9 dias deram +5, 14 dias +10. O preço: mais diarreia no bezerro (>5% aos 14–19 d). Só 20 vacas por grupo, sem estatística.",
+     "analogy": "Como dar duas semanas de folga a um caminhão cansado: o motor (os ovários) volta a pegar, mas a carreta (o bezerro) perde um pouco de velocidade enquanto isso.",
+     "chart": {
+      "title": "% de prenhez conforme os dias de desmame temporário (tabuleta)",
+      "labels": [
+       "0 d (controle)",
+       "9 d",
+       "14 d",
+       "19 d"
+      ]
+     },
+     "apply": {
+      "finca": "Vacas de corte em La Cruz/Aposentillo com ECC ≤3 (1–5) aos 60–90 d pós-parto: tabuleta 14 d durante a estação de monta, com água limpa e bom pasto para o bezerro.",
+      "dairy": "Não para vacas de dupla aptidão em ordenha (já têm mamada controlada); serve para o rebanho de corte que vai fornecer novilhas.",
+      "broker": "",
+      "msc": "Só tendência: 20 vacas/tratamento, sem qui-quadrado reportado; dados argentinos agrupados (Sampedro 1999, 1.189 vacas) dão 72 → 83% — mesma direção."
+     },
+     "links": [
+      "Bate com Martínez 2021 (Veracruz): o problema em vacas tipo Bos indicus é o anestro pós-parto — vacas vazias >90 d só 34% na IATF.",
+      "Mais barato e suave que o desmame precoce (Waterman 2012, Saporitti 2016): o bezerro fica com a vaca."
+     ],
+     "quiz": [
+      {
+       "q": "Neste ensaio, quantos pontos de prenhez a tabuleta de 19 dias somou vs sem tabuleta?",
+       "options": [
+        "+5",
+        "+20",
+        "+40"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Qual é o principal custo oculto de 14–19 dias de tabuleta?",
+       "options": [
+        "Mais diarreia e um bezerro mais leve",
+        "A vaca perde 2 pontos de ECC",
+        "Os touros não trabalham"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Em quais vacas de La Cruz você colocaria a tabuleta primeiro?",
+       "options": [
+        "Vacas multíparas gordas",
+        "Vacas magras (ECC ≤3) a 60–90 dias do parto",
+        "Novilhas que ainda não pariram"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Tabuleta nasal no bezerro por 14–19 dias aos 60–95 d de idade",
+      "result": "Prenhez 55% → 65–75% (+10–20 pontos); bezerro ~6–10 kg mais leve no desmame (dados argentinos, via Vidal Tito 2021)",
+      "cost": "Tabuleta ~US$1–3, reutilizável (estimativa) + ~6–10 kg de bezerro × ~US$2/kg ≈ US$12–20/bezerro (estimativa)",
+      "confidence": "baixa-média — 80 vacas, 1 estação, sem teste de significância; a direção bate com dados argentinos de 1.189 vacas"
+     },
+     "nicaragua": {
+      "why": "Funciona onde as vacas parem magras e ficam em anestro — típico depois da seca de Aposentillo. Em La Cruz cuide da diarreia do bezerro e da bicheira na ferida do nariz; use 14 d, não 19."
+     }
+    },
+    {
+     "finding": "Novilhos tipo Braford (~2 anos, 260 kg) em campo nativo, estação da UFRGS, pastejo contínuo com lotação variável, 2 repetições, out 2000–set 2001. Oferta de forragem (kg MS por 100 kg PV por dia): 8, 12, 16% fixa, ou 8% na primavera e depois 12% (8-12), 12-8 e 16-12. Melhor ganho anual 0,466 kg/d com 8-12% (resumo); 16% e 16-12% deram o menor ganho por hectare. Ganho/ha por estação (Tabela 1): primavera 116 / 109 / 90 kg/ha a 8 / 12 / 16%; no outono + inverno só 8-12% ganhou (27,5 + 17,9 kg/ha) enquanto os outros perderam ou ficaram estáveis. A massa de forragem ficou mais alta com 16% (~1.950–2.625 kg MS/ha) — pasto não consumido.",
+     "simple": "Pastejo apertado na primavera (8 kg de pasto por 100 kg de gado) e depois afrouxe para 12% no resto do ano: melhor ganho anual, 0,47 kg/dia, e o único grupo que ainda ganhou no outono-inverno (+45 kg/ha). Pasto demais (16%) = menos carne por hectare.",
+     "analogy": "Como o estoque de uma loja: pouco e falta, demais e estraga na prateleira — ajuste o gado ao pasto da estação, não o contrário.",
+     "chart": {
+      "title": "Ganho por hectare no outono + inverno conforme a oferta de forragem",
+      "labels": [
+       "8%",
+       "12%",
+       "16%",
+       "8→12%",
+       "12→8%",
+       "16→12%"
+      ]
+     },
+     "apply": {
+      "finca": "Defina a lotação pelo pasto disponível, não pelo costume: meça a massa de forragem todo mês (cortes com quadro) e mantenha ~12 kg MS/100 kg PV/dia; lote mais quando o pasto cresce rápido (águas) e menos ao entrar na seca.",
+      "dairy": "",
+      "broker": "Capacidade de suporte (kg PV/ha) é o que deveria guiar o preço de uma fazenda; este método dá um número real por piquete.",
+      "msc": "Trabalho clássico de oferta da UFRGS: Maraschin 1997 ótimo 11,5% para ganho/ha e 13,5% para GMD; este artigo acrescenta que um 8→12% sazonal supera qualquer nível fixo."
+     },
+     "links": [
+      "Bate com Arthington 2004 (Flórida): mais gado no mesmo pasto → mais kg/ha, cada animal ganha um pouco menos.",
+      "Complementa Lenzi 2009 (PRV): o ganho no rotacionado também veio de usar melhor o pasto — a oferta é a alavanca por baixo dos dois."
+     ],
+     "quiz": [
+      {
+       "q": "Qual oferta deu o melhor ganho diário anual?",
+       "options": [
+        "16% o ano todo",
+        "8% na primavera e depois 12%",
+        "8% o ano todo"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Com oferta de 16%, o que aconteceu com a carne por hectare?",
+       "options": [
+        "A mais alta",
+        "A mais baixa",
+        "Igual a 8%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Em Aposentillo, quando vale lotar mais?",
+       "options": [
+        "Nas águas, quando o pasto cresce rápido",
+        "No início da seca",
+        "Nunca"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Ajustar a lotação ao pasto ofertado: 8 kg MS/100 kg PV na primavera, 12% no resto do ano",
+      "result": "GMD 0,466 kg/d (o melhor); único sistema com ganho positivo no outono-inverno (+45 kg/ha vs −8 a +8)",
+      "cost": "Sem custo de insumo; exige medir pasto todo mês + um lugar para mover o gado excedente (estimativa: só mão de obra)",
+      "confidence": "baixa-média — 2 repetições, 1 ano, campo nativo subtropical (transfere pouco para pastos tropicais C4)"
+     },
+     "nicaragua": {
+      "why": "O princípio (ajustar animais ao pasto, lotar forte quando cresce, aliviar antes da seca) serve para os 6 meses secos de Aposentillo; os números 8/12% são de campo nativo do RS, não de Brachiaria/Panicum — calibre localmente."
+     }
+    },
+    {
+     "finding": "Estudo de quatro anos no Corona Range and Livestock Research Center (New Mexico State): vacas em pastagem nativa com controle de moscas por inseticida vs controles sem tratamento (produto e n não informados; a mosca-dos-chifres nos controles ficou acima do limiar econômico). Tabela 1: ganho anual da vaca 62,40 vs 77,83 kg (+15,44 kg, P=0,049); peso ao desmame do bezerro 228,99 vs 245,27 kg (+16,28 kg, P=0,068, tendência). Contexto citado: retornos de até US$8,38 por US$1 gasto no controle (Kunz 1984; DeRouen 2003).",
+     "simple": "Controle de moscas em vacas de campo, 4 anos: bezerros desmamaram 16 kg mais pesados (229 → 245 kg, tendência) e as vacas ganharam 15 kg a mais por ano. Ensaios antigos: de +5,6 kg (Iowa) a nada (Louisiana). Trate quando passar de ~200 moscas por vaca.",
+     "analogy": "Como uma caixa d'água com vazamento: 200 moscas por vaca pingam um pouco de sangue e tempo de pastejo todo dia — você só percebe na balança no desmame.",
+     "chart": {
+      "title": "Peso ao desmame do bezerro: vacas sem tratamento vs com controle de moscas",
+      "labels": [
+       "Sem tratamento",
+       "Com controle"
+      ]
+     },
+     "apply": {
+      "finca": "Conte moscas-dos-chifres em 15 vacas (um lado ×2) toda semana nas águas; trate só acima de ~200/vaca e rode grupos químicos (piretroide ↔ organofosforado ↔ lactona macrocíclica).",
+      "dairy": "As moscas também estressam as vacas em lactação; mesmo limiar, mas respeite a carência no leite de cada produto.",
+      "broker": "",
+      "msc": "Literatura mista: Quisenberry e Strohbehn 1984 +5,6 kg no desmame (P<0,05); Morrison e Foil 1995 Louisiana 82% menos moscas mas sem efeito no desmame — o efeito depende da carga de moscas e da estação."
+     },
+     "links": [
+      "Mesma lógica dos carrapatos (Veracruz): cada parasita custa gramas por dia — trate por contagem, não por calendário.",
+      "Como Catto 2004 com vermes: ponha o tratamento onde paga (bezerros para vermes, vacas para moscas)."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto mais pesados desmamaram os bezerros das vacas com controle de moscas (NM, 4 anos)?",
+       "options": [
+        "+2 kg",
+        "+16 kg",
+        "+50 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Com quantas moscas por vaca a Texas A&M recomenda começar a tratar?",
+       "options": [
+        "20 moscas",
+        "200 moscas",
+        "2.000 moscas"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Se um brinco custa ~US$4 e o bezerro vale ~US$2/kg, quantos kg extras pagam o brinco?",
+       "options": [
+        "~2 kg",
+        "~20 kg",
+        "~50 kg"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Controle de moscas com inseticida nas vacas durante a temporada de moscas",
+      "result": "+16,28 kg no peso ao desmame do bezerro (tendência, P=0,068) e +15,44 kg de ganho da vaca/ano (P=0,049)",
+      "cost": "Não reportado; brinco/pour-on ~US$3–6/vaca/temporada (estimativa) vs ~US$30 de bezerro extra (estimativa a US$2/kg)",
+      "confidence": "baixa — anais de 4 anos, P=0,068, n e produto não informados; ensaios antigos vão de 0 a +6,7 kg"
+     },
+     "nicaragua": {
+      "why": "A mosca-dos-chifres está o ano todo nos trópicos (mais nas águas), então La Cruz tem mais pressão que o Novo México; resistência a piretroides é comum na América Latina — conte primeiro, rode grupos e pese os bezerros."
+     }
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Solos/forragens — leguminosa (Arachis pintoi / Stylosanthes) consorciada com Brachiaria no lugar do nitrogênio (Brasil tropical, PT): kg PV/ha com vs sem, custo vs ureia",
+     "why": "Solos tem 2 artigos; uma leguminosa daria nitrogênio aos pastos de R sem comprar ureia.",
+     "found": "Candidatos encontrados (não abertos): artigo da Ciência Animal Brasileira (UFG) e documentos da Embrapa Acre.",
+     "next": "Guardar GMD, kg PV/ha, % de leguminosa, persistência, custo de implantação."
+    },
+    {
+     "topic": "África do Sul (2 artigos) — resistência a carrapatos de Nguni vs Bonsmara vs Angus em pasto nativo: contagens → crescimento, carcaça (EN)",
+     "why": "Carrapatos tem só 1 artigo observacional; comparar raças mostra quanto a genética adaptada economiza em carrapaticida e kg.",
+     "found": "Candidatos encontrados (não abertos): artigo aberto no PMC e tese da Universidade de Pretória.",
+     "next": "Guardar carrapatos/animal por raça, diferença de GMD, peso de carcaça, custo de carrapaticida."
+    },
+    {
+     "topic": "Silvipastoril — árvores no pasto e leite na Nicarágua (Matiguás/CATIE, ES): leite/vaca/dia e renda por ha com vs sem árvores",
+     "why": "América Central tem só 4 artigos e silvipastoril 2; um número nicaraguense é o que melhor se transfere para as fazendas de R.",
+     "found": "Candidatos encontrados (não abertos): PDF do repositório CATIE e core.ac.uk.",
+     "next": "Guardar % de cobertura arbórea, kg leite/vaca/d, lotação, renda/ha, custo de implantação."
+    }
+   ]
+  }
+ }
+}

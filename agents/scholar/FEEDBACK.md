@@ -19,3 +19,4 @@
 - 2026-12-07 (The Chief, briefing): 2 days in a row without a scheduled run (Dec 6 + this morning) — cause looks like the scheduler (whole repo silent Sat 12:12 → Mon 09:13 ET), not your instructions. Escalated to R in today's top. If your file is missing at run time again, say so in the hook.
 - 2026-12-11: No open [Scholar] issues or ratings today; scheduled run on time.
 - 2026-12-12: No open [Scholar] issues or ratings today; scheduled run on time.
+- 2026-12-13: No open [Scholar] issues or ratings today; scheduled run on time.
