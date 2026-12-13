@@ -1,0 +1,682 @@
+{
+ "id": "2026-12-13",
+ "date": "2026-12-13",
+ "week": 3,
+ "theme": "Tropical furniture",
+ "title": "The bed that breathes: open slats, bolts you can re-tighten, and a net frame built in",
+ "hook": "Hey Ricardo, the EPA says keep indoor humidity under 60% to stop mould — your coast lives above that, so the only free dehumidifier a mattress gets is air underneath it. Build every bed with 7 cm slats and 5–6 cm gaps (≈45% open, our math), 30–45 cm of open space below, bolted corners you can re-tighten, and a frame that carries a ~150 cm-tall mosquito net.",
+ "hotspots": [
+  "beds",
+  "bedrooms",
+  "termites-mold"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "A bed is a wet, warm box — and your mattress has to breathe out the bottom",
+   "text": "UCL measurements found it is about 34 °C directly under a sleeper, and the bed takes 4–6 hours after you get up to return to room conditions (Ridley). A UK model put 'standard' bed-core humidity at 61.2% — in a temperate house (Pretlove). The EPA's line for mould is indoor RH below 60%, ideally 30–50%, and wet furnishings dried within 24–48 hours. On your coasts the air itself sits well above 60% much of the year (Caribbean ~84–90% RH used in our EMC table — estimate), so the mattress never fully 'resets'. Amerisleep's diagnosis of a wet underside: mattress on the floor or against a wall — 'both restrict air movement and can cause dampness underneath.' Translation: a solid platform, a plywood sheet or an MDF storage box is a mould farm in Nicaragua. Air under the mattress is the cheapest dehumidifier you will ever buy.",
+   "sources": [
+    {
+     "t": "Ridley (UCL Bartlett) — The Bed Environment: 34 °C under the sleeper, 4–6 h to re-equilibrate",
+     "u": "https://www.ucl.ac.uk/bartlett-housedustmites/Publications/PresentationsWorkshop18July02/IanRidley.pdf"
+    },
+    {
+     "t": "Pretlove (UCL Bartlett) — Modelling the Bed Environment (bed-core RH 61.2% standard case)",
+     "u": "https://www.ucl.ac.uk/bartlett-housedustmites/Publications/PresentationsWorkshop18July02/StephenPretlove.pdf"
+    },
+    {
+     "t": "US EPA — Mold Course, Chapter 2 (RH below 60%, ideally 30–50%; dry within 24–48 h)",
+     "u": "https://www.epa.gov/mold/mold-course-chapter-2"
+    },
+    {
+     "t": "Amerisleep — Why is my mattress wet underneath? (floor/wall placement restricts air)",
+     "u": "https://amerisleep.com/blog/why-is-my-mattress-wet-underneath/"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Slats, not sheets: 7 cm slats, 5–6 cm gaps, 30–45 cm of open air below",
+   "text": "Mattress makers keep slat gaps at no more than 3 in (~7.6 cm), most 2–3 in; foam mattresses want ≤2.75 in (~7 cm); slats at least 3/4 in (19 mm) thick and 2.5–4 in (6.5–10 cm) wide (MattressClarity). So: 7 cm × 2 cm heartwood slats with 5–6 cm gaps. On a 200 cm bed that is ~15 slats at a 13 cm pitch, and ~45% of the mattress underside is open air (our math). Leave the space under the bed open — no drawers, no skirt — 30–45 cm high. FAO raises timber ground floors ≥45 cm against termites; we borrow that as the target for beds (estimate). Why it matters twice: air dries the mattress, and you can see the underside. The West Indian drywood termite 'is prone to attack small furniture' (UF/IFAS) — in an open bed you spot the 1–2 mm holes and pellets in month one, not when the rail snaps. Screw every second slat to a cleat so they can't walk, and leave the rest loose so they can be lifted out to sun.",
+   "roi": {
+    "cost": "~15 heartwood slats 7×2 cm + 2 cleats per double bed — a few hours of crew time (estimate; no Nicaraguan price found)",
+    "result": "~45% of the mattress underside open to air; underside inspectable in 1 minute",
+    "avoid": "mould mat under the mattress, hidden termite galleries, a sagging plywood sheet",
+    "standout": 2,
+    "verdict": "Always do it — every bed, both sites"
+   },
+   "sources": [
+    {
+     "t": "MattressClarity — What are bed slats? (gap ≤3 in, slats ≥3/4 in thick)",
+     "u": "https://www.mattressclarity.com/resources/what-are-bed-slats/"
+    },
+    {
+     "t": "FAO — Rural structures in the tropics, ch. 8 (timber floors ≥45 cm up for termites)",
+     "u": "https://fao.org/4/i2433e/i2433e05.pdf"
+    },
+    {
+     "t": "UF/IFAS EDIS IG098 — West Indian drywood termite (attacks small furniture)",
+     "u": "https://edis.ifas.ufl.edu/publication/IG098"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Bolt the corners, don't glue them: beds that can be re-tightened after every rainy season",
+   "text": "The bed rail–post joint carries the biggest moment in the house's furniture. Lab numbers: a bolt-and-nut corner held 4,390 N vs 1,920 N for a plug-reinforced mortise-and-tenon — 2.3× (Chen 2022). On a loft bed's bolted corners, going from one screw to two raised the corner moment from 68 to 135 N·m at the limit and from 113 to 203 N·m at maximum — about 1.8–2× (Chevalier 2022) — and that bed still failed validation with cracked top rails, so rails need size too. Do this: 2 bolts per corner (bed bolts with barrel nuts, or through-bolts with washers), rails ≥ 2.5 × 15 cm heartwood (estimate), a centre rail with a leg for anything wider than a single (estimate). Wood shrinks in the dry season and bolts go loose; a bolt can be re-tightened, glue can't. Near the beach use 316 stainless — salt spray falls off sharply between ~90 and 900 m from shore (Simpson). Before building 10+ worker beds, test one prototype the institutional way, simplified: drop a 100 kg sandbag from ~60 cm four times, then load it for a week (our simplified version, estimate); the GSA spec allows ≤7 mm side-rail deformation and treats >13 mm permanent set as failed (GSA 3FNE 99-582E). Field check: both diagonals equal within ~5 mm before and after (estimate).",
+   "roi": {
+    "cost": "8 bed bolts + barrel nuts per bed (galvanized inland, 316 at the beach) — roughly US$15–60 per bed (estimate)",
+    "result": "corner ~2× stronger than a single fastener; a bed that stays square for decades and comes apart to move or repair",
+    "avoid": "wobbly racked beds, split posts at glued joints, rusted screws",
+    "standout": 2,
+    "verdict": "Do it on every bed; 316 only within ~900 m of the sea"
+   },
+   "sources": [
+    {
+     "t": "Chen et al. 2022, BioResources 17(2) — 3D corner joints: bolt/nut 4,390 N vs plug M&T 1,920 N",
+     "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2022/02/BioRes_17_2_2143_Chen_XH_19697_Design_Evaluation_3D_Corner_Joints_Wood_Furniture_Frames.pdf"
+    },
+    {
+     "t": "Chevalier et al. 2022, Mechanics & Industry — wooden loft bed corner joints (one vs two screws)",
+     "u": "https://www.mechanics-industry.org/articles/meca/full_html/2022/01/mi220012/mi220012.html"
+    },
+    {
+     "t": "US GSA 3FNE 99-582E (2025) — Safety and performance tests for bunkable/loftable beds",
+     "u": "https://www.gsa.gov/system/files/Safety_and_Performance_Test_Requirements_for_Bunkable_and_Loftable_Beds_508-March2025.pdf"
+    },
+    {
+     "t": "Simpson Strong-Tie — Corrosion in coastal environments (salt spray 300–3,000 ft)",
+     "u": "https://seblog.strongtie.com/2012/08/corrosion-in-coastal-environments/"
+    }
+   ]
+  },
+  {
+   "type": "showme",
+   "title": "Design the net in, not on: a frame that carries a 150 cm net",
+   "text": "Most rectangular nets are about 150 cm high and 180–190 cm long; single 70–80 cm wide, double 100–110, family 130–140 cm; hung from 4 or more loops on the upper edges — outdoors 'best supported by a frame that can be easily detached from the bed' (OpenLearn). UNICEF's standard LLIN: 180 × 160 × 150 cm, ≥100 denier, 6 loops. CDC: white, rectangular, 156 holes per square inch, long enough to tuck under the mattress, and don't sleep pressed against it — mosquitoes bite through. IOM's net spec sheet: treated nets last 3–5 years and 'decrease morbidity' 50–70%. So size the bed to the net, not the net to the bed: mattress top at ~65–70 cm, net rail or ceiling hooks ~140 cm above the mattress top (≈ 2.05–2.10 m from the floor) so the skirt still tucks ~10 cm (our math). Four posts work at the beach house; in worker houses 4 ceiling hooks over the bed are cheaper and don't snag (The Skeptic).",
+   "sources": [
+    {
+     "t": "OpenLearn Create (Open University) — 11.3.1 Rectangular nets (sizes, how they hang)",
+     "u": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=94&section=1.5.1"
+    },
+    {
+     "t": "UNICEF Supply Catalogue S0004295 — LLIN 180×160×150 cm, 100 denier, 6 loops",
+     "u": "https://supply.unicef.org/s0004295.html"
+    },
+    {
+     "t": "CDC — About mosquito nets (156 holes/in², tuck under mattress)",
+     "u": "https://www.cdc.gov/mosquitoes/prevention/about-mosquito-nets.html"
+    },
+    {
+     "t": "IOM spec — LLIN net 190×150×180 cm, ≥130 holes/in², 3–5 yr life",
+     "u": "https://www.iom.int/sites/g/files/tmzbdl486/files/Mosquito%20net%20190x150x180m%20LLIN%20PE.pdf"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "India and the Swahili coast: the rope bed that never grows mould",
+   "text": "The charpai ('four feet') is four posts and four rails laced with cotton, date-leaf or other fibre in a diagonal weave; one end is laced separately so tension can be re-adjusted as it sags; 'the open and airy design … provides ventilation' (Wikipedia). In South Punjab (42–48 °C) a date-palm charpai costs Rs6,000–8,000 and buyers still prefer natural fibre because it stays cooler (Express Tribune 2026). On Kenya's coast the Swahili bed uses a 'very hard and rot-resistant' mangrove frame; about 400 ft (~120 m) of braided palm strap is woven head-to-foot ~15 times then crossed — 'the tension of the straps holds the frame together' (Make:). For worker houses this is the cheapest mould-proof bed there is: no mattress needed in the hot season, nothing to rot, re-tension with a cord. Same logic as the Masaya rocking chair — woven, not stuffed.",
+   "sources": [
+    {
+     "t": "Wikipedia — Charpai (rope bed, self-levelling, adjustable tension end)",
+     "u": "https://en.wikipedia.org/wiki/Charpai"
+    },
+    {
+     "t": "Express Tribune (2026) — Shade, breeze and a charpai (South Punjab, 42–48 °C)",
+     "u": "https://tribune.com.pk/story/2625847/shade-breeze-and-a-charpai"
+    },
+    {
+     "t": "Make: — Heirloom Technology: the all-purpose Swahili bed (T. Anderson, 2008)",
+     "u": "https://makezine.com/article/home/furniture/heirloom-technology-all-purpose-swahili-bed/"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "The Skeptic: slats don't save a mattress that never dries",
+   "text": "Strongest objection: at La Cruz the room air rarely drops below the mould line, so an open base alone won't keep a foam mattress clean — the EPA's 24–48 h drying rule is about getting things dry, and a mattress that is always damp never gets there. Fix: promise 'a bed you can dry', not 'a dry bed' — loose slats that lift out, a mattress you can stand on edge in sun and wind once a week (Sleep Foundation: dry a wet mattress within 48 h), a washable cotton cover, a cross-ventilated bedroom, no bed against an outside wall. Other Skeptic points: crews will use sapwood (name the species: heartwood or borate-treated only); bolts loosen and nobody re-tightens 10 beds (tie an Allen key to each frame, add the check to the yearly roof inspection); tall four-posters rack in earthquakes (knee braces, or hooks in the ceiling instead).",
+   "sources": [
+    {
+     "t": "US EPA — Mold Course, Chapter 2 (RH below 60%, ideally 30–50%; dry within 24–48 h)",
+     "u": "https://www.epa.gov/mold/mold-course-chapter-2"
+    },
+    {
+     "t": "Sleep Foundation — Mold in the bedroom (dry a wet mattress within 48 h)",
+     "u": "https://www.sleepfoundation.org/bedroom-environment/mold-in-the-bedroom"
+    },
+    {
+     "t": "Amerisleep — Why is my mattress wet underneath? (floor/wall placement restricts air)",
+     "u": "https://amerisleep.com/blog/why-is-my-mattress-wet-underneath/"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Charpai-style rope cot: heartwood or borated frame, 4 posts + 4 rails, polyester or natural cord in a diagonal weave with an adjustable lacing end; net on 4 ceiling hooks. No mattress in the hot season, a thin cotton pad in the cool. (cost: estimate, no local price yet)",
+  "smart": "Heartwood slat bed: 7 × 2 cm slats, 5–6 cm gaps, 30–45 cm open below, 2 bed bolts per corner, centre rail + leg, epoxy-sealed feet on pads, washable mattress cover; net rail or hooks at ~2.05–2.10 m.",
+  "premium": "Teak or guanacaste four-poster: drawbored mortise-and-tenon head and foot frames, bolted 316 rails, posts carrying a detachable net rail, knee braces at the top corners, loose lift-out slats."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Dry season gives you months when an open slat bed fully dries; use 316 bolts within ~900 m of the beach, galvanized inland. Posts for the net look great in the beach house."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Air is humid all year: go to the high end (45 cm open below), lift-out slats and a weekly mattress airing, washable covers, borated or proven-durable heartwood, and the room cross-ventilated. Rope cots in worker houses avoid the mattress problem entirely."
+  }
+ },
+ "safety": "Earthquakes: a tall four-poster with a net rail is top-heavy — add knee braces at the top corners or use ceiling hooks, and keep heavy shelves and mirrors off the wall above the head. Children: pull nets tight (CDC warns of choking hazards for young children) and if you build bunk beds for worker families, follow a bunk-bed standard with guard rails on the upper bunk. Treated nets: follow the label for washing and handling. Tools: wear eye protection when drilling for bed bolts and a dust mask when sanding tropical hardwoods.",
+ "steps": [
+  "Pick the net first (single 70–80, double 100–110, family 130–140 cm wide; ~150 cm high) and size the bed to it.",
+  "Cut heartwood only (or borate-treat doubtful pieces); posts ≥ 7 × 7 cm (estimate), rails ≥ 2.5 × 15 cm (estimate).",
+  "Mark 2 bed-bolt holes per corner, drill rail and post together, fit barrel nuts; dry-assemble and check both diagonals are equal within ~5 mm.",
+  "Screw a 2 × 4 cm cleat along the inside of each side rail, 2 cm below the top, for the slats (estimate).",
+  "Cut ~15 slats 7 × 2 cm for a 2 m bed; space them 5–6 cm apart; screw every second one, leave the rest loose to lift out.",
+  "Add a centre rail with a leg for beds wider than a single (estimate).",
+  "Seal leg feet with epoxy (as in the table lesson) and stand them on pads; keep 30–45 cm open under the bed — no drawers.",
+  "Fix the net rail on the posts or 4 ceiling hooks at ~2.05–2.10 m; hang the net, tuck ~10 cm under the mattress; tie an Allen key to the frame for the yearly re-tighten."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">The bed that breathes (side view)</text><line x1=\"20\" y1=\"200\" x2=\"340\" y2=\"200\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"40\" width=\"8\" height=\"160\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"256\" y=\"40\" width=\"8\" height=\"160\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"86\" y1=\"40\" x2=\"264\" y2=\"40\" stroke=\"#ecebe4\" stroke-width=\"3\"/><path d=\"M98 42 L98 128 M252 42 L252 128\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M98 42 Q175 60 252 42\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"175\" y=\"74\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">net tucked under the mattress</text><rect x=\"98\" y=\"112\" width=\"154\" height=\"18\" rx=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><text x=\"175\" y=\"124\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">mattress, washable cover</text><rect x=\"94\" y=\"136\" width=\"162\" height=\"12\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"102\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"118\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"134\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"150\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"166\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"182\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"198\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"214\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"230\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"246\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><path d=\"M110 185 C 135 170, 150 170, 175 160\" stroke=\"#6fbf73\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"173,156 179,160 172,163\" fill=\"#6fbf73\"/><path d=\"M240 185 C 215 170, 200 170, 177 160\" stroke=\"#6fbf73\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"175\" y=\"194\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">air under the whole bed</text><line x1=\"280\" y1=\"148\" x2=\"280\" y2=\"200\" stroke=\"#d9774a\" stroke-width=\"1.2\"/><line x1=\"275\" y1=\"148\" x2=\"285\" y2=\"148\" stroke=\"#d9774a\"/><line x1=\"275\" y1=\"200\" x2=\"285\" y2=\"200\" stroke=\"#d9774a\"/><text x=\"288\" y=\"172\" fill=\"#d9774a\" font-size=\"9\">30–45 cm</text><text x=\"288\" y=\"183\" fill=\"#d9774a\" font-size=\"9\">open</text><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"112\" stroke=\"#d9774a\" stroke-width=\"1.2\"/><line x1=\"275\" y1=\"40\" x2=\"285\" y2=\"40\" stroke=\"#d9774a\"/><line x1=\"275\" y1=\"112\" x2=\"285\" y2=\"112\" stroke=\"#d9774a\"/><text x=\"288\" y=\"74\" fill=\"#d9774a\" font-size=\"9\">~150 cm</text><text x=\"288\" y=\"85\" fill=\"#d9774a\" font-size=\"9\">net</text><circle cx=\"90\" cy=\"142\" r=\"5\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"4\" y=\"160\" fill=\"#d9774a\" font-size=\"9\">bed bolt</text><text x=\"4\" y=\"171\" fill=\"#d9774a\" font-size=\"9\">(re-tighten)</text><text x=\"4\" y=\"100\" fill=\"#ecebe4\" font-size=\"9\">slats 7 cm</text><text x=\"4\" y=\"111\" fill=\"#ecebe4\" font-size=\"9\">gaps 5–6 cm</text><rect x=\"82\" y=\"196\" width=\"16\" height=\"4\" fill=\"#d9774a\"/><rect x=\"252\" y=\"196\" width=\"16\" height=\"4\" fill=\"#d9774a\"/><text x=\"180\" y=\"214\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">sealed feet on pads · heartwood or borated wood</text></svg>",
+ "videos": [
+  {
+   "t": "How to build a wooden bed from scratch (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=7Ar2AMbYDZs"
+  },
+  {
+   "t": "Build your wooden bed, part 1 (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=Pm0uu8xcqls"
+  },
+  {
+   "t": "How to make a wooden slatted bed base (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=gjdQienMWck"
+  }
+ ],
+ "refs": [
+  {
+   "t": "OpenLearn Create (Open University) — 11.3.1 Rectangular nets (sizes, how they hang)",
+   "u": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=94&section=1.5.1"
+  },
+  {
+   "t": "CDC — About mosquito nets (156 holes/in², tuck under mattress)",
+   "u": "https://www.cdc.gov/mosquitoes/prevention/about-mosquito-nets.html"
+  },
+  {
+   "t": "Wikipedia — Charpai (rope bed, self-levelling, adjustable tension end)",
+   "u": "https://en.wikipedia.org/wiki/Charpai"
+  }
+ ],
+ "crew_es": [
+  "Usa solo duramen (el corazón oscuro de la madera). Si dudas, trátala con borato.",
+  "Taladra 2 pernos por esquina. Arma en seco y mide las dos diagonales: deben quedar iguales (±5 mm).",
+  "Atornilla un listón por dentro de cada larguero para apoyar las tablillas.",
+  "Tablillas de 7 cm con espacios de 5 a 6 cm entre una y otra. Atornilla una sí y una no; las otras quedan sueltas.",
+  "Debajo de la cama: 30 a 45 cm libres. Nada de gavetas ni tapas.",
+  "Sella las patas con epóxico y ponlas sobre tacos.",
+  "Pon el riel o 4 ganchos del mosquitero a unos 2,05–2,10 m del piso. El mosquitero se mete bajo el colchón.",
+  "Amarra una llave Allen a la cama. Cada año, después de lluvias, reaprieta los pernos."
+ ],
+ "materials": [
+  {
+   "name": "Heartwood (teak, guanacaste, cedro) or borate-treated wood",
+   "cost": "Local price per board not yet found (estimate later)",
+   "life": "Heartwood of durable species decades indoors; sapwood vulnerable to drywood termites",
+   "use": "Posts, rails, slats"
+  },
+  {
+   "name": "Bed bolts + barrel nuts (galvanized / 316 stainless)",
+   "cost": "~US$15–60 per bed for 8 (estimate)",
+   "life": "Galvanized fine inland; 316 near the sea",
+   "use": "Rail-to-post corners — re-tightenable"
+  },
+  {
+   "name": "Rectangular mosquito net (LLIN, ≥100 denier, ~156 holes/in²)",
+   "cost": "Price not found locally",
+   "life": "3–5 years (IOM spec)",
+   "use": "Every bed; tucked under the mattress"
+  },
+  {
+   "name": "Cord for rope cot (polyester or natural fibre)",
+   "cost": "Price not found locally",
+   "life": "Natural fibre cooler; polyester longer-lasting under roof (estimate)",
+   "use": "Worker-house cots, hot-season beds"
+  },
+  {
+   "name": "Washable cotton mattress cover",
+   "cost": "Estimate: low",
+   "life": "Years with washing",
+   "use": "Keeps sweat out of the mattress; dries in a day"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/2307/3536363931_84c03b92f5_b.jpg",
+   "page": "https://www.flickr.com/photos/wonderlane/3536363931",
+   "author": "Wonderlane",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A custom-made mosquito net over a bed in hot, dry Baja California Sur (Mexico): a rectangular net needs a frame or hooks that hold it clear of the sleeper."
+  },
+  {
+   "src": "https://live.staticflickr.com/8846/28501277094_5ca08baac5_b.jpg",
+   "page": "https://www.flickr.com/photos/sasha-india/28501277094/",
+   "author": "Sasha India",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A hammock on Ometepe, Nicaragua: the local proof that a woven bed with air on both sides never grows mould — the idea behind the rope cot."
+  },
+  {
+   "src": "https://live.staticflickr.com/5469/8867558697_98c4e8a132_b.jpg",
+   "page": "https://www.flickr.com/photos/60593710@N06/8867558697",
+   "author": "Newsy Preservation Paris",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Mortise-and-tenon: use it for the fixed head and foot frames; the rail-to-post corners get bolts so they can be re-tightened."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Termite_damage.JPG?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Termite_damage.JPG",
+   "author": "Alton",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "Termite galleries inside wood: under a closed storage bed you'd never see this — an open bed lets you check the underside in a minute."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "How to build a wooden bed from scratch (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=7Ar2AMbYDZs"
+  },
+  {
+   "t": "Build your wooden bed, part 1 (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=Pm0uu8xcqls"
+  },
+  {
+   "t": "How to make a wooden slatted bed base (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=gjdQienMWck"
+  },
+  {
+   "t": "How to install bed rail hardware",
+   "u": "https://www.youtube.com/watch?v=dwrpKZmMuiQ"
+  },
+  {
+   "t": "Making a mosquito net from scratch (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=wvltAtAv73s"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Muebles tropicales",
+   "title": "La cama que respira: tablillas abiertas, pernos que se reaprietan y un marco para el mosquitero",
+   "hook": "Ricardo, la EPA dice que hay que mantener la humedad interior por debajo de 60% para evitar el moho — tus costas viven por encima, así que el único deshumidificador gratis que tiene un colchón es el aire por debajo. Haz cada cama con tablillas de 7 cm y espacios de 5–6 cm (≈45% abierto, nuestro cálculo), 30–45 cm libres debajo, esquinas con pernos que puedas reapretar y un marco que cargue un mosquitero de ~150 cm de alto.",
+   "segments": [
+    {
+     "title": "Una cama es una caja tibia y húmeda — y el colchón tiene que respirar por abajo",
+     "text": "Mediciones de UCL encontraron unos 34 °C justo debajo de quien duerme, y la cama tarda 4–6 horas después de levantarte en volver a las condiciones del cuarto (Ridley). Un modelo del Reino Unido puso la humedad 'estándar' del núcleo de la cama en 61,2% — en una casa templada (Pretlove). La línea de la EPA contra el moho es humedad interior por debajo de 60%, idealmente 30–50%, y secar muebles mojados en 24–48 horas. En tus costas el aire mismo está muy por encima de 60% buena parte del año (Caribe ~84–90% HR en nuestra tabla de EMC — estimado), así que el colchón nunca se 'resetea'. El diagnóstico de Amerisleep para un colchón mojado por debajo: colchón en el piso o contra la pared — 'ambos restringen el movimiento del aire y pueden causar humedad debajo'. Traducción: una plataforma sólida, una lámina de plywood o una caja de MDF con gavetas es una granja de moho en Nicaragua. El aire bajo el colchón es el deshumidificador más barato que vas a comprar."
+    },
+    {
+     "title": "Tablillas, no láminas: tablillas de 7 cm, espacios de 5–6 cm, 30–45 cm de aire debajo",
+     "text": "Los fabricantes de colchones dejan espacios de no más de 3 pulgadas (~7,6 cm), la mayoría 2–3; los de espuma piden ≤2,75 pulg (~7 cm); tablillas de al menos 3/4 pulg (19 mm) de grueso y 2,5–4 pulg (6,5–10 cm) de ancho (MattressClarity). Entonces: tablillas de duramen de 7 × 2 cm con espacios de 5–6 cm. En una cama de 200 cm son ~15 tablillas cada 13 cm, y ~45% de la cara de abajo del colchón queda al aire (nuestro cálculo). Deja abierto el espacio bajo la cama — sin gavetas, sin faldón — de 30–45 cm de alto. La FAO levanta los pisos de madera ≥45 cm contra el comején; tomamos eso como meta para camas (estimado). Importa por dos razones: el aire seca el colchón y puedes ver la parte de abajo. El comején de madera seca de las Indias Occidentales 'tiende a atacar muebles pequeños' (UF/IFAS) — en una cama abierta ves los agujeritos de 1–2 mm y las bolitas en el primer mes, no cuando se quiebra el larguero. Atornilla una tablilla sí y una no a un listón para que no caminen, y deja las otras sueltas para sacarlas al sol.",
+     "roi": {
+      "cost": "~15 tablillas de duramen 7×2 cm + 2 listones por cama matrimonial — unas horas de trabajo (estimado; sin precio nicaragüense)",
+      "result": "~45% de la cara de abajo del colchón al aire; revisas la parte de abajo en 1 minuto",
+      "avoid": "manto de moho bajo el colchón, galerías de comején escondidas, una lámina de plywood pandeada",
+      "verdict": "Siempre — cada cama, ambos sitios"
+     }
+    },
+    {
+     "title": "Atornilla las esquinas, no las pegues: camas que se reaprietan después de cada invierno",
+     "text": "La unión larguero–poste es la que más momento carga en los muebles de la casa. Números de laboratorio: una esquina con perno y tuerca aguantó 4.390 N contra 1.920 N de una caja y espiga reforzada con tarugo — 2,3× (Chen 2022). En las esquinas atornilladas de una cama alta, pasar de un tornillo a dos subió el momento de 68 a 135 N·m en el límite y de 113 a 203 N·m en el máximo — de 1,8 a 2× (Chevalier 2022) — y esa cama igual falló la validación con largueros superiores rajados, así que los largueros también necesitan tamaño. Haz esto: 2 pernos por esquina (pernos de cama con tuerca de barril, o pernos pasantes con arandela), largueros de duramen ≥ 2,5 × 15 cm (estimado), un larguero central con pata para todo lo que sea más ancho que individual (estimado). La madera se encoge en verano y los pernos se aflojan; un perno se reaprieta, la cola no. Cerca de la playa usa inoxidable 316 — la brisa salina baja fuerte entre ~90 y 900 m de la orilla (Simpson). Antes de hacer 10+ camas para trabajadores, prueba un prototipo al estilo institucional, simplificado: deja caer un saco de arena de 100 kg desde ~60 cm cuatro veces y luego cárgala una semana (nuestra versión simplificada, estimado); la norma GSA permite ≤7 mm de deformación del larguero y considera falla una deformación permanente >13 mm (GSA 3FNE 99-582E). Revisión en obra: las dos diagonales iguales dentro de ~5 mm antes y después (estimado).",
+     "roi": {
+      "cost": "8 pernos de cama + tuercas de barril por cama (galvanizados tierra adentro, 316 en la playa) — unos US$15–60 por cama (estimado)",
+      "result": "esquina ~2× más fuerte que con un solo tornillo; una cama que sigue a escuadra por décadas y se desarma para moverla o repararla",
+      "avoid": "camas que bailan, postes rajados en uniones pegadas, tornillos oxidados",
+      "verdict": "En cada cama; 316 solo a menos de ~900 m del mar"
+     }
+    },
+    {
+     "title": "Diseña el mosquitero adentro, no encima: un marco que cargue un mosquitero de 150 cm",
+     "text": "La mayoría de los mosquiteros rectangulares miden unos 150 cm de alto y 180–190 cm de largo; individual 70–80 cm de ancho, matrimonial 100–110, familiar 130–140 cm; cuelgan de 4 o más argollas en los bordes de arriba — afuera 'mejor sostenidos por un marco que se pueda quitar fácil de la cama' (OpenLearn). El mosquitero estándar de UNICEF (MTILD): 180 × 160 × 150 cm, ≥100 denier, 6 argollas. CDC: blanco, rectangular, 156 agujeros por pulgada cuadrada, suficientemente largo para meterlo bajo el colchón, y no duermas pegado a él — los zancudos pican a través. La ficha técnica de la OIM: los mosquiteros tratados duran 3–5 años y reducen la enfermedad 50–70%. Así que dimensiona la cama al mosquitero, no al revés: parte de arriba del colchón a ~65–70 cm, riel o ganchos ~140 cm sobre el colchón (≈ 2,05–2,10 m del piso) para que la falda todavía se meta ~10 cm (nuestro cálculo). Cuatro postes sirven en la casa de playa; en las casas de trabajadores 4 ganchos en el cielo raso son más baratos y no enganchan la tela (The Skeptic)."
+    },
+    {
+     "title": "India y la costa swahili: la cama de cuerda que nunca cría moho",
+     "text": "El charpai ('cuatro patas') son cuatro postes y cuatro largueros tejidos con algodón, hoja de palmera datilera u otra fibra en tejido diagonal; un extremo se amarra aparte para reajustar la tensión cuando se afloja; 'su diseño abierto y aireado … da ventilación' (Wikipedia). En el sur de Punjab (42–48 °C) un charpai de palmera cuesta Rs6.000–8.000 y la gente todavía prefiere la fibra natural porque es más fresca (Express Tribune 2026). En la costa de Kenia la cama swahili usa un marco de mangle 'muy duro y resistente a la pudrición'; unos 400 pies (~120 m) de cinta trenzada de palma se tejen de cabecera a pie ~15 veces y luego se cruzan — 'la tensión de las cintas mantiene el marco unido' (Make:). Para las casas de trabajadores es la cama a prueba de moho más barata que hay: sin colchón en la época caliente, nada que se pudra, se retensa con una cuerda. La misma lógica que la mecedora de Masaya — tejida, no rellena."
+    },
+    {
+     "title": "The Skeptic: las tablillas no salvan un colchón que nunca se seca",
+     "text": "La objeción más fuerte: en La Cruz el aire del cuarto casi nunca baja de la línea del moho, así que una base abierta sola no mantiene limpio un colchón de espuma — la regla de la EPA de 24–48 h es para secar las cosas, y un colchón siempre húmedo nunca llega. Solución: promete 'una cama que puedas secar', no 'una cama seca' — tablillas sueltas que se sacan, un colchón que pones de canto al sol y al viento una vez por semana (Sleep Foundation: seca un colchón mojado en 48 h), funda de algodón lavable, dormitorio con ventilación cruzada, nada de cama contra pared exterior. Otros puntos de The Skeptic: el equipo va a usar albura (nombra la especie: solo duramen o tratada con borato); los pernos se aflojan y nadie reaprieta 10 camas (amarra una llave Allen a cada cama y suma la revisión a la inspección anual del techo); los postes altos se tuercen en un terremoto (riostras en las esquinas de arriba, o ganchos en el cielo raso)."
+    }
+   ],
+   "tiers": {
+    "cheap": "Catre de cuerda tipo charpai: marco de duramen o tratado con borato, 4 postes + 4 largueros, cuerda de poliéster o fibra natural en tejido diagonal con un extremo amarrado para ajustar; mosquitero en 4 ganchos del cielo raso. Sin colchón en la época caliente, un cojín delgado de algodón en la fresca. (costo: estimado, sin precio local aún)",
+    "smart": "Cama de tablillas de duramen: tablillas 7 × 2 cm, espacios de 5–6 cm, 30–45 cm libres debajo, 2 pernos de cama por esquina, larguero central + pata, patas selladas con epóxico sobre tacos, funda lavable; riel o ganchos a ~2,05–2,10 m.",
+    "premium": "Cama de cuatro postes en teca o guanacaste: cabecera y piecera en caja y espiga con espiga pasante (drawbore), largueros atornillados con 316, postes que cargan un riel de mosquitero desmontable, riostras en las esquinas de arriba, tablillas sueltas."
+   },
+   "sites": {
+    "pacific": {
+     "why": "El verano te da meses en que una cama de tablillas abierta se seca del todo; pernos 316 a menos de ~900 m de la playa, galvanizados tierra adentro. Los postes para el mosquitero lucen muy bien en la casa de playa."
+    },
+    "caribbean": {
+     "why": "El aire es húmedo todo el año: ve al máximo (45 cm libres debajo), tablillas que se sacan y oreo semanal del colchón, fundas lavables, duramen probado o madera tratada con borato, y el cuarto con ventilación cruzada. Los catres de cuerda en las casas de trabajadores evitan el problema del colchón por completo."
+    }
+   },
+   "safety": "Terremotos: una cama de cuatro postes alta con riel de mosquitero es pesada arriba — pon riostras en las esquinas de arriba o usa ganchos en el cielo raso, y no pongas repisas pesadas ni espejos en la pared sobre la cabecera. Niños: tensa bien el mosquitero (el CDC advierte peligro de asfixia para niños pequeños) y si haces camarotes para familias de trabajadores, sigue una norma de camarotes con baranda en la cama de arriba. Mosquiteros tratados: sigue la etiqueta para lavar y manipular. Herramientas: lentes de protección al taladrar para los pernos y mascarilla al lijar maderas tropicales.",
+   "steps": [
+    "Escoge primero el mosquitero (individual 70–80, matrimonial 100–110, familiar 130–140 cm de ancho; ~150 cm de alto) y dimensiona la cama a él.",
+    "Corta solo duramen (o trata con borato las piezas dudosas); postes ≥ 7 × 7 cm (estimado), largueros ≥ 2,5 × 15 cm (estimado).",
+    "Marca 2 huecos de perno por esquina, taladra larguero y poste juntos, pon las tuercas de barril; arma en seco y revisa que las dos diagonales sean iguales dentro de ~5 mm.",
+    "Atornilla un listón de 2 × 4 cm por dentro de cada larguero, 2 cm bajo el borde, para las tablillas (estimado).",
+    "Corta ~15 tablillas de 7 × 2 cm para una cama de 2 m; sepáralas 5–6 cm; atornilla una sí y una no, deja las demás sueltas para sacarlas.",
+    "Pon un larguero central con pata en camas más anchas que individual (estimado).",
+    "Sella las patas con epóxico (como en la lección de la mesa) y ponlas sobre tacos; deja 30–45 cm libres bajo la cama — sin gavetas.",
+    "Fija el riel del mosquitero en los postes o 4 ganchos en el cielo raso a ~2,05–2,10 m; cuelga el mosquitero, mete ~10 cm bajo el colchón; amarra una llave Allen a la cama para el reapriete anual."
+   ],
+   "materials": [
+    {
+     "name": "Duramen (teca, guanacaste, cedro) o madera tratada con borato",
+     "cost": "Precio local por tabla aún no encontrado (estimar después)",
+     "life": "Duramen de especies durables: décadas bajo techo; la albura es vulnerable al comején de madera seca",
+     "use": "Postes, largueros, tablillas"
+    },
+    {
+     "name": "Pernos de cama + tuercas de barril (galvanizados / inoxidable 316)",
+     "cost": "~US$15–60 por cama por 8 (estimado)",
+     "life": "Galvanizado bien tierra adentro; 316 cerca del mar",
+     "use": "Esquinas larguero–poste — se reaprietan"
+    },
+    {
+     "name": "Mosquitero rectangular (MTILD, ≥100 denier, ~156 agujeros/pulg²)",
+     "cost": "Precio local no encontrado",
+     "life": "3–5 años (especificación OIM)",
+     "use": "Cada cama; metido bajo el colchón"
+    },
+    {
+     "name": "Cuerda para catre (poliéster o fibra natural)",
+     "cost": "Precio local no encontrado",
+     "life": "La fibra natural es más fresca; el poliéster dura más bajo techo (estimado)",
+     "use": "Catres de casas de trabajadores, camas de época caliente"
+    },
+    {
+     "name": "Funda de algodón lavable para el colchón",
+     "cost": "Estimado: bajo",
+     "life": "Años, lavándola",
+     "use": "Mantiene el sudor fuera del colchón; se seca en un día"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Un mosquitero hecho a la medida sobre una cama en la calurosa Baja California Sur (México): un mosquitero rectangular necesita un marco o ganchos que lo mantengan separado de quien duerme."
+    },
+    {
+     "caption": "Una hamaca en Ometepe, Nicaragua: la prueba local de que una cama tejida con aire por los dos lados nunca cría moho — la idea detrás del catre de cuerda."
+    },
+    {
+     "caption": "Caja y espiga: úsala en la cabecera y la piecera fijas; las esquinas larguero–poste llevan pernos para poder reapretarlas."
+    },
+    {
+     "caption": "Galerías de comején dentro de la madera: debajo de una cama con gavetas nunca lo verías — una cama abierta te deja revisar la parte de abajo en un minuto."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Cómo construir una cama de madera desde cero"
+    },
+    {
+     "t": "Construye tu cama de madera 1ª parte"
+    },
+    {
+     "t": "Cómo hacer una base de tablillas de madera (en portugués)"
+    },
+    {
+     "t": "Cómo instalar herrajes para largueros de cama (en inglés)"
+    },
+    {
+     "t": "Tutorial para hacer una mosquitera desde cero"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">La cama que respira (vista lateral)</text><line x1=\"20\" y1=\"200\" x2=\"340\" y2=\"200\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"40\" width=\"8\" height=\"160\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"256\" y=\"40\" width=\"8\" height=\"160\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"86\" y1=\"40\" x2=\"264\" y2=\"40\" stroke=\"#ecebe4\" stroke-width=\"3\"/><path d=\"M98 42 L98 128 M252 42 L252 128\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M98 42 Q175 60 252 42\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"175\" y=\"74\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">mosquitero metido bajo el colchón</text><rect x=\"98\" y=\"112\" width=\"154\" height=\"18\" rx=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><text x=\"175\" y=\"124\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">colchón, funda lavable</text><rect x=\"94\" y=\"136\" width=\"162\" height=\"12\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"102\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"118\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"134\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"150\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"166\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"182\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"198\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"214\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"230\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"246\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><path d=\"M110 185 C 135 170, 150 170, 175 160\" stroke=\"#6fbf73\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"173,156 179,160 172,163\" fill=\"#6fbf73\"/><path d=\"M240 185 C 215 170, 200 170, 177 160\" stroke=\"#6fbf73\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"175\" y=\"194\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">aire bajo toda la cama</text><line x1=\"280\" y1=\"148\" x2=\"280\" y2=\"200\" stroke=\"#d9774a\" stroke-width=\"1.2\"/><line x1=\"275\" y1=\"148\" x2=\"285\" y2=\"148\" stroke=\"#d9774a\"/><line x1=\"275\" y1=\"200\" x2=\"285\" y2=\"200\" stroke=\"#d9774a\"/><text x=\"288\" y=\"172\" fill=\"#d9774a\" font-size=\"9\">30–45 cm</text><text x=\"288\" y=\"183\" fill=\"#d9774a\" font-size=\"9\">libre</text><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"112\" stroke=\"#d9774a\" stroke-width=\"1.2\"/><line x1=\"275\" y1=\"40\" x2=\"285\" y2=\"40\" stroke=\"#d9774a\"/><line x1=\"275\" y1=\"112\" x2=\"285\" y2=\"112\" stroke=\"#d9774a\"/><text x=\"288\" y=\"74\" fill=\"#d9774a\" font-size=\"9\">~150 cm</text><text x=\"288\" y=\"85\" fill=\"#d9774a\" font-size=\"9\">mosquitero</text><circle cx=\"90\" cy=\"142\" r=\"5\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"4\" y=\"160\" fill=\"#d9774a\" font-size=\"9\">perno de cama</text><text x=\"4\" y=\"171\" fill=\"#d9774a\" font-size=\"9\">(reapretar)</text><text x=\"4\" y=\"100\" fill=\"#ecebe4\" font-size=\"9\">tablillas 7 cm</text><text x=\"4\" y=\"111\" fill=\"#ecebe4\" font-size=\"9\">espacios 5–6 cm</text><rect x=\"82\" y=\"196\" width=\"16\" height=\"4\" fill=\"#d9774a\"/><rect x=\"252\" y=\"196\" width=\"16\" height=\"4\" fill=\"#d9774a\"/><text x=\"180\" y=\"214\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">patas selladas sobre tacos · duramen o madera con borato</text></svg>"
+  },
+  "pt": {
+   "theme": "Móveis tropicais",
+   "title": "A cama que respira: ripas abertas, parafusos que se reapertam e um quadro para o mosquiteiro",
+   "hook": "Ricardo, a EPA diz para manter a umidade interna abaixo de 60% para evitar mofo — suas costas vivem acima disso, então o único desumidificador grátis de um colchão é o ar embaixo dele. Faça cada cama com ripas de 7 cm e vãos de 5–6 cm (≈45% aberto, nossa conta), 30–45 cm livres embaixo, cantos com parafusos que você pode reapertar e um quadro que carregue um mosquiteiro de ~150 cm de altura.",
+   "segments": [
+    {
+     "title": "Uma cama é uma caixa morna e úmida — e o colchão precisa respirar por baixo",
+     "text": "Medições da UCL encontraram cerca de 34 °C logo abaixo de quem dorme, e a cama leva 4–6 horas depois que você levanta para voltar às condições do quarto (Ridley). Um modelo do Reino Unido pôs a umidade 'padrão' do núcleo da cama em 61,2% — numa casa temperada (Pretlove). A linha da EPA contra o mofo é umidade interna abaixo de 60%, idealmente 30–50%, e secar móveis molhados em 24–48 horas. Nas suas costas o próprio ar fica bem acima de 60% boa parte do ano (Caribe ~84–90% UR na nossa tabela de EMC — estimativa), então o colchão nunca 'zera'. O diagnóstico da Amerisleep para colchão molhado por baixo: colchão no chão ou encostado na parede — 'ambos restringem o movimento do ar e podem causar umidade embaixo'. Tradução: uma plataforma sólida, uma chapa de compensado ou uma caixa de MDF com gavetas é uma fazenda de mofo na Nicarágua. O ar sob o colchão é o desumidificador mais barato que você vai comprar."
+    },
+    {
+     "title": "Ripas, não chapas: ripas de 7 cm, vãos de 5–6 cm, 30–45 cm de ar embaixo",
+     "text": "Os fabricantes de colchões deixam vãos de no máximo 3 polegadas (~7,6 cm), a maioria 2–3; os de espuma pedem ≤2,75 pol (~7 cm); ripas de pelo menos 3/4 pol (19 mm) de espessura e 2,5–4 pol (6,5–10 cm) de largura (MattressClarity). Então: ripas de cerne de 7 × 2 cm com vãos de 5–6 cm. Numa cama de 200 cm são ~15 ripas a cada 13 cm, e ~45% da face de baixo do colchão fica ao ar (nossa conta). Deixe aberto o espaço sob a cama — sem gavetas, sem saia — com 30–45 cm de altura. A FAO eleva pisos de madeira ≥45 cm contra cupins; usamos isso como meta para camas (estimativa). Importa duas vezes: o ar seca o colchão e você vê a parte de baixo. O cupim-de-madeira-seca das Índias Ocidentais 'tende a atacar móveis pequenos' (UF/IFAS) — numa cama aberta você vê os furinhos de 1–2 mm e as bolinhas no primeiro mês, não quando a longarina quebra. Parafuse uma ripa sim, outra não, num sarrafo para que não andem, e deixe as outras soltas para tirar ao sol.",
+     "roi": {
+      "cost": "~15 ripas de cerne 7×2 cm + 2 sarrafos por cama de casal — algumas horas de trabalho (estimativa; sem preço nicaraguense)",
+      "result": "~45% da face de baixo do colchão ao ar; você inspeciona a parte de baixo em 1 minuto",
+      "avoid": "manta de mofo sob o colchão, galerias de cupim escondidas, uma chapa de compensado empenada",
+      "verdict": "Sempre — toda cama, nos dois terrenos"
+     }
+    },
+    {
+     "title": "Aparafuse os cantos, não cole: camas que se reapertam depois de cada estação de chuvas",
+     "text": "A junta longarina–poste carrega o maior momento entre os móveis da casa. Números de laboratório: um canto com parafuso e porca aguentou 4.390 N contra 1.920 N de um encaixe espiga-e-mecha reforçado com cavilha — 2,3× (Chen 2022). Nos cantos aparafusados de uma cama alta, passar de um parafuso para dois subiu o momento de 68 para 135 N·m no limite e de 113 para 203 N·m no máximo — de 1,8 a 2× (Chevalier 2022) — e essa cama ainda falhou na validação com longarinas superiores rachadas, então as longarinas também precisam de seção. Faça assim: 2 parafusos por canto (parafusos de cama com porca-tambor, ou parafusos passantes com arruela), longarinas de cerne ≥ 2,5 × 15 cm (estimativa), uma longarina central com pé para tudo mais largo que solteiro (estimativa). A madeira encolhe na seca e os parafusos afrouxam; parafuso se reaperta, cola não. Perto da praia use inox 316 — a névoa salina cai forte entre ~90 e 900 m da costa (Simpson). Antes de fazer 10+ camas de trabalhadores, teste um protótipo do jeito institucional, simplificado: solte um saco de areia de 100 kg de ~60 cm quatro vezes e depois deixe carregada uma semana (nossa versão simplificada, estimativa); a norma GSA permite ≤7 mm de deformação da longarina e considera falha uma deformação permanente >13 mm (GSA 3FNE 99-582E). Conferência na obra: as duas diagonais iguais dentro de ~5 mm antes e depois (estimativa).",
+     "roi": {
+      "cost": "8 parafusos de cama + porcas-tambor por cama (galvanizados no interior, 316 na praia) — cerca de US$15–60 por cama (estimativa)",
+      "result": "canto ~2× mais forte que com um só fixador; uma cama que fica no esquadro por décadas e desmonta para mudar ou consertar",
+      "avoid": "camas bambas, postes rachados em juntas coladas, parafusos enferrujados",
+      "verdict": "Em toda cama; 316 só a menos de ~900 m do mar"
+     }
+    },
+    {
+     "title": "Projete o mosquiteiro dentro, não por cima: um quadro que carregue um mosquiteiro de 150 cm",
+     "text": "A maioria dos mosquiteiros retangulares tem cerca de 150 cm de altura e 180–190 cm de comprimento; solteiro 70–80 cm de largura, casal 100–110, família 130–140 cm; pendurados por 4 ou mais alças nas bordas de cima — ao ar livre 'melhor sustentados por um quadro que se tire fácil da cama' (OpenLearn). O mosquiteiro padrão do UNICEF (MILD): 180 × 160 × 150 cm, ≥100 denier, 6 alças. CDC: branco, retangular, 156 furos por polegada quadrada, comprido o bastante para prender sob o colchão, e não durma encostado nele — os mosquitos picam através. A ficha técnica da OIM: mosquiteiros tratados duram 3–5 anos e reduzem a doença 50–70%. Então dimensione a cama ao mosquiteiro, não o contrário: topo do colchão a ~65–70 cm, trilho ou ganchos ~140 cm acima do colchão (≈ 2,05–2,10 m do piso) para que a saia ainda entre ~10 cm (nossa conta). Quatro postes funcionam na casa de praia; nas casas dos trabalhadores 4 ganchos no forro são mais baratos e não enroscam o tecido (The Skeptic)."
+    },
+    {
+     "title": "Índia e a costa suaíli: a cama de corda que nunca cria mofo",
+     "text": "O charpai ('quatro pés') são quatro postes e quatro longarinas trançados com algodão, folha de tamareira ou outra fibra em trama diagonal; uma ponta é amarrada à parte para reajustar a tensão quando afrouxa; 'seu desenho aberto e arejado … dá ventilação' (Wikipedia). No sul do Punjab (42–48 °C) um charpai de palmeira custa Rs6.000–8.000 e o povo ainda prefere fibra natural porque é mais fresca (Express Tribune 2026). Na costa do Quênia a cama suaíli usa um quadro de mangue 'muito duro e resistente à podridão'; cerca de 400 pés (~120 m) de fita trançada de palha são tecidos da cabeceira aos pés ~15 vezes e depois cruzados — 'a tensão das fitas mantém o quadro unido' (Make:). Para as casas dos trabalhadores é a cama à prova de mofo mais barata que existe: sem colchão na época quente, nada para apodrecer, retensiona com uma corda. A mesma lógica da cadeira de balanço de Masaya — trançada, não estofada."
+    },
+    {
+     "title": "The Skeptic: ripas não salvam um colchão que nunca seca",
+     "text": "A objeção mais forte: em La Cruz o ar do quarto quase nunca fica abaixo da linha do mofo, então só uma base aberta não mantém limpo um colchão de espuma — a regra da EPA de 24–48 h é para secar as coisas, e um colchão sempre úmido nunca chega lá. Solução: prometa 'uma cama que você consegue secar', não 'uma cama seca' — ripas soltas que saem, um colchão que você põe de pé no sol e no vento uma vez por semana (Sleep Foundation: seque um colchão molhado em 48 h), capa de algodão lavável, quarto com ventilação cruzada, nada de cama encostada em parede externa. Outros pontos do The Skeptic: a equipe vai usar alburno (nomeie a espécie: só cerne ou tratada com borato); os parafusos afrouxam e ninguém reaperta 10 camas (amarre uma chave Allen em cada cama e inclua a checagem na inspeção anual do telhado); postes altos torcem num terremoto (mãos-francesas nos cantos de cima, ou ganchos no forro)."
+    }
+   ],
+   "tiers": {
+    "cheap": "Catre de corda tipo charpai: quadro de cerne ou tratado com borato, 4 postes + 4 longarinas, corda de poliéster ou fibra natural em trama diagonal com uma ponta amarrada para ajustar; mosquiteiro em 4 ganchos no forro. Sem colchão na época quente, uma esteira fina de algodão na fresca. (custo: estimativa, sem preço local ainda)",
+    "smart": "Cama de ripas de cerne: ripas 7 × 2 cm, vãos 5–6 cm, 30–45 cm livres embaixo, 2 parafusos de cama por canto, longarina central + pé, pés vedados com epóxi sobre calços, capa lavável; trilho ou ganchos a ~2,05–2,10 m.",
+    "premium": "Cama de quatro postes em teca ou guanacaste: cabeceira e peseira em espiga-e-mecha cavilhada (drawbore), longarinas aparafusadas com 316, postes que carregam um trilho de mosquiteiro removível, mãos-francesas nos cantos de cima, ripas soltas."
+   },
+   "sites": {
+    "pacific": {
+     "why": "A seca dá meses em que uma cama de ripas aberta seca por completo; parafusos 316 a menos de ~900 m da praia, galvanizados no interior. Os postes para o mosquiteiro ficam ótimos na casa de praia."
+    },
+    "caribbean": {
+     "why": "O ar é úmido o ano todo: vá ao máximo (45 cm livres embaixo), ripas que saem e arejamento semanal do colchão, capas laváveis, cerne comprovado ou madeira tratada com borato, e o quarto com ventilação cruzada. Catres de corda nas casas dos trabalhadores evitam o problema do colchão por completo."
+    }
+   },
+   "safety": "Terremotos: uma cama de quatro postes alta com trilho de mosquiteiro é pesada em cima — coloque mãos-francesas nos cantos de cima ou use ganchos no forro, e não ponha prateleiras pesadas nem espelhos na parede acima da cabeceira. Crianças: estique bem o mosquiteiro (o CDC alerta para risco de sufocamento em crianças pequenas) e, se fizer beliches para famílias de trabalhadores, siga uma norma de beliches com grade na cama de cima. Mosquiteiros tratados: siga o rótulo para lavar e manusear. Ferramentas: óculos de proteção ao furar para os parafusos e máscara ao lixar madeiras tropicais.",
+   "steps": [
+    "Escolha primeiro o mosquiteiro (solteiro 70–80, casal 100–110, família 130–140 cm de largura; ~150 cm de altura) e dimensione a cama a ele.",
+    "Corte só cerne (ou trate com borato as peças duvidosas); postes ≥ 7 × 7 cm (estimativa), longarinas ≥ 2,5 × 15 cm (estimativa).",
+    "Marque 2 furos de parafuso por canto, fure longarina e poste juntos, coloque as porcas-tambor; monte a seco e confira se as duas diagonais são iguais dentro de ~5 mm.",
+    "Parafuse um sarrafo de 2 × 4 cm por dentro de cada longarina, 2 cm abaixo da borda, para as ripas (estimativa).",
+    "Corte ~15 ripas de 7 × 2 cm para uma cama de 2 m; espace 5–6 cm; parafuse uma sim, outra não, deixe as demais soltas para tirar.",
+    "Coloque uma longarina central com pé em camas mais largas que solteiro (estimativa).",
+    "Vede os pés com epóxi (como na lição da mesa) e apoie sobre calços; deixe 30–45 cm livres sob a cama — sem gavetas.",
+    "Fixe o trilho do mosquiteiro nos postes ou 4 ganchos no forro a ~2,05–2,10 m; pendure o mosquiteiro, prenda ~10 cm sob o colchão; amarre uma chave Allen na cama para o reaperto anual."
+   ],
+   "materials": [
+    {
+     "name": "Cerne (teca, guanacaste, cedro) ou madeira tratada com borato",
+     "cost": "Preço local por tábua ainda não encontrado (estimar depois)",
+     "life": "Cerne de espécies duráveis: décadas sob teto; alburno vulnerável ao cupim-de-madeira-seca",
+     "use": "Postes, longarinas, ripas"
+    },
+    {
+     "name": "Parafusos de cama + porcas-tambor (galvanizados / inox 316)",
+     "cost": "~US$15–60 por cama por 8 (estimativa)",
+     "life": "Galvanizado bem no interior; 316 perto do mar",
+     "use": "Cantos longarina–poste — reapertáveis"
+    },
+    {
+     "name": "Mosquiteiro retangular (MILD, ≥100 denier, ~156 furos/pol²)",
+     "cost": "Preço local não encontrado",
+     "life": "3–5 anos (especificação OIM)",
+     "use": "Toda cama; preso sob o colchão"
+    },
+    {
+     "name": "Corda para catre (poliéster ou fibra natural)",
+     "cost": "Preço local não encontrado",
+     "life": "Fibra natural é mais fresca; poliéster dura mais sob teto (estimativa)",
+     "use": "Catres das casas dos trabalhadores, camas da época quente"
+    },
+    {
+     "name": "Capa de algodão lavável para o colchão",
+     "cost": "Estimativa: baixo",
+     "life": "Anos, lavando",
+     "use": "Mantém o suor fora do colchão; seca em um dia"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Um mosquiteiro feito sob medida sobre uma cama na quente Baja California Sur (México): um mosquiteiro retangular precisa de um quadro ou ganchos que o mantenham longe de quem dorme."
+    },
+    {
+     "caption": "Uma rede em Ometepe, Nicarágua: a prova local de que uma cama trançada com ar dos dois lados nunca cria mofo — a ideia por trás do catre de corda."
+    },
+    {
+     "caption": "Espiga e mecha: use na cabeceira e peseira fixas; os cantos longarina–poste levam parafusos para poder reapertar."
+    },
+    {
+     "caption": "Galerias de cupim dentro da madeira: sob uma cama-baú você nunca veria isso — uma cama aberta deixa conferir a parte de baixo em um minuto."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Como construir uma cama de madeira do zero (em espanhol)"
+    },
+    {
+     "t": "Construa sua cama de madeira, parte 1 (em espanhol)"
+    },
+    {
+     "t": "Como fazer um estrado de cama de madeira"
+    },
+    {
+     "t": "Como instalar ferragens de longarina de cama (em inglês)"
+    },
+    {
+     "t": "Como fazer um mosquiteiro do zero (em espanhol)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">A cama que respira (vista lateral)</text><line x1=\"20\" y1=\"200\" x2=\"340\" y2=\"200\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"40\" width=\"8\" height=\"160\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"256\" y=\"40\" width=\"8\" height=\"160\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"86\" y1=\"40\" x2=\"264\" y2=\"40\" stroke=\"#ecebe4\" stroke-width=\"3\"/><path d=\"M98 42 L98 128 M252 42 L252 128\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M98 42 Q175 60 252 42\" stroke=\"#6fbf73\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"175\" y=\"74\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">mosquiteiro preso sob o colchão</text><rect x=\"98\" y=\"112\" width=\"154\" height=\"18\" rx=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><text x=\"175\" y=\"124\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">colchão com capa lavável</text><rect x=\"94\" y=\"136\" width=\"162\" height=\"12\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"102\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"118\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"134\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"150\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"166\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"182\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"198\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"214\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"230\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><rect x=\"246\" y=\"131\" width=\"9\" height=\"5\" fill=\"#ecebe4\"/><path d=\"M110 185 C 135 170, 150 170, 175 160\" stroke=\"#6fbf73\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"173,156 179,160 172,163\" fill=\"#6fbf73\"/><path d=\"M240 185 C 215 170, 200 170, 177 160\" stroke=\"#6fbf73\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"175\" y=\"194\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">ar sob a cama inteira</text><line x1=\"280\" y1=\"148\" x2=\"280\" y2=\"200\" stroke=\"#d9774a\" stroke-width=\"1.2\"/><line x1=\"275\" y1=\"148\" x2=\"285\" y2=\"148\" stroke=\"#d9774a\"/><line x1=\"275\" y1=\"200\" x2=\"285\" y2=\"200\" stroke=\"#d9774a\"/><text x=\"288\" y=\"172\" fill=\"#d9774a\" font-size=\"9\">30–45 cm</text><text x=\"288\" y=\"183\" fill=\"#d9774a\" font-size=\"9\">livre</text><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"112\" stroke=\"#d9774a\" stroke-width=\"1.2\"/><line x1=\"275\" y1=\"40\" x2=\"285\" y2=\"40\" stroke=\"#d9774a\"/><line x1=\"275\" y1=\"112\" x2=\"285\" y2=\"112\" stroke=\"#d9774a\"/><text x=\"288\" y=\"74\" fill=\"#d9774a\" font-size=\"9\">~150 cm</text><text x=\"288\" y=\"85\" fill=\"#d9774a\" font-size=\"9\">mosquiteiro</text><circle cx=\"90\" cy=\"142\" r=\"5\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"4\" y=\"160\" fill=\"#d9774a\" font-size=\"9\">parafuso</text><text x=\"4\" y=\"171\" fill=\"#d9774a\" font-size=\"9\">(reapertar)</text><text x=\"4\" y=\"100\" fill=\"#ecebe4\" font-size=\"9\">ripas 7 cm</text><text x=\"4\" y=\"111\" fill=\"#ecebe4\" font-size=\"9\">vãos 5–6 cm</text><rect x=\"82\" y=\"196\" width=\"16\" height=\"4\" fill=\"#d9774a\"/><rect x=\"252\" y=\"196\" width=\"16\" height=\"4\" fill=\"#d9774a\"/><text x=\"180\" y=\"214\" fill=\"#ecebe4\" font-size=\"8.5\" text-anchor=\"middle\">pés vedados sobre calços · cerne ou madeira com borato</text></svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "Ridley (UCL Bartlett) — The Bed Environment: 34 °C under the sleeper, 4–6 h to re-equilibrate",
+   "u": "https://www.ucl.ac.uk/bartlett-housedustmites/Publications/PresentationsWorkshop18July02/IanRidley.pdf"
+  },
+  {
+   "t": "Pretlove (UCL Bartlett) — Modelling the Bed Environment (bed-core RH 61.2% standard case)",
+   "u": "https://www.ucl.ac.uk/bartlett-housedustmites/Publications/PresentationsWorkshop18July02/StephenPretlove.pdf"
+  },
+  {
+   "t": "US EPA — Mold Course, Chapter 2 (RH below 60%, ideally 30–50%; dry within 24–48 h)",
+   "u": "https://www.epa.gov/mold/mold-course-chapter-2"
+  },
+  {
+   "t": "Amerisleep — Why is my mattress wet underneath? (floor/wall placement restricts air)",
+   "u": "https://amerisleep.com/blog/why-is-my-mattress-wet-underneath/"
+  },
+  {
+   "t": "MattressClarity — What are bed slats? (gap ≤3 in, slats ≥3/4 in thick)",
+   "u": "https://www.mattressclarity.com/resources/what-are-bed-slats/"
+  },
+  {
+   "t": "FAO — Rural structures in the tropics, ch. 8 (timber floors ≥45 cm up for termites)",
+   "u": "https://fao.org/4/i2433e/i2433e05.pdf"
+  },
+  {
+   "t": "UF/IFAS EDIS IG098 — West Indian drywood termite (attacks small furniture)",
+   "u": "https://edis.ifas.ufl.edu/publication/IG098"
+  },
+  {
+   "t": "Chen et al. 2022, BioResources 17(2) — 3D corner joints: bolt/nut 4,390 N vs plug M&T 1,920 N",
+   "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2022/02/BioRes_17_2_2143_Chen_XH_19697_Design_Evaluation_3D_Corner_Joints_Wood_Furniture_Frames.pdf"
+  },
+  {
+   "t": "Chevalier et al. 2022, Mechanics & Industry — wooden loft bed corner joints (one vs two screws)",
+   "u": "https://www.mechanics-industry.org/articles/meca/full_html/2022/01/mi220012/mi220012.html"
+  },
+  {
+   "t": "US GSA 3FNE 99-582E (2025) — Safety and performance tests for bunkable/loftable beds",
+   "u": "https://www.gsa.gov/system/files/Safety_and_Performance_Test_Requirements_for_Bunkable_and_Loftable_Beds_508-March2025.pdf"
+  },
+  {
+   "t": "Simpson Strong-Tie — Corrosion in coastal environments (salt spray 300–3,000 ft)",
+   "u": "https://seblog.strongtie.com/2012/08/corrosion-in-coastal-environments/"
+  },
+  {
+   "t": "OpenLearn Create (Open University) — 11.3.1 Rectangular nets (sizes, how they hang)",
+   "u": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=94&section=1.5.1"
+  },
+  {
+   "t": "UNICEF Supply Catalogue S0004295 — LLIN 180×160×150 cm, 100 denier, 6 loops",
+   "u": "https://supply.unicef.org/s0004295.html"
+  },
+  {
+   "t": "CDC — About mosquito nets (156 holes/in², tuck under mattress)",
+   "u": "https://www.cdc.gov/mosquitoes/prevention/about-mosquito-nets.html"
+  },
+  {
+   "t": "IOM spec — LLIN net 190×150×180 cm, ≥130 holes/in², 3–5 yr life",
+   "u": "https://www.iom.int/sites/g/files/tmzbdl486/files/Mosquito%20net%20190x150x180m%20LLIN%20PE.pdf"
+  },
+  {
+   "t": "Wikipedia — Charpai (rope bed, self-levelling, adjustable tension end)",
+   "u": "https://en.wikipedia.org/wiki/Charpai"
+  },
+  {
+   "t": "Express Tribune (2026) — Shade, breeze and a charpai (South Punjab, 42–48 °C)",
+   "u": "https://tribune.com.pk/story/2625847/shade-breeze-and-a-charpai"
+  },
+  {
+   "t": "Make: — Heirloom Technology: the all-purpose Swahili bed (T. Anderson, 2008)",
+   "u": "https://makezine.com/article/home/furniture/heirloom-technology-all-purpose-swahili-bed/"
+  },
+  {
+   "t": "Sleep Foundation — Mold in the bedroom (dry a wet mattress within 48 h)",
+   "u": "https://www.sleepfoundation.org/bedroom-environment/mold-in-the-bedroom"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Shelf sag: span, thickness and the limit",
+   "why": "Next Week-3 lesson (shelving)",
+   "found": "FWW Sagulator: >0.02 in per foot (≈L/600) = compromise; span −1/5 → deflection halved, span ×2 → ×8, thickness ×2 → ⅛, depth ×2 → ½. Woodbin: target derived from eye-visible 1/32 in/ft + ~50% extra creep over time; fixed shelves with 1.5 in front edging measured ~1.5–3× Sagulator estimate vs 2.5–3.5× without. JLC (Hyman 1995): d = 5/384·wL⁴/EI; at 35 lb/ft max span 1×8 softwood 27 in, ¾ plywood 26 in, ¾ particleboard 18 in; 1×¾ front apron lengthens span 50–75%, back support +25%.",
+   "links": [
+    "https://www.finewoodworking.com/2007/01/05/engineer-shelves-with-the-sagulator",
+    "https://woodbin.com/ref/shelf-sag-measurements/",
+    "https://www.jlconline.com/wp-content/uploads/sites/4/1995/practical-engineering-down-with-sagging-shelves-tcm96-1152873.pdf"
+   ]
+  },
+  {
+   "topic": "Closets and shelves that don't mould",
+   "why": "Clothes storage in 80–90% RH",
+   "found": "GBA (Bailes 2026): humid-climate airtight homes 'can grow mold in closed closets'; 2024 IRC: closet door undercut ≥1.5 in (38 mm) or louvered door/transfer grille ≥30 in² net free area. NDSU: closets on exterior walls are mould-prone; store things away from the outside wall to let air circulate; boxed items stay wet. Next: tropical (Philippines/Brazil) closet practice, open shelving vs doors, cedar vs borate.",
+   "links": [
+    "https://www.greenbuildingadvisor.com/article/a-closet-needs-to-breathe",
+    "https://www.ndsu.edu/agriculture/extension/care-required-closets-and-storage-areas-prevent-mold-growth"
+   ]
+  },
+  {
+   "topic": "Anchoring shelves for earthquakes",
+   "why": "Nicaragua is seismic; tall shelving falls",
+   "found": "Not yet read: FEMA 'Anchor bookcases' text (archive returned only a wrapper). Leads found by search: FEMA P-909, FLASH 'Secure bookcases and heavy furniture' factsheet (2025), PNNL BASC L-bracket guidance. Need: bracket type, into studs/blocks, shelf lips, heavy items low.",
+   "links": [
+    "https://www.fema.gov/sites/default/files/2020-08/fema_home-business-earthquake-safety-mitigation_p-909.pdf",
+    "https://flash.org/earthquake-strong/wp-content/uploads/11/2025/05/5-16-25-Secure-Bookcases-and-Heavy-Furniture-Factsheet-Final.pdf",
+    "https://basc.pnnl.gov/library/anchor-tall-bookcases-and-file-cabinets"
+   ]
+  }
+ ],
+ "inspected": true
+}
