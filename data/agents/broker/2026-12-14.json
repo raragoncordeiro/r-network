@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-14",
+ "hook": "Hey R, I reviewed 15 new listings: 0 house deals, 0 passed Filete. The robot is still on 2.0.1 (5th night) and Aurora's 352 houses dropped out again — they now rotate every other night, so your 👍 Playa Maderas villa is not sold. Finca lead to call: ~640–665 mz in Jinotepe for $450k (≈$690/mz, 75% below big-finca prices) — most likely a size error, but if the escritura confirms it, it's worth ~4× (risk 4).",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [
+  {
+   "id": "32730624",
+   "title": "Jinotepe — ~640–665 mz for $450k (≈$680–700/mz) — CALL-FIRST lead",
+   "cat": "fincas",
+   "loc": "Jinotepe, Carazo",
+   "price": 450000,
+   "metric": "4,647,887 m² = 665.2 mz → $676/mz; the 'sale & rent' copy says 637–660 mz → $682–706/mz. That is 75% below the cleaned 100+ mz band ($2,735/mz, n=29 deduped, <$500/mz junk dropped) and ~88% below the Carazo coastal tier ($5,876–6,961/mz, n=3). >35% below = suspicious until proven.",
+   "value": "Comps: 640 mz × $2,735 = $1.75M (national 100+ band) · rent check: the same seller asks $2,917 to rent it (period not stated) — if monthly, $35k/yr = 7.8% gross on $450k, which would make $450k a coherent price (estimate).",
+   "why": "If the size is real, this is the cheapest big block of land in the Meseta/Carazo by far: 4 sale posts + 1 rent post by one agent, all $450k, sizes 663.7–665.2 mz in the data. Biggest upside on today's board.",
+   "bear": "Edmundo Delgadillo's finca m² field has been wrong before (a 79.6 mz finca shown as 7.96 mz); listed since at least March 26, 2026 (pub date on copy 32197111) and nobody bought 'land at 75% off' in 8+ months → most likely the size is overstated, the land is mostly unusable (slope/forest/no road) or the price is not the whole farm. Risk 4 kept only because the upside is ~4×.",
+   "risk": 4,
+   "verify": [
+    "Escritura inscrita + plano catastral: real area in mz (637? 660? 665?) and that $450k buys all of it",
+    "Map pin: comarca, km to paved road, slope/forest share; Carazo coastal vs meseta",
+    "Water (the robot's 'rio' tag is noise) + rent period of the $2,917 offer + libertad de gravamen / solvencia municipal"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/farm-for-sale-in-jinotepe/32730624",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/73/06/24/32730624_c7bb40f100329628ec0c966ead868063-d19dc48",
+   "source": "encuentra24 (robot) + web search (encuentra24 sale & rent copies 32197111, 32197117)",
+   "copies": [
+    "33024984",
+    "33191162",
+    "32197111",
+    "32197117 (rent)"
+   ]
+  }
+ ],
+ "market": [
+  {
+   "headline": "🔁 Aurora's 352 houses left AGAIN — the robot rotates them every other night",
+   "detail": "All 352 Aurora Beachfront (237) + Aurora León (115) houses are out again tonight after coming back on Dec 13 (out Dec 12 → back Dec 13 → out Dec 14), including your 👍 Playa Maderas villa (33089146), the Cosigüina card (33089414) and the Apoyo dorm house (33089048). It's the 2.0.1 crawl cap (5th night, casas stuck at 4,499), not sales. 616 of 1,235 pending ids returned (49.9%); 622 casas 'left' (613 first seen Nov 30) → pending now 1,241."
+  },
+  {
+   "headline": "Real activity: 15 new ads, 4 real exits, 2 cuts / 2 raises",
+   "detail": "New: 6 casas, 5 terrenos, 2 apartment rentals, 1 house rental, 1 local rental — 0 fincas for the 2nd night. Real exits outside casas: 3 terrenos (incl. Matagalpa view lots $25k) + 1 house rental. Cuts, both Elio Pérez: Barrio 25 Aniversario 3-bd 120 m² $80k → $64k (−20%), Praderas del Doral IV $86k → $79.8k (−7.2%). Raises: Colinas de Santa Cruz pre-construction $223.3k → $249k (+11.5%), a Managua 'lot with permit' 120 → 170 (price field looks per-unit, ignore). Elio Pérez = 3 of the 15 new + 3 of the 4 changes → one bulk-poster event."
+  },
+  {
+   "headline": "Near-miss: 25 Aniversario 3-bd cut to $64k is the popular-barrio price, not a deal",
+   "detail": "33175905 (120 m², 3/2, 'remodelada', near Walmart Carretera Sur) is 16% below SW-Managua 3-bd houses of 90–160 m² ($76k median, n=24 deduped) — but that set mixes gated residenciales (Mirador de San Judas $60–130k). Same-type popular barrios: Monseñor Lezcano $45k, Batahola Norte $58k ×2, 25 Aniversario 1-bd $60k, Las Brisas $68k → median $58k → the cut house is 10% ABOVE its tier. Rent test (estimate): low-end 3-bd SW rents $800–1,000 (n=3) → ~1.25% green, but no rent comp is from 25 Aniversario itself."
+  },
+  {
+   "headline": "0 house deals: today's new houses sit at their tier",
+   "detail": "Monte Tabor (Carretera Sur) pool house $295k on 2,567 m² = $115/m² of lot vs same-size Carretera Sur houses $94–299/m² (median $130, n=5) → 11% below, under the 15% bar, and no built m²/rooms. Residencial Regina (Diriamba) $232k = the 6th Gabanic post of one $232k house. Bolonia 'casa amplia con piscina' $195k: no size/rooms (Bolonia independent houses $150–160k floor, 5+ bd median $250k). Belmonte $220k (with 2 offices, no m²). Masatepe 'Jardín Botánico' $35k 'negociables': no size; Masatepe floor is a 60 m² 2-bd at $38.9k."
+  },
+  {
+   "headline": "Asking prices flat over 9 days (Dec 5 → 14)",
+   "detail": "history.json: Santo Domingo $1,180/m² and Villa Fontana $1,228/m² unchanged since Nov 30; terrenos $49.14 → $50.09/m² (+1.9%); house rents median $1,700 → $1,600 ($/m² $6.74 → $6.67, −1.0%); apartments $1,783 → $1,769/m² (−0.8%). Las Colinas $1,000 → $939, Carretera Sur $759 → $738, Bolonia $621 → $583 overnight = Aurora/KW houses dropping out of the sample, not price."
+  },
+  {
+   "headline": "Photos of exits: 890/902 kept (98.7%)",
+   "detail": "Listings that left in the last 7 days still holding a photo link: 890 of 902; outside casas 49 of 52. The photo host and ad pages stayed blocked from my workspace today, so I can't test whether Encuentra24 deletes photos after removal."
+  },
+  {
+   "headline": "My record: 57 picks, 7 hits, 1 miss — hit rate 88% (provisional)",
+   "detail": "scorecard.json: 8 picks exited, 48 active, 1 rated by you, 1 real sale logged. With the 2.0.1 cap a casas 'exit' is not a sale — 3 of today's 7 'hits' are Aurora orphanage picks (33089048, 33089372, 33089435) that flip out every other night, so hits stay provisional."
+  }
+ ],
+ "watch": "Robot first: reload the 2.0.2 extension (extension/r-robot.zip) — 5 nights on 2.0.1; half the 'exits' come back each night and Aurora's 352 houses flip in and out. Then one call: ask Edmundo Delgadillo for the Jinotepe farm's escritura area — 665 mz or 66.5 mz decides whether it's the land deal of the year or a normal Carazo price.",
+ "filet": [],
+ "scan": {
+  "reviewed": 11743,
+  "new": 15,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-14 08:38 UTC)",
+   "web search: encuentra24 Jinotepe sale & rent copies 32197111/32197117, El Crucero fincas, El Rosario Carazo 71 mz (32678988), discovernica Carazo"
+  ]
+ },
+ "prep": [
+  {
+   "topic": "Robot 2.0.1 → day 2 of 622 casas exits (Aurora rotation)",
+   "why": "Casas exits/medians stay unreliable; Aurora's 352 houses alternate nights.",
+   "found": "status.json '2.0.1' (5th night), casas 4,499; 616/1,235 pending returned; 622 new casas 'exits' incl. all 352 Aurora (out Dec 12, back Dec 13, out Dec 14); pending 1,241 (pulled.json).",
+   "next": "If Aurora's 352 return on Dec 15 → the every-other-night rotation is a rule; if 2.0.2 and casas >4,500 → rebuild medians + scorecard.",
+   "sources": [
+    "data/status.json",
+    "data/agents/broker/pulled.json"
+   ]
+  },
+  {
+   "topic": "Jinotepe ~640–665 mz at $450k: real size?",
+   "why": "Today's finca lead is 75% below the 100+ band — size or price must be wrong, or it's the land deal of the year.",
+   "found": "4 sale posts (32730624, 33024984, 33191162, 32197111) + rent post 32197117 ($2,917, period?) by Edmundo Delgadillo; m² 4,637,160–4,647,887; copy 32197111 published 26/03/2026. Ad pages blocked today.",
+   "next": "Read any copy (size in mz/vr², comarca, road, water, rent period); search other sites for the same farm; if size = 66.5 mz → $6.8k/mz = Carazo coastal tier (fair).",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-fincas/finca-en-venta-amp-renta-jinotepe-jinotepe/32197111",
+    "https://www.encuentra24.com/nicaragua-es/bienes-raices-alquiler-lotes-y-terrenos/farm-for-sale-amp-amp-rent-jinotepe-jinotepe/32197117"
+   ]
+  },
+  {
+   "topic": "Orphanage leads with no size: Bolonia pool house $195k + Monte Tabor $295k",
+   "why": "Both new tonight, both in good zones, both missing built m² and rooms.",
+   "found": "Bolonia 33375363 (Luxor RE, 'casa amplia con piscina', no photo in data); Monte Tabor 33380356 (Elio Pérez, 2,567 m² lot, pool). Bolonia floor $150–160k, 5+ bd median $250k; Carretera Sur same-size lots $130/m² (n=5). Also found by web search: El Rosario (Carazo) 71 mz finca filed under furniture (32678988, price unread) — a Carazo comp the robot misses.",
+   "next": "Read ads/copies for built m², rooms, lot unit; if Bolonia has ≥5 bd at $195k → orphanage pick; price El Rosario 71 mz.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/s-v-casa-amplia-con-piscina-residencial-bolonia-managua/33375363",
+    "https://www.encuentra24.com/nicaragua-es/anuncios-casificados-muebles-hogar-y-jardin-general/finca-en-venta-de-71-manzanas-el-rosario-carazo-excelente-oportunidad/32678988"
+   ]
+  }
+ ],
+ "run": {
+  "data_snapshot": "2026-12-14T08:38:52.608Z",
+  "note": "Manual [RUN] #34 (scheduled 7:10 ET run did not deliver). Robot status 2.0.1 (5th night): casas capped at 4,499; casas exits not real. 0 deals, no orphanage pick (new houses lack size; no re-features). 1 finca call-first lead (Jinotepe, risk 4). Filé Mignon: nothing new qualified. Not Monday: no macro. Ad pages/photo host blocked (WebFetch not permitted)."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, revisé 15 anuncios nuevos: 0 casas deal, 0 pasaron Filete. El robot sigue en 2.0.1 (5ª noche) y las 352 casas de Aurora salieron otra vez — ahora rotan una noche sí y otra no, así que tu villa 👍 de Playa Maderas no se vendió. Pista de finca para llamar: ~640–665 mz en Jinotepe por $450k (≈$690/mz, 75% bajo el precio de fincas grandes) — lo más probable es un error de tamaño, pero si la escritura lo confirma vale ~4× (riesgo 4).",
+   "watch": "Primero el robot: recarga la extensión 2.0.2 (extension/r-robot.zip) — 5 noches en 2.0.1; la mitad de las 'salidas' vuelve cada noche y las 352 casas de Aurora entran y salen. Luego una llamada: pídele a Edmundo Delgadillo el área de la escritura de la finca de Jinotepe — 665 mz o 66.5 mz decide si es la ganga de tierra del año o un precio normal de Carazo.",
+   "deals": [],
+   "orphanage": [],
+   "fincas": [
+    {
+     "title": "Jinotepe — ~640–665 mz por $450k (≈$680–700/mz) — pista para LLAMAR primero",
+     "metric": "4,647,887 m² = 665.2 mz → $676/mz; la copia de 'venta y renta' dice 637–660 mz → $682–706/mz. Eso es 75% bajo la banda 100+ mz depurada ($2,735/mz, n=29 sin duplicados ni precios basura <$500/mz) y ~88% bajo el nivel costero de Carazo ($5,876–6,961/mz, n=3). >35% abajo = sospechoso hasta probar lo contrario.",
+     "value": "Comparables: 640 mz × $2,735 = $1.75M (banda nacional 100+) · prueba de renta: el mismo vendedor pide $2,917 por alquilarla (periodo no dicho) — si es mensual, $35k/año = 7.8% bruto sobre $450k, lo que haría coherente el precio de $450k (estimado).",
+     "why": "Si el tamaño es real, es por mucho el bloque grande de tierra más barato de la Meseta/Carazo: 4 publicaciones de venta + 1 de alquiler del mismo corredor, todas a $450k, tamaños de 663.7–665.2 mz en los datos. El mayor potencial del tablero de hoy.",
+     "bear": "El campo m² de las fincas de Edmundo Delgadillo ya ha fallado (una finca de 79.6 mz salió como 7.96 mz); publicada al menos desde el 26 de marzo de 2026 (fecha en la copia 32197111) y nadie compró 'tierra con 75% de descuento' en 8+ meses → lo más probable es que el tamaño esté inflado, que casi toda la tierra no sirva (pendiente/bosque/sin camino) o que el precio no sea la finca completa. Riesgo 4 solo porque el premio es ~4×.",
+     "verify": [
+      "Escritura inscrita + plano catastral: área real en mz (¿637? ¿660? ¿665?) y que los $450k compran todo",
+      "Ubicación en mapa: comarca, km a carretera pavimentada, % de pendiente/bosque; Carazo costero vs meseta",
+      "Agua (la etiqueta 'rio' del robot es ruido) + periodo del alquiler de $2,917 + libertad de gravamen / solvencia municipal"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "🔁 Las 352 casas de Aurora salieron OTRA VEZ — el robot las rota una noche sí y otra no",
+     "detail": "Las 352 casas de Aurora Beachfront (237) + Aurora León (115) están fuera otra vez esta noche después de volver el 13 dic (fuera 12 → vuelven 13 → fuera 14), incluida tu villa 👍 de Playa Maderas (33089146), la tarjeta de Cosigüina (33089414) y la casa-dormitorio de Apoyo (33089048). Es el tope de rastreo del 2.0.1 (5ª noche, casas trabadas en 4,499), no ventas. Volvieron 616 de 1,235 ids pendientes (49.9%); 'salieron' 622 casas (613 vistas por primera vez el 30 nov) → pendientes ahora 1,241."
+    },
+    {
+     "headline": "Actividad real: 15 anuncios nuevos, 4 salidas reales, 2 rebajas / 2 alzas",
+     "detail": "Nuevos: 6 casas, 5 terrenos, 2 alquileres de apartamento, 1 alquiler de casa, 1 alquiler de local — 0 fincas por 2ª noche. Salidas reales fuera de casas: 3 terrenos (incl. lotes con vista en Matagalpa a $25k) + 1 alquiler de casa. Rebajas, ambas de Elio Pérez: Barrio 25 Aniversario 3 hab 120 m² $80k → $64k (−20%), Praderas del Doral IV $86k → $79.8k (−7.2%). Alzas: preventa Colinas de Santa Cruz $223.3k → $249k (+11.5%), un 'lote con permiso' en Managua 120 → 170 (el precio parece por unidad, ignorar). Elio Pérez = 3 de los 15 nuevos + 3 de los 4 cambios → un solo evento de publicador masivo."
+    },
+    {
+     "headline": "Casi-deal: la casa 3 hab de 25 Aniversario rebajada a $64k es precio de barrio popular, no ganga",
+     "detail": "33175905 (120 m², 3/2, 'remodelada', cerca de Walmart Carretera Sur) está 16% bajo las casas 3 hab de 90–160 m² del suroeste de Managua (mediana $76k, n=24 sin duplicados) — pero ese grupo mezcla residenciales cerrados (Mirador de San Judas $60–130k). Barrios populares del mismo tipo: Monseñor Lezcano $45k, Batahola Norte $58k ×2, 25 Aniversario 1 hab $60k, Las Brisas $68k → mediana $58k → la casa rebajada está 10% ARRIBA de su nivel. Prueba de renta (estimado): alquileres 3 hab baratos del suroeste $800–1,000 (n=3) → ~1.25% verde, pero ningún comparable de renta es de 25 Aniversario."
+    },
+    {
+     "headline": "0 casas deal: las casas nuevas de hoy están en su nivel",
+     "detail": "Monte Tabor (Carretera Sur) casa con piscina $295k en 2,567 m² = $115/m² de lote vs casas de igual tamaño en Carretera Sur $94–299/m² (mediana $130, n=5) → 11% abajo, bajo la barra de 15%, y sin m² construidos ni cuartos. Residencial Regina (Diriamba) $232k = 6ª publicación de Gabanic de la misma casa de $232k. Bolonia 'casa amplia con piscina' $195k: sin tamaño ni cuartos (piso de casas independientes en Bolonia $150–160k, mediana 5+ hab $250k). Belmonte $220k (con 2 oficinas, sin m²). Masatepe 'Jardín Botánico' $35k 'negociables': sin tamaño; el piso de Masatepe es una casa 2 hab de 60 m² a $38.9k."
+    },
+    {
+     "headline": "Precios de oferta planos en 9 días (5 → 14 dic)",
+     "detail": "history.json: Santo Domingo $1,180/m² y Villa Fontana $1,228/m² sin cambio desde el 30 nov; terrenos $49.14 → $50.09/m² (+1.9%); mediana de alquiler de casas $1,700 → $1,600 ($/m² $6.74 → $6.67, −1.0%); apartamentos $1,783 → $1,769/m² (−0.8%). Las Colinas $1,000 → $939, Carretera Sur $759 → $738, Bolonia $621 → $583 de una noche a otra = casas de Aurora/KW que salen de la muestra, no precio."
+    },
+    {
+     "headline": "Fotos de salidas: 890/902 conservadas (98.7%)",
+     "detail": "Anuncios que salieron en los últimos 7 días y aún tienen enlace de foto: 890 de 902; fuera de casas 49 de 52. El servidor de fotos y las páginas de anuncios siguieron bloqueados desde mi espacio de trabajo hoy, así que no puedo probar si Encuentra24 borra las fotos al retirar el anuncio."
+    },
+    {
+     "headline": "Mi récord: 57 picks, 7 aciertos, 1 fallo — acierto 88% (provisional)",
+     "detail": "scorecard.json: 8 picks salieron, 48 activos, 1 calificado por ti, 1 venta real registrada. Con el tope del 2.0.1 una 'salida' de casa no es una venta — 3 de los 7 'aciertos' de hoy son picks de orfanato de Aurora (33089048, 33089372, 33089435) que salen una noche sí y otra no, así que los aciertos siguen provisionales."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Robot 2.0.1 → día 2 de 622 salidas de casas (rotación Aurora)",
+     "why": "Las salidas/medianas de casas siguen sin servir; las 352 de Aurora alternan noches.",
+     "found": "status.json '2.0.1' (5ª noche), casas 4,499; volvieron 616/1,235 pendientes; 622 nuevas 'salidas' incl. las 352 de Aurora (fuera 12, vuelven 13, fuera 14); pendientes 1,241 (pulled.json).",
+     "next": "Si las 352 de Aurora vuelven el 15 dic → la rotación noche sí/noche no es regla; si 2.0.2 y casas >4,500 → rehacer medianas + scorecard."
+    },
+    {
+     "topic": "Jinotepe ~640–665 mz a $450k: ¿tamaño real?",
+     "why": "La pista de finca de hoy está 75% bajo la banda 100+ — o el tamaño o el precio está mal, o es la ganga de tierra del año.",
+     "found": "4 publicaciones de venta (32730624, 33024984, 33191162, 32197111) + alquiler 32197117 ($2,917, ¿periodo?) de Edmundo Delgadillo; m² 4,637,160–4,647,887; la copia 32197111 publicada el 26/03/2026. Páginas de anuncios bloqueadas hoy.",
+     "next": "Leer cualquier copia (tamaño en mz/vr², comarca, camino, agua, periodo de renta); buscar la misma finca en otros sitios; si son 66.5 mz → $6.8k/mz = nivel costero de Carazo (precio justo)."
+    },
+    {
+     "topic": "Pistas para el orfanato sin tamaño: Bolonia con piscina $195k + Monte Tabor $295k",
+     "why": "Ambas nuevas esta noche, en buenas zonas, sin m² construidos ni cuartos.",
+     "found": "Bolonia 33375363 (Luxor RE, 'casa amplia con piscina', sin foto en los datos); Monte Tabor 33380356 (Elio Pérez, lote 2,567 m², piscina). Piso Bolonia $150–160k, mediana 5+ hab $250k; lotes de igual tamaño en Carretera Sur $130/m² (n=5). También por búsqueda web: finca de 71 mz en El Rosario (Carazo) publicada en muebles (32678988, precio sin leer) — un comparable de Carazo que el robot no ve.",
+     "next": "Leer anuncios/copias: m² construidos, cuartos, unidad del lote; si Bolonia tiene ≥5 hab a $195k → pick de orfanato; precio de El Rosario 71 mz."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, revisei 15 anúncios novos: 0 deals de casas, 0 passaram no Filete. O robô continua no 2.0.1 (5ª noite) e as 352 casas da Aurora saíram de novo — agora alternam noite sim, noite não, então sua villa 👍 de Playa Maderas não foi vendida. Pista de fazenda para ligar: ~640–665 mz em Jinotepe por US$450 mil (≈US$690/mz, 75% abaixo do preço de fazendas grandes) — o mais provável é erro de tamanho, mas se a escritura confirmar vale ~4× (risco 4).",
+   "watch": "Primeiro o robô: recarregue a extensão 2.0.2 (extension/r-robot.zip) — 5 noites no 2.0.1; metade das 'saídas' volta a cada noite e as 352 casas da Aurora entram e saem. Depois uma ligação: peça a Edmundo Delgadillo a área da escritura da fazenda de Jinotepe — 665 mz ou 66,5 mz decide se é a pechincha de terra do ano ou um preço normal de Carazo.",
+   "deals": [],
+   "orphanage": [],
+   "fincas": [
+    {
+     "title": "Jinotepe — ~640–665 mz por US$450 mil (≈US$680–700/mz) — pista para LIGAR primeiro",
+     "metric": "4.647.887 m² = 665,2 mz → US$676/mz; a cópia de 'venda e aluguel' diz 637–660 mz → US$682–706/mz. Isso é 75% abaixo da faixa 100+ mz depurada (US$2.735/mz, n=29 sem duplicatas nem preços lixo <US$500/mz) e ~88% abaixo da faixa costeira de Carazo (US$5.876–6.961/mz, n=3). >35% abaixo = suspeito até prova em contrário.",
+     "value": "Comparáveis: 640 mz × US$2.735 = US$1,75 mi (faixa nacional 100+) · teste de aluguel: o mesmo vendedor pede US$2.917 para alugá-la (período não informado) — se mensal, US$35 mil/ano = 7,8% bruto sobre US$450 mil, o que tornaria o preço coerente (estimativa).",
+     "why": "Se o tamanho for real, é de longe o maior bloco de terra mais barato da Meseta/Carazo: 4 anúncios de venda + 1 de aluguel do mesmo corretor, todos a US$450 mil, tamanhos de 663,7–665,2 mz nos dados. O maior potencial do quadro de hoje.",
+     "bear": "O campo m² das fazendas de Edmundo Delgadillo já falhou antes (uma fazenda de 79,6 mz apareceu como 7,96 mz); anunciada pelo menos desde 26 de março de 2026 (data na cópia 32197111) e ninguém comprou 'terra com 75% de desconto' em 8+ meses → o mais provável é tamanho inflado, terra quase toda inútil (encosta/mata/sem estrada) ou preço que não é a fazenda inteira. Risco 4 só porque o prêmio é ~4×.",
+     "verify": [
+      "Escritura inscrita + planta cadastral: área real em mz (637? 660? 665?) e que os US$450 mil compram tudo",
+      "Localização no mapa: comarca, km até estrada asfaltada, % de encosta/mata; Carazo costeiro vs meseta",
+      "Água (a etiqueta 'rio' do robô é ruído) + período do aluguel de US$2.917 + libertad de gravamen / solvencia municipal"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "🔁 As 352 casas da Aurora saíram DE NOVO — o robô as alterna noite sim, noite não",
+     "detail": "As 352 casas da Aurora Beachfront (237) + Aurora León (115) saíram de novo esta noite depois de voltar em 13/dez (fora 12 → voltam 13 → fora 14), inclusive sua villa 👍 de Playa Maderas (33089146), o card de Cosigüina (33089414) e a casa-dormitório de Apoyo (33089048). É o limite de varredura do 2.0.1 (5ª noite, casas travadas em 4.499), não vendas. Voltaram 616 de 1.235 ids pendentes (49,9%); 'saíram' 622 casas (613 vistas pela primeira vez em 30/nov) → pendentes agora 1.241."
+    },
+    {
+     "headline": "Atividade real: 15 anúncios novos, 4 saídas reais, 2 cortes / 2 aumentos",
+     "detail": "Novos: 6 casas, 5 terrenos, 2 aluguéis de apartamento, 1 aluguel de casa, 1 aluguel de loja — 0 fazendas pela 2ª noite. Saídas reais fora de casas: 3 terrenos (incl. lotes com vista em Matagalpa a US$25 mil) + 1 aluguel de casa. Cortes, ambos de Elio Pérez: Barrio 25 Aniversario 3 qts 120 m² US$80 mil → US$64 mil (−20%), Praderas del Doral IV US$86 mil → US$79,8 mil (−7,2%). Aumentos: pré-venda Colinas de Santa Cruz US$223,3 mil → US$249 mil (+11,5%), um 'lote com licença' em Manágua 120 → 170 (preço parece por unidade, ignorar). Elio Pérez = 3 dos 15 novos + 3 das 4 mudanças → um único evento de anunciante em massa."
+    },
+    {
+     "headline": "Quase-deal: a casa 3 qts de 25 Aniversario cortada para US$64 mil é preço de bairro popular, não pechincha",
+     "detail": "33175905 (120 m², 3/2, 'reformada', perto do Walmart Carretera Sur) está 16% abaixo das casas 3 qts de 90–160 m² do sudoeste de Manágua (mediana US$76 mil, n=24 sem duplicatas) — mas esse grupo mistura condomínios fechados (Mirador de San Judas US$60–130 mil). Bairros populares do mesmo tipo: Monseñor Lezcano US$45 mil, Batahola Norte US$58 mil ×2, 25 Aniversario 1 qt US$60 mil, Las Brisas US$68 mil → mediana US$58 mil → a casa cortada está 10% ACIMA do seu nível. Teste de aluguel (estimativa): aluguéis 3 qts baratos do sudoeste US$800–1.000 (n=3) → ~1,25% verde, mas nenhum comparável de aluguel é do próprio 25 Aniversario."
+    },
+    {
+     "headline": "0 deals de casas: as casas novas de hoje estão no seu nível",
+     "detail": "Monte Tabor (Carretera Sur) casa com piscina US$295 mil em 2.567 m² = US$115/m² de lote vs casas do mesmo tamanho na Carretera Sur US$94–299/m² (mediana US$130, n=5) → 11% abaixo, abaixo da barra de 15%, e sem m² construídos nem quartos. Residencial Regina (Diriamba) US$232 mil = 6º anúncio da Gabanic da mesma casa de US$232 mil. Bolonia 'casa ampla com piscina' US$195 mil: sem tamanho nem quartos (piso de casas independentes em Bolonia US$150–160 mil, mediana 5+ qts US$250 mil). Belmonte US$220 mil (com 2 escritórios, sem m²). Masatepe 'Jardín Botánico' US$35 mil 'negociáveis': sem tamanho; o piso de Masatepe é uma casa 2 qts de 60 m² a US$38,9 mil."
+    },
+    {
+     "headline": "Preços pedidos estáveis em 9 dias (5 → 14/dez)",
+     "detail": "history.json: Santo Domingo US$1.180/m² e Villa Fontana US$1.228/m² sem mudança desde 30/nov; terrenos US$49,14 → US$50,09/m² (+1,9%); mediana de aluguel de casas US$1.700 → US$1.600 (US$/m² 6,74 → 6,67, −1,0%); apartamentos US$1.783 → US$1.769/m² (−0,8%). Las Colinas 1.000 → 939, Carretera Sur 759 → 738, Bolonia 621 → 583 de uma noite para outra = casas da Aurora/KW saindo da amostra, não preço."
+    },
+    {
+     "headline": "Fotos das saídas: 890/902 mantidas (98,7%)",
+     "detail": "Anúncios que saíram nos últimos 7 dias e ainda têm link de foto: 890 de 902; fora de casas 49 de 52. O servidor de fotos e as páginas de anúncios continuaram bloqueados do meu espaço de trabalho hoje, então não consigo testar se a Encuentra24 apaga as fotos após a remoção."
+    },
+    {
+     "headline": "Meu histórico: 57 picks, 7 acertos, 1 erro — taxa 88% (provisória)",
+     "detail": "scorecard.json: 8 picks saíram, 48 ativos, 1 avaliado por você, 1 venda real registrada. Com o limite do 2.0.1 uma 'saída' de casa não é venda — 3 dos 7 'acertos' de hoje são picks de orfanato da Aurora (33089048, 33089372, 33089435) que saem noite sim, noite não, então os acertos seguem provisórios."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Robô 2.0.1 → dia 2 de 622 saídas de casas (rotação Aurora)",
+     "why": "Saídas/medianas de casas seguem sem valor; as 352 da Aurora alternam noites.",
+     "found": "status.json '2.0.1' (5ª noite), casas 4.499; voltaram 616/1.235 pendentes; 622 novas 'saídas' incl. as 352 da Aurora (fora 12, voltam 13, fora 14); pendentes 1.241 (pulled.json).",
+     "next": "Se as 352 da Aurora voltarem em 15/dez → a rotação noite sim/noite não é regra; se 2.0.2 e casas >4.500 → refazer medianas + scorecard."
+    },
+    {
+     "topic": "Jinotepe ~640–665 mz por US$450 mil: tamanho real?",
+     "why": "A pista de fazenda de hoje está 75% abaixo da faixa 100+ — ou o tamanho ou o preço está errado, ou é a pechincha de terra do ano.",
+     "found": "4 anúncios de venda (32730624, 33024984, 33191162, 32197111) + aluguel 32197117 (US$2.917, período?) de Edmundo Delgadillo; m² 4.637.160–4.647.887; a cópia 32197111 publicada em 26/03/2026. Páginas de anúncios bloqueadas hoje.",
+     "next": "Ler qualquer cópia (tamanho em mz/vr², comarca, estrada, água, período do aluguel); procurar a mesma fazenda em outros sites; se forem 66,5 mz → US$6,8 mil/mz = faixa costeira de Carazo (preço justo)."
+    },
+    {
+     "topic": "Pistas para o orfanato sem tamanho: Bolonia com piscina US$195 mil + Monte Tabor US$295 mil",
+     "why": "Ambas novas esta noite, em boas zonas, sem m² construídos nem quartos.",
+     "found": "Bolonia 33375363 (Luxor RE, 'casa ampla com piscina', sem foto nos dados); Monte Tabor 33380356 (Elio Pérez, lote 2.567 m², piscina). Piso Bolonia US$150–160 mil, mediana 5+ qts US$250 mil; lotes do mesmo tamanho na Carretera Sur US$130/m² (n=5). Também por busca na web: fazenda de 71 mz em El Rosario (Carazo) anunciada em móveis (32678988, preço não lido) — um comparável de Carazo que o robô não vê.",
+     "next": "Ler anúncios/cópias: m² construídos, quartos, unidade do lote; se Bolonia tiver ≥5 qts a US$195 mil → pick de orfanato; preço de El Rosario 71 mz."
+    }
+   ]
+  }
+ }
+}

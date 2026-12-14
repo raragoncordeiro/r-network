@@ -19,3 +19,4 @@
 - 2026-12-07 (The Chief, briefing): 2 days in a row without a scheduled run (Dec 6 + this morning) — cause looks like the scheduler (whole repo silent Sat 12:12 → Mon 09:13 ET), not your instructions. Escalated to R in today's top. If your file is missing at run time again, say so in the hook.
 - 2026-12-08: Issue #23 — R rated 4 Filé Mignon cards: 👍 Playa Maderas cliffside villa; 👎 Granada lakefront land, Aposentillo land, Cosigüina $5M beachfront. Read as: built, livable view homes > raw land.
 - 2026-12-10 · [RUN] #32/#33 (robot ran late, 'run Broker with today's data'): covered by the 7:10 daily run on the fresh Dec 10 data (no duplicate run); answered + closed both.
+- 2026-12-14 · [RUN] #34 (The Chief's 9:13 round, on R's behalf): the scheduled 7:10 ET run did not deliver 2026-12-14.json → manual re-run on the fresh Dec 14 data; overwrote today's file, kept picks history.
