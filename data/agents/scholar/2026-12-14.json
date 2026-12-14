@@ -1,0 +1,741 @@
+{
+ "date": "2026-12-14",
+ "hook": "Hey R, in Matiguás (Nicaragua, dry season) the same Brahman × Brown Swiss cows gave 4.06 L/day in paddocks with 22–30% tree cover vs 3.15 L in near-treeless ones (+0.91 L, ~+29% — inflated by the study order). Plus: forage peanut let 100 kg N/ha do the work of 200 (1,418 vs 1,335 kg LW/ha/yr), and fortnightly dipping added no gain on pasture steers.",
+ "papers": [
+  {
+   "title": "Efecto de la cobertura arbórea sobre el comportamiento animal en fincas ganaderas de doble propósito en Matiguás, Matagalpa, Nicaragua",
+   "authors": "Betancourt K, Ibrahim M, Villanueva C, Vargas B",
+   "year": 2005,
+   "journal": "Livestock Research for Rural Development 17(7)",
+   "lang": "es",
+   "url": "https://lrrd.org/lrrd17/7/beta17081.htm",
+   "open_access": true,
+   "region": "Central America – Nicaragua (Matiguás, Matagalpa)",
+   "climate": "tropical sub-humid, dry season Jan–Apr (1,200–1,800 mm)",
+   "topic": "silvopastoral (tree cover & milk)",
+   "finding": "3 dual-purpose farms, 5 Brahman × Brown Swiss cows each (5–7 yr, 3rd–5th month of lactation), 0.6 AU/ha, Río Bulbul basin 200–400 m. Cows spent 7 days in paddocks with high tree cover (22–30%) and then 7 days in low cover (0–7%); behaviour watched 08:00–15:00 on 2–4 April (high) and 13–15 April (low). Milk 4.06 ± 1.09 vs 3.15 ± 1.05 L/cow (Table 5, P<0.01; paper: 22.4% difference = 0.91/4.06). Grazing time 22.15 vs 17.50% of the day (P<0.01); rectal temperature 38.39 vs 38.46 °C (NS). No costs or income.",
+   "simple": "Same cows, Nicaraguan dry season: in paddocks with 22–30% tree cover they grazed more and gave 4.06 L/day vs 3.15 L in nearly treeless paddocks (+0.91 L, +29%). Only 15 cows, high cover always first, 11 days apart.",
+   "analogy": "Like a worker who takes his lunch under a mango tree: less heat, more appetite, more output — same worker, same pay.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk per cow, dry season, Matiguás (Nicaragua)",
+    "labels": [
+     "High tree cover 22–30%",
+     "Low tree cover 0–7%"
+    ],
+    "values": [
+     4.06,
+     3.15
+    ],
+    "unit": "L/cow/day",
+    "highlight": 0,
+    "note": "Table 5, 15 cows, P<0.01; order not crossed"
+   },
+   "apply": {
+    "finca": "Leave and plant trees (guácimo, genízaro, laurel) to reach ~25% cover in the paddocks your milking cows use in March–May at Aposentillo; protect natural regeneration when clearing.",
+    "dairy": "+0.9 L/cow/day for ~120 dry days ≈ 110 L/cow/season more milk for the plant (estimate from the paper's number).",
+    "broker": "Farms with 20–30% tree cover in paddocks are worth more for dairy in the Pacific/central dry zone — check cover on any farm R evaluates.",
+    "msc": "Before-after design: low cover was always measured 11 days later in a drying season — time and treatment are mixed."
+   },
+   "links": [
+    "Agrees with Silva 2023 (Florida): shade helped crossbred cows (Brangus) — here Brahman × Brown Swiss milking cows.",
+    "Same direction as Rodrigues 2010 (Brazil, +2.33 kg milk with cooling) but from free trees instead of fans; cheaper than the irrigated Leucaena SSP of Estrada López 2018."
+   ],
+   "quiz": [
+    {
+     "q": "How much more milk per cow per day did high tree cover give?",
+     "options": [
+      "+0.2 L",
+      "+0.91 L",
+      "+3 L"
+     ],
+     "a": 1
+    },
+    {
+     "q": "At an estimated US$0.40/L, 50 cows × 120 dry days × 0.9 L is worth about…",
+     "options": [
+      "~US$2,160 a season",
+      "~US$216",
+      "~US$21,600"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why is the +29% probably too high?",
+     "options": [
+      "Low cover was measured 11 days later as the dry season got worse",
+      "The cows were Holstein",
+      "It was the rainy season"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Milking cows in paddocks with 22–30% tree cover instead of 0–7%",
+    "result": "+0.91 L milk/cow/day (4.06 vs 3.15 L, +29%); grazing time 22% vs 17.5% of the day",
+    "cost": "Trees from natural regeneration ≈ low; ~US$0.36/cow/day extra milk at US$0.40/L (estimate)",
+    "confidence": "low — 15 cows, 3 farms, 3 days, order not crossed (time confounded)"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "It's Nicaragua, Brahman × Brown Swiss, dry season — the closest match to Aposentillo yet. Keeping trees costs little; just plant/keep them away from milking-cow lanes' mud. In La Cruz shade matters less."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: not a crossover — every cow went high cover first, low cover 11 days later, deeper into the dry season, so part of the 0.91 L drop is the drying pasture and lactation stage, not the trees. 15 cows, 3 days. Body temperature did not differ, so the mechanism (more grazing) is plausible but unproven.",
+   "transfer": "high",
+   "trial": "Aposentillo, March: split milking cows into 2 groups of 10; one in a paddock with ≥25% tree cover, one in open paddock, swap after 14 d (crossover); record liters per cow daily."
+  },
+  {
+   "title": "Desempenho animal em pastagem de coastcross consorciado ou não com Arachis pintoi com ou sem nitrogênio",
+   "authors": "Lenzi A, Cecato U, Machado Filho LCP, Gasparino E, Roma CFC, Barbero LM, Limão VA",
+   "year": 2009,
+   "journal": "Agropecuária Técnica 30(2):61–68",
+   "lang": "pt",
+   "url": "https://periodicos.ufpb.br/index.php/at/article/download/3183/3159/6853",
+   "open_access": true,
+   "region": "Brazil – South (Paranavaí, NW Paraná)",
+   "climate": "subtropical humid (Cfa), sandy soil",
+   "topic": "soils & forages (legume vs N fertilizer)",
+   "finding": "Coastcross grass with forage peanut (Arachis pintoi) at 0 or 100 kg N/ha/yr vs coastcross alone with 200 kg N/ha/yr vs mix + 200 kg N (ammonium nitrate, 4 splits). Continuous put-and-take stocking at 17 cm, crossbred heifers (Red Angus × Limousin × Nelore, 162 kg), Jul 2004–Jun 2005, 2 blocks, 8 paddocks of ~0.66 ha. Annual gain per ha 993 / 1,418 / 1,335 / 1,489 kg LW (Table 3: mix 0N / mix 100N / grass 200N / mix 200N); only mix-200N > mix-0N (Tukey 5%). ADG 479 / 627 / 611 / 607 g/d (Table 1; mix-100N > mix-0N). Stocking 3.1 / 3.5 / 3.5 / 3.9 AU/ha (Table 2). Legume share only in a figure (axis 0–25%), no numbers in text. No costs.",
+   "simple": "Grass + forage peanut with half the nitrogen (100 kg N/ha) gave 1,418 kg live weight per ha a year — same as grass alone with 200 kg N (1,335). The legume saved ~100 kg N/ha. Zero N: 993 kg/ha.",
+   "analogy": "Like putting a small solar panel on the house: it doesn't run everything, but it lets you cut the power bill in half.",
+   "chart": {
+    "type": "bars",
+    "title": "Live-weight gain per hectare per year",
+    "labels": [
+     "Grass + peanut, 0 N",
+     "Grass + peanut, 100 N",
+     "Grass alone, 200 N",
+     "Grass + peanut, 200 N"
+    ],
+    "values": [
+     993,
+     1418,
+     1335,
+     1489
+    ],
+    "unit": "kg LW/ha/yr",
+    "highlight": 1,
+    "note": "Table 3; only 0 N vs 200 N mix differ (Tukey 5%), 2 blocks"
+   },
+   "apply": {
+    "finca": "La Cruz (wet, all-year growth): sow Arachis pintoi strips into the best-drained paddocks and halve urea there; at Aposentillo the peanut won't stay green in the dry season.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Put-and-take stocking: gain/ha mostly reflects how many animals the paddock carried; only 2 blocks, 1 year."
+   },
+   "links": [
+    "Builds on da Silva 2026 (N on Brachiaria: 514 → 769 kg/ha with 90 kg N): the legume can stand in for about half of that N.",
+    "Agrees with Machado & Sales 2020 (Acre, B. humidicola + Arachis): stocking the same, castrated steers +37% ADG — but legume only ~6% of the sward there."
+   ],
+   "quiz": [
+    {
+     "q": "How much nitrogen did the forage peanut save while keeping ~1,350–1,400 kg LW/ha/yr?",
+     "options": [
+      "~25 kg N/ha",
+      "~100 kg N/ha",
+      "~300 kg N/ha"
+     ],
+     "a": 1
+    },
+    {
+     "q": "With the legume and zero nitrogen, gain per ha was about…",
+     "options": [
+      "993 kg/ha (−30% vs 200 N mix)",
+      "1,489 kg/ha",
+      "500 kg/ha"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which farm suits forage peanut best?",
+     "options": [
+      "Aposentillo (long dry season)",
+      "La Cruz (rain most of the year)",
+      "Neither — it needs frost"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Forage peanut mixed into the grass + 100 kg N/ha instead of 200 kg N/ha",
+    "result": "1,418 vs 1,335 kg LW/ha/yr (same, NS); ADG 627 vs 611 g/d",
+    "cost": "Saves ~100 kg N/ha ≈ 217 kg urea ≈ US$110–150/ha/yr (estimate); Arachis establishment not reported",
+    "confidence": "low-medium — 2 blocks, 1 year, legume % not reported, no costs"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz: humid, Arachis persists in wet tropics — test it in 1–2 paddocks. Aposentillo: 5–6 dry months, peanut goes dormant; skip or only near irrigation."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: 2 blocks and 1 year; differences between 100 N mix and 200 N grass are not significant either way — 'equal' is all you can say. Coastcross, sandy soil, frost-free but cool winter in Paraná; legume % unknown, so the N saving may come from the 100 N, not the peanut.",
+   "transfer": "medium",
+   "trial": "La Cruz: 2 similar paddocks; one with Arachis strips (stolons/seed) + half the usual urea, one grass + full urea; graze both by grass height; weigh a tester group every 60 d for a year; record urea bought."
+  },
+  {
+   "title": "Growth performance, carcass characteristics and meat quality of Nguni, Bonsmara and Angus steers raised on natural pasture",
+   "authors": "Muchenje V",
+   "year": 2007,
+   "journal": "PhD thesis, University of Fort Hare (Chapter 3: tick susceptibility)",
+   "lang": "en",
+   "url": "https://core.ac.uk/download/145051664.pdf",
+   "open_access": true,
+   "region": "South Africa – Eastern Cape",
+   "climate": "subtropical, summer rain",
+   "topic": "animal health (ticks) × breed",
+   "finding": "Nguni, Bonsmara and Angus weaners (~7 months) on unsupplemented natural pasture at the University of Fort Hare farm until slaughter at ~18 months; part of each breed dipped every 2 weeks (deltamethrin spray race), part never dipped. Nguni had the lowest tick load and Angus the highest (P<0.05; counts only in figures). ADG did not differ by breed or dipping (NS): non-dipped vs dipped 197 vs 210 (Nguni), 241 vs 220 (Bonsmara), 205 vs 178 g/d (Angus) (Table 3.1). Warm carcass non-dipped: Bonsmara 142, Angus 129, Nguni 111 kg; dressing 53.8 vs 50.3%. Groups unbalanced (Angus 6 + 8). No costs.",
+   "simple": "Dipping every 2 weeks did not make steers grow faster on natural pasture (~200 g/day either way). Nguni carried the fewest ticks, but undipped Bonsmara still gave the biggest carcass: 142 vs 111 kg (+28%). Few Angus (6–8), no statistics on dipping costs.",
+   "analogy": "Like a truck that never gets a flat tire but carries a smaller load: tick resistance is nice, but you get paid by the kilo.",
+   "chart": {
+    "type": "bars",
+    "title": "Warm carcass weight, steers on natural pasture (not dipped vs dipped)",
+    "labels": [
+     "Nguni not dipped",
+     "Nguni dipped",
+     "Bonsmara not dipped",
+     "Bonsmara dipped",
+     "Angus not dipped",
+     "Angus dipped"
+    ],
+    "values": [
+     111,
+     116,
+     142,
+     135,
+     129,
+     123
+    ],
+    "unit": "kg carcass",
+    "highlight": 2,
+    "note": "Table 3.1, least-square means; ADG NS"
+   },
+   "apply": {
+    "finca": "Don't dip by calendar: on pasture-only cattle growing ~200 g/d, fortnightly dipping bought no extra kg. Pick adapted composite genetics for carcass, treat by tick counts.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Unbalanced design (Angus n=6 dipped-free); tick-borne disease not measured; slow growth may hide tick losses."
+   },
+   "links": [
+    "Clashes in size with Castañeda 2021 (Veracruz): −34 g per tick per 28 d — but there ticks were counted per animal with no treatment arm; here a real dip vs no-dip comparison found nothing.",
+    "Agrees with Pyoos 2020: Bonsmara is the heavier adapted breed (218 vs 185 kg weaning vs Nguni)."
+   ],
+   "quiz": [
+    {
+     "q": "Fortnightly dipping changed Bonsmara steer ADG from 241 g/d to…",
+     "options": [
+      "220 g/d (no real gain)",
+      "400 g/d",
+      "600 g/d"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Undipped Bonsmara vs Nguni carcass: how many extra kg?",
+     "options": [
+      "+5 kg",
+      "+31 kg",
+      "+80 kg"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the cheaper tick plan for R's growing steers?",
+     "options": [
+      "Dip every 2 weeks all year",
+      "Count ticks and treat above a threshold",
+      "Never look at ticks"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Stop calendar dipping (every 2 weeks) on pasture steers; choose adapted composite breed",
+    "result": "No ADG loss without dipping (NS); Bonsmara +31 kg carcass vs Nguni",
+    "cost": "Saves ~26 dips/yr per animal (acaricide + labour; not reported — estimate US$5–15/head/yr)",
+    "confidence": "low-medium — thesis, unbalanced small groups, ADG ~200 g/d, tick-borne diseases not measured"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz has heavier tick pressure and babesia/anaplasma; don't drop treatment blindly — move from calendar to count-based treatment. Aposentillo dry season: low ticks, easiest place to cut dips."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: animals grew only ~0.2 kg/d on unsupplemented sourveld — at that pace ticks can't cost much; on better grass (or with R's faster crossbreds) the loss per tick shows up. Angus groups had 6 and 8 steers. And tick fever (not measured) kills; that's the real reason to control ticks in La Cruz.",
+   "transfer": "medium",
+   "trial": "La Cruz steers: 2 groups of 15; one dipped by calendar, one treated only when one-side count >30 ticks; weigh every 28 d for 6 months; log acaricide liters, labour and any tick-fever case."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Dairy plant — milk hygiene (bacteria count, cooling time) → cheese yield and price, Central America (ES)",
+   "why": "R is building a dairy company; no paper yet links raw-milk quality at the farm to kg of cheese per 100 L.",
+   "found": "Candidates found by search (not opened): Zamorano thesis repository PDFs and a core.ac.uk Central American dairy document.",
+   "next": "Keep total bacteria count, hours to cooling, cheese yield (kg/100 L), price premium.",
+   "sources": [
+    {
+     "t": "Zamorano bdigital (candidate)",
+     "u": "https://bdigital.zamorano.edu/bitstreams/d9cc0048-d1c1-4f8c-b282-5595b861e8b3/download"
+    },
+    {
+     "t": "core.ac.uk 132680208 (candidate)",
+     "u": "https://core.ac.uk/download/132680208.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Texas (1 paper) — Bos indicus-cross replacement heifers: early-life nutrition → age at puberty, first-calf pregnancy (EN)",
+   "why": "R keeps his own heifers; heifer age at first calving is a big cost lever with Brahman blood.",
+   "found": "Candidates found by search (not opened): Texas A&M AgriLife news on nutritional strategies to time puberty in Bos indicus heifers; UF/IFAS RNS 2020 Cardoso paper.",
+   "next": "Keep age at puberty (days), ADG target, % pregnant as heifers, feed cost.",
+   "sources": [
+    {
+     "t": "Texas A&M Animal Science news (candidate)",
+     "u": "https://animalscience.tamu.edu/department-updates/beef-cattle-researchers-explore-nutritional-strategies-to-time-puberty-in-replacement-heifers"
+    },
+    {
+     "t": "UF/IFAS RNS 2020 Cardoso (candidate)",
+     "u": "https://animal.ifas.ufl.edu/media/animalifasufledu/dairy-website/pdf/rns2020/11.-Cardoso.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Argentina (2 papers) — winter protein supplementation of weaned calves/steers on dry grass: ADG with vs without, cost per kg (ES)",
+   "why": "Argentina's dry winter on low-quality grass is the same problem as Aposentillo's dry season.",
+   "found": "Candidates found by search (not opened): UNNE Rev Vet article on winter protein supplementation; INTA RTA note on yearling supplementation strategies.",
+   "next": "Keep ADG with/without, supplement kg/d and type, cost per extra kg.",
+   "sources": [
+    {
+     "t": "UNNE Revista Veterinaria 1919 (candidate)",
+     "u": "https://revistas.unne.edu.ar/index.php/vet/article/download/1919/1670"
+    },
+    {
+     "t": "INTA RTA recría (candidate)",
+     "u": "https://www.argentina.gob.ar/inta/cr-buenosaires-norte/revista-de-tecnologia-agropecuaria-rta/evaluacion-productiva-de-novillitos-en-recria-con-diferentes-estrategias-de-suplementacion-al"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en Matiguás (Nicaragua, época seca) las mismas vacas Brahman × Pardo Suizo dieron 4,06 L/día en potreros con 22–30% de árboles vs 3,15 L en potreros casi pelados (+0,91 L, ~+29% — inflado por el orden del estudio). Además: el maní forrajero hizo que 100 kg N/ha rindieran como 200 (1.418 vs 1.335 kg PV/ha/año), y bañar cada 2 semanas no sumó ganancia en novillos a pasto.",
+   "papers": [
+    {
+     "finding": "3 fincas de doble propósito, 5 vacas Brahman × Pardo Suizo por finca (5–7 años, 3.er–5.º mes de lactancia), 0,6 UA/ha, cuenca del río Bulbul 200–400 m. Las vacas pasaron 7 días en potreros con cobertura arbórea alta (22–30%) y luego 7 días en cobertura baja (0–7%); comportamiento observado 08:00–15:00 el 2–4 de abril (alta) y el 13–15 de abril (baja). Leche 4,06 ± 1,09 vs 3,15 ± 1,05 L/vaca (Cuadro 5, P<0,01; el paper reporta 22,4% = 0,91/4,06). Tiempo de pastoreo 22,15 vs 17,50% del día (P<0,01); temperatura rectal 38,39 vs 38,46 °C (NS). Sin costos ni ingresos.",
+     "simple": "Mismas vacas, verano nicaragüense: en potreros con 22–30% de árboles pastaron más y dieron 4,06 L/día vs 3,15 L en potreros casi pelados (+0,91 L, +29%). Solo 15 vacas, siempre primero el potrero con árboles, 11 días de diferencia.",
+     "analogy": "Como el trabajador que almuerza bajo un palo de mango: menos calor, más apetito, más rinde — mismo trabajador, mismo salario.",
+     "chart": {
+      "title": "Leche por vaca, época seca, Matiguás (Nicaragua)",
+      "labels": [
+       "Cobertura alta 22–30%",
+       "Cobertura baja 0–7%"
+      ]
+     },
+     "apply": {
+      "finca": "Deja y siembra árboles (guácimo, genízaro, laurel) hasta ~25% de cobertura en los potreros de las vacas de ordeño de marzo–mayo en Aposentillo; protege la regeneración natural al chapear.",
+      "dairy": "+0,9 L/vaca/día por ~120 días secos ≈ 110 L/vaca/temporada más para la planta (estimado con el número del paper).",
+      "broker": "Fincas con 20–30% de cobertura arbórea valen más para lechería en la zona seca del Pacífico/centro — revisa la cobertura en cualquier finca que evalúes.",
+      "msc": "Diseño antes-después: la cobertura baja siempre se midió 11 días después en un verano que avanzaba — tiempo y tratamiento se mezclan."
+     },
+     "links": [
+      "Coincide con Silva 2023 (Florida): la sombra ayudó a vacas cruzadas (Brangus) — aquí vacas de ordeño Brahman × Pardo Suizo.",
+      "Misma dirección que Rodrigues 2010 (Brasil, +2,33 kg leche con enfriamiento) pero con árboles gratis en vez de ventiladores; más barato que el SSP de Leucaena con riego de Estrada López 2018."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta leche más por vaca al día dio la cobertura arbórea alta?",
+       "options": [
+        "+0,2 L",
+        "+0,91 L",
+        "+3 L"
+       ],
+       "a": 1
+      },
+      {
+       "q": "A un estimado de US$0,40/L, 50 vacas × 120 días secos × 0,9 L valen cerca de…",
+       "options": [
+        "~US$2.160 por temporada",
+        "~US$216",
+        "~US$21.600"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Por qué el +29% probablemente está inflado?",
+       "options": [
+        "La cobertura baja se midió 11 días después, con el verano más duro",
+        "Las vacas eran Holstein",
+        "Era época lluviosa"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Vacas de ordeño en potreros con 22–30% de cobertura arbórea en vez de 0–7%",
+      "result": "+0,91 L leche/vaca/día (4,06 vs 3,15 L, +29%); pastoreo 22% vs 17,5% del día",
+      "cost": "Árboles de regeneración natural ≈ bajo costo; ~US$0,36/vaca/día de leche extra a US$0,40/L (estimado)",
+      "confidence": "baja — 15 vacas, 3 fincas, 3 días, orden no cruzado (tiempo confundido)"
+     },
+     "nicaragua": {
+      "why": "Es Nicaragua, Brahman × Pardo Suizo, época seca — lo más parecido a Aposentillo hasta ahora. Mantener árboles cuesta poco. En La Cruz la sombra importa menos."
+     }
+    },
+    {
+     "finding": "Coastcross con maní forrajero (Arachis pintoi) a 0 o 100 kg N/ha/año vs coastcross sola con 200 kg N/ha/año vs mezcla + 200 kg N (nitrato de amonio, 4 aplicaciones). Pastoreo continuo con carga variable a 17 cm, novillas cruzadas (Red Angus × Limousin × Nelore, 162 kg), jul 2004–jun 2005, 2 bloques, 8 potreros de ~0,66 ha. Ganancia anual por ha 993 / 1.418 / 1.335 / 1.489 kg PV (Tabla 3: mezcla 0N / mezcla 100N / gramínea 200N / mezcla 200N); solo mezcla-200N > mezcla-0N (Tukey 5%). GMD 479 / 627 / 611 / 607 g/d (Tabla 1). Carga 3,1 / 3,5 / 3,5 / 3,9 UA/ha (Tabla 2). % de leguminosa solo en figura (eje 0–25%). Sin costos.",
+     "simple": "Pasto + maní forrajero con la mitad del nitrógeno (100 kg N/ha) dio 1.418 kg de peso vivo por ha al año — igual que el pasto solo con 200 kg N (1.335). La leguminosa ahorró ~100 kg N/ha. Sin N bajó a 993 kg/ha.",
+     "analogy": "Como poner un panel solar pequeño en la casa: no mueve todo, pero te deja pagar la mitad de la luz.",
+     "chart": {
+      "title": "Ganancia de peso vivo por hectárea al año",
+      "labels": [
+       "Pasto + maní, 0 N",
+       "Pasto + maní, 100 N",
+       "Pasto solo, 200 N",
+       "Pasto + maní, 200 N"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz (húmeda, crece todo el año): siembra franjas de Arachis pintoi en los potreros mejor drenados y baja la urea a la mitad ahí; en Aposentillo el maní no aguanta verde el verano.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Carga variable: la ganancia/ha refleja sobre todo cuántos animales cargó el potrero; solo 2 bloques, 1 año."
+     },
+     "links": [
+      "Se apoya en da Silva 2026 (N en Brachiaria: 514 → 769 kg/ha con 90 kg N): la leguminosa puede reemplazar cerca de la mitad de ese N.",
+      "Coincide con Machado & Sales 2020 (Acre, B. humidicola + Arachis): misma carga, novillos castrados +37% GMD — pero allí la leguminosa era solo ~6% del pasto."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto nitrógeno ahorró el maní forrajero manteniendo ~1.350–1.400 kg PV/ha/año?",
+       "options": [
+        "~25 kg N/ha",
+        "~100 kg N/ha",
+        "~300 kg N/ha"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Con leguminosa y cero nitrógeno, la ganancia por ha fue cerca de…",
+       "options": [
+        "993 kg/ha (−30% vs mezcla con 200 N)",
+        "1.489 kg/ha",
+        "500 kg/ha"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué finca le sirve más al maní forrajero?",
+       "options": [
+        "Aposentillo (verano largo)",
+        "La Cruz (llueve casi todo el año)",
+        "Ninguna — necesita heladas"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Maní forrajero en el pasto + 100 kg N/ha en vez de 200 kg N/ha",
+      "result": "1.418 vs 1.335 kg PV/ha/año (igual, NS); GMD 627 vs 611 g/d",
+      "cost": "Ahorra ~100 kg N/ha ≈ 217 kg de urea ≈ US$110–150/ha/año (estimado); establecimiento del Arachis no reportado",
+      "confidence": "baja-media — 2 bloques, 1 año, % de leguminosa no reportado, sin costos"
+     },
+     "nicaragua": {
+      "why": "La Cruz: húmeda, el Arachis persiste en trópico húmedo — pruébalo en 1–2 potreros. Aposentillo: 5–6 meses secos, el maní se duerme; sáltalo o solo cerca del riego."
+     }
+    },
+    {
+     "finding": "Novillos Nguni, Bonsmara y Angus destetados (~7 meses) en pasto natural sin suplemento en la finca de la Universidad de Fort Hare hasta faena a ~18 meses; parte de cada raza bañada cada 2 semanas (deltametrina, manga de aspersión), parte nunca. Nguni tuvo la menor carga de garrapatas y Angus la mayor (P<0,05; conteos solo en figuras). GMD sin diferencias por raza ni baño (NS): sin baño vs bañados 197 vs 210 (Nguni), 241 vs 220 (Bonsmara), 205 vs 178 g/d (Angus) (Tabla 3.1). Canal caliente sin baño: Bonsmara 142, Angus 129, Nguni 111 kg; rendimiento 53,8 vs 50,3%. Grupos desbalanceados (Angus 6 + 8). Sin costos.",
+     "simple": "Bañar cada 2 semanas no hizo crecer más a los novillos en pasto natural (~200 g/día igual). El Nguni cargó menos garrapatas, pero el Bonsmara sin bañar igual dio la canal más grande: 142 vs 111 kg (+28%). Pocos Angus (6–8).",
+     "analogy": "Como un camión que nunca pincha pero carga menos: la resistencia a garrapatas está bien, pero te pagan por kilo.",
+     "chart": {
+      "title": "Peso de canal caliente, novillos en pasto natural (sin baño vs bañados)",
+      "labels": [
+       "Nguni sin baño",
+       "Nguni bañado",
+       "Bonsmara sin baño",
+       "Bonsmara bañado",
+       "Angus sin baño",
+       "Angus bañado"
+      ]
+     },
+     "apply": {
+      "finca": "No bañes por calendario: en novillos a puro pasto que ganan ~200 g/d, bañar cada 2 semanas no compró ni un kilo. Elige genética compuesta adaptada (tipo Bonsmara) por la canal y trata por conteo de garrapatas.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Diseño desbalanceado (Angus n=6 sin baño); no se midieron hemoparásitos; el crecimiento lento puede esconder pérdidas por garrapata."
+     },
+     "links": [
+      "Choca en tamaño con Castañeda 2021 (Veracruz): −34 g por garrapata cada 28 d — pero allí se contaron garrapatas sin grupo tratado; aquí una comparación real baño vs sin baño no encontró nada.",
+      "Coincide con Pyoos 2020: el Bonsmara es la raza adaptada más pesada (218 vs 185 kg al destete vs Nguni)."
+     ],
+     "quiz": [
+      {
+       "q": "Bañar cada 2 semanas cambió la GMD del Bonsmara de 241 g/d a…",
+       "options": [
+        "220 g/d (sin ganancia real)",
+        "400 g/d",
+        "600 g/d"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Canal de Bonsmara sin baño vs Nguni: ¿cuántos kg más?",
+       "options": [
+        "+5 kg",
+        "+31 kg",
+        "+80 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuál es el plan de garrapatas más barato para tus novillos?",
+       "options": [
+        "Bañar cada 2 semanas todo el año",
+        "Contar garrapatas y tratar sobre un umbral",
+        "No mirar nunca las garrapatas"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Dejar de bañar por calendario (cada 2 semanas) a novillos en pasto; elegir raza compuesta adaptada",
+      "result": "Sin pérdida de GMD sin baño (NS); Bonsmara +31 kg de canal vs Nguni",
+      "cost": "Ahorra ~26 baños/año por animal (garrapaticida + mano de obra; no reportado — estimado US$5–15/cabeza/año)",
+      "confidence": "baja-media — tesis, grupos chicos y desbalanceados, GMD ~200 g/d, sin medir hemoparásitos"
+     },
+     "nicaragua": {
+      "why": "La Cruz tiene más garrapata y babesia/anaplasma; no quites el control a ciegas — pasa de calendario a tratar por conteo. Aposentillo en verano: pocas garrapatas, el lugar más fácil para recortar baños."
+     }
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Planta lechera — higiene de la leche (recuento bacteriano, tiempo de enfriamiento) → rendimiento quesero y precio, Centroamérica (ES)",
+     "why": "R está armando una empresa láctea; aún no hay paper que ligue la calidad de la leche en finca con kg de queso por 100 L.",
+     "found": "Candidatos encontrados (sin abrir): tesis de Zamorano y un documento lácteo centroamericano en core.ac.uk.",
+     "next": "Guardar recuento bacteriano, horas hasta enfriar, rendimiento quesero (kg/100 L), premio de precio."
+    },
+    {
+     "topic": "Texas (1 paper) — novillas de reemplazo cruzadas Bos indicus: nutrición temprana → edad a la pubertad, preñez de novillas (EN)",
+     "why": "R cría sus propias novillas; la edad al primer parto con sangre Brahman es una gran palanca de costo.",
+     "found": "Candidatos encontrados (sin abrir): nota de Texas A&M AgriLife sobre nutrición para adelantar la pubertad en novillas Bos indicus; paper de Cardoso RNS 2020 (UF/IFAS).",
+     "next": "Guardar edad a la pubertad (días), GMD meta, % preñadas como novillas, costo de alimento."
+    },
+    {
+     "topic": "Argentina (2 papers) — suplementación proteica invernal de terneros/novillos en pasto seco: GMD con vs sin, costo por kg (ES)",
+     "why": "El invierno seco argentino sobre pasto pobre es el mismo problema que el verano de Aposentillo.",
+     "found": "Candidatos encontrados (sin abrir): artículo de Rev. Veterinaria UNNE sobre suplementación proteica invernal; nota INTA RTA sobre recría.",
+     "next": "Guardar GMD con/sin, kg/d y tipo de suplemento, costo por kg extra."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, em Matiguás (Nicarágua, época seca) as mesmas vacas Brahman × Pardo-Suíço deram 4,06 L/dia em piquetes com 22–30% de árvores vs 3,15 L em piquetes quase sem árvores (+0,91 L, ~+29% — inflado pela ordem do estudo). Além disso: o amendoim forrageiro fez 100 kg N/ha render como 200 (1.418 vs 1.335 kg PV/ha/ano), e banhar a cada 2 semanas não somou ganho em novilhos a pasto.",
+   "papers": [
+    {
+     "finding": "3 fazendas de dupla aptidão, 5 vacas Brahman × Pardo-Suíço por fazenda (5–7 anos, 3.º–5.º mês de lactação), 0,6 UA/ha, bacia do rio Bulbul 200–400 m. As vacas ficaram 7 dias em piquetes com cobertura arbórea alta (22–30%) e depois 7 dias em cobertura baixa (0–7%); comportamento observado 08:00–15:00 em 2–4 de abril (alta) e 13–15 de abril (baixa). Leite 4,06 ± 1,09 vs 3,15 ± 1,05 L/vaca (Quadro 5, P<0,01; o artigo cita 22,4% = 0,91/4,06). Tempo de pastejo 22,15 vs 17,50% do dia (P<0,01); temperatura retal 38,39 vs 38,46 °C (NS). Sem custos nem receita.",
+     "simple": "Mesmas vacas, seca na Nicarágua: em piquetes com 22–30% de árvores pastaram mais e deram 4,06 L/dia vs 3,15 L em piquetes quase sem árvores (+0,91 L, +29%). Só 15 vacas, sempre primeiro o piquete com árvores, 11 dias de diferença.",
+     "analogy": "Como o trabalhador que almoça debaixo de uma mangueira: menos calor, mais apetite, mais rendimento — mesmo trabalhador, mesmo salário.",
+     "chart": {
+      "title": "Leite por vaca, época seca, Matiguás (Nicarágua)",
+      "labels": [
+       "Cobertura alta 22–30%",
+       "Cobertura baixa 0–7%"
+      ]
+     },
+     "apply": {
+      "finca": "Mantenha e plante árvores (guácimo, genízaro, louro) até ~25% de cobertura nos piquetes das vacas em lactação de março–maio em Aposentillo; proteja a regeneração natural na roçada.",
+      "dairy": "+0,9 L/vaca/dia por ~120 dias secos ≈ 110 L/vaca/temporada a mais para a planta (estimativa com o número do artigo).",
+      "broker": "Fazendas com 20–30% de cobertura arbórea valem mais para leite na zona seca do Pacífico/centro — confira a cobertura em qualquer fazenda que você avaliar.",
+      "msc": "Desenho antes-depois: a cobertura baixa sempre foi medida 11 dias depois numa seca que avançava — tempo e tratamento se misturam."
+     },
+     "links": [
+      "Concorda com Silva 2023 (Flórida): a sombra ajudou vacas cruzadas (Brangus) — aqui vacas em lactação Brahman × Pardo-Suíço.",
+      "Mesma direção que Rodrigues 2010 (Brasil, +2,33 kg de leite com resfriamento) mas com árvores grátis em vez de ventiladores; mais barato que o SSP de Leucena irrigado de Estrada López 2018."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto leite a mais por vaca por dia deu a cobertura arbórea alta?",
+       "options": [
+        "+0,2 L",
+        "+0,91 L",
+        "+3 L"
+       ],
+       "a": 1
+      },
+      {
+       "q": "A uma estimativa de US$0,40/L, 50 vacas × 120 dias secos × 0,9 L valem cerca de…",
+       "options": [
+        "~US$2.160 por temporada",
+        "~US$216",
+        "~US$21.600"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Por que o +29% provavelmente está inflado?",
+       "options": [
+        "A cobertura baixa foi medida 11 dias depois, com a seca mais forte",
+        "As vacas eram Holandesas",
+        "Era época de chuva"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Vacas em lactação em piquetes com 22–30% de cobertura arbórea em vez de 0–7%",
+      "result": "+0,91 L leite/vaca/dia (4,06 vs 3,15 L, +29%); pastejo 22% vs 17,5% do dia",
+      "cost": "Árvores de regeneração natural ≈ baixo custo; ~US$0,36/vaca/dia de leite extra a US$0,40/L (estimativa)",
+      "confidence": "baixa — 15 vacas, 3 fazendas, 3 dias, ordem não cruzada (tempo confundido)"
+     },
+     "nicaragua": {
+      "why": "É Nicarágua, Brahman × Pardo-Suíço, época seca — o mais parecido com Aposentillo até agora. Manter árvores custa pouco. Em La Cruz a sombra importa menos."
+     }
+    },
+    {
+     "finding": "Coastcross com amendoim forrageiro (Arachis pintoi) a 0 ou 100 kg N/ha/ano vs coastcross solteira com 200 kg N/ha/ano vs consórcio + 200 kg N (nitrato de amônio, 4 parcelas). Lotação contínua com carga variável a 17 cm, novilhas cruzadas (Red Angus × Limousin × Nelore, 162 kg), jul 2004–jun 2005, 2 blocos, 8 piquetes de ~0,66 ha. Ganho anual por ha 993 / 1.418 / 1.335 / 1.489 kg PV (Tabela 3: consórcio 0N / consórcio 100N / gramínea 200N / consórcio 200N); só consórcio-200N > consórcio-0N (Tukey 5%). GMD 479 / 627 / 611 / 607 g/d (Tabela 1). Lotação 3,1 / 3,5 / 3,5 / 3,9 UA/ha (Tabela 2). % de leguminosa só em figura (eixo 0–25%). Sem custos.",
+     "simple": "Capim + amendoim forrageiro com metade do nitrogênio (100 kg N/ha) deu 1.418 kg de peso vivo por ha por ano — igual ao capim solteiro com 200 kg N (1.335). A leguminosa economizou ~100 kg N/ha. Sem N caiu para 993 kg/ha.",
+     "analogy": "Como pôr um painel solar pequeno na casa: não move tudo, mas deixa você pagar metade da conta de luz.",
+     "chart": {
+      "title": "Ganho de peso vivo por hectare por ano",
+      "labels": [
+       "Capim + amendoim, 0 N",
+       "Capim + amendoim, 100 N",
+       "Capim solteiro, 200 N",
+       "Capim + amendoim, 200 N"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz (úmida, cresce o ano todo): plante faixas de Arachis pintoi nos piquetes mais drenados e corte a ureia pela metade ali; em Aposentillo o amendoim não fica verde na seca.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Carga variável: o ganho/ha reflete sobretudo quantos animais o piquete suportou; só 2 blocos, 1 ano."
+     },
+     "links": [
+      "Apoia-se em da Silva 2026 (N em Brachiaria: 514 → 769 kg/ha com 90 kg N): a leguminosa pode substituir cerca de metade desse N.",
+      "Concorda com Machado & Sales 2020 (Acre, B. humidicola + Arachis): mesma lotação, novilhos castrados +37% GMD — mas lá a leguminosa era só ~6% do pasto."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto nitrogênio o amendoim forrageiro economizou mantendo ~1.350–1.400 kg PV/ha/ano?",
+       "options": [
+        "~25 kg N/ha",
+        "~100 kg N/ha",
+        "~300 kg N/ha"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Com leguminosa e zero nitrogênio, o ganho por ha foi cerca de…",
+       "options": [
+        "993 kg/ha (−30% vs consórcio com 200 N)",
+        "1.489 kg/ha",
+        "500 kg/ha"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Qual fazenda combina mais com o amendoim forrageiro?",
+       "options": [
+        "Aposentillo (seca longa)",
+        "La Cruz (chove quase o ano todo)",
+        "Nenhuma — precisa de geada"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Amendoim forrageiro no pasto + 100 kg N/ha em vez de 200 kg N/ha",
+      "result": "1.418 vs 1.335 kg PV/ha/ano (igual, NS); GMD 627 vs 611 g/d",
+      "cost": "Economiza ~100 kg N/ha ≈ 217 kg de ureia ≈ US$110–150/ha/ano (estimativa); implantação do Arachis não informada",
+      "confidence": "baixa-média — 2 blocos, 1 ano, % de leguminosa não informado, sem custos"
+     },
+     "nicaragua": {
+      "why": "La Cruz: úmida, o Arachis persiste no trópico úmido — teste em 1–2 piquetes. Aposentillo: 5–6 meses secos, o amendoim dorme; pule ou só perto da irrigação."
+     }
+    },
+    {
+     "finding": "Novilhos Nguni, Bonsmara e Angus desmamados (~7 meses) em pasto nativo sem suplemento na fazenda da Universidade de Fort Hare até o abate a ~18 meses; parte de cada raça banhada a cada 2 semanas (deltametrina, brete de aspersão), parte nunca. Nguni teve a menor carga de carrapatos e Angus a maior (P<0,05; contagens só em figuras). GMD sem diferença por raça nem banho (NS): sem banho vs banhados 197 vs 210 (Nguni), 241 vs 220 (Bonsmara), 205 vs 178 g/d (Angus) (Tabela 3.1). Carcaça quente sem banho: Bonsmara 142, Angus 129, Nguni 111 kg; rendimento 53,8 vs 50,3%. Grupos desbalanceados (Angus 6 + 8). Sem custos.",
+     "simple": "Banhar a cada 2 semanas não fez os novilhos crescerem mais em pasto nativo (~200 g/dia igual). O Nguni teve menos carrapatos, mas o Bonsmara sem banho ainda deu a maior carcaça: 142 vs 111 kg (+28%). Poucos Angus (6–8).",
+     "analogy": "Como um caminhão que nunca fura pneu mas carrega menos: resistência a carrapato é bom, mas você recebe por quilo.",
+     "chart": {
+      "title": "Peso de carcaça quente, novilhos em pasto nativo (sem banho vs banhados)",
+      "labels": [
+       "Nguni sem banho",
+       "Nguni banhado",
+       "Bonsmara sem banho",
+       "Bonsmara banhado",
+       "Angus sem banho",
+       "Angus banhado"
+      ]
+     },
+     "apply": {
+      "finca": "Não banhe por calendário: em novilhos só a pasto ganhando ~200 g/d, banhar a cada 2 semanas não rendeu um quilo. Escolha genética composta adaptada (tipo Bonsmara) pela carcaça e trate por contagem de carrapatos.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Desenho desbalanceado (Angus n=6 sem banho); tristeza parasitária não medida; o crescimento lento pode esconder perdas por carrapato."
+     },
+     "links": [
+      "Choca no tamanho com Castañeda 2021 (Veracruz): −34 g por carrapato a cada 28 d — mas lá só se contaram carrapatos, sem grupo tratado; aqui uma comparação real banho vs sem banho não achou nada.",
+      "Concorda com Pyoos 2020: o Bonsmara é a raça adaptada mais pesada (218 vs 185 kg ao desmame vs Nguni)."
+     ],
+     "quiz": [
+      {
+       "q": "Banhar a cada 2 semanas mudou a GMD do Bonsmara de 241 g/d para…",
+       "options": [
+        "220 g/d (sem ganho real)",
+        "400 g/d",
+        "600 g/d"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Carcaça do Bonsmara sem banho vs Nguni: quantos kg a mais?",
+       "options": [
+        "+5 kg",
+        "+31 kg",
+        "+80 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Qual é o plano de carrapato mais barato para seus novilhos?",
+       "options": [
+        "Banhar a cada 2 semanas o ano todo",
+        "Contar carrapatos e tratar acima de um limite",
+        "Nunca olhar os carrapatos"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Parar de banhar por calendário (a cada 2 semanas) novilhos a pasto; escolher raça composta adaptada",
+      "result": "Sem perda de GMD sem banho (NS); Bonsmara +31 kg de carcaça vs Nguni",
+      "cost": "Economiza ~26 banhos/ano por animal (carrapaticida + mão de obra; não informado — estimativa US$5–15/cabeça/ano)",
+      "confidence": "baixa-média — tese, grupos pequenos e desbalanceados, GMD ~200 g/d, tristeza parasitária não medida"
+     },
+     "nicaragua": {
+      "why": "La Cruz tem mais carrapato e babesia/anaplasma; não tire o controle às cegas — passe do calendário para tratar por contagem. Aposentillo na seca: poucos carrapatos, o lugar mais fácil para cortar banhos."
+     }
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Planta de laticínios — higiene do leite (contagem bacteriana, tempo de resfriamento) → rendimento de queijo e preço, América Central (ES)",
+     "why": "R está montando uma empresa de laticínios; ainda não há artigo ligando a qualidade do leite na fazenda a kg de queijo por 100 L.",
+     "found": "Candidatos encontrados (não abertos): teses do Zamorano e um documento de laticínios centro-americano no core.ac.uk.",
+     "next": "Guardar contagem bacteriana, horas até resfriar, rendimento de queijo (kg/100 L), prêmio de preço."
+    },
+    {
+     "topic": "Texas (1 artigo) — novilhas de reposição cruzadas Bos indicus: nutrição precoce → idade à puberdade, prenhez de novilhas (EN)",
+     "why": "R cria suas próprias novilhas; a idade ao primeiro parto com sangue Brahman é uma grande alavanca de custo.",
+     "found": "Candidatos encontrados (não abertos): nota da Texas A&M AgriLife sobre nutrição para antecipar a puberdade em novilhas Bos indicus; artigo de Cardoso RNS 2020 (UF/IFAS).",
+     "next": "Guardar idade à puberdade (dias), GMD meta, % prenhes como novilhas, custo de alimento."
+    },
+    {
+     "topic": "Argentina (2 artigos) — suplementação proteica de inverno de bezerros/novilhos em pasto seco: GMD com vs sem, custo por kg (ES)",
+     "why": "O inverno seco argentino em pasto pobre é o mesmo problema da seca de Aposentillo.",
+     "found": "Candidatos encontrados (não abertos): artigo da Rev. Veterinaria UNNE sobre suplementação proteica de inverno; nota INTA RTA sobre recria.",
+     "next": "Guardar GMD com/sem, kg/d e tipo de suplemento, custo por kg extra."
+    }
+   ]
+  }
+ }
+}

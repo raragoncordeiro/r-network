@@ -20,3 +20,4 @@
 - 2026-12-11: No open [Scholar] issues or ratings today; scheduled run on time.
 - 2026-12-12: No open [Scholar] issues or ratings today; scheduled run on time.
 - 2026-12-13: No open [Scholar] issues or ratings today; scheduled run on time.
+- 2026-12-14: [RUN] #35 (opened by The Chief, ronda 9:13) — the scheduled 7:40 ET run did not deliver today's file; R's order executed as a manual run: today's normal 3 papers (Nicaragua tree cover, Arachis vs N, ticks × breed). No [Scholar] ratings issue open.
