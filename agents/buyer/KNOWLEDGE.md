@@ -11,7 +11,9 @@
 - Leche: last farm-gate data C$57/galón Pacífico (Divergentes, 6 feb 2026). Nothing newer online.
 - 2026-12-10: Bolsagro WebFetch failed (permission not answered in unattended run) — not a site block; retry next run. Brownfield Dec 4 URL also failed that way.
 - Not Nicaraguan: agricolaelgranjero.com (El Granjero S.A., Guatemala, prices in quetzales) — ignore for NI prices.
-- Brent settle: thelibraryestate.com daily 'Futures & Options — Market Report' cites Reuters settles.
+- Brent settle: thelibraryestate.com daily 'Futures & Options — Market Report' cites Reuters settles. Also mlq.ai news (cites Reuters, gives Brent+WTI settles and prior-week settle) — used 2026-12-14.
+- MIFIC weekly report comes out Monday afternoon (Canal 4 ~3:45 pm): a Monday-morning run only gets the previous Monday's prices. Canal 4 7 dic: maíz 10.47, frijol rojo 31.27 'sin cambio' (conflicts with 30.47 published 30 nov — source inconsistency). Radio Nicaragua dated the same report 8 dic.
+- 2026-12-14: Bolsagro ganado page opened on retry after a WebSearch surfaced the URL; pages 58/59/60 failed (permission timeout). Chontaleña still 26 nov (no 3 or 10 dic sale posted). Bolsagro spells 'Novillos de repasto'; we keep 'de repaso' as series id.
 ## Supplier directory (businesses only)
 - GuiagroNicaragua, Ciudad Sandino — granos y harinas (maíz, sorgo, soya, harina de soya, maní). WhatsApp (505) 8379-4267, ventas@guiagronicaragua.com
 - Disagro Nicaragua — sal mineralizada 4/6/8%. +505 2249-1640
