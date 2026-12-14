@@ -1,0 +1,590 @@
+{
+ "id": "2026-12-14",
+ "date": "2026-12-14",
+ "week": 3,
+ "theme": "Tropical furniture",
+ "title": "The shelf that won't sag, mould or fall: 60 cm spans, a glued front strip, an open back and two brackets into solid wall",
+ "hook": "Hey Ricardo, a shelf's sag grows with the span to the 4th power — stretch 60 cm to 90 cm and it sags ~5× more (our math, JLC formula), and humid air keeps it creeping. Build with supports every ≤60 cm, a glued hardwood front strip, an open back 2–3 cm off the wall, and two steel L-brackets into a column or grout-filled block before anything goes on it.",
+ "hotspots": [
+  "shelving",
+  "storage",
+  "seismic"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "Sag is a 4th-power game — and the tropics keep it creeping",
+   "text": "The furniture-maker's limit is 0.02 in of sag per foot — 1.7 mm per metre (WoodBin Sagulator). The eye notices about 1/32 in per foot, and wood 'will sag an additional 50% over time' (WoodBin). Full bookshelves carry 20–40 lb per running foot (≈30–60 kg/m); library shelving is designed for 35 lb/ft; Popular Woodworking says up to 50 lb/ft. WoodBin's rules of thumb (same total load): cut the span by one-fifth and stiffness doubles; double the span and sag goes ×8; double the thickness and sag drops to ⅛; double the depth and it halves. Load books along the shelf (load per metre) and it is worse: doubling the span gives ×16 (our math, L⁴). With JLC's beam formula (d = 5wL⁴/384EI, load per metre), going from 60 to 90 cm multiplies sag by (1.5)⁴ ≈ 5 (our math). Humidity makes it worse: poplar LVL loaded at 15% of breaking load and cycled from 42% to 89% RH sagged to 2.6× its first deflection after one wet cycle, and more than 6× at 35% load (Li & Huang 2019). That is a lab test on LVL, not your cedro — but the direction is clear: on the Caribbean side, design with extra margin (estimate).",
+   "sources": [
+    {
+     "t": "WoodBin — The Sagulator (target 0.02 in/ft = 1.7 mm/m; +50% sag over time; books 20–40 lb/ft)",
+     "u": "https://woodbin.com/calcs/sagulator/"
+    },
+    {
+     "t": "Fine Woodworking — Engineer shelves with the Sagulator (span/thickness rules)",
+     "u": "https://www.finewoodworking.com/2007/01/05/engineer-shelves-with-the-sagulator"
+    },
+    {
+     "t": "Li & Huang 2019, BioResources 14(4) — creep of poplar LVL under 42–89% RH cycles",
+     "u": "https://bioresources.cnr.ncsu.edu/resources/creep-behavior-of-laminated-veneer-lumber-from-poplar-under-cyclic-humidity-changes/"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Short spans + a glued front strip: the cheapest stiffness there is",
+   "text": "JLC (Hyman 1995) at 35 lb/ft: max span for a 1×8 softwood board is 27 in (~69 cm), ¾ in plywood 26 in (~66 cm), ¾ in particleboard only 18 in (~46 cm). A 1×¾ in front apron lengthens the allowed span 50–75%; a back support adds ~25%. Popular Woodworking: plywood is 'only about half as rigid as the average hardwood', particleboard and MDF about one-quarter; 7/8 in is ~36% stronger than 3/4 in; a solid-wood edge made a particleboard shelf hold four times the weight. So the rule for R's houses: 2 cm (¾ in) solid heartwood boards, uprights or brackets every ≤60 cm for books, dishes and tools (≤45–50 cm on the Caribbean side, per our Skeptic — estimate), and a 2 × 4 cm hardwood strip glued and pinned on edge under the front. For light things (towels, baskets) the strip lets you go to ~80–90 cm (JLC +50–75%, applied — estimate). Fixed shelves (screwed or in a dado) are stiffer than loose ones (Popular Woodworking).",
+   "roi": {
+    "cost": "One 2×4 cm strip per shelf + glue + a few brass/stainless pins — offcuts from the same board; ~20 min per shelf (estimate)",
+    "result": "Allowed span +50–75% (JLC) or the same span with a fraction of the sag; no visible belly after the first wet season",
+    "avoid": "the bowed 'smile' shelf, dishes sliding to the middle, re-building shelving in year 3",
+    "standout": 3,
+    "verdict": "Always do it — every shelf, both sites"
+   },
+   "sources": [
+    {
+     "t": "JLC (Hyman 1995) — Down with sagging shelves (max spans at 35 lb/ft; apron +50–75%)",
+     "u": "https://www.jlconline.com/wp-content/uploads/sites/4/1995/practical-engineering-down-with-sagging-shelves-tcm96-1152873.pdf"
+    },
+    {
+     "t": "Popular Woodworking (Caspar 2022) — Build stronger, sag-proof shelves",
+     "u": "https://www.popularwoodworking.com/techniques/aw-extra-3614-stronger-shelves/"
+    },
+    {
+     "t": "WoodBin — Shelf sag measurements (edged shelves vs calculator)",
+     "u": "https://woodbin.com/ref/shelf-sag-measurements/"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Two brackets into SOLID wall — the earthquake rule for anything taller than it is deep",
+   "text": "Seattle's homeowner retrofit guide: fix L- or Z-brackets to the case and the wall after pre-drilling; #8 (or larger) wood screws into the case; into a wood stud wall 3 in #8 screws in the studs; into masonry '3” long, #8 (or larger) screws with plastic anchors, or 3/16” diameter (or larger) masonry screws'. Add 'ledge barriers' (lips) of wood, metal or plastic and 'place heavy items on lower shelves'. FLASH (2025): screws must go 'not just the wall, but the studs behind it too', clear heavy things off the top, tie adjacent cases together, keep big furniture away from exits. CPSC credits its Anchor It! campaign with a 'nearly 50-percent decline' in US tip-over injuries and deaths. Nicaragua twist (our Skeptic): a screw in the thin face shell of a hollow concrete block can pull out in a jolt — anchor into the concrete column (castillo), the bond beam (viga corona) or a grout-filled cell. Near the beach use stainless 316 or hot-dip galvanized brackets and screws; zinc-plated rusts fast in salt air.",
+   "roi": {
+    "cost": "2 steel brackets + 4 masonry screws/anchors per tall unit ≈ US$5–10 (estimate; 15×20 cm bracket S/6.30 each at Sodimac Perú as regional reference); 316 stainless costs more",
+    "result": "A full 1.8 m case stays standing in a quake instead of falling on a child or blocking the door",
+    "avoid": "injury, broken dishes and tiles, a blocked exit; CPSC links anchoring to ~50% fewer tip-over injuries/deaths in the US",
+    "standout": 2,
+    "verdict": "Non-negotiable for every tall unit, both sites"
+   },
+   "sources": [
+    {
+     "t": "Seattle SDART — A Homeowner's Guide to Nonstructural Earthquake Retrofit (bookcases, Fig. 5)",
+     "u": "https://www.seattle.gov/documents/departments/sdci/permits/homeownersguidenonstructuralearthquakeretrofit.pdf"
+    },
+    {
+     "t": "FLASH (2025) — Secure bookcases and heavy furniture factsheet",
+     "u": "https://flash.org/earthquake-strong/wp-content/uploads/11/2025/05/5-16-25-Secure-Bookcases-and-Heavy-Furniture-Factsheet-Final.pdf"
+    },
+    {
+     "t": "CPSC (2025) — Anchor It! campaign marks 10 years (~50% decline in tip-over injuries/deaths)",
+     "u": "https://www.cpsc.gov/Newsroom/News-Releases/2025/CPSC-AnchorIt-Campaign-Marks-10-Years-Fewer-Furniture-Tip-Overs-Lead-to-Safer-American-Households"
+    },
+    {
+     "t": "Sodimac Perú — Soporte repisa 15×20 (regional price reference)",
+     "u": "https://www.sodimac.com.pe/sodimac-pe/category/cat1339008/Soporte-fijo-acero-15x20-cm-blanco"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "The closed closet on the outside wall — the mould box",
+   "text": "Green Building Advisor (Bailes 2026): in humid-climate airtight homes closets 'can grow mold' when closed. The 2024 IRC fix: a door undercut of at least 1.5 in (38 mm) or a louvered door / transfer grille of at least 30 in² (~194 cm²) net free area. NDSU Extension: closets on exterior walls are mould-prone — keep stored things off the outside wall so air circulates; boxed items stay damp. Translation for R: no sealed plywood backs against the outer block wall. Open-backed shelves standing 2–3 cm off the wall (estimate), slatted shelves for linen, louvered doors or a curtain, and nothing stored in cardboard. And seal every face of the board (end grain too) so it doesn't drink the room (our Skeptic).",
+   "sources": [
+    {
+     "t": "Green Building Advisor (Bailes 2026) — A closet needs to breathe",
+     "u": "https://www.greenbuildingadvisor.com/article/a-closet-needs-to-breathe"
+    },
+    {
+     "t": "NDSU Extension — Care required in closets and storage areas to prevent mold growth",
+     "u": "https://www.ndsu.edu/agriculture/extension/care-required-closets-and-storage-areas-prevent-mold-growth"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "Philippines: the banggéra — a slatted shelf that dries itself",
+   "text": "Old Philippine houses (bahay kubo, bahay na bato) have a banggéra: 'a counter space made of slatted wood that protrudes from the kitchen or dining room to the back lawn' (Wikipedia). Cups dry upside-down on wooden sticks, plates sit between the slats, and the clay water jar (tapáyan) sits at one end. Steal the idea for R's outdoor kitchen: a slatted, open-air dish shelf under the eave where water drips straight through. This is tradition, not lab evidence — but it is the same physics as our slatted beds and tables: air and drainage beat sealing.",
+   "sources": [
+    {
+     "t": "Wikipedia — Banggéra (Philippine slatted kitchen counter)",
+     "u": "https://en.wikipedia.org/wiki/Bangg%C3%A9ra"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Treated pine or laurel boards on steel 15×20 cm brackets, supports every 45–50 cm, front strip glued on, 2 brackets into a column. ~US$10–20 per metre of shelf (estimate).",
+  "smart": "2 cm heartwood (cedro, teak) open-backed unit, uprights every ≤60 cm, fixed shelves in dadoes, 2×4 cm front strips, 1.5–2 cm lips (estimate), two 316/galvanized L-brackets into the castillo or a filled cell. ~US$40–80 per metre (estimate).",
+  "premium": "Built-in masonry niches (block or concrete shelves rendered with lime) for kitchens and worker houses, plus hardwood shelving with louvered doors in bedrooms; R's own hand-painted tiles on the niche backs. Price depends on mason days (estimate, no local quote yet)."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Spans ≤60 cm for heavy loads, open backs off the exterior wall, 316 or hot-dip galvanized brackets near the beach (salt air), anchors into column or filled cell (seismic)."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Year-round ~84–90% RH (estimate, from the Purdue EMC table used in lesson 2026-12-11): spans ≤45–50 cm (extra creep margin, estimate), slatted shelves for linen, louvered doors only, no cardboard storage, seal all faces; masonry niches in kitchens avoid wood creep entirely."
+  }
+ },
+ "safety": "Every unit taller than it is deep gets two steel L-brackets at the top fixed into SOLID wall — a concrete column (castillo), the bond beam (viga corona) or a grout-filled block cell — never just a plastic plug in the thin face of a hollow block, which can pull out in an earthquake (our Skeptic). Pull-test one anchor by hand before trusting the rest. Heavy things on the lowest shelves, lips on upper shelves, nothing heavy on top, and keep tall units away from doors and exits (FLASH, Seattle SDART). Near the sea use 316 stainless or hot-dip galvanized hardware.",
+ "steps": [
+  "Decide the load: books/dishes/tools = heavy (≤60 cm span, ≤45–50 cm on the Caribbean side); linen/baskets = light (up to ~80–90 cm with a front strip, estimate).",
+  "Cut 2 cm heartwood boards; no particleboard or MDF (¼ the stiffness, swells when damp).",
+  "Glue and pin a 2 × 4 cm hardwood strip on edge under the front of each shelf; add a 1.5–2 cm lip on upper shelves (estimate; Seattle SDART just says 'ledge barriers').",
+  "Fix shelves into dadoes or screw them to uprights — fixed shelves are stiffer than loose ones.",
+  "Leave the back open and stand the unit 2–3 cm off exterior walls; seal all faces of every board, end grain too.",
+  "Locate a column, bond beam or grout-filled cell (tap / test-drill); if none, fill the cell with mortar and let it cure.",
+  "Screw two L-brackets at the top: #8+ screws into the case, 3/16 in (≈5 mm) masonry screws or anchors ≥3 in (75 mm) into the wall; pull-test one.",
+  "Load heavy things low; check sag with a straightedge after the first rainy season."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">Shelf that won't sag, mould or fall (front view)</text><rect x=\"14\" y=\"24\" width=\"22\" height=\"180\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"24\" width=\"22\" height=\"22\" fill=\"#d9774a\" opacity=\"0.55\"/><text x=\"25\" y=\"214\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">solid cell</text><line x1=\"36\" y1=\"120\" x2=\"44\" y2=\"120\" stroke=\"#6fbf73\" stroke-width=\"1\"/><text x=\"54\" y=\"123\" fill=\"#6fbf73\" font-size=\"7\">← 2–3 cm</text><rect x=\"44\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"256\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><path d=\"M36 32 L52 32 L52 40\" stroke=\"#d9774a\" stroke-width=\"3\" fill=\"none\"/><text x=\"70\" y=\"24\" fill=\"#d9774a\" font-size=\"7.5\">L-bracket at top into column / filled cell</text><line x1=\"50\" y1=\"62\" x2=\"256\" y2=\"62\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"62\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"58\" x2=\"256\" y2=\"58\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"104\" x2=\"256\" y2=\"104\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"104\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"100\" x2=\"256\" y2=\"100\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"146\" x2=\"256\" y2=\"146\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"146\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"142\" x2=\"256\" y2=\"142\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"188\" x2=\"256\" y2=\"188\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"188\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"184\" x2=\"256\" y2=\"184\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><text x=\"103\" y=\"56\" fill=\"#6fbf73\" font-size=\"7\" text-anchor=\"middle\">lip 1.5–2 cm</text><text x=\"203\" y=\"56\" fill=\"#6fbf73\" font-size=\"7\" text-anchor=\"middle\">front strip glued</text><rect x=\"60\" y=\"168\" width=\"40\" height=\"20\" fill=\"#ecebe4\" opacity=\"0.35\"/><rect x=\"104\" y=\"172\" width=\"40\" height=\"16\" fill=\"#ecebe4\" opacity=\"0.35\"/><text x=\"203\" y=\"182\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">heavy things low</text><line x1=\"50\" y1=\"206\" x2=\"150\" y2=\"206\" stroke=\"#d9774a\" stroke-width=\"1\"/><text x=\"56\" y=\"216\" fill=\"#d9774a\" font-size=\"7.5\">≤60 cm heavy · ≤45–50 cm Caribbean</text><text x=\"270\" y=\"70\" fill=\"#ecebe4\" font-size=\"7.5\">span ×1.5 =</text><text x=\"270\" y=\"82\" fill=\"#ecebe4\" font-size=\"7.5\">sag ×5</text><text x=\"270\" y=\"110\" fill=\"#6fbf73\" font-size=\"7.5\">open back,</text><text x=\"270\" y=\"122\" fill=\"#6fbf73\" font-size=\"7.5\">air behind</text><text x=\"270\" y=\"150\" fill=\"#d9774a\" font-size=\"7.5\">2 brackets,</text><text x=\"270\" y=\"162\" fill=\"#d9774a\" font-size=\"7.5\">316 / galv.</text></svg>",
+ "videos": [
+  {
+   "t": "How to anchor a shelving unit to the wall — safe furniture at home (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=pWM8VVEbIaY"
+  },
+  {
+   "t": "How to make your own shelving unit (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=q0rfK8oBG8s"
+  },
+  {
+   "t": "How to install a shelf with brackets (mão francesa) (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=d8dhy_NDVL8"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Seattle SDART — Homeowner's guide to nonstructural earthquake retrofit",
+   "u": "https://www.seattle.gov/documents/departments/sdci/permits/homeownersguidenonstructuralearthquakeretrofit.pdf"
+  },
+  {
+   "t": "WoodBin — The Sagulator",
+   "u": "https://woodbin.com/calcs/sagulator/"
+  },
+  {
+   "t": "Wikipedia — Banggéra",
+   "u": "https://en.wikipedia.org/wiki/Bangg%C3%A9ra"
+  }
+ ],
+ "crew_es": [
+  "Repisa con carga (platos, libros, herramientas): apoyo cada 60 cm como máximo. En el Caribe, cada 45–50 cm.",
+  "Tabla de madera dura de 2 cm. Nunca aglomerado ni MDF.",
+  "Debajo del frente de cada repisa, pega y clava un listón de 2 × 4 cm parado de canto.",
+  "En las repisas de arriba pon un tope de 1,5–2 cm para que nada se caiga.",
+  "Sin fondo de plywood. Deja el mueble 2–3 cm separado de la pared de afuera. Sella todas las caras, también las puntas.",
+  "Busca la columna, la viga corona o una celda llena. No anclar en bloque hueco solo con taco.",
+  "Dos escuadras arriba, tornillos para concreto de 3/16 pulgada, mínimo 3 pulgadas de largo. Jala una con la mano para probar.",
+  "Lo pesado siempre abajo. Cerca del mar, herraje inoxidable 316 o galvanizado en caliente."
+ ],
+ "materials": [
+  {
+   "name": "Heartwood board 2 cm (cedro, teak, laurel)",
+   "cost": "No Nicaraguan price found yet (estimate needed)",
+   "life": "Decades indoors if kept off damp walls",
+   "use": "Shelves, uprights, front strips"
+  },
+  {
+   "name": "Steel L-bracket 15×20 cm",
+   "cost": "S/6.30 each, S/5.40 from 4 units (Sodimac Perú, regional reference)",
+   "life": "Zinc-plated rusts in salt air; 316 or hot-dip galvanized near the sea",
+   "use": "Wall shelves and anchoring tall units"
+  },
+  {
+   "name": "Masonry screw 3/16 in (≈5 mm) or sleeve anchor, ≥3 in (75 mm)",
+   "cost": "Not priced locally (estimate ~US$0.50–1 each)",
+   "life": "As long as the bracket if same metal",
+   "use": "Fixing brackets into column, bond beam or filled cell"
+  },
+  {
+   "name": "Particleboard / MDF",
+   "cost": "Cheapest board",
+   "life": "Swells and loses strength in humidity",
+   "use": "Avoid for shelves in R's houses"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/3003/2731626112_333f8b3683_b.jpg",
+   "page": "https://www.flickr.com/photos/24454962@N00/2731626112/",
+   "author": "Anette Snarby",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "An open kitchen shelf on wall brackets: everything in view and in the air — the default for R's kitchens, as long as the span stays short."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/08/40/70/8407076_308897b4.jpg",
+   "page": "https://www.geograph.org.uk/photo/8407076",
+   "author": "Katie Roche",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "A working potting shed (Calke Abbey walled garden, UK): plain utility storage in an outbuilding — the kind of room where open, sturdy shelving earns its keep."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg",
+   "author": "Wilfredo R. Rodriguez H. (Wilfredor)",
+   "license": "CC0 1.0 (public domain)",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "caption": "A reconstructed rural house interior from hot northeast Brazil (Cais do Sertão museum): simple furnishings in a hot-climate house — keep storage light and open to the air."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Termite_damage.JPG?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Termite_damage.JPG",
+   "author": "Alton",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "Termite galleries hollowing out wood: shelves that touch a damp wall and are never moved hide this — open backs and a 2–3 cm gap let you see it early."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "How to make your own shelving unit (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=q0rfK8oBG8s"
+  },
+  {
+   "t": "How to anchor a shelving unit to the wall — safe furniture at home (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=pWM8VVEbIaY"
+  },
+  {
+   "t": "How to install a shelf with brackets (mão francesa) (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=d8dhy_NDVL8"
+  },
+  {
+   "t": "How to make wooden shelves, complete step by step (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=4h3O08IWtIE"
+  },
+  {
+   "t": "How to secure your furniture to a wall, easy and cheap",
+   "u": "https://www.youtube.com/watch?v=hWpl5JQMP5A"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Muebles tropicales",
+   "title": "La repisa que no se pandea, no se enmohece ni se cae: luces de 60 cm, un listón frontal pegado, fondo abierto y dos escuadras a pared sólida",
+   "hook": "Ricardo, el pandeo de una repisa crece con la luz a la 4.ª potencia — si estiras 60 cm a 90 cm se pandea ~5× más (nuestro cálculo, fórmula de JLC), y el aire húmedo la sigue doblando. Haz apoyos cada ≤60 cm, un listón frontal de madera dura pegado, el fondo abierto a 2–3 cm de la pared y dos escuadras de acero a una columna o celda rellena antes de ponerle nada encima.",
+   "segments": [
+    {
+     "title": "El pandeo es un juego de 4.ª potencia — y el trópico lo sigue aumentando",
+     "text": "El límite de los ebanistas es 0,02 pulgadas de pandeo por pie — 1,7 mm por metro (WoodBin Sagulator). El ojo nota cerca de 1/32 de pulgada por pie, y la madera 'se pandea un 50% adicional con el tiempo' (WoodBin). Un librero lleno carga 20–40 lb por pie lineal (≈30–60 kg/m); las bibliotecas diseñan con 35 lb/pie; Popular Woodworking dice hasta 50 lb/pie. Las reglas de WoodBin (misma carga total): reduce la luz un quinto y la rigidez se duplica; duplica la luz y el pandeo va ×8; duplica el grosor y baja a ⅛; duplica la profundidad y se reduce a la mitad. Si cargas libros a lo largo (carga por metro) es peor: duplicar la luz da ×16 (nuestro cálculo, L⁴). Con la fórmula de viga de JLC (d = 5wL⁴/384EI, carga por metro), pasar de 60 a 90 cm multiplica el pandeo por (1,5)⁴ ≈ 5 (nuestro cálculo). La humedad lo empeora: LVL de álamo cargado al 15% de su carga de rotura y ciclado entre 42% y 89% de HR se pandeó 2,6× su deflexión inicial tras un ciclo húmedo, y más de 6× al 35% de carga (Li y Huang 2019). Es un ensayo de laboratorio en LVL, no en tu cedro — pero la dirección es clara: en el lado Caribe diseña con margen extra (estimado)."
+    },
+    {
+     "title": "Luces cortas + listón frontal pegado: la rigidez más barata que existe",
+     "text": "JLC (Hyman 1995) a 35 lb/pie: luz máxima de una tabla de pino 1×8 = 27 pulg (~69 cm), plywood de ¾ = 26 pulg (~66 cm), aglomerado de ¾ solo 18 pulg (~46 cm). Un listón frontal de 1×¾ pulg alarga la luz permitida 50–75%; un apoyo atrás añade ~25%. Popular Woodworking: el plywood es 'solo la mitad de rígido que una madera dura promedio', el aglomerado y el MDF cerca de un cuarto; 7/8 pulg es ~36% más fuerte que 3/4; un canto de madera sólida hizo que una repisa de aglomerado aguantara cuatro veces el peso. La regla para tus casas: tablas de 2 cm (¾ pulg) de duramen, parales o escuadras cada ≤60 cm para libros, platos y herramientas (≤45–50 cm en el Caribe, según nuestro Skeptic — estimado), y un listón de madera dura de 2 × 4 cm pegado y clavado de canto bajo el frente. Para cosas livianas (toallas, canastos) el listón permite llegar a ~80–90 cm (JLC +50–75%, aplicado — estimado). Las repisas fijas (atornilladas o en ranura) son más rígidas que las sueltas (Popular Woodworking).",
+     "roi": {
+      "cost": "Un listón de 2×4 cm por repisa + cola + unos clavos de latón/inoxidable — retazos de la misma tabla; ~20 min por repisa (estimado)",
+      "result": "Luz permitida +50–75% (JLC) o la misma luz con una fracción del pandeo; sin 'barriga' visible tras la primera temporada lluviosa",
+      "avoid": "la repisa en 'sonrisa', los platos resbalando al centro, rehacer la estantería al tercer año",
+      "verdict": "Hazlo siempre — cada repisa, ambos sitios"
+     }
+    },
+    {
+     "title": "Dos escuadras a pared SÓLIDA — la regla sísmica para todo mueble más alto que profundo",
+     "text": "Guía de reforzamiento de Seattle: fija escuadras en L o Z al mueble y a la pared después de pretaladrar; tornillos para madera #8 (o mayores) al mueble; en pared de madera tornillos #8 de 3 pulg a los parales; en mampostería 'tornillos #8 (o mayores) de 3” con tacos plásticos, o tornillos para concreto de 3/16” (o mayores)'. Agrega 'barreras' (topes) de madera, metal o plástico y 'pon lo pesado en las repisas bajas'. FLASH (2025): los tornillos deben entrar 'no solo en la pared, sino en los parales detrás', quita lo pesado de encima, une muebles vecinos entre sí y aleja los muebles grandes de las salidas. La CPSC atribuye a su campaña Anchor It! una 'disminución de casi 50%' en lesiones y muertes por vuelco en EE. UU. El giro nica (nuestro Skeptic): un tornillo en la cara delgada de un bloque hueco puede arrancarse en un sacudón — ancla a la columna de concreto (castillo), a la viga corona o a una celda rellena de concreto. Cerca de la playa usa escuadras y tornillos inoxidables 316 o galvanizados en caliente; el cincado se oxida rápido con el salitre.",
+     "roi": {
+      "cost": "2 escuadras de acero + 4 tornillos/anclas por mueble alto ≈ US$5–10 (estimado; escuadra 15×20 cm a S/6,30 c/u en Sodimac Perú como referencia regional); el inoxidable 316 cuesta más",
+      "result": "Un estante lleno de 1,8 m sigue en pie en un sismo en vez de caer sobre un niño o bloquear la puerta",
+      "avoid": "lesiones, platos y azulejos rotos, una salida bloqueada; la CPSC asocia el anclaje con ~50% menos lesiones/muertes por vuelco en EE. UU.",
+      "verdict": "Innegociable en cada mueble alto, ambos sitios"
+     }
+    },
+    {
+     "title": "El clóset cerrado en la pared exterior — la caja de moho",
+     "text": "Green Building Advisor (Bailes 2026): en casas herméticas de clima húmedo los clósets 'pueden criar moho' cuando están cerrados. La solución del IRC 2024: la puerta despegada del piso al menos 1,5 pulg (38 mm) o una puerta de celosía / rejilla de al menos 30 pulg² (~194 cm²) de área libre. Extensión de NDSU: los clósets en paredes exteriores tienden al moho — guarda las cosas lejos de la pared exterior para que circule el aire; lo guardado en cajas se queda húmedo. Para ti: nada de fondos de plywood sellados contra el bloque exterior. Repisas sin fondo a 2–3 cm de la pared (estimado), repisas de tablillas para la ropa de cama, puertas de celosía o una cortina, y nada guardado en cartón. Y sella todas las caras de la tabla (también la testa) para que no se beba el cuarto (nuestro Skeptic)."
+    },
+    {
+     "title": "Filipinas: la banggéra — una repisa de tablillas que se seca sola",
+     "text": "Las casas antiguas filipinas (bahay kubo, bahay na bato) tienen una banggéra: 'un mostrador de tablillas de madera que sobresale de la cocina o el comedor hacia el patio trasero' (Wikipedia). Las tazas se secan boca abajo en palitos de madera, los platos van entre las tablillas y la tinaja de barro (tapáyan) queda en un extremo. Roba la idea para tu cocina exterior: una repisa de tablillas para platos, al aire, bajo el alero, donde el agua escurre directo. Es tradición, no evidencia de laboratorio — pero es la misma física de nuestras camas y mesas de tablillas: aire y drenaje le ganan a sellar."
+    }
+   ],
+   "tiers": {
+    "cheap": "Tablas de pino tratado o laurel sobre escuadras de acero de 15×20 cm, apoyos cada 45–50 cm, listón frontal pegado, 2 escuadras a una columna. ~US$10–20 por metro de repisa (estimado).",
+    "smart": "Mueble sin fondo de duramen de 2 cm (cedro, teca), parales cada ≤60 cm, repisas fijas en ranuras, listones frontales de 2×4 cm, topes de 1,5–2 cm (estimado), dos escuadras 316/galvanizadas al castillo o a una celda rellena. ~US$40–80 por metro (estimado).",
+    "premium": "Nichos de mampostería empotrados (repisas de bloque o concreto repelladas con cal) en cocinas y casas de trabajadores, más estantería de madera dura con puertas de celosía en los cuartos; tus propios azulejos pintados a mano al fondo de los nichos. El precio depende de los días de albañil (estimado, sin cotización local aún)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Luces ≤60 cm para carga pesada, fondos abiertos lejos de la pared exterior, escuadras 316 o galvanizadas en caliente cerca de la playa (salitre), anclas a columna o celda rellena (sismo)."
+    },
+    "caribbean": {
+     "why": "HR de ~84–90% todo el año (estimado, de la tabla EMC de Purdue usada en la lección 2026-12-11): luces ≤45–50 cm (margen extra por fluencia, estimado), repisas de tablillas para la ropa, solo puertas de celosía, nada en cartón, sellar todas las caras; los nichos de mampostería en cocinas evitan la fluencia de la madera por completo."
+    }
+   },
+   "safety": "Todo mueble más alto que profundo lleva dos escuadras de acero arriba fijadas a pared SÓLIDA — una columna de concreto (castillo), la viga corona o una celda de bloque rellena — nunca solo un taco plástico en la cara delgada de un bloque hueco, que puede arrancarse en un terremoto (nuestro Skeptic). Prueba a mano un ancla tirando de ella antes de confiar en las demás. Lo pesado en las repisas más bajas, topes en las de arriba, nada pesado encima y los muebles altos lejos de puertas y salidas (FLASH, Seattle SDART). Cerca del mar usa herrajes inoxidables 316 o galvanizados en caliente.",
+   "steps": [
+    "Define la carga: libros/platos/herramientas = pesado (luz ≤60 cm, ≤45–50 cm en el Caribe); ropa de cama/canastos = liviano (hasta ~80–90 cm con listón frontal, estimado).",
+    "Corta tablas de duramen de 2 cm; nada de aglomerado ni MDF (¼ de la rigidez, se hinchan con la humedad).",
+    "Pega y clava un listón de madera dura de 2 × 4 cm de canto bajo el frente de cada repisa; agrega un tope de 1,5–2 cm en las repisas de arriba (estimado; la guía de Seattle solo dice 'barreras').",
+    "Fija las repisas en ranuras o atorníllalas a los parales — las fijas son más rígidas que las sueltas.",
+    "Deja el fondo abierto y separa el mueble 2–3 cm de las paredes exteriores; sella todas las caras de cada tabla, también la testa.",
+    "Ubica una columna, viga corona o celda rellena (golpeando / taladrando de prueba); si no hay, rellena la celda con mortero y deja curar.",
+    "Atornilla dos escuadras arriba: tornillos #8+ al mueble, tornillos para concreto de 3/16 pulg (≈5 mm) o anclas de ≥3 pulg (75 mm) a la pared; prueba una tirando.",
+    "Pon lo pesado abajo; revisa el pandeo con una regla después de la primera temporada de lluvias."
+   ],
+   "materials": [
+    {
+     "name": "Tabla de duramen de 2 cm (cedro, teca, laurel)",
+     "cost": "Aún sin precio nicaragüense (falta estimado)",
+     "life": "Décadas adentro si se aleja de paredes húmedas",
+     "use": "Repisas, parales, listones frontales"
+    },
+    {
+     "name": "Escuadra de acero 15×20 cm",
+     "cost": "S/6,30 c/u, S/5,40 desde 4 unidades (Sodimac Perú, referencia regional)",
+     "life": "El cincado se oxida con salitre; 316 o galvanizado en caliente cerca del mar",
+     "use": "Repisas de pared y anclaje de muebles altos"
+    },
+    {
+     "name": "Tornillo para concreto de 3/16 pulg (≈5 mm) o ancla de camisa, ≥3 pulg (75 mm)",
+     "cost": "Sin precio local (estimado ~US$0,50–1 c/u)",
+     "life": "Lo mismo que la escuadra si es el mismo metal",
+     "use": "Fijar escuadras a columna, viga corona o celda rellena"
+    },
+    {
+     "name": "Aglomerado / MDF",
+     "cost": "La tabla más barata",
+     "life": "Se hincha y pierde resistencia con la humedad",
+     "use": "Evitar en repisas de tus casas"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Una repisa abierta de cocina sobre escuadras: todo a la vista y al aire — lo normal para tus cocinas, siempre que la luz sea corta."
+    },
+    {
+     "caption": "Un cobertizo de trabajo (jardín amurallado de Calke Abbey, Reino Unido): almacenamiento utilitario sencillo en un anexo — el tipo de cuarto donde la estantería abierta y robusta se gana su lugar."
+    },
+    {
+     "caption": "Reconstrucción del interior de una casa rural del caluroso nordeste de Brasil (museo Cais do Sertão): muebles sencillos en una casa de clima cálido — guarda poco y al aire."
+    },
+    {
+     "caption": "Galerías de termita vaciando la madera: las repisas pegadas a una pared húmeda que nunca se mueven esconden esto — fondo abierto y 2–3 cm de separación te dejan verlo a tiempo."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Cómo hacer tu propia estantería"
+    },
+    {
+     "t": "Cómo anclar la estantería a la pared — muebles seguros en casa"
+    },
+    {
+     "t": "Cómo instalar una repisa con escuadras (mão francesa) (en portugués)"
+    },
+    {
+     "t": "Cómo hacer repisas de madera, paso a paso completo (en portugués)"
+    },
+    {
+     "t": "Cómo asegurar tus muebles a la pared, fácil y barato (en inglés)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">Repisa que no se pandea, no se enmohece ni se cae (vista frontal)</text><rect x=\"14\" y=\"24\" width=\"22\" height=\"180\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"24\" width=\"22\" height=\"22\" fill=\"#d9774a\" opacity=\"0.55\"/><text x=\"25\" y=\"214\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">celda llena</text><line x1=\"36\" y1=\"120\" x2=\"44\" y2=\"120\" stroke=\"#6fbf73\" stroke-width=\"1\"/><text x=\"54\" y=\"123\" fill=\"#6fbf73\" font-size=\"7\">← 2–3 cm</text><rect x=\"44\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"256\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><path d=\"M36 32 L52 32 L52 40\" stroke=\"#d9774a\" stroke-width=\"3\" fill=\"none\"/><text x=\"70\" y=\"24\" fill=\"#d9774a\" font-size=\"7.5\">Escuadra arriba, a la columna o celda llena</text><line x1=\"50\" y1=\"62\" x2=\"256\" y2=\"62\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"62\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"58\" x2=\"256\" y2=\"58\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"104\" x2=\"256\" y2=\"104\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"104\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"100\" x2=\"256\" y2=\"100\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"146\" x2=\"256\" y2=\"146\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"146\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"142\" x2=\"256\" y2=\"142\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"188\" x2=\"256\" y2=\"188\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"188\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"184\" x2=\"256\" y2=\"184\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><text x=\"103\" y=\"56\" fill=\"#6fbf73\" font-size=\"7\" text-anchor=\"middle\">tope 1,5–2 cm</text><text x=\"203\" y=\"56\" fill=\"#6fbf73\" font-size=\"7\" text-anchor=\"middle\">listón frontal pegado</text><rect x=\"60\" y=\"168\" width=\"40\" height=\"20\" fill=\"#ecebe4\" opacity=\"0.35\"/><rect x=\"104\" y=\"172\" width=\"40\" height=\"16\" fill=\"#ecebe4\" opacity=\"0.35\"/><text x=\"203\" y=\"182\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">lo pesado abajo</text><line x1=\"50\" y1=\"206\" x2=\"150\" y2=\"206\" stroke=\"#d9774a\" stroke-width=\"1\"/><text x=\"56\" y=\"216\" fill=\"#d9774a\" font-size=\"7.5\">≤60 cm carga · ≤45–50 cm Caribe</text><text x=\"270\" y=\"70\" fill=\"#ecebe4\" font-size=\"7.5\">luz ×1,5 =</text><text x=\"270\" y=\"82\" fill=\"#ecebe4\" font-size=\"7.5\">pandeo ×5</text><text x=\"270\" y=\"110\" fill=\"#6fbf73\" font-size=\"7.5\">sin fondo,</text><text x=\"270\" y=\"122\" fill=\"#6fbf73\" font-size=\"7.5\">aire detrás</text><text x=\"270\" y=\"150\" fill=\"#d9774a\" font-size=\"7.5\">2 escuadras,</text><text x=\"270\" y=\"162\" fill=\"#d9774a\" font-size=\"7.5\">316 / galv.</text></svg>"
+  },
+  "pt": {
+   "theme": "Móveis tropicais",
+   "title": "A prateleira que não enverga, não mofa e não cai: vãos de 60 cm, um sarrafo frontal colado, fundo aberto e duas cantoneiras em parede sólida",
+   "hook": "Ricardo, a flecha de uma prateleira cresce com o vão à 4ª potência — estique de 60 para 90 cm e ela enverga ~5× mais (nossa conta, fórmula da JLC), e o ar úmido continua deformando. Faça apoios a cada ≤60 cm, um sarrafo frontal de madeira dura colado, fundo aberto a 2–3 cm da parede e duas cantoneiras de aço numa coluna ou célula grauteada antes de colocar qualquer coisa em cima.",
+   "segments": [
+    {
+     "title": "A flecha é um jogo de 4ª potência — e o trópico continua deformando",
+     "text": "O limite dos marceneiros é 0,02 polegada de flecha por pé — 1,7 mm por metro (WoodBin Sagulator). O olho percebe cerca de 1/32 pol por pé, e a madeira 'enverga mais 50% com o tempo' (WoodBin). Estantes de livros cheias carregam 20–40 lb por pé linear (≈30–60 kg/m); bibliotecas projetam para 35 lb/pé; a Popular Woodworking diz até 50 lb/pé. As regras do WoodBin (mesma carga total): reduza o vão em um quinto e a rigidez dobra; dobre o vão e a flecha vai ×8; dobre a espessura e cai para ⅛; dobre a profundidade e cai à metade. Com livros ao longo da prateleira (carga por metro) é pior: dobrar o vão dá ×16 (nossa conta, L⁴). Com a fórmula de viga da JLC (d = 5wL⁴/384EI, carga por metro), passar de 60 para 90 cm multiplica a flecha por (1,5)⁴ ≈ 5 (nossa conta). A umidade piora: LVL de choupo carregado a 15% da carga de ruptura e ciclado entre 42% e 89% de UR envergou 2,6× a deflexão inicial após um ciclo úmido, e mais de 6× a 35% de carga (Li e Huang 2019). É um ensaio de laboratório em LVL, não no seu cedro — mas a direção é clara: no lado Caribe, projete com margem extra (estimativa)."
+    },
+    {
+     "title": "Vãos curtos + sarrafo frontal colado: a rigidez mais barata que existe",
+     "text": "JLC (Hyman 1995) a 35 lb/pé: vão máximo de uma tábua de pinus 1×8 = 27 pol (~69 cm), compensado de ¾ = 26 pol (~66 cm), aglomerado de ¾ só 18 pol (~46 cm). Um sarrafo frontal de 1×¾ pol aumenta o vão permitido em 50–75%; um apoio atrás soma ~25%. Popular Woodworking: o compensado é 'só metade tão rígido quanto uma madeira dura média', aglomerado e MDF cerca de um quarto; 7/8 pol é ~36% mais resistente que 3/4; uma borda de madeira maciça fez uma prateleira de aglomerado aguentar quatro vezes o peso. A regra para suas casas: tábuas de 2 cm (¾ pol) de cerne, montantes ou cantoneiras a cada ≤60 cm para livros, pratos e ferramentas (≤45–50 cm no Caribe, segundo nosso Skeptic — estimativa), e um sarrafo de madeira dura de 2 × 4 cm colado e pregado de cutelo sob a frente. Para coisas leves (toalhas, cestos) o sarrafo permite chegar a ~80–90 cm (JLC +50–75%, aplicado — estimativa). Prateleiras fixas (parafusadas ou em rasgo) são mais rígidas que as soltas (Popular Woodworking).",
+     "roi": {
+      "cost": "Um sarrafo de 2×4 cm por prateleira + cola + alguns pregos de latão/inox — sobras da mesma tábua; ~20 min por prateleira (estimativa)",
+      "result": "Vão permitido +50–75% (JLC) ou o mesmo vão com uma fração da flecha; sem 'barriga' visível após a primeira estação chuvosa",
+      "avoid": "a prateleira 'sorriso', pratos escorregando para o meio, refazer a estante no terceiro ano",
+      "verdict": "Faça sempre — toda prateleira, os dois terrenos"
+     }
+    },
+    {
+     "title": "Duas cantoneiras em parede SÓLIDA — a regra sísmica para tudo que é mais alto que fundo",
+     "text": "Guia de reforço de Seattle: fixe cantoneiras em L ou Z no móvel e na parede após pré-furar; parafusos para madeira #8 (ou maiores) no móvel; em parede de madeira, parafusos #8 de 3 pol nos montantes; em alvenaria 'parafusos #8 (ou maiores) de 3” com buchas plásticas, ou parafusos para concreto de 3/16” (ou maiores)'. Acrescente 'barreiras' (bordas) de madeira, metal ou plástico e 'coloque os itens pesados nas prateleiras baixas'. FLASH (2025): os parafusos devem entrar 'não só na parede, mas nos montantes atrás', tire o peso de cima, una móveis vizinhos e afaste móveis grandes das saídas. A CPSC atribui à campanha Anchor It! uma 'queda de quase 50%' em lesões e mortes por tombamento nos EUA. O detalhe nicaraguense (nosso Skeptic): um parafuso na face fina de um bloco vazado pode arrancar num tranco — ancore na coluna de concreto (castillo), na cinta de amarração (viga corona) ou numa célula grauteada. Perto da praia use cantoneiras e parafusos inox 316 ou galvanizados a fogo; o zincado enferruja rápido na maresia.",
+     "roi": {
+      "cost": "2 cantoneiras de aço + 4 parafusos/buchas por móvel alto ≈ US$5–10 (estimativa; cantoneira 15×20 cm a S/6,30 cada na Sodimac Peru como referência regional); inox 316 custa mais",
+      "result": "Uma estante cheia de 1,8 m fica de pé num terremoto em vez de cair sobre uma criança ou bloquear a porta",
+      "avoid": "lesões, pratos e azulejos quebrados, uma saída bloqueada; a CPSC liga a ancoragem a ~50% menos lesões/mortes por tombamento nos EUA",
+      "verdict": "Inegociável em todo móvel alto, os dois terrenos"
+     }
+    },
+    {
+     "title": "O armário fechado na parede externa — a caixa de mofo",
+     "text": "Green Building Advisor (Bailes 2026): em casas herméticas de clima úmido os armários 'podem criar mofo' quando fechados. A solução do IRC 2024: porta com folga de pelo menos 1,5 pol (38 mm) no piso ou porta veneziana / grelha de pelo menos 30 pol² (~194 cm²) de área livre. Extensão da NDSU: armários em paredes externas tendem a mofar — guarde as coisas longe da parede externa para o ar circular; o que fica em caixas continua úmido. Para você: nada de fundos de compensado vedados contra o bloco externo. Prateleiras sem fundo a 2–3 cm da parede (estimativa), prateleiras de ripas para roupa de cama, portas venezianas ou uma cortina, e nada guardado em papelão. E sele todas as faces da tábua (o topo também) para ela não beber o quarto (nosso Skeptic)."
+    },
+    {
+     "title": "Filipinas: a banggéra — uma prateleira de ripas que seca sozinha",
+     "text": "As casas antigas filipinas (bahay kubo, bahay na bato) têm uma banggéra: 'um balcão de ripas de madeira que se projeta da cozinha ou sala de jantar para o quintal' (Wikipedia). As xícaras secam de boca para baixo em palitos de madeira, os pratos ficam entre as ripas e o pote de barro (tapáyan) fica numa ponta. Roube a ideia para sua cozinha externa: uma prateleira de ripas para pratos, ao ar livre, sob o beiral, onde a água escorre direto. É tradição, não evidência de laboratório — mas é a mesma física das nossas camas e mesas de ripas: ar e drenagem vencem a vedação."
+    }
+   ],
+   "tiers": {
+    "cheap": "Tábuas de pinus tratado ou louro sobre cantoneiras de aço de 15×20 cm, apoios a cada 45–50 cm, sarrafo frontal colado, 2 cantoneiras numa coluna. ~US$10–20 por metro de prateleira (estimativa).",
+    "smart": "Móvel sem fundo de cerne de 2 cm (cedro, teca), montantes a cada ≤60 cm, prateleiras fixas em rasgos, sarrafos frontais de 2×4 cm, bordas de 1,5–2 cm (estimativa), duas cantoneiras 316/galvanizadas no castillo ou numa célula grauteada. ~US$40–80 por metro (estimativa).",
+    "premium": "Nichos de alvenaria embutidos (prateleiras de bloco ou concreto rebocadas com cal) em cozinhas e casas de trabalhadores, mais estantes de madeira dura com portas venezianas nos quartos; seus próprios azulejos pintados à mão no fundo dos nichos. O preço depende das diárias de pedreiro (estimativa, sem orçamento local ainda)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Vãos ≤60 cm para carga pesada, fundos abertos longe da parede externa, cantoneiras 316 ou galvanizadas a fogo perto da praia (maresia), ancoragem em coluna ou célula grauteada (sismo)."
+    },
+    "caribbean": {
+     "why": "UR de ~84–90% o ano todo (estimativa, da tabela EMC de Purdue usada na lição 2026-12-11): vãos ≤45–50 cm (margem extra de fluência, estimativa), prateleiras de ripas para roupa, só portas venezianas, nada em papelão, selar todas as faces; nichos de alvenaria nas cozinhas evitam a fluência da madeira por completo."
+    }
+   },
+   "safety": "Todo móvel mais alto que fundo leva duas cantoneiras de aço no topo fixadas em parede SÓLIDA — uma coluna de concreto (castillo), a cinta de amarração (viga corona) ou uma célula de bloco grauteada — nunca só uma bucha plástica na face fina de um bloco vazado, que pode arrancar num terremoto (nosso Skeptic). Teste uma ancoragem puxando à mão antes de confiar nas outras. Itens pesados nas prateleiras mais baixas, bordas nas de cima, nada pesado em cima e móveis altos longe de portas e saídas (FLASH, Seattle SDART). Perto do mar use ferragens inox 316 ou galvanizadas a fogo.",
+   "steps": [
+    "Defina a carga: livros/pratos/ferramentas = pesado (vão ≤60 cm, ≤45–50 cm no Caribe); roupa de cama/cestos = leve (até ~80–90 cm com sarrafo frontal, estimativa).",
+    "Corte tábuas de cerne de 2 cm; nada de aglomerado ou MDF (¼ da rigidez, incham com a umidade).",
+    "Cole e pregue um sarrafo de madeira dura de 2 × 4 cm de cutelo sob a frente de cada prateleira; acrescente uma borda de 1,5–2 cm nas prateleiras de cima (estimativa; o guia de Seattle só diz 'barreiras').",
+    "Fixe as prateleiras em rasgos ou parafuse nos montantes — as fixas são mais rígidas que as soltas.",
+    "Deixe o fundo aberto e afaste o móvel 2–3 cm das paredes externas; sele todas as faces de cada tábua, o topo também.",
+    "Localize uma coluna, cinta ou célula grauteada (batendo / furando de teste); se não houver, encha a célula com argamassa e deixe curar.",
+    "Parafuse duas cantoneiras no topo: parafusos #8+ no móvel, parafusos para concreto de 3/16 pol (≈5 mm) ou buchas de ≥3 pol (75 mm) na parede; teste uma puxando.",
+    "Coloque o pesado embaixo; confira a flecha com uma régua depois da primeira estação chuvosa."
+   ],
+   "materials": [
+    {
+     "name": "Tábua de cerne de 2 cm (cedro, teca, louro)",
+     "cost": "Ainda sem preço nicaraguense (estimativa pendente)",
+     "life": "Décadas em interiores se afastada de paredes úmidas",
+     "use": "Prateleiras, montantes, sarrafos frontais"
+    },
+    {
+     "name": "Cantoneira de aço 15×20 cm",
+     "cost": "S/6,30 cada, S/5,40 a partir de 4 unidades (Sodimac Peru, referência regional)",
+     "life": "O zincado enferruja na maresia; 316 ou galvanizado a fogo perto do mar",
+     "use": "Prateleiras de parede e ancoragem de móveis altos"
+    },
+    {
+     "name": "Parafuso para concreto de 3/16 pol (≈5 mm) ou bucha de camisa, ≥3 pol (75 mm)",
+     "cost": "Sem preço local (estimativa ~US$0,50–1 cada)",
+     "life": "O mesmo da cantoneira se for do mesmo metal",
+     "use": "Fixar cantoneiras em coluna, cinta ou célula grauteada"
+    },
+    {
+     "name": "Aglomerado / MDF",
+     "cost": "A tábua mais barata",
+     "life": "Incha e perde resistência com a umidade",
+     "use": "Evitar em prateleiras das suas casas"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Uma prateleira aberta de cozinha sobre cantoneiras: tudo à vista e ao ar — o padrão para suas cozinhas, desde que o vão seja curto."
+    },
+    {
+     "caption": "Um galpão de trabalho (jardim murado de Calke Abbey, Reino Unido): armazenamento utilitário simples num anexo — o tipo de cômodo onde a estante aberta e robusta se paga."
+    },
+    {
+     "caption": "Reconstrução do interior de uma casa rural do quente Nordeste brasileiro (museu Cais do Sertão): móveis simples numa casa de clima quente — guarde pouco e ao ar."
+    },
+    {
+     "caption": "Galerias de cupim esvaziando a madeira: prateleiras encostadas numa parede úmida que nunca são movidas escondem isso — fundo aberto e 2–3 cm de folga deixam você ver cedo."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Como fazer sua própria estante (em espanhol)"
+    },
+    {
+     "t": "Como ancorar a estante na parede — móveis seguros em casa (em espanhol)"
+    },
+    {
+     "t": "Como fazer instalação de prateleira com mão francesa"
+    },
+    {
+     "t": "Como fazer prateleiras de madeira (passo a passo completo)"
+    },
+    {
+     "t": "Como prender seus móveis na parede, fácil e barato (em inglês)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"180\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\">Prateleira que não enverga, não mofa e não cai (vista frontal)</text><rect x=\"14\" y=\"24\" width=\"22\" height=\"180\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"24\" width=\"22\" height=\"22\" fill=\"#d9774a\" opacity=\"0.55\"/><text x=\"25\" y=\"214\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">célula cheia</text><line x1=\"36\" y1=\"120\" x2=\"44\" y2=\"120\" stroke=\"#6fbf73\" stroke-width=\"1\"/><text x=\"54\" y=\"123\" fill=\"#6fbf73\" font-size=\"7\">← 2–3 cm</text><rect x=\"44\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><rect x=\"256\" y=\"30\" width=\"6\" height=\"170\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><path d=\"M36 32 L52 32 L52 40\" stroke=\"#d9774a\" stroke-width=\"3\" fill=\"none\"/><text x=\"70\" y=\"24\" fill=\"#d9774a\" font-size=\"7.5\">Cantoneira no topo, na coluna ou célula grauteada</text><line x1=\"50\" y1=\"62\" x2=\"256\" y2=\"62\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"62\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"58\" x2=\"256\" y2=\"58\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"104\" x2=\"256\" y2=\"104\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"104\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"100\" x2=\"256\" y2=\"100\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"146\" x2=\"256\" y2=\"146\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"146\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"142\" x2=\"256\" y2=\"142\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><line x1=\"50\" y1=\"188\" x2=\"256\" y2=\"188\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"188\" width=\"206\" height=\"4\" fill=\"#6fbf73\" opacity=\"0.5\"/><line x1=\"50\" y1=\"184\" x2=\"256\" y2=\"184\" stroke=\"#6fbf73\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><text x=\"103\" y=\"56\" fill=\"#6fbf73\" font-size=\"7\" text-anchor=\"middle\">borda 1,5–2 cm</text><text x=\"203\" y=\"56\" fill=\"#6fbf73\" font-size=\"7\" text-anchor=\"middle\">sarrafo frontal colado</text><rect x=\"60\" y=\"168\" width=\"40\" height=\"20\" fill=\"#ecebe4\" opacity=\"0.35\"/><rect x=\"104\" y=\"172\" width=\"40\" height=\"16\" fill=\"#ecebe4\" opacity=\"0.35\"/><text x=\"203\" y=\"182\" fill=\"#ecebe4\" font-size=\"7.5\" text-anchor=\"middle\">o pesado embaixo</text><line x1=\"50\" y1=\"206\" x2=\"150\" y2=\"206\" stroke=\"#d9774a\" stroke-width=\"1\"/><text x=\"56\" y=\"216\" fill=\"#d9774a\" font-size=\"7.5\">≤60 cm carga · ≤45–50 cm Caribe</text><text x=\"270\" y=\"70\" fill=\"#ecebe4\" font-size=\"7.5\">vão ×1,5 =</text><text x=\"270\" y=\"82\" fill=\"#ecebe4\" font-size=\"7.5\">flecha ×5</text><text x=\"270\" y=\"110\" fill=\"#6fbf73\" font-size=\"7.5\">fundo aberto,</text><text x=\"270\" y=\"122\" fill=\"#6fbf73\" font-size=\"7.5\">ar atrás</text><text x=\"270\" y=\"150\" fill=\"#d9774a\" font-size=\"7.5\">2 cantoneiras,</text><text x=\"270\" y=\"162\" fill=\"#d9774a\" font-size=\"7.5\">316 / galv.</text></svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "WoodBin — The Sagulator (target 0.02 in/ft = 1.7 mm/m; +50% sag over time; books 20–40 lb/ft)",
+   "u": "https://woodbin.com/calcs/sagulator/"
+  },
+  {
+   "t": "Fine Woodworking — Engineer shelves with the Sagulator (span/thickness rules)",
+   "u": "https://www.finewoodworking.com/2007/01/05/engineer-shelves-with-the-sagulator"
+  },
+  {
+   "t": "Li & Huang 2019, BioResources 14(4) — creep of poplar LVL under 42–89% RH cycles",
+   "u": "https://bioresources.cnr.ncsu.edu/resources/creep-behavior-of-laminated-veneer-lumber-from-poplar-under-cyclic-humidity-changes/"
+  },
+  {
+   "t": "JLC (Hyman 1995) — Down with sagging shelves (max spans at 35 lb/ft; apron +50–75%)",
+   "u": "https://www.jlconline.com/wp-content/uploads/sites/4/1995/practical-engineering-down-with-sagging-shelves-tcm96-1152873.pdf"
+  },
+  {
+   "t": "Popular Woodworking (Caspar 2022) — Build stronger, sag-proof shelves",
+   "u": "https://www.popularwoodworking.com/techniques/aw-extra-3614-stronger-shelves/"
+  },
+  {
+   "t": "WoodBin — Shelf sag measurements (edged shelves vs calculator)",
+   "u": "https://woodbin.com/ref/shelf-sag-measurements/"
+  },
+  {
+   "t": "Seattle SDART — A Homeowner's Guide to Nonstructural Earthquake Retrofit (bookcases, Fig. 5)",
+   "u": "https://www.seattle.gov/documents/departments/sdci/permits/homeownersguidenonstructuralearthquakeretrofit.pdf"
+  },
+  {
+   "t": "FLASH (2025) — Secure bookcases and heavy furniture factsheet",
+   "u": "https://flash.org/earthquake-strong/wp-content/uploads/11/2025/05/5-16-25-Secure-Bookcases-and-Heavy-Furniture-Factsheet-Final.pdf"
+  },
+  {
+   "t": "CPSC (2025) — Anchor It! campaign marks 10 years (~50% decline in tip-over injuries/deaths)",
+   "u": "https://www.cpsc.gov/Newsroom/News-Releases/2025/CPSC-AnchorIt-Campaign-Marks-10-Years-Fewer-Furniture-Tip-Overs-Lead-to-Safer-American-Households"
+  },
+  {
+   "t": "Sodimac Perú — Soporte repisa 15×20 (regional price reference)",
+   "u": "https://www.sodimac.com.pe/sodimac-pe/category/cat1339008/Soporte-fijo-acero-15x20-cm-blanco"
+  },
+  {
+   "t": "Green Building Advisor (Bailes 2026) — A closet needs to breathe",
+   "u": "https://www.greenbuildingadvisor.com/article/a-closet-needs-to-breathe"
+  },
+  {
+   "t": "NDSU Extension — Care required in closets and storage areas to prevent mold growth",
+   "u": "https://www.ndsu.edu/agriculture/extension/care-required-closets-and-storage-areas-prevent-mold-growth"
+  },
+  {
+   "t": "Wikipedia — Banggéra (Philippine slatted kitchen counter)",
+   "u": "https://en.wikipedia.org/wiki/Bangg%C3%A9ra"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Outdoor fabrics that resist mould: solution-dyed acrylic vs olefin vs polyester vs cotton",
+   "why": "Next Week-3 lesson (fabrics that resist mold)",
+   "found": "Leads only, not yet read: Pindler educational PDF on outdoor fabrics (fibre types, mildew); Polywood 'best fabric for outdoor cushions'; AATCC 30 is the mildew-resistance test method (Microchem lab page). Need: which fibres pass AATCC 30 without treatment, UV hours (AATCC 16) by fibre, price per metre in Nicaragua.",
+   "links": [
+    "https://www.pindler.com/wp-content/uploads/2026/05/Pindler-Educational-Documents_Outdoor-Fabrics.pdf",
+    "https://www.polywood.com/blog/tips/the-best-fabric-for-outdoor-cushions/",
+    "https://microchemlab.com/test/aatcc-30-antifungal-assessment-and-mildew-resistance-test/"
+   ]
+  },
+  {
+   "topic": "Cushion cores that drain: reticulated / quick-dry foam vs standard PU foam",
+   "why": "Veranda cushions stay wet for days in the rainy season",
+   "found": "Not yet sourced: need manufacturer data (drain/dry time, density kg/m³) for open-cell 'dry-fast' foam, and Masaya/SINSA availability. Link to bed lesson (EPA: dry wet furnishings within 24–48 h).",
+   "links": [
+    "https://www.polywood.com/blog/tips/the-best-fabric-for-outdoor-cushions/"
+   ]
+  },
+  {
+   "topic": "Cotton vs synthetic hammock cord and canvas in humid storage",
+   "why": "Masaya hammocks and covers — what moulds and what doesn't",
+   "found": "Leads: Eurofins article on textile antimicrobial test standards (AATCC 30, ISO 13629); need field data on cotton mildew vs polyester/nylon at 80–90% RH and washing/drying rules.",
+   "links": [
+    "https://www.eurofins.com/en/consumer-product-testing/softlines-hardlines/news-articles/testing-standards-of-antimicrobial-treatment-for-textile-products/"
+   ]
+  }
+ ],
+ "inspected": true
+}

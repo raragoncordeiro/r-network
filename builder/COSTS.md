@@ -31,6 +31,7 @@
 | Sikaguard-70 solvent water repellent (Guatemala), ~2 m²/L | galón 3.37 L / cubeta 19 L | price not listed | gtm.sika.com guide | 2026-12-09 |
 | Penetrating sealer on 30 m² porous veranda, 1 coat (derived) | 30 m² | ≈ US$40–75 (estimate from regional prices, 4–8 m²/L) | own calc | 2026-12-09 |
 | Date-palm charpai rope bed (Pakistan ref., not Nicaragua) | 1 bed | PKR 6,000–8,000 | tribune.com.pk (2026-08-26) | 2026-12-13 |
+| Steel shelf bracket 15×20 cm (Ducasse), Peru ref. — not Nicaragua | 1 unit | S/6.30 (S/5.40 each from 4 units) | sodimac.com.pe listing | 2026-12-14 |
 | Exchange rate (app setting) | C$ per US$ | 36.62 | R∞ app default | 2026-12-01 |
 
 To find (2026-12-04: searched piedra cantera / bolón / cemento prices — Encuentra24, Facebook Marketplace and La Prensa (materials index articles 2026-07-15, 2026-11-20) not reachable from the run; reference only: US field stone 'as little as $20/ton' (masonrymagazine.com 2018), 4-ft dry wall ≈ 1,000 lb stone per linear foot ≈ 1.5 t/m (finehomebuilding.com). Still to find: piedra cantera per unit, piedra bolón per m³/viaje, crushed stone (piedra triturada) per m³, 4-in perforated pipe. Searched 2026-12-01, no reliable public price found yet): heartwood teak vs cedro per pulgada, guanacaste/cenízaro slabs; also cement bag, zinc roofing sheet, cedro/laurel per board-foot (pulgada), lime bag, clay roof tile, day labor (albañil, ayudante, carpintero) — Chinandega and Caribbean side.
@@ -42,3 +43,5 @@ Still to find (2026-12-09): silane/siloxane penetrating water repellent price in
 Still to find (2026-12-10): current piedra cantera price per piece (UNAN 2012 thesis gives only 2011 quarry vs retail prices per piece — outdated), basalt/dense stone per m³ delivered to Aposentillo and La Cruz, lab cost of an ASTM C97 absorption test in Managua (UNI/CIGEO?). INIDE IPMC May 2026: construction-materials index +0.51% m/m, +5.26% y/y; cement & derivatives +7.56% y/y (La Prensa 2026-07-15) — index only, no unit prices.
 
 Still to find (2026-12-13): mosquito net (LLIN) price in Nicaragua; bed bolts + barrel nuts (galvanized vs 316); Masaya-made bed / rope cot price; polyester cord per metre.
+
+Still to find (2026-12-14): shelf brackets (escuadras) and concrete screws in Nicaragua — galvanized vs 316 stainless (SINSA, Ferretería Lugo); hardwood board 2 cm per vara/pulgada for shelving.
