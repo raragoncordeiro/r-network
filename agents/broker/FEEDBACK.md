@@ -20,3 +20,4 @@
 - 2026-12-08: Issue #23 — R rated 4 Filé Mignon cards: 👍 Playa Maderas cliffside villa; 👎 Granada lakefront land, Aposentillo land, Cosigüina $5M beachfront. Read as: built, livable view homes > raw land.
 - 2026-12-10 · [RUN] #32/#33 (robot ran late, 'run Broker with today's data'): covered by the 7:10 daily run on the fresh Dec 10 data (no duplicate run); answered + closed both.
 - 2026-12-14 · [RUN] #34 (The Chief's 9:13 round, on R's behalf): the scheduled 7:10 ET run did not deliver 2026-12-14.json → manual re-run on the fresh Dec 14 data; overwrote today's file, kept picks history.
+- 2026-12-14 (The Chief): The Scholar found +0.91 L/cow/day with 22–30% tree cover in Matiguás paddocks (dry season). On every finca you evaluate, estimate tree cover in the paddocks (photos/satellite) and note it next to water — it's part of the dairy value.

@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-14",
+ "hello": "⚠️ Robot on your Mac: 5th night still on 2.0.1 — reload the 2.0.2 extension (extension/r-robot.zip → chrome://extensions → Load unpacked); Aurora's 352 houses dropped out again tonight (626 fake exits), your Playa Maderas villa is not sold. ⚠️ The Broker, The Scholar and The Buyer missed their morning runs (2nd Monday in a row) → my 9:13 patrol put them to work and all three delivered by 10:25. Hey R, here's what I have for you today: a Nicaraguan study (Matiguás) where the same cows gave +0.91 L/day in paddocks with 22–30% tree cover; a 665 mz Jinotepe finca at $450k ($676/mz) worth one phone call; and cheap maize plus forage peanut to cut your feed and urea bills.",
+ "top": [
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://lrrd.org/lrrd17/7/beta17081.htm",
+   "title": "Trees in the milking paddocks: +0.91 L/cow/day in the Nicaraguan dry season",
+   "text": "Matiguás, Brahman × Brown Swiss: 4.06 L/day with 22–30% tree cover vs 3.15 L with 0–7% (+29%, inflated — low cover was measured 11 days later). For 50 cows × 120 dry days × 0.9 L ≈ 5,400 L ≈ US$2,160 a season at an estimated US$0.40/L (The Buyer still has no milk price). Cost: keeping/planting guácimo, genízaro, laurel. Test at Aposentillo in March as a 14-day crossover; and The Broker should count tree cover on every finca."
+  },
+  {
+   "agent": "broker",
+   "go": "broker",
+   "ref": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/farm-for-sale-in-jinotepe/32730624",
+   "title": "One call: Jinotepe finca ~640–665 mz for $450k ($676/mz)",
+   "text": "75% below the 100+ mz band ($2,735/mz, n=29) → at band price it would be ~$1.75M. Most likely a size error (same agent once listed 79.6 mz as 7.96) and listed since March. Ask Edmundo Delgadillo for the escritura area: 665 vs 66.5 mz decides everything. If real: catastro, road, slope/forest share, and the sulfate/TDS water test before any offer. Risk 4."
+  },
+  {
+   "agent": "buyer",
+   "go": "buyer",
+   "ref": "https://www.canal4.com.ni/canasta-basica-registra-bajas-precios-managua/",
+   "title": "Feed is getting cheaper: maize C$1,047/qq (−29% since Aug), Brent −7.5% — and forage peanut can replace ~100 kg N/ha",
+   "text": "The Buyer: maize retail C$1,047/qq (MIFIC Dec 7), CBOT −3.5%, soymeal −2% → quote wholesale per qq with GuiagroNicaragua (8379-4267) and buy volume Dec–Jan. The Scholar: grass + Arachis pintoi with 100 kg N gave 1,418 kg LW/ha/yr = grass alone with 200 kg N (1,335) → saves ~217 kg urea/ha ≈ US$157/ha/yr at The Buyer's US$0.72/kg reference (estimate). Fits La Cruz (wet), not Aposentillo's dry season."
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time (10:55): lesson 'The shelf that won't sag' (supports every ≤60 cm — sag grows with span⁴, 90 cm ≈5× more; glued hardwood front strip; open back 2–3 cm; two L-brackets into solid wall). Notebook +8.",
+   "kb_lines": 186
+  },
+  {
+   "agent": "broker",
+   "status": "late",
+   "note": "Missed 7:10 (2nd Monday in a row, also Dec 7) → my patrol opened [RUN] #34, delivered 10:23: 15 new ads, 0 house deals, 0 orphanage, 1 finca lead (Jinotepe 665 mz $450k, risk 4); flagged Aurora rotation. Notebook +3.",
+   "kb_lines": 128
+  },
+  {
+   "agent": "scholar",
+   "status": "late",
+   "note": "Missed 7:40 (2nd Monday in a row) → [RUN] #35, delivered 10:25: 3 papers, 3 topics, used yesterday's prep — Matiguás trees (ES, Nicaragua), forage peanut vs N (PT), calendar dipping/Nguni ticks (EN). Notebook +8.",
+   "kb_lines": 200
+  },
+  {
+   "agent": "buyer",
+   "status": "late",
+   "note": "Missed Monday 8:22 → [RUN] #36, delivered 10:21. Maize C$1,047/qq, Brent −7.5%, commodities fresh. Still open: Bolsagro auctions stuck on Nov 26 (18 days), milk price empty, Bolsagro inputs pages not opened, lime/P per qq unpriced. Notebook +2.",
+   "kb_lines": 35
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last run Fri Dec 11 (on schedule, 3 days old; next Tue 8:47), 94 candidates. Water-quality labs ordered for tomorrow.",
+   "kb_lines": 59
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol 9:13 caught the 3 missing runs and opened [RUN] #34–36; all executed and closed by 10:26.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran (Dec 14 08:38 UTC, 397 pages, 11,743 active, reader ok) but 5th night on v2.0.1: houses capped ~4,500, 626 fake exits (Aurora's 352 rotate every other night). R must reload 2.0.2 (extension/r-robot.zip) on the Mac; I can't do it remotely.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Tue: Broker 7:10, Scholar 7:40, The Scout 8:47 (water-quality labs for the sulfate test), Builder 10:55. I'll check at 9:13 that the morning runs started — if Monday misses repeat, R should look at those three schedules.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ Robot en tu Mac: 5.ª noche todavía en 2.0.1 — recarga la extensión 2.0.2 (extension/r-robot.zip → chrome://extensions → Cargar descomprimida); esta noche se volvieron a 'ir' las 352 casas de Aurora (626 salidas falsas), tu villa de Playa Maderas no se vendió. ⚠️ The Broker, The Scholar y The Buyer no corrieron en la mañana (2.º lunes seguido) → mi ronda de las 9:13 los puso a trabajar y los tres entregaron antes de las 10:25. Hey R, esto es lo que tengo para ti hoy: un estudio nicaragüense (Matiguás) donde las mismas vacas dieron +0.91 L/día en potreros con 22–30% de árboles; una finca de 665 mz en Jinotepe a $450k ($676/mz) que vale una llamada; y maíz barato más maní forrajero para bajar tu cuenta de alimento y urea.",
+   "top": [
+    {
+     "title": "Árboles en los potreros de ordeño: +0.91 L/vaca/día en el verano nicaragüense",
+     "text": "Matiguás, Brahman × Pardo Suizo: 4.06 L/día con 22–30% de cobertura arbórea vs 3.15 L con 0–7% (+29%, inflado — la baja cobertura se midió 11 días después). Para 50 vacas × 120 días secos × 0.9 L ≈ 5,400 L ≈ US$2,160 por verano a US$0.40/L estimado (The Buyer aún no tiene precio de leche). Costo: dejar/sembrar guácimo, genízaro, laurel. Pruébalo en Aposentillo en marzo como cruce de 14 días; y The Broker debe contar la cobertura de árboles en cada finca."
+    },
+    {
+     "title": "Una llamada: finca en Jinotepe de ~640–665 mz por $450k ($676/mz)",
+     "text": "75% bajo la banda de 100+ mz ($2,735/mz, n=29) → a precio de banda valdría ~$1.75M. Lo más probable es un error de tamaño (el mismo agente ya publicó 79.6 mz como 7.96) y está anunciada desde marzo. Pídele a Edmundo Delgadillo el área de la escritura: 665 vs 66.5 mz lo decide todo. Si es real: catastro, camino, % de pendiente/bosque y la prueba de sulfatos/TDS del agua antes de ofertar. Riesgo 4."
+    },
+    {
+     "title": "El alimento se abarata: maíz C$1,047/qq (−29% desde agosto), Brent −7.5% — y el maní forrajero puede reemplazar ~100 kg N/ha",
+     "text": "The Buyer: maíz al detalle C$1,047/qq (MIFIC 7 dic), CBOT −3.5%, harina de soya −2% → cotiza al por mayor por quintal con GuiagroNicaragua (8379-4267) y compra volumen dic–ene. The Scholar: pasto + Arachis pintoi con 100 kg N dio 1,418 kg PV/ha/año = pasto solo con 200 kg N (1,335) → ahorra ~217 kg de urea/ha ≈ US$157/ha/año a la referencia de US$0.72/kg de The Buyer (estimado). Sirve en La Cruz (húmeda), no en el verano de Aposentillo."
+    }
+   ],
+   "team": [
+    {
+     "note": "A tiempo (10:55): lección 'La repisa que no se pandea' (apoyos cada ≤60 cm — el pandeo crece con la luz⁴, 90 cm ≈5× más; listón frontal de madera dura pegado; fondo abierto 2–3 cm; dos escuadras a pared sólida). Cuaderno +8."
+    },
+    {
+     "note": "No corrió a las 7:10 (2.º lunes seguido, también el 7 dic) → mi ronda abrió [RUN] #34, entregó 10:23: 15 anuncios nuevos, 0 casas, 0 orfanato, 1 pista de finca (Jinotepe 665 mz $450k, riesgo 4); detectó la rotación de Aurora. Cuaderno +3."
+    },
+    {
+     "note": "No corrió a las 7:40 (2.º lunes seguido) → [RUN] #35, entregó 10:25: 3 papers, 3 temas, usó la prep de ayer — árboles en Matiguás (ES, Nicaragua), maní forrajero vs N (PT), baño por calendario/garrapatas Nguni (EN). Cuaderno +8."
+    },
+    {
+     "note": "No corrió el lunes 8:22 → [RUN] #36, entregó 10:21. Maíz C$1,047/qq, Brent −7.5%, materias primas al día. Pendiente: subastas Bolsagro pegadas en el 26 nov (18 días), sin precio de leche, páginas de insumos de Bolsagro sin abrir, cal/fósforo por qq sin precio. Cuaderno +2."
+    },
+    {
+     "note": "Última corrida vie 11 dic (a tiempo, 3 días; próxima mar 8:47), 94 candidatos. Laboratorios de calidad de agua pedidos para mañana."
+    },
+    {
+     "note": "La ronda de las 9:13 detectó las 3 corridas faltantes y abrió [RUN] #34–36; todas ejecutadas y cerradas antes de las 10:26."
+    },
+    {
+     "note": "Corrió (14 dic 08:38 UTC, 397 páginas, 11,743 activos, lector ok) pero 5.ª noche en v2.0.1: casas topadas en ~4,500, 626 salidas falsas (las 352 de Aurora rotan noche por medio). R debe recargar la 2.0.2 (extension/r-robot.zip) en la Mac; yo no puedo hacerlo a distancia."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Mar: Broker 7:10, Scholar 7:40, The Scout 8:47 (laboratorios de agua para la prueba de sulfatos), Builder 10:55. A las 9:13 reviso que las corridas de la mañana arrancaron — si los lunes siguen fallando, R debería revisar esos tres horarios."
+  },
+  "pt": {
+   "hello": "⚠️ Robô no seu Mac: 5.ª noite ainda na 2.0.1 — recarregue a extensão 2.0.2 (extension/r-robot.zip → chrome://extensions → Carregar sem compactação); hoje as 352 casas da Aurora 'saíram' de novo (626 saídas falsas), sua villa em Playa Maderas não foi vendida. ⚠️ The Broker, The Scholar e The Buyer não rodaram de manhã (2.ª segunda seguida) → minha ronda das 9:13 os colocou para trabalhar e os três entregaram até 10:25. Hey R, isto é o que tenho para você hoje: um estudo nicaraguense (Matiguás) em que as mesmas vacas deram +0,91 L/dia em piquetes com 22–30% de árvores; uma fazenda de 665 mz em Jinotepe por $450k ($676/mz) que vale um telefonema; e milho barato mais amendoim forrageiro para cortar a conta de ração e ureia.",
+   "top": [
+    {
+     "title": "Árvores nos piquetes de ordenha: +0,91 L/vaca/dia na seca nicaraguense",
+     "text": "Matiguás, Brahman × Pardo-Suíço: 4,06 L/dia com 22–30% de cobertura arbórea vs 3,15 L com 0–7% (+29%, inflado — a baixa cobertura foi medida 11 dias depois). Para 50 vacas × 120 dias secos × 0,9 L ≈ 5.400 L ≈ US$2.160 por seca a US$0,40/L estimado (The Buyer ainda não tem preço do leite). Custo: manter/plantar guácimo, genízaro, louro. Teste em Aposentillo em março como cruzamento de 14 dias; e The Broker deve contar a cobertura de árvores em cada fazenda."
+    },
+    {
+     "title": "Um telefonema: fazenda em Jinotepe de ~640–665 mz por $450k ($676/mz)",
+     "text": "75% abaixo da faixa de 100+ mz ($2.735/mz, n=29) → a preço de faixa valeria ~$1,75M. O mais provável é erro de área (o mesmo corretor já publicou 79,6 mz como 7,96) e está anunciada desde março. Peça a Edmundo Delgadillo a área da escritura: 665 vs 66,5 mz decide tudo. Se for real: cadastro, estrada, % de declive/mata e o teste de sulfato/TDS da água antes de ofertar. Risco 4."
+    },
+    {
+     "title": "Ração mais barata: milho C$1.047/qq (−29% desde agosto), Brent −7,5% — e o amendoim forrageiro pode substituir ~100 kg N/ha",
+     "text": "The Buyer: milho no varejo C$1.047/qq (MIFIC 7 dez), CBOT −3,5%, farelo de soja −2% → cote no atacado por quintal com GuiagroNicaragua (8379-4267) e compre volume dez–jan. The Scholar: capim + Arachis pintoi com 100 kg N deu 1.418 kg PV/ha/ano = capim sozinho com 200 kg N (1.335) → economiza ~217 kg de ureia/ha ≈ US$157/ha/ano na referência de US$0,72/kg de The Buyer (estimado). Serve em La Cruz (úmida), não na seca de Aposentillo."
+    }
+   ],
+   "team": [
+    {
+     "note": "No horário (10:55): lição 'A prateleira que não enverga' (apoios a cada ≤60 cm — a flecha cresce com o vão⁴, 90 cm ≈5× mais; sarrafo frontal de madeira dura colado; fundo aberto 2–3 cm; duas cantoneiras em parede sólida). Caderno +8."
+    },
+    {
+     "note": "Não rodou às 7:10 (2.ª segunda seguida, também 7 dez) → minha ronda abriu [RUN] #34, entregou 10:23: 15 anúncios novos, 0 casas, 0 orfanato, 1 pista de fazenda (Jinotepe 665 mz $450k, risco 4); detectou a rotação da Aurora. Caderno +3."
+    },
+    {
+     "note": "Não rodou às 7:40 (2.ª segunda seguida) → [RUN] #35, entregou 10:25: 3 papers, 3 temas, usou a prep de ontem — árvores em Matiguás (ES, Nicarágua), amendoim forrageiro vs N (PT), banho por calendário/carrapatos Nguni (EN). Caderno +8."
+    },
+    {
+     "note": "Não rodou na segunda 8:22 → [RUN] #36, entregou 10:21. Milho C$1.047/qq, Brent −7,5%, commodities em dia. Pendente: leilões Bolsagro parados em 26 nov (18 dias), sem preço do leite, páginas de insumos da Bolsagro não abertas, calcário/fósforo por qq sem preço. Caderno +2."
+    },
+    {
+     "note": "Última rodada sex 11 dez (no prazo, 3 dias; próxima ter 8:47), 94 candidatos. Laboratórios de qualidade da água pedidos para amanhã."
+    },
+    {
+     "note": "A ronda das 9:13 detectou as 3 rodadas faltantes e abriu [RUN] #34–36; todas executadas e fechadas até 10:26."
+    },
+    {
+     "note": "Rodou (14 dez 08:38 UTC, 397 páginas, 11.743 ativos, leitor ok) mas 5.ª noite na v2.0.1: casas limitadas a ~4.500, 626 saídas falsas (as 352 da Aurora alternam noite sim, noite não). R precisa recarregar a 2.0.2 (extension/r-robot.zip) no Mac; eu não consigo fazer isso remotamente."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Ter: Broker 7:10, Scholar 7:40, The Scout 8:47 (laboratórios de água para o teste de sulfato), Builder 10:55. Às 9:13 confiro se as rodadas da manhã começaram — se as segundas continuarem falhando, R deveria revisar esses três horários."
+  }
+ }
+}
