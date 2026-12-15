@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-15",
  "candidates": [
   {
    "id": "nica-drilling",
@@ -163,13 +163,13 @@
    "org": "Tutor de tesis en la UNI (Fac. Tecnología de la Construcción); empleador no publicado",
    "where": "Managua; caso en Santo Tomás, Chontales",
    "fit": "Es lo más cercano a lo que pides: tuteló diseños ganaderos completos con agua — pozos con bomba, tubería a corrales y bebederos dimensionados (corral de ordeño en Chontales y sistema semi-estabulado en Tipitapa).",
-   "evidence": "Tesis UNI de Ingeniería Agrícola 'Diseño de corral de ordeño para ganado lechero bovino en la unidad productiva Sobredosis, Santo Tomás, Chontales, 2023' (2024), con él como tutor. Sus egresadas autoras se pueden contactar a través de él o de la UNI. Además, tutor de la tesis UNI 2026 'Diseño de un sistema semi estabulado en la producción de ganado bovino, San Indelfonso, Tipitapa' (potreros, corral, bebederos ≈6,860 L en total, dos pozos con bombas de 5 HP, tubería PVC 1\").",
+   "evidence": "Tesis UNI de Ingeniería Agrícola 'Diseño de corral de ordeño para ganado lechero bovino en la unidad productiva Sobredosis, Santo Tomás, Chontales, 2023' (2024), con él como tutor. Sus egresadas autoras se pueden contactar a través de él o de la UNI. Además, tutor de la tesis UNI 2026 'Diseño de un sistema semi estabulado en la producción de ganado bovino, San Indelfonso, Tipitapa' (potreros, corral, bebederos ≈6,860 L en total, dos pozos con bombas de 5 HP, tubería PVC 1\"). La tesis de Tipitapa (finca San Poncho, versión ago. 2026) proyecta 46 ha de pasto, corral de 710 m², 82 UA a 5 años y costo total de US$120,293 (https://ribuni.uni.edu.ni/7871/1/108496.pdf).",
    "score": 5,
    "source": "https://ribuni.uni.edu.ni/6108/1/102937.pdf",
    "contact": "",
    "contact_url": "https://webimg.uni.edu.ni/pdf/carreras/Ingenieria%20Agricola.pdf",
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-15"
   },
   {
    "id": "aimsa",
@@ -1598,6 +1598,176 @@
    "contact_url": "",
    "first_seen": "2026-12-11",
    "last_checked": "2026-12-11"
+  },
+  {
+   "id": "jonathan-herrera-merlo-cira",
+   "role": "agualab",
+   "type": "persona",
+   "name": "Jonathan Herrera Merlo",
+   "title": "MSc., docente investigador, jefe del Laboratorio de Aguas Naturales",
+   "org": "CIRA / UNAN-Managua",
+   "where": "Managua",
+   "fit": "Es el laboratorio que cubre las 3 pruebas que necesitas para el agua del ganado: sulfato, sólidos totales disueltos y nitrato. Pídele cotización del paquete para el pozo de Aposentillo y las instrucciones de envase y envío.",
+   "evidence": "La página del laboratorio lo nombra jefe y lista los métodos: sulfatos (4500-SO4 E), sólidos disueltos a 180 °C (2540 C), nitrato (4500-NO3), conductividad, dureza y cloruros. No publica precios ni instrucciones de muestreo.",
+   "score": 5,
+   "source": "https://cira.unan.edu.ni/index.php/laboratorio-de-aguas-naturales/",
+   "contact": "Tel. CIRA +505 2278 6981 / 2278 6982 · ape@cira.unan.edu.ni",
+   "contact_url": "https://cira.unan.edu.ni/index.php/laboratorio-de-aguas-naturales/",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "ipsa-lab-residuos-agua",
+   "role": "agualab",
+   "type": "empresa",
+   "name": "IPSA – Laboratorio Nacional de Residuos Químicos y Biológicos",
+   "title": "Laboratorio oficial",
+   "org": "IPSA",
+   "where": "Nicaragua",
+   "fit": "Único laboratorio encontrado con precios publicados: paquete físico-químico de agua (18 análisis) US$162. Antes de pagar, pregunta si el paquete incluye sulfato: la lista no lo dice. No nombra a un responsable.",
+   "evidence": "Tarifas (US$; 21-7-2025 según el nombre del archivo): paquete de 18 análisis 162; sólidos totales en agua 10; dureza 10; cloruros 5; pH 4; nitratos 25 (la lista no dice que sea para agua: confirmar). No aparece sulfato ni sólidos disueltos por separado.",
+   "score": 3,
+   "source": "https://www.ipsa.gob.ni/Portals/0/2%20Laboratorios/Lab.%20Nacional%20de%20Residuos%20Quimicos%20y%20Biologicos/Servicios%20%20Metodos%20y%20Tarifas%20del%20Laboratorio%20de%20Residuos%20Quimicos%20y%20Biologicosn%20%2021-7-2025.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "xiomara-rodriguez-silva-labsa-una",
+   "role": "agualab",
+   "type": "persona",
+   "name": "Xiomara Rodríguez Silva",
+   "title": "Lic., directora de LABSA",
+   "org": "Laboratorio de Suelos y Agua (LABSA), UNA",
+   "where": "Km 12½ Carretera Norte, Managua",
+   "fit": "Sirve para salinidad (conductividad), dureza y cloruros del agua, y además para suelo y abonos. NO lista sulfato ni nitrato: úsalo como complemento, no para descartar el riesgo de sulfato.",
+   "evidence": "La UNA la nombra directora de LABSA (oct. 2024; Radio Nicaragua, mayo 2025). Análisis de agua publicados: conductividad, pH, carbonatos, bicarbonatos, cloruros, cationes, dureza. La acreditación reportada en 2025 es para pruebas de suelo. Se cotiza en línea desde su página. Acreditación: https://radionicaragua.com.ni/una-recibe-importante-acreditacion/",
+   "score": 3,
+   "source": "https://www.una.edu.ni/el-impresionante-laboratorio-de-suelos-y-agua-de-la-una/",
+   "contact": "Tel. general UNA +505 2233 1265 · info@ci.una.edu.ni (pedir LABSA)",
+   "contact_url": "https://www.una.edu.ni/laboratorio-de-suelos-y-agua/",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "walter-solorzano-guerrero-riego",
+   "role": "riego",
+   "type": "persona",
+   "name": "Ing. Walter Arnulfo Solórzano Guerrero",
+   "title": "Ingeniero",
+   "org": "Tutor de tesis en la UNI, Área de Agricultura (no confirma empleo)",
+   "where": "Managua; caso en Villa El Carmen",
+   "fit": "Dirigió justo lo que buscas: riego por aspersión para pasto de pastoreo, con presupuesto de materiales y excavación. Te sirve para calcular el costo por hectárea en Aposentillo.",
+   "evidence": "Tutor de la monografía UNI (portada ago. 2026) en finca El Brasil: 3.55 ha de pasto regadas (el resumen dice 4 ha), bomba de 138.5 gpm a 51 psi, inversión C$366,708 = C$103,298/ha. Incluye materiales, bomba y excavación; no se ve mano de obra de instalación, pozo ni electricidad. No publica contacto: búscalo por la UNI.",
+   "score": 4,
+   "source": "https://ribuni.uni.edu.ni/7875/1/108508.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "jose-adan-robles-jarquin-camoapa",
+   "role": "reproduccion",
+   "type": "persona",
+   "name": "José Adán Robles Jarquín",
+   "title": "MV (Médico Veterinario)",
+   "org": "Asesor de tesis, UNA Sede Camoapa (no confirma empleo)",
+   "where": "Camoapa, Boaco",
+   "fit": "Asesoró una tesis práctica de inseminación artificial en una finca de Camoapa, Boaco, con costo por vaca. Candidato para orientar tu programa de IA; pregúntale cuántos protocolos a tiempo fijo (IATF) ha hecho él mismo.",
+   "evidence": "Asesor de la tesis UNA Camoapa (oct. 2022) en finca El Esfuerzo: 71.4% de preñez con los dos métodos de inseminación (5 de 7 vacas cada uno, muestra muy pequeña); US$59.04 por vaca rectovaginal y US$68.96 con 'El Torito' (las conclusiones dicen 68.09). No publica contacto: búscalo por la UNA Camoapa.",
+   "score": 4,
+   "source": "https://cenida.una.edu.ni/Tesis/TNL10R586.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "william-oporta-perez-una",
+   "role": "veterinario",
+   "type": "persona",
+   "name": "William Oporta Pérez",
+   "title": "MV, MSc.",
+   "org": "Tutor de tesis, UNA, Facultad de Ciencia Animal (no confirma empleo)",
+   "where": "Managua",
+   "fit": "Tutor de tesis sobre diagnóstico de enfermedades del hato por sangre (leucosis y diarrea viral bovina). Útil para decidir qué pruebas exigir antes de comprar vacas.",
+   "evidence": "Tutor de dos tesis UNA 2017 en la finca Santa Rosa, raza Reyna: leucosis bovina, 17 de 20 vacas positivas (85%); diarrea viral bovina, 0 de 21 (https://repositorio.una.edu.ni/3658/1/tnl73m491p.pdf). No publica contacto: búscalo por la UNA.",
+   "score": 4,
+   "source": "https://cenida.una.edu.ni/Tesis/tnl73b849.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "marcelo-castellon-vargas-vet",
+   "role": "veterinario",
+   "type": "persona",
+   "name": "Marcelo José Castellón Vargas",
+   "title": "Médico Veterinario",
+   "org": "Servicios profesionales (perfil propio en Engormix)",
+   "where": "Managua; cobertura nacional según su perfil",
+   "fit": "Ofrece asistencia médica y técnica a empresas agropecuarias y cirugías menores en grandes especies. Ojo: su experiencia listada es más en cerdos y matadero que en lechería.",
+   "evidence": "Perfil de servicios en Engormix, sin fechas: supervisor técnico de granja porcina e inspector de matadero. Experiencia declarada por él mismo.",
+   "score": 2,
+   "source": "https://www.engormix.com/mbr-1181361/servicios.htm",
+   "contact": "",
+   "contact_url": "https://www.engormix.com/mbr-1181361/servicios.htm",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "junior-chavarria-rivera-ucc",
+   "role": "embriones",
+   "type": "persona",
+   "name": "Junior Chavarría Rivera",
+   "title": "Lic., M.V.",
+   "org": "Asesor de tesis, Universidad de Ciencias Comerciales (no confirma empleo)",
+   "where": "Managua",
+   "fit": "Asesoró el estudio de embriones FIV en 4 fincas de Nicaragua. Segunda opinión para comparar ofertas y exigir resultados por finca antes de pagar un programa.",
+   "evidence": "Asesor en la portada de la tesis UCC (marzo 2025) sobre eficacia de embriones bovinos in vitro en cuatro fincas, oct.–nov. 2023. No publica contacto: búscalo por la UCC.",
+   "score": 3,
+   "source": "https://repositorio.ucc.edu.ni/1488/1/TESIS%20DEFENSA%20FINAL%20FabianaH-CarlosS.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "luis-silverio-lopez-duarte-uni",
+   "role": "agricola",
+   "type": "persona",
+   "name": "Ing. Luis Silverio López Duarte",
+   "title": "Ingeniero",
+   "org": "Tutor de tesis en la UNI (no confirma empleo)",
+   "where": "Managua; caso en San Francisco Libre",
+   "fit": "Caso de pasto de corte (maralfalfa) para ganado de leche y engorde en zona seca, útil para planear forraje de verano en Aposentillo.",
+   "evidence": "Tutor de la monografía UNI de Ingeniería Agrícola (feb. 2017) en finca La Tormenta: maralfalfa con 14.99% de proteína cruda; prueba con solo 6 animales. No publica contacto: búscalo por la UNI.",
+   "score": 3,
+   "source": "https://ribuni.uni.edu.ni/1681/1/JM00015.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "id": "maria-esther-baltodano-pilarte-uni",
+   "role": "quimico",
+   "type": "persona",
+   "name": "María Esther Baltodano Pilarte",
+   "title": "MSc.",
+   "org": "Tutora de tesis, UNI, Facultad de Ingeniería Química (no confirma empleo)",
+   "where": "Managua; caso en Chontales",
+   "fit": "Tutora de una tesis de biodigestor para estiércol: te sirve para tratar los desechos del corral y, más adelante, de la planta láctea, y sacar biogás.",
+   "evidence": "Tutora de la monografía UNI (dic. 2023): biodigestor tubular de polietileno con 15.55 m³ de volumen líquido para una porqueriza en San Patricio, Chontales. El caso es de cerdos, no de vacas. No publica contacto: búscala por la UNI.",
+   "score": 3,
+   "source": "https://ribuni.uni.edu.ni/5723/1/101623.PDF",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15"
   }
  ],
  "channels": [
@@ -1720,16 +1890,26 @@
    "n": "Engormix – perfiles de servicios",
    "url": "https://www.engormix.com/mbr-570965/servicios.htm",
    "how": "Ganaderos y técnicos nicaragüenses publican sus servicios (pastos, nutrición, cercas eléctricas); el contacto es por el botón de Engormix."
+  },
+  {
+   "n": "CIRA / UNAN-Managua – análisis de agua",
+   "url": "https://cira.unan.edu.ni/index.php/laboratorio-de-aguas-naturales/",
+   "how": "Agua de pozo: llama o escribe y pide precio de sulfato + sólidos disueltos + nitrato, qué envase usar, cuánta agua, si va en hielo y en cuántas horas debe llegar. No publica esas instrucciones. Pide 'sólidos disueltos 2540 C' y pregunta si el nitrato sale como NO3 o NO3-N. Referencia NDSU: sulfato <500 mg/L terneros y <1,000 adultos (https://www.ndsu.edu/veterinary-diagnostic-laboratory/livestock-water-bulletin)."
+  },
+  {
+   "n": "UCC – curso de ecografía reproductiva bovina",
+   "url": "https://ucc.edu.ni/formacion-especializada-en-ecografia-bovina/",
+   "how": "El 1 de junio de 2026 la UCC inició un curso de ecografía bovina para 15 veterinarios: pide referidos de participantes que den servicio en finca (tel. 2277 1931, ucc@ucc.edu.ni)."
   }
  ],
  "removed": [],
- "hook": "Hey R, las 5 carpetas del viernes ya tienen gente: Alexis Tercero (Estelí) es socio oficial de LORENTZ para bombas solares y publica su teléfono +505 8925 2358; Eduardo Cabrales (García & Bodán) es notario desde 2010 y socio a cargo de las oficinas de San Juan del Sur y Tola, la zona costera del Pacífico. Ojo: ningún topógrafo ni abogado aparece con base en Chinandega, Boaco o la RACCS; hay que confirmar si viajan.",
+ "hook": "Hey R, ya tienes dónde analizar el agua de Aposentillo: el laboratorio CIRA de la UNAN-Managua (jefe: Jonathan Herrera Merlo, tel. +505 2278 6981) mide sulfato, sólidos disueltos y nitrato; no publica precio, hay que pedirlo. También encontré a Walter Solórzano, tutor de un diseño de riego para 3.55 ha de pasto: C$103,298/ha en materiales, bomba y excavación.",
  "tr": {
   "pt": {
-   "hook": "Hey R, as 5 pastas de sexta já têm gente: Alexis Tercero (Estelí) é parceiro oficial da LORENTZ para bombas solares e publica seu telefone +505 8925 2358; Eduardo Cabrales (García & Bodán) é notário desde 2010 e sócio responsável pelos escritórios de San Juan del Sur e Tola, no litoral do Pacífico. Atenção: nenhum topógrafo ou advogado aparece baseado em Chinandega, Boaco ou na RACCS; é preciso confirmar se viajam."
+   "hook": "Hey R, você já tem onde analisar a água de Aposentillo: o laboratório CIRA da UNAN-Managua (chefe: Jonathan Herrera Merlo, tel. +505 2278 6981) mede sulfato, sólidos dissolvidos e nitrato; não publica preço, é preciso pedir. Também encontrei Walter Solórzano, orientador de um projeto de irrigação para 3,55 ha de pasto: C$103.298/ha em materiais, bomba e escavação."
   },
   "en": {
-   "hook": "Hey R, Friday's 5 folders now have people: Alexis Tercero (Estelí) is an official LORENTZ solar-pump partner and publishes his phone +505 8925 2358; Eduardo Cabrales (García & Bodán) has been a notary since 2010 and is managing partner of the San Juan del Sur and Tola offices on the Pacific coast. Note: no surveyor or lawyer turned up based in Chinandega, Boaco or the RACCS; confirm they travel."
+   "hook": "Hey R, you now have a place to test Aposentillo's water: the CIRA lab at UNAN-Managua (head: Jonathan Herrera Merlo, tel. +505 2278 6981) measures sulfate, dissolved solids and nitrate; it publishes no price, so ask for a quote. I also found Walter Solórzano, thesis tutor on an irrigation design for 3.55 ha of pasture: C$103,298/ha in materials, pump and excavation."
   }
  }
 }

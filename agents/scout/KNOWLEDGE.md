@@ -31,6 +31,10 @@
 - **zootecnista (2026-12-11):** UNA Ciencia Animal researchers (Nadir Reyes: GMD con suplemento en terneros Reyna; Bryan Mendieta: Moringa para vacas lecheras); UNA TECNOAGRO diploma materials 2026. Feed-mill nutritionists (ALMESA etc.) have no public named profiles.
 - **embriones (2026-12-11):** INBRA did FIV on 4 farms (3 in Camoapa/Boaco), 37% concepción global (UCC thesis 2025). UNA's planned Laboratorio de Biotecnología Bovina not confirmed operating.
 
+- **agualab (new folder, 2026-12-15):** CIRA/UNAN-Managua is the only lab found that publishes methods for sulfate + TDS + nitrate (no prices or sampling rules online). IPSA residue lab publishes prices (water package of 18 analyses US$162; sulfate not confirmed in it). UNA LABSA: conductivity/hardness/chlorides, NOT sulfate/nitrate. PIENSA-UNI also tests water but piensa.uni.edu.ni could not be opened (permission not granted). La Calera 2022 (https://repositorio.una.edu.ni/4612/): some wells in El Viejo, Chinandega have high hardness/salinity.
+- **Water limits for cattle (NDSU):** sulfate <500 mg/L calves, <1,000 adults; 1,000–2,000 at risk; above 2,000–3,000 possible polio/death. TDS <3,000 satisfactory. Nitrate limit differs ~4x if reported as NO3 or NO3-N — ask the lab (https://www.ndsu.edu/veterinary-diagnostic-laboratory/livestock-water-bulletin). General sampling: clean plastic bottle, 1 quart+, rinse with the same water, fill completely (NDSU AS2053).
+- **2026-12-15 other sources:** RIBUNI 78xx numbers = 2026 theses (riego de pasto, semiestabulado) with cost tables. UNA Camoapa theses → IA advisors in Boaco. UCC (repositorio.ucc.edu.ni) → embryo theses. Engormix vets in Nicaragua are mostly pigs/general. faganic.com and Encuentra24 lawyer/surveyor ads fail. Justia lawyers: all Managua.
+
 ## Privacy lessons (Inspector)
 - Source PDFs (La Calera, URACCAN, UAM) print authors' personal yahoo/gmail — never copy them; Engormix shows street addresses — never copy.
 - Don't upgrade titles ("Dr. MV", "doctorado") beyond what the page says; check partnership status (La Campesina's Rikolto alliance had ENDED).
@@ -39,6 +43,8 @@
 - Do NOT name students just because they authored a thesis (PDFs also carry carnets/dedications) — reach them via the tutor or faculty.
 - Brochures/firm pages list deputies, personal hotmail/gmail and mobiles — keep only the office line; drop license numbers (SSL…) and honorifics like 'Cro.'.
 - Don't claim affiliation (e.g., "works at INBRA") unless the page says it; one-time news quotes ≠ track record.
+- CazVid/freelancer CVs: page may show only a first name while the URL leaks surnames — drop them.
+- Check that a 'new' thesis isn't another upload of one already cited (Omri/Tipitapa was).
 
 ## What R likes (from ratings)
 (no ratings yet)
