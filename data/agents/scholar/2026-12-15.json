@@ -1,0 +1,745 @@
+{
+ "date": "2026-12-15",
+ "hook": "Hey R, on dry winter grass just 0.72 kg/day of cottonseed meal took zebu-cross heifers from 223 to 379 g/day; tripling the dose added almost nothing beyond double (460 vs 459) — and it only pays if the meal is cheap. Plus: better-fed heifers got pregnant 83% vs 65% (+US$80 each in Florida), and 1 kg of fresh cheese took 5.58 L of milk.",
+ "papers": [
+  {
+   "title": "Efectos de la suplementación proteica invernal sobre parámetros productivos de vaquillas de reposición",
+   "authors": "Slanac AL, Balbuena O, Kucseva CD, Stahringer RC",
+   "year": 2007,
+   "journal": "Revista Veterinaria (UNNE) 18(1):24–28",
+   "lang": "es",
+   "url": "https://revistas.unne.edu.ar/index.php/vet/article/download/1919/1670",
+   "open_access": true,
+   "region": "Argentina – Chaco (Colonia Benítez)",
+   "climate": "subtropical, dry winter (May–Oct)",
+   "topic": "supplementation (winter protein)",
+   "finding": "40 zebu-cross heifers (9–10 months, 168 kg), 10 per treatment, on Dichantium caricosum (8.2% CP), 1.4 heifers/ha, 150 days May–October. Cottonseed expeller (36.6% CP) at 0 / 0.72 / 1.44 / 2.16 kg/day → ADG 223 / 379 / 459 / 460 g/day (Table 1, shrunk weight, P<0.001). Supplement per extra kg gained: 4.18 / 5.85 / 8.78 kg. The next spring ADG was 492 / 402 / 394 / 402 g/day (NS). No costs reported.",
+   "simple": "Zebu-cross heifers on dry winter grass: 0.72 kg/day of cottonseed meal lifted gain from 223 to 379 g/day. Doubling it added only 80 g more; tripling it added nothing. The first small dose does most of the work.",
+   "analogy": "Like priming a pump: the first litre gets it running, the third one just spills.",
+   "chart": {
+    "type": "bars",
+    "title": "Winter gain by daily cottonseed meal",
+    "labels": [
+     "0 kg",
+     "0.72 kg",
+     "1.44 kg",
+     "2.16 kg"
+    ],
+    "values": [
+     223,
+     379,
+     459,
+     460
+    ],
+    "unit": "g/day",
+    "highlight": 1,
+    "note": "Table 1, 150 days, 10 heifers/treatment"
+   },
+   "apply": {
+    "finca": "Aposentillo, January–April: start replacement heifers at ~0.4% of body weight of protein meal (0.7 kg for 170 kg), and only while there is still standing dry grass to eat.",
+    "dairy": "Same rule for dairy replacement heifers: a small protein dose keeps them growing toward first calving.",
+    "broker": "",
+    "msc": "The animal was the experimental unit and paddocks were rotated — the P values are optimistic."
+   },
+   "links": [
+    "Agrees with Bicalho 2014 (Cerrado): put supplement money in the dry season, at a low dose (0.2% of body weight there, 0.4% here).",
+    "A 2003 paper from the same station with the same design (Navamuel) reports a smaller response: 131 → 230 g/day at the low dose. Expect +100 to +156 g/day."
+   ],
+   "quiz": [
+    {
+     "q": "How much did 0.72 kg/day of meal add to daily gain?",
+     "options": [
+      "+156 g",
+      "+20 g",
+      "+500 g"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Going from 1.44 to 2.16 kg/day added…",
+     "options": [
+      "+200 g/day",
+      "about nothing (+1 g/day)",
+      "+80 g/day"
+     ],
+     "a": 1
+    },
+    {
+     "q": "With cattle at ~US$2.2/kg, when does the low dose pay as weight alone?",
+     "options": [
+      "At any meal price",
+      "Never",
+      "Only if delivered meal is cheap (below ~US$0.33–0.48/kg)"
+     ],
+     "a": 2
+    }
+   ],
+   "impact": {
+    "input": "0.72 kg/day cottonseed expeller (~0.4% BW) for 150 dry-season days",
+    "result": "+156 g/day (379 vs 223), ≈ +23 kg per heifer; above 1.44 kg/day nothing more",
+    "cost": "Not in the paper. Estimate at US$0.45/kg delivered: US$49/heifer, ≈US$2.1 per extra kg — about break-even at US$2.2/kg live weight",
+    "confidence": "low-medium — 10 heifers per group; the sister report shows a smaller response (+99 g/day)"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: zebu crosses on dry grass, same problem. Pays for reaching breeding weight sooner, barely as kilos sold. If the grass is gone, protein alone won't fix it. La Cruz: skip, no comparable dry season."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: the low dose roughly breaks even, and the 2003 report from the same station gained only 99 g/day extra — there it loses money above ~US$0.33/kg of meal. Unsupplemented heifers also grew faster in spring (492 vs 402 g/day, NS), which may erase part of the advantage.",
+   "transfer": "medium",
+   "trial": "Aposentillo, Jan–Apr: 12 weaned heifers on 0.7 kg/day protein meal vs 12 on mineral only, same grass; weigh at 0/45/90 d and again 60 d into the rains to see how much advantage remains."
+  },
+  {
+   "title": "Supplementation frequency and amount modulate postweaning growth and reproductive performance of Bos indicus-influenced beef heifers",
+   "authors": "Moriel P, Palmer E, Vedovatto M, et al.",
+   "year": 2020,
+   "journal": "Journal of Animal Science 98(8):skaa236",
+   "lang": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7431212",
+   "open_access": true,
+   "region": "USA – Florida (Ona)",
+   "climate": "subtropical humid",
+   "topic": "reproduction (replacement heifers)",
+   "finding": "64 Brangus heifers/year for 2 years (244 kg, 314 days old), 4 bahiagrass pastures per treatment per year, 168 days of concentrate (~22% CP) at 1.25% vs 1.75% of body weight (DM), fed daily or 3×/week. More concentrate: ADG 0.65 vs 0.71 kg/day (P=0.02), pubertal at start of breeding 81 vs 92% (P=0.05), final pregnancy 65 vs 83% (P=0.02). 3×/week vs daily: pregnancy 72 vs 75% (P=0.70), but slower growth and fewer pubertal heifers. Timed AI + Angus bulls for 79 days. Percentages cross-checked in the author's 2020 UF/IFAS proceedings (Table 2), which add feed cost: US$203 vs 283 per heifer.",
+   "simple": "Brangus heifers fed more before breeding (1.75% vs 1.25% of body weight) gained barely 60 g/day more, yet 83% got pregnant instead of 65%. Extra feed cost US$80 per heifer. Feeding three days a week gave similar pregnancy.",
+   "analogy": "Like arriving at the bus stop five minutes earlier: a small difference in speed, but you catch the bus instead of losing the year.",
+   "chart": {
+    "type": "bars",
+    "title": "Heifers pregnant by feeding level",
+    "labels": [
+     "1.25% of body weight",
+     "1.75% of body weight"
+    ],
+    "values": [
+     65,
+     83
+    ],
+    "unit": "% pregnant",
+    "highlight": 1,
+    "note": "2 years, 8 pastures per level and year, P=0.02"
+   },
+   "apply": {
+    "finca": "Weigh and check heifers ~60 days before breeding; put the extra feed only on those that are behind, not on the whole group.",
+    "dairy": "Heifers cycling before the first service calve earlier and start giving milk sooner.",
+    "broker": "",
+    "msc": "2×2 factorial with pasture as the experimental unit: a good example of correct replication."
+   },
+   "links": [
+    "Agrees with Saporitti 2016 (Corrientes): heifers already cycling were ~50 kg heavier than those in anestrus.",
+    "Adds to Martins 2022 (Florida): more zebu blood lowers pregnancy per AI — feed before breeding is one lever to compensate."
+   ],
+   "quiz": [
+    {
+     "q": "How many more heifers got pregnant with the higher level?",
+     "options": [
+      "+3 points",
+      "+18 points",
+      "+40 points"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much more feed cost per heifer (Florida)?",
+     "options": [
+      "US$8",
+      "US$280",
+      "US$80"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What changed when feeding 3 days a week instead of daily?",
+     "options": [
+      "No pregnancy difference detected, but slower growth and puberty",
+      "Pregnancy fell by half",
+      "Heifers grew faster"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Pre-breeding concentrate at 1.75% instead of 1.25% of body weight, 168 days",
+    "result": "+18 points pregnancy (83 vs 65%), +11 points cycling at breeding, +0.06 kg/day",
+    "cost": "+US$80/heifer (US$283 vs 203, Florida). Estimate with Nicaraguan prices: ~US$110 extra feed vs ~US$71 of extra calf — does not pay for the whole group",
+    "confidence": "medium for the biology (replicated, 2 years); low for the economics"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: the principle works (heifers must be cycling before breeding), but 4–5 kg/day of concentrate is expensive here. Use it only on lagging heifers, or use good rainy-season grass and breed later. La Cruz: feed and freight make it less attractive."
+   },
+   "evidence": "B",
+   "caveat": "Skeptic: the profit is Floridian — cheap feed (~US$0.33/kg) and a US$770 calf. With a ~US$396 calf and US$0.45/kg feed (estimates) it loses ~US$39 per heifer. The 18 points rest on ~11 heifers over two years, one site; Brahman crosses mature later than Brangus.",
+   "transfer": "low",
+   "trial": "30 replacement heifers: weigh 90 d before breeding; supplement only the lighter half up to ~60–65% of adult weight; palpate 60 d after breeding and compare pregnancy and cost per pregnant heifer."
+  },
+  {
+   "title": "Influência da qualidade do leite cru refrigerado no processamento, rendimento e qualidade do queijo Minas Frescal",
+   "authors": "Coelho KS, Cunha AF, Diogo ALG, Oliveira HM, Quintão LC",
+   "year": 2021,
+   "journal": "Revista Brasileira de Tecnologia Agroindustrial 15(1):3468–3482",
+   "lang": "pt",
+   "url": "https://periodicos.utfpr.edu.br/rbta/article/download/11665/8419",
+   "open_access": true,
+   "region": "Brazil – tropical (Viçosa, Minas Gerais)",
+   "climate": "tropical highland",
+   "topic": "dairy yield & milk quality (cheese plant)",
+   "finding": "30 batches of Minas Frescal (950–1,750 L each, pasteurised 75 °C/15 s) in one commercial plant. Mean yield 5.58 L of milk per kg of cheese; milk averaged 12.61% total solids, 480,000 somatic cells/mL and 1.83 million CFU/mL. Simple regressions (Table 6): L/kg = 14.913 − 0.740 × % total solids (p=0.033, r=−0.303); L/kg = 5.527 + 0.000000116 × cells/mL (p=0.029, r=0.330); bacteria not related (p=0.860). In the multivariate model nothing was significant. No costs.",
+   "simple": "In a Brazilian plant, one kilo of fresh cheese took 5.58 L of milk. Milk with more solids needed fewer litres; high cell counts needed slightly more. Bacteria did not change the kilos. Weak links: 30 batches from one plant.",
+   "analogy": "Like buying coffee cherries: you pay for the sack, but what you sell is the dry bean inside.",
+   "chart": {
+    "type": "bars",
+    "title": "Fresh cheese per 1,000 L (calculated from the paper's equations)",
+    "labels": [
+     "Solids 12.3%",
+     "Solids 12.8%",
+     "300k cells",
+     "1M cells"
+    ],
+    "values": [
+     172.1,
+     183.8,
+     179.8,
+     177.2
+    ],
+    "unit": "kg/1,000 L",
+    "highlight": 1,
+    "note": "derived from Table 6 regressions; the solids effect is a ceiling"
+   },
+   "apply": {
+    "finca": "Cull chronic mastitis cows for the milk they lose in the udder; the cheese loss is small by comparison.",
+    "dairy": "Pay suppliers by total solids, not only by litre, and weigh litres in and kilos out of every batch. Target for fresh cheese: ~5.6 L/kg.",
+    "broker": "",
+    "msc": "With n=30, r=0.33 gives p≈0.075, not 0.029: a good exercise in re-checking published statistics."
+   },
+   "links": [
+    "Complements Jurado-Gámez 2020 (Colombia): high cell counts cost 3.2–3.8 kg milk/cow/day in Holsteins — the big loss is in the udder, not in the vat.",
+    "Clashes with Vieira 2010 (cited in Silva 2012, UFMG), which reported yield losses of 10–15% with high cell counts; here only ~1.4%."
+   ],
+   "quiz": [
+    {
+     "q": "How many litres did one kilo of fresh cheese take?",
+     "options": [
+      "3.2 L",
+      "5.58 L",
+      "10 L"
+     ],
+     "a": 1
+    },
+    {
+     "q": "From 300,000 to 1 million cells/mL, about how much cheese is lost per 1,000 L?",
+     "options": [
+      "~2.6 kg",
+      "~26 kg",
+      "~60 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the best decision for R's plant?",
+     "options": [
+      "Ignore bacteria, they never matter",
+      "Pay only by litre",
+      "Measure solids and yield of every batch"
+     ],
+     "a": 2
+    }
+   ],
+   "impact": {
+    "input": "Milk with +0.5 point total solids (12.3 → 12.8%)",
+    "result": "Up to +11.7 kg of fresh cheese per 1,000 L (172 → 184, derived; ceiling). Cells 300k → 1M: −2.6 kg",
+    "cost": "Not reported. Lactometer/solids test: low cost (estimate)",
+    "confidence": "low — one plant, 30 batches, weak correlations that vanish in the multivariate model"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Useful as a yardstick for the future plant, with milk from either farm. Queso fresco is the closest; queso seco or quesillo will need other L/kg. Bacteria still matter for safety and shelf life, even if they don't change kilos."
+   },
+   "evidence": "D",
+   "caveat": "Skeptic: r≈0.3 explains ~10% of the variation and disappears in the multivariate model; with n=30 those r values would not be significant (p≈0.075 and 0.10). +11.7 kg would need almost all the extra solids to stay in the cheese — treat it as a ceiling.",
+   "transfer": "medium",
+   "trial": "20 batches at any local cheese maker: record litres, % solids, CMT result and kilos of cheese; calculate R's own L/kg before setting a milk price."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Calf rearing — newborn calf deaths: causes, colostrum and navel care, Central America (ES)",
+   "why": "Every calf that dies in its first month is a year of cow cost lost; we have no Central American mortality figures yet.",
+   "found": "Candidates found by search (not opened): a University of Costa Rica document and an Agronomía Mesoamericana article.",
+   "next": "Keep % mortality by age, main causes, effect of colostrum/navel care, cost.",
+   "sources": [
+    {
+     "t": "UCR Kérwá 0c8cf65b (candidate)",
+     "u": "https://www.kerwa.ucr.ac.cr/bitstreams/0c8cf65b-fb32-4f86-a8e1-005f929690bf/download"
+    },
+    {
+     "t": "Agronomía Mesoamericana 15430 (candidate)",
+     "u": "https://archivo.revistas.ucr.ac.cr/index.php/agromeso/article/view/15430"
+    }
+   ]
+  },
+  {
+   "topic": "Namibia (2 papers) — lick supplementation of beef cows on savanna: condition, calves weaned, cost (EN)",
+   "why": "R buys mineral and protein every year; this tests whether licks really pay on poor pasture.",
+   "found": "Candidates found by search (not opened): a University of Pretoria thesis on lick supplements in Namibia and a South African journal article.",
+   "next": "Keep g/day of lick, change in cow weight, calving %, weaning weight, cost.",
+   "sources": [
+    {
+     "t": "Univ. Pretoria thesis (candidate)",
+     "u": "https://repository.up.ac.za/handle/2263/29621"
+    },
+    {
+     "t": "SAJAS 44(5) 07 (candidate)",
+     "u": "https://scielo.org.za/pdf/sajas/v44n5/07.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Soils — recovering degraded pasture with a crop phase (crop-livestock integration), Brazil Cerrado (PT)",
+   "why": "A maize or sorghum crop can pay for the pasture renovation — useful on tired paddocks.",
+   "found": "Candidates found by search (not opened): an Embrapa chapter on integrated systems and an Embrapa Cerrados bulletin.",
+   "next": "Keep kg live weight/ha before and after, crop yield, cost per ha, years the effect lasts.",
+   "sources": [
+    {
+     "t": "Embrapa Alice 1112923 (candidate)",
+     "u": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1112923/1/Sistemasdeproducaoemintegracao.pdf"
+    },
+    {
+     "t": "Embrapa Cerrados Bolpd 419 (candidate)",
+     "u": "https://ainfo.cnptia.embrapa.br/digital/bitstream/doc/1172478/1/Bolpd-419-CPAC.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en pasto seco, solo 0,72 kg/día de harina de algodón llevó a vaquillas cruza cebú de 223 a 379 g/día; pasar del doble al triple no sumó nada (459 vs 460) — y solo paga si la harina es barata. Además: vaquillas mejor alimentadas se preñaron 83% vs 65% (+US$80 cada una en Florida), y 1 kg de queso fresco llevó 5,58 L de leche.",
+   "papers": [
+    {
+     "finding": "40 vaquillas cruza cebú (9–10 meses, 168 kg), 10 por tratamiento, en Dichantium caricosum (8,2% PB), 1,4 vaquillas/ha, 150 días de mayo a octubre. Expeller de algodón (36,6% PB) a 0 / 0,72 / 1,44 / 2,16 kg/día → ganancia 223 / 379 / 459 / 460 g/día (Tabla 1, peso con desbaste, P<0,001). Suplemento por kg extra: 4,18 / 5,85 / 8,78 kg. En la primavera siguiente: 492 / 402 / 394 / 402 g/día (NS). Sin costos.",
+     "simple": "Vaquillas cruza cebú en pasto seco: 0,72 kg/día de harina de algodón subió la ganancia de 223 a 379 g/día. El doble sumó solo 80 g más; el triple, nada. La primera dosis pequeña hace casi todo el trabajo.",
+     "analogy": "Como cebar una bomba: el primer litro la arranca, el tercero solo se derrama.",
+     "chart": {
+      "title": "Ganancia en época seca según harina de algodón por día",
+      "labels": [
+       "0 kg",
+       "0,72 kg",
+       "1,44 kg",
+       "2,16 kg"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo, enero–abril: empieza con ~0,4% del peso vivo en harina proteica (0,7 kg para 170 kg) en las vaquillas de reemplazo, y solo mientras quede pasto seco en pie.",
+      "dairy": "La misma regla para las vaquillas lecheras: una dosis pequeña de proteína las mantiene creciendo hacia el primer parto.",
+      "broker": "",
+      "msc": "El animal fue la unidad experimental y los potreros se rotaron: los valores P son optimistas."
+     },
+     "links": [
+      "Coincide con Bicalho 2014 (Cerrado): pon el dinero del suplemento en la época seca y a dosis baja (0,2% del peso allá, 0,4% aquí).",
+      "Un paper de 2003 de la misma estación y con el mismo diseño (Navamuel) da menos respuesta: 131 → 230 g/día con la dosis baja. Espera entre +100 y +156 g/día."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto sumó 0,72 kg/día de harina a la ganancia diaria?",
+       "options": [
+        "+156 g",
+        "+20 g",
+        "+500 g"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Pasar de 1,44 a 2,16 kg/día sumó…",
+       "options": [
+        "+200 g/día",
+        "casi nada (+1 g/día)",
+        "+80 g/día"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Con ganado a ~US$2,2/kg, ¿cuándo paga la dosis baja solo por peso?",
+       "options": [
+        "A cualquier precio de la harina",
+        "Nunca",
+        "Solo si la harina puesta en finca es barata (menos de ~US$0,33–0,48/kg)"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "0,72 kg/día de expeller de algodón (~0,4% del peso) por 150 días secos",
+      "result": "+156 g/día (379 vs 223), ≈ +23 kg por vaquilla; arriba de 1,44 kg/día nada más",
+      "cost": "No está en el paper. Estimado a US$0,45/kg puesto en finca: US$49/vaquilla, ≈US$2,1 por kg extra — casi tablas con ganado a US$2,2/kg",
+      "confidence": "baja-media — 10 vaquillas por grupo; el reporte hermano muestra menos respuesta (+99 g/día)"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: cruces cebú en pasto seco, el mismo problema. Paga por llegar antes al peso de monta, apenas como kilos vendidos. Si ya no hay pasto, la proteína sola no lo arregla. La Cruz: sáltalo, no hay una época seca comparable."
+     },
+     "caveat": "The Skeptic: la dosis baja queda casi en tablas, y el reporte de 2003 de la misma estación ganó solo 99 g/día extra — ahí pierde dinero si la harina pasa de ~US$0,33/kg. Las vaquillas sin suplemento crecieron más en primavera (492 vs 402 g/día, NS), lo que puede borrar parte de la ventaja.",
+     "trial": "Aposentillo, enero–abril: 12 vaquillas destetadas con 0,7 kg/día de harina proteica vs 12 solo con mineral, mismo pasto; pesa a 0/45/90 días y otra vez 60 días después de entrar las lluvias para ver cuánta ventaja queda."
+    },
+    {
+     "finding": "64 vaquillas Brangus por año durante 2 años (244 kg, 314 días de edad), 4 potreros de bahiagrass por tratamiento y año, 168 días de concentrado (~22% PB) al 1,25% vs 1,75% del peso vivo (MS), dado a diario o 3 veces por semana. Más concentrado: ganancia 0,65 vs 0,71 kg/día (P=0,02), púberes al inicio de la monta 81 vs 92% (P=0,05), preñez final 65 vs 83% (P=0,02). 3 veces por semana vs diario: preñez 72 vs 75% (P=0,70), pero menos crecimiento y menos vaquillas púberes. IATF + toros Angus por 79 días. Porcentajes cotejados con las memorias UF/IFAS 2020 del autor (Tabla 2), que agregan el costo del alimento: US$203 vs 283 por vaquilla.",
+     "simple": "Vaquillas Brangus con más alimento antes de la monta (1,75% vs 1,25% del peso) ganaron apenas 60 g/día más, pero se preñó el 83% en vez del 65%. Costó US$80 más por vaquilla. Darlo tres días por semana dio preñez parecida.",
+     "analogy": "Como llegar cinco minutos antes a la parada: poca diferencia de velocidad, pero agarras el bus en vez de perder el año.",
+     "chart": {
+      "title": "Vaquillas preñadas según nivel de alimento",
+      "labels": [
+       "1,25% del peso vivo",
+       "1,75% del peso vivo"
+      ]
+     },
+     "apply": {
+      "finca": "Pesa y revisa las vaquillas ~60 días antes de la monta; dale el alimento extra solo a las atrasadas, no a todo el lote.",
+      "dairy": "Las vaquillas que ya ciclan antes del primer servicio paren antes y empiezan a dar leche antes.",
+      "broker": "",
+      "msc": "Factorial 2×2 con el potrero como unidad experimental: buen ejemplo de repetición correcta."
+     },
+     "links": [
+      "Coincide con Saporitti 2016 (Corrientes): las vaquillas que ya ciclaban pesaban ~50 kg más que las que estaban en anestro.",
+      "Suma a Martins 2022 (Florida): más sangre cebú baja la preñez por IA — alimentar antes de la monta es una palanca para compensar."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuántas vaquillas más se preñaron con el nivel alto?",
+       "options": [
+        "+3 puntos",
+        "+18 puntos",
+        "+40 puntos"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuánto más costó el alimento por vaquilla (Florida)?",
+       "options": [
+        "US$8",
+        "US$280",
+        "US$80"
+       ],
+       "a": 2
+      },
+      {
+       "q": "¿Qué cambió al dar el alimento 3 días por semana en vez de diario?",
+       "options": [
+        "No se detectó diferencia en preñez, pero crecieron menos y hubo menos púberes",
+        "La preñez cayó a la mitad",
+        "Las vaquillas crecieron más rápido"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Concentrado antes de la monta al 1,75% en vez del 1,25% del peso, 168 días",
+      "result": "+18 puntos de preñez (83 vs 65%), +11 puntos ciclando al inicio de la monta, +0,06 kg/día",
+      "cost": "+US$80/vaquilla (US$283 vs 203, Florida). Estimado con precios de Nicaragua: ~US$110 de alimento extra vs ~US$71 de ternero extra — no paga para todo el lote",
+      "confidence": "media para la biología (con repeticiones, 2 años); baja para la economía"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: el principio sirve (la vaquilla debe ciclar antes de la monta), pero 4–5 kg/día de concentrado es caro aquí. Úsalo solo en las atrasadas, o aprovecha el buen pasto de lluvias y monta más tarde. La Cruz: el alimento y el flete lo hacen menos atractivo."
+     },
+     "caveat": "The Skeptic: la ganancia es de Florida — alimento barato (~US$0,33/kg) y ternero de US$770. Con un ternero de ~US$396 y alimento a US$0,45/kg (estimados) pierde ~US$39 por vaquilla. Los 18 puntos descansan en ~11 vaquillas en dos años y un solo sitio; los cruces Brahman maduran más tarde que el Brangus.",
+     "trial": "30 vaquillas de reemplazo: pésalas 90 días antes de la monta; suplementa solo la mitad más liviana hasta ~60–65% del peso adulto; palpa 60 días después de la monta y compara preñez y costo por vaquilla preñada."
+    },
+    {
+     "finding": "30 lotes de queso Minas Frescal (950–1.750 L cada uno, pasteurizado a 75 °C/15 s) en una planta comercial. Rendimiento medio 5,58 L de leche por kg de queso; la leche promedió 12,61% de sólidos totales, 480.000 células somáticas/mL y 1,83 millones de UFC/mL. Regresiones simples (Tabla 6): L/kg = 14,913 − 0,740 × % sólidos totales (p=0,033, r=−0,303); L/kg = 5,527 + 0,000000116 × células/mL (p=0,029, r=0,330); bacterias sin relación (p=0,860). En el modelo multivariado nada fue significativo. Sin costos.",
+     "simple": "En una planta brasileña, un kilo de queso fresco llevó 5,58 L de leche. Con más sólidos se necesitaron menos litros; con células altas, un poco más. Las bacterias no cambiaron los kilos. Relación débil: 30 lotes de una planta.",
+     "analogy": "Como comprar café en uva: pagas el saco, pero lo que vendes es el grano seco de adentro.",
+     "chart": {
+      "title": "Queso fresco por 1.000 L (calculado con las ecuaciones del paper)",
+      "labels": [
+       "Sólidos 12,3%",
+       "Sólidos 12,8%",
+       "300 mil células",
+       "1 millón de células"
+      ]
+     },
+     "apply": {
+      "finca": "Descarta las vacas con mastitis crónica por la leche que pierden en la ubre; la pérdida en queso es pequeña en comparación.",
+      "dairy": "Paga a los proveedores por sólidos totales, no solo por litro, y pesa litros que entran y kilos que salen en cada lote. Meta para queso fresco: ~5,6 L/kg.",
+      "broker": "",
+      "msc": "Con n=30, r=0,33 da p≈0,075, no 0,029: buen ejercicio para revisar estadísticas publicadas."
+     },
+     "links": [
+      "Complementa a Jurado-Gámez 2020 (Colombia): las células altas cuestan 3,2–3,8 kg de leche/vaca/día en Holstein — la pérdida grande está en la ubre, no en la tina.",
+      "Choca con Vieira 2010 (citado en Silva 2012, UFMG), que reportó pérdidas de rendimiento de 10–15% con células altas; aquí solo ~1,4%."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuántos litros llevó un kilo de queso fresco?",
+       "options": [
+        "3,2 L",
+        "5,58 L",
+        "10 L"
+       ],
+       "a": 1
+      },
+      {
+       "q": "De 300.000 a 1 millón de células/mL, ¿cuánto queso se pierde por cada 1.000 L?",
+       "options": [
+        "~2,6 kg",
+        "~26 kg",
+        "~60 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuál es la mejor decisión para la planta de R?",
+       "options": [
+        "Ignorar las bacterias, nunca importan",
+        "Pagar solo por litro",
+        "Medir sólidos y rendimiento de cada lote"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "Leche con +0,5 punto de sólidos totales (12,3 → 12,8%)",
+      "result": "Hasta +11,7 kg de queso fresco por 1.000 L (172 → 184, derivado; es un techo). Células 300 mil → 1 millón: −2,6 kg",
+      "cost": "No reportado. Lactómetro/prueba de sólidos: bajo costo (estimado)",
+      "confidence": "baja — una planta, 30 lotes, correlaciones débiles que desaparecen en el modelo multivariado"
+     },
+     "nicaragua": {
+      "why": "Sirve como vara de medir para la futura planta, con leche de cualquiera de las dos fincas. El queso fresco es el más parecido; el queso seco o el quesillo tendrán otros L/kg. Las bacterias siguen importando por inocuidad y vida útil, aunque no cambien los kilos."
+     },
+     "caveat": "The Skeptic: r≈0,3 explica ~10% de la variación y desaparece en el modelo multivariado; con n=30 esos r no serían significativos (p≈0,075 y 0,10). +11,7 kg exigiría que casi todos los sólidos extra se queden en el queso — tómalo como techo.",
+     "trial": "20 lotes con cualquier quesero local: anota litros, % de sólidos, resultado de CMT y kilos de queso; calcula tu propio L/kg antes de fijar el precio de la leche."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Cría de terneros — muertes de recién nacidos: causas, calostro y cura del ombligo, Centroamérica (ES)",
+     "why": "Cada ternero que muere en su primer mes es un año de costo de vaca perdido; aún no tenemos cifras de mortalidad de Centroamérica.",
+     "found": "Candidatos encontrados (no abiertos): un documento de la Universidad de Costa Rica y un artículo de Agronomía Mesoamericana.",
+     "next": "Guardar % de mortalidad por edad, causas principales, efecto del calostro y del ombligo, costo."
+    },
+    {
+     "topic": "Namibia (2 papers) — suplementación con lamederos en vacas de carne en sabana: condición, terneros destetados, costo (EN)",
+     "why": "Compras mineral y proteína cada año; esto prueba si los lamederos de verdad pagan en pasto pobre.",
+     "found": "Candidatos encontrados (no abiertos): una tesis de la Universidad de Pretoria sobre lamederos en Namibia y un artículo de revista sudafricana.",
+     "next": "Guardar g/día de lamedero, cambio de peso de la vaca, % de parición, peso al destete, costo."
+    },
+    {
+     "topic": "Suelos — recuperar pasto degradado con una fase de cultivo (integración agricultura-ganadería), Cerrado de Brasil (PT)",
+     "why": "Un cultivo de maíz o sorgo puede pagar la renovación del pasto — útil en potreros cansados.",
+     "found": "Candidatos encontrados (no abiertos): un capítulo de Embrapa sobre sistemas integrados y un boletín de Embrapa Cerrados.",
+     "next": "Guardar kg de peso vivo/ha antes y después, rendimiento del cultivo, costo por ha, años que dura el efecto."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, em pasto seco, só 0,72 kg/dia de torta de algodão levou novilhas cruzadas zebu de 223 a 379 g/dia; passar do dobro para o triplo não somou nada (459 vs 460) — e só se paga se a torta for barata. Além disso: novilhas mais bem alimentadas emprenharam 83% vs 65% (+US$80 cada na Flórida), e 1 kg de queijo fresco levou 5,58 L de leite.",
+   "papers": [
+    {
+     "finding": "40 novilhas cruzadas zebu (9–10 meses, 168 kg), 10 por tratamento, em Dichantium caricosum (8,2% PB), 1,4 novilha/ha, 150 dias de maio a outubro. Torta de algodão (36,6% PB) a 0 / 0,72 / 1,44 / 2,16 kg/dia → GMD 223 / 379 / 459 / 460 g/dia (Tabela 1, peso com jejum, P<0,001). Suplemento por kg extra: 4,18 / 5,85 / 8,78 kg. Na primavera seguinte: 492 / 402 / 394 / 402 g/dia (NS). Sem custos.",
+     "simple": "Novilhas cruzadas zebu em pasto seco: 0,72 kg/dia de torta de algodão subiu o ganho de 223 para 379 g/dia. O dobro somou só 80 g; o triplo, nada. A primeira dose pequena faz quase todo o trabalho.",
+     "analogy": "Como escorvar uma bomba: o primeiro litro faz ela pegar, o terceiro só derrama.",
+     "chart": {
+      "title": "Ganho na seca conforme a torta de algodão por dia",
+      "labels": [
+       "0 kg",
+       "0,72 kg",
+       "1,44 kg",
+       "2,16 kg"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo, janeiro–abril: comece com ~0,4% do peso vivo em farelo proteico (0,7 kg para 170 kg) nas novilhas de reposição, e só enquanto houver pasto seco em pé.",
+      "dairy": "A mesma regra para as novilhas leiteiras: uma dose pequena de proteína as mantém crescendo até o primeiro parto.",
+      "broker": "",
+      "msc": "O animal foi a unidade experimental e os piquetes foram rotacionados: os valores de P são otimistas."
+     },
+     "links": [
+      "Concorda com Bicalho 2014 (Cerrado): ponha o dinheiro do suplemento na seca e em dose baixa (0,2% do peso lá, 0,4% aqui).",
+      "Um artigo de 2003 da mesma estação e com o mesmo desenho (Navamuel) mostra resposta menor: 131 → 230 g/dia na dose baixa. Espere entre +100 e +156 g/dia."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto 0,72 kg/dia de torta somou ao ganho diário?",
+       "options": [
+        "+156 g",
+        "+20 g",
+        "+500 g"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Passar de 1,44 para 2,16 kg/dia somou…",
+       "options": [
+        "+200 g/dia",
+        "quase nada (+1 g/dia)",
+        "+80 g/dia"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Com gado a ~US$2,2/kg, quando a dose baixa se paga só pelo peso?",
+       "options": [
+        "A qualquer preço da torta",
+        "Nunca",
+        "Só se a torta posta na fazenda for barata (abaixo de ~US$0,33–0,48/kg)"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "0,72 kg/dia de torta de algodão (~0,4% do peso) por 150 dias de seca",
+      "result": "+156 g/dia (379 vs 223), ≈ +23 kg por novilha; acima de 1,44 kg/dia nada mais",
+      "cost": "Não está no artigo. Estimativa a US$0,45/kg posto na fazenda: US$49/novilha, ≈US$2,1 por kg extra — quase empate com gado a US$2,2/kg",
+      "confidence": "baixa-média — 10 novilhas por grupo; o relato irmão mostra resposta menor (+99 g/dia)"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: cruzados zebu em pasto seco, o mesmo problema. Paga-se por chegar antes ao peso de monta, mal se paga como quilos vendidos. Se o pasto acabou, só proteína não resolve. La Cruz: pule, não há seca comparável."
+     },
+     "caveat": "The Skeptic: a dose baixa quase empata, e o relato de 2003 da mesma estação ganhou só 99 g/dia a mais — ali perde dinheiro se a torta passar de ~US$0,33/kg. As novilhas sem suplemento cresceram mais na primavera (492 vs 402 g/dia, NS), o que pode apagar parte da vantagem.",
+     "trial": "Aposentillo, janeiro–abril: 12 novilhas desmamadas com 0,7 kg/dia de farelo proteico vs 12 só com mineral, mesmo pasto; pese aos 0/45/90 dias e de novo 60 dias após o início das chuvas para ver quanta vantagem sobra."
+    },
+    {
+     "finding": "64 novilhas Brangus por ano durante 2 anos (244 kg, 314 dias de idade), 4 piquetes de bahiagrass por tratamento e ano, 168 dias de concentrado (~22% PB) a 1,25% vs 1,75% do peso vivo (MS), diário ou 3 vezes por semana. Mais concentrado: GMD 0,65 vs 0,71 kg/dia (P=0,02), púberes no início da monta 81 vs 92% (P=0,05), prenhez final 65 vs 83% (P=0,02). 3 vezes por semana vs diário: prenhez 72 vs 75% (P=0,70), mas menos crescimento e menos novilhas púberes. IATF + touros Angus por 79 dias. Percentuais conferidos nos anais UF/IFAS 2020 do autor (Tabela 2), que acrescentam o custo do alimento: US$203 vs 283 por novilha.",
+     "simple": "Novilhas Brangus com mais alimento antes da monta (1,75% vs 1,25% do peso) ganharam só 60 g/dia a mais, mas 83% emprenharam em vez de 65%. Custou US$80 a mais por novilha. Três dias por semana deu prenhez parecida.",
+     "analogy": "Como chegar cinco minutos antes ao ponto: pouca diferença de velocidade, mas você pega o ônibus em vez de perder o ano.",
+     "chart": {
+      "title": "Novilhas prenhes por nível de alimento",
+      "labels": [
+       "1,25% do peso vivo",
+       "1,75% do peso vivo"
+      ]
+     },
+     "apply": {
+      "finca": "Pese e avalie as novilhas ~60 dias antes da monta; dê o alimento extra só às atrasadas, não ao lote todo.",
+      "dairy": "Novilhas que já ciclam antes do primeiro serviço parem antes e começam a dar leite antes.",
+      "broker": "",
+      "msc": "Fatorial 2×2 com o piquete como unidade experimental: bom exemplo de repetição correta."
+     },
+     "links": [
+      "Concorda com Saporitti 2016 (Corrientes): as novilhas que já ciclavam pesavam ~50 kg a mais que as em anestro.",
+      "Soma a Martins 2022 (Flórida): mais sangue zebu reduz a prenhez por IA — alimentar antes da monta é uma alavanca para compensar."
+     ],
+     "quiz": [
+      {
+       "q": "Quantas novilhas a mais emprenharam no nível alto?",
+       "options": [
+        "+3 pontos",
+        "+18 pontos",
+        "+40 pontos"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Quanto a mais custou o alimento por novilha (Flórida)?",
+       "options": [
+        "US$8",
+        "US$280",
+        "US$80"
+       ],
+       "a": 2
+      },
+      {
+       "q": "O que mudou ao dar o alimento 3 dias por semana em vez de diário?",
+       "options": [
+        "Nenhuma diferença detectada na prenhez, mas menos crescimento e menos púberes",
+        "A prenhez caiu pela metade",
+        "As novilhas cresceram mais rápido"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Concentrado antes da monta a 1,75% em vez de 1,25% do peso, 168 dias",
+      "result": "+18 pontos de prenhez (83 vs 65%), +11 pontos ciclando no início da monta, +0,06 kg/dia",
+      "cost": "+US$80/novilha (US$283 vs 203, Flórida). Estimativa com preços da Nicarágua: ~US$110 de alimento extra vs ~US$71 de bezerro extra — não se paga para o lote todo",
+      "confidence": "média para a biologia (com repetições, 2 anos); baixa para a economia"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: o princípio serve (a novilha precisa ciclar antes da monta), mas 4–5 kg/dia de concentrado é caro aqui. Use só nas atrasadas, ou aproveite o bom pasto das águas e faça a monta mais tarde. La Cruz: alimento e frete tornam menos atraente."
+     },
+     "caveat": "The Skeptic: o lucro é da Flórida — alimento barato (~US$0,33/kg) e bezerro de US$770. Com bezerro de ~US$396 e alimento a US$0,45/kg (estimativas) perde ~US$39 por novilha. Os 18 pontos se apoiam em ~11 novilhas em dois anos e um só local; cruzados Brahman amadurecem mais tarde que o Brangus.",
+     "trial": "30 novilhas de reposição: pese 90 dias antes da monta; suplemente só a metade mais leve até ~60–65% do peso adulto; palpe 60 dias após a monta e compare prenhez e custo por novilha prenhe."
+    },
+    {
+     "finding": "30 lotes de queijo Minas Frescal (950–1.750 L cada, pasteurizado a 75 °C/15 s) em um laticínio comercial. Rendimento médio 5,58 L de leite por kg de queijo; o leite teve em média 12,61% de sólidos totais, 480.000 células somáticas/mL e 1,83 milhão de UFC/mL. Regressões simples (Tabela 6): L/kg = 14,913 − 0,740 × % sólidos totais (p=0,033, r=−0,303); L/kg = 5,527 + 0,000000116 × células/mL (p=0,029, r=0,330); bactérias sem relação (p=0,860). No modelo multivariado nada foi significativo. Sem custos.",
+     "simple": "Em um laticínio brasileiro, um quilo de queijo fresco levou 5,58 L de leite. Com mais sólidos foram menos litros; com células altas, um pouco mais. As bactérias não mudaram os quilos. Relação fraca: 30 lotes de uma planta.",
+     "analogy": "Como comprar café cereja: você paga a saca, mas o que vende é o grão seco de dentro.",
+     "chart": {
+      "title": "Queijo fresco por 1.000 L (calculado com as equações do artigo)",
+      "labels": [
+       "Sólidos 12,3%",
+       "Sólidos 12,8%",
+       "300 mil células",
+       "1 milhão de células"
+      ]
+     },
+     "apply": {
+      "finca": "Descarte as vacas com mastite crônica pelo leite que perdem no úbere; a perda em queijo é pequena em comparação.",
+      "dairy": "Pague os fornecedores por sólidos totais, não só por litro, e pese litros que entram e quilos que saem em cada lote. Meta para queijo fresco: ~5,6 L/kg.",
+      "broker": "",
+      "msc": "Com n=30, r=0,33 dá p≈0,075, não 0,029: bom exercício para revisar estatísticas publicadas."
+     },
+     "links": [
+      "Complementa Jurado-Gámez 2020 (Colômbia): células altas custam 3,2–3,8 kg de leite/vaca/dia em Holandês — a grande perda está no úbere, não no tanque.",
+      "Contradiz Vieira 2010 (citado em Silva 2012, UFMG), que relatou perdas de rendimento de 10–15% com células altas; aqui só ~1,4%."
+     ],
+     "quiz": [
+      {
+       "q": "Quantos litros levou um quilo de queijo fresco?",
+       "options": [
+        "3,2 L",
+        "5,58 L",
+        "10 L"
+       ],
+       "a": 1
+      },
+      {
+       "q": "De 300.000 a 1 milhão de células/mL, quanto queijo se perde por 1.000 L?",
+       "options": [
+        "~2,6 kg",
+        "~26 kg",
+        "~60 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Qual é a melhor decisão para o laticínio do R?",
+       "options": [
+        "Ignorar as bactérias, nunca importam",
+        "Pagar só por litro",
+        "Medir sólidos e rendimento de cada lote"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "Leite com +0,5 ponto de sólidos totais (12,3 → 12,8%)",
+      "result": "Até +11,7 kg de queijo fresco por 1.000 L (172 → 184, derivado; é um teto). Células 300 mil → 1 milhão: −2,6 kg",
+      "cost": "Não relatado. Lactômetro/teste de sólidos: baixo custo (estimativa)",
+      "confidence": "baixa — um laticínio, 30 lotes, correlações fracas que somem no modelo multivariado"
+     },
+     "nicaragua": {
+      "why": "Serve como régua para o futuro laticínio, com leite de qualquer das duas fazendas. O queijo fresco é o mais parecido; queso seco ou quesillo terão outros L/kg. As bactérias continuam importando para segurança e vida útil, mesmo sem mudar os quilos."
+     },
+     "caveat": "The Skeptic: r≈0,3 explica ~10% da variação e some no modelo multivariado; com n=30 esses r não seriam significativos (p≈0,075 e 0,10). +11,7 kg exigiria que quase todos os sólidos extras ficassem no queijo — trate como teto.",
+     "trial": "20 lotes com qualquer queijeiro local: anote litros, % de sólidos, resultado do CMT e quilos de queijo; calcule seu próprio L/kg antes de fixar o preço do leite."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Cria de bezerros — mortes de recém-nascidos: causas, colostro e cura do umbigo, América Central (ES)",
+     "why": "Cada bezerro que morre no primeiro mês é um ano de custo de vaca perdido; ainda não temos números de mortalidade da América Central.",
+     "found": "Candidatos encontrados (não abertos): um documento da Universidade da Costa Rica e um artigo da Agronomía Mesoamericana.",
+     "next": "Guardar % de mortalidade por idade, causas principais, efeito do colostro e do umbigo, custo."
+    },
+    {
+     "topic": "Namíbia (2 artigos) — suplementação em cocho para vacas de corte na savana: condição, bezerros desmamados, custo (EN)",
+     "why": "Você compra mineral e proteína todo ano; isto testa se o suplemento realmente se paga em pasto pobre.",
+     "found": "Candidatos encontrados (não abertos): uma tese da Universidade de Pretória sobre suplementos na Namíbia e um artigo de revista sul-africana.",
+     "next": "Guardar g/dia de suplemento, mudança de peso da vaca, % de parição, peso à desmama, custo."
+    },
+    {
+     "topic": "Solos — recuperar pasto degradado com uma fase de lavoura (integração lavoura-pecuária), Cerrado (PT)",
+     "why": "Uma lavoura de milho ou sorgo pode pagar a renovação do pasto — útil em piquetes cansados.",
+     "found": "Candidatos encontrados (não abertos): um capítulo da Embrapa sobre sistemas integrados e um boletim da Embrapa Cerrados.",
+     "next": "Guardar kg de peso vivo/ha antes e depois, produtividade da lavoura, custo por ha, anos que o efeito dura."
+    }
+   ]
+  }
+ }
+}
