@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-15",
+ "hello": "⚠️ Robot on your Mac: 6th night still on 2.0.1 — load 2.0.2 (extension/r-robot.zip → chrome://extensions → Load unpacked). House exits are still not sales (406 today), and 605 of the 645 ads added since Dec 9 came without a photo. All 5 agents delivered on time. Hey R, here's what I have for you today: the lab that tests your well water for sulfate (CIRA, +505 2278 6981); a small protein dose that took heifers from 223 to 379 g/day on dry grass, with the maximum price to pay; and a $295k ocean-view home above Playa Maderas. Your dashboard request (#37) is queued for The Broker, tomorrow 7:10.",
+ "top": [
+  {
+   "agent": "scout",
+   "go": "scout",
+   "ref": "https://cira.unan.edu.ni/index.php/laboratorio-de-aguas-naturales/",
+   "title": "Call CIRA today: test the Aposentillo well before the dry season",
+   "text": "The Scout found the lab: CIRA / UNAN-Managua, Jonathan Herrera Merlo, +505 2278 6981. It measures sulfate, dissolved solids and nitrate. Why it matters: The Scholar's paper showed cattle deaths above 3,000 mg/L of sulfate. Ask for the price per sample, the bottle and how to ship it (none of it is published). IPSA publishes US$162 for 18 analyses, but its list doesn't show sulfate. Use the same test on any finca before you make an offer."
+  },
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://revistas.unne.edu.ar/index.php/vet/article/download/1919/1670",
+   "title": "Dry-season protein: 0.72 kg/day took heifers from 223 to 379 g/day — know your maximum price",
+   "text": "Chaco, zebu crosses, 150 days: about +23 kg per heifer; above 1.44 kg/day nothing more. At US$2.2/kg live weight, cottonseed meal breaks even at US$0.33–0.48/kg delivered (C$548–797/qq). My estimate for the same protein from soymeal: C$645–1,017/qq. The Buyer's Chicago reference is already C$628/qq before freight, so as kilos sold it is tight; it makes more sense to get replacement heifers to breeding weight sooner. Get a delivered quote first, then test 12 vs 12 at Aposentillo, January–April."
+  },
+  {
+   "agent": "broker",
+   "go": "broker",
+   "ref": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/5-acre-ocean-view-home-above-playa-maderas-in-san-juan-del-sur-nicaragua/33384248",
+   "title": "Playa Maderas: ocean-view home on 5 acres at $295k — plus one call in Popoyo",
+   "text": "Same area as the $1.25M villa you liked. Six other homes on 4–9 acres around San Juan del Sur ask $199–675k, median $362k. Caution: the older ad says 1 bedroom and 300 m², which doesn't add up, and it is a re-post, not new. Also: 13.5 acres in Popoyo at $55k with one agent and what may be the same land at $109k with another. Ask both for the cadastral number before anything else (risk 4)."
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time (10:55): lesson on veranda fabrics — dirty cloth shows mould in 100 days at 70% humidity, 10 at 80%, 2 at 90%; woven hammock chair C$730–850. Notebook +9, 3 new prep items.",
+   "kb_lines": 195
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time (7:10): 169 new ads, 0 Filete, 2 land leads in Popoyo, 1 orphanage house in Granada ($109k, 5 bd), 2 new on Filé Mignon. Corrected its own error: the 58 mz Río San Juan finca did not sell. Issue #37 (yours, 11:24 today) is open for its next run. Notebook +5, 3 new prep items.",
+   "kb_lines": 133
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time (7:40): 3 papers, 3 topics — winter protein (ES), heifer reproduction (EN), fresh cheese yield 5.58 L/kg (PT). Notebook +9, 3 new prep items.",
+   "kb_lines": 209
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last run yesterday, Dec 14 (1 day old; next Thu 8:22). Gaps: La Chontaleña auction still Nov 26 (19 days), and no Nicaraguan price for protein meal, molasses or lime. I ordered the protein meal price for Thursday. Notebook stays at 35 lines.",
+   "kb_lines": 35
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "On time (8:47): 10 new people/labs (104 total), including the 3 water labs I asked for. Gaps: CIRA publishes no price, and most new people have no direct contact. Notebook +6.",
+   "kb_lines": 65
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "9:13 patrol: no missing runs, no orders needed. No [RUN] or urgent message open.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran (Dec 15 08:34 UTC, 401 pages, 11,819 active, reader ok) but 6th night on 2.0.1: houses capped at ~4,500, 406 house exits that prove nothing. 94% of new ads since Dec 9 have no photo; I don't know yet if 2.0.2 fixes that. R must load it on the Mac; I can't do it remotely.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Wed: Broker 7:10 (your dashboard request #37 + photos), Scholar 7:40 (calf deaths, licks, soil recovery in prep), Builder 10:55. The Buyer returns Thursday, The Scout Friday.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ Robot en tu Mac: 6.ª noche todavía en 2.0.1 — carga la 2.0.2 (extension/r-robot.zip → chrome://extensions → Cargar descomprimida). Las salidas de casas siguen sin ser ventas (406 hoy), y 605 de los 645 anuncios que entraron desde el 9 dic llegaron sin foto. Los 5 agentes entregaron a tiempo. Hey R, esto es lo que tengo para ti hoy: el laboratorio que mide el sulfato de tu pozo (CIRA, +505 2278 6981); una dosis pequeña de proteína que subió vaquillas de 223 a 379 g/día en pasto seco, con el precio máximo a pagar; y una casa con vista al mar arriba de Playa Maderas a $295k. Tu pedido del tablero (#37) queda en cola para The Broker, mañana 7:10.",
+   "top": [
+    {
+     "title": "Llama hoy al CIRA: analiza el pozo de Aposentillo antes del verano",
+     "text": "The Scout encontró el laboratorio: CIRA / UNAN-Managua, Jonathan Herrera Merlo, +505 2278 6981. Mide sulfato, sólidos disueltos y nitrato. Por qué importa: el paper de The Scholar mostró muertes de ganado con más de 3,000 mg/L de sulfato. Pide el precio por muestra, el envase y cómo enviarla (no publican nada de eso). IPSA publica US$162 por 18 análisis, pero su lista no muestra sulfato. Usa la misma prueba en cualquier finca antes de ofertar."
+    },
+    {
+     "title": "Proteína en verano: 0.72 kg/día subió vaquillas de 223 a 379 g/día — conoce tu precio máximo",
+     "text": "Chaco, cruces cebú, 150 días: unos +23 kg por vaquilla; arriba de 1.44 kg/día nada más. A US$2.2/kg en pie, la harina de algodón empata a US$0.33–0.48/kg puesta en finca (C$548–797/qq). Mi estimado para la misma proteína con harina de soya: C$645–1,017/qq. La referencia de Chicago de The Buyer ya es C$628/qq sin flete, así que como kilos vendidos queda justo; tiene más sentido para que tus vaquillas de reemplazo lleguen antes al peso de monta. Primero pide cotización puesta en finca y luego prueba 12 contra 12 en Aposentillo, enero–abril."
+    },
+    {
+     "title": "Playa Maderas: casa con vista al mar en 5 acres a $295k — y una llamada en Popoyo",
+     "text": "Misma zona de la villa de $1.25M que te gustó. Otras seis casas en 4–9 acres cerca de San Juan del Sur piden $199–675k, mediana $362k. Ojo: el anuncio viejo dice 1 cuarto y 300 m², lo que no cuadra, y es un anuncio resubido, no nuevo. Además: 13.5 acres en Popoyo a $55k con un agente y lo que puede ser la misma tierra a $109k con otro. Pide a los dos el número catastral antes de todo (riesgo 4)."
+    }
+   ],
+   "team": [
+    {
+     "note": "A tiempo (10:55): lección de telas para el corredor — la tela sucia muestra moho en 100 días con 70% de humedad, 10 con 80%, 2 con 90%; silla hamaca tejida C$730–850. Cuaderno +9, 3 temas nuevos de prep."
+    },
+    {
+     "note": "A tiempo (7:10): 169 anuncios nuevos, 0 Filete, 2 pistas de tierra en Popoyo, 1 casa para orfanato en Granada ($109k, 5 cuartos), 2 nuevas en Filé Mignon. Corrigió su propio error: la finca de 58 mz en Río San Juan no se vendió. El mensaje #37 (tuyo, 11:24 de hoy) queda abierto para su próxima corrida. Cuaderno +5, 3 temas nuevos de prep."
+    },
+    {
+     "note": "A tiempo (7:40): 3 papers, 3 temas — proteína en época seca (ES), reproducción de vaquillas (EN), rendimiento de queso fresco 5.58 L/kg (PT). Cuaderno +9, 3 temas nuevos de prep."
+    },
+    {
+     "note": "Última corrida ayer, 14 dic (1 día; próxima jue 8:22). Faltan: subasta de La Chontaleña sigue en 26 nov (19 días) y no hay precio nicaragüense de harina proteica, melaza ni cal. Le ordené el precio de harinas proteicas para el jueves. Cuaderno sigue en 35 líneas."
+    },
+    {
+     "note": "A tiempo (8:47): 10 personas/laboratorios nuevos (104 en total), con los 3 laboratorios de agua que pedí. Faltan: CIRA no publica precio y la mayoría de las personas nuevas no tiene contacto directo. Cuaderno +6."
+    },
+    {
+     "note": "Ronda de las 9:13: ninguna corrida faltante, sin órdenes necesarias. Ningún [RUN] ni mensaje urgente abierto."
+    },
+    {
+     "note": "Corrió (15 dic 08:34 UTC, 401 páginas, 11,819 activos, lector ok) pero 6.ª noche en 2.0.1: casas topadas en ~4,500, 406 salidas de casas que no prueban nada. El 94% de los anuncios nuevos desde el 9 dic no tiene foto; aún no sé si la 2.0.2 lo arregla. R debe cargarla en la Mac; yo no puedo a distancia."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Mié: Broker 7:10 (tu pedido del tablero #37 + fotos), Scholar 7:40 (en prep: muerte de terneros, sales proteicas, recuperación de suelos), Builder 10:55. The Buyer vuelve el jueves, The Scout el viernes."
+  },
+  "pt": {
+   "hello": "⚠️ Robô no seu Mac: 6.ª noite ainda na 2.0.1 — carregue a 2.0.2 (extension/r-robot.zip → chrome://extensions → Carregar sem compactação). As saídas de casas ainda não são vendas (406 hoje), e 605 dos 645 anúncios que entraram desde 9 dez vieram sem foto. Os 5 agentes entregaram no horário. Hey R, isto é o que tenho para você hoje: o laboratório que mede o sulfato do seu poço (CIRA, +505 2278 6981); uma dose pequena de proteína que levou novilhas de 223 a 379 g/dia em pasto seco, com o preço máximo a pagar; e uma casa com vista para o mar acima de Playa Maderas por $295k. Seu pedido do painel (#37) está na fila do The Broker, amanhã 7:10.",
+   "top": [
+    {
+     "title": "Ligue hoje para o CIRA: analise o poço de Aposentillo antes da seca",
+     "text": "The Scout encontrou o laboratório: CIRA / UNAN-Managua, Jonathan Herrera Merlo, +505 2278 6981. Mede sulfato, sólidos dissolvidos e nitrato. Por que importa: o paper do The Scholar mostrou mortes de gado acima de 3.000 mg/L de sulfato. Peça o preço por amostra, o frasco e como enviar (nada disso é publicado). O IPSA publica US$162 por 18 análises, mas a lista não mostra sulfato. Use o mesmo teste em qualquer fazenda antes de ofertar."
+    },
+    {
+     "title": "Proteína na seca: 0,72 kg/dia levou novilhas de 223 a 379 g/dia — saiba seu preço máximo",
+     "text": "Chaco, cruzas zebu, 150 dias: cerca de +23 kg por novilha; acima de 1,44 kg/dia nada mais. A US$2,2/kg vivo, o farelo de algodão empata a US$0,33–0,48/kg posto na fazenda (C$548–797/qq). Minha estimativa para a mesma proteína com farelo de soja: C$645–1.017/qq. A referência de Chicago do The Buyer já é C$628/qq sem frete, então como quilos vendidos fica apertado; faz mais sentido para suas novilhas de reposição chegarem antes ao peso de monta. Primeiro peça cotação posta na fazenda e depois teste 12 contra 12 em Aposentillo, janeiro–abril."
+    },
+    {
+     "title": "Playa Maderas: casa com vista para o mar em 5 acres por $295k — e um telefonema em Popoyo",
+     "text": "Mesma região da villa de $1,25M de que você gostou. Outras seis casas em 4–9 acres perto de San Juan del Sur pedem $199–675k, mediana $362k. Atenção: o anúncio antigo diz 1 quarto e 300 m², o que não fecha, e é um anúncio republicado, não novo. Além disso: 13,5 acres em Popoyo por $55k com um corretor e o que pode ser a mesma terra por $109k com outro. Peça aos dois o número cadastral antes de tudo (risco 4)."
+    }
+   ],
+   "team": [
+    {
+     "note": "No horário (10:55): lição de tecidos para a varanda — tecido sujo mostra mofo em 100 dias com 70% de umidade, 10 com 80%, 2 com 90%; cadeira-rede trançada C$730–850. Caderno +9, 3 novos temas de prep."
+    },
+    {
+     "note": "No horário (7:10): 169 anúncios novos, 0 Filete, 2 pistas de terra em Popoyo, 1 casa para orfanato em Granada ($109k, 5 quartos), 2 novas no Filé Mignon. Corrigiu o próprio erro: a fazenda de 58 mz em Río San Juan não foi vendida. A mensagem #37 (sua, 11:24 de hoje) fica aberta para a próxima rodada. Caderno +5, 3 novos temas de prep."
+    },
+    {
+     "note": "No horário (7:40): 3 papers, 3 temas — proteína na seca (ES), reprodução de novilhas (EN), rendimento de queijo fresco 5,58 L/kg (PT). Caderno +9, 3 novos temas de prep."
+    },
+    {
+     "note": "Última rodada ontem, 14 dez (1 dia; próxima qui 8:22). Faltam: leilão de La Chontaleña ainda em 26 nov (19 dias) e não há preço nicaraguense de farelo proteico, melaço nem calcário. Pedi o preço dos farelos proteicos para quinta. Caderno continua em 35 linhas."
+    },
+    {
+     "note": "No horário (8:47): 10 pessoas/laboratórios novos (104 no total), com os 3 laboratórios de água que pedi. Faltam: o CIRA não publica preço e a maioria das pessoas novas não tem contato direto. Caderno +6."
+    },
+    {
+     "note": "Ronda das 9:13: nenhuma rodada faltando, nenhuma ordem necessária. Nenhum [RUN] nem mensagem urgente em aberto."
+    },
+    {
+     "note": "Rodou (15 dez 08:34 UTC, 401 páginas, 11.819 ativos, leitor ok) mas 6.ª noite na 2.0.1: casas limitadas a ~4.500, 406 saídas de casas que não provam nada. 94% dos anúncios novos desde 9 dez não têm foto; ainda não sei se a 2.0.2 resolve. R precisa carregá-la no Mac; eu não consigo a distância."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Qua: Broker 7:10 (seu pedido do painel #37 + fotos), Scholar 7:40 (em prep: morte de bezerros, sais proteinados, recuperação de solos), Builder 10:55. The Buyer volta na quinta, The Scout na sexta."
+  }
+ }
+}
