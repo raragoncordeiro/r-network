@@ -1,19 +1,19 @@
 {
- "date": "2026-12-13",
- "market_updated": "2026-12-14T08:38:52.608Z",
+ "date": "2026-12-15",
+ "market_updated": "2026-12-15T08:34:01.407Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
-   "with_m2": 121,
+   "with_m2": 119,
    "clusters": 14,
    "extra_copies": 24,
-   "dup_share_pct": 19.8
+   "dup_share_pct": 20.2
   },
   "casas": {
-   "with_m2": 4141,
-   "clusters": 547,
-   "extra_copies": 1857,
-   "dup_share_pct": 44.8
+   "with_m2": 4107,
+   "clusters": 559,
+   "extra_copies": 1843,
+   "dup_share_pct": 44.9
   },
   "comercial": {
    "with_m2": 321,
@@ -34,10 +34,10 @@
    "dup_share_pct": 14.3
   },
   "islas": {
-   "with_m2": 15,
+   "with_m2": 17,
    "clusters": 1,
-   "extra_copies": 1,
-   "dup_share_pct": 6.7
+   "extra_copies": 2,
+   "dup_share_pct": 11.8
   },
   "negocios": {
    "with_m2": 40,
@@ -52,10 +52,10 @@
    "dup_share_pct": 11.4
   },
   "playa": {
-   "with_m2": 157,
+   "with_m2": 166,
    "clusters": 19,
    "extra_copies": 27,
-   "dup_share_pct": 17.2
+   "dup_share_pct": 16.3
   },
   "renta_aptos": {
    "with_m2": 197,
@@ -64,64 +64,82 @@
    "dup_share_pct": 68.5
   },
   "renta_casas": {
-   "with_m2": 1393,
-   "clusters": 154,
-   "extra_copies": 1089,
+   "with_m2": 1387,
+   "clusters": 153,
+   "extra_copies": 1085,
    "dup_share_pct": 78.2
   },
   "renta_local": {
-   "with_m2": 770,
-   "clusters": 137,
-   "extra_copies": 368,
-   "dup_share_pct": 47.8
+   "with_m2": 762,
+   "clusters": 134,
+   "extra_copies": 361,
+   "dup_share_pct": 47.4
   },
   "renta_ofic": {
    "with_m2": 312,
    "clusters": 52,
-   "extra_copies": 129,
-   "dup_share_pct": 41.3
+   "extra_copies": 130,
+   "dup_share_pct": 41.7
   },
   "terrenos": {
-   "with_m2": 1824,
+   "with_m2": 1830,
    "clusters": 220,
-   "extra_copies": 475,
+   "extra_copies": 476,
    "dup_share_pct": 26.0
   }
  },
  "picks": [
   {
-   "id": "32685976",
-   "section": "fincas",
-   "loc": "Diriamba",
-   "price": 168000,
-   "m2": 196728,
+   "id": "31831594",
+   "section": "deals",
+   "loc": "Tola",
+   "price": 310000,
+   "m2": 245910,
    "bd": null,
    "ba": null,
-   "sel": "Luisa Madrigal Carnet N° 0004-2023-A-13",
+   "sel": "Nicaragua Real Estate Emerald Investment",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    168000,
-    168000
+    310000,
+    310000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "26002414",
-   "section": "fincas",
-   "loc": "San Rafael del Sur",
-   "price": 175000,
-   "m2": 805000,
+   "id": "31311276",
+   "section": "deals",
+   "loc": "Tola",
+   "price": 55000,
+   "m2": null,
    "bd": null,
    "ba": null,
-   "sel": "Rosario Duquestrada",
+   "sel": "Nicaragua Real Estate Emerald Investment",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    175000,
-    175000
+    55000,
+    55000
+   ],
+   "is_cheapest_copy": true
+  },
+  {
+   "id": "33105903",
+   "section": "orphanage",
+   "loc": "Granada",
+   "price": 109000,
+   "m2": null,
+   "bd": null,
+   "ba": null,
+   "sel": "Nicaragua Real Estate Emerald Investment",
+   "exact_copies": [],
+   "near_same_loc": [],
+   "near_other_loc": 0,
+   "cluster_price_range": [
+    109000,
+    109000
    ],
    "is_cheapest_copy": true
   }

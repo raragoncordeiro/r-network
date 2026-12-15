@@ -1,25 +1,25 @@
 {
  "summary": {
-  "updated": "2026-12-14",
-  "picks": 57,
-  "exited": 8,
-  "active": 48,
-  "hits": 7,
+  "updated": "2026-12-15",
+  "picks": 60,
+  "exited": 6,
+  "active": 53,
+  "hits": 6,
   "misses": 1,
-  "hit_rate": 88,
+  "hit_rate": 86,
   "r_up_rate": 0,
   "r_rated": 1,
   "sales_logged": 1,
-  "pick_exit_rate": 14,
-  "market_exit_rate": 13.7,
+  "pick_exit_rate": 10,
+  "market_exit_rate": 14.2,
   "market_median_days_to_exit": {
-   "apartamentos": 3.5,
-   "casas": 13,
+   "apartamentos": 6.5,
+   "casas": 14.0,
    "comercial": 9.0,
    "fincas": 9,
    "oficinas": 9.0,
-   "playa": 9.0,
-   "renta_aptos": 5.5,
+   "playa": 9,
+   "renta_aptos": 6,
    "renta_casas": 9,
    "renta_local": 9,
    "renta_ofic": 9,
@@ -27,6 +27,57 @@
   }
  },
  "picks": [
+  {
+   "id": "31831594",
+   "flagged": "2026-12-15",
+   "section": "deals",
+   "title": "Near Popoyo & Guasacate (Tola) — 35.2 mz ocean-view land, $310k ($8,808/mz)",
+   "cat": "playa",
+   "loc": "Tola, Rivas",
+   "price_flag": 310000,
+   "metric": "$8,808/mz vs $11,574/mz median of 5 coastal parcels of 8–121 mz in Tola / San Juan del Sur ($7.0k, $9.4k, $11.6k, $12.9k, $24.9k) → 24% below (n=5)",
+   "risk": 3,
+   "times": 1,
+   "price_now": 310000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "31311276",
+   "flagged": "2026-12-15",
+   "section": "deals",
+   "title": "Popoyo (Tola) — 13.5 acres with ocean view at $55k; what may be the same land asks $109k elsewhere — CALL FIRST",
+   "cat": "playa",
+   "loc": "Tola, Rivas",
+   "price_flag": 55000,
+   "metric": "13.5 acres = 7.8 mz → $7,034/mz, 39% below the $11,574/mz median of 5 other coastal parcels. Portal shows a 30% price cut. Over 35% below = suspicious until proven.",
+   "risk": 4,
+   "times": 1,
+   "price_now": 55000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
+  {
+   "id": "33105903",
+   "flagged": "2026-12-15",
+   "section": "orphanage",
+   "title": "Casa Cuiscoma, Granada — colonial-style house, 5 bd / 5 ba, $109k",
+   "cat": "casas",
+   "loc": "Granada",
+   "price_flag": 109000,
+   "metric": "$21.8k per bedroom vs $41.5k median for Granada 4–6 bd houses (n=16 deduped). Against the ordinary tier only (9 houses, $85–199k, median $150k) it is 27% below. No m² published, so not a proven deal.",
+   "risk": 3,
+   "times": 1,
+   "price_now": 109000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
   {
    "id": "32730624",
    "flagged": "2026-12-14",
@@ -41,7 +92,7 @@
    "price_now": 450000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 0,
+   "days_since_flag": 1,
    "verdict": "pending"
   },
   {
@@ -58,7 +109,7 @@
    "price_now": 168000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -75,7 +126,7 @@
    "price_now": 175000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 2,
    "verdict": "pending"
   },
   {
@@ -92,7 +143,7 @@
    "price_now": 115000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 3,
    "verdict": "pending"
   },
   {
@@ -109,7 +160,7 @@
    "price_now": 265000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -126,7 +177,7 @@
    "price_now": 180000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 3,
+   "days_since_flag": 4,
    "verdict": "pending"
   },
   {
@@ -157,7 +208,7 @@
    "price_now": 400000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 4,
+   "days_since_flag": 5,
    "verdict": "pending"
   },
   {
@@ -174,7 +225,7 @@
    "price_now": 10000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 4,
+   "days_since_flag": 5,
    "verdict": "pending"
   },
   {
@@ -191,7 +242,7 @@
    "price_now": 110000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 4,
+   "days_since_flag": 5,
    "verdict": "pending"
   },
   {
@@ -210,7 +261,7 @@
    "status": "exited",
    "exit_date": "2026-12-14",
    "days_to_exit": 5,
-   "vs_market_days": -8,
+   "vs_market_days": -9.0,
    "verdict": "hit"
   },
   {
@@ -227,7 +278,7 @@
    "price_now": 161000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 5,
+   "days_since_flag": 6,
    "verdict": "pending"
   },
   {
@@ -243,11 +294,9 @@
    "times": 1,
    "price_now": 250000,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-14",
-   "days_to_exit": 6,
-   "vs_market_days": -7,
-   "verdict": "hit"
+   "status": "active",
+   "days_since_flag": 7,
+   "verdict": "pending"
   },
   {
    "id": "32836201",
@@ -263,7 +312,7 @@
    "price_now": 2107000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 6,
+   "days_since_flag": 7,
    "verdict": "pending"
   },
   {
@@ -280,7 +329,7 @@
    "price_now": 280000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 7,
+   "days_since_flag": 8,
    "verdict": "pending"
   },
   {
@@ -297,7 +346,7 @@
    "price_now": 195000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 7,
+   "days_since_flag": 8,
    "verdict": "pending"
   },
   {
@@ -316,7 +365,7 @@
    "status": "exited",
    "exit_date": "2026-12-14",
    "days_to_exit": 7,
-   "vs_market_days": -6,
+   "vs_market_days": -7.0,
    "verdict": "hit"
   },
   {
@@ -335,7 +384,7 @@
    "status": "exited",
    "exit_date": "2026-12-14",
    "days_to_exit": 7,
-   "vs_market_days": -6,
+   "vs_market_days": -7.0,
    "verdict": "hit"
   },
   {
@@ -352,7 +401,7 @@
    "price_now": 140000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 7,
+   "days_since_flag": 8,
    "verdict": "pending"
   },
   {
@@ -368,11 +417,9 @@
    "times": 1,
    "price_now": 353800,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-13",
-   "days_to_exit": 6,
-   "vs_market_days": -3,
-   "verdict": "hit"
+   "status": "active",
+   "days_since_flag": 8,
+   "verdict": "pending"
   },
   {
    "id": "32847097",
@@ -388,7 +435,7 @@
    "price_now": 71250,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 7,
+   "days_since_flag": 8,
    "verdict": "pending"
   },
   {
@@ -405,7 +452,7 @@
    "price_now": 1221000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 7,
+   "days_since_flag": 8,
    "verdict": "pending"
   },
   {
@@ -422,7 +469,7 @@
    "price_now": 205000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 9,
+   "days_since_flag": 10,
    "verdict": "pending"
   },
   {
@@ -439,7 +486,7 @@
    "price_now": 135000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 9,
+   "days_since_flag": 10,
    "verdict": "pending"
   },
   {
@@ -455,9 +502,11 @@
    "times": 1,
    "price_now": 160000,
    "price_change_pct": 0.0,
-   "status": "active",
-   "days_since_flag": 9,
-   "verdict": "pending"
+   "status": "exited",
+   "exit_date": "2026-12-15",
+   "days_to_exit": 10,
+   "vs_market_days": -4.0,
+   "verdict": "hit"
   },
   {
    "id": "31837328",
@@ -473,7 +522,7 @@
    "price_now": 250000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 9,
+   "days_since_flag": 10,
    "verdict": "pending"
   },
   {
@@ -490,7 +539,7 @@
    "price_now": 226900,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 9,
+   "days_since_flag": 10,
    "verdict": "pending"
   },
   {
@@ -507,7 +556,7 @@
    "price_now": 389000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 10,
+   "days_since_flag": 11,
    "verdict": "pending"
   },
   {
@@ -524,7 +573,7 @@
    "price_now": 189000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 10,
+   "days_since_flag": 11,
    "verdict": "pending"
   },
   {
@@ -541,7 +590,7 @@
    "price_now": 120000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 10,
+   "days_since_flag": 11,
    "verdict": "pending"
   },
   {
@@ -558,7 +607,7 @@
    "price_now": 90000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 10,
+   "days_since_flag": 11,
    "verdict": "pending"
   },
   {
@@ -575,7 +624,7 @@
    "price_now": 216000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 10,
+   "days_since_flag": 11,
    "verdict": "pending"
   },
   {
@@ -592,7 +641,7 @@
    "price_now": 2000,
    "price_change_pct": -99.8,
    "status": "active",
-   "days_since_flag": 10,
+   "days_since_flag": 11,
    "verdict": "pending"
   },
   {
@@ -609,7 +658,7 @@
    "price_now": 290000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 11,
+   "days_since_flag": 12,
    "verdict": "pending"
   },
   {
@@ -626,7 +675,7 @@
    "price_now": 180000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 11,
+   "days_since_flag": 12,
    "verdict": "pending"
   },
   {
@@ -643,7 +692,7 @@
    "price_now": 190000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 11,
+   "days_since_flag": 12,
    "verdict": "pending"
   },
   {
@@ -660,7 +709,7 @@
    "price_now": 200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 11,
+   "days_since_flag": 12,
    "verdict": "pending"
   },
   {
@@ -677,7 +726,7 @@
    "price_now": 168000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 11,
+   "days_since_flag": 12,
    "verdict": "pending"
   },
   {
@@ -694,7 +743,7 @@
    "price_now": 230000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 13,
    "verdict": "pending"
   },
   {
@@ -711,7 +760,7 @@
    "price_now": 190000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 13,
    "verdict": "pending"
   },
   {
@@ -728,7 +777,7 @@
    "price_now": 215000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 13,
    "verdict": "pending"
   },
   {
@@ -745,7 +794,7 @@
    "price_now": 600000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 13,
    "r_rating": "down",
    "verdict": "miss"
   },
@@ -763,7 +812,7 @@
    "price_now": 237500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 13,
    "verdict": "pending"
   },
   {
@@ -780,7 +829,7 @@
    "price_now": 1474000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 13,
    "verdict": "pending"
   },
   {
@@ -797,7 +846,7 @@
    "price_now": 270000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 13,
    "verdict": "pending"
   },
   {
@@ -835,7 +884,7 @@
    "status": "exited",
    "exit_date": "2026-12-03",
    "days_to_exit": 2,
-   "vs_market_days": -11,
+   "vs_market_days": -12.0,
    "verdict": "hit"
   },
   {
@@ -852,7 +901,7 @@
    "price_now": 194000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -868,10 +917,8 @@
    "times": 1,
    "price_now": 193000,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-14",
-   "days_to_exit": 13,
-   "vs_market_days": 0,
+   "status": "active",
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -888,7 +935,7 @@
    "price_now": 235000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -905,7 +952,7 @@
    "price_now": 195000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -922,7 +969,7 @@
    "price_now": 650000,
    "price_change_pct": 18.2,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -939,7 +986,7 @@
    "price_now": 950000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -956,7 +1003,7 @@
    "price_now": 315000,
    "price_change_pct": 8.6,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -973,7 +1020,7 @@
    "price_now": 65000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -990,7 +1037,7 @@
    "price_now": 437500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -1007,7 +1054,7 @@
    "price_now": 3200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 14,
    "verdict": "pending"
   }
  ]
