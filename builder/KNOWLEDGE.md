@@ -70,6 +70,7 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - RNC-07 (IISEE tables): a0 = 0.1/0.2/0.3 g zones A/B/C (Group B = housing); Group A ×1.5; soil factor S for soil I/II/III: zone A 1.0/1.8/2.4, B 1.0/1.7/2.2, C 1.0/1.5/2.0. Zone map is an image — site zones still unread. [iisee.kenken.go.jp]
 
 ## Roofs & rain
+- Corrugated steel minimum pitch (FAO Farm Structures): 12° with 150 mm end laps, 18° with 100 mm; exposed sites 1:3 with 150 mm end lap and 2-corrugation side lap; sheets overhang the fascia 50 mm. NZ code: 16.5 mm corrugate from 8° cladding pitch. (prep for Week 4) [fao.org S1250E0l; metalroofing.org.nz]
 
 ## Ventilation & heat
 
@@ -114,6 +115,11 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Anchoring tall furniture: L- or Z-brackets at the top, #8+ screws into the case; wood wall 3 in #8 into studs; masonry 3 in #8 with plastic anchors or ≥3/16 in masonry screws; shelf lips ('ledge barriers'); heavy items low; Velcro/museum wax for breakables [Seattle SDART homeowner guide]. FLASH 2025: screws into studs not just the wall; tie adjacent cases; clear tops; keep away from exits. CPSC: Anchor It! (2015–) → ~50% decline in US tip-over injuries/deaths. Nicaragua: anchor into castillo / viga corona / grout-filled cell, not a plug in a hollow-block face shell (Skeptic judgement — no pull-out test found yet).
 - Closets in humid climates: closed closets can grow mould (GBA 2026); 2024 IRC: door undercut ≥1.5 in (38 mm) or louvered door/grille ≥30 in² (~194 cm²) net free area; closets on exterior walls are mould-prone, keep items off the outside wall, boxed items stay damp (NDSU). → open backs 2–3 cm off exterior walls (estimate), slatted linen shelves, louvers.
 - Teak shrinks/swells about half as much as red oak; no finish keeps liquid water out of wood forever — design and heartwood do the work (Wengert). [woodworkingnetwork.com]
+- Mould clock for cloth (CCI, ~25 °C, dirty/starched textiles): visible mould in 100 days at 70% RH, 10 at 80%, 2 at 90–100%; clean textiles usually need 80–85% RH. Cotton/linen/rayon 'particularly vulnerable'; nylon/polyester only if soiled or finished (CCI Notes 13/15); lab 2024: cotton highly susceptible, polyester and PU notably resistant (Hammad). → fibre choice + keeping it clean are the two levers. La Cruz ~84% mean, 90% wettest months (estimate) = days.
+- Cotton hammock life is a habit, not a material: ~1 yr neglected vs 20+ if taken down in bad weather (Pawleys, a maker); a US seller says 2–12 yrs for hammocks generally (DFOHome). Untreated No. 8 cotton duck lost 'substantial' strength after 3 months outdoors (NBS MP 188, 1948). Hook load W/(2 sin θ): 100 kg person → 100 kg per hook at 30°, 193 kg at 15° (own math).
+- Outdoor fabric by light hours: printed polyester ~500, solution-dyed acrylic and high-UV polyolefin 1,500–2,000 (1502 Fabrics); ACT 2025 guideline for woven outdoor upholstery: Grade 3 minimum at 1,000 h. Life with care: acrylic often 10+ yrs, olefin 5–10+ (Trivantage, distributor).
+- Quick-dry (reticulated) foam is a consumable: 1–3 yrs daily use, 1.8–2.2 lb/ft³, breathable top + vinyl-mesh bottom (Sailrite); 'up to three times faster' drying is a maker claim (NEVEON). It drains but cannot dry in saturated air (Skeptic). Fire trade-off: air gaps between foam and wooden support sped smouldering up to 3× (NIST 2014).
+- Cord and sun: accelerated UV, nylon 6 climbing-rope yarn lost 65% (white) vs 18% (dark blue) in one week (Fibers and Polymers 2023); 28-day UV-A test: polyester kept ~93% and polyamide ~99% of break force (Acta Polytechnica 2024). → colour and stabiliser matter more than the fibre name.
 
 ## Regional techniques (by country)
 | Country / region | Technique | Why it works | Fit for Nicaragua |
@@ -139,8 +145,11 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 | Kenya (Swahili coast, Lamu) | Swahili bed: mangrove-wood frame, braided palm-strap webbing woven head-to-foot then crossed | 'Perfect for the hot, humid climate'; strap tension holds the mortised frame together | Adapt — use polyester or natural cord on a durable heartwood frame; keep under roof |
 | Nordic countries / US | Thermally modified wood (baked to ~7–8% MC) for decks and outdoor tables, joined with integral tenons + stainless screws | Moves less and resists rot without chemicals | Adapt — not made in Nicaragua; get the same effect with heartwood dried to site EMC and slatted designs |
 | Philippines (bahay kubo / bahay na bato) | Banggéra: slatted-wood counter projecting from kitchen/dining room to the back yard; cups inverted on sticks, plates between slats, clay water jar (tapáyan) at one end (Wikipedia: Banggéra) | Water drips through, air and light dry the dishes — tradition, pre-plumbing, no lab data | Build — outdoor-kitchen dish shelf under the eave, both sites |
+| Trinidad (UWI) / Brazil (Campinas) | Aluminium foil under the roof sheet | Foil cut the ceiling underside by up to 5 °C outdoors, aluminium paint about half (UWI thesis abstract); Campinas ~1.5 °C off the attic peak, similar to 30 mm insulation | Build — test on one worker house in Week 4; keep foil clean and facing an air gap (estimate) |
 
 ## Open questions to research next
+- Nicaraguan price of polyester hammock cord, outdoor acrylic/olefin fabric, vinyl mesh and reticulated foam; which fibre are Hamacas Nica's chairs ('manila gruesa')?
+- Measured drying time (hours) of quick-dry vs ordinary foam at 80–90% RH — no maker gives a number.
 - Which RNC-07 seismic zone are Aposentillo and La Cruz de Río Grande in (map figure)? Soil type at each site?
 - Nicaraguan stone prices: piedra cantera per unit, piedra bolón per m³/viaje, piedra triturada per m³; mason (albañil/mampostero) day rate; crew pace of dry-stone walling (m per day).
 - Full-scale or field evidence on dry-stone walls in real earthquakes (Central America, Peru, Italy) — does the H/B ≤ 2 working rule hold?
@@ -183,4 +192,4 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Pull-out capacity of masonry screws / sleeve anchors / toggles in hollow Nicaraguan concrete block vs grout-filled cell (manufacturer data, e.g. Hilti/Tapcon for CMU) — what fixing is enough for a 1.8 m loaded shelf unit?
 - Local price of 316 vs galvanized L-brackets and concrete screws (SINSA/Ferretería Lugo) — only a Peruvian reference (S/6.30) so far.
 - Creep of Nicaraguan heartwoods (cedro, teak, laurel, guanacaste) under 60–90% RH cycling — any tropical shelf/beam tests?
-- Bunk beds for worker families: guard-rail height and gap rules (ASTM F1427 / EN 747) to cite numbers.
+- Bunk beds for worker families: 16 CFR 1513 rail numbers found 2026-12-15 (see PREP); still need ladder rules and seismic anchoring.

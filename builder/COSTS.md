@@ -32,6 +32,10 @@
 | Penetrating sealer on 30 m² porous veranda, 1 coat (derived) | 30 m² | ≈ US$40–75 (estimate from regional prices, 4–8 m²/L) | own calc | 2026-12-09 |
 | Date-palm charpai rope bed (Pakistan ref., not Nicaragua) | 1 bed | PKR 6,000–8,000 | tribune.com.pk (2026-08-26) | 2026-12-13 |
 | Steel shelf bracket 15×20 cm (Ducasse), Peru ref. — not Nicaragua | 1 unit | S/6.30 (S/5.40 each from 4 units) | sodimac.com.pe listing | 2026-12-14 |
+| Hammock chair (standard 80 kg / large 100 kg), fibre listed only as 'manila gruesa' | 1 unit | C$730 / C$850 | hamacasnica.com/ni/hamacas | 2026-12-15 |
+| Classic cotton hammock, single | 1 unit | C$950 (clásicas page) or C$1,300 (main page) — confirm | hamacasnica.com | 2026-12-15 |
+| Classic cotton hammock, family | 1 unit | C$1,400 or C$1,800 — confirm | hamacasnica.com | 2026-12-15 |
+| Vinyl-coated polyester mesh Phifertex, 54 in wide (US ref.) | yard | US$17.95 | sailrite.com | 2026-12-15 |
 | Exchange rate (app setting) | C$ per US$ | 36.62 | R∞ app default | 2026-12-01 |
 
 To find (2026-12-04: searched piedra cantera / bolón / cemento prices — Encuentra24, Facebook Marketplace and La Prensa (materials index articles 2026-07-15, 2026-11-20) not reachable from the run; reference only: US field stone 'as little as $20/ton' (masonrymagazine.com 2018), 4-ft dry wall ≈ 1,000 lb stone per linear foot ≈ 1.5 t/m (finehomebuilding.com). Still to find: piedra cantera per unit, piedra bolón per m³/viaje, crushed stone (piedra triturada) per m³, 4-in perforated pipe. Searched 2026-12-01, no reliable public price found yet): heartwood teak vs cedro per pulgada, guanacaste/cenízaro slabs; also cement bag, zinc roofing sheet, cedro/laurel per board-foot (pulgada), lime bag, clay roof tile, day labor (albañil, ayudante, carpintero) — Chinandega and Caribbean side.
@@ -45,3 +49,5 @@ Still to find (2026-12-10): current piedra cantera price per piece (UNAN 2012 th
 Still to find (2026-12-13): mosquito net (LLIN) price in Nicaragua; bed bolts + barrel nuts (galvanized vs 316); Masaya-made bed / rope cot price; polyester cord per metre.
 
 Still to find (2026-12-14): shelf brackets (escuadras) and concrete screws in Nicaragua — galvanized vs 316 stainless (SINSA, Ferretería Lugo); hardwood board 2 cm per vara/pulgada for shelving.
+
+Still to find (2026-12-15): polyester hammock cord, outdoor acrylic/olefin fabric, vinyl mesh and quick-dry foam in Nicaragua (SINSA search returned only category pages).
