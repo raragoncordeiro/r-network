@@ -238,6 +238,42 @@ body:not(.feed) #feedApp{display:none!important}
 .f-bp .sp{padding:5px 0 5px 8px;border-left:2px solid var(--line);margin-top:5px}
 .f-use{padding:4px 9px;font-size:11px;border-radius:7px}
 .f-up{color:var(--late)}.f-dn{color:var(--ok)}
+/* ===== R∞ TRADING BOT ===== */
+body.tbot #netNav,body.tbot .view,body.tbot #saveTag,body.tbot #upd{display:none!important}
+body:not(.tbot) #tbotApp{display:none!important}
+#tbotApp{padding:0 12px 40px}
+.tb-top{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0 6px}
+.tb-st{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:14px}
+.tb-dot{width:10px;height:10px;border-radius:50%;display:inline-block}.tb-dot.on{background:var(--ok);box-shadow:0 0 8px var(--ok)}.tb-dot.off{background:var(--acc)}
+.tb-badge{font-size:10px;font-weight:700;letter-spacing:.8px;border:1px solid var(--late);color:var(--late);border-radius:6px;padding:1px 6px}
+.tb-gear{margin-left:auto;background:none;border:none;font-size:18px}
+.tb-tabs{display:flex;gap:6px;margin-top:8px}.tb-tabs button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:12px;padding:7px 2px;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.tb-tabs button b{font-size:17px;font-weight:400}.tb-tabs button.on{color:var(--txt);border-color:var(--acc);font-weight:700}
+.tb-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0}
+.tb-card h3{margin:0 0 8px;font-size:15px}
+.tb-mu{color:var(--mut);font-size:12px}
+.tb-kg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.tb-k{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}
+.tb-k span{display:block;font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
+.tb-k b{display:block;font-size:22px;margin-top:2px;font-variant-numeric:tabular-nums}.tb-k small{font-size:11px;color:var(--mut)}
+.tb-up{color:var(--ok)}.tb-dn{color:var(--acc)}
+.tb-tr{border-top:1px solid var(--line);padding:8px 0;font-size:14px}.tb-tr summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px}
+.tb-tr summary::-webkit-details-marker{display:none}
+.tb-r{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.tb-tag{font-size:10px;font-weight:700;border-radius:6px;padding:2px 6px}.tb-tag.long{background:color-mix(in srgb,var(--ok) 20%,transparent);color:var(--ok)}.tb-tag.short{background:color-mix(in srgb,var(--acc) 20%,transparent);color:var(--acc)}
+.tb-why{font-size:12px;color:var(--mut);line-height:1.5;margin-top:6px;padding-left:8px;border-left:2px solid var(--line)}.tb-why b{color:var(--txt)}
+.tb-li{display:flex;gap:8px;align-items:center;font-size:13px;padding:5px 0;border-top:1px solid var(--line)}
+.tb-t{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}.tb-t th{color:var(--mut);font-weight:600;font-size:11px;text-align:right;padding:4px}.tb-t td{text-align:right;padding:5px 4px;border-top:1px solid var(--line)}.tb-t td:first-child,.tb-t th:first-child{text-align:left}
+.tb-bar{display:grid;grid-template-columns:44px 1fr 28px 70px;gap:6px;align-items:center;font-size:12px;margin:4px 0}.tb-bar i{height:10px;border-radius:5px;background:var(--acc);display:block}.tb-bar em{font-style:normal;text-align:right}
+.tb-sp{width:100%;height:auto}.tb-zero{stroke:var(--line);stroke-dasharray:3 3}.tb-lt{fill:none;stroke:var(--ok);stroke-width:2}.tb-lb{fill:none;stroke:var(--mut);stroke-width:1.5;stroke-dasharray:4 3}
+.tb-leg{font-size:11px;margin:2px 0 8px}.tb-lt-k{color:var(--ok)}.tb-lb-k{color:var(--mut)}
+.tb-alert{background:color-mix(in srgb,var(--acc) 18%,var(--card));border:1px solid var(--acc);border-radius:12px;padding:10px;margin:8px 0;font-size:13px}
+.tb-err{font-size:12px;color:var(--late);margin:6px 0}.tb-err div{color:var(--mut);margin-top:4px}
+.tb-verd p{font-size:14px;line-height:1.45;margin:0 0 6px}
+.tb-rd{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.tb-rd span{flex:1}.tb-rd b{font-variant-numeric:tabular-nums}
+.tb-rd-all{text-align:center;font-weight:700;margin:10px 0 6px;padding:8px;border-radius:10px}.tb-rd-all.ok{background:color-mix(in srgb,var(--ok) 20%,transparent);color:var(--ok)}.tb-rd-all.no{background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc)}
+.tb-in{width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:10px;font-size:14px;margin:6px 0}
+.tb-btn{width:100%;background:var(--acc);color:#fff;border:none;border-radius:10px;padding:11px;font-size:15px;font-weight:700;margin-top:6px}
 /* ===== R∞ PRECIOS (The Buyer) ===== */
 body.buy #netNav,body.buy .view,body.buy #saveTag,body.buy #upd{display:none!important}
 body:not(.buy) #buyApp{display:none!important}
@@ -644,11 +680,13 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <div id="fSheet" style="position:fixed;inset:0;z-index:2100;display:none;background:rgba(0,0,0,.65)"><div class="g-sh" id="fSh"></div></div>
 <div id="ideasApp"></div>
 <div id="buyApp"></div>
+<div id="tbotApp"></div>
 <div id="goalsApp"></div>
 <div id="gSheet"><div class="g-sh" id="gSh"></div></div>
 <div id="drawer"><div class="dim"></div><div class="pane">
   <h2>R∞ WAR ROOM</h2>
   <button class="item" data-sec="feed">🧪 <span>Formulador<small>Exigencia BR-CORTE → mezcla mineral · costo</small></span></button>
+  <button class="item" data-sec="tbot">📈 <span>Trading Bot<small>R-Bot intradía · paper · posiciones, P&amp;L, backtest</small></span></button>
   <button class="item" data-sec="buy">🛒 <span>Precios<small>The Buyer · subastas, mataderos, mercados, insumos</small></span></button>
   <button class="item" data-sec="goals">🎯 <span>Goals 2027<small>Tus metas del año · progreso</small></span></button>
   <button class="item" data-sec="cmd">🧭 <span>Mi Equipo<small>The Chief · Broker · Scholar · Builder</small></span></button>
@@ -857,7 +895,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-10-2';
+  const APP_VER = '2026-12-15-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -3537,11 +3575,12 @@ function setSection(sec){
   document.body.classList.toggle('feed', sec === 'feed');
   document.body.classList.toggle('ideas', sec === 'ideas');
   document.body.classList.toggle('buy', sec === 'buy');
+  document.body.classList.toggle('tbot', sec === 'tbot');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : sec === 'tbot' ? 'R∞ Trading Bot' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (sec === 'tbot') { if (window.tbotRender) window.tbotRender(); } else if (typeof window.render === 'function') window.render();
 }
 window.setSection = setSection;
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
@@ -3550,7 +3589,7 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' ? v : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' || v === 'tbot' ? v : 'net'; } catch(e) { return 'net'; } })());
 })();
 </script>
 <script>
@@ -5007,6 +5046,204 @@ document.documentElement.lang = lang(); syncSel(); run(document.body);
 })();
 
 /*I18N-END*/
+</script>
+<script>
+/* ===== TRADING BOT — panel del R-Bot intradía (paper). Lee /status del droplet cada minuto.
+   La URL y el token se guardan SOLO en este teléfono (este repo es público). ===== */
+(function(){
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const K = 'tb.cfg';
+let S = null, err = null, tab = 'hoy', timer = null, busy = false;
+try { tab = localStorage.getItem('tb.tab') || 'hoy'; } catch(e) {}
+const cfg = () => { try { return JSON.parse(localStorage.getItem(K)) || {}; } catch(e) { return {}; } };
+const usd = (v, d = 0) => v == null ? '—' : (v < 0 ? '-$' : '$') + Math.abs(v).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
+const pct = (v, d = 2) => v == null ? '—' : (v > 0 ? '+' : '') + Number(v).toFixed(d) + '%';
+const num = (v, d = 2) => v == null ? '—' : Number(v).toFixed(d);
+const cls = v => v == null ? '' : v > 0 ? 'tb-up' : v < 0 ? 'tb-dn' : '';
+const hm = s => s ? String(s).slice(11, 16) : '—';
+const sideTxt = s => s === 'long' ? 'COMPRA' : 'CORTO';
+const SIG = {TREND_LONG: 'Tendencia ↑', TREND_SHORT: 'Tendencia ↓', FADE_LONG: 'Rebote ↑ (reversión)', FADE_SHORT: 'Rebote ↓ (reversión)'};
+const EXIT = {stop_loss: 'Stop-loss', take_profit: 'Toma de ganancia', trend_flip: 'Cambió la tendencia', back_to_vwap: 'Volvió al VWAP',
+  end_of_day: 'Cierre 3:55 PM', daily_loss_limit: 'Límite de pérdida diaria', paused_by_guard: 'Pausa automática', closed_by_broker: 'Cerrado por el bróker'};
+const REJ = {short_cap: 'Tope de cortos ($5,000)', max_gross: 'Exposición total máxima', correlated_exposure: 'Muy correlacionado con lo abierto',
+  book_es: 'Riesgo del libro (ES) muy alto', not_shortable_or_not_easy_to_borrow: 'No se puede vender en corto', garch_vol_shock: 'Volatilidad anormal',
+  size_below_1_share: 'Tamaño < 1 acción', regime_filter: 'Mercado estresado', shorts_disabled: 'Cortos desactivados'};
+
+function why(v){
+  if (!v || typeof v !== 'object') return '';
+  const bits = [];
+  if (v.z != null) bits.push(`z vs VWAP ${num(v.z)}`);
+  if (v.ema_f != null && v.ema_s != null) bits.push(`EMA 1h ${num(v.ema_f)} vs 4h ${num(v.ema_s)}`);
+  if (v.vwap != null) bits.push(`VWAP ${num(v.vwap)}`);
+  if (v.atr != null) bits.push(`ATR ${num(v.atr, 3)}`);
+  if (v.p_calm != null) bits.push(`P(calma) ${Math.round(v.p_calm * 100)}%`);
+  if (v.vol_ratio != null) bits.push(`vol GARCH ${num(v.vol_ratio)}x`);
+  if (v.book_es_pct != null) bits.push(`ES libro ${num(v.book_es_pct)}%`);
+  if (v.correlated_pct != null) bits.push(`correlacionado ${num(v.correlated_pct, 1)}%`);
+  return bits.join(' · ');
+}
+
+async function load(){
+  const c = cfg(); if (!c.url || !c.token || busy) return;
+  busy = true;
+  try {
+    const r = await fetch(c.url.replace(/\/+$/, '') + '?token=' + encodeURIComponent(c.token), {cache: 'no-store'});
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || ('HTTP ' + r.status));
+    S = j; err = null;
+  } catch(e) { err = e.message || String(e); }
+  busy = false;
+  if (document.body.classList.contains('tbot')) render();
+}
+
+function setup(){
+  const c = cfg();
+  return `<div class="tb-card"><h3>🔌 Conectar con el bot</h3>
+    <p class="tb-mu">Pega la URL y el token que te muestra <b>bash verify.sh</b> en el droplet. Se guardan solo en este teléfono.</p>
+    <input class="tb-in" id="tbUrl" placeholder="https://157-230-227-108.sslip.io/status" value="${esc(c.url || '')}">
+    <input class="tb-in" id="tbTok" placeholder="Token" value="${esc(c.token || '')}">
+    <button class="tb-btn" id="tbSave">Guardar y conectar</button></div>`;
+}
+
+function kpi(label, val, sub, k){ return `<div class="tb-k"><span>${label}</span><b class="${k || ''}">${val}</b>${sub ? `<small>${sub}</small>` : ''}</div>`; }
+
+function spark(curve){
+  if (!curve || curve.length < 2) return '<div class="tb-mu">La curva aparece cuando el bot tenga ciclos.</div>';
+  const W = 320, H = 90, e0 = curve[0].equity, b0 = curve.find(x => x.bench)?.bench;
+  const ys = curve.map(x => x.equity / e0 - 1), bs = b0 ? curve.map(x => x.bench ? x.bench / b0 - 1 : null) : [];
+  const all = ys.concat(bs.filter(x => x != null)); const lo = Math.min(...all, 0), hi = Math.max(...all, 0) || 1e-9;
+  const X = i => i / (curve.length - 1) * W, Y = v => H - 4 - (v - lo) / ((hi - lo) || 1e-9) * (H - 8);
+  const path = arr => arr.map((v, i) => v == null ? '' : `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" class="tb-sp"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" class="tb-zero"/>
+    ${bs.length ? `<path d="${path(bs)}" class="tb-lb"/>` : ''}<path d="${path(ys)}" class="tb-lt"/></svg>
+    <div class="tb-leg"><span class="tb-lt-k">━ Bot</span> <span class="tb-lb-k">━ ${esc(S.cumulative.benchmark)} (comprar y mantener)</span></div>`;
+}
+
+function tradeRow(t){
+  const open = t.status === 'open';
+  return `<details class="tb-tr"><summary><span class="tb-tag ${t.side}">${sideTxt(t.side)}</span> <b>${esc(t.sym)}</b> ${hm(t.entry_ts)}${open ? '' : '→' + hm(t.exit_ts)}
+    <span class="tb-r ${cls(t.net_pnl)}">${open ? 'abierta' : usd(t.net_pnl, 2)}</span></summary>
+    <div class="tb-why"><b>Por qué entró:</b> ${esc(SIG[t.signal] || t.signal)} — ${esc(why(t.why))}<br>
+    <b>Funciones del repo:</b> ${esc(t.functions || '')}<br>
+    <b>Entrada</b> ${num(t.entry_price)} · <b>stop</b> ${num(t.stop)}${t.target ? ' · <b>objetivo</b> ' + num(t.target) : ''} · ${t.qty} acc.
+    ${open ? '' : `<br><b>Salida</b> ${num(t.exit_price)} — ${esc(EXIT[t.exit_reason] || t.exit_reason)} · costos ${usd(t.costs, 2)}`}</div></details>`;
+}
+
+function tabHoy(){
+  const T = S.today, st = T.stats, P = S.positions;
+  let h = `<div class="tb-kg">${kpi('P&L de hoy', usd(T.day_pnl), '', cls(T.day_pnl))}${kpi('Trades hoy', st.trades)}
+    ${kpi('Acierto hoy', st.win_rate_pct == null ? '—' : st.win_rate_pct + '%')}${kpi('Caída máx. hoy', S.today.day_max_drawdown_pct == null ? '—' : num(S.today.day_max_drawdown_pct) + '%')}</div>`;
+  h += `<div class="tb-card"><h3>📌 Posiciones abiertas (${P.length})</h3>${P.length ? P.map(p => `<details class="tb-tr"><summary><span class="tb-tag ${p.side}">${sideTxt(p.side)}</span> <b>${esc(p.sym)}</b> ${p.qty} @ ${num(p.entry_price)}
+      <span class="tb-r ${cls(p.unrealized)}">${usd(p.unrealized, 2)}</span></summary><div class="tb-why"><b>Por qué:</b> ${esc(SIG[p.signal] || p.signal)} — ${esc(why(p.why))}<br>
+      <b>Stop</b> ${num(p.stop)}${p.target ? ' · <b>objetivo</b> ' + num(p.target) : ''} · precio ${num(p.price)}<br><b>Funciones:</b> ${esc(p.functions || '')}</div></details>`).join('') : '<div class="tb-mu">Ninguna. Todo se cierra antes de las 3:55 PM.</div>'}</div>`;
+  h += `<div class="tb-card"><h3>🧾 Trades de hoy</h3>${T.trades.length ? T.trades.map(tradeRow).join('') : '<div class="tb-mu">Sin trades todavía hoy. El bot solo opera cuando hay señal.</div>'}</div>`;
+  if (T.rejections && T.rejections.length) h += `<div class="tb-card"><h3>🚫 Señales descartadas por riesgo (hoy)</h3>${T.rejections.map(r => `<div class="tb-li">${esc(REJ[r.reason] || r.reason)} <b>${r.n}</b></div>`).join('')}</div>`;
+  return h;
+}
+
+function sideBox(bs){
+  return ['long', 'short'].map(k => { const b = bs[k] || {}; const wr = b.win_rate_pct != null ? b.win_rate_pct : (b.n ? Math.round(100 * b.wins / b.n) : null); return `<div class="tb-k"><span>${k === 'long' ? 'Compras' : 'Cortos'}</span><b class="${cls(b.pnl)}">${usd(b.pnl)}</b><small>${b.n || 0} trades · ${wr == null ? '—' : wr + '%'} acierto</small></div>`; }).join('');
+}
+
+function tabRend(){
+  const C = S.cumulative;
+  let h = `<div class="tb-kg">${kpi('P&L acumulado', usd(C.total_pnl), pct(C.return_pct), cls(C.total_pnl))}${kpi('Acierto', C.win_rate_pct == null ? '—' : C.win_rate_pct + '%', C.trades + ' trades')}
+    ${kpi('Gana prom.', usd(C.avg_win, 2), 'por ganador', 'tb-up')}${kpi('Pierde prom.', usd(C.avg_loss, 2), 'por perdedor', 'tb-dn')}
+    ${kpi('Caída máx.', C.max_drawdown_pct == null ? '—' : num(C.max_drawdown_pct) + '%', 'acumulada')}${kpi('Sharpe', num(C.sharpe_annual), 'anual')}</div>`;
+  h += `<div class="tb-card"><h3>📈 Bot vs ${esc(C.benchmark)}</h3>${spark(S.equity_curve)}
+    <table class="tb-t"><tr><th></th><th>Bot</th><th>${esc(C.benchmark)}</th></tr>
+    <tr><td>Retorno</td><td class="${cls(C.return_pct)}">${pct(C.return_pct)}</td><td class="${cls(C.bench_return_pct)}">${pct(C.bench_return_pct)}</td></tr>
+    <tr><td>Sharpe</td><td>${num(C.sharpe_annual)}</td><td>${num(C.bench_sharpe_annual)}</td></tr>
+    <tr><td>Caída máx.</td><td>${C.max_drawdown_pct == null ? '—' : num(C.max_drawdown_pct) + '%'}</td><td>${C.bench_max_drawdown_pct == null ? '—' : num(C.bench_max_drawdown_pct) + '%'}</td></tr></table></div>`;
+  h += `<div class="tb-card"><h3>↕️ Compras vs cortos</h3><div class="tb-kg">${sideBox(C.by_side || {})}</div></div>`;
+  const D = S.per_day || []; const mx = Math.max(1, ...D.map(d => d.n));
+  h += `<div class="tb-card"><h3>📅 Trades por día</h3>${D.length ? D.map(d => `<div class="tb-bar"><span>${esc(d.d.slice(5))}</span><i style="width:${(d.n / mx * 100).toFixed(0)}%"></i><b>${d.n}</b><em class="${cls(d.pnl)}">${usd(d.pnl)}</em></div>`).join('') : '<div class="tb-mu">—</div>'}</div>`;
+  const TK = Object.entries(C.by_ticker || {}).sort((a, b) => b[1].pnl - a[1].pnl);
+  h += `<div class="tb-card"><h3>🏷️ Por ticker</h3>${TK.length ? `<table class="tb-t"><tr><th>Ticker</th><th>Trades</th><th>Acierto</th><th>P&L</th></tr>${TK.map(([k, v]) => `<tr><td><b>${esc(k)}</b></td><td>${v.n}</td><td>${v.win_rate_pct ?? '—'}%</td><td class="${cls(v.pnl)}">${usd(v.pnl)}</td></tr>`).join('')}</table>` : '<div class="tb-mu">—</div>'}</div>`;
+  const DS = S.daily_summaries || [];
+  if (DS.length) h += `<div class="tb-card"><h3>🗞️ Resúmenes de cierre (4:10 PM)</h3>${DS.map(d => `<details class="tb-tr"><summary><b>${esc(d.date)}</b> · ${d.trades} trades <span class="tb-r ${cls(d.net_pnl)}">${usd(d.net_pnl, 2)}</span></summary><div class="tb-why">
+    Acierto ${d.win_rate_pct ?? '—'}% · costos ${usd(d.costs, 2)}<br>Compras ${d.by_side.long.n} (${usd(d.by_side.long.pnl)}) · Cortos ${d.by_side.short.n} (${usd(d.by_side.short.pnl)})<br>
+    ${d.best ? `Mejor: ${esc(d.best.sym)} ${usd(d.best.net_pnl, 2)} · Peor: ${esc(d.worst.sym)} ${usd(d.worst.net_pnl, 2)}<br>` : ''}
+    ${d.day_return_pct != null ? `Bot ${pct(d.day_return_pct)} vs ${esc(S.cumulative.benchmark)} ${pct(d.bench_day_return_pct)}<br>` : ''}${d.errors && d.errors.length ? `⚠️ ${d.errors.length} errores` : 'Sin errores'}</div></details>`).join('')}</div>`;
+  return h;
+}
+
+function tabBT(){
+  const B = S.backtest, C = S.cumulative;
+  if (!B) return '<div class="tb-card"><h3>🧪 Backtest</h3><div class="tb-mu">Todavía no hay backtest guardado. En el droplet: <b>python3 -m rbot.intraday backtest</b></div></div>';
+  const o = B.out_of_sample || {}, i = B.in_sample || {};
+  const row = (lab, a, b, c) => `<tr><td>${lab}</td><td>${a}</td><td>${b}</td><td>${c}</td></tr>`;
+  let h = `<div class="tb-card tb-verd"><h3>⚖️ Veredicto del backtest</h3><p>${esc(B.verdict)}</p><small class="tb-mu">Corrido ${esc((B.run_ts || '').slice(0, 16).replace('T', ' '))}</small></div>`;
+  h += `<div class="tb-card"><h3>🧪 Backtest vs vivo</h3><table class="tb-t"><tr><th></th><th>Ajuste</th><th>Fuera de muestra</th><th>Vivo (paper)</th></tr>
+    ${row('Trades/día', num(i.trades_per_day, 1), num(o.trades_per_day, 1), C.days ? num(C.trades / C.days, 1) : '—')}
+    ${row('Retorno', pct(i.return_pct), pct(o.return_pct), pct(C.return_pct))}
+    ${row('Sharpe', num(i.sharpe_annual), num(o.sharpe_annual), num(C.sharpe_annual))}
+    ${row('Caída máx.', num(i.max_drawdown_pct) + '%', num(o.max_drawdown_pct) + '%', C.max_drawdown_pct == null ? '—' : num(C.max_drawdown_pct) + '%')}
+    ${row('Acierto', num(i.win_rate_pct, 1) + '%', num(o.win_rate_pct, 1) + '%', C.win_rate_pct == null ? '—' : C.win_rate_pct + '%')}
+    ${row('Gana prom.', usd(i.avg_win, 2), usd(o.avg_win, 2), usd(C.avg_win, 2))}
+    ${row('Pierde prom.', usd(i.avg_loss, 2), usd(o.avg_loss, 2), usd(C.avg_loss, 2))}
+    ${row('Costos', usd(i.costs), usd(o.costs), usd(C.costs))}
+    ${row(esc(C.benchmark) + ' retorno', pct(i.benchmark_return_pct), pct(o.benchmark_return_pct), pct(C.bench_return_pct))}</table>
+    ${o.prob_sharpe_gt_0_pct != null ? `<div class="tb-mu">Probabilidad de que el Sharpe fuera de muestra sea real: <b>${num(o.prob_sharpe_gt_0_pct, 0)}%</b> (se pide 95%)</div>` : ''}</div>`;
+  if (o.by_side) h += `<div class="tb-card"><h3>↕️ Backtest: compras vs cortos</h3><div class="tb-kg">${sideBox(o.by_side)}</div></div>`;
+  if (B.folds && B.folds.length) h += `<div class="tb-card"><h3>🧱 Por bloques de tiempo (fuera de muestra)</h3>${B.folds.map(f => `<div class="tb-li">${esc(f.test_from)} → ${esc(f.test_to)} <span class="tb-r ${cls(f.oos_pnl)}">${usd(f.oos_pnl)}</span> <small class="tb-mu">${f.oos_trades} trades</small></div>`).join('')}</div>`;
+  return h;
+}
+
+function tabReal(){
+  const R = S.readiness;
+  return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
+    <div class="tb-rd-all ${R.all_green ? 'ok' : 'no'}">${R.all_green ? 'Todos en verde' : 'Todavía no'}</div><p class="tb-mu">${esc(R.note)}</p></div>
+    <div class="tb-card"><h3>📜 Reglas en una cuenta real</h3><div class="tb-why" style="margin:0">
+    • Day trading: desde el 4 jun 2026 FINRA eliminó el mínimo de $25,000 del "pattern day trader"; ahora rige un margen intradía. Los brókers lo aplican de forma escalonada: confirma con Alpaca antes de pasar a real.<br>
+    • Cortos: necesitan cuenta de margen (mínimo $2,000 en Alpaca) y solo acciones "easy to borrow".<br>
+    • Los cortos pagan préstamo diario si quedan abiertos de noche; este bot cierra todo antes de las 3:55 PM.</div></div>`;
+}
+
+function render(){
+  const box = $('tbotApp'); if (!box) return;
+  const c = cfg();
+  if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
+  if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
+  const TABS = [['hoy', '⚡', 'Hoy'], ['rend', '📈', 'Rendimiento'], ['bt', '🧪', 'Backtest'], ['real', '💵', 'Real $']];
+  let h = '';
+  if (S) {
+    const b = S.bot;
+    h += `<div class="tb-top"><div class="tb-st"><i class="tb-dot ${b.running ? 'on' : 'off'}"></i><b>${b.running ? 'Corriendo' : 'Detenido'}</b> <span class="tb-badge">PAPER</span>
+      <span class="tb-mu">· último ciclo ${hm(b.last_cycle)}${b.minutes_to_close != null && b.minutes_to_close > 0 ? ' · cierra en ' + Math.round(b.minutes_to_close) + ' min' : ''}</span>
+      <button class="tb-gear" id="tbGear">⚙️</button></div>
+      ${b.paused ? `<div class="tb-alert">⏸️ PAUSADO automáticamente: ${esc(b.paused.reason)}<br><small>Para reanudar: python3 -m rbot.intraday resume</small></div>` : ''}
+      ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
+      ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
+      <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
+    h += tab === 'rend' ? tabRend() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
+  }
+  if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + (S ? '' : setup());
+  box.innerHTML = h;
+  box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; try { localStorage.setItem('tb.tab', tab); } catch(e) {} window.scrollTo(0, 0); render(); });
+  if ($('tbGear')) $('tbGear').onclick = () => { box.innerHTML = setup(); bindSetup(); };
+  if (!S) bindSetup();
+}
+
+function bindSetup(){
+  if (!$('tbSave')) return;
+  $('tbSave').onclick = () => {
+    const url = $('tbUrl').value.trim(), token = $('tbTok').value.trim();
+    if (!url || !token) return;
+    try { localStorage.setItem(K, JSON.stringify({url, token})); } catch(e) {}
+    S = null; err = null; render();
+  };
+}
+
+window.tbotRender = () => {
+  render(); load();
+  if (!timer) timer = setInterval(() => { if (document.body.classList.contains('tbot') && !document.hidden) load(); }, 60000);
+};
+document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('tbot')) load(); });
+if (document.body.classList.contains('tbot')) window.tbotRender();
+})();
 </script>
 </body>
 </html>
