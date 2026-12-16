@@ -238,6 +238,23 @@ body:not(.feed) #feedApp{display:none!important}
 .f-bp .sp{padding:5px 0 5px 8px;border-left:2px solid var(--line);margin-top:5px}
 .f-use{padding:4px 9px;font-size:11px;border-radius:7px}
 .f-up{color:var(--late)}.f-dn{color:var(--ok)}
+/* ===== R∞ EMPRESAS BUEY ===== */
+body.oxen #netNav,body.oxen .view,body.oxen #saveTag,body.oxen #upd{display:none!important}
+body:not(.oxen) #oxApp{display:none!important}
+#oxApp{padding:0 12px 40px}
+.ox-chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0;position:sticky;top:0;background:var(--bg);z-index:4}
+.ox-chips button{flex:none;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:6px 11px;font-size:13px}
+.ox-chips button.on{color:var(--txt);border-color:var(--acc);font-weight:700}
+.ox-row{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.ox-tk{min-width:56px;font-weight:800;font-size:15px}.ox-tk a{color:var(--txt);text-decoration:none}
+.ox-body{flex:1;font-size:13px}.ox-body b{font-size:14px}.ox-meta{color:var(--mut);font-size:12px;margin-top:2px}
+.ox-note{color:var(--mut);font-size:12px;margin-top:4px;line-height:1.4}
+.ox-st{font-size:10px;font-weight:700;border-radius:6px;padding:2px 6px;white-space:nowrap}
+.ox-st.ok{background:color-mix(in srgb,var(--ok) 20%,transparent);color:var(--ok)}
+.ox-st.edge{background:color-mix(in srgb,var(--late) 22%,transparent);color:var(--late)}
+.ox-st.year,.ox-st.memo{background:color-mix(in srgb,var(--mut) 18%,transparent);color:var(--mut)}
+.ox-star{background:none;border:none;font-size:20px;line-height:1;padding:0 2px;color:var(--mut)}.ox-star.on{color:#f5c518}
+.ox-win{width:100%;border-collapse:collapse;font-size:12px}.ox-win td{padding:3px 4px;border-top:1px solid var(--line)}
 /* ===== R∞ TRADING BOT ===== */
 body.tbot #netNav,body.tbot .view,body.tbot #saveTag,body.tbot #upd{display:none!important}
 body:not(.tbot) #tbotApp{display:none!important}
@@ -686,11 +703,13 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <div id="ideasApp"></div>
 <div id="buyApp"></div>
 <div id="tbotApp"></div>
+<div id="oxApp"></div>
 <div id="goalsApp"></div>
 <div id="gSheet"><div class="g-sh" id="gSh"></div></div>
 <div id="drawer"><div class="dim"></div><div class="pane">
   <h2>R∞ WAR ROOM</h2>
   <button class="item" data-sec="feed">🧪 <span>Formulador<small>Exigencia BR-CORTE → mezcla mineral · costo</small></span></button>
+  <button class="item" data-sec="oxen">🐂 <span>Empresas Buey<small>Fundadas en Año del Buey · lista para seguir</small></span></button>
   <button class="item" data-sec="tbot">📈 <span>Trading Bot<small>R-Bot intradía · paper · posiciones, P&amp;L, backtest</small></span></button>
   <button class="item" data-sec="buy">🛒 <span>Precios<small>The Buyer · subastas, mataderos, mercados, insumos</small></span></button>
   <button class="item" data-sec="goals">🎯 <span>Goals 2027<small>Tus metas del año · progreso</small></span></button>
@@ -900,7 +919,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-16-1';
+  const APP_VER = '2026-12-16-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -3581,11 +3600,12 @@ function setSection(sec){
   document.body.classList.toggle('ideas', sec === 'ideas');
   document.body.classList.toggle('buy', sec === 'buy');
   document.body.classList.toggle('tbot', sec === 'tbot');
+  document.body.classList.toggle('oxen', sec === 'oxen');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : sec === 'tbot' ? 'R∞ Trading Bot' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : sec === 'tbot' ? 'R∞ Trading Bot' : sec === 'oxen' ? 'R∞ Empresas Buey' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (sec === 'tbot') { if (window.tbotRender) window.tbotRender(); } else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (sec === 'tbot') { if (window.tbotRender) window.tbotRender(); } else if (sec === 'oxen') { if (window.oxRender) window.oxRender(); } else if (typeof window.render === 'function') window.render();
 }
 window.setSection = setSection;
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
@@ -3594,7 +3614,7 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' || v === 'tbot' ? v : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' || v === 'tbot' || v === 'oxen' ? v : 'net'; } catch(e) { return 'net'; } })());
 })();
 </script>
 <script>
@@ -5292,6 +5312,50 @@ window.tbotRender = () => {
 };
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('tbot')) load(); });
 if (document.body.classList.contains('tbot')) window.tbotRender();
+})();
+</script>
+<script>
+/* ===== EMPRESAS BUEY — empresas fundadas en Año del Buey (calendario chino) ===== */
+(function(){
+const D = {"windows": {"1913": ["1913-02-06", "1914-01-25"], "1925": ["1925-01-24", "1926-02-12"], "1937": ["1937-02-11", "1938-01-30"], "1949": ["1949-01-29", "1950-02-16"], "1961": ["1961-02-15", "1962-02-04"], "1973": ["1973-02-03", "1974-01-22"], "1985": ["1985-02-20", "1986-02-08"], "1997": ["1997-02-07", "1998-01-27"], "2009": ["2009-01-26", "2010-02-13"], "2021": ["2021-02-12", "2022-01-31"]}, "companies": [{"t": "CLX", "n": "Clorox", "y": 1913, "f": "1913", "s": "Consumer Staples", "st": "year", "note": "", "src": "S&P 500"}, {"t": "ETR", "n": "Entergy", "y": 1913, "f": "1913", "s": "Utilities", "st": "year", "note": "", "src": "S&P 500"}, {"t": "CAT", "n": "Caterpillar Inc.", "y": 1925, "f": "1925", "s": "Industrials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "ERIE", "n": "Erie Indemnity", "y": 1925, "f": "1925", "s": "Financials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "GPC", "n": "Genuine Parts Company", "y": 1925, "f": "1925", "s": "Consumer Discretionary", "st": "year", "note": "", "src": "S&P 500"}, {"t": "NEE", "n": "NextEra Energy", "y": 1925, "f": "1984 (1925)", "s": "Utilities", "st": "year", "note": "Raíz: Florida Power & Light (1925). La empresa actual se formó en 1984.", "src": "S&P 500"}, {"t": "CAJPY", "n": "Canon", "y": 1937, "f": "10 ago 1937", "s": "Information Technology", "st": "memo", "note": "Fuera del S&P 500; fecha de conocimiento general, falta verificarla.", "src": "Otras"}, {"t": "PGR", "n": "Progressive Corporation", "y": 1937, "f": "1937", "s": "Financials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "RVTY", "n": "Revvity", "y": 1937, "f": "1937", "s": "Health Care", "st": "year", "note": "", "src": "S&P 500"}, {"t": "TROW", "n": "T. Rowe Price", "y": 1937, "f": "1937", "s": "Financials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "TM", "n": "Toyota Motor", "y": 1937, "f": "28 ago 1937", "s": "Consumer Discretionary", "st": "memo", "note": "Fuera del S&P 500; fecha de conocimiento general, falta verificarla.", "src": "Otras"}, {"t": "VWAGY", "n": "Volkswagen", "y": 1937, "f": "28 may 1937", "s": "Consumer Discretionary", "st": "memo", "note": "Fuera del S&P 500; fecha de conocimiento general, falta verificarla.", "src": "Otras"}, {"t": "ADP", "n": "Automatic Data Processing", "y": 1949, "f": "1949", "s": "Industrials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "MDT", "n": "Medtronic", "y": 1949, "f": "1949", "s": "Health Care", "st": "year", "note": "", "src": "S&P 500"}, {"t": "AVGO", "n": "Broadcom", "y": 1961, "f": "1961", "s": "Information Technology", "st": "year", "note": "", "src": "S&P 500"}, {"t": "HUM", "n": "Humana", "y": 1961, "f": "1961", "s": "Health Care", "st": "year", "note": "", "src": "S&P 500"}, {"t": "JBHT", "n": "J.B. Hunt", "y": 1961, "f": "1961", "s": "Industrials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "VTRS", "n": "Viatris", "y": 1961, "f": "1961", "s": "Health Care", "st": "year", "note": "Raíz: Mylan (1961). Viatris es de 2020.", "src": "S&P 500"}, {"t": "CBOE", "n": "Cboe Global Markets", "y": 1973, "f": "1973", "s": "Financials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "DECK", "n": "Deckers Brands", "y": 1973, "f": "1973", "s": "Consumer Discretionary", "st": "year", "note": "", "src": "S&P 500"}, {"t": "EG", "n": "Everest Group", "y": 1973, "f": "1973", "s": "Financials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "MO", "n": "Altria", "y": 1985, "f": "1985", "s": "Consumer Staples", "st": "year", "note": "Año en que se creó el holding Philip Morris Companies (1985); la marca es de 1847.", "src": "S&P 500"}, {"t": "BX", "n": "Blackstone Inc.", "y": 1985, "f": "1985", "s": "Financials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "COR", "n": "Cencora", "y": 1985, "f": "1985", "s": "Health Care", "st": "year", "note": "", "src": "S&P 500"}, {"t": "CB", "n": "Chubb Limited", "y": 1985, "f": "1985", "s": "Financials", "st": "year", "note": "Fundada como ACE Limited en 1985.", "src": "S&P 500"}, {"t": "DOC", "n": "Healthpeak Properties", "y": 1985, "f": "1985", "s": "Real Estate", "st": "year", "note": "", "src": "S&P 500"}, {"t": "PTC", "n": "PTC Inc.", "y": 1985, "f": "1985", "s": "Information Technology", "st": "year", "note": "", "src": "S&P 500"}, {"t": "PNW", "n": "Pinnacle West Capital", "y": 1985, "f": "1985", "s": "Utilities", "st": "year", "note": "", "src": "S&P 500"}, {"t": "QCOM", "n": "Qualcomm", "y": 1985, "f": "1985", "s": "Information Technology", "st": "year", "note": "", "src": "S&P 500"}, {"t": "RKT", "n": "Rocket Companies", "y": 1985, "f": "1985", "s": "Financials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "STE", "n": "Steris", "y": 1985, "f": "1985", "s": "Health Care", "st": "year", "note": "", "src": "S&P 500"}, {"t": "ALGN", "n": "Align Technology", "y": 1997, "f": "1997", "s": "Health Care", "st": "year", "note": "", "src": "S&P 500"}, {"t": "FIX", "n": "Comfort Systems USA", "y": 1997, "f": "1997", "s": "Industrials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "FE", "n": "FirstEnergy", "y": 1997, "f": "1997", "s": "Utilities", "st": "year", "note": "Nació de una fusión en 1997.", "src": "S&P 500"}, {"t": "GDDY", "n": "GoDaddy", "y": 1997, "f": "1997", "s": "Information Technology", "st": "ok", "note": "Fundada el 8 feb 1997, un día después del Año Nuevo chino (7 feb).", "src": "S&P 500"}, {"t": "KLAC", "n": "KLA Corporation", "y": 1997, "f": "1975/1977 (1997)", "s": "Information Technology", "st": "year", "note": "Año Buey = fusión KLA-Tencor (1997). KLA original es de 1975.", "src": "S&P 500"}, {"t": "KMI", "n": "Kinder Morgan", "y": 1997, "f": "1997", "s": "Energy", "st": "edge", "note": "Creada en febrero de 1997; el Buey empezó el 7 feb, así que depende del día exacto.", "src": "S&P 500"}, {"t": "LHX", "n": "L3Harris", "y": 1997, "f": "2019 (L3 1997, Harris 1895)", "s": "Industrials", "st": "year", "note": "L3 se fundó en 1997; L3Harris es de 2019 y Harris de 1895.", "src": "S&P 500"}, {"t": "MPWR", "n": "Monolithic Power Systems", "y": 1997, "f": "1997", "s": "Information Technology", "st": "year", "note": "", "src": "S&P 500"}, {"t": "NFLX", "n": "Netflix", "y": 1997, "f": "1997", "s": "Communication Services", "st": "year", "note": "", "src": "S&P 500"}, {"t": "PWR", "n": "Quanta Services", "y": 1997, "f": "1997", "s": "Industrials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "RCL", "n": "Royal Caribbean Group", "y": 1997, "f": "1997", "s": "Consumer Discretionary", "st": "year", "note": "Royal Caribbean opera desde 1968; 1997 corresponde a la estructura actual.", "src": "S&P 500"}, {"t": "URI", "n": "United Rentals", "y": 1997, "f": "1997", "s": "Industrials", "st": "year", "note": "", "src": "S&P 500"}, {"t": "YUM", "n": "Yum! Brands", "y": 1997, "f": "1997", "s": "Consumer Discretionary", "st": "year", "note": "", "src": "S&P 500"}, {"t": "XYZ", "n": "Block, Inc.", "y": 2009, "f": "2009", "s": "Financials", "st": "year", "note": "Square, hoy Block.", "src": "S&P 500"}, {"t": "P", "n": "Everpure", "y": 2009, "f": "2009", "s": "Information Technology", "st": "year", "note": "", "src": "S&P 500"}, {"t": "LYV", "n": "Live Nation Entertainment", "y": 2009, "f": "25 ene 2010 (fusión Live Nation + Ticketmaster)", "s": "Communication Services", "st": "ok", "note": "La empresa actual nació el 25 ene 2010; el Año del Buey 2009 duró hasta el 13 feb 2010. Live Nation original es de 2005.", "src": "S&P 500"}, {"t": "MPC", "n": "Marathon Petroleum", "y": 2009, "f": "2009 (1887)", "s": "Energy", "st": "year", "note": "Marathon Petroleum se constituyó en 2009 y salió a bolsa en 2011; raíces en 1887.", "src": "S&P 500"}, {"t": "OKTA", "n": "Okta, Inc.", "y": 2009, "f": "2009", "s": "Information Technology", "st": "edge", "note": "Fundada en enero de 2009; una fuente dice 26 ene, justo el día que empezó el Año del Buey.", "src": "S&P 500"}, {"t": "PINS", "n": "Pinterest", "y": 2009, "f": "dic 2009", "s": "Communication Services", "st": "memo", "note": "Fuera del S&P 500; fecha de conocimiento general, falta verificarla.", "src": "Otras"}, {"t": "RIVN", "n": "Rivian", "y": 2009, "f": "2009", "s": "Consumer Discretionary", "st": "memo", "note": "Fuera del S&P 500; fecha de conocimiento general, falta verificarla.", "src": "Otras"}, {"t": "SE", "n": "Sea Limited (Garena)", "y": 2009, "f": "2009", "s": "Communication Services", "st": "memo", "note": "Fuera del S&P 500; fecha de conocimiento general, falta verificarla.", "src": "Otras"}, {"t": "UBER", "n": "Uber", "y": 2009, "f": "2009", "s": "Industrials", "st": "year", "note": "", "src": "S&P 500"}], "excluded": [{"t": "DLTR", "n": "Dollar Tree", "why": "Fundada el 17 abr 1986: Año del Tigre."}]};
+const esc = x => String(x ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const ST = {ok: '✅ Confirmada', edge: '⚠️ En el límite', year: 'Año Buey · falta el mes', memo: 'Por verificar'};
+const SEC = {'Information Technology':'Tecnología','Health Care':'Salud','Financials':'Finanzas','Industrials':'Industria','Utilities':'Servicios públicos',
+  'Consumer Discretionary':'Consumo discrecional','Consumer Staples':'Consumo básico','Energy':'Energía','Real Estate':'Bienes raíces','Communication Services':'Comunicaciones','Materials':'Materiales'};
+const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const fd = iso => { const [y,m,d] = iso.split('-'); return `${+d} ${MES[+m-1]} ${y}`; };
+let yr = 'all', q = '';
+const stars = () => { try { return JSON.parse(localStorage.getItem('ox.stars')) || []; } catch(e) { return []; } };
+function render(){
+  const box = document.getElementById('oxApp'); if (!box) return;
+  const S = stars();
+  const years = Object.keys(D.windows);
+  const list = D.companies.filter(c => (yr === 'all' || (yr === 'star' ? S.includes(c.t) : String(c.y) === yr)) &&
+    (!q || (c.t + ' ' + c.n + ' ' + (SEC[c.s] || c.s)).toLowerCase().includes(q)));
+  let h = `<div class="ox-chips"><button data-y="all" class="${yr === 'all' ? 'on' : ''}">Todas (${D.companies.length})</button>
+    <button data-y="star" class="${yr === 'star' ? 'on' : ''}">⭐ Mi lista (${S.length})</button>
+    ${years.filter(y => D.companies.some(c => String(c.y) === y)).map(y => `<button data-y="${y}" class="${yr === y ? 'on' : ''}">🐂 ${y}</button>`).join('')}</div>
+    <input class="tb-in" id="oxQ" placeholder="Buscar ticker, empresa o sector" value="${esc(q)}">`;
+  if (yr !== 'all' && yr !== 'star') { const w = D.windows[yr]; h += `<div class="tb-mu" style="margin:6px 0">Año del Buey ${yr}: del <b>${fd(w[0])}</b> al <b>${fd(w[1])}</b></div>`; }
+  h += `<div class="tb-card">${list.length ? list.map(c => `<div class="ox-row"><div class="ox-tk"><a href="https://finance.yahoo.com/quote/${encodeURIComponent(c.t)}" target="_blank" rel="noopener">${esc(c.t)}</a></div>
+    <div class="ox-body"><b>${esc(c.n)}</b> <span class="ox-st ${c.st}">${ST[c.st]}</span>
+    <div class="ox-meta">🐂 ${c.y} · fundada ${esc(c.f)} · ${esc(SEC[c.s] || c.s)} · ${esc(c.src)}</div>${c.note ? `<div class="ox-note">${esc(c.note)}</div>` : ''}</div>
+    <button class="ox-star ${S.includes(c.t) ? 'on' : ''}" data-star="${esc(c.t)}">${S.includes(c.t) ? '★' : '☆'}</button></div>`).join('') : '<div class="tb-mu">Nada con ese filtro.</div>'}</div>`;
+  h += `<div class="tb-card"><h3>🧭 Cómo se armó la lista</h3><div class="tb-why" style="margin:0">
+    • El Año del Buey empieza en el Año Nuevo chino, no el 1 de enero. Por eso una empresa fundada en enero de 1985 no cuenta, y una de enero de 1986 sí.<br>
+    • Fuente: las empresas del S&P 500 con su año de fundación, más algunas conocidas fuera del índice (marcadas "Por verificar").<br>
+    • <b>✅ Confirmada</b> = fecha exacta verificada dentro del Año del Buey. <b>⚠️ En el límite</b> = fundada cerca del Año Nuevo chino, depende del día. <b>Falta el mes</b> = solo se conoce el año (alrededor de 1 en 10 podría quedar fuera).<br>
+    • Excluidas tras verificar: ${D.excluded.map(e => `${esc(e.n)} (${esc(e.why)})`).join('; ')}.</div>
+    <table class="ox-win">${Object.entries(D.windows).map(([y, w]) => `<tr><td>🐂 ${y}</td><td>${fd(w[0])} → ${fd(w[1])}</td></tr>`).join('')}</table></div>`;
+  box.innerHTML = h;
+  box.querySelectorAll('[data-y]').forEach(b => b.onclick = () => { yr = b.dataset.y; render(); });
+  box.querySelectorAll('[data-star]').forEach(b => b.onclick = () => { let s = stars(); const t = b.dataset.star;
+    s = s.includes(t) ? s.filter(x => x !== t) : s.concat(t); try { localStorage.setItem('ox.stars', JSON.stringify(s)); } catch(e) {} render(); });
+  const inp = document.getElementById('oxQ');
+  inp.oninput = () => { q = inp.value.trim().toLowerCase(); const pos = inp.selectionStart; render(); const n = document.getElementById('oxQ'); n.focus(); n.setSelectionRange(pos, pos); };
+}
+window.oxRender = render;
+if (document.body.classList.contains('oxen')) render();
 })();
 </script>
 </body>
