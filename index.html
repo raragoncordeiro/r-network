@@ -273,6 +273,11 @@ body:not(.tbot) #tbotApp{display:none!important}
 .tb-rd{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.tb-rd span{flex:1}.tb-rd b{font-variant-numeric:tabular-nums}
 .tb-rd-all{text-align:center;font-weight:700;margin:10px 0 6px;padding:8px;border-radius:10px}.tb-rd-all.ok{background:color-mix(in srgb,var(--ok) 20%,transparent);color:var(--ok)}.tb-rd-all.no{background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc)}
 .tb-in{width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:10px;font-size:14px;margin:6px 0}
+.tb-prop{border:1px solid var(--line);border-radius:12px;padding:10px;margin:10px 0}.tb-prop.rec{border-color:var(--ok)}
+.tb-ph{display:flex;align-items:center;gap:6px;justify-content:space-between;margin-bottom:4px}
+.tb-badge2{font-size:9px;font-weight:700;letter-spacing:.6px;border-radius:6px;padding:2px 6px}.tb-badge2.ok{background:color-mix(in srgb,var(--ok) 20%,transparent);color:var(--ok)}.tb-badge2.no{background:color-mix(in srgb,var(--mut) 20%,transparent);color:var(--mut)}
+.tb-ab{display:flex;gap:8px;margin-top:8px}.tb-ab button{flex:1;border:none;border-radius:10px;padding:10px;font-size:15px;font-weight:700}
+.tb-yes{background:var(--ok);color:#000}.tb-no{background:var(--card);color:var(--txt);border:1px solid var(--line)!important}
 .tb-btn{width:100%;background:var(--acc);color:#fff;border:none;border-radius:10px;padding:11px;font-size:15px;font-weight:700;margin-top:6px}
 /* ===== R∞ PRECIOS (The Buyer) ===== */
 body.buy #netNav,body.buy .view,body.buy #saveTag,body.buy #upd{display:none!important}
@@ -895,7 +900,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-15-1';
+  const APP_VER = '2026-12-16-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5169,12 +5174,55 @@ function tabRend(){
   return h;
 }
 
+const KEYTXT = {stop_atr: 'Stop (× ATR)', trend_z_max: 'Estiramiento máx. (z)', min_trend_strength: 'Fuerza mín. de tendencia', min_p_calm: 'P(calma) mínima',
+  fade_z: 'Rebote desde (z)', garch_shock_mult: 'Volatilidad máx. (× normal)', exclude: 'Tickers excluidos'};
+const fmtV = v => Array.isArray(v) ? (v.length ? v.join(', ') : 'ninguno') : (typeof v === 'number' && v < 1 && v > 0 && false ? v : String(v));
+
+async function decideP(id, action, title){
+  if (action === 'apply' && !confirm('¿Aplicar "' + title + '"? Entra en efecto mañana al abrir.')) return;
+  const c = cfg(); const base = c.url.replace(/\/status\/?$/, '');
+  try {
+    const r = await fetch(base + '/decide?token=' + encodeURIComponent(c.token) + '&id=' + id + '&action=' + action, {method: 'POST'});
+    const j = await r.json();
+    alert(j.ok ? (action === 'apply' ? '✅ ' + (j.note || 'Aplicado') : '❌ Rechazada. No se vuelve a proponer en 10 días.') : ('No se pudo: ' + (j.error || r.status)));
+  } catch(e) { alert('No se pudo: ' + e.message); }
+  S = null; load();
+}
+
+function reviewBox(){
+  const RV = S.review || {}, L = RV.last, PR = RV.proposals || [];
+  let h = '<div class="tb-card"><h3>🔧 Errores y correcciones</h3>';
+  if (!L) return h + '<div class="tb-mu">La primera revisión sale hoy después del cierre (~4:15 PM): el bot mira sus 3 peores trades, propone correcciones y las prueba en el backtest. Tú decides.</div></div>';
+  h += `<div class="tb-mu">Revisión del ${esc(L.date)} · ${L.worst.length} peores trades · ${L.tested} correcciones probadas</div>`;
+  h += L.worst.map(w => `<details class="tb-tr"><summary><span class="tb-tag ${w.side}">${sideTxt(w.side)}</span> <b>${esc(w.sym)}</b> ${esc(SIG[w.signal] || w.signal)}<span class="tb-r tb-dn">${usd(w.net_pnl, 2)}</span></summary>
+    <div class="tb-why">${w.problems.map(p => '• ' + esc(p.text)).join('<br>')}<br><b>Salida:</b> ${esc(EXIT[w.exit_reason] || w.exit_reason)} tras ${w.held_min} min</div></details>`).join('');
+  const pend = PR.filter(p => p.status === 'pending'), done = PR.filter(p => p.status !== 'pending');
+  if (pend.length) h += '<h3 style="margin-top:12px">Correcciones para aprobar</h3>';
+  h += pend.map(p => { const b = p.base, t = p.test, ch = p.change;
+    const row = (lab, x, y, good) => `<tr><td>${lab}</td><td>${x}</td><td class="${good ? 'tb-up' : 'tb-dn'}">${y}</td></tr>`;
+    return `<div class="tb-prop ${p.recommended ? 'rec' : ''}"><div class="tb-ph"><b>${esc(p.title)}</b><span class="tb-badge2 ${p.recommended ? 'ok' : 'no'}">${p.recommended ? 'RECOMENDADA' : 'NO RECOMENDADA'}</span></div>
+      <div class="tb-mu">${esc(KEYTXT[ch.key] || ch.key)}: <b>${esc(fmtV(ch.from))}</b> → <b>${esc(fmtV(ch.value))}</b></div>
+      <div class="tb-why">${p.why.map(x => '• ' + esc(x)).join('<br>')}</div>
+      <table class="tb-t"><tr><th>Backtest ${b.folds.length} bloques</th><th>Actual</th><th>Con cambio</th></tr>
+      ${row('Ganancia neta', usd(b.net_pnl), usd(t.net_pnl), t.net_pnl > b.net_pnl)}
+      ${row('Sharpe', num(b.sharpe_annual), num(t.sharpe_annual), t.sharpe_annual > b.sharpe_annual)}
+      ${row('Caída máx.', num(b.max_drawdown_pct) + '%', num(t.max_drawdown_pct) + '%', t.max_drawdown_pct <= b.max_drawdown_pct)}
+      ${row('Acierto', num(b.win_rate_pct, 1) + '%', num(t.win_rate_pct, 1) + '%', t.win_rate_pct >= b.win_rate_pct)}
+      ${row('Trades/día', num(b.trades_per_day, 1), num(t.trades_per_day, 1), true)}
+      ${row('Bloques que mejora', '', t.fold_win_pct + '%', t.fold_win_pct >= 60)}</table>
+      <div class="tb-ab"><button class="tb-yes" data-dec="apply" data-id="${p.id}" data-title="${esc(p.title)}">✅ Aplicar</button><button class="tb-no" data-dec="reject" data-id="${p.id}" data-title="${esc(p.title)}">❌ No</button></div></div>`; }).join('');
+  if (!pend.length && L.tested === 0) h += '<div class="tb-mu" style="margin-top:8px">Nada que corregir: las pérdidas fueron normales dentro del plan.</div>';
+  if (done.length) h += `<details class="tb-tr"><summary class="tb-mu">Historial de decisiones (${done.length})</summary>${done.map(p => `<div class="tb-li">${p.status === 'applied' ? '✅' : p.status === 'rejected' ? '❌' : '↪️'} ${esc(p.title)} <small class="tb-mu">${esc(KEYTXT[p.change.key] || p.change.key)} → ${esc(fmtV(p.change.value))} · ${esc((p.decided_ts || '').slice(0, 10))}</small></div>`).join('')}</details>`;
+  return h + '<div class="tb-mu" style="margin-top:8px">Una corrección es "recomendada" solo si mejora la ganancia y el Sharpe y gana en al menos 60% de los bloques. Lo aprobado entra en efecto al día siguiente.</div></div>';
+}
+
 function tabBT(){
   const B = S.backtest, C = S.cumulative;
-  if (!B) return '<div class="tb-card"><h3>🧪 Backtest</h3><div class="tb-mu">Todavía no hay backtest guardado. En el droplet: <b>python3 -m rbot.intraday backtest</b></div></div>';
+  const RVH = reviewBox();
+  if (!B) return RVH + '<div class="tb-card"><h3>🧪 Backtest</h3><div class="tb-mu">Todavía no hay backtest guardado. En el droplet: <b>python3 -m rbot.intraday backtest</b></div></div>';
   const o = B.out_of_sample || {}, i = B.in_sample || {};
   const row = (lab, a, b, c) => `<tr><td>${lab}</td><td>${a}</td><td>${b}</td><td>${c}</td></tr>`;
-  let h = `<div class="tb-card tb-verd"><h3>⚖️ Veredicto del backtest</h3><p>${esc(B.verdict)}</p><small class="tb-mu">Corrido ${esc((B.run_ts || '').slice(0, 16).replace('T', ' '))}</small></div>`;
+  let h = RVH + `<div class="tb-card tb-verd"><h3>⚖️ Veredicto del backtest</h3><p>${esc(B.verdict)}</p><small class="tb-mu">Corrido ${esc((B.run_ts || '').slice(0, 16).replace('T', ' '))}</small></div>`;
   h += `<div class="tb-card"><h3>🧪 Backtest vs vivo</h3><table class="tb-t"><tr><th></th><th>Ajuste</th><th>Fuera de muestra</th><th>Vivo (paper)</th></tr>
     ${row('Trades/día', num(i.trades_per_day, 1), num(o.trades_per_day, 1), C.days ? num(C.trades / C.days, 1) : '—')}
     ${row('Retorno', pct(i.return_pct), pct(o.return_pct), pct(C.return_pct))}
@@ -5223,6 +5271,7 @@ function render(){
   if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + (S ? '' : setup());
   box.innerHTML = h;
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; try { localStorage.setItem('tb.tab', tab); } catch(e) {} window.scrollTo(0, 0); render(); });
+  box.querySelectorAll('[data-dec]').forEach(b => b.onclick = () => decideP(b.dataset.id, b.dataset.dec, b.dataset.title));
   if ($('tbGear')) $('tbGear').onclick = () => { box.innerHTML = setup(); bindSetup(); };
   if (!S) bindSetup();
 }
