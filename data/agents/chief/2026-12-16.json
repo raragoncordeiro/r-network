@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-16",
+ "hello": "⚠️ Robot on your Mac: 7th night still on 2.0.1 — load 2.0.2 (extension/r-robot.zip → chrome://extensions → Load unpacked). 579 house exits today prove nothing, and only 5 of 81 new ads brought a photo. ⚠️ The Broker delivered, but couldn't open any ad: web pages waited for an approval nobody was there to give. All 5 agents are up to date. Hey R, here's what I have for you today: a 266 mz finca in San Francisco Libre at $1,492/mz, worth one call about water; in Costa Rica 45% of dairy calves lacked colostrum defences, and watching the first drink costs almost nothing; and the gap rule for bunks in your worker houses. The panel you asked for (#37) has its numbers but is not built yet: it needs an app change.",
+ "top": [
+  {
+   "agent": "broker",
+   "go": "broker",
+   "ref": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-en-san-francisco-libre-a-70-km-de-managua/30036788",
+   "title": "San Francisco Libre: 266 mz with corral and power at $397,500 — one call about water",
+   "text": "$1,492/mz, 25% below the $1,989 median of big fincas around Managua (n=16). But the same agency asks $2,735/mz for its other finca there, so expect worse land or less water: no well is mentioned (risk 3, ad page not opened). Ask Bolsa Inmobiliaria for well depth and gpm in April. If there is a well: CIRA for sulfate and salts (+505 2278 6981), and Nica Drilling for a 12-hour pump test (WhatsApp +505 8723 6090). No dry-season water, no visit."
+  },
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://www.redalyc.org/pdf/437/43731480006.pdf",
+   "title": "Calves: watch the first drink within 2 hours",
+   "text": "Humid Costa Rica, 657 dairy calves: 45% lacked colostrum defences (49% suckling the cow, 30% by bottle). A meta-analysis puts their death risk at 2.1×. If a calf hasn't drunk, give 2 L of its mother's colostrum by bottle: about US$5–10 for the bottle (estimate). One 150 kg weaned calf is worth about C$16,500–24,150 (US$450–660; my estimate at La Chontaleña's Nov 26 prices). Caution: the study shows an association, in dairy cows. First ask a vet to test the blood protein of 10–15 calves aged 1–7 days on each farm."
+  },
+  {
+   "agent": "builder",
+   "go": "arq",
+   "ref": "2026-12-16",
+   "title": "Worker houses: no gap between 7 and 23 cm in any bunk",
+   "text": "That gap can trap a child's head. Guards on both sides, wall side too, 16 cm above the mattress: US$15–30 per bunk (estimate). Nobody under 6 on top, and bolt it to solid structure for earthquakes. A site-built bunk costs about US$220–330 and frees about 1.7 m² of floor, worth US$425–600 (estimates). With small children or a ceiling fan, two low cots are the better buy."
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time (10:55): lesson on safe bunks for worker families, with a full height sheet. Yesterday's prep used, 3 new items. Notebook +9.",
+   "kb_lines": 204
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time (7:10), 81 new ads, 0 Filete, 1 finca, 1 call-first in San Juan del Sur ($135k, risk 4). Problem to fix: web pages needed an approval nobody could give, so it opened no ad and checked no second source. Check the approval setting of its scheduled task. Issue #37 answered and closed. Notebook +5, 3 new prep items.",
+   "kb_lines": 138
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time (7:40): 3 papers, 3 topics — colostrum (ES), cheap urea lick with 41% lower cost and no significant difference in pregnancy (EN), pigeon pea in Brachiaria 0.70→1.29 kg/day (PT). Notebook +11 net, 3 new prep items.",
+   "kb_lines": 220
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last run Dec 14 (2 days old); next tomorrow, Thu 8:22. Still missing: La Chontaleña auction after Nov 26 (20 days), current milk price, protein meals, molasses, lime. I added feed-grade urea and mineral with 6% phosphorus for tomorrow. Notebook stays at 35 lines.",
+   "kb_lines": 35
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last run Dec 15, on time (104 people/labs); next Fri 8:47. I asked for a direct contact for a cattle vet near Aposentillo who can do the calf blood test: the one we have in León has no phone.",
+   "kb_lines": 65
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "9:13 patrol: all ok, no missing runs. No [RUN], urgent or [Chief] message open.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran (Dec 16 08:43 UTC, 403 pages, 11,862 active, reader ok) but 7th night on 2.0.1: houses stop at 4,499, so 579 house exits are not sales. Only 48 of 721 active ads first seen since Dec 9 have a photo; I don't know yet if 2.0.2 fixes that. You must load it on the Mac; I can't do it remotely.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Thu: Broker 7:10 (water at San Francisco Libre, $85k house in Linda Vista Norte), Scholar 7:40 (bulls, reproductive vaccines, Texas stocking), Buyer 8:22 (new prices), Builder 10:55. The Scout is back Friday.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ Robot en tu Mac: 7.ª noche todavía en 2.0.1 — carga la 2.0.2 (extension/r-robot.zip → chrome://extensions → Cargar descomprimida). Las 579 salidas de casas de hoy no prueban nada, y solo 5 de 81 anuncios nuevos trajeron foto. ⚠️ The Broker entregó, pero no pudo abrir ningún anuncio: las páginas web esperaban una aprobación que nadie estaba para dar. Los 5 agentes están al día. Hey R, esto es lo que tengo para ti hoy: una finca de 266 mz en San Francisco Libre a $1,492/mz, que merece una llamada por el agua; en Costa Rica al 45% de las terneras de lechería le faltaban defensas del calostro, y vigilar la primera mamada casi no cuesta; y la regla de espacios para las literas de tus casas de trabajadores. El panel que pediste (#37) ya tiene sus números, pero todavía no está construido: necesita un cambio en la app.",
+   "top": [
+    {
+     "title": "San Francisco Libre: 266 mz con corral y luz a $397,500 — una llamada por el agua",
+     "text": "$1,492/mz, 25% por debajo de la mediana de $1,989 de fincas grandes alrededor de Managua (n=16). Pero la misma agencia pide $2,735/mz por su otra finca ahí, así que espera peor tierra o menos agua: no menciona pozo (riesgo 3, anuncio no abierto). Pregúntale a Bolsa Inmobiliaria la profundidad del pozo y los gpm en abril. Si hay pozo: CIRA para sulfato y sales (+505 2278 6981), y Nica Drilling para una prueba de bombeo de 12 horas (WhatsApp +505 8723 6090). Sin agua en verano, no hay visita."
+    },
+    {
+     "title": "Terneros: vigila la primera mamada en las primeras 2 horas",
+     "text": "Costa Rica húmeda, 657 terneras de lechería: al 45% le faltaban defensas del calostro (49% mamando de la vaca, 30% con biberón). Un metaanálisis les da 2.1 veces el riesgo de muerte. Si el ternero no ha mamado, dale 2 L de calostro de su madre con biberón: unos US$5–10 por el biberón (estimado). Un ternero destetado de 150 kg vale unos C$16,500–24,150 (US$450–660; mi estimado con precios de La Chontaleña del 26 nov). Ojo: el estudio muestra una asociación, en vacas lecheras. Primero pide a un veterinario medir la proteína en sangre de 10–15 terneros de 1–7 días en cada finca."
+    },
+    {
+     "title": "Casas de trabajadores: ningún espacio entre 7 y 23 cm en una litera",
+     "text": "Ese espacio puede atrapar la cabeza de un niño. Baranda en los dos lados, también el de la pared, 16 cm sobre el colchón: US$15–30 por litera (estimado). Nadie menor de 6 años arriba, y fíjala con pernos a estructura sólida por los sismos. Una litera hecha en obra cuesta unos US$220–330 y libera unos 1.7 m² de piso, que valen US$425–600 (estimados). Con niños pequeños o abanico de techo, mejor dos camas bajas."
+    }
+   ],
+   "team": [
+    {
+     "note": "A tiempo (10:55): lección de literas seguras para familias de trabajadores, con hoja completa de alturas. Usó el prep de ayer, 3 temas nuevos. Cuaderno +9."
+    },
+    {
+     "note": "A tiempo (7:10), 81 anuncios nuevos, 0 Filete, 1 finca, 1 para llamar primero en San Juan del Sur ($135k, riesgo 4). Problema por arreglar: las páginas web pedían una aprobación que nadie podía dar, así que no abrió ningún anuncio ni revisó una segunda fuente. Revisa el ajuste de aprobación de su tarea programada. Mensaje #37 respondido y cerrado. Cuaderno +5, 3 temas nuevos de prep."
+    },
+    {
+     "note": "A tiempo (7:40): 3 papers, 3 temas — calostro (ES), lamedero barato con urea que cuesta 41% menos sin diferencia significativa en preñez (EN), gandul en Brachiaria 0.70→1.29 kg/día (PT). Cuaderno +11 netas, 3 temas nuevos de prep."
+    },
+    {
+     "note": "Última corrida 14 dic (2 días); próxima mañana, jue 8:22. Faltan: subasta de La Chontaleña después del 26 nov (20 días), precio actual de leche, harinas proteicas, melaza y cal. Le agregué para mañana urea grado alimenticio y mineral con 6% de fósforo. Cuaderno sigue en 35 líneas."
+    },
+    {
+     "note": "Última corrida 15 dic, a tiempo (104 personas/laboratorios); próxima vie 8:47. Le pedí el contacto directo de un veterinario de ganado cerca de Aposentillo que haga la prueba de sangre a los terneros: el que tenemos en León no tiene teléfono."
+    },
+    {
+     "note": "Ronda de las 9:13: todo bien, ninguna corrida faltante. Ningún [RUN], urgente ni mensaje [Chief] abierto."
+    },
+    {
+     "note": "Corrió (16 dic 08:43 UTC, 403 páginas, 11,862 activos, lector ok) pero 7.ª noche en 2.0.1: las casas se detienen en 4,499, así que 579 salidas de casas no son ventas. Solo 48 de 721 anuncios activos vistos desde el 9 dic tienen foto; aún no sé si la 2.0.2 lo arregla. Tienes que cargarla tú en la Mac; yo no puedo a distancia."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Jue: Broker 7:10 (agua en San Francisco Libre, casa de $85k en Linda Vista Norte), Scholar 7:40 (toros, vacunas reproductivas, carga animal en Texas), Buyer 8:22 (precios nuevos), Builder 10:55. The Scout vuelve el viernes."
+  },
+  "pt": {
+   "hello": "⚠️ Robô no seu Mac: 7.ª noite ainda na 2.0.1 — carregue a 2.0.2 (extension/r-robot.zip → chrome://extensions → Carregar sem compactação). As 579 saídas de casas de hoje não provam nada, e só 5 de 81 anúncios novos trouxeram foto. ⚠️ The Broker entregou, mas não conseguiu abrir nenhum anúncio: as páginas web esperavam uma aprovação que ninguém estava lá para dar. Os 5 agentes estão em dia. Hey R, isto é o que tenho para você hoje: uma fazenda de 266 mz em San Francisco Libre a $1.492/mz, que merece um telefonema sobre a água; na Costa Rica faltavam defesas do colostro a 45% das bezerras leiteiras, e vigiar a primeira mamada quase não custa; e a regra de vãos para os beliches das suas casas de trabalhadores. O painel que você pediu (#37) já tem os números, mas ainda não foi construído: precisa de uma mudança no app.",
+   "top": [
+    {
+     "title": "San Francisco Libre: 266 mz com curral e luz por $397.500 — um telefonema sobre a água",
+     "text": "$1.492/mz, 25% abaixo da mediana de $1.989 das fazendas grandes ao redor de Manágua (n=16). Mas a mesma imobiliária pede $2.735/mz pela outra fazenda dela ali, então espere terra pior ou menos água: não menciona poço (risco 3, anúncio não aberto). Pergunte à Bolsa Inmobiliaria a profundidade do poço e os gpm em abril. Se houver poço: CIRA para sulfato e sais (+505 2278 6981), e Nica Drilling para um teste de bombeamento de 12 horas (WhatsApp +505 8723 6090). Sem água na seca, sem visita."
+    },
+    {
+     "title": "Bezerros: vigie a primeira mamada nas primeiras 2 horas",
+     "text": "Costa Rica úmida, 657 bezerras leiteiras: a 45% faltavam defesas do colostro (49% mamando na vaca, 30% na mamadeira). Uma meta-análise dá a elas 2,1 vezes o risco de morte. Se o bezerro não mamou, dê 2 L de colostro da mãe na mamadeira: cerca de US$5–10 pela mamadeira (estimativa). Um bezerro desmamado de 150 kg vale cerca de C$16.500–24.150 (US$450–660; minha estimativa com preços de La Chontaleña de 26 nov). Atenção: o estudo mostra uma associação, em vacas leiteiras. Primeiro peça a um veterinário para medir a proteína no sangue de 10–15 bezerros de 1–7 dias em cada fazenda."
+    },
+    {
+     "title": "Casas de trabalhadores: nenhum vão entre 7 e 23 cm no beliche",
+     "text": "Esse vão pode prender a cabeça de uma criança. Proteção dos dois lados, também no da parede, 16 cm acima do colchão: US$15–30 por beliche (estimativa). Ninguém com menos de 6 anos em cima, e fixe com parafusos à estrutura sólida por causa dos terremotos. Um beliche feito na obra custa cerca de US$220–330 e libera cerca de 1,7 m² de piso, que valem US$425–600 (estimativas). Com crianças pequenas ou ventilador de teto, melhor duas camas baixas."
+    }
+   ],
+   "team": [
+    {
+     "note": "No horário (10:55): lição de beliches seguros para famílias de trabalhadores, com folha completa de alturas. Usou o prep de ontem, 3 temas novos. Caderno +9."
+    },
+    {
+     "note": "No horário (7:10), 81 anúncios novos, 0 Filete, 1 fazenda, 1 para ligar primeiro em San Juan del Sur ($135k, risco 4). Problema a resolver: as páginas web pediam uma aprovação que ninguém podia dar, então não abriu nenhum anúncio nem checou uma segunda fonte. Verifique o ajuste de aprovação da tarefa agendada dele. Mensagem #37 respondida e fechada. Caderno +5, 3 novos temas de prep."
+    },
+    {
+     "note": "No horário (7:40): 3 papers, 3 temas — colostro (ES), sal com ureia barato que custa 41% menos sem diferença significativa na prenhez (EN), guandu na Brachiaria 0,70→1,29 kg/dia (PT). Caderno +11 líquidas, 3 novos temas de prep."
+    },
+    {
+     "note": "Última rodada 14 dez (2 dias); próxima amanhã, qui 8:22. Faltam: leilão de La Chontaleña depois de 26 nov (20 dias), preço atual do leite, farelos proteicos, melaço e calcário. Acrescentei para amanhã ureia pecuária e mineral com 6% de fósforo. Caderno continua em 35 linhas."
+    },
+    {
+     "note": "Última rodada 15 dez, no horário (104 pessoas/laboratórios); próxima sex 8:47. Pedi o contato direto de um veterinário de gado perto de Aposentillo que faça o teste de sangue nos bezerros: o que temos em León não tem telefone."
+    },
+    {
+     "note": "Ronda das 9:13: tudo certo, nenhuma rodada faltando. Nenhum [RUN], urgente nem mensagem [Chief] em aberto."
+    },
+    {
+     "note": "Rodou (16 dez 08:43 UTC, 403 páginas, 11.862 ativos, leitor ok) mas 7.ª noite na 2.0.1: as casas param em 4.499, então 579 saídas de casas não são vendas. Só 48 de 721 anúncios ativos vistos desde 9 dez têm foto; ainda não sei se a 2.0.2 resolve. Você precisa carregá-la no Mac; eu não consigo a distância."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Qui: Broker 7:10 (água em San Francisco Libre, casa de $85k em Linda Vista Norte), Scholar 7:40 (touros, vacinas reprodutivas, lotação no Texas), Buyer 8:22 (preços novos), Builder 10:55. The Scout volta na sexta."
+  }
+ }
+}
