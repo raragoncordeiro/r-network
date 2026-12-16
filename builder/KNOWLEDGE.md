@@ -121,6 +121,12 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Quick-dry (reticulated) foam is a consumable: 1–3 yrs daily use, 1.8–2.2 lb/ft³, breathable top + vinyl-mesh bottom (Sailrite); 'up to three times faster' drying is a maker claim (NEVEON). It drains but cannot dry in saturated air (Skeptic). Fire trade-off: air gaps between foam and wooden support sped smouldering up to 3× (NIST 2014).
 - Cord and sun: accelerated UV, nylon 6 climbing-rope yarn lost 65% (white) vs 18% (dark blue) in one week (Fibers and Polymers 2023); 28-day UV-A test: polyester kept ~93% and polyamide ~99% of break force (Acta Polytechnica 2024). → colour and stabiliser matter more than the fibre name.
 
+- Bunk beds, guards: US 16 CFR 1513 — guards on both sides when the upper base is >30 in (76 cm) up; top ≥5 in (13 cm) above the mattress; wall-side rail continuous with ≤0.22 in end gap; entry opening ≤15 in (38 cm) at a rail end; under-6 warning. EN 747-1:2024 (from a test report): ≥16 cm above mattress, ≥26 cm above bed base, entry 30–40 cm, allowed gaps 12–25 mm, 60–75 mm or ≥200 mm, ≥75 cm between bed bases. → crew rule that satisfies both: gaps ≤7 cm or ≥23 cm, guard 16 cm above mattress, entry 35 cm. [eCFR; EN 747 test report; CPSC manual: 3.5 in wedge]
+- How bunks hurt people: 57 US entrapment deaths Jan 1990–Aug 1999 (55 aged ≤3), 16 of them between bed and wall, 6 at the bottom bunk; 25 hangings [64 FR 71888]. US ER 2001–04 ~27,500 children 0–9 a year, 84% fall-related [Mack 2007]. Queensland 1,020 cases: 64% aged 6 or younger, ~10% ceiling-fan strikes [QISU 103]. → close the wall side, upper AND lower.
+- Bunks and rooms: US farm-worker housing ≥27 in (69 cm) clear above the lower mattress, ≥36 in (91 cm) above the upper, no triple bunks [20 CFR 654.416]; MCC worker housing 4–5.5 m² per person, 1 m between beds, 2.10 m ceiling. Ceiling fans: blades ≥2.1 m up and bunks 2 m away [ACCC]. → a bunk saves floor, not the space each person needs.
+- Bunk tipping (own math, rigid block): 1 m wide, ~115 kg frame + mattresses (estimate) at 0.8 m, 80 kg on top at 1.5 m → starts to tip at ~0.46 g steady push, against RNC-07 base values 0.1/0.2/0.3 g before soil effect → always anchor to a timber bolted to columns, grouted cells or studs. No bunk shake test found.
+- Ladder geometry (Skeptic): a leaning ladder makes a wedge with the frame that passes through every head-trap size; use a fixed vertical ladder flat on the frame, ≥23 cm clear between treads, under the side rail AND over the lower mattress. Our answer: 3 treads at 32/64/96 cm plus a closed panel 35–64 cm (own math; the Inspector caught a 19.6 cm trap in the first 4-tread draft).
+
 ## Regional techniques (by country)
 | Country / region | Technique | Why it works | Fit for Nicaragua |
 |---|---|---|---|
@@ -145,6 +151,7 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 | Kenya (Swahili coast, Lamu) | Swahili bed: mangrove-wood frame, braided palm-strap webbing woven head-to-foot then crossed | 'Perfect for the hot, humid climate'; strap tension holds the mortised frame together | Adapt — use polyester or natural cord on a durable heartwood frame; keep under roof |
 | Nordic countries / US | Thermally modified wood (baked to ~7–8% MC) for decks and outdoor tables, joined with integral tenons + stainless screws | Moves less and resists rot without chemicals | Adapt — not made in Nicaragua; get the same effect with heartwood dried to site EMC and slatted designs |
 | Philippines (bahay kubo / bahay na bato) | Banggéra: slatted-wood counter projecting from kitchen/dining room to the back yard; cups inverted on sticks, plates between slats, clay water jar (tapáyan) at one end (Wikipedia: Banggéra) | Water drips through, air and light dry the dishes — tradition, pre-plumbing, no lab data | Build — outdoor-kitchen dish shelf under the eave, both sites |
+| Mexico (Yucatán) | Cement or block bases for sofas and beds, smooth sealed finish, loose cushions (Yucatán Magazine 2018) | Cheap, easy to clean, no wood parts to rot (last point is our judgement) | Adapt — promising for verandas with R's tiles; needs reinforcement and an air gap under mattresses (estimate) |
 | Trinidad (UWI) / Brazil (Campinas) | Aluminium foil under the roof sheet | Foil cut the ceiling underside by up to 5 °C outdoors, aluminium paint about half (UWI thesis abstract); Campinas ~1.5 °C off the attic peak, similar to 30 mm insulation | Build — test on one worker house in Week 4; keep foil clean and facing an air gap (estimate) |
 
 ## Open questions to research next
@@ -192,4 +199,6 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Pull-out capacity of masonry screws / sleeve anchors / toggles in hollow Nicaraguan concrete block vs grout-filled cell (manufacturer data, e.g. Hilti/Tapcon for CMU) — what fixing is enough for a 1.8 m loaded shelf unit?
 - Local price of 316 vs galvanized L-brackets and concrete screws (SINSA/Ferretería Lugo) — only a Peruvian reference (S/6.30) so far.
 - Creep of Nicaraguan heartwoods (cedro, teak, laurel, guanacaste) under 60–90% RH cycling — any tropical shelf/beam tests?
-- Bunk beds for worker families: 16 CFR 1513 rail numbers found 2026-12-15 (see PREP); still need ladder rules and seismic anchoring.
+- Bunk beds: rung spacing and tread numbers in EN 747 or ISO 9098 (not found in readable sources); any shake-table test of bunks or lofted beds; rail size from a real load test.
+- Deep overhangs (R's rule) vs hurricane eave limits (OAS: 20 cm open, 46 cm enclosed): does a separate veranda roof solve it at La Cruz, and how is it detailed?
+- Built-in masonry benches/beds: reinforcement, damp under mattresses, cost vs wood in Nicaragua.

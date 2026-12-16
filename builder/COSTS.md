@@ -36,6 +36,9 @@
 | Classic cotton hammock, single | 1 unit | C$950 (clásicas page) or C$1,300 (main page) — confirm | hamacasnica.com | 2026-12-15 |
 | Classic cotton hammock, family | 1 unit | C$1,400 or C$1,800 — confirm | hamacasnica.com | 2026-12-15 |
 | Vinyl-coated polyester mesh Phifertex, 54 in wide (US ref.) | yard | US$17.95 | sailrite.com | 2026-12-15 |
+| Store bunk bed Camarote Capri matrimonial/matrimonial, black, 148 cm tall, 191 cm long (material and max load not stated) | 1 unit | C$8,900.00 | lacuracaonline.com/nicaragua | 2026-12-16 |
+| Used solid-cedar bed, double + single + drawer (asking price) | 1 unit | C$35,000 | encuentra24.com listing | 2026-12-16 |
+| Prodex AD10 insulation, 10 mm foam, aluminium both faces, 1.22 × 20 m | 1 roll (24.4 m²) | C$7,360.00 (≈ C$302/m², own math) | sinsa.com.ni | 2026-12-16 |
 | Exchange rate (app setting) | C$ per US$ | 36.62 | R∞ app default | 2026-12-01 |
 
 To find (2026-12-04: searched piedra cantera / bolón / cemento prices — Encuentra24, Facebook Marketplace and La Prensa (materials index articles 2026-07-15, 2026-11-20) not reachable from the run; reference only: US field stone 'as little as $20/ton' (masonrymagazine.com 2018), 4-ft dry wall ≈ 1,000 lb stone per linear foot ≈ 1.5 t/m (finehomebuilding.com). Still to find: piedra cantera per unit, piedra bolón per m³/viaje, crushed stone (piedra triturada) per m³, 4-in perforated pipe. Searched 2026-12-01, no reliable public price found yet): heartwood teak vs cedro per pulgada, guanacaste/cenízaro slabs; also cement bag, zinc roofing sheet, cedro/laurel per board-foot (pulgada), lime bag, clay roof tile, day labor (albañil, ayudante, carpintero) — Chinandega and Caribbean side.
@@ -51,3 +54,5 @@ Still to find (2026-12-13): mosquito net (LLIN) price in Nicaragua; bed bolts + 
 Still to find (2026-12-14): shelf brackets (escuadras) and concrete screws in Nicaragua — galvanized vs 316 stainless (SINSA, Ferretería Lugo); hardwood board 2 cm per vara/pulgada for shelving.
 
 Still to find (2026-12-15): polyester hammock cord, outdoor acrylic/olefin fabric, vinyl mesh and quick-dry foam in Nicaragua (SINSA search returned only category pages).
+
+Still to find (2026-12-16): dry hardwood posts and rails per piece, galvanized bolts with washers, carpenter day rate, single (unipersonal) metal bunk price (La Curacao and Tropigas category pages don't show products to the run).
