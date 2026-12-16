@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "market_updated": "2026-12-15T08:34:01.407Z",
+ "date": "2026-12-16",
+ "market_updated": "2026-12-16T08:43:20.164Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
@@ -10,13 +10,13 @@
    "dup_share_pct": 20.2
   },
   "casas": {
-   "with_m2": 4107,
-   "clusters": 559,
-   "extra_copies": 1843,
-   "dup_share_pct": 44.9
+   "with_m2": 3839,
+   "clusters": 507,
+   "extra_copies": 1727,
+   "dup_share_pct": 45.0
   },
   "comercial": {
-   "with_m2": 321,
+   "with_m2": 322,
    "clusters": 30,
    "extra_copies": 45,
    "dup_share_pct": 14.0
@@ -64,15 +64,15 @@
    "dup_share_pct": 68.5
   },
   "renta_casas": {
-   "with_m2": 1387,
+   "with_m2": 1389,
    "clusters": 153,
    "extra_copies": 1085,
-   "dup_share_pct": 78.2
+   "dup_share_pct": 78.1
   },
   "renta_local": {
-   "with_m2": 762,
+   "with_m2": 763,
    "clusters": 134,
-   "extra_copies": 361,
+   "extra_copies": 362,
    "dup_share_pct": 47.4
   },
   "renta_ofic": {
@@ -82,7 +82,7 @@
    "dup_share_pct": 41.7
   },
   "terrenos": {
-   "with_m2": 1830,
+   "with_m2": 1831,
    "clusters": 220,
    "extra_copies": 476,
    "dup_share_pct": 26.0
@@ -90,56 +90,38 @@
  },
  "picks": [
   {
-   "id": "31831594",
+   "id": "32067486",
    "section": "deals",
-   "loc": "Tola",
-   "price": 310000,
-   "m2": 245910,
-   "bd": null,
-   "ba": null,
-   "sel": "Nicaragua Real Estate Emerald Investment",
+   "loc": "San Juan del Sur",
+   "price": 135000,
+   "m2": 160,
+   "bd": 6,
+   "ba": 4,
+   "sel": "Bastien Mahé",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    310000,
-    310000
+    135000,
+    135000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "31311276",
-   "section": "deals",
-   "loc": "Tola",
-   "price": 55000,
-   "m2": null,
+   "id": "30036788",
+   "section": "fincas",
+   "loc": "San Francisco Libre",
+   "price": 397500,
+   "m2": 1861890,
    "bd": null,
    "ba": null,
-   "sel": "Nicaragua Real Estate Emerald Investment",
+   "sel": "Bolsa Inmobiliaria de Nicaragua Bolsanica.com",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    55000,
-    55000
-   ],
-   "is_cheapest_copy": true
-  },
-  {
-   "id": "33105903",
-   "section": "orphanage",
-   "loc": "Granada",
-   "price": 109000,
-   "m2": null,
-   "bd": null,
-   "ba": null,
-   "sel": "Nicaragua Real Estate Emerald Investment",
-   "exact_copies": [],
-   "near_same_loc": [],
-   "near_other_loc": 0,
-   "cluster_price_range": [
-    109000,
-    109000
+    397500,
+    397500
    ],
    "is_cheapest_copy": true
   }
