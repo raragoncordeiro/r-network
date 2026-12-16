@@ -1,0 +1,736 @@
+{
+ "date": "2026-12-16",
+ "hook": "Hey R, in humid Costa Rica 45% of dairy calves didn't get enough colostrum defences — 49% of those left to suckle the cow vs 30% bottle-fed — and calves that miss it die about twice as often. Plus: a cheap urea lick cost 41% less per cow with the same pregnancy, and pigeon pea in the grass took gain from 0.70 to 1.29 kg/day (but the first season covers only ~90% of the sowing cost, estimate).",
+ "papers": [
+  {
+   "title": "Prevalencia de falla en la transferencia de inmunidad pasiva en terneras de lechería",
+   "authors": "Arroyo-Arroyo JJ, Elizondo-Salazar JA",
+   "year": 2014,
+   "journal": "Agronomía Mesoamericana 25(2):279–285",
+   "lang": "es",
+   "url": "https://www.redalyc.org/pdf/437/43731480006.pdf",
+   "open_access": true,
+   "region": "Central America – Costa Rica (Huetar Norte)",
+   "climate": "tropical humid",
+   "topic": "calf rearing (colostrum)",
+   "finding": "Cross-sectional study, Aug–Nov 2012: 657 female calves aged 1–7 days on 23 grazing dairy farms (40–1,200 cows). Failure of passive transfer (serum total protein <5.5 g/dL): 44.9% overall (295/657); 48.8% of 521 calves that suckled the dam vs 30.1% of 136 bottle-fed calves (P<0.05). Cow parity made no significant difference. Deaths, growth and costs were not measured. Context, meta-analysis (Raboisson 2016, PLoS ONE, PMC4795751): failure of passive transfer → risk of death 2.12× (95% CI 1.43–3.13), pneumonia 1.75×, diarrhoea 1.51×; cost €60 per affected dairy calf and €80 per beef calf (European prices).",
+   "simple": "In humid Costa Rica, 45 of every 100 dairy calves did not get enough defences from colostrum: 49 of 100 left to suckle the cow, 30 of 100 fed by bottle. Other studies show those calves die about twice as often.",
+   "analogy": "Colostrum is like the concrete on pouring day: the first hours decide the strength, and you can't add it later.",
+   "chart": {
+    "type": "bars",
+    "title": "Calves without enough colostrum defences",
+    "labels": [
+     "Suckled the cow",
+     "Bottle-fed"
+    ],
+    "values": [
+     48.8,
+     30.1
+    ],
+    "unit": "% of calves",
+    "highlight": 1,
+    "note": "Text, 521 suckled and 136 bottle-fed calves, P<0.05"
+   },
+   "apply": {
+    "finca": "Someone must see each calf drink within 2 hours of birth; if it hasn't, milk the cow and give 2 L by bottle.",
+    "dairy": "Dairy-cross calves: 2 L of good colostrum in the first 2 hours, again 6–8 h later; freeze spare good colostrum.",
+    "broker": "",
+    "msc": "Feeding method is confounded with farm: a randomised trial within farms is missing in the tropics."
+   },
+   "links": [
+    "Fills a gap: Gudiño 2022 (Veracruz) found 2.2% calf deaths before weaning, but nobody there measured colostrum.",
+    "Goes before Peña Revuelta 2025 (milk litres per calf): without colostrum in the first hours, the later milk plan matters less."
+   ],
+   "quiz": [
+    {
+     "q": "Of 100 calves left to suckle the cow, how many lacked enough defences?",
+     "options": [
+      "About 10",
+      "About 49",
+      "About 90"
+     ],
+     "a": 1
+    },
+    {
+     "q": "According to the meta-analysis, how does the risk of death change in those calves?",
+     "options": [
+      "No change",
+      "About 10% higher",
+      "About 2.1 times the normal risk"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What do you do first on the farm?",
+     "options": [
+      "Make sure each calf drinks within 2 hours",
+      "Buy more concentrate",
+      "Wean earlier"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Good colostrum on time: 2 L within 2 h of birth, repeated 6–8 h later (the authors' advice, not tested here)",
+    "result": "Calves lacking defences: 30% bottle-fed vs 49% suckling (−19 points, association)",
+    "cost": "Not in the paper. Estimate: US$5–10 for a bottle plus ~15 min of labour per calf; a refractometer ~US$50–100",
+    "confidence": "medium that the problem is common; low that the bottle alone fixes it — observational, 23 farms that volunteered"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Supervised suckling applies on both farms; bottle only weak or dairy calves. La Cruz has the climate closest to the study. Brahman-cross calves are often livelier at birth, so measure yours before changing everything."
+   },
+   "evidence": "D",
+   "caveat": "Skeptic: the farms that bottle-feed may simply be better managed, and 30% of bottle-fed calves still failed. These were dairy cows; a Brahman cow may not let milk down without her calf. No deaths were measured here.",
+   "transfer": "low",
+   "trial": "Blood serum protein in 10–15 calves aged 1–7 days per farm (vet + refractometer). If more than 1 in 4 is below 5.5 g/dL, start a birth round every few hours and test again after 2 months."
+  },
+  {
+   "title": "Production and profitability of a beef herd on transitional Cymbopogon-Themeda veld receiving three levels of lick supplementation",
+   "authors": "Foster LA, Fourie PJ, Neser FWC",
+   "year": 2018,
+   "journal": "South African Journal of Animal Science 48(2)",
+   "lang": "en",
+   "url": "https://core.ac.uk/download/478282306.pdf",
+   "open_access": true,
+   "region": "South Africa – Free State (Zastron)",
+   "climate": "semi-arid, dry winter (~550 mm)",
+   "topic": "supplementation (licks for cows)",
+   "finding": "150 Drakensberger cows, 50 per treatment, 3 years (Aug 2011–Jul 2014), one farm, rotated camps, 7.2 ha/animal unit. Three licks; late-winter intake 638 / 493 / 483 g/cow/day; the cheapest (T3) was a urea-based dry-season lick (47.5% CP, ~96% of it from urea) plus plain mineral with 6% P in summer (104 g/day). Lick cost (sum of the three seasons, Table 5, derived): R540 / R394 / R321 per cow per year. Weaning weight 223/220/214, 218/211/210 and 230/227/223 kg in years 1–3, no significant difference. Conception 90–91% (T1), 88–92% (T2), 92–96% (T3). There was no group without lick.",
+   "simple": "Cows on the cheapest lick cost R321 a year instead of R540 (41% less). They conceived just as well (92–96% vs 90–91%) and their calves weaned only 8 kg lighter, a difference that was not significant.",
+   "analogy": "Like paying for premium fuel in a truck that runs the same on regular.",
+   "chart": {
+    "type": "bars",
+    "title": "Lick cost per cow per year",
+    "labels": [
+     "Expensive",
+     "Medium",
+     "Cheap (urea + mineral)"
+    ],
+    "values": [
+     540,
+     394,
+     321
+    ],
+    "unit": "rand/cow/year",
+    "highlight": 2,
+    "note": "Table 5, sum of 3 seasons (derived), 3-year mean"
+   },
+   "apply": {
+    "finca": "Aposentillo, dry season with plenty of dry grass: try the urea lick under a roof before paying for a lick with energy. Rains: plain mineral with phosphorus.",
+    "dairy": "Don't copy it for milking cows: they need more energy and phosphorus than this lick gives.",
+    "broker": "",
+    "msc": "Intake was measured per herd, not per cow, and there is no zero-lick control."
+   },
+   "links": [
+    "Agrees with Mulliniks 2012 (New Mexico): the cheaper supplement gave the same pregnancy and calf weight (−44% cost there, −41% here).",
+    "Agrees with de Brouwer 1993 (South Africa): a rich summer lick was not worth it against plain phosphate and salt.",
+    "Doesn't replace de Waal 1996: where phosphorus is short, the mineral still pays."
+   ],
+   "quiz": [
+    {
+     "q": "How much lick money did the cheap plan save per cow per year?",
+     "options": [
+      "R21 (4%)",
+      "R500 (93%)",
+      "R219 (41%)"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How many kg lighter could the calf be before the saving disappears (at R16.5/kg)?",
+     "options": [
+      "About 13 kg",
+      "About 2 kg",
+      "About 60 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When is the urea lick dangerous?",
+     "options": [
+      "When there is plenty of dry grass",
+      "When it gets wet or cows arrive hungry and unadapted",
+      "When cows are dry"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Urea-based lick in the dry season + plain 6% P mineral in the rains, instead of a lick with energy",
+    "result": "Same conception and weaning weight statistically (calf −8 kg, NS); lick cost −41%",
+    "cost": "R321 vs 540/cow/year: saves R219 (~US$22 at R10/US$, estimate). Minus 8 kg of calf at R16.5/kg (price from the authors' 2014 preliminary report, not this paper) = R132, leaves ~R87 (derived). Break-even: a calf 13 kg lighter (derived)",
+    "confidence": "medium on that farm, low elsewhere — 50 cows per group for 3 years, but one farm and no zero-lick group"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: test it, with dry grass left and the trough covered. La Cruz: skip the urea — rain dissolves it and the puddle can kill cattle; plain mineral with phosphorus, yes."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: urea only works with plenty of dry grass; if the paddock is bare by March it fails. It shows cheap ≈ expensive, not that licking beats nothing. And 'not significant' is not zero: a 13 kg lighter calf would erase the saving.",
+   "transfer": "medium",
+   "trial": "Aposentillo, Jan–Apr: 20 dry cows on the urea lick (roofed trough, 2–3 weeks of adaptation, with your vet's formula) vs 20 on the usual one; weigh the bags weekly, body condition at 0/60/120 days, pregnancy and cost per cow."
+  },
+  {
+   "title": "Recomendações para introdução do guandu-anão em consórcio com capim-braquiária em sistema plantio direto no Cerrado",
+   "authors": "Marchão RL, Vilela L, Guimarães Júnior R, et al.",
+   "year": 2025,
+   "journal": "Embrapa Cerrados, Circular Técnica 57",
+   "lang": "pt",
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1180911/1/CPAC-38278-CT.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Planaltina, DF)",
+   "climate": "tropical savanna, dry winter",
+   "topic": "forages & pasture recovery (legume)",
+   "finding": "Pigeon pea (in the bull trial, 7 rows of dwarf cv. Iapar 43 to 1 row of tall cv. Mandarim) sown into Brachiaria Piatã. Nelore bulls of 477 kg, 87 days in the rains (Dec 2014–Mar 2015): ADG 1.286 vs 0.699 kg/day, 419 vs 228 kg live weight/ha, (Table 2, Tukey 5%); stocking 4.4 vs 4.0 AU/ha, not significant. Second trial, 30 dry-season days in 2018 with 12 pregnant heifers: 0.422 vs 0.117 kg/day, 47.5 vs 13.1 kg/ha (Table 4). Establishment R$2,103.26/ha (Table 5, March 2025). The text says +46%, but its own table gives +84%. Number of bulls, replicates and fertilizer on the grass-only plot are not stated.",
+   "simple": "Bulls on Brachiaria with dwarf pigeon pea gained 1.29 kg a day; on grass alone, 0.70. That was 191 kg more per hectare in 87 days. Sowing cost R$2,103 per hectare; the first season covers about 90% of it (estimate).",
+   "analogy": "Like planting a protein feed mill inside the paddock: it works, but you pay for the mill up front.",
+   "chart": {
+    "type": "bars",
+    "title": "Daily gain, 87 rainy days",
+    "labels": [
+     "Grass only",
+     "Grass + pigeon pea"
+    ],
+    "values": [
+     0.699,
+     1.286
+    ],
+    "unit": "kg/day",
+    "highlight": 1,
+    "note": "Table 2, Nelore bulls, P<0.05"
+   },
+   "apply": {
+    "finca": "Aposentillo: 1 ha of pigeon pea (gandul) sown with the first rains, closed for ~60 days, then short grazings.",
+    "dairy": "Green protein just when the dry season starts; worth testing with growing heifers first.",
+    "broker": "",
+    "msc": "The text (+46%) contradicts its own table (+84%): a good exercise in checking the base of a percentage."
+   },
+   "links": [
+    "Agrees with Lenzi 2009 (Arachis in Paraná): a legume in the grass replaces part of the nitrogen.",
+    "Clashes in persistence: pigeon pea barely reseeds itself; a sister Embrapa bulletin (2022) gives cv. Mandarim about 3 years. Arachis stays and tolerates wet soil better."
+   ],
+   "quiz": [
+    {
+     "q": "How much more did bulls gain per day with pigeon pea?",
+     "options": [
+      "+0.05 kg",
+      "+0.59 kg",
+      "+2 kg"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Does the first 87-day season pay for the sowing?",
+     "options": [
+      "Almost: about 10% short",
+      "It pays four times over",
+      "It loses everything"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which farm do you test it on?",
+     "options": [
+      "La Cruz, in waterlogged ground",
+      "Nowhere",
+      "Aposentillo, 1 ha with good drainage"
+     ],
+     "a": 2
+    }
+   ],
+   "impact": {
+    "input": "15 kg/ha of dwarf pigeon pea seed + 200 kg/ha of 0-20-20 drilled into Brachiaria, closed ~60 days",
+    "result": "+0.59 kg/day (+84%), +191 kg live weight/ha in 87 days",
+    "cost": "R$2,103/ha (2025; ~US$380 at 5.5, estimate). Extra meat ≈6.4 arrobas at 50% dressing × R$297 = R$1,891 → −R$212/ha the first season (derived)",
+    "confidence": "low-medium — big effect, but one season, and animals and replicates are not stated"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: test 1 ha; gandul is a known crop and its deep roots help into the dry season. La Cruz: skip, pigeon pea dies in waterlogged soil; Arachis fits better there."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: the paper counts 12.73 extra arrobas by dividing live weight by 15 kg of carcass; at 50% dressing it is ~6.4, and one season does not repay the sowing. It only pays if the plants last 2+ seasons, which was not shown for this variety. The authors are more optimistic (+37% net revenue/ha).",
+   "transfer": "high",
+   "trial": "Aposentillo, May: 1 ha of Brachiaria with gandul rows at 1 m vs 1 ha without; close 60 days, then 6 steers on each side, weigh at 0/45/90 days; write down the sowing cost and the plants alive the next May."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Reproduction — bulls: fertility exam and cows per bull, Brazil (PT)",
+   "why": "One bad bull leaves 25+ cows open; we have nothing on bulls yet.",
+   "found": "Candidates found by search (not opened): Embrapa documents on the bull:cow ratio and bull management.",
+   "next": "Keep pregnancy % by cows per bull, % of bulls failing the exam, cost per calf.",
+   "sources": [
+    {
+     "t": "Embrapa CT26 (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/806083/1/CT26.pdf"
+    },
+    {
+     "t": "Embrapa ADM163 Manejo Touros (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1074955/1/ADM163ManejoTouros.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Health — vaccination against reproductive diseases (leptospirosis, IBR, BVD) in tropical herds (ES)",
+   "why": "Abortions are invisible losses at La Cruz, with water everywhere; never covered.",
+   "found": "Candidates found by search (not opened): an INIFAP Veracruz poster and a Redalyc article.",
+   "next": "Keep pregnancy/abortion % with vs without vaccine, cost per cow.",
+   "sources": [
+    {
+     "t": "INIFAP Veracruz Pe13 (candidate)",
+     "u": "https://rctveracruz.inifap.gob.mx/Media/Cartel/PDF/Pecuaria/Pe13.pdf"
+    },
+    {
+     "t": "Redalyc 69356053010 (candidate)",
+     "u": "https://www.redalyc.org/journal/693/69356053010/69356053010_1.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Texas (1 paper) — stocking rate and clover/ryegrass vs nitrogen on bermudagrass: gain per hectare and cost (EN)",
+   "why": "It tests how far you can push stocking before losing money per animal.",
+   "found": "Candidates found by search (not opened): two Texas A&M Overton articles.",
+   "next": "Keep ADG and kg/ha by stocking rate, N cost, margin per hectare.",
+   "sources": [
+    {
+     "t": "Overton article2217 (candidate)",
+     "u": "https://overton.tamu.edu/files/2022/06/article2217.pdf"
+    },
+    {
+     "t": "Overton article510 (candidate)",
+     "u": "https://overton.tamu.edu/files/2022/03/article510.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en la Costa Rica húmeda el 45% de las terneras lecheras no recibió suficientes defensas del calostro — 49% de las que mamaban de la vaca vs 30% con biberón — y los terneros que fallan mueren cerca del doble. Además: un lamedero barato con urea costó 41% menos por vaca con la misma preñez, y el gandul en el pasto subió la ganancia de 0,70 a 1,29 kg/día (pero la primera temporada cubre solo ~90% de la siembra, estimado).",
+   "papers": [
+    {
+     "finding": "Estudio transversal, ago–nov 2012: 657 terneras de 1–7 días en 23 lecherías a pasto (40–1.200 vacas). Falla de transferencia pasiva (proteína total en suero <5,5 g/dL): 44,9% en total (295/657); 48,8% de 521 terneras que mamaron de la vaca vs 30,1% de 136 con biberón (P<0,05). El número de partos de la vaca no cambió nada significativo. No midieron muertes, crecimiento ni costos. Contexto, metaanálisis (Raboisson 2016, PLoS ONE, PMC4795751): la falla → riesgo de muerte 2,12× (IC 95% 1,43–3,13), neumonía 1,75×, diarrea 1,51×; costo €60 por ternero lechero afectado y €80 por ternero de carne (precios europeos).",
+     "simple": "En la Costa Rica húmeda, 45 de cada 100 terneras lecheras no recibieron suficientes defensas del calostro: 49 de 100 si mamaban de la vaca, 30 de 100 con biberón. Otros estudios muestran que esos terneros mueren cerca del doble.",
+     "analogy": "El calostro es como el concreto el día del colado: las primeras horas deciden la resistencia y después no se arregla.",
+     "chart": {
+      "title": "Terneras sin suficientes defensas del calostro",
+      "labels": [
+       "Mamó de la vaca",
+       "Biberón"
+      ]
+     },
+     "apply": {
+      "finca": "Alguien debe ver mamar a cada ternero en las primeras 2 horas; si no mamó, ordeña la vaca y dale 2 L con biberón.",
+      "dairy": "Terneros cruza lechera: 2 L de buen calostro en las primeras 2 horas y otra vez a las 6–8 h; congela el calostro bueno que sobre.",
+      "broker": "",
+      "msc": "El método está mezclado con la finca: falta un ensayo al azar dentro de fincas en el trópico."
+     },
+     "links": [
+      "Llena un hueco: Gudiño 2022 (Veracruz) halló 2,2% de muertes antes del destete, pero nadie midió el calostro.",
+      "Va antes que Peña Revuelta 2025 (litros de leche por ternero): sin calostro en las primeras horas, el plan de leche importa menos."
+     ],
+     "quiz": [
+      {
+       "q": "De 100 terneras que mamaron de la vaca, ¿cuántas quedaron sin suficientes defensas?",
+       "options": [
+        "Unas 10",
+        "Unas 49",
+        "Unas 90"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Según el metaanálisis, ¿cómo cambia el riesgo de muerte en esos terneros?",
+       "options": [
+        "No cambia",
+        "Cerca de 10% más",
+        "Cerca de 2,1 veces el riesgo normal"
+       ],
+       "a": 2
+      },
+      {
+       "q": "¿Qué haces primero en la finca?",
+       "options": [
+        "Asegurar que cada ternero mame en 2 horas",
+        "Comprar más concentrado",
+        "Destetar antes"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Buen calostro a tiempo: 2 L en las primeras 2 h y repetir a las 6–8 h (consejo de los autores, no probado aquí)",
+      "result": "Terneras sin defensas: 30% con biberón vs 49% mamando (−19 puntos, asociación)",
+      "cost": "No está en el paper. Estimado: US$5–10 por el biberón y ~15 min de trabajo por ternero; un refractómetro ~US$50–100",
+      "confidence": "media en que el problema es común; baja en que el biberón solo lo arregle — observacional, 23 fincas voluntarias"
+     },
+     "nicaragua": {
+      "why": "Vigilar que mamen sirve en las dos fincas; biberón solo a los débiles o lecheros. La Cruz tiene el clima más parecido al estudio. Los terneros cruza Brahman suelen nacer más vivos: mide los tuyos antes de cambiar todo."
+     },
+     "caveat": "The Skeptic: las fincas que usan biberón quizá simplemente se manejan mejor, y aun así falló el 30%. Eran vacas lecheras; una Brahman puede no soltar la leche sin su ternero. Aquí no midieron muertes.",
+     "trial": "Proteína en suero de 10–15 terneros de 1–7 días por finca (veterinario + refractómetro). Si más de 1 de cada 4 está bajo 5,5 g/dL, empieza rondas de partos cada pocas horas y vuelve a medir a los 2 meses."
+    },
+    {
+     "finding": "150 vacas Drakensberger, 50 por tratamiento, 3 años (ago 2011–jul 2014), una finca, potreros rotados, 7,2 ha/unidad animal. Tres lamederos; consumo a fines del invierno 638 / 493 / 483 g/vaca/día; el más barato (T3) fue un lamedero con urea en la seca (47,5% PB, ~96% de ella de urea) más mineral simple con 6% P en verano (104 g/día). Costo (suma de las tres épocas, Tabla 5, derivado): R540 / R394 / R321 por vaca al año. Peso al destete 223/220/214, 218/211/210 y 230/227/223 kg en los años 1–3, sin diferencia significativa. Concepción 90–91% (T1), 88–92% (T2), 92–96% (T3). No hubo grupo sin lamedero.",
+     "simple": "Las vacas con el lamedero más barato costaron R321 al año en vez de R540 (41% menos). Se preñaron igual de bien (92–96% vs 90–91%) y sus terneros pesaron solo 8 kg menos al destete, diferencia no significativa.",
+     "analogy": "Como pagar gasolina premium para un camión que anda igual con la regular.",
+     "chart": {
+      "title": "Costo del lamedero por vaca al año",
+      "labels": [
+       "Caro",
+       "Medio",
+       "Barato (urea + mineral)"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo, época seca con bastante pasto seco: prueba el lamedero con urea bajo techo antes de pagar uno con energía. En lluvias, mineral simple con fósforo.",
+      "dairy": "No lo copies en vacas en ordeño: necesitan más energía y fósforo de lo que da este lamedero.",
+      "broker": "",
+      "msc": "El consumo se midió por lote, no por vaca, y no hay control sin lamedero."
+     },
+     "links": [
+      "Coincide con Mulliniks 2012 (Nuevo México): el suplemento barato dio la misma preñez y el mismo ternero (−44% de costo allá, −41% aquí).",
+      "Coincide con de Brouwer 1993 (Sudáfrica): un lamedero rico en verano no valió la pena frente a fosfato y sal.",
+      "No reemplaza a de Waal 1996: donde falta fósforo, el mineral sigue pagando."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto ahorró el plan barato por vaca al año?",
+       "options": [
+        "R21 (4%)",
+        "R500 (93%)",
+        "R219 (41%)"
+       ],
+       "a": 2
+      },
+      {
+       "q": "¿Cuántos kg menos puede pesar el ternero antes de perder el ahorro (a R16,5/kg)?",
+       "options": [
+        "Unos 13 kg",
+        "Unos 2 kg",
+        "Unos 60 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuándo es peligroso el lamedero con urea?",
+       "options": [
+        "Cuando hay mucho pasto seco",
+        "Cuando se moja o las vacas llegan con hambre y sin adaptarse",
+        "Cuando las vacas están secas"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Lamedero con urea en la seca + mineral simple con 6% P en lluvias, en vez de uno con energía",
+      "result": "Misma concepción y peso al destete estadísticamente (ternero −8 kg, NS); costo del lamedero −41%",
+      "cost": "R321 vs 540/vaca/año: ahorra R219 (~US$22 a R10/US$, estimado). Menos 8 kg de ternero a R16,5/kg (precio del informe preliminar de 2014 de los mismos autores, no de este paper) = R132, quedan ~R87 (derivado). Punto de equilibrio: un ternero 13 kg más liviano (derivado)",
+      "confidence": "media en esa finca, baja en otras — 50 vacas por grupo y 3 años, pero una sola finca y sin grupo sin lamedero"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: pruébalo, con pasto seco disponible y el comedero techado. La Cruz: nada de urea — la lluvia la disuelve y ese charco puede matar ganado; mineral simple con fósforo, sí."
+     },
+     "caveat": "The Skeptic: la urea solo funciona con bastante pasto seco; si el potrero está pelado en marzo, falla. Muestra que barato ≈ caro, no que el lamedero gane contra nada. Y 'no significativo' no es cero: un ternero 13 kg más liviano borra el ahorro.",
+     "trial": "Aposentillo, enero–abril: 20 vacas secas con lamedero de urea (comedero techado, 2–3 semanas de adaptación, fórmula de tu veterinario) vs 20 con el de siempre; pesa los sacos cada semana, condición corporal a 0/60/120 días, preñez y costo por vaca."
+    },
+    {
+     "finding": "Gandul (en el ensayo de toros, 7 surcos del enano cv. Iapar 43 por 1 del alto cv. Mandarim) sembrado dentro de Brachiaria Piatã. Toros Nelore de 477 kg, 87 días de lluvias (dic 2014–mar 2015): ganancia 1,286 vs 0,699 kg/día, 419 vs 228 kg de peso vivo/ha, (Tabla 2, Tukey 5%); carga 4,4 vs 4,0 UA/ha, sin diferencia significativa. Segundo ensayo, 30 días secos de 2018 con 12 vaquillas preñadas: 0,422 vs 0,117 kg/día, 47,5 vs 13,1 kg/ha (Tabla 4). Siembra R$2.103,26/ha (Tabla 5, marzo 2025). El texto dice +46%, pero su propia tabla da +84%. No dice cuántos toros, cuántas repeticiones ni qué abono llevó el pasto solo.",
+     "simple": "Toros en Brachiaria con gandul enano ganaron 1,29 kg al día; en pasto solo, 0,70. Fueron 191 kg más por hectárea en 87 días. Sembrar costó R$2.103 por hectárea: la primera temporada cubre cerca del 90% (estimado).",
+     "analogy": "Como sembrar una fábrica de proteína dentro del potrero: funciona, pero la fábrica se paga por adelantado.",
+     "chart": {
+      "title": "Ganancia diaria, 87 días de lluvias",
+      "labels": [
+       "Pasto solo",
+       "Pasto + gandul"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: 1 ha de gandul sembrada con las primeras lluvias, cerrada ~60 días, y después pastoreos cortos.",
+      "dairy": "Proteína verde justo cuando empieza la seca; pruébalo primero con vaquillas en crecimiento.",
+      "broker": "",
+      "msc": "El texto (+46%) contradice su propia tabla (+84%): buen ejercicio para revisar la base de un porcentaje."
+     },
+     "links": [
+      "Coincide con Lenzi 2009 (Arachis en Paraná): una leguminosa en el pasto reemplaza parte del nitrógeno.",
+      "Choca en duración: el gandul casi no se resiembra solo; un boletín hermano de Embrapa (2022) le da unos 3 años al cv. Mandarim. El Arachis se queda y aguanta mejor el suelo mojado."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto más ganaron los toros por día con gandul?",
+       "options": [
+        "+0,05 kg",
+        "+0,59 kg",
+        "+2 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿La primera temporada de 87 días paga la siembra?",
+       "options": [
+        "Casi: falta cerca del 10%",
+        "La paga cuatro veces",
+        "Se pierde todo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿En qué finca lo pruebas?",
+       "options": [
+        "La Cruz, en suelo encharcado",
+        "En ninguna",
+        "Aposentillo, 1 ha con buen drenaje"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "15 kg/ha de semilla de gandul enano + 200 kg/ha de 0-20-20 sembrados dentro de la Brachiaria, cerrada ~60 días",
+      "result": "+0,59 kg/día (+84%), +191 kg de peso vivo/ha en 87 días",
+      "cost": "R$2.103/ha (2025; ~US$380 a 5,5, estimado). Carne extra ≈6,4 arrobas a 50% de rendimiento × R$297 = R$1.891 → −R$212/ha la primera temporada (derivado)",
+      "confidence": "baja-media — efecto grande, pero una temporada, y no dice cuántos animales ni repeticiones"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: prueba 1 ha; el gandul es un cultivo conocido y su raíz profunda ayuda al entrar la seca. La Cruz: sáltalo, el gandul muere en suelo encharcado; allá encaja mejor el Arachis."
+     },
+     "caveat": "The Skeptic: el paper cuenta 12,73 arrobas extra dividiendo peso vivo entre 15 kg de carne en canal; a 50% de rendimiento son ~6,4, y una temporada no paga la siembra. Solo paga si las plantas duran 2 o más temporadas, y eso no se mostró con esta variedad. Los autores son más optimistas (+37% de ingreso neto/ha).",
+     "trial": "Aposentillo, mayo: 1 ha de Brachiaria con surcos de gandul a 1 m vs 1 ha sin él; cierra 60 días, luego 6 novillos por lado, pesa a 0/45/90 días; anota el costo de siembra y las plantas vivas el mayo siguiente."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Reproducción — toros: examen de fertilidad y vacas por toro, Brasil (PT)",
+     "why": "Un toro malo deja 25 o más vacas vacías; aún no tenemos nada sobre toros.",
+     "found": "Candidatos encontrados (no abiertos): documentos de Embrapa sobre la relación toro:vaca y el manejo de toros.",
+     "next": "Guardar % de preñez según vacas por toro, % de toros que no pasan el examen, costo por ternero."
+    },
+    {
+     "topic": "Sanidad — vacunar contra enfermedades reproductivas (leptospirosis, IBR, DVB) en hatos tropicales (ES)",
+     "why": "Los abortos son pérdidas invisibles en La Cruz, con agua por todos lados; nunca lo cubrimos.",
+     "found": "Candidatos encontrados (no abiertos): un cartel de INIFAP Veracruz y un artículo de Redalyc.",
+     "next": "Guardar % de preñez/abortos con y sin vacuna, costo por vaca."
+    },
+    {
+     "topic": "Texas (1 paper) — carga animal y trébol/ryegrass vs nitrógeno en bermuda: ganancia por hectárea y costo (EN)",
+     "why": "Prueba hasta dónde puedes subir la carga antes de perder dinero por animal.",
+     "found": "Candidatos encontrados (no abiertos): dos artículos de Texas A&M Overton.",
+     "next": "Guardar ganancia diaria y kg/ha según carga, costo del N, margen por hectárea."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, na Costa Rica úmida 45% das bezerras leiteiras não receberam defesas suficientes do colostro — 49% das que mamavam na vaca vs 30% na mamadeira — e os bezerros que falham morrem cerca do dobro. Além disso: um sal ureado barato custou 41% menos por vaca com a mesma prenhez, e o guandu no pasto levou o ganho de 0,70 para 1,29 kg/dia (mas a primeira temporada cobre só ~90% da semeadura, estimativa).",
+   "papers": [
+    {
+     "finding": "Estudo transversal, ago–nov 2012: 657 bezerras de 1–7 dias em 23 fazendas leiteiras a pasto (40–1.200 vacas). Falha de transferência passiva (proteína total no soro <5,5 g/dL): 44,9% no total (295/657); 48,8% de 521 bezerras que mamaram na vaca vs 30,1% de 136 na mamadeira (P<0,05). O número de partos da vaca não fez diferença significativa. Não mediram mortes, crescimento nem custos. Contexto, meta-análise (Raboisson 2016, PLoS ONE, PMC4795751): a falha → risco de morte 2,12× (IC 95% 1,43–3,13), pneumonia 1,75×, diarreia 1,51×; custo €60 por bezerro leiteiro afetado e €80 por bezerro de corte (preços europeus).",
+     "simple": "Na Costa Rica úmida, 45 de cada 100 bezerras leiteiras não receberam defesas suficientes do colostro: 49 de 100 mamando na vaca, 30 de 100 na mamadeira. Outros estudos mostram que esses bezerros morrem cerca do dobro.",
+     "analogy": "O colostro é como o concreto no dia da concretagem: as primeiras horas decidem a resistência e depois não tem conserto.",
+     "chart": {
+      "title": "Bezerras sem defesas suficientes do colostro",
+      "labels": [
+       "Mamou na vaca",
+       "Mamadeira"
+      ]
+     },
+     "apply": {
+      "finca": "Alguém precisa ver cada bezerro mamar nas primeiras 2 horas; se não mamou, ordenhe a vaca e dê 2 L na mamadeira.",
+      "dairy": "Bezerros cruza leiteira: 2 L de bom colostro nas primeiras 2 horas e de novo 6–8 h depois; congele o colostro bom que sobrar.",
+      "broker": "",
+      "msc": "O método está misturado com a fazenda: falta um ensaio aleatorizado dentro de fazendas no trópico."
+     },
+     "links": [
+      "Preenche uma lacuna: Gudiño 2022 (Veracruz) achou 2,2% de mortes antes da desmama, mas ninguém mediu o colostro.",
+      "Vem antes de Peña Revuelta 2025 (litros de leite por bezerro): sem colostro nas primeiras horas, o plano de leite importa menos."
+     ],
+     "quiz": [
+      {
+       "q": "De 100 bezerras que mamaram na vaca, quantas ficaram sem defesas suficientes?",
+       "options": [
+        "Umas 10",
+        "Umas 49",
+        "Umas 90"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Segundo a meta-análise, como muda o risco de morte nesses bezerros?",
+       "options": [
+        "Não muda",
+        "Cerca de 10% maior",
+        "Cerca de 2,1 vezes o risco normal"
+       ],
+       "a": 2
+      },
+      {
+       "q": "O que você faz primeiro na fazenda?",
+       "options": [
+        "Garantir que cada bezerro mame em 2 horas",
+        "Comprar mais concentrado",
+        "Desmamar antes"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Bom colostro na hora: 2 L nas primeiras 2 h e repetir 6–8 h depois (conselho dos autores, não testado aqui)",
+      "result": "Bezerras sem defesas: 30% na mamadeira vs 49% mamando (−19 pontos, associação)",
+      "cost": "Não está no paper. Estimativa: US$5–10 pela mamadeira e ~15 min de trabalho por bezerro; um refratômetro ~US$50–100",
+      "confidence": "média de que o problema é comum; baixa de que a mamadeira sozinha resolva — observacional, 23 fazendas voluntárias"
+     },
+     "nicaragua": {
+      "why": "Vigiar a mamada serve nas duas fazendas; mamadeira só para os fracos ou leiteiros. La Cruz tem o clima mais parecido com o estudo. Bezerros cruza Brahman costumam nascer mais espertos: meça os seus antes de mudar tudo."
+     },
+     "caveat": "The Skeptic: as fazendas que usam mamadeira talvez sejam simplesmente mais bem manejadas, e mesmo assim 30% falharam. Eram vacas leiteiras; uma Brahman pode não soltar o leite sem o bezerro. Aqui não mediram mortes.",
+     "trial": "Proteína no soro de 10–15 bezerros de 1–7 dias por fazenda (veterinário + refratômetro). Se mais de 1 em cada 4 estiver abaixo de 5,5 g/dL, comece rondas de parto a cada poucas horas e meça de novo em 2 meses."
+    },
+    {
+     "finding": "150 vacas Drakensberger, 50 por tratamento, 3 anos (ago 2011–jul 2014), uma fazenda, piquetes em rodízio, 7,2 ha/unidade animal. Três suplementos de cocho; consumo no fim do inverno 638 / 493 / 483 g/vaca/dia; o mais barato (T3) foi um proteinado com ureia na seca (47,5% PB, ~96% dela da ureia) mais mineral simples com 6% P no verão (104 g/dia). Custo (soma das três épocas, Tabela 5, derivado): R540 / R394 / R321 por vaca por ano. Peso à desmama 223/220/214, 218/211/210 e 230/227/223 kg nos anos 1–3, sem diferença significativa. Concepção 90–91% (T1), 88–92% (T2), 92–96% (T3). Não houve grupo sem suplemento.",
+     "simple": "As vacas com o suplemento de cocho mais barato custaram R321 (rands) por ano em vez de R540 (41% menos). Emprenharam igualmente bem (92–96% vs 90–91%) e os bezerros desmamaram só 8 kg mais leves, diferença não significativa.",
+     "analogy": "Como pagar gasolina premium para um caminhão que anda igual com a comum.",
+     "chart": {
+      "title": "Custo do suplemento de cocho por vaca por ano",
+      "labels": [
+       "Caro",
+       "Médio",
+       "Barato (ureia + mineral)"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo, seca com bastante pasto seco: teste o sal com ureia em cocho coberto antes de pagar um com energia. Nas chuvas, mineral simples com fósforo.",
+      "dairy": "Não copie nas vacas em lactação: elas precisam de mais energia e fósforo do que isso fornece.",
+      "broker": "",
+      "msc": "O consumo foi medido por lote, não por vaca, e não há controle sem suplemento."
+     },
+     "links": [
+      "Concorda com Mulliniks 2012 (Novo México): o suplemento barato deu a mesma prenhez e o mesmo bezerro (−44% de custo lá, −41% aqui).",
+      "Concorda com de Brouwer 1993 (África do Sul): um suplemento rico no verão não valeu a pena frente a fosfato e sal.",
+      "Não substitui de Waal 1996: onde falta fósforo, o mineral continua pagando."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto o plano barato economizou por vaca por ano?",
+       "options": [
+        "R21 (4%)",
+        "R500 (93%)",
+        "R219 (41%)"
+       ],
+       "a": 2
+      },
+      {
+       "q": "Quantos kg a menos o bezerro pode pesar antes de perder a economia (a R16,5/kg)?",
+       "options": [
+        "Uns 13 kg",
+        "Uns 2 kg",
+        "Uns 60 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quando o sal com ureia é perigoso?",
+       "options": [
+        "Quando há muito pasto seco",
+        "Quando molha ou as vacas chegam com fome e sem adaptação",
+        "Quando as vacas estão secas"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Sal com ureia na seca + mineral simples com 6% P nas chuvas, em vez de um suplemento com energia",
+      "result": "Mesma concepção e peso à desmama estatisticamente (bezerro −8 kg, NS); custo do suplemento −41%",
+      "cost": "R321 vs 540 rands/vaca/ano: economiza R219 (~US$22 a R10/US$, estimativa). Menos 8 kg de bezerro a R16,5/kg (preço do relatório preliminar de 2014 dos mesmos autores, não deste paper) = R132, sobram ~R87 (derivado). Ponto de equilíbrio: um bezerro 13 kg mais leve (derivado)",
+      "confidence": "média naquela fazenda, baixa em outras — 50 vacas por grupo e 3 anos, mas uma só fazenda e sem grupo sem suplemento"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: teste, com pasto seco disponível e cocho coberto. La Cruz: nada de ureia — a chuva dissolve e essa poça pode matar gado; mineral simples com fósforo, sim."
+     },
+     "caveat": "The Skeptic: a ureia só funciona com bastante pasto seco; se o piquete estiver rapado em março, falha. Mostra que barato ≈ caro, não que suplementar ganhe de não dar nada. E 'não significativo' não é zero: um bezerro 13 kg mais leve apaga a economia.",
+     "trial": "Aposentillo, janeiro–abril: 20 vacas secas com sal ureado (cocho coberto, 2–3 semanas de adaptação, fórmula do seu veterinário) vs 20 com o de sempre; pese os sacos toda semana, escore corporal em 0/60/120 dias, prenhez e custo por vaca."
+    },
+    {
+     "finding": "Guandu (no ensaio dos touros, 7 linhas do anão cv. Iapar 43 para 1 do alto cv. Mandarim) semeado dentro de Brachiaria Piatã. Touros Nelore de 477 kg, 87 dias de chuvas (dez 2014–mar 2015): ganho 1,286 vs 0,699 kg/dia, 419 vs 228 kg de peso vivo/ha, (Tabela 2, Tukey 5%); lotação 4,4 vs 4,0 UA/ha, sem diferença significativa. Segundo ensaio, 30 dias secos de 2018 com 12 novilhas prenhas: 0,422 vs 0,117 kg/dia, 47,5 vs 13,1 kg/ha (Tabela 4). Implantação R$2.103,26/ha (Tabela 5, março 2025). O texto diz +46%, mas a própria tabela dá +84%. Não informa quantos touros, quantas repetições nem a adubação do pasto solteiro.",
+     "simple": "Touros em Brachiaria com guandu-anão ganharam 1,29 kg por dia; no pasto solteiro, 0,70. Foram 191 kg a mais por hectare em 87 dias. Semear custou R$2.103 por hectare: a primeira temporada cobre cerca de 90% (estimativa).",
+     "analogy": "Como plantar uma fábrica de proteína dentro do piquete: funciona, mas a fábrica se paga adiantado.",
+     "chart": {
+      "title": "Ganho diário, 87 dias de chuvas",
+      "labels": [
+       "Pasto solteiro",
+       "Pasto + guandu"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: 1 ha de guandu semeado com as primeiras chuvas, vedado ~60 dias, e depois pastejos curtos.",
+      "dairy": "Proteína verde bem quando começa a seca; teste primeiro com novilhas em crescimento.",
+      "broker": "",
+      "msc": "O texto (+46%) contradiz a própria tabela (+84%): bom exercício para conferir a base de uma porcentagem."
+     },
+     "links": [
+      "Concorda com Lenzi 2009 (Arachis no Paraná): uma leguminosa no pasto substitui parte do nitrogênio.",
+      "Diverge na duração: o guandu quase não se ressemeia sozinho; um boletim irmão da Embrapa (2022) dá uns 3 anos ao cv. Mandarim. O Arachis fica e aguenta melhor o solo molhado."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto a mais os touros ganharam por dia com guandu?",
+       "options": [
+        "+0,05 kg",
+        "+0,59 kg",
+        "+2 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "A primeira temporada de 87 dias paga a semeadura?",
+       "options": [
+        "Quase: faltam cerca de 10%",
+        "Paga quatro vezes",
+        "Perde tudo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Em qual fazenda você testa?",
+       "options": [
+        "La Cruz, em solo encharcado",
+        "Em nenhuma",
+        "Aposentillo, 1 ha com boa drenagem"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "15 kg/ha de semente de guandu-anão + 200 kg/ha de 0-20-20 semeados dentro da Brachiaria, vedada ~60 dias",
+      "result": "+0,59 kg/dia (+84%), +191 kg de peso vivo/ha em 87 dias",
+      "cost": "R$2.103/ha (2025; ~US$380 a 5,5, estimativa). Carne extra ≈6,4 arrobas a 50% de rendimento × R$297 = R$1.891 → −R$212/ha na primeira temporada (derivado)",
+      "confidence": "baixa-média — efeito grande, mas uma temporada, e não informa animais nem repetições"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: teste 1 ha; o guandu é cultura conhecida e a raiz profunda ajuda na entrada da seca. La Cruz: pule, o guandu morre em solo encharcado; lá o Arachis encaixa melhor."
+     },
+     "caveat": "The Skeptic: o paper conta 12,73 arrobas extras dividindo peso vivo por 15 kg de carcaça; a 50% de rendimento são ~6,4, e uma temporada não paga a semeadura. Só paga se as plantas durarem 2 ou mais temporadas, o que não foi mostrado com esta variedade. Os autores são mais otimistas (+37% de receita líquida/ha).",
+     "trial": "Aposentillo, maio: 1 ha de Brachiaria com linhas de guandu a 1 m vs 1 ha sem; vede 60 dias, depois 6 novilhos de cada lado, pese em 0/45/90 dias; anote o custo da semeadura e as plantas vivas no maio seguinte."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Reprodução — touros: exame andrológico e vacas por touro, Brasil (PT)",
+     "why": "Um touro ruim deixa 25 ou mais vacas vazias; ainda não temos nada sobre touros.",
+     "found": "Candidatos encontrados (não abertos): documentos da Embrapa sobre a relação touro:vaca e o manejo de touros.",
+     "next": "Guardar % de prenhez por vacas por touro, % de touros reprovados no exame, custo por bezerro."
+    },
+    {
+     "topic": "Sanidade — vacinar contra doenças reprodutivas (leptospirose, IBR, BVD) em rebanhos tropicais (ES)",
+     "why": "Abortos são perdas invisíveis em La Cruz, com água por todo lado; nunca cobrimos.",
+     "found": "Candidatos encontrados (não abertos): um pôster do INIFAP Veracruz e um artigo da Redalyc.",
+     "next": "Guardar % de prenhez/abortos com e sem vacina, custo por vaca."
+    },
+    {
+     "topic": "Texas (1 paper) — lotação e trevo/azevém vs nitrogênio em bermuda: ganho por hectare e custo (EN)",
+     "why": "Testa até onde você pode subir a lotação antes de perder dinheiro por animal.",
+     "found": "Candidatos encontrados (não abertos): dois artigos da Texas A&M Overton.",
+     "next": "Guardar ganho diário e kg/ha por lotação, custo do N, margem por hectare."
+    }
+   ]
+  }
+ }
+}
