@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-17",
+ "hook": "Hey R, I reviewed 34 new ads and 0 passed Filete. One farm to call about: 7.6 mz in Masatepe at $85,000 ($11.1k/mz), 26% below the median of the 7 cheapest farms in that area. Nobody has bought it in 5 months, so ask for the escritura and the access road first (risk 4).",
+ "deals": [],
+ "orphanage": [
+  {
+   "id": "31107698",
+   "cat": "casas",
+   "loc": "Altamira de Este, Managua",
+   "price": 187000,
+   "risk": 3,
+   "rent": "yellow",
+   "source": "encuentra24 (robot data; ad page not opened) + RE/MAX Central America (neighbour read today)",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-altamira-d-este/31107698",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/31/10/76/98/31107698_f97767",
+   "title": "Altamira de Este (Managua) — 6-bd / 4-ba house, $187k",
+   "metric": "$535/m² vs $794 median of residential houses in Altamira → 33% below (n=11), but only if 349 m² is built area. 349.35 m² is exactly 500 vr², a standard lot size, so it may be the lot.",
+   "value": "If 349 m² is built: 349 × $657–794 = $230–277k. Rent check (estimate): 300 m² Altamira houses ask $1,000–1,600/month (n=4), so about $1,400 → 0.75%. Break-even: if the built area is under about 235 m², there is no discount.",
+   "why": "Six bedrooms in a good central area. It is the only 6-bedroom house in Altamira below $200k; the next asks $230k. It is listed by RE/MAX and shows a 4% price cut.",
+   "bear": "The price is probably divided by the lot, not the house. Another RE/MAX house in Altamira de Este asks $155k with 204 m² built on a 663 m² lot: $32k less and almost twice the land, though only 3 bedrooms. A 500 vr² lot leaves little yard for children.",
+   "verify": [
+    "Built m² and lot m² on the escritura and catastro",
+    "Exact address (the ad is filed under Las Colinas) and whether all 6 rooms are real bedrooms",
+    "Permit for an institutional home, libertad de gravamen and solvencia municipal"
+   ]
+  }
+ ],
+ "fincas": [
+  {
+   "id": "32698061",
+   "cat": "fincas",
+   "loc": "Masatepe, Masaya",
+   "price": 85000,
+   "risk": 4,
+   "rent": "n/a",
+   "source": "encuentra24 (robot data; ad page not opened)",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/rustic-property-for-sale-in-masatepe-masaya-ma/32698061",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/69/80/61/32698061_024cd24ebebad8f218d945acb66e9784-46aecf9",
+   "title": "Masatepe — 7.6 mz rustic farm, $85,000 ($11.1k/mz) — CALL FIRST",
+   "metric": "50% below the $22.4k/mz median of Masatepe land from 3 to 20 mz (n=7). Against the cheapest tier in the Masatepe–Niquinohomo–Granada area ($15.0k/mz, n=7) it is 26% below. Over 35% below = suspicious until proven.",
+   "value": "Cheap tier: 7.63 mz × $15.0k = $114k · Masatepe median: 7.63 × $22.4k = $171k. A flat 3.9 mz lot with concrete-post fencing at km 54 Masatepe–Jinotepe asks $86k, so here you would get almost twice the land for the same money.",
+   "why": "Close to town, small enough to manage, and the ad is tagged with water, power and road. The area and the price agree with each other, so I see no unit error. If title and access are clean, the gap to the cheap tier is about $29k.",
+   "bear": "Published July 14 with no price cut recorded. Five months unsold at 'half price' usually means slope, bad access or a title problem. The water and road tags come from keywords and prove nothing. Tree cover is unknown.",
+   "verify": [
+    "Escritura pública inscrita (not derechos, posesión or herencia), libertad de gravamen, catastro, solvencia municipal",
+    "GPS pin: slope, usable manzanas, all-weather road and legal right of way",
+    "Real water source in April, distance to the power line and tree cover"
+   ]
+  }
+ ],
+ "market": [
+  {
+   "headline": "No house deal today: I dropped two that looked cheap",
+   "detail": "Los Robles 'Ganga!!!' $225k (25593651) looked 22–28% below same-size houses, but bigger ones there (419–480 m²) ask only $185–189k, so that median is not a safe yardstick. A 6-bedroom house in Veracruz at $140k (33243477) is 41% below the mixed median but 29% above ordinary Veracruz houses (about $300/m²)."
+  },
+  {
+   "headline": "TreeCasa home near San Juan del Sur: negotiable at $239k, a deal at about $205k",
+   "detail": "I could read this ad today: 170 m² built, 404 m² lot, 4 bedrooms, 3.5 baths, solar power and water storage, HOA about $85/month. The owners are moving abroad and write 'the price is negotiable'. Today it is 10% below same-size houses (n=16). It passes both of your 15% tests at about $205k. Another agency still shows what looks like the same house at $330k, and what looks like a new copy came in today.",
+   "source": "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-casas/very-motivated-seller-property-for-sale-4-bedroom-home-in-treecasa/33095712"
+  },
+  {
+   "headline": "63 price changes, 59 of them in shops and offices",
+   "detail": "One 300 m² space in Planes de Altamira went from $3,500 to $3,000 a month and it appears in 23 ads, so count it once. That is $10/m². Nearly all these changes are measured against Nov 30, so they are not all from last night. Only 4 houses changed: two went up (Santa Lucía $400k → $450k, Puntaldía $230k → $250k), one went down (Batahola Norte $55k → $51k) and one was a typo fix."
+  },
+  {
+   "headline": "701 listings left: 352 are Aurora's and 42 are one agent's",
+   "detail": "Aurora's two offices dropped out again, as they did on Dec 12 and 14. Carlos Gutierrez's 42 ads all left the same night: it looks like an account leaving, not 42 sales. The island he listed at $525k is still listed by Emerald at the same price. 657 houses that had dropped out came back. Asking prices are flat: Santo Domingo $1,180/m², Villa Fontana $1,228/m², land $50/m²."
+  },
+  {
+   "headline": "Since Nov 30: 1,227 listings added, 1,822 off the portal now",
+   "detail": "My data starts Nov 30, so a full 30 days arrives on Dec 30. Added: 447 houses, 186 land, 62 beach, 12 fincas and 520 others, mostly rentals. Off the portal: 1,375 houses, 118 land, 19 fincas, 11 beach and 299 others. Off the portal is not sold: the robot stops at 4,499 houses."
+  },
+  {
+   "headline": "34 new ads: one Ciudad Jardín house posted four times",
+   "detail": "Four sellers posted a $135k house in or next to Ciudad Jardín today, probably the same one: 3 bedrooms, 2 baths, 288 m² ($468/m², may be the lot). If you like it, make the sellers compete. Nothing new qualified for Filé Mignon."
+  },
+  {
+   "headline": "Photos of exits: 1,365/1,411 kept (96.7%)",
+   "detail": "Only 2 of today's 34 new ads brought a photo, and 52 of the 748 active ads first seen since Dec 9 (7%). I tried 3 photos of ads that left, but the photo host is blocked from my workspace, so I can't tell whether Encuentra24 deletes them."
+  },
+  {
+   "headline": "My record: 64 picks, 7 hits, 1 miss — hit rate 88% (provisional)",
+   "detail": "7 picks have left the market, but 6 of them are houses and the robot is capped, so most may come back. Five left today, three of them with Aurora. The irrigated Masaya finca (24851188, $920k) has been off since Dec 9: still the strongest real exit, sale not confirmed."
+  }
+ ],
+ "watch": "Photos first: only 52 of 748 ads added since Dec 9 have one. Load robot 2.0.2 (extension/r-robot.zip) on your PC. Then one call: ask Santa Lucía Real Estate for the escritura and GPS pin of the Masatepe farm. If it is derechos or has no legal access, skip it.",
+ "prep": [
+  {
+   "topic": "Masatepe 7.6 mz farm: why is it half price?",
+   "why": "If title and access are clean, $85k buys land that the cheap tier prices at $114k.",
+   "found": "Published July 14, no price cut, no copy by another agency. The ad page did not open.",
+   "next": "Find comarca, slope, road, water source and type of title.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/rustic-property-for-sale-in-masatepe-masaya-ma/32698061",
+    "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-lotes-y-terrenos/amplio-terreno-en-ctra-masatepe-jinotepe/32274197"
+   ]
+  },
+  {
+   "topic": "Altamira de Este 6-bedroom: house or lot size?",
+   "why": "The whole discount depends on whether 349 m² is the house or the land.",
+   "found": "349.35 m² = exactly 500 vr². The RE/MAX neighbour has 204 m² built on 663 m² for $155k.",
+   "next": "Look for the RE/MAX page of this house with separate built and lot areas.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-altamira-d-este/31107698",
+    "https://www.remax-centralamerica.com/003043726031"
+   ]
+  },
+  {
+   "topic": "Jardines de Veracruz: 8 bedrooms for $80k",
+   "why": "$10,000 per bedroom is the lowest of 13 large houses in Veracruz (median $42,000). It could fit the orphanage.",
+   "found": "31670643, ADMINSA: 280 m², 4 baths, $286/m², in line with ordinary Veracruz houses. Condition unknown.",
+   "next": "Check condition, water, street safety and whether it was rented by the room.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/property-in-jardines-de-veracruz-ideal-for-residential-or-commercial-use/31670643"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 12074,
+  "new": 34,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-17 08:43 UTC)",
+   "encuentra24 ad pages (3 read)",
+   "RE/MAX Central America (2 pages read)"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-17T08:43:44.027Z",
+  "note": "Robot 2.0.1, houses capped at 4,499. Five ad pages needed a permission nobody was there to approve; two more failed at the site. Photo host blocked. Not Monday: no macro."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, revisé 34 anuncios nuevos y 0 pasaron Filete. Una finca para llamar: 7.6 mz en Masatepe a $85,000 ($11.1k/mz), 26% bajo la mediana de las 7 fincas más baratas de esa zona. Nadie la ha comprado en 5 meses, así que pide primero la escritura y el camino de acceso (riesgo 4).",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Altamira de Este (Managua) — casa de 6 hab / 4 baños, $187k",
+     "metric": "$535/m² vs mediana de $794 en casas residenciales de Altamira → 33% abajo (n=11), pero solo si los 349 m² son construidos. 349.35 m² son exactamente 500 vr², un tamaño típico de lote: puede ser el terreno.",
+     "value": "Si los 349 m² son construidos: 349 × $657–794 = $230–277k. Prueba de renta (estimado): casas de 300 m² en Altamira piden $1,000–1,600 al mes (n=4), unos $1,400 → 0.75%. Punto de equilibrio: si lo construido es menos de unos 235 m², no hay descuento.",
+     "why": "Seis cuartos en una buena zona céntrica. Es la única de 6 cuartos en Altamira por debajo de $200k; la siguiente pide $230k. La lista RE/MAX y muestra una rebaja de 4%.",
+     "bear": "Probablemente el precio está dividido entre el lote, no entre la casa. Otra casa de RE/MAX en Altamira de Este pide $155k con 204 m² construidos en un lote de 663 m²: $32k menos y casi el doble de terreno, aunque solo 3 cuartos. Un lote de 500 vr² deja poco patio para niños.",
+     "verify": [
+      "m² construidos y m² de lote en la escritura y el catastro",
+      "Dirección exacta (el anuncio está bajo Las Colinas) y si los 6 son cuartos de verdad",
+      "Permiso para un hogar institucional, libertad de gravamen y solvencia municipal"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "title": "Masatepe — finca rústica de 7.6 mz, $85,000 ($11.1k/mz) — LLAMA PRIMERO",
+     "metric": "50% bajo la mediana de $22.4k/mz en tierras de Masatepe de 3 a 20 mz (n=7). Contra el nivel más barato de la zona Masatepe–Niquinohomo–Granada ($15.0k/mz, n=7) está 26% abajo. Más de 35% abajo = sospechoso hasta probarlo.",
+     "value": "Nivel barato: 7.63 mz × $15.0k = $114k · Mediana de Masatepe: 7.63 × $22.4k = $171k. Un lote plano de 3.9 mz, cercado con postes de concreto, en el km 54 Masatepe–Jinotepe pide $86k: aquí tendrías casi el doble de tierra por el mismo dinero.",
+     "why": "Cerca del pueblo, de tamaño manejable, y el anuncio marca agua, luz y carretera. El área y el precio cuadran entre sí: no veo error de unidades. Si el título y el acceso están limpios, la diferencia contra el nivel barato es de unos $29k.",
+     "bear": "Publicada el 14 de julio y sin rebaja registrada. Cinco meses sin venderse a 'mitad de precio' suele significar pendiente, mal acceso o problema de título. Las etiquetas de agua y carretera salen de palabras clave y no prueban nada. No sé cuánta sombra de árboles tiene.",
+     "verify": [
+      "Escritura pública inscrita (no derechos, posesión ni herencia), libertad de gravamen, catastro, solvencia municipal",
+      "Punto GPS: pendiente, manzanas útiles, camino de todo tiempo y derecho de paso legal",
+      "Fuente real de agua en abril, distancia a la línea de luz y árboles en los potreros"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Hoy no hay ganga en casas: descarté dos que parecían baratas",
+     "detail": "Los Robles 'Ganga!!!' $225k (25593651) parecía 22–28% bajo casas del mismo tamaño, pero allí hay más grandes (419–480 m²) a solo $185–189k: esa mediana no es una vara segura. Una casa de 6 cuartos en Veracruz a $140k (33243477) está 41% bajo la mediana mezclada, pero 29% sobre las casas corrientes de Veracruz (unos $300/m²)."
+    },
+    {
+     "headline": "Casa TreeCasa cerca de San Juan del Sur: negociable a $239k, ganga a unos $205k",
+     "detail": "Hoy sí pude leer este anuncio: 170 m² construidos, lote de 404 m², 4 cuartos, 3.5 baños, energía solar y tanque de agua, cuota de unos $85 al mes. Los dueños se van del país y escriben 'el precio es negociable'. Hoy está 10% bajo casas del mismo tamaño (n=16). Pasa tus dos pruebas del 15% a unos $205k. Otra agencia todavía muestra lo que parece la misma casa a $330k, y hoy entró lo que parece una copia nueva."
+    },
+    {
+     "headline": "63 cambios de precio, 59 en locales y oficinas",
+     "detail": "Un local de 300 m² en Planes de Altamira bajó de $3,500 a $3,000 al mes y aparece en 23 anuncios: cuéntalo una sola vez. Son $10/m². Casi todos estos cambios se miden contra el 30 nov, así que no todos son de anoche. Solo cambiaron 4 casas: dos subieron (Santa Lucía $400k → $450k, Puntaldía $230k → $250k), una bajó (Batahola Norte $55k → $51k) y otra fue corrección de un error."
+    },
+    {
+     "headline": "Salieron 701 anuncios: 352 son de Aurora y 42 de un solo agente",
+     "detail": "Las dos oficinas de Aurora volvieron a salir, como el 12 y el 14 dic. Los 42 anuncios de Carlos Gutierrez salieron la misma noche: parece una cuenta que se va, no 42 ventas. La isleta que tenía a $525k sigue con Emerald al mismo precio. Volvieron 657 casas que habían salido. Los precios pedidos siguen planos: Santo Domingo $1,180/m², Villa Fontana $1,228/m², terrenos $50/m²."
+    },
+    {
+     "headline": "Desde el 30 nov: 1,227 anuncios agregados, 1,822 fuera del portal hoy",
+     "detail": "Mis datos empiezan el 30 nov; los 30 días completos llegan el 30 dic. Agregados: 447 casas, 186 terrenos, 62 de playa, 12 fincas y 520 más, casi todo alquiler. Fuera del portal: 1,375 casas, 118 terrenos, 19 fincas, 11 de playa y 299 más. Fuera del portal no es vendido: el robot se detiene en 4,499 casas."
+    },
+    {
+     "headline": "34 anuncios nuevos: una casa de Ciudad Jardín publicada cuatro veces",
+     "detail": "Cuatro vendedores subieron hoy una casa de $135k en Ciudad Jardín o a una cuadra, probablemente la misma: 3 cuartos, 2 baños, 288 m² ($468/m², puede ser el lote). Si te gusta, ponlos a competir. Nada nuevo calificó para Filé Mignon."
+    },
+    {
+     "headline": "Fotos de salidas: 1,365/1,411 guardadas (96.7%)",
+     "detail": "Solo 2 de los 34 anuncios nuevos de hoy traen foto, y 52 de los 748 activos vistos desde el 9 dic (7%). Probé 3 fotos de anuncios que salieron, pero el servidor de fotos está bloqueado desde mi espacio de trabajo: no puedo saber si Encuentra24 las borra."
+    },
+    {
+     "headline": "Mi récord: 64 picks, 7 aciertos, 1 fallo — 88% (provisional)",
+     "detail": "7 picks salieron del mercado, pero 6 son casas y el robot tiene tope: la mayoría puede volver. Cinco salieron hoy, tres de ellos con Aurora. La finca con riego de Masaya (24851188, $920k) está fuera desde el 9 dic: sigue siendo la salida más creíble, venta sin confirmar."
+    }
+   ],
+   "watch": "Primero las fotos: solo 52 de los 748 anuncios agregados desde el 9 dic tienen una. Carga el robot 2.0.2 (extension/r-robot.zip) en tu PC. Luego una llamada: pide a Santa Lucía Real Estate la escritura y el punto GPS de la finca de Masatepe. Si son derechos o no tiene acceso legal, déjala pasar.",
+   "prep": [
+    {
+     "topic": "Finca de 7.6 mz en Masatepe: ¿por qué está a mitad de precio?",
+     "why": "Si el título y el acceso están limpios, $85k compra tierra que el nivel barato valora en $114k.",
+     "found": "Publicada el 14 de julio, sin rebaja y sin copia en otra agencia. La página del anuncio no abrió.",
+     "next": "Buscar comarca, pendiente, camino, fuente de agua y tipo de título."
+    },
+    {
+     "topic": "Altamira de Este, 6 cuartos: ¿tamaño de casa o de lote?",
+     "why": "Todo el descuento depende de si 349 m² es la casa o el terreno.",
+     "found": "349.35 m² = exactamente 500 vr². La vecina de RE/MAX tiene 204 m² construidos en 663 m² por $155k.",
+     "next": "Buscar la página de RE/MAX de esta casa con área construida y lote por separado."
+    },
+    {
+     "topic": "Jardines de Veracruz: 8 cuartos por $80k",
+     "why": "$10,000 por cuarto es lo más bajo de 13 casas grandes en Veracruz (mediana $42,000). Puede servir para el orfanato.",
+     "found": "31670643, ADMINSA: 280 m², 4 baños, $286/m², en línea con las casas corrientes de Veracruz. Estado desconocido.",
+     "next": "Revisar estado, agua, seguridad de la calle y si se alquilaba por cuartos."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, revisei 34 anúncios novos e 0 passaram no Filete. Uma fazenda para ligar: 7,6 mz em Masatepe por US$85.000 (US$11,1 mil/mz), 26% abaixo da mediana das 7 fazendas mais baratas da região. Ninguém comprou em 5 meses, então peça primeiro a escritura e o acesso (risco 4).",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Altamira de Este (Manágua) — casa de 6 quartos / 4 banheiros, US$187 mil",
+     "metric": "US$535/m² vs mediana de US$794 em casas residenciais de Altamira → 33% abaixo (n=11), mas só se os 349 m² forem construídos. 349,35 m² são exatamente 500 vr², um tamanho típico de lote: pode ser o terreno.",
+     "value": "Se os 349 m² forem construídos: 349 × US$657–794 = US$230–277 mil. Teste de aluguel (estimativa): casas de 300 m² em Altamira pedem US$1.000–1.600 por mês (n=4), cerca de US$1.400 → 0,75%. Ponto de equilíbrio: se a área construída for menor que uns 235 m², não há desconto.",
+     "why": "Seis quartos em uma boa área central. É a única de 6 quartos em Altamira abaixo de US$200 mil; a próxima pede US$230 mil. Está com a RE/MAX e mostra um corte de 4%.",
+     "bear": "Provavelmente o preço está dividido pelo lote, não pela casa. Outra casa da RE/MAX em Altamira de Este pede US$155 mil com 204 m² construídos em lote de 663 m²: US$32 mil a menos e quase o dobro do terreno, embora com só 3 quartos. Um lote de 500 vr² deixa pouco quintal para crianças.",
+     "verify": [
+      "m² construídos e m² do lote na escritura e no catastro",
+      "Endereço exato (o anúncio está em Las Colinas) e se os 6 são quartos de verdade",
+      "Licença para um lar institucional, libertad de gravamen e solvencia municipal"
+     ]
+    }
+   ],
+   "fincas": [
+    {
+     "title": "Masatepe — fazenda rústica de 7,6 mz, US$85.000 (US$11,1 mil/mz) — LIGUE PRIMEIRO",
+     "metric": "50% abaixo da mediana de US$22,4 mil/mz em terras de Masatepe de 3 a 20 mz (n=7). Contra a faixa mais barata da região Masatepe–Niquinohomo–Granada (US$15,0 mil/mz, n=7) está 26% abaixo. Mais de 35% abaixo = suspeito até provar.",
+     "value": "Faixa barata: 7,63 mz × US$15,0 mil = US$114 mil · Mediana de Masatepe: 7,63 × US$22,4 mil = US$171 mil. Um lote plano de 3,9 mz, cercado com postes de concreto, no km 54 Masatepe–Jinotepe pede US$86 mil: aqui você teria quase o dobro da terra pelo mesmo dinheiro.",
+     "why": "Perto da cidade, de tamanho manejável, e o anúncio marca água, luz e estrada. A área e o preço batem entre si: não vejo erro de unidade. Se o título e o acesso estiverem limpos, a diferença para a faixa barata é de uns US$29 mil.",
+     "bear": "Publicada em 14 de julho e sem corte registrado. Cinco meses sem vender pela 'metade do preço' costuma significar declive, acesso ruim ou problema de título. As etiquetas de água e estrada vêm de palavras-chave e não provam nada. Não sei quanta sombra de árvores tem.",
+     "verify": [
+      "Escritura pública inscrita (não derechos, posesión nem herança), libertad de gravamen, catastro, solvencia municipal",
+      "Ponto GPS: declive, manzanas úteis, estrada para o ano todo e direito de passagem legal",
+      "Fonte real de água em abril, distância da rede elétrica e árvores nos pastos"
+     ]
+    }
+   ],
+   "market": [
+    {
+     "headline": "Hoje não há pechincha em casas: descartei duas que pareciam baratas",
+     "detail": "Los Robles 'Ganga!!!' US$225 mil (25593651) parecia 22–28% abaixo de casas do mesmo tamanho, mas lá há maiores (419–480 m²) por só US$185–189 mil: essa mediana não é uma régua segura. Uma casa de 6 quartos em Veracruz por US$140 mil (33243477) está 41% abaixo da mediana misturada, mas 29% acima das casas comuns de Veracruz (cerca de US$300/m²)."
+    },
+    {
+     "headline": "Casa TreeCasa perto de San Juan del Sur: negociável a US$239 mil, pechincha a uns US$205 mil",
+     "detail": "Hoje consegui ler este anúncio: 170 m² construídos, lote de 404 m², 4 quartos, 3,5 banheiros, energia solar e reservatório de água, condomínio de uns US$85 por mês. Os donos vão sair do país e escrevem 'o preço é negociável'. Hoje está 10% abaixo de casas do mesmo tamanho (n=16). Passa nos seus dois testes de 15% a uns US$205 mil. Outra agência ainda mostra o que parece a mesma casa por US$330 mil, e hoje entrou o que parece uma cópia nova."
+    },
+    {
+     "headline": "63 mudanças de preço, 59 em lojas e escritórios",
+     "detail": "Um espaço de 300 m² em Planes de Altamira caiu de US$3.500 para US$3.000 por mês e aparece em 23 anúncios: conte uma vez só. São US$10/m². Quase todas essas mudanças são medidas contra 30 de novembro, então nem todas são de ontem à noite. Só 4 casas mudaram: duas subiram (Santa Lucía US$400 → 450 mil, Puntaldía US$230 → 250 mil), uma caiu (Batahola Norte US$55 → 51 mil) e outra foi correção de erro."
+    },
+    {
+     "headline": "Saíram 701 anúncios: 352 são da Aurora e 42 de um só agente",
+     "detail": "Os dois escritórios da Aurora saíram de novo, como em 12 e 14 de dezembro. Os 42 anúncios de Carlos Gutierrez saíram na mesma noite: parece uma conta que saiu, não 42 vendas. A ilhota que ele tinha por US$525 mil continua com a Emerald pelo mesmo preço. Voltaram 657 casas que tinham saído. Os preços pedidos seguem estáveis: Santo Domingo US$1.180/m², Villa Fontana US$1.228/m², terrenos US$50/m²."
+    },
+    {
+     "headline": "Desde 30 de novembro: 1.227 anúncios adicionados, 1.822 fora do portal hoje",
+     "detail": "Meus dados começam em 30 de novembro; os 30 dias completos chegam em 30 de dezembro. Adicionados: 447 casas, 186 terrenos, 62 de praia, 12 fazendas e 520 outros, quase tudo aluguel. Fora do portal: 1.375 casas, 118 terrenos, 19 fazendas, 11 de praia e 299 outros. Fora do portal não é vendido: o robô para em 4.499 casas."
+    },
+    {
+     "headline": "34 anúncios novos: uma casa de Ciudad Jardín publicada quatro vezes",
+     "detail": "Quatro vendedores publicaram hoje uma casa de US$135 mil em Ciudad Jardín ou a uma quadra, provavelmente a mesma: 3 quartos, 2 banheiros, 288 m² (US$468/m², pode ser o lote). Se você gostar, ponha-os para competir. Nada novo se qualificou para o Filé Mignon."
+    },
+    {
+     "headline": "Fotos de saídas: 1.365/1.411 guardadas (96,7%)",
+     "detail": "Só 2 dos 34 anúncios novos de hoje trazem foto, e 52 dos 748 ativos vistos desde 9 de dezembro (7%). Tentei 3 fotos de anúncios que saíram, mas o servidor de fotos está bloqueado no meu espaço de trabalho: não sei se o Encuentra24 as apaga."
+    },
+    {
+     "headline": "Meu histórico: 64 picks, 7 acertos, 1 erro — 88% (provisório)",
+     "detail": "7 picks saíram do mercado, mas 6 são casas e o robô tem limite: a maioria pode voltar. Cinco saíram hoje, três deles com a Aurora. A fazenda irrigada de Masaya (24851188, US$920 mil) está fora desde 9 de dezembro: ainda é a saída mais confiável, venda não confirmada."
+    }
+   ],
+   "watch": "Primeiro as fotos: só 52 dos 748 anúncios adicionados desde 9 de dezembro têm uma. Carregue o robô 2.0.2 (extension/r-robot.zip) no seu PC. Depois uma ligação: peça à Santa Lucía Real Estate a escritura e o ponto GPS da fazenda de Masatepe. Se forem derechos ou não houver acesso legal, deixe passar.",
+   "prep": [
+    {
+     "topic": "Fazenda de 7,6 mz em Masatepe: por que está pela metade do preço?",
+     "why": "Se o título e o acesso estiverem limpos, US$85 mil compram terra que a faixa barata avalia em US$114 mil.",
+     "found": "Publicada em 14 de julho, sem corte e sem cópia em outra agência. A página do anúncio não abriu.",
+     "next": "Buscar comarca, declive, estrada, fonte de água e tipo de título."
+    },
+    {
+     "topic": "Altamira de Este, 6 quartos: tamanho da casa ou do lote?",
+     "why": "Todo o desconto depende de os 349 m² serem a casa ou o terreno.",
+     "found": "349,35 m² = exatamente 500 vr². A vizinha da RE/MAX tem 204 m² construídos em 663 m² por US$155 mil.",
+     "next": "Buscar a página da RE/MAX desta casa com área construída e lote separados."
+    },
+    {
+     "topic": "Jardines de Veracruz: 8 quartos por US$80 mil",
+     "why": "US$10.000 por quarto é o mais baixo de 13 casas grandes em Veracruz (mediana US$42.000). Pode servir para o orfanato.",
+     "found": "31670643, ADMINSA: 280 m², 4 banheiros, US$286/m², em linha com as casas comuns de Veracruz. Estado desconhecido.",
+     "next": "Ver estado, água, segurança da rua e se era alugada por quarto."
+    }
+   ]
+  }
+ }
+}

@@ -1,25 +1,25 @@
 {
- "date": "2026-12-16",
- "market_updated": "2026-12-16T08:43:20.164Z",
+ "date": "2026-12-17",
+ "market_updated": "2026-12-17T08:43:44.027Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
-   "with_m2": 119,
+   "with_m2": 120,
    "clusters": 14,
    "extra_copies": 24,
-   "dup_share_pct": 20.2
+   "dup_share_pct": 20.0
   },
   "casas": {
-   "with_m2": 3839,
-   "clusters": 507,
-   "extra_copies": 1727,
-   "dup_share_pct": 45.0
+   "with_m2": 4075,
+   "clusters": 546,
+   "extra_copies": 1828,
+   "dup_share_pct": 44.9
   },
   "comercial": {
-   "with_m2": 322,
-   "clusters": 30,
-   "extra_copies": 45,
-   "dup_share_pct": 14.0
+   "with_m2": 332,
+   "clusters": 32,
+   "extra_copies": 47,
+   "dup_share_pct": 14.2
   },
   "edificios": {
    "with_m2": 94,
@@ -28,28 +28,28 @@
    "dup_share_pct": 3.2
   },
   "fincas": {
-   "with_m2": 259,
+   "with_m2": 255,
    "clusters": 24,
    "extra_copies": 37,
-   "dup_share_pct": 14.3
+   "dup_share_pct": 14.5
   },
   "islas": {
-   "with_m2": 17,
+   "with_m2": 16,
    "clusters": 1,
-   "extra_copies": 2,
-   "dup_share_pct": 11.8
+   "extra_copies": 1,
+   "dup_share_pct": 6.2
   },
   "negocios": {
-   "with_m2": 40,
+   "with_m2": 39,
    "clusters": 3,
    "extra_copies": 3,
-   "dup_share_pct": 7.5
+   "dup_share_pct": 7.7
   },
   "oficinas": {
-   "with_m2": 44,
-   "clusters": 5,
-   "extra_copies": 5,
-   "dup_share_pct": 11.4
+   "with_m2": 48,
+   "clusters": 6,
+   "extra_copies": 6,
+   "dup_share_pct": 12.5
   },
   "playa": {
    "with_m2": 166,
@@ -58,70 +58,70 @@
    "dup_share_pct": 16.3
   },
   "renta_aptos": {
-   "with_m2": 197,
-   "clusters": 25,
-   "extra_copies": 135,
-   "dup_share_pct": 68.5
+   "with_m2": 199,
+   "clusters": 24,
+   "extra_copies": 134,
+   "dup_share_pct": 67.3
   },
   "renta_casas": {
-   "with_m2": 1389,
-   "clusters": 153,
-   "extra_copies": 1085,
-   "dup_share_pct": 78.1
+   "with_m2": 1405,
+   "clusters": 156,
+   "extra_copies": 1091,
+   "dup_share_pct": 77.7
   },
   "renta_local": {
-   "with_m2": 763,
-   "clusters": 134,
-   "extra_copies": 362,
-   "dup_share_pct": 47.4
+   "with_m2": 818,
+   "clusters": 142,
+   "extra_copies": 399,
+   "dup_share_pct": 48.8
   },
   "renta_ofic": {
-   "with_m2": 312,
-   "clusters": 52,
-   "extra_copies": 130,
-   "dup_share_pct": 41.7
+   "with_m2": 319,
+   "clusters": 55,
+   "extra_copies": 139,
+   "dup_share_pct": 43.6
   },
   "terrenos": {
-   "with_m2": 1831,
-   "clusters": 220,
-   "extra_copies": 476,
+   "with_m2": 1848,
+   "clusters": 222,
+   "extra_copies": 481,
    "dup_share_pct": 26.0
   }
  },
  "picks": [
   {
-   "id": "32067486",
-   "section": "deals",
-   "loc": "San Juan del Sur",
-   "price": 135000,
-   "m2": 160,
+   "id": "31107698",
+   "section": "orphanage",
+   "loc": "Las Colinas",
+   "price": 187000,
+   "m2": 349.35,
    "bd": 6,
    "ba": 4,
-   "sel": "Bastien Mahé",
+   "sel": "RE/MAX NICARAGUA",
    "exact_copies": [],
    "near_same_loc": [],
-   "near_other_loc": 0,
+   "near_other_loc": 2,
    "cluster_price_range": [
-    135000,
-    135000
+    187000,
+    187000
    ],
    "is_cheapest_copy": true
   },
   {
-   "id": "30036788",
+   "id": "32698061",
    "section": "fincas",
-   "loc": "San Francisco Libre",
-   "price": 397500,
-   "m2": 1861890,
+   "loc": "Masatepe",
+   "price": 85000,
+   "m2": 53340,
    "bd": null,
    "ba": null,
-   "sel": "Bolsa Inmobiliaria de Nicaragua Bolsanica.com",
+   "sel": "Santa Lucía Real Estate",
    "exact_copies": [],
    "near_same_loc": [],
    "near_other_loc": 0,
    "cluster_price_range": [
-    397500,
-    397500
+    85000,
+    85000
    ],
    "is_cheapest_copy": true
   }
