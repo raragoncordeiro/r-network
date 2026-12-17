@@ -1,0 +1,737 @@
+{
+ "date": "2026-12-17",
+ "hook": "Hey R, two doses of IBR-BVD-lepto vaccine before insemination took Gir×Holstein cows from 34 to 48 pregnant per 100 (Holstein: 28 to 34), but a booster in herds already vaccinated added nothing: test your open cows first. Plus: 25 cows per bull instead of 10 cuts bull cost per calf about 60% if the bulls pass the exam, and 70% more cows per hectare gave only 9% more calf.",
+ "papers": [
+  {
+   "title": "Effects of vaccination against reproductive diseases on reproductive performance of lactating dairy cows submitted to AI",
+   "authors": "Pereira MHC, Cooke RF, Alfieri AA, Vasconcelos JLM",
+   "year": 2013,
+   "journal": "Animal Reproduction Science 137:156–162",
+   "lang": "en",
+   "url": "https://osuseafoodlab.oregonstate.edu/sites/agscid7/files/eoarc/attachments/770.pdf",
+   "open_access": true,
+   "region": "Brazil – Minas Gerais and Paraná",
+   "climate": "tropical",
+   "topic": "animal health (reproductive vaccines)",
+   "finding": "Four randomised trials in commercial Brazilian dairy herds, fixed-time AI, one vaccine against IBR, BVD and 5 leptospira types (CattleMaster 4+L5). Exp 2, Gir×Holstein, 28 herds, 153 vs 134 cows, two doses 41 and 11 days BEFORE AI: pregnant at day 71 47.8 vs 34.4% (P=0.03). Exp 3, Holstein, 17 herds, 859 vs 821 cows, two doses before AI: pregnant at day 60 33.6 vs 27.5% (P=0.01). Exp 1, first dose only 11 days before AI and the second 30 days after: pregnancy 37.7 vs 33.3% (NS), but pregnancy loss 6.9 vs 16.0% (P=0.03). Exp 4, herds already vaccinated, one booster: 34.0 vs 33.5% (NS). Contrast: Ferreira 2018, 765 Nelore cows on one farm in Mato Grosso do Sul, found no significant effect; neither did a 76-cow INIFAP poster (Veracruz). Meta-analysis (Newcomer 2015, abstract, BVD only, 46 studies): abortions about 45% lower, pregnancy about 5% higher.",
+   "simple": "Dairy cows given both vaccine doses before insemination got pregnant more: 48 vs 34 of 100 in Gir×Holstein, 34 vs 28 in Holstein. In herds already vaccinated, one more booster added nothing. Timing and herd history decide whether it pays.",
+   "analogy": "It's like curing concrete before loading it: the protection must be finished before the weight (the pregnancy) arrives.",
+   "chart": {
+    "type": "bars",
+    "title": "Pregnant at day 71 after one insemination, Gir×Holstein",
+    "labels": [
+     "No vaccine",
+     "Two doses before AI"
+    ],
+    "values": [
+     34.4,
+     47.8
+    ],
+    "unit": "% pregnant",
+    "highlight": 1,
+    "note": "Exp 2, 134 vs 153 cows, 28 herds, P=0.03"
+   },
+   "apply": {
+    "finca": "Before buying vaccine, have the vet sample open and aborting cows at both farms: lepto, IBR, BVD, plus brucellosis.",
+    "dairy": "For dairy crosses under AI: first dose about 6 weeks before, second about 11 days before. Plan on +6 points, not +13.",
+    "broker": "",
+    "msc": "The same vaccine worked in Gir×Holstein and did nothing in Nelore on one farm: dose timing, breed and herd exposure are mixed together."
+   },
+   "links": [
+    "Adds to Martínez 2021 (Veracruz): there an open cow cost about US$1,327 a year, so a few extra pregnancies can pay for the vaccine.",
+    "Clashes with Ferreira 2018 (Nelore, no significant effect), where the first dose came with the AI program, not weeks before."
+   ],
+   "quiz": [
+    {
+     "q": "In Gir×Holstein cows, how many more pregnancies per 100 with two doses before AI?",
+     "options": [
+      "About 2",
+      "About 13",
+      "About 40"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did one booster add in herds that were already vaccinated?",
+     "options": [
+      "Nothing measurable",
+      "10 points",
+      "20 points"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do you do first on your farm?",
+     "options": [
+      "Vaccinate only after AI",
+      "Buy for the whole herd today",
+      "Have the vet test open and aborting cows"
+     ],
+     "a": 2
+    }
+   ],
+   "impact": {
+    "input": "Two doses of IBR + BVD + lepto vaccine, both finished before breeding",
+    "result": "+13 points pregnant per AI in Gir×Holstein (47.8 vs 34.4%); +6 in Holstein (33.6 vs 27.5%)",
+    "cost": "Not in the paper. Estimate US$3–6 per cow for two doses, before handling ≈ US$49–98 per extra pregnancy at +6 points (derived)",
+    "confidence": "medium — randomised and many herds, but the result depends on the schedule, and a Nelore trial found nothing"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Best fit: dairy crosses under AI. La Cruz, with water everywhere, may have more lepto (our guess: test it). For Brahman cows with bulls the gain is unproven. Two handlings and a cold chain are harder there."
+   },
+   "evidence": "B",
+   "caveat": "Skeptic: it only pays if these diseases are circulating and cows are unvaccinated; R's herd status is unknown. After the dry season, open cows may simply be thin. All this is AI: with bulls, a cow that misses gets another chance.",
+   "transfer": "medium",
+   "trial": "Next breeding season: 60 dairy-cross cows, half with two doses (6 weeks and 11 days before), half without, alternating by ear tag; same AI and bulls. Pregnancy at 60 days, abortions, cost per extra pregnancy. Ask the vet which vaccine is safe in pregnant cows."
+  },
+  {
+   "title": "Redução da proporção touro:vaca no Pantanal Mato-Grossense",
+   "authors": "Sereno JRB, Costa e Silva EV, Mores CM",
+   "year": 2000,
+   "journal": "Embrapa Pantanal, Circular Técnica 26",
+   "lang": "pt",
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/806083/1/CT26.pdf",
+   "open_access": true,
+   "region": "Brazil – Pantanal (Mato Grosso do Sul)",
+   "climate": "tropical",
+   "topic": "reproduction (bulls)",
+   "finding": "Field trial on native pasture (0.22–0.30 AU/ha), Nelore and Pantaneira cows, 1994 and 1995 seasons (November–February); bulls had an andrological exam. Pooled pregnancy at 10, 25 and 40 cows per bull: 68, 64 and 61% (P=0.81). Groups of 40–75 cows per ratio and year (Table 2). Several bulls together beat a single bull (P=0.02). Paper's cost model (1,000 cows, bull US$600, cull US$252, 40% calves): bull cost US$47.40 per calf at 1:10, saving US$28.44 at 1:25 and US$35.55 at 1:40. That model adds the first purchase of all bulls to the yearly replacement; counting only net replacement it is US$17.40, 6.96 and 4.35 per calf (derived). It also assumes the same calf crop at every ratio. Cited, not measured here: about 40% of zebu bulls have some fertility disorder (Fonseca 1989).",
+   "simple": "With examined bulls, going from 10 to 25 cows per bull gave 64 vs 68 pregnant of 100, a difference too small to prove in this small trial. Bull cost per calf falls about 60%. At 40 cows per bull: 61.",
+   "analogy": "A bull is like a tractor: one that starts every morning does the work of two, but you check the engine before planting season.",
+   "chart": {
+    "type": "bars",
+    "title": "Pregnancy by cows per bull",
+    "labels": [
+     "10 cows per bull",
+     "25 cows per bull",
+     "40 cows per bull"
+    ],
+    "values": [
+     68,
+     64,
+     61
+    ],
+    "unit": "% pregnant",
+    "highlight": 1,
+    "note": "Pooled 1994–95, P=0.81 (no difference detected, small groups)"
+   },
+   "apply": {
+    "finca": "Count cows per bull on each farm. If you are under 25, pay for the exam first and cull or sell the bulls that fail.",
+    "dairy": "The same rule for clean-up bulls after AI: examined, and two or more together when you can.",
+    "broker": "",
+    "msc": "Ratio is mixed with mating system (1:10 had several bulls, 1:40 only one): that comparison still needs separating."
+   },
+   "links": [
+    "Fits Martins 2022 (Florida): clean-up bulls took final pregnancy to about 88%, so a bad bull costs more than a failed AI.",
+    "A compiled Brazilian table (Barbosa, Embrapa) lists another study with 72, 70, 75 and 68% at 25, 50, 75 and 100 cows per bull, also without significant difference."
+   ],
+   "quiz": [
+    {
+     "q": "What was pregnancy at 25 cows per bull vs 10?",
+     "options": [
+      "30 vs 68%",
+      "64 vs 68%",
+      "90 vs 68%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much does bull cost per calf fall from 10 to 25 cows per bull?",
+     "options": [
+      "About 60%",
+      "About 10%",
+      "Nothing"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What comes before using fewer bulls?",
+     "options": [
+      "A new corral",
+      "More concentrate",
+      "The bull fertility exam"
+     ],
+     "a": 2
+    }
+   ],
+   "impact": {
+    "input": "25 cows per bull instead of 10, only with bulls that pass a fertility exam",
+    "result": "Pregnancy 64 vs 68% (no difference detected); bull cost per calf −60%",
+    "cost": "Paper, 1990s prices: US$47.40 → 18.96 per calf (derived); only net replacement: 17.40 → 6.96. Exam: estimate US$30–60 per bull",
+    "confidence": "medium for 1:25, low for 1:40 — small groups, two seasons, one place"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: 1:25 with examined bulls and two or more per group. La Cruz: mud and broken ground make it harder for a bull to find cows, so don't go past 25 without testing. 1:40 only as a trial."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: 'no difference' here means too few cows to tell; a 10-point loss is not ruled out. One bad bull alone at 1:40 can leave 40 cows open. With net replacement cost only, a drop of about 2 points in calves could erase the saving (estimate).",
+   "transfer": "medium",
+   "trial": "Examine every bull 60 days before the season (scrotum, semen, legs). One group of 50 cows with 2 approved bulls, another with your usual ratio; palpate 60 days after removing bulls. Compare % pregnant and bull cost per calf."
+  },
+  {
+   "title": "Long-Term Cow-Calf Performance on Overseeded Bermudagrass Pastures at Different Stocking Rates and Fertility Regimens: 2022 Fertilizer Prices and Costs of Gain",
+   "authors": "Rouquette M Jr, Smith G",
+   "year": 2022,
+   "journal": "Texas A&M AgriLife Research, Overton, Technical Report 2022-1",
+   "lang": "en",
+   "url": "https://overton.tamu.edu/files/2022/06/article2217.pdf",
+   "open_access": true,
+   "region": "Texas (Overton, East Texas)",
+   "climate": "temperate",
+   "topic": "pasture & grazing (stocking rate)",
+   "finding": "29-year averages of cow-calf grazing on bermudagrass at three stocking rates, Overton, East Texas (Table 1; converted from lb/acre). Coastal + clover without N: 2.4 / 3.7 / 6.3 pairs/ha → 527 / 628 / 684 kg calf gain/ha. Common + clover: 2.3 / 3.6 / 5.1 pairs/ha → 500 / 602 / 509 kg/ha. Coastal + ryegrass + 280 kg N/ha: 3.0 / 4.6 / 7.6 pairs/ha → 686 / 892 / 1,002 kg/ha. At high stocking cows lost 0.45–0.7 kg/day. Fertilizer per kg of calf gain, medium Coastal, 2022 prices: US$0.31 with clover vs US$0.74–0.99 with ryegrass + N. Only fertilizer is counted; seed, labour, land and wintering are not. No replicates or statistics are given.",
+   "simple": "On Coastal grass with clover, 70% more cow-calf pairs gave only 9% more calf per hectare. On common grass, 40% more pairs gave 15% less. The overstocked cows also lost about half a kilo a day. Medium stocking won.",
+   "analogy": "Like adding crews to a small site: past a point they get in each other's way, and you pay more people for the same wall.",
+   "chart": {
+    "type": "bars",
+    "title": "Calf gain per hectare, common grass + clover",
+    "labels": [
+     "Low (2.3 pairs/ha)",
+     "Medium (3.6)",
+     "High (5.1)"
+    ],
+    "values": [
+     500,
+     602,
+     509
+    ],
+    "unit": "kg/ha",
+    "highlight": 1,
+    "note": "Table 1, 29-year averages, converted from lb/acre"
+   },
+   "apply": {
+    "finca": "Use body condition as the brake: if the herd is losing condition, take animals out before buying fertilizer.",
+    "dairy": "Dairy crosses: a cow losing half a kilo a day is paying for the calf's milk with her next pregnancy.",
+    "broker": "",
+    "msc": "No replicates are reported: the trend is strong over 29 years, but one site can't be generalised."
+   },
+   "links": [
+    "Puts a ceiling on Arthington 2004 (Florida), where heavier stocking gave 2.3 times more calf per hectare: those rates were far lower (0.3–0.7 cows/ha).",
+    "Agrees with Lenzi 2009 (forage peanut): a legume can replace part of the nitrogen. There it was a tropical legume that may suit La Cruz better."
+   ],
+   "quiz": [
+    {
+     "q": "On Coastal + clover, how much more calf per hectare did 70% more pairs give?",
+     "options": [
+      "70%",
+      "9%",
+      "35%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Fertilizer per kg of calf gain at medium stocking: clover vs nitrogen?",
+     "options": [
+      "US$0.31 vs 0.74–0.99",
+      "The same",
+      "US$2 vs 1"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Your cows lose condition in April. What first?",
+     "options": [
+      "Add more animals",
+      "Urea on dry soil",
+      "Take animals out of the paddock"
+     ],
+     "a": 2
+    }
+   ],
+   "impact": {
+    "input": "Stay at medium stocking; don't add animals once cows are losing condition",
+    "result": "Medium → high: +9% (Coastal) or −15% (common) calf per hectare with 40–70% more pairs; each calf gains 36–40% less",
+    "cost": "Fertilizer only: US$0.31/kg with clover vs US$0.74–0.99/kg with N (2022). The extra kg with N cost at least US$1.76–2.57 (derived)",
+    "confidence": "medium for the overstocking rule (29 years, one site, no replicates); low for Texas numbers in Nicaragua"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Use the rule, not the numbers: clover and ryegrass are cool-season plants and won't suit hot lowlands. Aposentillo: set the herd by April's grass. La Cruz: more animals fit, but watch the mud and body condition."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: even the 'low' rate here was 2.4 pairs/ha on fertilized grass. Copying it on unfertilized pasture with 5–6 dry months would overstock you. And it compares whole packages, not nitrogen alone.",
+   "transfer": "low",
+   "trial": "Two similar paddocks at La Cruz for one rainy season: usual stocking vs 30% more. Weigh calves at 0/90/180 days and score cows monthly; compare kg of calf per hectare and per cow. Stop if cows drop 1 point."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Dairy — milk cooling and quality on small farms, Nicaragua (ES)",
+   "why": "For your dairy plant: how much milk is lost or downgraded before it arrives.",
+   "found": "Candidates found by search (not opened): a UNA Nicaragua thesis and a core.ac.uk document.",
+   "next": "Keep % of milk rejected or grade A, price gap per litre, cost of cooling.",
+   "sources": [
+    {
+     "t": "UNA Nicaragua tnl01m539 (candidate)",
+     "u": "https://cenida.una.edu.ni/Tesis/tnl01m539.pdf"
+    },
+    {
+     "t": "core.ac.uk 387252185 (candidate)",
+     "u": "https://core.ac.uk/download/387252185.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Namibia (2 papers) — grazing system and stocking on semi-arid savanna (EN)",
+   "why": "The closest thing to Aposentillo in a bad dry year; Namibia is among the least-covered regions.",
+   "found": "Candidates found by search (not opened): a grassland congress poster and a Tropentag abstract.",
+   "next": "Keep kg/ha and kg/animal by stocking rate and grazing system.",
+   "sources": [
+    {
+     "t": "IGC poster, UKnowledge (candidate)",
+     "u": "https://uknowledge.uky.edu/igc/24/2-3/8"
+    },
+    {
+     "t": "Tropentag 2017 (candidate)",
+     "u": "https://www.tropentag.de/2017/abstracts/links/Huumllsebusch_ACCMxhPF.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Soils — does maintenance fertilizer on pasture pay? Beef, Brazil (PT)",
+   "why": "Today's paper puts a price on each kg gained with nitrogen; this checks it with tropical grass.",
+   "found": "Candidates found by search (not opened): a UFMG thesis on the economics of pasture fertilization and an Embrapa bulletin.",
+   "next": "Keep kg/ha with vs without fertilizer, cost per extra kg, margin per hectare.",
+   "sources": [
+    {
+     "t": "UFMG thesis, Vieira de Barros (candidate)",
+     "u": "https://repositorio.ufmg.br/bitstream/1843/52787/2/Impactos%20t%c3%a9cnicos-econ%c3%b4micos%20da%20aduba%c3%a7%c3%a3o%20de%20pastagem%20nos%20sistemas%20de%20produ%c3%a7%c3%a3o%20de%20carne%20bovina_L%c3%advia%20Vieira%20de%20Barros.pdf"
+    },
+    {
+     "t": "Embrapa COT 150 (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1123956/1/COT-150-FInal-em-Alta.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, dos dosis de vacuna IBR-DVB-lepto antes de inseminar llevaron a las vacas Gir×Holstein de 34 a 48 preñadas por cada 100 (Holstein: de 28 a 34), pero un refuerzo en hatos ya vacunados no sumó nada: analiza primero tus vacas vacías. Además: 25 vacas por toro en vez de 10 baja cerca de 60% el costo de toro por ternero si los toros pasan el examen, y 70% más vacas por hectárea dieron solo 9% más ternero.",
+   "papers": [
+    {
+     "finding": "Cuatro ensayos al azar en lecherías comerciales de Brasil, con inseminación a tiempo fijo (IATF) y una vacuna contra IBR, DVB y 5 tipos de leptospira (CattleMaster 4+L5). Exp. 2, Gir×Holstein, 28 hatos, 153 vs 134 vacas, dos dosis 41 y 11 días ANTES de inseminar: preñadas al día 71 47,8 vs 34,4% (P=0,03). Exp. 3, Holstein, 17 hatos, 859 vs 821 vacas, dos dosis antes: preñadas al día 60 33,6 vs 27,5% (P=0,01). Exp. 1, primera dosis solo 11 días antes y la segunda 30 días después: preñez 37,7 vs 33,3% (NS), pero pérdida de preñez 6,9 vs 16,0% (P=0,03). Exp. 4, hatos ya vacunados, un refuerzo: 34,0 vs 33,5% (NS). En contra: Ferreira 2018, 765 vacas Nelore en una finca de Mato Grosso do Sul, sin efecto significativo; tampoco un cartel de INIFAP con 76 vacas (Veracruz). Metaanálisis (Newcomer 2015, resumen, solo DVB, 46 estudios): cerca de 45% menos abortos y cerca de 5% más preñez.",
+     "simple": "Las vacas lecheras con las dos dosis antes de inseminar se preñaron más: 48 vs 34 de cada 100 en Gir×Holstein, 34 vs 28 en Holstein. En hatos ya vacunados, otro refuerzo no sumó nada. La fecha y la historia del hato deciden si paga.",
+     "analogy": "Es como curar el concreto antes de cargarlo: la protección tiene que estar lista antes de que llegue el peso (la preñez).",
+     "chart": {
+      "title": "Preñadas al día 71 tras una inseminación, Gir×Holstein",
+      "labels": [
+       "Sin vacuna",
+       "Dos dosis antes de inseminar"
+      ]
+     },
+     "apply": {
+      "finca": "Antes de comprar vacuna, que el veterinario muestree vacas vacías y abortadas en las dos fincas: lepto, IBR, DVB y también brucelosis.",
+      "dairy": "Cruces lecheros con inseminación: primera dosis unas 6 semanas antes, segunda unos 11 días antes. Calcula con +6 puntos, no +13.",
+      "broker": "",
+      "msc": "La misma vacuna sirvió en Gir×Holstein y no hizo nada en Nelore en una finca: fecha de dosis, raza y exposición están mezcladas."
+     },
+     "links": [
+      "Suma a Martínez 2021 (Veracruz): allí una vaca vacía costó cerca de US$1.327 al año, así que pocas preñeces extra pueden pagar la vacuna.",
+      "Choca con Ferreira 2018 (Nelore, sin efecto significativo), donde la primera dosis fue junto con el programa de IATF, no semanas antes."
+     ],
+     "quiz": [
+      {
+       "q": "En vacas Gir×Holstein, ¿cuántas preñeces más por cada 100 con dos dosis antes de inseminar?",
+       "options": [
+        "Unas 2",
+        "Unas 13",
+        "Unas 40"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué sumó un refuerzo en hatos que ya vacunaban?",
+       "options": [
+        "Nada medible",
+        "10 puntos",
+        "20 puntos"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué haces primero en tu finca?",
+       "options": [
+        "Vacunar solo después de inseminar",
+        "Comprar para todo el hato hoy",
+        "Que el veterinario analice vacas vacías y abortadas"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "Dos dosis de vacuna IBR + DVB + lepto, ambas terminadas antes de la monta o inseminación",
+      "result": "+13 puntos de preñez por inseminación en Gir×Holstein (47,8 vs 34,4%); +6 en Holstein (33,6 vs 27,5%)",
+      "cost": "No está en el paper. Estimado US$3–6 por vaca por dos dosis, sin contar el manejo ≈ US$49–98 por preñez extra con +6 puntos (derivado)",
+      "confidence": "media — al azar y en muchos hatos, pero el resultado depende del calendario, y un ensayo en Nelore no encontró nada"
+     },
+     "nicaragua": {
+      "why": "Donde mejor encaja: cruces lecheros con inseminación. La Cruz, con agua por todos lados, puede tener más lepto (es suposición nuestra: mídelo). En Brahman con toros la ganancia no está probada. Allí cuestan más dos manejos y la cadena de frío."
+     },
+     "caveat": "The Skeptic: solo paga si esas enfermedades circulan y las vacas no están vacunadas; no sabemos cómo está tu hato. Después de la seca, las vacías quizá solo están flacas. Todo esto es con inseminación: con toros, la vaca que falla tiene otra oportunidad.",
+     "trial": "Próxima temporada: 60 vacas cruce lechero, la mitad con dos dosis (6 semanas y 11 días antes) y la mitad sin, alternando por arete; misma inseminación y toros. Preñez a 60 días, abortos y costo por preñez extra. Pregunta al veterinario qué vacuna es segura en vacas preñadas."
+    },
+    {
+     "finding": "Ensayo de campo en pasto nativo (0,22–0,30 UA/ha), vacas Nelore y Pantaneira, temporadas 1994 y 1995 (noviembre–febrero); los toros tuvieron examen andrológico. Preñez conjunta con 10, 25 y 40 vacas por toro: 68, 64 y 61% (P=0,81). Grupos de 40–75 vacas por relación y año (Tabla 2). Varios toros juntos superaron a un toro solo (P=0,02). Modelo de costo del paper (1.000 vacas, toro US$600, descarte US$252, 40% de terneros): US$47,40 de toro por ternero con 1:10, con ahorro de US$28,44 en 1:25 y US$35,55 en 1:40. Ese modelo suma la compra inicial de todos los toros y el reemplazo anual; contando solo el reemplazo neto son US$17,40, 6,96 y 4,35 por ternero (derivado). Además supone los mismos terneros en todas las relaciones. Citado, no medido aquí: cerca de 40% de los toros cebú tiene algún problema de fertilidad (Fonseca 1989).",
+     "simple": "Con toros examinados, pasar de 10 a 25 vacas por toro dio 64 vs 68 preñadas de cada 100, diferencia que este ensayo pequeño no logra probar. El costo de toro por ternero baja cerca de 60%. Con 40 vacas por toro: 61.",
+     "analogy": "Un toro es como un tractor: el que arranca todas las mañanas hace el trabajo de dos, pero revisas el motor antes de la siembra.",
+     "chart": {
+      "title": "Preñez según vacas por toro",
+      "labels": [
+       "10 vacas por toro",
+       "25 vacas por toro",
+       "40 vacas por toro"
+      ]
+     },
+     "apply": {
+      "finca": "Cuenta las vacas por toro en cada finca. Si tienes menos de 25, paga primero el examen y vende los toros que no pasen.",
+      "dairy": "La misma regla para los toros de repaso después de inseminar: examinados, y dos o más juntos cuando puedas.",
+      "broker": "",
+      "msc": "La relación está mezclada con el sistema de monta (1:10 tenía varios toros, 1:40 uno solo): falta separar esa comparación."
+     },
+     "links": [
+      "Encaja con Martins 2022 (Florida): los toros de repaso llevaron la preñez final a cerca de 88%, así que un toro malo cuesta más que una inseminación fallida.",
+      "Una tabla recopilada en Brasil (Barbosa, Embrapa) muestra otro estudio con 72, 70, 75 y 68% con 25, 50, 75 y 100 vacas por toro, también sin diferencia significativa."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuál fue la preñez con 25 vacas por toro vs 10?",
+       "options": [
+        "30 vs 68%",
+        "64 vs 68%",
+        "90 vs 68%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuánto baja el costo de toro por ternero al pasar de 10 a 25 vacas por toro?",
+       "options": [
+        "Cerca de 60%",
+        "Cerca de 10%",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué va antes de usar menos toros?",
+       "options": [
+        "Un corral nuevo",
+        "Más concentrado",
+        "El examen de fertilidad del toro"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "25 vacas por toro en vez de 10, solo con toros que pasen el examen de fertilidad",
+      "result": "Preñez 64 vs 68% (no se detectó diferencia); costo de toro por ternero −60%",
+      "cost": "Paper, precios de los 90: US$47,40 → 18,96 por ternero (derivado); solo reemplazo neto: 17,40 → 6,96. Examen: estimado US$30–60 por toro",
+      "confidence": "media para 1:25, baja para 1:40 — grupos pequeños, dos temporadas, un solo lugar"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: 1:25 con toros examinados y dos o más por grupo. La Cruz: el lodo y el terreno quebrado dificultan que el toro encuentre a las vacas; no pases de 25 sin probar. 1:40 solo como ensayo."
+     },
+     "caveat": "The Skeptic: aquí 'sin diferencia' significa muy pocas vacas para saberlo; no se descarta perder 10 puntos. Un toro malo, solo, con 40 vacas puede dejar 40 vacías. Contando solo el reemplazo neto, perder unos 2 puntos de terneros borraría el ahorro (estimado).",
+     "trial": "Examina cada toro 60 días antes de la temporada (escroto, semen, patas). Un grupo de 50 vacas con 2 toros aprobados y otro con tu relación de siempre; palpa 60 días después de sacar los toros. Compara % de preñez y costo de toro por ternero."
+    },
+    {
+     "finding": "Promedios de 29 años de vacas con cría en pasto bermuda con tres cargas, Overton, este de Texas (Tabla 1; convertido de lb/acre). Coastal + trébol sin N: 2,4 / 3,7 / 6,3 pares/ha → 527 / 628 / 684 kg de ternero/ha. Común + trébol: 2,3 / 3,6 / 5,1 pares/ha → 500 / 602 / 509 kg/ha. Coastal + ryegrass + 280 kg N/ha: 3,0 / 4,6 / 7,6 pares/ha → 686 / 892 / 1.002 kg/ha. Con carga alta las vacas perdieron 0,45–0,7 kg/día. Fertilizante por kg de ternero ganado, Coastal carga media, precios 2022: US$0,31 con trébol vs US$0,74–0,99 con ryegrass + N. Solo cuenta fertilizante; no semilla, mano de obra, tierra ni alimentación de invierno. No reporta repeticiones ni estadística.",
+     "simple": "En pasto Coastal con trébol, 70% más vacas con cría dieron solo 9% más ternero por hectárea. En bermuda común, 40% más dieron 15% menos. Además, las vacas sobrecargadas perdieron cerca de medio kilo al día. Ganó la carga media.",
+     "analogy": "Como meter más cuadrillas en una obra pequeña: pasado un punto se estorban, y pagas más gente por la misma pared.",
+     "chart": {
+      "title": "Ganancia de terneros por hectárea, bermuda común + trébol",
+      "labels": [
+       "Baja (2,3 pares/ha)",
+       "Media (3,6)",
+       "Alta (5,1)"
+      ]
+     },
+     "apply": {
+      "finca": "Usa la condición corporal como freno: si el hato está perdiendo condición, saca animales antes de comprar fertilizante.",
+      "dairy": "Cruces lecheros: una vaca que pierde medio kilo al día paga la leche del ternero con su próxima preñez.",
+      "broker": "",
+      "msc": "No reportan repeticiones: la tendencia es fuerte en 29 años, pero un solo sitio no se puede generalizar."
+     },
+     "links": [
+      "Le pone techo a Arthington 2004 (Florida), donde más carga dio 2,3 veces más ternero por hectárea: esas cargas eran mucho más bajas (0,3–0,7 vacas/ha).",
+      "Coincide con Lenzi 2009 (maní forrajero): una leguminosa puede reemplazar parte del nitrógeno. Aquella es tropical y puede servir mejor en La Cruz."
+     ],
+     "quiz": [
+      {
+       "q": "En Coastal + trébol, ¿cuánto más ternero por hectárea dieron 70% más pares?",
+       "options": [
+        "70%",
+        "9%",
+        "35%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Fertilizante por kg de ternero con carga media: ¿trébol vs nitrógeno?",
+       "options": [
+        "US$0,31 vs 0,74–0,99",
+        "Igual",
+        "US$2 vs 1"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Tus vacas pierden condición en abril. ¿Qué haces primero?",
+       "options": [
+        "Meter más animales",
+        "Urea en suelo seco",
+        "Sacar animales del potrero"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "Quedarte en carga media; no meter más animales cuando las vacas ya pierden condición",
+      "result": "De media a alta: +9% (Coastal) o −15% (común) de ternero por hectárea con 40–70% más pares; cada ternero gana 36–40% menos",
+      "cost": "Solo fertilizante: US$0,31/kg con trébol vs US$0,74–0,99/kg con N (2022). El kg extra con N costó al menos US$1,76–2,57 (derivado)",
+      "confidence": "media para la regla de no sobrecargar (29 años, un sitio, sin repeticiones); baja para los números de Texas en Nicaragua"
+     },
+     "nicaragua": {
+      "why": "Usa la regla, no los números: trébol y ryegrass son de clima fresco y no sirven en tierra baja caliente. Aposentillo: define el hato por el pasto de abril. La Cruz: caben más animales, pero vigila el lodo y la condición."
+     },
+     "caveat": "The Skeptic: aquí hasta la carga 'baja' era de 2,4 pares/ha en pasto fertilizado. Copiarla en pasto sin fertilizar y con 5–6 meses secos te sobrecarga. Y compara paquetes completos, no el nitrógeno solo.",
+     "trial": "Dos potreros parecidos en La Cruz durante una época de lluvias: carga de siempre vs 30% más. Pesa terneros a 0/90/180 días y califica las vacas cada mes; compara kg de ternero por hectárea y por vaca. Para si las vacas bajan 1 punto."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Lechería — enfriamiento y calidad de leche en fincas pequeñas, Nicaragua (ES)",
+     "why": "Para tu planta láctea: cuánta leche se pierde o baja de categoría antes de llegar.",
+     "found": "Candidatos encontrados (no abiertos): una tesis de la UNA Nicaragua y un documento de core.ac.uk.",
+     "next": "Guardar % de leche rechazada o grado A, diferencia de precio por litro, costo de enfriar."
+    },
+    {
+     "topic": "Namibia (2 papers) — sistema de pastoreo y carga en sabana semiárida (EN)",
+     "why": "Lo más parecido a Aposentillo en un mal año seco; Namibia está entre las regiones menos cubiertas.",
+     "found": "Candidatos encontrados (no abiertos): un cartel de un congreso de pastos y un resumen de Tropentag.",
+     "next": "Guardar kg/ha y kg/animal según carga y sistema de pastoreo."
+    },
+    {
+     "topic": "Suelos — ¿paga fertilizar el pasto cada año? Carne, Brasil (PT)",
+     "why": "El paper de hoy le pone precio a cada kg ganado con nitrógeno; esto lo revisa con pasto tropical.",
+     "found": "Candidatos encontrados (no abiertos): una tesis de la UFMG sobre la economía de fertilizar pastos y un boletín de Embrapa.",
+     "next": "Guardar kg/ha con y sin fertilizante, costo por kg extra, margen por hectárea."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, duas doses de vacina IBR-BVD-lepto antes da inseminação levaram as vacas Gir×Holandês de 34 para 48 prenhes por 100 (Holandês: de 28 para 34), mas um reforço em rebanhos já vacinados não somou nada: examine primeiro suas vacas vazias. Além disso: 25 vacas por touro em vez de 10 reduz cerca de 60% o custo de touro por bezerro se os touros passam no exame, e 70% mais vacas por hectare deram só 9% mais bezerro.",
+   "papers": [
+    {
+     "finding": "Quatro ensaios aleatorizados em rebanhos leiteiros comerciais do Brasil, com IATF e uma vacina contra IBR, BVD e 5 tipos de leptospira (CattleMaster 4+L5). Exp. 2, Gir×Holandês, 28 rebanhos, 153 vs 134 vacas, duas doses 41 e 11 dias ANTES da IA: prenhes no dia 71 47,8 vs 34,4% (P=0,03). Exp. 3, Holandês, 17 rebanhos, 859 vs 821 vacas, duas doses antes: prenhes no dia 60 33,6 vs 27,5% (P=0,01). Exp. 1, primeira dose só 11 dias antes e a segunda 30 dias depois: prenhez 37,7 vs 33,3% (NS), mas perda de prenhez 6,9 vs 16,0% (P=0,03). Exp. 4, rebanhos já vacinados, um reforço: 34,0 vs 33,5% (NS). Contra: Ferreira 2018, 765 vacas Nelore em uma fazenda de Mato Grosso do Sul, sem efeito significativo; nem um pôster do INIFAP com 76 vacas (Veracruz). Meta-análise (Newcomer 2015, resumo, só BVD, 46 estudos): cerca de 45% menos abortos e cerca de 5% mais prenhez.",
+     "simple": "Vacas leiteiras com as duas doses antes da inseminação emprenharam mais: 48 vs 34 de cada 100 em Gir×Holandês, 34 vs 28 em Holandês. Em rebanhos já vacinados, mais um reforço não somou nada. A data e o histórico do rebanho decidem se paga.",
+     "analogy": "É como curar o concreto antes de carregar: a proteção precisa estar pronta antes de chegar o peso (a prenhez).",
+     "chart": {
+      "title": "Prenhes no dia 71 após uma inseminação, Gir×Holandês",
+      "labels": [
+       "Sem vacina",
+       "Duas doses antes da IA"
+      ]
+     },
+     "apply": {
+      "finca": "Antes de comprar vacina, peça ao veterinário amostras de vacas vazias e que abortaram nas duas fazendas: lepto, IBR, BVD e também brucelose.",
+      "dairy": "Cruzadas leiteiras com IA: primeira dose umas 6 semanas antes, segunda uns 11 dias antes. Calcule com +6 pontos, não +13.",
+      "broker": "",
+      "msc": "A mesma vacina funcionou em Gir×Holandês e não fez nada em Nelore em uma fazenda: data da dose, raça e exposição estão misturadas."
+     },
+     "links": [
+      "Soma a Martínez 2021 (Veracruz): lá uma vaca vazia custou cerca de US$1.327 por ano, então poucas prenhezes extras podem pagar a vacina.",
+      "Choca com Ferreira 2018 (Nelore, sem efeito significativo), onde a primeira dose foi junto com o programa de IATF, não semanas antes."
+     ],
+     "quiz": [
+      {
+       "q": "Em vacas Gir×Holandês, quantas prenhezes a mais por 100 com duas doses antes da IA?",
+       "options": [
+        "Umas 2",
+        "Umas 13",
+        "Umas 40"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O que um reforço somou em rebanhos que já vacinavam?",
+       "options": [
+        "Nada mensurável",
+        "10 pontos",
+        "20 pontos"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que você faz primeiro na sua fazenda?",
+       "options": [
+        "Vacinar só depois da IA",
+        "Comprar para todo o rebanho hoje",
+        "Pedir ao veterinário exames das vacas vazias e que abortaram"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "Duas doses de vacina IBR + BVD + lepto, ambas concluídas antes da monta ou IA",
+      "result": "+13 pontos de prenhez por IA em Gir×Holandês (47,8 vs 34,4%); +6 em Holandês (33,6 vs 27,5%)",
+      "cost": "Não está no paper. Estimativa US$3–6 por vaca por duas doses, sem contar o manejo ≈ US$49–98 por prenhez extra com +6 pontos (derivado)",
+      "confidence": "média — aleatorizado e em muitos rebanhos, mas o resultado depende do calendário, e um ensaio em Nelore não achou nada"
+     },
+     "nicaragua": {
+      "why": "Onde melhor encaixa: cruzadas leiteiras com IA. La Cruz, com água por todo lado, pode ter mais lepto (suposição nossa: meça). Em Brahman com touros o ganho não está provado. Lá são mais difíceis dois manejos e a cadeia de frio."
+     },
+     "caveat": "The Skeptic: só paga se essas doenças circulam e as vacas não são vacinadas; não sabemos como está o seu rebanho. Depois da seca, as vazias talvez só estejam magras. Tudo isto é com IA: com touros, a vaca que falha tem outra chance.",
+     "trial": "Próxima estação: 60 vacas cruzadas leiteiras, metade com duas doses (6 semanas e 11 dias antes), metade sem, alternando pelo brinco; mesma IA e touros. Prenhez aos 60 dias, abortos e custo por prenhez extra. Pergunte ao veterinário qual vacina é segura em vacas prenhes."
+    },
+    {
+     "finding": "Ensaio de campo em pastagem nativa (0,22–0,30 UA/ha), vacas Nelore e Pantaneira, estações de 1994 e 1995 (novembro–fevereiro); os touros passaram por exame andrológico. Prenhez conjunta com 10, 25 e 40 vacas por touro: 68, 64 e 61% (P=0,81). Grupos de 40–75 vacas por proporção e ano (Tabela 2). Vários touros juntos superaram um touro sozinho (P=0,02). Modelo de custo do paper (1.000 vacas, touro US$600, descarte US$252, 40% de bezerros): US$47,40 de touro por bezerro em 1:10, com economia de US$28,44 em 1:25 e US$35,55 em 1:40. Esse modelo soma a compra inicial de todos os touros e a reposição anual; contando só a reposição líquida são US$17,40, 6,96 e 4,35 por bezerro (derivado). Também supõe os mesmos bezerros em todas as proporções. Citado, não medido aqui: cerca de 40% dos touros zebu têm algum problema de fertilidade (Fonseca 1989).",
+     "simple": "Com touros examinados, passar de 10 para 25 vacas por touro deu 64 vs 68 prenhes de cada 100, diferença que este ensaio pequeno não consegue provar. O custo de touro por bezerro cai cerca de 60%. Com 40 vacas por touro: 61.",
+     "analogy": "Touro é como trator: o que pega toda manhã faz o trabalho de dois, mas você revisa o motor antes do plantio.",
+     "chart": {
+      "title": "Prenhez por vacas por touro",
+      "labels": [
+       "10 vacas por touro",
+       "25 vacas por touro",
+       "40 vacas por touro"
+      ]
+     },
+     "apply": {
+      "finca": "Conte as vacas por touro em cada fazenda. Se tiver menos de 25, pague primeiro o exame e venda os touros reprovados.",
+      "dairy": "A mesma regra para touros de repasse depois da IA: examinados, e dois ou mais juntos quando puder.",
+      "broker": "",
+      "msc": "A proporção está misturada com o sistema de monta (1:10 tinha vários touros, 1:40 só um): falta separar essa comparação."
+     },
+     "links": [
+      "Combina com Martins 2022 (Flórida): os touros de repasse levaram a prenhez final a cerca de 88%, então um touro ruim custa mais que uma IA que falha.",
+      "Uma tabela compilada no Brasil (Barbosa, Embrapa) mostra outro estudo com 72, 70, 75 e 68% com 25, 50, 75 e 100 vacas por touro, também sem diferença significativa."
+     ],
+     "quiz": [
+      {
+       "q": "Qual foi a prenhez com 25 vacas por touro vs 10?",
+       "options": [
+        "30 vs 68%",
+        "64 vs 68%",
+        "90 vs 68%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Quanto cai o custo de touro por bezerro ao passar de 10 para 25 vacas por touro?",
+       "options": [
+        "Cerca de 60%",
+        "Cerca de 10%",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que vem antes de usar menos touros?",
+       "options": [
+        "Um curral novo",
+        "Mais concentrado",
+        "O exame de fertilidade do touro"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "25 vacas por touro em vez de 10, só com touros aprovados no exame de fertilidade",
+      "result": "Prenhez 64 vs 68% (nenhuma diferença detectada); custo de touro por bezerro −60%",
+      "cost": "Paper, preços dos anos 90: US$47,40 → 18,96 por bezerro (derivado); só reposição líquida: 17,40 → 6,96. Exame: estimativa US$30–60 por touro",
+      "confidence": "média para 1:25, baixa para 1:40 — grupos pequenos, duas estações, um só lugar"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: 1:25 com touros examinados e dois ou mais por grupo. La Cruz: lama e terreno quebrado dificultam o touro achar as vacas; não passe de 25 sem testar. 1:40 só como ensaio."
+     },
+     "caveat": "The Skeptic: aqui 'sem diferença' significa poucas vacas para saber; não se descarta perder 10 pontos. Um touro ruim, sozinho, com 40 vacas pode deixar 40 vazias. Contando só a reposição líquida, perder uns 2 pontos de bezerros apagaria a economia (estimativa).",
+     "trial": "Examine cada touro 60 dias antes da estação (escroto, sêmen, aprumos). Um grupo de 50 vacas com 2 touros aprovados e outro com a sua proporção de sempre; palpe 60 dias depois de tirar os touros. Compare % de prenhez e custo de touro por bezerro."
+    },
+    {
+     "finding": "Médias de 29 anos de vacas com cria em capim-bermuda com três lotações, Overton, leste do Texas (Tabela 1; convertido de lb/acre). Coastal + trevo sem N: 2,4 / 3,7 / 6,3 pares/ha → 527 / 628 / 684 kg de bezerro/ha. Comum + trevo: 2,3 / 3,6 / 5,1 pares/ha → 500 / 602 / 509 kg/ha. Coastal + azevém + 280 kg N/ha: 3,0 / 4,6 / 7,6 pares/ha → 686 / 892 / 1.002 kg/ha. Com lotação alta as vacas perderam 0,45–0,7 kg/dia. Fertilizante por kg de bezerro ganho, Coastal lotação média, preços de 2022: US$0,31 com trevo vs US$0,74–0,99 com azevém + N. Só conta fertilizante; não semente, mão de obra, terra nem alimentação de inverno. Não relata repetições nem estatística.",
+     "simple": "Em capim Coastal com trevo, 70% mais vacas com cria deram só 9% mais bezerro por hectare. Em bermuda comum, 40% mais deram 15% menos. Além disso, as vacas superlotadas perderam cerca de meio quilo por dia. Ganhou a lotação média.",
+     "analogy": "Como pôr mais equipes numa obra pequena: passado um ponto elas se atrapalham, e você paga mais gente pela mesma parede.",
+     "chart": {
+      "title": "Ganho de bezerros por hectare, bermuda comum + trevo",
+      "labels": [
+       "Baixa (2,3 pares/ha)",
+       "Média (3,6)",
+       "Alta (5,1)"
+      ]
+     },
+     "apply": {
+      "finca": "Use a condição corporal como freio: se o rebanho está perdendo condição, tire animais antes de comprar adubo.",
+      "dairy": "Cruzadas leiteiras: uma vaca que perde meio quilo por dia paga o leite do bezerro com a próxima prenhez.",
+      "broker": "",
+      "msc": "Não relatam repetições: a tendência é forte em 29 anos, mas um só local não dá para generalizar."
+     },
+     "links": [
+      "Põe um teto em Arthington 2004 (Flórida), onde mais lotação deu 2,3 vezes mais bezerro por hectare: aquelas lotações eram bem mais baixas (0,3–0,7 vacas/ha).",
+      "Concorda com Lenzi 2009 (amendoim forrageiro): uma leguminosa pode substituir parte do nitrogênio. Aquela é tropical e pode servir melhor em La Cruz."
+     ],
+     "quiz": [
+      {
+       "q": "Em Coastal + trevo, quanto mais bezerro por hectare deram 70% mais pares?",
+       "options": [
+        "70%",
+        "9%",
+        "35%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Fertilizante por kg de bezerro com lotação média: trevo vs nitrogênio?",
+       "options": [
+        "US$0,31 vs 0,74–0,99",
+        "Igual",
+        "US$2 vs 1"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Suas vacas perdem condição em abril. O que fazer primeiro?",
+       "options": [
+        "Pôr mais animais",
+        "Ureia em solo seco",
+        "Tirar animais do piquete"
+       ],
+       "a": 2
+      }
+     ],
+     "impact": {
+      "input": "Ficar na lotação média; não pôr mais animais quando as vacas já perdem condição",
+      "result": "De média para alta: +9% (Coastal) ou −15% (comum) de bezerro por hectare com 40–70% mais pares; cada bezerro ganha 36–40% menos",
+      "cost": "Só fertilizante: US$0,31/kg com trevo vs US$0,74–0,99/kg com N (2022). O kg extra com N custou pelo menos US$1,76–2,57 (derivado)",
+      "confidence": "média para a regra de não superlotar (29 anos, um local, sem repetições); baixa para os números do Texas na Nicarágua"
+     },
+     "nicaragua": {
+      "why": "Use a regra, não os números: trevo e azevém são de clima fresco e não servem em terra baixa quente. Aposentillo: defina o rebanho pelo pasto de abril. La Cruz: cabem mais animais, mas vigie a lama e a condição."
+     },
+     "caveat": "The Skeptic: aqui até a lotação 'baixa' era de 2,4 pares/ha em pasto adubado. Copiá-la em pasto sem adubo e com 5–6 meses secos superlota a fazenda. E compara pacotes completos, não só o nitrogênio.",
+     "trial": "Dois piquetes parecidos em La Cruz durante uma estação chuvosa: lotação de sempre vs 30% mais. Pese bezerros aos 0/90/180 dias e avalie as vacas todo mês; compare kg de bezerro por hectare e por vaca. Pare se as vacas caírem 1 ponto."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Leite — resfriamento e qualidade do leite em pequenas fazendas, Nicarágua (ES)",
+     "why": "Para o seu laticínio: quanto leite se perde ou cai de categoria antes de chegar.",
+     "found": "Candidatos encontrados (não abertos): uma tese da UNA Nicarágua e um documento do core.ac.uk.",
+     "next": "Guardar % de leite rejeitado ou grau A, diferença de preço por litro, custo de resfriar."
+    },
+    {
+     "topic": "Namíbia (2 papers) — sistema de pastejo e lotação em savana semiárida (EN)",
+     "why": "O mais parecido com Aposentillo em um ano seco ruim; a Namíbia está entre as regiões menos cobertas.",
+     "found": "Candidatos encontrados (não abertos): um pôster de congresso de pastagens e um resumo da Tropentag.",
+     "next": "Guardar kg/ha e kg/animal por lotação e sistema de pastejo."
+    },
+    {
+     "topic": "Solos — vale a pena adubar o pasto todo ano? Corte, Brasil (PT)",
+     "why": "O paper de hoje põe preço em cada kg ganho com nitrogênio; isto confere com capim tropical.",
+     "found": "Candidatos encontrados (não abertos): uma tese da UFMG sobre a economia da adubação de pastagem e um boletim da Embrapa.",
+     "next": "Guardar kg/ha com e sem adubo, custo por kg extra, margem por hectare."
+    }
+   ]
+  }
+ }
+}
