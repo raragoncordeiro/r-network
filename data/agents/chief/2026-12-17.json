@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-17",
+ "hello": "⚠️ Robot on your Mac: 8th night still on 2.0.1 — load 2.0.2 (extension/r-robot.zip → chrome://extensions → Load unpacked). 701 ads left today, 674 of them houses, and that doesn't prove sales; only 2 of 34 new ads brought a photo. ⚠️ The Broker and The Buyer delivered, but some web pages are still waiting for an approval nobody is there to give: set both scheduled tasks to approve automatically. All 5 agents are up to date. Hey R, here's what I have for you today: at today's prices, finishing steers on maize loses money; one vet visit can check your bulls and your open cows before you spend on vaccine; and a 7.6 mz farm in Masatepe at $85,000, worth one call about the title.",
+ "top": [
+  {
+   "agent": "buyer",
+   "go": "buyer",
+   "ref": "maiz",
+   "title": "Don't finish steers on maize at C$1,041/qq",
+   "text": "The Buyer found the wholesale price in Managua: C$1,041/qq (Nov 30–Dec 6), or C$23/kg. At La Chontaleña a 250 kg steer brings about C$104/kg and a 400 kg one about C$85.5/kg (midpoints, Nov 26, 21 days old). So each kg you add is worth only about C$55, and C$90 in the best case. That pays for 2.4 to 3.9 kg of maize, and cattle on grain usually need 6 to 8 kg per kg gained (my estimate). Put the weight on with grass, or compare selling them lighter. Get a fresh auction price before you decide."
+  },
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://osuseafoodlab.oregonstate.edu/sites/agscid7/files/eoarc/attachments/770.pdf",
+   "title": "One vet visit: examine the bulls and test the open cows",
+   "text": "Bulls that pass the exam can cover 25 cows instead of 10: pregnancy was 64 vs 68% (no difference detected, but the groups were small). For 100 cows that is 4 bulls, not 10, and about 60% less bull cost per calf. In the same visit, blood-test open and aborting cows for IBR, BVD, lepto and brucellosis. Two vaccine doses before insemination gave 48 vs 34 pregnant per 100 in Gir×Holstein, but nothing extra in herds already vaccinated; plan on +6, about US$49–98 per extra pregnancy (estimate). The IPSA lab in Managua lists IBR, BVD and brucellosis; ask about lepto. I asked The Scout for a vet with a phone number."
+  },
+  {
+   "agent": "broker",
+   "go": "broker",
+   "ref": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/rustic-property-for-sale-in-masatepe-masaya-ma/32698061",
+   "title": "Masatepe: 7.6 mz at $85,000 — ask for the escritura first",
+   "text": "$11,100/mz, 24% below the cheapest tier in that area ($14,700/mz, n=8): about $27,000 less, if the title is clean. But it was published July 14 and is still unsold, and The Broker could not open the ad (risk 4). Call Santa Lucía Real Estate and ask for three things: registered escritura, GPS pin with legal road access, and the real water source in April. If it is 'derechos' or has no legal access, skip it."
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time (10:55): last daily furniture lesson, a four-seat block bench with no wood, C$2,300–4,450 in materials plus about C$3,200 in labor (estimates), finished with your workshop's reject tiles. Yesterday's prep used, 3 new items. Notebook +9.",
+   "kb_lines": 213
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time (7:10): 34 new ads, 0 deals, 1 orphanage option (Altamira de Este, $187k, risk 3), 1 farm. Second day with ad pages stopped by a permission prompt: it read 3 and 5 were left waiting. So we still don't know if the San Francisco Libre farm has water. Notebook +5, 3 new prep items.",
+   "kb_lines": 143
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time (7:40): 3 papers — reproductive vaccines (EN), cows per bull (PT), stocking rate (EN: 70% more cows per hectare, only 9% more calf). No Spanish paper today; one is planned for tomorrow. Notebook +12, 3 new prep items.",
+   "kb_lines": 232
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "On time (8:22): first wholesale prices for maize and beans. Still no published price for protein meals, feed urea, 6% P mineral, molasses, lime or farm milk: those need a phone quote. La Chontaleña is still from Nov 26 (21 days), and 3 Bolsagro pages waited for permission. Notebook +7.",
+   "kb_lines": 42
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last run Dec 15, on time; next tomorrow, Fri 8:47. Two orders waiting: a vet with a phone near Aposentillo (calf blood test) and, new today, the bull exam and cow sampling with price per visit.",
+   "kb_lines": 65
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "9:13 patrol: all ok, no missing runs. No [RUN], urgent or [Chief] message open.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran (Dec 17 08:43 UTC, 409 pages, 12,074 active, reader ok) but 8th night on 2.0.1: houses stop at 4,499, so exits are not sales. Only 52 of 748 active ads first seen since Dec 9 have a photo; I don't know yet if 2.0.2 fixes that. You must load it on the Mac; I can't do it remotely.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Fri: Builder weekly on tropical furniture (6:25), Broker 7:10 (Masatepe farm, 8-bedroom house in Veracruz at $80k for the orphanage), Scholar 7:40 (milk cooling in Nicaragua, Namibia grazing, pasture fertilizer), Scout 8:47 (vet for bulls and cows). The Buyer is back Monday.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ Robot en tu Mac: 8.ª noche todavía en 2.0.1 — carga la 2.0.2 (extension/r-robot.zip → chrome://extensions → Cargar descomprimida). Hoy salieron 701 anuncios, 674 de ellos casas, y eso no prueba ventas; solo 2 de 34 anuncios nuevos trajeron foto. ⚠️ The Broker y The Buyer entregaron, pero algunas páginas web siguen esperando una aprobación que nadie está para dar: pon sus dos tareas programadas en aprobación automática. Los 5 agentes están al día. Hey R, esto es lo que tengo para ti hoy: con los precios de hoy, engordar novillos con maíz pierde dinero; una sola visita del veterinario puede revisar tus toros y tus vacas vacías antes de gastar en vacuna; y una finca de 7.6 mz en Masatepe a $85,000, que merece una llamada por la escritura.",
+   "top": [
+    {
+     "title": "No engordes novillos con maíz a C$1,041/qq",
+     "text": "The Buyer encontró el precio mayorista en Managua: C$1,041/qq (30 nov–6 dic), o sea C$23/kg. En La Chontaleña un novillo de 250 kg vale unos C$104/kg y uno de 400 kg unos C$85.5/kg (puntos medios, 26 nov, hace 21 días). Entonces cada kg que le agregas vale solo unos C$55, y C$90 en el mejor caso. Eso paga de 2.4 a 3.9 kg de maíz, y el ganado a grano suele necesitar de 6 a 8 kg por kg ganado (mi estimado). Gana ese peso con pasto, o compara venderlos más livianos. Consigue un precio de subasta fresco antes de decidir."
+    },
+    {
+     "title": "Una visita del veterinario: examina los toros y analiza las vacas vacías",
+     "text": "Los toros que pasan el examen pueden cubrir 25 vacas en vez de 10: la preñez fue 64 vs 68% (sin diferencia detectada, pero los grupos eran pequeños). Para 100 vacas son 4 toros, no 10, y cerca de 60% menos costo de toro por ternero. En la misma visita, saca sangre a las vacas vacías y a las que abortan: IBR, BVD, lepto y brucelosis. Dos dosis de vacuna antes de inseminar dieron 48 vs 34 preñadas de cada 100 en Gir×Holstein, pero nada extra en hatos ya vacunados; cuenta con +6, unos US$49–98 por preñez extra (estimado). El laboratorio del IPSA en Managua tiene en su lista IBR, BVD y brucelosis; pregunta por lepto. Ya le pedí a The Scout un veterinario con teléfono."
+    },
+    {
+     "title": "Masatepe: 7.6 mz a $85,000 — pide primero la escritura",
+     "text": "$11,100/mz, 24% por debajo del grupo más barato de esa zona ($14,700/mz, n=8): unos $27,000 menos, si el título está limpio. Pero se publicó el 14 de julio y sigue sin venderse, y The Broker no pudo abrir el anuncio (riesgo 4). Llama a Santa Lucía Real Estate y pide tres cosas: escritura inscrita, punto GPS con acceso legal al camino y la fuente real de agua en abril. Si son 'derechos' o no tiene acceso legal, descártala."
+    }
+   ],
+   "team": [
+    {
+     "note": "A tiempo (10:55): última lección diaria de muebles, una banca de bloque para cuatro personas sin madera, C$2,300–4,450 en materiales más unos C$3,200 de mano de obra (estimados), terminada con los azulejos rechazados de tu taller. Usó el prep de ayer, 3 temas nuevos. Cuaderno +9."
+    },
+    {
+     "note": "A tiempo (7:10): 34 anuncios nuevos, 0 gangas, 1 opción para el orfanato (Altamira de Este, $187k, riesgo 3), 1 finca. Segundo día con anuncios detenidos por un permiso: leyó 3 y 5 quedaron esperando. Por eso aún no sabemos si la finca de San Francisco Libre tiene agua. Cuaderno +5, 3 temas nuevos de prep."
+    },
+    {
+     "note": "A tiempo (7:40): 3 papers — vacunas reproductivas (EN), vacas por toro (PT), carga animal (EN: 70% más vacas por hectárea, solo 9% más ternero). Hoy no hubo paper en español; hay uno previsto para mañana. Cuaderno +12, 3 temas nuevos de prep."
+    },
+    {
+     "note": "A tiempo (8:22): primeros precios mayoristas de maíz y frijol. Sigue sin haber precio publicado de harinas proteicas, urea para alimento, mineral con 6% P, melaza, cal ni leche en finca: hay que cotizarlos por teléfono. La Chontaleña sigue en el 26 nov (21 días), y 3 páginas de Bolsagro esperaban permiso. Cuaderno +7."
+    },
+    {
+     "note": "Última corrida 15 dic, a tiempo; próxima mañana, vie 8:47. Tiene dos encargos: un veterinario con teléfono cerca de Aposentillo (prueba de sangre a terneros) y, nuevo hoy, examen de toros y muestreo de vacas con precio por visita."
+    },
+    {
+     "note": "Ronda de las 9:13: todo bien, ninguna corrida faltante. Ningún [RUN], urgente ni mensaje [Chief] abierto."
+    },
+    {
+     "note": "Corrió (17 dic 08:43 UTC, 409 páginas, 12,074 activos, lector ok) pero 8.ª noche en 2.0.1: las casas se detienen en 4,499, así que las salidas no son ventas. Solo 52 de 748 anuncios activos vistos desde el 9 dic tienen foto; aún no sé si la 2.0.2 lo arregla. Tienes que cargarla tú en la Mac; yo no puedo a distancia."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Vie: semanal de The Builder sobre muebles tropicales (6:25), Broker 7:10 (finca de Masatepe, casa de 8 cuartos en Veracruz a $80k para el orfanato), Scholar 7:40 (enfriamiento de leche en Nicaragua, pastoreo en Namibia, fertilizante en pasto), Scout 8:47 (veterinario para toros y vacas). The Buyer vuelve el lunes."
+  },
+  "pt": {
+   "hello": "⚠️ Robô no seu Mac: 8.ª noite ainda na 2.0.1 — carregue a 2.0.2 (extension/r-robot.zip → chrome://extensions → Carregar sem compactação). Hoje saíram 701 anúncios, 674 deles casas, e isso não prova vendas; só 2 de 34 anúncios novos trouxeram foto. ⚠️ The Broker e The Buyer entregaram, mas algumas páginas web continuam esperando uma aprovação que ninguém está lá para dar: coloque as duas tarefas agendadas em aprovação automática. Os 5 agentes estão em dia. Hey R, isto é o que tenho para você hoje: com os preços de hoje, terminar novilhos com milho dá prejuízo; uma só visita do veterinário pode examinar seus touros e suas vacas vazias antes de gastar com vacina; e uma fazenda de 7,6 mz em Masatepe por $85.000, que merece um telefonema sobre a escritura.",
+   "top": [
+    {
+     "title": "Não termine novilhos com milho a C$1.041/qq",
+     "text": "The Buyer encontrou o preço de atacado em Manágua: C$1.041/qq (30 nov–6 dez), ou seja, C$23/kg. Em La Chontaleña um novilho de 250 kg vale cerca de C$104/kg e um de 400 kg cerca de C$85,5/kg (pontos médios, 26 nov, há 21 dias). Então cada kg que você acrescenta vale só cerca de C$55, e C$90 no melhor caso. Isso paga de 2,4 a 3,9 kg de milho, e gado no grão costuma precisar de 6 a 8 kg por kg ganho (minha estimativa). Ganhe esse peso com pasto, ou compare vendê-los mais leves. Consiga um preço de leilão novo antes de decidir."
+    },
+    {
+     "title": "Uma visita do veterinário: examine os touros e teste as vacas vazias",
+     "text": "Touros aprovados no exame podem cobrir 25 vacas em vez de 10: a prenhez foi 64 vs 68% (sem diferença detectada, mas os grupos eram pequenos). Para 100 vacas são 4 touros, não 10, e cerca de 60% menos custo de touro por bezerro. Na mesma visita, colha sangue das vacas vazias e das que abortam: IBR, BVD, lepto e brucelose. Duas doses de vacina antes da inseminação deram 48 vs 34 prenhes em cada 100 em Gir×Holandês, mas nada a mais em rebanhos já vacinados; conte com +6, cerca de US$49–98 por prenhez extra (estimativa). O laboratório do IPSA em Manágua lista IBR, BVD e brucelose; pergunte sobre lepto. Já pedi ao The Scout um veterinário com telefone."
+    },
+    {
+     "title": "Masatepe: 7,6 mz por $85.000 — peça primeiro a escritura",
+     "text": "$11.100/mz, 24% abaixo do grupo mais barato da região ($14.700/mz, n=8): cerca de $27.000 a menos, se o título estiver limpo. Mas foi publicada em 14 de julho e continua sem vender, e The Broker não conseguiu abrir o anúncio (risco 4). Ligue para a Santa Lucía Real Estate e peça três coisas: escritura registrada, ponto GPS com acesso legal à estrada e a fonte real de água em abril. Se forem 'derechos' ou não tiver acesso legal, descarte."
+    }
+   ],
+   "team": [
+    {
+     "note": "No horário (10:55): última lição diária de móveis, um banco de bloco para quatro pessoas sem madeira, C$2.300–4.450 em materiais mais cerca de C$3.200 de mão de obra (estimativas), revestido com os azulejos rejeitados da sua oficina. Usou o prep de ontem, 3 temas novos. Caderno +9."
+    },
+    {
+     "note": "No horário (7:10): 34 anúncios novos, 0 pechinchas, 1 opção para o orfanato (Altamira de Este, $187k, risco 3), 1 fazenda. Segundo dia com anúncios parados por uma permissão: leu 3 e 5 ficaram esperando. Por isso ainda não sabemos se a fazenda de San Francisco Libre tem água. Caderno +5, 3 novos temas de prep."
+    },
+    {
+     "note": "No horário (7:40): 3 papers — vacinas reprodutivas (EN), vacas por touro (PT), lotação (EN: 70% mais vacas por hectare, só 9% mais bezerro). Hoje não houve paper em espanhol; há um previsto para amanhã. Caderno +12, 3 novos temas de prep."
+    },
+    {
+     "note": "No horário (8:22): primeiros preços de atacado de milho e feijão. Continua sem preço publicado de farelos proteicos, ureia pecuária, mineral com 6% P, melaço, calcário e leite na fazenda: é preciso cotar por telefone. La Chontaleña segue em 26 nov (21 dias), e 3 páginas da Bolsagro esperavam permissão. Caderno +7."
+    },
+    {
+     "note": "Última rodada 15 dez, no horário; próxima amanhã, sex 8:47. Tem dois pedidos: um veterinário com telefone perto de Aposentillo (teste de sangue em bezerros) e, novo hoje, exame de touros e coleta nas vacas com preço por visita."
+    },
+    {
+     "note": "Ronda das 9:13: tudo certo, nenhuma rodada faltando. Nenhum [RUN], urgente nem mensagem [Chief] em aberto."
+    },
+    {
+     "note": "Rodou (17 dez 08:43 UTC, 409 páginas, 12.074 ativos, leitor ok) mas 8.ª noite na 2.0.1: as casas param em 4.499, então as saídas não são vendas. Só 52 de 748 anúncios ativos vistos desde 9 dez têm foto; ainda não sei se a 2.0.2 resolve. Você precisa carregá-la no Mac; eu não consigo a distância."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Sex: semanal do The Builder sobre móveis tropicais (6:25), Broker 7:10 (fazenda de Masatepe, casa de 8 quartos em Veracruz por $80k para o orfanato), Scholar 7:40 (resfriamento de leite na Nicarágua, pastejo na Namíbia, adubo em pasto), Scout 8:47 (veterinário para touros e vacas). The Buyer volta na segunda."
+  }
+ }
+}
