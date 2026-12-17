@@ -926,7 +926,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-16-3';
+  const APP_VER = '2026-12-17-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5129,9 +5129,19 @@ async function load(){
   if (document.body.classList.contains('tbot')) render();
 }
 
+function phoneLink(){
+  const c = cfg(); if (!c.url || !c.token) return '';
+  return location.origin + location.pathname + '#tb=' + encodeURIComponent(btoa(c.url + '|' + c.token));
+}
+
 function setup(){
   const c = cfg();
-  return `<div class="tb-card"><h3>🔌 Conectar con el bot</h3>
+  const share = (c.url && c.token) ? `<div class="tb-card"><h3>📱 Conectar tu teléfono (u otro equipo)</h3>
+    <p class="tb-mu">Envíate este link por AirDrop, Mensajes o Notas y ábrelo en el teléfono: se conecta solo, sin escribir el token. No lo compartas con nadie.</p>
+    <button class="tb-btn" id="tbShare">📤 Enviar link al teléfono</button>
+    <input class="tb-in" id="tbLink" readonly value="${esc(phoneLink())}" style="font-size:11px;margin-top:8px">
+    <div class="tb-mu" id="tbShareMsg"></div></div>` : '';
+  return share + `<div class="tb-card"><h3>🔌 Conectar con el bot</h3>
     <p class="tb-mu">Pega la URL y el token que te muestra <b>bash verify.sh</b> en el droplet. Se guardan solo en este teléfono.</p>
     <input class="tb-in" id="tbUrl" placeholder="https://157-230-227-108.sslip.io/status" value="${esc(c.url || '')}">
     <input class="tb-in" id="tbTok" placeholder="Token" value="${esc(c.token || '')}">
@@ -5304,6 +5314,14 @@ function render(){
 }
 
 function bindSetup(){
+  if ($('tbShare')) $('tbShare').onclick = async () => {
+    const link = phoneLink();
+    try {
+      if (navigator.share) { await navigator.share({title: 'R∞ Trading Bot', url: link}); $('tbShareMsg').textContent = 'Enviado. Ábrelo en el teléfono.'; return; }
+    } catch(e) { if (e && e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(link); $('tbShareMsg').textContent = '✅ Link copiado. Pégalo en Notas o Mensajes y ábrelo en el teléfono.'; }
+    catch(e) { $('tbLink').select(); $('tbShareMsg').textContent = 'Copia el link de arriba (mantén presionado → Copiar).'; }
+  };
   if (!$('tbSave')) return;
   $('tbSave').onclick = () => {
     const url = $('tbUrl').value.trim(), token = $('tbTok').value.trim();
@@ -5312,6 +5330,17 @@ function bindSetup(){
     S = null; err = null; render();
   };
 }
+
+(function takeLink(){
+  try {
+    const m = location.hash.match(/^#tb=(.+)$/); if (!m) return;
+    const [url, token] = atob(decodeURIComponent(m[1])).split('|');
+    if (url && token) localStorage.setItem(K, JSON.stringify({url, token}));
+    history.replaceState(null, '', location.pathname + location.search);
+    const go = () => { if (window.setSection) window.setSection('tbot'); else setTimeout(go, 200); };
+    setTimeout(go, 300);
+  } catch(e) {}
+})();
 
 window.tbotRender = () => {
   render(); load();
