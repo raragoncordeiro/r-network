@@ -1,19 +1,62 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-17",
  "take": [
-  "Exportaciones ene–nov 2026: US$8,815M; agropecuario US$3,321.1M (+13.6%) y la carne bovina ya superó los US$1,000M del año (MIFIC, 14 dic): tu novillo tiene demanda.",
+  "Carne bovina ene–oct 2026: 135,168 t y US$965M a US$7,100/t promedio (+US$700/t): ya supera en US$5M todo 2025 (BCN vía La Prensa, 15 dic).",
   "Leche acopiada ene–may 2026: 72.73M galones, −4.8% vs 2025 (sequía): menos leche en el país → buen momento para planear tu lechería, la oferta está corta.",
   "Reses de matadero industrial pesan ~10.2 kg menos que en 2025 y se matan más (~381,300 vs ~338,500 ene–may, dato de prensa): sale ganado flaco/descarte → el novillo gordo bien terminado escasea.",
   "Plan oficial 2026: exportar US$1,075.7M en carne bovina y US$223M en queso — el gobierno apuesta a carne y queso, los dos negocios de la Fazenda.",
-  "Queso exportado 1er trimestre 2026: 13.87M kg, ~12M kg a El Salvador y ~2M kg a EE.UU.: El Salvador es el cliente #1 de tu futura planta.",
+  "Queso exportado ene–oct 2026: US$189.83M. En el 1er trimestre salieron 13.87M kg, ~12M a El Salvador: es el principal destino del queso nica.",
   "Tipo de cambio fijo C$36.6243/US$ y deslizamiento 0% también en 2027: tus precios en C$ y US$ no se mueven por el cambio."
  ],
  "sections": [
   {
+   "id": "exp_carne",
+   "group": "BCN · Exportaciones",
+   "title": "Carne bovina y queso · ene–oct 2026",
+   "date": "2026-10-31",
+   "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
+   "summary": "Cifras del BCN citadas por La Prensa (15 dic). Acumulado, no mensual: las tablas mensuales del BCN siguen sin abrir.",
+   "rows": [
+    {
+     "item": "Carne bovina: valor",
+     "unit": "US$ millones",
+     "market": "ene–oct 2026",
+     "price": 965,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "Carne bovina: volumen",
+     "unit": "toneladas",
+     "market": "ene–oct 2026",
+     "price": 135168,
+     "prev": null,
+     "chg": null
+    },
+    {
+     "item": "Carne bovina: precio promedio",
+     "unit": "US$/t",
+     "market": "ene–oct 2026",
+     "price": 7100,
+     "prev": null,
+     "chg": null,
+     "note": "+US$700/t"
+    },
+    {
+     "item": "Queso: valor",
+     "unit": "US$ millones",
+     "market": "ene–oct 2026",
+     "price": 189.83,
+     "prev": null,
+     "chg": null
+    }
+   ]
+  },
+  {
    "id": "macro",
    "group": "BCN · Macro",
    "title": "Tipo de cambio oficial",
-   "date": "2026-12-14",
+   "date": "2026-12-17",
    "url": "https://www.revistaeyn.com/finanzas/nicaragua-mantendra-el-tipo-de-cambio-en-366243-cordobas-por-dolar-durante-2027-HB32772353",
    "summary": "El BCN mantiene el deslizamiento del córdoba en 0% anual para 2027 (anuncio del 26 nov 2026).",
    "rows": [
@@ -28,11 +71,12 @@
     {
      "item": "Diésel (precio nacional)",
      "unit": "C$/litro",
-     "market": "INE vía Bolsagro, 30/11/2026",
+     "market": "INE vía Citrus, 14/12/2026",
      "price": 43.22,
      "prev": 43.22,
      "chg": 0.0,
-     "note": "fijo desde el 5 oct 2026"
+     "note": "fijo desde el 5 oct 2026",
+     "url": "https://www.citrus.com.ni/herramientas/combustibles"
     }
    ]
   },
@@ -209,6 +253,13 @@
  ],
  "news": [
   {
+   "title": "Carne, oro y café empujan las exportaciones a un récord",
+   "date": "2026-12-15",
+   "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
+   "summary": "Carne US$965M y queso US$189.83M ene–oct 2026 (BCN).",
+   "why": "El precio de exportación sostiene la demanda de tu novillo."
+  },
+  {
    "title": "Exportaciones ene–nov 2026 superan US$8,815 millones; la carne bovina ya pasó los US$1,000M proyectados para el año",
    "date": "2026-12-14",
    "url": "https://www.prensa-latina.cu/2026/12/14/nicaragua-con-mas-ocho-mil-815-millones-de-dolares-en-exportaciones/",
@@ -234,17 +285,28 @@
   "Sector real del BCN (matanza, acopio de leche, peso promedio) no abrió con WebFetch: The Buyer debe sacarlo de las tablas del robot o del Anuario/IMAE",
   "Precio unitario de exportación de carne (6-9.xls) sin leer todavía: llega con el robot",
   "7 dic: bcn.gob.ni no se pudo abrir desde el entorno del agente y el robot de descargas BCN (bcn/raw.json) no existe en el repo; las tablas 6-7/6-8/6-9 (precio FOB de la carne por mes) siguen pendientes.",
-  "14 dic: bcn.gob.ni no se intentó abrir (bloqueado en corridas anteriores); robot bcn/ sigue sin existir. Tipo de cambio confirmado fijo C$36.6243 (anuncio 26 nov)."
+  "14 dic: bcn.gob.ni no se intentó abrir (bloqueado en corridas anteriores); robot bcn/ sigue sin existir. Tipo de cambio confirmado fijo C$36.6243 (anuncio 26 nov).",
+  "17 dic: tablas mensuales del BCN y robot bcn/ siguen sin estar disponibles; solo acumulado ene–oct por prensa."
  ],
  "tr": {
   "en": {
    "take": [
-    "Exports Jan–Nov 2026: US$8,815M; agriculture US$3,321.1M (+13.6%) and beef already passed the US$1,000M full-year projection (MIFIC, Dec 14): your steers have demand."
+    "Beef Jan–Oct 2026: 135,168 t and US$965M at an average US$7,100/t (+US$700/t): already US$5M above all of 2025 (BCN via La Prensa, Dec 15).",
+    "Milk collected Jan–May 2026: 72.73M gallons, −4.8% vs 2025 (drought): national supply is short.",
+    "Industrially slaughtered cattle weigh ~10.2 kg less than in 2025 and more are killed (~381,300 vs ~338,500 Jan–May, press figure): thin and cull cattle are going to slaughter.",
+    "Official 2026 plan: export US$1,075.7M of beef and US$223M of cheese.",
+    "Cheese exports Jan–Oct 2026: US$189.83M. In Q1, 13.87M kg went out, ~12M to El Salvador, the main destination.",
+    "Exchange rate fixed at C$36.6243/US$ with 0% crawl in 2027 too."
    ]
   },
   "pt": {
    "take": [
-    "Exportações jan–nov 2026: US$8.815M; agropecuário US$3.321,1M (+13,6%) e a carne bovina já superou os US$1.000M projetados para o ano (MIFIC, 14/dez): seu novilho tem demanda."
+    "Carne bovina jan–out 2026: 135.168 t e US$965M a US$7.100/t em média (+US$700/t): já supera em US$5M todo 2025 (BCN via La Prensa, 15/dez).",
+    "Leite captado jan–mai 2026: 72,73M galões, −4,8% vs 2025 (seca): a oferta do país está curta.",
+    "O gado do abate industrial pesa ~10,2 kg menos que em 2025 e se abate mais (~381.300 vs ~338.500 jan–mai, dado de imprensa): sai gado magro e de descarte.",
+    "Plano oficial 2026: exportar US$1.075,7M em carne bovina e US$223M em queijo.",
+    "Queijo exportado jan–out 2026: US$189,83M. No 1º trimestre saíram 13,87M kg, ~12M para El Salvador, o principal destino.",
+    "Câmbio fixo em C$36,6243/US$ e deslizamento 0% também em 2027."
    ]
   }
  }

@@ -1,0 +1,610 @@
+{
+ "date": "2026-12-17",
+ "fx": 36.6243,
+ "fx_src": "https://www.citrus.com.ni/herramientas/combustibles",
+ "hook": "Hey R: ya hay precio de maíz al por mayor por quintal: C$1,041/qq en Managua (BAGSA, 30 nov–6 dic, +3%); al detalle C$11.20/lb (≈C$1,120/qq, 14 dic). Maíz CBOT −3.9% en la semana, a US$4.38/bu. Bolsagro sigue en la subasta del 26 nov: novillo C$81–90/kg.",
+ "items": [
+  {
+   "id": "maiz",
+   "n": "Maíz blanco al por mayor (Managua)",
+   "unit": "qq",
+   "nio": 1041.33,
+   "usd": 28.43,
+   "usd_kg": 0.6268,
+   "prev_usd_kg": 0.6084,
+   "range": [
+    0.6268,
+    0.6742
+   ],
+   "date": "2026-12-06",
+   "type": "mayorista",
+   "conf": "alta",
+   "source": "BAGSA, precios promedio a mayoristas, mercados de Managua (fuente MIFIC), semana 30 nov–6 dic",
+   "url": "https://www.bagsa.net/",
+   "note": "Primer precio AL POR MAYOR por quintal: C$1,041.33 (+3.03% vs C$1,010.67 la semana del 23–29 nov). Los precios anteriores de esta serie eran al detalle por libra × 100. Al detalle: C$11.20/lb el lunes 14 dic = C$1,120/qq (bajó de C$12.27 el viernes, pero está sobre los C$10.47 del 7 dic; MIFIC vía Radio La Primerísima, https://radiolaprimerisima.com/2026/12/14/queso-seco-maiz-blanco-y-huevo-bajan-de-precio-en-mercados-de-managua/). Es maíz blanco; amarillo sin precio publicado. Ojo: la nota de radio también dice que las bajas fueron \"inferiores al 3%\", pero 12.27→11.20 es −8.7%: dato al detalle con conf. media. prev = mayorista de la semana anterior.",
+   "suppliers": [
+    {
+     "name": "GuiagroNicaragua",
+     "where": "Ciudad Sandino, Managua",
+     "contact": "WhatsApp (505) 8379-4267 · ventas@guiagronicaragua.com",
+     "url": "https://guiagronicaragua.com/ventas-de-granos-y-harinas/",
+     "note": "Granos y harinas: maíz blanco/amarillo, sorgo, soya, harina de soya, maní. No publica precios."
+    }
+   ]
+  },
+  {
+   "id": "frijol",
+   "n": "Frijol rojo al por mayor (Managua)",
+   "unit": "qq",
+   "nio": 2919.6,
+   "usd": 79.72,
+   "usd_kg": 1.7574,
+   "prev_usd_kg": 1.7696,
+   "range": [
+    1.7574,
+    1.922
+   ],
+   "date": "2026-12-06",
+   "type": "mayorista",
+   "conf": "alta",
+   "source": "BAGSA, precios promedio a mayoristas, mercados de Managua (fuente MIFIC), semana 30 nov–6 dic",
+   "url": "https://www.bagsa.net/",
+   "note": "Al por mayor C$2,919.60/qq (−0.69% vs C$2,939.87 la semana anterior). Al detalle C$31.93/lb el 14 dic = C$3,193/qq (la nota dice \"frijol\", sin variedad; https://radiolaprimerisima.com/2026/12/14/queso-seco-maiz-blanco-y-huevo-bajan-de-precio-en-mercados-de-managua/). La corrida anterior usaba precio al detalle. Para ganado pregunta por frijol de desecho/quebrado (sin precio publicado). prev = mayorista de la semana anterior.",
+   "suppliers": [
+    {
+     "name": "GuiagroNicaragua",
+     "where": "Ciudad Sandino, Managua",
+     "contact": "WhatsApp (505) 8379-4267",
+     "url": "https://guiagronicaragua.com/ventas-de-granos-y-harinas/",
+     "note": "Vende frijol rojo."
+    }
+   ]
+  },
+  {
+   "id": "soya",
+   "n": "Harina de soya 48% (referencia CBOT)",
+   "unit": "qq",
+   "nio": 625.7,
+   "usd": 17.08,
+   "usd_kg": 0.3767,
+   "prev_usd_kg": 0.3783,
+   "range": [
+    0.3767,
+    0.3767
+   ],
+   "date": "2026-12-15",
+   "type": "estimado",
+   "conf": "baja",
+   "source": "Estimado: harina de soya CBOT ene-27 (Brownfield, cierre 15 dic)",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-15-2026/",
+   "note": "ESTIMADO, no es precio de Nicaragua: CBOT ene-27 US$341.70/t corta ÷ 907.185 kg = US$0.377/kg en Chicago, SIN flete, internación ni margen; puesta en Nicaragua costará más. El 16 dic el contrato marzo cayó US$7.10 a US$334.20 (ProFarmer). Nadie publica en línea el precio por quintal de harina de soya, algodón, maní ni gallinaza en Nicaragua (búsqueda 17 dic): cotizar.",
+   "suppliers": [
+    {
+     "name": "GuiagroNicaragua",
+     "where": "Ciudad Sandino, Managua",
+     "contact": "WhatsApp (505) 8379-4267 · ventas@guiagronicaragua.com",
+     "url": "https://guiagronicaragua.com/ventas-de-granos-y-harinas/",
+     "note": "Vende harina de soya y soya en grano. No publica precios: pide cotización por quintal."
+    }
+   ]
+  },
+  {
+   "id": "urea",
+   "n": "Urea 46% fertilizante (Nicaragua, último precio publicado)",
+   "unit": "qq",
+   "nio": 2150,
+   "usd": 58.7,
+   "usd_kg": 1.2942,
+   "prev_usd_kg": null,
+   "range": [
+    0.7022,
+    1.2942
+   ],
+   "date": "2026-04-28",
+   "type": "estimado",
+   "conf": "baja",
+   "source": "Confidencial, 28 abr 2026 (precio reportado en Nicaragua)",
+   "url": "https://confidencial.digital/economia/fenomeno-del-supernino-amenaza-al-agro-nicaraguense/",
+   "note": "Precio VIEJO (abril 2026), pero de Nicaragua: ~C$2,150/qq, vs C$1,340 antes de la guerra con Irán. Se usa como estimado hasta tener cotización. El salto vs la corrida anterior es cambio de fuente, NO alza: antes se usaba EE.UU. Hoy en EE.UU. al detalle: US$637/t corta (7–11 dic, DTN), −US$20 en un mes, +9% en un año (https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/16/fertilizer-prices-slightly-higher). Es urea FERTILIZANTE; la de grado alimenticio no tiene precio publicado (17 dic).",
+   "suppliers": [
+    {
+     "name": "RAMAC",
+     "where": "Managua + planta en Corinto (Chinandega)",
+     "contact": "Tel. 2253-8320 (oficina central)",
+     "url": "https://repositorio.una.edu.ni/3746/1/tnc20m741.pdf",
+     "note": "Fertilizantes (18-46-0, 0-46-0, fórmulas); la más cerca de Aposentillo."
+    },
+    {
+     "name": "Disagro Nicaragua",
+     "where": "Managua (Carretera Norte) + Km 148.5 a Corinto",
+     "contact": "Tel. 2249-1640 · Corinto 2342-5124",
+     "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+     "note": "Fertilizantes; pregunta si tiene urea grado alimenticio."
+    },
+    {
+     "name": "Formunica",
+     "where": "Managua (Bolonia), 16 sucursales",
+     "contact": "Tel. 2268-7041",
+     "url": "https://www.agropages.com/companydirectory/Detail-8597.htm",
+     "note": "Fertilizantes; pide urea 46% por quintal."
+    }
+   ]
+  },
+  {
+   "id": "sal",
+   "n": "Sal mineralizada / sal para ganado",
+   "unit": "qq",
+   "nio": null,
+   "usd": null,
+   "usd_kg": null,
+   "prev_usd_kg": null,
+   "range": null,
+   "date": null,
+   "type": "proveedor",
+   "conf": "baja",
+   "source": "Proveedores (sin precio publicado)",
+   "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+   "note": "Sin precio publicado. El catálogo 2026 de El Porvenir (PDF, abierto 17 dic) no dejó leer cifras. Sal mineral 6% P de Disagro: solo por cotización. The Scholar: fósforo todo el año = 86 vs 71 terneros por 100 vacas.",
+   "suppliers": [
+    {
+     "name": "Disagro Nicaragua",
+     "where": "Managua",
+     "contact": "Tel. +505 2249-1640",
+     "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+     "note": "Sal mineralizada 4%, 6% y 8% para carne y doble propósito."
+    },
+    {
+     "name": "Sal Industrial El Porvenir",
+     "where": "Km 63 carretera vieja León–Managua",
+     "contact": "Tel./WhatsApp +505 7825-7200 · 7669-2155 · info@salelporvenir.com",
+     "url": "https://salelporvenir.com/",
+     "note": "Sacos de 100 lb: sal molida, yodada, fina seca e industrial a granel."
+    },
+    {
+     "name": "Sal El Bendecido",
+     "where": "Costa del Pacífico (El Tamarindo)",
+     "contact": "Tel./WhatsApp +505 8959-8501",
+     "url": "https://salelbendecido.com/",
+     "note": "Sal fina para alimento animal, sacos de 50 y 100 lb."
+    }
+   ]
+  },
+  {
+   "id": "melaza",
+   "n": "Melaza de caña",
+   "unit": "barril",
+   "nio": null,
+   "usd": null,
+   "usd_kg": null,
+   "prev_usd_kg": null,
+   "range": null,
+   "date": null,
+   "type": "proveedor",
+   "conf": "baja",
+   "source": "Ingenio (sin precio publicado)",
+   "url": "https://www.casur.com.ni/",
+   "note": "Sin precio publicado (revisado 17 dic). Se vende en barriles de 200 kg y bidones de 20 L en agroservicios (encuesta GuiagroNicaragua, feb 2025).",
+   "suppliers": [
+    {
+     "name": "CASUR (Compañía Azucarera del Sur)",
+     "where": "Km 103 Panamericana, Potosí, Rivas",
+     "contact": "Comercial +505 2563-7010 ext. 186 · contacto@casur.com.ni",
+     "url": "https://www.casur.com.ni/",
+     "note": "Produce melaza; confirma si vende a terceros."
+    },
+    {
+     "name": "GuiagroNicaragua",
+     "where": "Ciudad Sandino, Managua",
+     "contact": "WhatsApp (505) 8379-4267 · ventas@guiagronicaragua.com",
+     "url": "https://guiagronicaragua.com/la-odisea-de-la-melaza/",
+     "note": "Promueve bidones de 20 L; pide precio."
+    }
+   ]
+  },
+  {
+   "id": "dcp",
+   "n": "Fosfato dicálcico (18% P) / fósforo para núcleo",
+   "unit": "qq",
+   "nio": null,
+   "usd": null,
+   "usd_kg": null,
+   "prev_usd_kg": null,
+   "range": null,
+   "date": null,
+   "type": "proveedor",
+   "conf": "baja",
+   "source": "Proveedores (sin precio publicado)",
+   "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+   "note": "Sin precio publicado de fosfato dicálcico, cal dolomita, 0-16-18 ni 18-46-0 (17 dic). Lo último público: fórmula de fertilizante de ~US$40 a ~US$49/qq (Confidencial, 28 abr 2026).",
+   "suppliers": [
+    {
+     "name": "RAMAC",
+     "where": "Managua + planta en Corinto (Chinandega)",
+     "contact": "Tel. 2253-8320 (oficina central)",
+     "url": "https://repositorio.una.edu.ni/3746/1/tnc20m741.pdf",
+     "note": "Fertilizantes (18-46-0, 0-46-0, fórmulas); la más cerca de Aposentillo."
+    },
+    {
+     "name": "Disagro Nicaragua",
+     "where": "Managua (Carretera Norte) + Km 148.5 a Corinto",
+     "contact": "Tel. 2249-1640 · Corinto 2342-5124",
+     "url": "https://www.disagro.com.ni/nutricion-animal/sales-minerales/",
+     "note": "Sales minerales 4/6/8% P y fertilizantes."
+    },
+    {
+     "name": "Formunica",
+     "where": "Managua (Bolonia), 16 sucursales",
+     "contact": "Tel. 2268-7041",
+     "url": "https://www.agropages.com/companydirectory/Detail-8597.htm",
+     "note": "Fertilizantes; pide 18-46-0 y 0-46-0 por quintal."
+    }
+   ]
+  }
+ ],
+ "cattle": [],
+ "cattle_hook": "Sin subasta nueva: Bolsagro (revisado 17 dic) sigue con La Chontaleña del 26 nov. Por kg en pie (Bolsagro no escribe la unidad; la deduzco por el nivel) paga más el ternero (C$110–161) que el novillo 351+ kg (C$81–90) o la vaca (C$63–81). Sin dato nuevo no hay tendencia semanal. Por cabeza (estimado, 400 kg): novillo C$32,400–36,000.",
+ "cattle_context": [
+  {
+   "date": "2026-12-15",
+   "text": "Carne bovina exportada ene–oct 2026: 135,168 t, US$965M, promedio US$7,100/t (+US$700/t). Ya supera en US$5M todo 2025. Queso: US$189.83M (BCN).",
+   "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
+   "conf": "alta"
+  },
+  {
+   "date": "2026-09-25",
+   "text": "Un ganadero del norte reporta que le bajaron C$10–12 por kilo; las subastas del Corredor Seco recibían 1,700–1,800 reses vs ~1,000 normal (muchas vacas flacas y de descarte).",
+   "url": "https://confidencial.digital/analisis/ganaderos-del-corredor-seco-venden-sus-reses-por-el-nino/",
+   "conf": "media"
+  },
+  {
+   "date": "2026-11-20",
+   "text": "Precio promedio de la carne exportada sube de US$6,400 a US$7,200/t (ene–sep 2026 vs 2025); preocupa el sacrificio de vacas reproductoras.",
+   "url": "https://www.infobae.com/nicaragua/2026/11/20/el-sacrificio-de-vacas-reproductoras-amenaza-la-produccion-nicaraguense-de-carne-y-leche-en-los-proximos-dos-anos/",
+   "conf": "alta"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Más del 14% del hato pasó por los mataderos en dos meses; ene–jul 2026: 470,100 reses en plantas exportadoras (+58,800 vs 2025) y 63,300 en mataderos municipales. MAG: 326.7 millones de lb de carne a septiembre (75.3% de la meta).",
+   "url": "https://www.infobae.com/nicaragua/2026/12/04/el-gobierno-de-nicaragua-no-emitio-alertas-ni-medidas-preventivas-ante-la-crisis-ganadera/",
+   "conf": "media"
+  },
+  {
+   "date": "2026-09-03",
+   "text": "Productores reciben US$100–150 menos por cabeza por pérdida de peso (testimonio, sin planta ni categoría).",
+   "url": "https://100noticias.tv/nacionales/149588-sequia-golpea-ganado-cultivos-nicaragua/",
+   "conf": "baja"
+  },
+  {
+   "date": "2022-08-18",
+   "text": "Último precio de matadero publicado: Faganic decía C$144/kg en canal caliente y que los mataderos bajaron C$10/kg (≈C$75/kg en pie con 52% de rendimiento — estimado).",
+   "url": "https://www.vostv.com.ni/economia/25311-bajos-precios-que-pagan-mataderos-esta-afectando-a/",
+   "conf": "baja"
+  },
+  {
+   "date": "2026-09-01",
+   "text": "Pacas de arroz en Chinandega: de C$30–35 a C$70–120 cada una en pocos meses por la sequía.",
+   "url": "https://www.divergentes.com/el-nino-golpea-al-ganado-en-nicaragua-pero-gobierno-proyecta-mas-exportaciones-de-carne/",
+   "conf": "media"
+  }
+ ],
+ "commodities": [
+  {
+   "id": "corn",
+   "n": "Maíz CBOT (mar-27)",
+   "price": "4.3775",
+   "unit": "US$/bu",
+   "chg_w": -3.9,
+   "chg_y": null,
+   "date": "2026-12-16",
+   "source": "ProFarmer",
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex",
+   "why": "Maíz importado más barato: −6¢ el 16 dic, −3.9% en la semana."
+  },
+  {
+   "id": "soy",
+   "n": "Soya CBOT (ene-27)",
+   "price": "12.42",
+   "unit": "US$/bu",
+   "chg_w": -2.17,
+   "chg_y": null,
+   "date": "2026-12-16",
+   "source": "ProFarmer",
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex",
+   "why": "−2.2% en la semana (+1½¢ el 16 dic)."
+  },
+  {
+   "id": "soymeal",
+   "n": "Harina de soya CBOT (ene-27)",
+   "price": "341.70",
+   "unit": "US$/short ton",
+   "chg_w": -1.75,
+   "chg_y": null,
+   "date": "2026-12-15",
+   "source": "Brownfield / Barchart",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-15-2026/",
+   "why": "Contrato enero, −1.8% vs 9 dic. El contrato marzo (otro mes, no comparable) cerró en US$334.20 el 16 dic, −US$7.10 en el día."
+  },
+  {
+   "id": "wheat",
+   "n": "Trigo Chicago (mar-27)",
+   "price": "5.4625",
+   "unit": "US$/bu",
+   "chg_w": -3.4,
+   "chg_y": null,
+   "date": "2026-12-16",
+   "source": "ProFarmer",
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex",
+   "why": "−16½¢ el 16 dic; −3.4% en la semana."
+  },
+  {
+   "id": "livecattle",
+   "n": "Ganado gordo CME (feb-27)",
+   "price": "218.225",
+   "unit": "US¢/lb",
+   "chg_w": -0.72,
+   "chg_y": null,
+   "date": "2026-12-16",
+   "source": "ProFarmer",
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex",
+   "why": "−US$1.88 el 16 dic; −0.7% en la semana."
+  },
+  {
+   "id": "feeder",
+   "n": "Novillo de engorde CME (ene-27)",
+   "price": "315.95",
+   "unit": "US¢/lb",
+   "chg_w": -2.12,
+   "chg_y": null,
+   "date": "2026-12-16",
+   "source": "ProFarmer",
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex",
+   "why": "−US$4.03 el 16 dic, −2.1% en la semana: el animal de engorde se enfría en EE.UU."
+  },
+  {
+   "id": "milk",
+   "n": "Leche Clase III CME (ene-27)",
+   "price": "16.87",
+   "unit": "US$/cwt",
+   "chg_w": 1.14,
+   "chg_y": null,
+   "date": "2026-12-15",
+   "source": "Brownfield / Barchart",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-15-2026/",
+   "why": "Clase III de EE.UU.: +1.1% vs 9 dic (−7¢ el 15 dic)."
+  },
+  {
+   "id": "urea",
+   "n": "Urea (minorista EE.UU., proxy)",
+   "price": "637",
+   "unit": "US$/short ton",
+   "chg_w": null,
+   "chg_y": 9.0,
+   "date": "2026-12-11",
+   "source": "DTN Retail Fertilizer Trends (semana 7–11 dic)",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/16/fertilizer-prices-slightly-higher",
+   "why": "−US$20 en un mes (US$657); +9% vs hace un año."
+  },
+  {
+   "id": "brent",
+   "n": "Petróleo Brent",
+   "price": "86.18",
+   "unit": "US$/bbl",
+   "chg_w": -3.92,
+   "chg_y": null,
+   "date": "2026-12-16",
+   "source": "Reuters vía NewsBreak",
+   "url": "https://www.newsbreak.com/news/5072970455190-oil-settles-3-higher-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+   "why": "Rebotó 3.6% el 16 dic por ataques a petroleros y una baja sorpresiva de inventarios en EE.UU.; aún −3.9% en la semana."
+  },
+  {
+   "id": "beefexp",
+   "n": "Carne exportada de Nicaragua (precio promedio)",
+   "price": "7.10",
+   "unit": "US$/kg",
+   "chg_w": null,
+   "chg_y": 10.9,
+   "date": "2026-10-31",
+   "source": "La Prensa (datos BCN, ene–oct 2026)",
+   "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
+   "why": "Promedio ene–oct US$7,100/t, +US$700/t vs el promedio de todo 2025; 135,168 t y US$965M (nota del 15 dic). El dato anterior (US$7,200, ene–sep) es de otra fuente: no prueba una baja."
+  },
+  {
+   "id": "fx",
+   "n": "Tipo de cambio oficial BCN",
+   "price": "36.6243",
+   "unit": "C$/US$",
+   "chg_w": 0,
+   "chg_y": 0,
+   "date": "2026-12-17",
+   "source": "BCN vía Citrus (17 dic 2026)",
+   "url": "https://www.citrus.com.ni/herramientas/combustibles",
+   "why": "Fijo todo 2026 y 2027: tus precios en C$ y US$ no se mueven por el cambio."
+  }
+ ],
+ "commodities_hook": "Semana de granos a la baja: maíz CBOT US$4.38/bu (−3.9%), trigo −3.4%, soya −2.2%. Novillo de engorde CME −2.1%. Brent rebotó 3.6% el 16 dic a US$86.18, pero sigue −3.9% en la semana.",
+ "gaps": [
+  "Subasta La Chontaleña: Bolsagro abrió el 17 dic y sigue en el 26 nov (21 días). Las páginas de combustibles, agropecuarios e insumos no abrieron (permiso de lectura sin respuesta). No existen el robot bolsagro.yml ni las carpetas bolsagro/ y bcn/.",
+  "Harinas de algodón, soya y maní, y gallinaza: nadie publica precio por quintal en Nicaragua. Hay que cotizar; GuiagroNicaragua (8379-4267) ofrece harina de soya y maní.",
+  "Urea grado alimenticio y sal mineral 6% P: sin precio publicado. La urea de C$2,150/qq es fertilizante y de abril.",
+  "Leche al productor (pichinga 40 L): ninguna región con precio ≤45 días. Lo que aparece es viejo: C$16.50–18/L en feb 2024.",
+  "Melaza, cal dolomita, 0-16-18, 18-46-0, fosfato dicálcico, sorgo, semolina, afrecho, yuca, premezcla y concentrado lechero 16–18%: sin precio publicado en Nicaragua (17 dic).",
+  "Mataderos: ninguna planta publica su precio de compra; se usa la subasta como referencia.",
+  "Harina de soya y leche Clase III son del cierre 15 dic; el resto de futuros, del 16 dic."
+ ],
+ "tips": [
+  "Maíz: usa C$1,041/qq como referencia al cotizar volumen. Es el promedio mayorista de Managua del 30 nov al 6 dic (BAGSA), sin flete a la finca.",
+  "Urea: lo último publicado en Nicaragua es ~C$2,150/qq (abril). En EE.UU. bajó US$20/t en un mes, pero Brent rebotó 3.6% el 16 dic: pide cotización ya a RAMAC, Disagro y Formunica y compara. Para alimentar ganado pide grado alimenticio.",
+  "Pacas de arroz en Chinandega: C$70–120 cada una en septiembre, contra C$30–35 meses antes (Divergentes, 1 sep: https://www.divergentes.com/el-nino-golpea-al-ganado-en-nicaragua-pero-gobierno-proyecta-mas-exportaciones-de-carne/). Si las usas en Aposentillo, asegura precio antes del pico del verano."
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hey R: ya hay precio de maíz al por mayor por quintal: C$1,041/qq en Managua (BAGSA, 30 nov–6 dic, +3%); al detalle C$11.20/lb (≈C$1,120/qq, 14 dic). Maíz CBOT −3.9% en la semana, a US$4.38/bu. Bolsagro sigue en la subasta del 26 nov: novillo C$81–90/kg.",
+   "tips": [
+    "Maíz: usa C$1,041/qq como referencia al cotizar volumen. Es el promedio mayorista de Managua del 30 nov al 6 dic (BAGSA), sin flete a la finca.",
+    "Urea: lo último publicado en Nicaragua es ~C$2,150/qq (abril). En EE.UU. bajó US$20/t en un mes, pero Brent rebotó 3.6% el 16 dic: pide cotización ya a RAMAC, Disagro y Formunica y compara. Para alimentar ganado pide grado alimenticio.",
+    "Pacas de arroz en Chinandega: C$70–120 cada una en septiembre, contra C$30–35 meses antes (Divergentes, 1 sep: https://www.divergentes.com/el-nino-golpea-al-ganado-en-nicaragua-pero-gobierno-proyecta-mas-exportaciones-de-carne/). Si las usas en Aposentillo, asegura precio antes del pico del verano."
+   ]
+  },
+  "pt": {
+   "hook": "Ei R: já temos preço de milho no atacado por quintal: C$1.041/qq em Manágua (BAGSA, 30/nov–6/dez, +3%); no varejo C$11,20/lb (≈C$1.120/qq, 14/dez). Milho CBOT −3,9% na semana, a US$4,38/bu. A Bolsagro segue no leilão de 26/nov: novilho C$81–90/kg.",
+   "tips": [
+    "Milho: use C$1.041/qq como referência ao cotar volume. É a média do atacado em Manágua de 30/nov a 6/dez (BAGSA), sem frete até a fazenda.",
+    "Ureia: o último preço publicado na Nicarágua é ~C$2.150/qq (abril). Nos EUA caiu US$20/t em um mês, mas o Brent subiu 3,6% em 16/dez: peça cotação já à RAMAC, Disagro e Formunica e compare. Para o gado, peça grau alimentício.",
+    "Fardos de arroz em Chinandega: C$70–120 cada em setembro, contra C$30–35 meses antes (Divergentes, 1/set: https://www.divergentes.com/el-nino-golpea-al-ganado-en-nicaragua-pero-gobierno-proyecta-mas-exportaciones-de-carne/). Se você usa em Aposentillo, garanta o preço antes do pico da seca."
+   ],
+   "cattle_hook": "Sem leilão novo: a Bolsagro (revisada em 17/dez) segue com La Chontaleña de 26/nov. Por kg vivo (unidade deduzida), o bezerro paga mais (C$110–161) que o novilho 351+ kg (C$81–90) ou a vaca (C$63–81). Sem dado novo não há tendência semanal. Por cabeça (estimado, 400 kg): novilho C$32.400–36.000.",
+   "commodities_hook": "Semana de grãos em baixa: milho CBOT US$4,38/bu (−3,9%), trigo −3,4%, soja −2,2%. Boi de engorda CME −2,1%. O Brent subiu 3,6% em 16/dez, a US$86,18, mas segue −3,9% na semana."
+  },
+  "en": {
+   "hook": "Hey R: we now have a wholesale corn price per quintal: C$1,041/qq in Managua (BAGSA, Nov 30–Dec 6, +3%); retail C$11.20/lb (≈C$1,120/qq, Dec 14). CBOT corn −3.9% on the week, at US$4.38/bu. Bolsagro still shows the Nov 26 sale: steers C$81–90/kg.",
+   "tips": [
+    "Corn: use C$1,041/qq as your reference when quoting volume. It is the Managua wholesale average for Nov 30–Dec 6 (BAGSA), without freight to the farm.",
+    "Urea: the latest price published in Nicaragua is ~C$2,150/qq (April). US retail fell US$20/t in a month, but Brent rebounded 3.6% on Dec 16: get quotes now from RAMAC, Disagro and Formunica and compare. For cattle, ask for feed grade.",
+    "Rice bales (pacas de arroz) in Chinandega: C$70–120 each in September versus C$30–35 months earlier (Divergentes, Sep 1: https://www.divergentes.com/el-nino-golpea-al-ganado-en-nicaragua-pero-gobierno-proyecta-mas-exportaciones-de-carne/). If you use them in Aposentillo, lock in a price before the dry-season peak."
+   ],
+   "cattle_hook": "No new sale: Bolsagro (checked Dec 17) still shows La Chontaleña of Nov 26. Per kg live weight (unit inferred), calves pay more (C$110–161) than steers 351+ kg (C$81–90) or cows (C$63–81). No new data, so no weekly trend. Per head (estimate, 400 kg): steer C$32,400–36,000.",
+   "commodities_hook": "Grains fell this week: CBOT corn US$4.38/bu (−3.9%), wheat −3.4%, soybeans −2.2%. CME feeder cattle −2.1%. Brent rebounded 3.6% on Dec 16 to US$86.18 but is still −3.9% on the week."
+  }
+ },
+ "auctions": [
+  {
+   "id": "chontalena",
+   "name": "Subasta Ganadera La Chontaleña",
+   "where": "Chontales",
+   "date": "2026-11-26",
+   "unit": "C$/kg",
+   "source": "Bolsagro (Bolsa Agropecuaria de Nicaragua)",
+   "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html",
+   "conf": "media",
+   "rows": [
+    {
+     "cat": "Novillos",
+     "kg": "351+ kg",
+     "min": 81,
+     "max": 90,
+     "prev_min": null,
+     "prev_max": null,
+     "heads": null
+    },
+    {
+     "cat": "Novillos de repaso",
+     "kg": "301–350 kg",
+     "min": 84,
+     "max": 108,
+     "prev_min": null,
+     "prev_max": null,
+     "heads": null
+    },
+    {
+     "cat": "Novillos de repaso",
+     "kg": "200–300 kg",
+     "min": 90,
+     "max": 118,
+     "prev_min": null,
+     "prev_max": null,
+     "heads": null
+    },
+    {
+     "cat": "Terneros",
+     "kg": "",
+     "min": 110,
+     "max": 161,
+     "prev_min": null,
+     "prev_max": null,
+     "heads": null
+    },
+    {
+     "cat": "Vaquillas",
+     "kg": "",
+     "min": 70,
+     "max": 115,
+     "prev_min": null,
+     "prev_max": null,
+     "heads": null
+    },
+    {
+     "cat": "Vacas",
+     "kg": "",
+     "min": 63,
+     "max": 81,
+     "prev_min": null,
+     "prev_max": null,
+     "heads": null
+    }
+   ],
+   "equinos": [
+    {
+     "cat": "Caballos",
+     "price": 26000
+    },
+    {
+     "cat": "Mula",
+     "price": 20000
+    },
+    {
+     "cat": "Yegua",
+     "price": 10000
+    }
+   ],
+   "note": "Rangos del jueves 26 nov 2026 (Bolsagro abierto el 17 dic: no hay subasta más reciente; las del 3 y 10 dic no aparecen en la página). Bolsagro escribe \"Novillos de repasto\"; se mantiene el id \"Novillos de repaso\" para no romper la serie. No escribe la unidad; por el nivel es C$ por kg en pie. Equinos: C$ por cabeza. Precio por cabeza (estimado, 400 kg): novillo C$32,400–36,000 (US$885–983); vaca C$25,200–32,400 (US$688–885)."
+  }
+ ],
+ "mataderos": [
+  {
+   "plant": "Mataderos industriales (Nuevo Carnic, San Martín, Macesa, Novaterra…) — referencia subasta",
+   "cat": "Novillo gordo 351+ kg",
+   "date": "2026-11-26",
+   "unit": "C$/kg",
+   "min": 81,
+   "max": 90,
+   "type": "estimado",
+   "conf": "baja",
+   "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html",
+   "note": "Ninguna planta publica su precio de compra. Referencia: La Chontaleña (Bolsagro, 26 nov). = C$36.7–40.8/lb en pie = US$1.0–1.11/lb."
+  },
+  {
+   "plant": "Mataderos industriales — referencia subasta",
+   "cat": "Vaca",
+   "date": "2026-11-26",
+   "unit": "C$/kg",
+   "min": 63,
+   "max": 81,
+   "type": "estimado",
+   "conf": "baja",
+   "url": "https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html",
+   "note": "La Chontaleña 26 nov (Bolsagro). = C$28.6–36.7/lb en pie = US$0.78–1.0/lb."
+  },
+  {
+   "plant": "Paridad de exportación (cálculo)",
+   "cat": "Novillo (valor de la carne)",
+   "date": "2026-10-31",
+   "unit": "C$/kg",
+   "min": null,
+   "max": 96.2,
+   "type": "estimado",
+   "conf": "baja",
+   "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
+   "note": "Carne exportada US$7,100/t (ene–oct 2026, BCN vía La Prensa) × ~37% de carne deshuesada por kg en pie (supuesto) × 36.6243 = ~C$96.2/kg en pie de valor bruto, antes de costos de planta y margen."
+  }
+ ],
+ "milk": [],
+ "milk_hook": "Sin precio reciente de la pichinga en ninguna región. R: repórtalo con el botón \"Reportar precio\" y lo uso ese mismo día.",
+ "inspector": {
+  "date": "2026-12-17",
+  "status": "revisado por subagente independiente",
+  "checks": [
+   "BAGSA, MIFIC, ProFarmer, Brownfield, DTN, Confidencial, La Prensa, Bolsagro, Citrus: cifras coinciden",
+   "conversiones y variaciones recalculadas",
+   "JSON válido"
+  ],
+  "fixes": [
+   "prev de maíz, frijol y urea corregidos (no mezclar detalle con mayorista ni EE.UU. con Nicaragua)",
+   "textos sin sustento en mataderos retirados",
+   "traducciones completadas"
+  ],
+  "not_verified": [
+   "Disagro, CASUR, Bendecido, RAMAC y Formunica: contactos de corridas anteriores, no reabiertos hoy",
+   "contexto ganadero de corridas anteriores (salvo Infobae 4 dic) no reabierto hoy"
+  ]
+ }
+}

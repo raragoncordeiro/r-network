@@ -14,6 +14,13 @@
 - Brent settle: thelibraryestate.com daily 'Futures & Options — Market Report' cites Reuters settles. Also mlq.ai news (cites Reuters, gives Brent+WTI settles and prior-week settle) — used 2026-12-14.
 - MIFIC weekly report comes out Monday afternoon (Canal 4 ~3:45 pm): a Monday-morning run only gets the previous Monday's prices. Canal 4 7 dic: maíz 10.47, frijol rojo 31.27 'sin cambio' (conflicts with 30.47 published 30 nov — source inconsistency). Radio Nicaragua dated the same report 8 dic.
 - 2026-12-14: Bolsagro ganado page opened on retry after a WebSearch surfaced the URL; pages 58/59/60 failed (permission timeout). Chontaleña still 26 nov (no 3 or 10 dic sale posted). Bolsagro spells 'Novillos de repasto'; we keep 'de repaso' as series id.
+- ⭐ 2026-12-17: **BAGSA https://www.bagsa.net/ works** — home page table "Precios promedios a mayoristas" (MIFIC, Managua): maíz blanco and frijol rojo WHOLESALE per qq, weekly, with the previous week. Use it as the primary for maiz/frijol (the old series was retail lb × 100); MIFIC retail is only the range top. No sorghum/soy/inputs there.
+- Monday MIFIC report on time: radiolaprimerisima.com (14 dic: maíz 11.20/lb, frijol 31.93/lb).
+- Urea in Nicaragua: Confidencial 28 abr 2026 ~C$2,150/qq (fertilizer; C$1,340 before the Iran war). Nothing newer. Feed-grade: never published.
+- Fuel + BCN rate of the day: citrus.com.ni/herramientas/combustibles (INE, weekly). Beef export average: La Prensa 15 dic (BCN, ene–oct US$7,100/t) — laprensani.com fetchable now.
+- Futures when Brownfield fails: profarmer.com "After the Bell" and gx94radio.com closing prices. Compare the same contract month only.
+- When the source/market of an item changes, set prev_usd_kg from the NEW source or null: the app turns it into a % badge.
+- Encuentra24 "alimentos" category: only silage at C$160 (Carazo, unit and date not given). Old milk prices that resurface: VosTV and Confidencial, Feb 2024 (C$16.50–18/L) — not current.
 ## Supplier directory (businesses only)
 - GuiagroNicaragua, Ciudad Sandino — granos y harinas (maíz, sorgo, soya, harina de soya, maní). WhatsApp (505) 8379-4267, ventas@guiagronicaragua.com
 - Disagro Nicaragua — sal mineralizada 4/6/8%. +505 2249-1640
