@@ -39,6 +39,19 @@
 | Store bunk bed Camarote Capri matrimonial/matrimonial, black, 148 cm tall, 191 cm long (material and max load not stated) | 1 unit | C$8,900.00 | lacuracaonline.com/nicaragua | 2026-12-16 |
 | Used solid-cedar bed, double + single + drawer (asking price) | 1 unit | C$35,000 | encuentra24.com listing | 2026-12-16 |
 | Prodex AD10 insulation, 10 mm foam, aluminium both faces, 1.22 × 20 m | 1 roll (24.4 m²) | C$7,360.00 (≈ C$302/m², own math) | sinsa.com.ni | 2026-12-16 |
+| Cement 42.5 kg, reference range | bag | C$300–380 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
+| Cement 42.5 kg Canal / Holcim Fuerte | bag | C$365 / C$372 | materialesdeconstruccionelcubano.com, Tipitapa | 2026-12-17 |
+| Block 6 in, reference / ex-plant incl. IVA | 1 unit | C$18–28 / C$21–30 | lovendoaqui.com reference ranges (updated 2026-11-12); arcon.com.ni (2026-11-14) | 2026-12-17 |
+| Block 6 in / 4 in standard | 1 unit | C$36 / C$34 (C$32 / C$30 from 100) | materialesdeconstruccionelcubano.com, Tipitapa | 2026-12-17 |
+| Block 4 in, reference | 1 unit | C$14–22 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
+| Rebar 3/8 in, reference (length not stated) | 1 unit | C$85–120 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
+| Rebar 3/8 in × 6 m grade 40 / 1/2 in × 6 m grade 60 | 1 unit | C$215 / C$385 | materialesdeconstruccionelcubano.com, Tipitapa | 2026-12-17 |
+| Sand, reference / Motastepe (sold out) | m³ | C$600–1,000 / C$1,650 | lovendoaqui.com reference ranges (updated 2026-11-12); materialesdeconstruccionelcubano.com, Tipitapa | 2026-12-17 |
+| Gravel, reference / 3/4 in | m³ | C$800–1,300 / C$1,890 | lovendoaqui.com reference ranges (updated 2026-11-12); materialesdeconstruccionelcubano.com, Tipitapa | 2026-12-17 |
+| Corrugated zinc sheet 12 ft, reference | 1 sheet | C$380–520 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
+| Ceramic floor tile, reference | m² | C$200–650 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
+| Minimum wage, construction sector (from 2026-03-01) | month | C$13,848.23 (≈ C$533/day at ÷26, own math) | laprensani.com 2026-03-05 | 2026-12-17 |
+| 2.4 m block bench, materials (derived) | 1 bench | C$2,300–4,450 (estimate from the prices above) | own calc, lesson 2026-12-17 | 2026-12-17 |
 | Exchange rate (app setting) | C$ per US$ | 36.62 | R∞ app default | 2026-12-01 |
 
 To find (2026-12-04: searched piedra cantera / bolón / cemento prices — Encuentra24, Facebook Marketplace and La Prensa (materials index articles 2026-07-15, 2026-11-20) not reachable from the run; reference only: US field stone 'as little as $20/ton' (masonrymagazine.com 2018), 4-ft dry wall ≈ 1,000 lb stone per linear foot ≈ 1.5 t/m (finehomebuilding.com). Still to find: piedra cantera per unit, piedra bolón per m³/viaje, crushed stone (piedra triturada) per m³, 4-in perforated pipe. Searched 2026-12-01, no reliable public price found yet): heartwood teak vs cedro per pulgada, guanacaste/cenízaro slabs; also cement bag, zinc roofing sheet, cedro/laurel per board-foot (pulgada), lime bag, clay roof tile, day labor (albañil, ayudante, carpintero) — Chinandega and Caribbean side.
@@ -56,3 +69,5 @@ Still to find (2026-12-14): shelf brackets (escuadras) and concrete screws in Ni
 Still to find (2026-12-15): polyester hammock cord, outdoor acrylic/olefin fabric, vinyl mesh and quick-dry foam in Nicaragua (SINSA search returned only category pages).
 
 Still to find (2026-12-16): dry hardwood posts and rails per piece, galvanized bolts with washers, carpenter day rate, single (unipersonal) metal bunk price (La Curacao and Tropigas category pages don't show products to the run).
+
+Found 2026-12-17: block, rebar, sand, gravel, zinc and tile prices (above). Still to find: thinset and grout price, soft sealant, real mason day rate in Chinandega and La Cruz, transport to La Cruz.
