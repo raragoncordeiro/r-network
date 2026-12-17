@@ -13,7 +13,7 @@
    "region": "Brazil – Minas Gerais and Paraná",
    "climate": "tropical",
    "topic": "animal health (reproductive vaccines)",
-   "finding": "Four randomised trials in commercial Brazilian dairy herds, fixed-time AI, one vaccine against IBR, BVD and 5 leptospira types (CattleMaster 4+L5). Exp 2, Gir×Holstein, 28 herds, 153 vs 134 cows, two doses 41 and 11 days BEFORE AI: pregnant at day 71 47.8 vs 34.4% (P=0.03). Exp 3, Holstein, 17 herds, 859 vs 821 cows, two doses before AI: pregnant at day 60 33.6 vs 27.5% (P=0.01). Exp 1, first dose only 11 days before AI and the second 30 days after: pregnancy 37.7 vs 33.3% (NS), but pregnancy loss 6.9 vs 16.0% (P=0.03). Exp 4, herds already vaccinated, one booster: 34.0 vs 33.5% (NS). Contrast: Ferreira 2018, 765 Nelore cows on one farm in Mato Grosso do Sul, found no significant effect; neither did a 76-cow INIFAP poster (Veracruz). Meta-analysis (Newcomer 2015, abstract, BVD only, 46 studies): abortions about 45% lower, pregnancy about 5% higher.",
+   "finding": "Four randomised trials in commercial Brazilian dairy herds, timed AI (Exp 3: timed AI or after detected heat), one vaccine against IBR, BVD and 5 leptospira types (CattleMaster 4+L5). Exp 2, Gir×Holstein, 28 herds, 153 vs 134 cows, two doses 41 and 11 days BEFORE AI: pregnant at day 71 47.8 vs 34.4% (P=0.03). Exp 3, Holstein, 17 herds, 859 vs 821 cows, two doses 14 days apart, the second 15–135 days before AI: pregnant at day 60 33.6 vs 27.5% (P=0.01). Exp 1, first dose only 11 days before AI and the second 30 days after: pregnancy 37.7 vs 33.3% (NS), but pregnancy loss 6.9 vs 16.0% (P=0.03). Exp 4, herds already vaccinated, one booster: 34.0 vs 33.5% (NS). Contrast: Ferreira 2018, 765 Nelore cows on one farm in Mato Grosso do Sul, found no significant effect; neither did a 76-cow INIFAP poster (Veracruz). Meta-analysis (Newcomer 2015, abstract, BVD only, 46 studies): abortions about 45% lower, pregnancy about 5% higher.",
    "simple": "Dairy cows given both vaccine doses before insemination got pregnant more: 48 vs 34 of 100 in Gir×Holstein, 34 vs 28 in Holstein. In herds already vaccinated, one more booster added nothing. Timing and herd history decide whether it pays.",
    "analogy": "It's like curing concrete before loading it: the protection must be finished before the weight (the pregnancy) arrives.",
    "chart": {
@@ -35,11 +35,11 @@
     "finca": "Before buying vaccine, have the vet sample open and aborting cows at both farms: lepto, IBR, BVD, plus brucellosis.",
     "dairy": "For dairy crosses under AI: first dose about 6 weeks before, second about 11 days before. Plan on +6 points, not +13.",
     "broker": "",
-    "msc": "The same vaccine worked in Gir×Holstein and did nothing in Nelore on one farm: dose timing, breed and herd exposure are mixed together."
+    "msc": "A vaccine against the same diseases worked in Gir×Holstein and showed no significant effect in Nelore on one farm: dose timing, breed and herd exposure are mixed together."
    },
    "links": [
     "Adds to Martínez 2021 (Veracruz): there an open cow cost about US$1,327 a year, so a few extra pregnancies can pay for the vaccine.",
-    "Clashes with Ferreira 2018 (Nelore, no significant effect), where the first dose came with the AI program, not weeks before."
+    "Clashes with Ferreira 2018 (Nelore, no significant effect), where, at least in its second experiment, the first dose came on day 0 of the AI program, not weeks before."
    ],
    "quiz": [
     {
@@ -74,7 +74,7 @@
     "input": "Two doses of IBR + BVD + lepto vaccine, both finished before breeding",
     "result": "+13 points pregnant per AI in Gir×Holstein (47.8 vs 34.4%); +6 in Holstein (33.6 vs 27.5%)",
     "cost": "Not in the paper. Estimate US$3–6 per cow for two doses, before handling ≈ US$49–98 per extra pregnancy at +6 points (derived)",
-    "confidence": "medium — randomised and many herds, but the result depends on the schedule, and a Nelore trial found nothing"
+    "confidence": "medium — randomised and many herds, but the result depends on the schedule, and a Nelore trial found no significant effect"
    },
    "nicaragua": {
     "fit": "Test",
@@ -166,7 +166,7 @@
     "why": "Aposentillo: 1:25 with examined bulls and two or more per group. La Cruz: mud and broken ground make it harder for a bull to find cows, so don't go past 25 without testing. 1:40 only as a trial."
    },
    "evidence": "C",
-   "caveat": "Skeptic: 'no difference' here means too few cows to tell; a 10-point loss is not ruled out. One bad bull alone at 1:40 can leave 40 cows open. With net replacement cost only, a drop of about 2 points in calves could erase the saving (estimate).",
+   "caveat": "Skeptic: 'no difference' here means too few cows to tell; a 10-point loss is not ruled out. One bad bull alone at 1:40 can leave 40 cows open. With net replacement cost only, losing about 4 calves per 100 cows (paper's prices) would erase the saving (derived), about the gap seen here.",
    "transfer": "medium",
    "trial": "Examine every bull 60 days before the season (scrotum, semen, legs). One group of 50 cows with 2 approved bulls, another with your usual ratio; palpate 60 days after removing bulls. Compare % pregnant and bull cost per calf."
   },
@@ -311,7 +311,7 @@
    "hook": "Hola R, dos dosis de vacuna IBR-DVB-lepto antes de inseminar llevaron a las vacas Gir×Holstein de 34 a 48 preñadas por cada 100 (Holstein: de 28 a 34), pero un refuerzo en hatos ya vacunados no sumó nada: analiza primero tus vacas vacías. Además: 25 vacas por toro en vez de 10 baja cerca de 60% el costo de toro por ternero si los toros pasan el examen, y 70% más vacas por hectárea dieron solo 9% más ternero.",
    "papers": [
     {
-     "finding": "Cuatro ensayos al azar en lecherías comerciales de Brasil, con inseminación a tiempo fijo (IATF) y una vacuna contra IBR, DVB y 5 tipos de leptospira (CattleMaster 4+L5). Exp. 2, Gir×Holstein, 28 hatos, 153 vs 134 vacas, dos dosis 41 y 11 días ANTES de inseminar: preñadas al día 71 47,8 vs 34,4% (P=0,03). Exp. 3, Holstein, 17 hatos, 859 vs 821 vacas, dos dosis antes: preñadas al día 60 33,6 vs 27,5% (P=0,01). Exp. 1, primera dosis solo 11 días antes y la segunda 30 días después: preñez 37,7 vs 33,3% (NS), pero pérdida de preñez 6,9 vs 16,0% (P=0,03). Exp. 4, hatos ya vacunados, un refuerzo: 34,0 vs 33,5% (NS). En contra: Ferreira 2018, 765 vacas Nelore en una finca de Mato Grosso do Sul, sin efecto significativo; tampoco un cartel de INIFAP con 76 vacas (Veracruz). Metaanálisis (Newcomer 2015, resumen, solo DVB, 46 estudios): cerca de 45% menos abortos y cerca de 5% más preñez.",
+     "finding": "Cuatro ensayos al azar en lecherías comerciales de Brasil, con inseminación a tiempo fijo, IATF (Exp. 3: IATF o tras celo detectado) y una vacuna contra IBR, DVB y 5 tipos de leptospira (CattleMaster 4+L5). Exp. 2, Gir×Holstein, 28 hatos, 153 vs 134 vacas, dos dosis 41 y 11 días ANTES de inseminar: preñadas al día 71 47,8 vs 34,4% (P=0,03). Exp. 3, Holstein, 17 hatos, 859 vs 821 vacas, dos dosis con 14 días entre ellas, la segunda 15–135 días antes de inseminar: preñadas al día 60 33,6 vs 27,5% (P=0,01). Exp. 1, primera dosis solo 11 días antes y la segunda 30 días después: preñez 37,7 vs 33,3% (NS), pero pérdida de preñez 6,9 vs 16,0% (P=0,03). Exp. 4, hatos ya vacunados, un refuerzo: 34,0 vs 33,5% (NS). En contra: Ferreira 2018, 765 vacas Nelore en una finca de Mato Grosso do Sul, sin efecto significativo; tampoco un cartel de INIFAP con 76 vacas (Veracruz). Metaanálisis (Newcomer 2015, resumen, solo DVB, 46 estudios): cerca de 45% menos abortos y cerca de 5% más preñez.",
      "simple": "Las vacas lecheras con las dos dosis antes de inseminar se preñaron más: 48 vs 34 de cada 100 en Gir×Holstein, 34 vs 28 en Holstein. En hatos ya vacunados, otro refuerzo no sumó nada. La fecha y la historia del hato deciden si paga.",
      "analogy": "Es como curar el concreto antes de cargarlo: la protección tiene que estar lista antes de que llegue el peso (la preñez).",
      "chart": {
@@ -325,11 +325,11 @@
       "finca": "Antes de comprar vacuna, que el veterinario muestree vacas vacías y abortadas en las dos fincas: lepto, IBR, DVB y también brucelosis.",
       "dairy": "Cruces lecheros con inseminación: primera dosis unas 6 semanas antes, segunda unos 11 días antes. Calcula con +6 puntos, no +13.",
       "broker": "",
-      "msc": "La misma vacuna sirvió en Gir×Holstein y no hizo nada en Nelore en una finca: fecha de dosis, raza y exposición están mezcladas."
+      "msc": "Una vacuna contra las mismas enfermedades sirvió en Gir×Holstein y no mostró efecto significativo en Nelore en una finca: fecha de dosis, raza y exposición están mezcladas."
      },
      "links": [
       "Suma a Martínez 2021 (Veracruz): allí una vaca vacía costó cerca de US$1.327 al año, así que pocas preñeces extra pueden pagar la vacuna.",
-      "Choca con Ferreira 2018 (Nelore, sin efecto significativo), donde la primera dosis fue junto con el programa de IATF, no semanas antes."
+      "Choca con Ferreira 2018 (Nelore, sin efecto significativo), donde, al menos en su segundo experimento, la primera dosis fue el día 0 del programa de IATF, no semanas antes."
      ],
      "quiz": [
       {
@@ -364,7 +364,7 @@
       "input": "Dos dosis de vacuna IBR + DVB + lepto, ambas terminadas antes de la monta o inseminación",
       "result": "+13 puntos de preñez por inseminación en Gir×Holstein (47,8 vs 34,4%); +6 en Holstein (33,6 vs 27,5%)",
       "cost": "No está en el paper. Estimado US$3–6 por vaca por dos dosis, sin contar el manejo ≈ US$49–98 por preñez extra con +6 puntos (derivado)",
-      "confidence": "media — al azar y en muchos hatos, pero el resultado depende del calendario, y un ensayo en Nelore no encontró nada"
+      "confidence": "media — al azar y en muchos hatos, pero el resultado depende del calendario, y un ensayo en Nelore no halló efecto significativo"
      },
      "nicaragua": {
       "why": "Donde mejor encaja: cruces lecheros con inseminación. La Cruz, con agua por todos lados, puede tener más lepto (es suposición nuestra: mídelo). En Brahman con toros la ganancia no está probada. Allí cuestan más dos manejos y la cadena de frío."
@@ -432,7 +432,7 @@
      "nicaragua": {
       "why": "Aposentillo: 1:25 con toros examinados y dos o más por grupo. La Cruz: el lodo y el terreno quebrado dificultan que el toro encuentre a las vacas; no pases de 25 sin probar. 1:40 solo como ensayo."
      },
-     "caveat": "The Skeptic: aquí 'sin diferencia' significa muy pocas vacas para saberlo; no se descarta perder 10 puntos. Un toro malo, solo, con 40 vacas puede dejar 40 vacías. Contando solo el reemplazo neto, perder unos 2 puntos de terneros borraría el ahorro (estimado).",
+     "caveat": "The Skeptic: aquí 'sin diferencia' significa muy pocas vacas para saberlo; no se descarta perder 10 puntos. Un toro malo, solo, con 40 vacas puede dejar 40 vacías. Contando solo el reemplazo neto, perder unos 4 terneros por cada 100 vacas (precios del paper) borraría el ahorro (derivado): casi la diferencia vista aquí.",
      "trial": "Examina cada toro 60 días antes de la temporada (escroto, semen, patas). Un grupo de 50 vacas con 2 toros aprobados y otro con tu relación de siempre; palpa 60 días después de sacar los toros. Compara % de preñez y costo de toro por ternero."
     },
     {
@@ -524,7 +524,7 @@
    "hook": "Olá R, duas doses de vacina IBR-BVD-lepto antes da inseminação levaram as vacas Gir×Holandês de 34 para 48 prenhes por 100 (Holandês: de 28 para 34), mas um reforço em rebanhos já vacinados não somou nada: examine primeiro suas vacas vazias. Além disso: 25 vacas por touro em vez de 10 reduz cerca de 60% o custo de touro por bezerro se os touros passam no exame, e 70% mais vacas por hectare deram só 9% mais bezerro.",
    "papers": [
     {
-     "finding": "Quatro ensaios aleatorizados em rebanhos leiteiros comerciais do Brasil, com IATF e uma vacina contra IBR, BVD e 5 tipos de leptospira (CattleMaster 4+L5). Exp. 2, Gir×Holandês, 28 rebanhos, 153 vs 134 vacas, duas doses 41 e 11 dias ANTES da IA: prenhes no dia 71 47,8 vs 34,4% (P=0,03). Exp. 3, Holandês, 17 rebanhos, 859 vs 821 vacas, duas doses antes: prenhes no dia 60 33,6 vs 27,5% (P=0,01). Exp. 1, primeira dose só 11 dias antes e a segunda 30 dias depois: prenhez 37,7 vs 33,3% (NS), mas perda de prenhez 6,9 vs 16,0% (P=0,03). Exp. 4, rebanhos já vacinados, um reforço: 34,0 vs 33,5% (NS). Contra: Ferreira 2018, 765 vacas Nelore em uma fazenda de Mato Grosso do Sul, sem efeito significativo; nem um pôster do INIFAP com 76 vacas (Veracruz). Meta-análise (Newcomer 2015, resumo, só BVD, 46 estudos): cerca de 45% menos abortos e cerca de 5% mais prenhez.",
+     "finding": "Quatro ensaios aleatorizados em rebanhos leiteiros comerciais do Brasil, com IATF (Exp. 3: IATF ou após cio detectado) e uma vacina contra IBR, BVD e 5 tipos de leptospira (CattleMaster 4+L5). Exp. 2, Gir×Holandês, 28 rebanhos, 153 vs 134 vacas, duas doses 41 e 11 dias ANTES da IA: prenhes no dia 71 47,8 vs 34,4% (P=0,03). Exp. 3, Holandês, 17 rebanhos, 859 vs 821 vacas, duas doses com 14 dias entre elas, a segunda 15–135 dias antes da IA: prenhes no dia 60 33,6 vs 27,5% (P=0,01). Exp. 1, primeira dose só 11 dias antes e a segunda 30 dias depois: prenhez 37,7 vs 33,3% (NS), mas perda de prenhez 6,9 vs 16,0% (P=0,03). Exp. 4, rebanhos já vacinados, um reforço: 34,0 vs 33,5% (NS). Contra: Ferreira 2018, 765 vacas Nelore em uma fazenda de Mato Grosso do Sul, sem efeito significativo; nem um pôster do INIFAP com 76 vacas (Veracruz). Meta-análise (Newcomer 2015, resumo, só BVD, 46 estudos): cerca de 45% menos abortos e cerca de 5% mais prenhez.",
      "simple": "Vacas leiteiras com as duas doses antes da inseminação emprenharam mais: 48 vs 34 de cada 100 em Gir×Holandês, 34 vs 28 em Holandês. Em rebanhos já vacinados, mais um reforço não somou nada. A data e o histórico do rebanho decidem se paga.",
      "analogy": "É como curar o concreto antes de carregar: a proteção precisa estar pronta antes de chegar o peso (a prenhez).",
      "chart": {
@@ -538,11 +538,11 @@
       "finca": "Antes de comprar vacina, peça ao veterinário amostras de vacas vazias e que abortaram nas duas fazendas: lepto, IBR, BVD e também brucelose.",
       "dairy": "Cruzadas leiteiras com IA: primeira dose umas 6 semanas antes, segunda uns 11 dias antes. Calcule com +6 pontos, não +13.",
       "broker": "",
-      "msc": "A mesma vacina funcionou em Gir×Holandês e não fez nada em Nelore em uma fazenda: data da dose, raça e exposição estão misturadas."
+      "msc": "Uma vacina contra as mesmas doenças funcionou em Gir×Holandês e não mostrou efeito significativo em Nelore em uma fazenda: data da dose, raça e exposição estão misturadas."
      },
      "links": [
       "Soma a Martínez 2021 (Veracruz): lá uma vaca vazia custou cerca de US$1.327 por ano, então poucas prenhezes extras podem pagar a vacina.",
-      "Choca com Ferreira 2018 (Nelore, sem efeito significativo), onde a primeira dose foi junto com o programa de IATF, não semanas antes."
+      "Choca com Ferreira 2018 (Nelore, sem efeito significativo), onde, ao menos no segundo experimento, a primeira dose foi no dia 0 do programa de IATF, não semanas antes."
      ],
      "quiz": [
       {
@@ -577,7 +577,7 @@
       "input": "Duas doses de vacina IBR + BVD + lepto, ambas concluídas antes da monta ou IA",
       "result": "+13 pontos de prenhez por IA em Gir×Holandês (47,8 vs 34,4%); +6 em Holandês (33,6 vs 27,5%)",
       "cost": "Não está no paper. Estimativa US$3–6 por vaca por duas doses, sem contar o manejo ≈ US$49–98 por prenhez extra com +6 pontos (derivado)",
-      "confidence": "média — aleatorizado e em muitos rebanhos, mas o resultado depende do calendário, e um ensaio em Nelore não achou nada"
+      "confidence": "média — aleatorizado e em muitos rebanhos, mas o resultado depende do calendário, e um ensaio em Nelore não achou efeito significativo"
      },
      "nicaragua": {
       "why": "Onde melhor encaixa: cruzadas leiteiras com IA. La Cruz, com água por todo lado, pode ter mais lepto (suposição nossa: meça). Em Brahman com touros o ganho não está provado. Lá são mais difíceis dois manejos e a cadeia de frio."
@@ -645,7 +645,7 @@
      "nicaragua": {
       "why": "Aposentillo: 1:25 com touros examinados e dois ou mais por grupo. La Cruz: lama e terreno quebrado dificultam o touro achar as vacas; não passe de 25 sem testar. 1:40 só como ensaio."
      },
-     "caveat": "The Skeptic: aqui 'sem diferença' significa poucas vacas para saber; não se descarta perder 10 pontos. Um touro ruim, sozinho, com 40 vacas pode deixar 40 vazias. Contando só a reposição líquida, perder uns 2 pontos de bezerros apagaria a economia (estimativa).",
+     "caveat": "The Skeptic: aqui 'sem diferença' significa poucas vacas para saber; não se descarta perder 10 pontos. Um touro ruim, sozinho, com 40 vacas pode deixar 40 vazias. Contando só a reposição líquida, perder uns 4 bezerros por 100 vacas (preços do paper) apagaria a economia (derivado): quase a diferença vista aqui.",
      "trial": "Examine cada touro 60 dias antes da estação (escroto, sêmen, aprumos). Um grupo de 50 vacas com 2 touros aprovados e outro com a sua proporção de sempre; palpe 60 dias depois de tirar os touros. Compare % de prenhez e custo de touro por bezerro."
     },
     {
