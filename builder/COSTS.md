@@ -49,6 +49,7 @@
 | Sand, reference / Motastepe (sold out) | m³ | C$600–1,000 / C$1,650 | lovendoaqui.com reference ranges (updated 2026-11-12); materialesdeconstruccionelcubano.com, Tipitapa | 2026-12-17 |
 | Gravel, reference / 3/4 in | m³ | C$800–1,300 / C$1,890 | lovendoaqui.com reference ranges (updated 2026-11-12); materialesdeconstruccionelcubano.com, Tipitapa | 2026-12-17 |
 | Corrugated zinc sheet 12 ft, reference | 1 sheet | C$380–520 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
+| Corrugated zinc C26 12 ft, 0.45 mm (Multiperfiles), SINSA | 1 sheet | no price shown (out of stock) | sinsa.com.ni/zinc-corrugado-met-c26-12-pies-045mm-126394789/p | 2026-12-18 |
 | Ceramic floor tile, reference | m² | C$200–650 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
 | Minimum wage, construction sector (from 2026-03-01) | month | C$13,848.23 (≈ C$533/day at ÷26, own math) | laprensani.com 2026-03-05 | 2026-12-17 |
 | 2.4 m block bench, materials (derived) | 1 bench | C$2,300–4,450 (estimate from the prices above) | own calc, lesson 2026-12-17 | 2026-12-17 |
@@ -71,3 +72,5 @@ Still to find (2026-12-15): polyester hammock cord, outdoor acrylic/olefin fabri
 Still to find (2026-12-16): dry hardwood posts and rails per piece, galvanized bolts with washers, carpenter day rate, single (unipersonal) metal bunk price (La Curacao and Tropigas category pages don't show products to the run).
 
 Found 2026-12-17: block, rebar, sand, gravel, zinc and tile prices (above). Still to find: thinset and grout price, soft sealant, real mason day rate in Chinandega and La Cruz, transport to La Cruz.
+
+Still to find (2026-12-18): roofing self-drilling screws with washer (per 100), hurricane straps, C-purlins; SINSA zinc category renders by JavaScript (221 products, filter range C$354–2,416) so per-gauge prices were not readable. Ternium sheet thicknesses by 'calibre' (for buying by mm): 26 = 0.38–0.46, 28 = 0.31, '28mm' (cal. 30) = 0.23, '28mm Com' (cal. 33) = 0.18, 24 = 0.53–0.56 mm (Ternium Nicaragua catalog).

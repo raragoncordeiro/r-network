@@ -1,0 +1,675 @@
+{
+ "id": "2026-12-18",
+ "date": "2026-12-18",
+ "week": 4,
+ "theme": "Roofs & ventilation",
+ "title": "Pitch it 25–30° and screw it on the crest: the zinc roof that sheds Caribbean rain and stays on",
+ "hook": "Hey Ricardo, the cheapest upgrade to a zinc roof in Nicaragua is geometry and screws: 25–30° instead of the 20% minimum on the label, a hip roof, and screws with washers on the crest, doubled at eaves and ridge. That's 2–4 extra sheets per house; the roof that blows off costs all ~28 (our math: 66 m² of sheet ÷ 2.34 m² per sheet).",
+ "hotspots": [
+  "roof-pitch",
+  "roofing",
+  "roof-frame"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "The 20% on the zinc label is the floor, not the target",
+   "text": "Ternium, one of the big makers of the zinc sold in Nicaragua, sets 20% as the minimum pitch for its corrugated Zintro sheet. That is about 11°. Go flatter and their catalog says water gets into the roof. They also ask for a 20 cm lap where one sheet covers the next.\n\nThat number is about rain, not wind. And your Caribbean side gets a lot of rain: the Caribbean lowlands take 2,500–6,500 mm a year, the wettest part of Central America. The Pacific side gets far less: about 1,000–1,500 mm on the western highland slopes, and the Pacific lowlands are described only as 'considerably less' than the Caribbean.\n\nThe old FAO farm-building rule says the same thing: steeper is safer. Corrugated sheet at 12° needs 150 mm end laps; at 18°, 100 mm is enough.\n\nSo the label tells you where leaks start. It doesn't tell you where hurricanes stop.",
+   "sources": [
+    {
+     "t": "Ternium — Nicaragua roofing catalog (Zintro TO-70: 20% minimum pitch, 20 cm lap, gauges in mm, screws for 200 km/h)",
+     "u": "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+    },
+    {
+     "t": "Country Studies (Library of Congress) — Nicaragua climate: Caribbean lowlands 2,500–6,500 mm a year",
+     "u": "https://countrystudies.us/nicaragua/21.htm"
+    },
+    {
+     "t": "FAO Farm Structures — corrugated sheet: 12° with 150 mm laps, 18° with 100 mm",
+     "u": "https://www.fao.org/4/s1250e/S1250E0l.htm"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Build it at 25–30°: two to four more sheets buy you a roof that wind pushes on less",
+   "text": "Every serious source after the big Caribbean storms lands on the same number. French researchers (CSTB) found a 30° slope had the lowest wind pressures. The Jamaica Gleaner's 2024 guide says 30° is optimal, under 20° is prone to uplift and over 35° takes more wind force. The French government's post-Irma guide for Saint-Martin: under 20° means a high risk of blow-off; aim for about 30°, small overhangs, four slopes. PAHO's hurricane guide asks for at least 20° on gables and 22.6° on hips.\n\nAnd make it a hip roof (four slopes). Peak wind pressures can be up to 50% lower on a hip than on a gable. A hip also gets rid of the tall block triangle at each end of a gable: on a 6 m wide house, a 30° gable leaves a wall point about 1.7 m high, which is a classic earthquake and hurricane casualty (our math).\n\nWhat does it cost? Roof area grows with 1/cos of the angle. Going from 11° to 25° adds about 8% of sheet; to 30°, about 13% (our math). On a 60 m² worker-house roof that is 2–4 extra 12-ft sheets, about C$760–2,080 at C$380–520 each. Rafters get a bit longer too.",
+   "roi": {
+    "cost": "About C$760–2,080 in extra sheet per 60 m² roof (own math from reference prices), plus slightly longer rafters and hip work (estimate)",
+    "result": "A roof in the pitch band where wind pressures were lowest in tests, and that sheds Caribbean rain fast",
+    "avoid": "Leaks at laps on flat roofs, and the under-20° blow-off risk the Irma guide warns about",
+    "standout": 2,
+    "verdict": "Always do it: 25° on the Pacific, 25–30° hip on the Caribbean side"
+   },
+   "sources": [
+    {
+     "t": "JLC 2009 — storm-resistant building shapes (30° slope had the lowest wind pressures; overhangs ≤50 cm)",
+     "u": "https://www.jlconline.com/projects/disaster-resistant-building/experts-advocate-storm-resistant-building-shapes_o/"
+    },
+    {
+     "t": "Jamaica Gleaner 2024 — Stormproof your roof (30° optimal; under 20° prone to uplift; 450–600 mm rafters)",
+     "u": "https://past.jamaica-gleaner.com/article/lead-stories/20240722/stormproof-your-roof"
+    },
+    {
+     "t": "DEAL Guadeloupe 2018 — good-practice guide after Hurricane Irma (under 20° high blow-off risk; ~30°, small overhangs, four slopes)",
+     "u": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/gp-guide_de_bonnes_pratiques_irmav03_24.05.2018_eng_bd.pdf"
+    },
+    {
+     "t": "PAHO 2022 — Category 5 hurricane-resisting buildings (gable ≥20°, hip ≥22.6°)",
+     "u": "https://paho.org/sites/default/files/2022-07/category5-hurricane-resistingbuildings-en-2022.pdf"
+    },
+    {
+     "t": "PNNL Building America — hip vs gable roof (peak pressures up to 50% lower on hips)",
+     "u": "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof"
+    },
+    {
+     "t": "LoVendoAqui — Nicaragua material prices 2026 (12-ft zinc sheet C$380–520, reference)",
+     "u": "https://www.lovendoaqui.com/blog/precios-materiales-construccion-nicaragua-2026"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Screws, not nails: on the crest, every crest at the edges, purlins at 60 cm",
+   "text": "After Hurricane Melissa (2025), structural engineer David Goldson told the Gleaner that in most photos from Black River the roof sheeting went and the frames stayed. His view: zinc nails only hold to about a Category 2 storm, so replace them with screws. That is one engineer's view, but every guide we read agrees on screws.\n\nHere is the pattern, from four sources that agree closely:\n• Screws with a sealing washer. Ternium designs its fixing for 200 km/h winds with a self-drilling screw and a neoprene washer: 4 screws per purlin per sheet.\n• On the crest of the wave. The Sint Maarten engineer after Irma: screws on top of the wave, at least 3 cm into the wood, at most 25 cm apart in the field and 12.5 cm at roof edges. He saw screws and small washers pulled straight through where crews fixed the flat part.\n• Tighter at the edges. The OAS minimum-standards checklist: a fixing in every corrugation at eave and ridge, every second one elsewhere. (An older OAS slide for 26-gauge sheet allows every 2nd at edges and every 3rd in the field; we take the stricter rule, which also matches the 12.5 cm edge spacing.)\n• Close purlins. OAS: purlins and rafters at most 2 ft (61 cm) apart.\n\nThe washer should seal, not be crushed (PNNL). A crushed crest is a dent where the sheet tears first.",
+   "roi": {
+    "cost": "About 30–40 screws per 12-ft sheet instead of ~12 nails (both estimates): roughly C$2,500–5,000 more per 60 m² roof (estimate; we found no Nicaraguan screw price yet)",
+    "result": "Sheets that stay on the frame. Ternium rates its screw pattern for 200 km/h",
+    "avoid": "Losing about 28 sheets, C$10,600–14,600 at reference prices (own math), plus everything under them getting soaked",
+    "standout": 3,
+    "verdict": "Do it on every roof, worker houses included"
+   },
+   "sources": [
+    {
+     "t": "Jamaica Gleaner 2025 — after Hurricane Melissa: replace zinc nails with screws",
+     "u": "https://jamaica-gleaner.com/article/business/20251203/zinc-still-roofing-material-choice-storm-victims-restore-homes"
+    },
+    {
+     "t": "Ternium — Nicaragua roofing catalog (Zintro TO-70: 20% minimum pitch, 20 cm lap, gauges in mm, screws for 200 km/h)",
+     "u": "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+    },
+    {
+     "t": "The Daily Herald (Sint Maarten) 2017 — hurricane-resistant metal sheeting roofs (screws on the crest, 25 cm / 12.5 cm)",
+     "u": "https://thedailyherald.sx/supplements/weekender/hurricane-resistant-metal-sheeting-roofs"
+    },
+    {
+     "t": "OAS Caribbean Disaster Mitigation — galvanized sheets: 24 gauge recommended; fixings every 2nd corrugation at eaves and ridge",
+     "u": "https://oas.org/cdmp/document/connect/tsld017.htm"
+    },
+    {
+     "t": "OAS Caribbean Disaster Mitigation — screws or nails with large washers; every corrugation near eaves and ridge",
+     "u": "https://oas.org/cdmp/document/connect/tsld020.htm"
+    },
+    {
+     "t": "OAS — minimum standards checklist (22–30° slope, purlins ≤2 ft, never thinner than 26 gauge)",
+     "u": "https://www.oas.org/cdmp/document/toolkit/minstds.htm"
+    },
+    {
+     "t": "PNNL Building America — metal roofs (gasketed screws; washer seals but is not crushed; stainless within ~900 m of salt water)",
+     "u": "https://basc.pnnl.gov/resource-guides/metal-roofs"
+    },
+    {
+     "t": "LoVendoAqui — Nicaragua material prices 2026 (12-ft zinc sheet C$380–520, reference)",
+     "u": "https://www.lovendoaqui.com/blog/precios-materiales-construccion-nicaragua-2026"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "The 'calibre' trap: a sheet sold as 28 can be 0.18 mm",
+   "text": "In Nicaragua, gauge numbers lie. Ternium's own catalog lists corrugated sheet as '26' at 0.38–0.46 mm, '28' at 0.31 mm, '28mm (calibre 30)' at 0.23 mm and '28mm Com' (calibre 33) at just 0.18 mm. Same name on the invoice, less than half the steel.\n\nThe Caribbean guides ask for much more. OAS recommends 24 gauge (Ternium's 24 is 0.53–0.56 mm) and never thinner than 26. The Sint Maarten engineer wants at least 0.75 mm, because thin sheets are 'too flexible'.\n\nFix: buy by measured millimetres. Take a C$300 caliper (estimate) to the yard and reject anything under 0.40 mm for houses (our working rule). Near the sea, ask for aluminium-zinc (Zintro Alum, AZ50: 55% aluminium) or painted sheet instead of plain galvanized; Ternium's plain galvanized comes with 100–180 g/m² of zinc (G33–G60).\n\nSecond mistake: storing sheets on the ground. Ternium says store them roofed, dry, ventilated, on pallets, and not for long. Brush the drill filings off the same day, or they rust spots into the coating.",
+   "sources": [
+    {
+     "t": "Ternium — Nicaragua roofing catalog (Zintro TO-70: 20% minimum pitch, 20 cm lap, gauges in mm, screws for 200 km/h)",
+     "u": "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+    },
+    {
+     "t": "Ternium — good practice for roof installation (coatings G33–G60, AZ50; galvanized screws with washers)",
+     "u": "https://amcen.ternium.com/media/d21jk21n/buenas-prácticas-supervisión-e-intalación-techos-webinar-tx-ics-abr20.pdf"
+    },
+    {
+     "t": "OAS Caribbean Disaster Mitigation — galvanized sheets: 24 gauge recommended; fixings every 2nd corrugation at eaves and ridge",
+     "u": "https://oas.org/cdmp/document/connect/tsld017.htm"
+    },
+    {
+     "t": "OAS — minimum standards checklist (22–30° slope, purlins ≤2 ft, never thinner than 26 gauge)",
+     "u": "https://www.oas.org/cdmp/document/toolkit/minstds.htm"
+    },
+    {
+     "t": "The Daily Herald (Sint Maarten) 2017 — hurricane-resistant metal sheeting roofs (screws on the crest, 25 cm / 12.5 cm)",
+     "u": "https://thedailyherald.sx/supplements/weekender/hurricane-resistant-metal-sheeting-roofs"
+    },
+    {
+     "t": "SINSA — corrugated zinc C26, 12 ft, 0.45 mm (out of stock, no price shown, read 2026-12-18)",
+     "u": "https://www.sinsa.com.ni/zinc-corrugado-met-c26-12-pies-045mm-126394789/p"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "Cuba and Sint Maarten: what poor islands learned from hurricanes",
+   "text": "Cuba (UNDP family guide): purlins no more than 1.2 m apart, a screw every three waves (228 mm), sheets lapped 1.5 waves, and the eave, 'the most vulnerable point of the roof', no more than 300 mm past the wall. The new roof is anchored with steel loops welded to the bars of a ring beam. If the house has no ring beam, they build one first.\n\nSint Maarten (after Irma, 2017): rafters every 61 cm tied to the ring beam with a continuous bar and stirrups every 20 cm; battens every 80 cm for 0.75 mm sheet, doubled near edges and ridge; overhangs over 30 cm only with engineering.\n\nWhat to steal: short eaves on the house roof, and a ring beam with anchors at every rafter. The Gleaner's engineer says the same about the chain: sheeting fails first, then framing, then walls. Your deep veranda then becomes its own lighter roof, built to fail alone. That's the next lesson.",
+   "sources": [
+    {
+     "t": "UNDP Cuba — family guide to fitting roofs (purlins ≤1.2 m, eave ≤300 mm, anchors welded to the ring beam)",
+     "u": "https://www.undp.org/sites/g/files/zskgke326/files/2022-11/Gu%C3%ADa%20familiar%20colocaci%C3%B3n%20de%20techos.pdf"
+    },
+    {
+     "t": "The Daily Herald (Sint Maarten) 2017 — hurricane-resistant metal sheeting roofs (screws on the crest, 25 cm / 12.5 cm)",
+     "u": "https://thedailyherald.sx/supplements/weekender/hurricane-resistant-metal-sheeting-roofs"
+    },
+    {
+     "t": "Jamaica Gleaner 2025 — after Hurricane Melissa: replace zinc nails with screws",
+     "u": "https://jamaica-gleaner.com/article/business/20251203/zinc-still-roofing-material-choice-storm-victims-restore-homes"
+    },
+    {
+     "t": "JLC 2009 — storm-resistant building shapes (30° slope had the lowest wind pressures; overhangs ≤50 cm)",
+     "u": "https://www.jlconline.com/projects/disaster-resistant-building/experts-advocate-storm-resistant-building-shapes_o/"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Gable roof at 25°, 0.40 mm galvanized sheet, screws with washers in the Ternium pattern (4 per purlin per sheet), purlins at 60 cm, rafters strapped to the ring beam. Fine for Pacific worker houses.",
+  "smart": "Hip roof at 25–30°, 0.43–0.46 mm aluminium-zinc or painted sheet, screws on the crest, in every crest at eaves, ridge and hips, 20 cm laps, eaves ≤50 cm. Default for every house on both sites.",
+  "premium": "Hip roof at 30° in 0.53 mm (24 gauge) painted aluminium-zinc, stainless or coated screws with EPDM washers, purlins at 50–60 cm, engineered hurricane straps, foil underlay. For the beach house and anything at La Cruz."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Use a 25° hip roof. Wind is less extreme than on the Caribbean side, but salt air eats plain galvanized sheet and cheap screws: use aluminium-zinc or painted sheet and coated or stainless screws within ~900 m of the sea (PNNL says stainless within 3,000 ft). Earthquake hazard is high in Chinandega, so a light, well-tied roof is a good thing: no gable walls of block."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Go to a 25–30° hip roof with 0.43–0.53 mm sheet, purlins at 60 cm or closer, the full screw pattern everywhere, and straps at every rafter. Rain here is 2,500–6,500 mm a year, so the 20 cm lap and the steeper pitch matter every week, not just in a hurricane. Use treated or durable purlins kept dry; termites and rot attack wet wood."
+  }
+ },
+ "safety": "Falls kill more roofers than storms: at 30° (58% slope) nobody walks the sheet. Use a roof ladder hooked over the ridge, a harness tied to the structure, and step only on purlin lines. Never work on a roof in wind or rain, or with lightning around. Sheet edges cut: gloves and long sleeves. Hurricane: the roof is only as strong as purlin-to-rafter-to-ring-beam: strap every rafter. A hip roof and anything for the beach house should be checked by an engineer (RNC-07 applies). Don't build tall block gable walls in Chinandega's earthquake zone.",
+ "steps": [
+  "Choose a hip roof (four slopes). Set the pitch: 25° on the Pacific, 25–30° on the Caribbean side. 25° = rise of 47 cm per metre; 30° = 58 cm per metre.",
+  "Tie every rafter to the ring beam with a strap or a welded steel loop before any sheet goes up.",
+  "Fix purlins at 60 cm or less, two long screws per crossing at every rafter (Sint Maarten engineer). Double them in the first row at the eave and next to the ridge and hips.",
+  "Measure the sheet with a caliper at the yard. Reject anything under 0.40 mm. Near the sea, buy aluminium-zinc or painted sheet.",
+  "Lay sheets from the eave up, against the wind side, with 20 cm end laps and the side lap as the maker says. Keep the eave overhang of the house roof at 30–50 cm.",
+  "Pre-mark the screw lines on each purlin. Screw on the crest, ≥3 cm into the wood, every crest at eaves, ridge and hips, every 2nd crest in the field (≤25 cm apart). Use a drill with a depth stop: the washer seals, the crest is not crushed.",
+  "Ridge cap and hip caps: a screw in every crest. Sweep off all filings the same day.",
+  "Final check after the first heavy rain: look up from inside in daylight for pinholes, and walk the eaves for loose screws. Re-check every year before hurricane season (June)."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Zinc roof that stays on</text><rect x=\"20\" y=\"150\" width=\"12\" height=\"50\" fill=\"#3a4a3c\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"18\" y=\"144\" width=\"16\" height=\"7\" fill=\"#555\" stroke=\"#ecebe4\" stroke-width=\"1\"/><line x1=\"6\" y1=\"200\" x2=\"200\" y2=\"200\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/><line x1=\"10.0\" y1=\"151.0\" x2=\"161.6\" y2=\"63.5\" stroke=\"#b08a5a\" stroke-width=\"4\"/><rect x=\"13.9\" y=\"141.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 16.9 147.0)\"/><rect x=\"36.4\" y=\"128.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 39.4 134.0)\"/><rect x=\"59.0\" y=\"115.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 62.0 121.0)\"/><rect x=\"81.5\" y=\"102.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 84.5 108.0)\"/><rect x=\"104.0\" y=\"89.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 107.0 95.0)\"/><rect x=\"126.5\" y=\"76.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 129.5 82.0)\"/><rect x=\"149.0\" y=\"63.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 152.0 69.0)\"/><line x1=\"1.3\" y1=\"147.9\" x2=\"93.1\" y2=\"94.9\" stroke=\"#ecebe4\" stroke-width=\"2.2\"/><line x1=\"81.0\" y1=\"101.9\" x2=\"162.4\" y2=\"54.9\" stroke=\"#ecebe4\" stroke-width=\"2.2\"/><line x1=\"85.5\" y1=\"90.5\" x2=\"66.5\" y2=\"64.5\" stroke=\"#7fb3d9\" stroke-width=\"0.8\"/><text x=\"30.5\" y=\"61.5\" fill=\"#7fb3d9\" font-size=\"8.5\">20 cm lap</text><path d=\"M 52 151 A 42 42 0 0 0 46.4 130\" stroke=\"#d9774a\" fill=\"none\" stroke-width=\"1.2\"/><line x1=\"10\" y1=\"151\" x2=\"70\" y2=\"151\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><text x=\"56\" y=\"140\" fill=\"#d9774a\" font-size=\"10\" font-weight=\"bold\">25–30°</text><text x=\"56\" y=\"164\" fill=\"#d9774a\" font-size=\"8\">not 11° (20%)</text><text x=\"112\" y=\"118\" fill=\"#d9a066\" font-size=\"8.5\">purlins ≤ 60 cm</text><text x=\"36\" y=\"188\" fill=\"#ecebe4\" font-size=\"8\">Main eave ≤ 30–50 cm</text><text x=\"36\" y=\"197\" fill=\"#b9bdb5\" font-size=\"7.5\">Strap every rafter to the ring beam</text><text x=\"120\" y=\"46\" fill=\"#6fbf73\" font-size=\"8.5\">ridge: a screw in every crest</text><rect x=\"230\" y=\"24\" width=\"124\" height=\"104\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\" rx=\"4\"/><text x=\"236\" y=\"37\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"bold\">Screw on the crest</text><path d=\"M 236 80 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0\" stroke=\"#ecebe4\" fill=\"none\" stroke-width=\"1.6\"/><rect x=\"236\" y=\"88\" width=\"112\" height=\"12\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"243\" y1=\"60\" x2=\"243\" y2=\"97\" stroke=\"#d9774a\" stroke-width=\"2\"/><rect x=\"238\" y=\"70\" width=\"10\" height=\"3\" fill=\"#6fbf73\"/><line x1=\"299\" y1=\"60\" x2=\"299\" y2=\"97\" stroke=\"#d9774a\" stroke-width=\"2\"/><rect x=\"294\" y=\"70\" width=\"10\" height=\"3\" fill=\"#6fbf73\"/><text x=\"236\" y=\"54\" fill=\"#d9774a\" font-size=\"7.5\">crest, never the valley</text><text x=\"236\" y=\"111\" fill=\"#6fbf73\" font-size=\"7.5\">EPDM washer: snug, not crushed</text><text x=\"236\" y=\"122\" fill=\"#b9bdb5\" font-size=\"7.5\">≥ 3 cm into the purlin</text><rect x=\"230\" y=\"136\" width=\"124\" height=\"66\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\" rx=\"4\"/><text x=\"236\" y=\"149\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"bold\">Screw pattern</text><rect x=\"236\" y=\"155\" width=\"112\" height=\"10\" fill=\"#d9774a\" opacity=\"0.75\"/><text x=\"239\" y=\"163\" fill=\"#1d1f22\" font-size=\"7.5\">Eave: every crest</text><rect x=\"236\" y=\"168\" width=\"112\" height=\"16\" fill=\"#3d5a6b\"/><text x=\"239\" y=\"179\" fill=\"#ecebe4\" font-size=\"7.5\">Field: every 2nd crest, ≤ 25 cm</text><rect x=\"236\" y=\"187\" width=\"112\" height=\"10\" fill=\"#d9774a\" opacity=\"0.75\"/><text x=\"239\" y=\"195\" fill=\"#1d1f22\" font-size=\"7.5\">Ridge + hips: every crest</text><text x=\"10\" y=\"215\" fill=\"#b9bdb5\" font-size=\"7.5\">Hip roof first. Buy sheet by measured mm (≥ 0.40), not by 'calibre'.</text></svg>",
+ "videos": [
+  {
+   "t": "How to install and repair zinc sheets — #Construdato (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=8Zig3KDkmZs"
+  },
+  {
+   "t": "5 mistakes when installing your Zincalum roof (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=a5M-Qj6QNrE"
+  },
+  {
+   "t": "Building a zinc roof for a house from scratch, step by step (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=8ns0-bAp59s"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Ternium — Nicaragua roofing catalog (Zintro TO-70: 20% minimum pitch, 20 cm lap, gauges in mm, screws for 200 km/h)",
+   "u": "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+  },
+  {
+   "t": "The Daily Herald (Sint Maarten) 2017 — hurricane-resistant metal sheeting roofs (screws on the crest, 25 cm / 12.5 cm)",
+   "u": "https://thedailyherald.sx/supplements/weekender/hurricane-resistant-metal-sheeting-roofs"
+  },
+  {
+   "t": "UNDP Cuba — family guide to fitting roofs (purlins ≤1.2 m, eave ≤300 mm, anchors welded to the ring beam)",
+   "u": "https://www.undp.org/sites/g/files/zskgke326/files/2022-11/Gu%C3%ADa%20familiar%20colocaci%C3%B3n%20de%20techos.pdf"
+  }
+ ],
+ "crew_es": [
+  "Nadie camina sobre la lámina. Escalera de techo, arnés amarrado y solo pisar sobre los clavadores.",
+  "Primero amarrar cada viga a la viga corona. Después los clavadores, a 60 cm o menos.",
+  "Medir la lámina con pie de rey. Menos de 0.40 mm, se devuelve.",
+  "Poner la lámina desde el alero hacia arriba. Traslape de 20 cm.",
+  "Tornillo con arandela, en la cresta, nunca en el valle. Que entre 3 cm en la madera.",
+  "En el alero, la cumbrera y las limatesas: tornillo en cada cresta. En el centro: cada dos.",
+  "Apretar hasta que la arandela selle. Si la cresta se hunde, te pasaste.",
+  "Barrer las virutas el mismo día. No se trabaja en el techo con viento, lluvia o rayos."
+ ],
+ "materials": [
+  {
+   "name": "Corrugated sheet 12 ft, ≥0.40 mm (Ternium Zintro / Zintro Alum)",
+   "cost": "C$380–520 per sheet (reference range); SINSA lists 0.45 mm C26 but showed no price today",
+   "life": "Decades if aluminium-zinc or painted and kept clear of filings and wet wood (estimate)",
+   "use": "Roof skin, both sites"
+  },
+  {
+   "name": "Self-drilling roofing screw with sealing washer",
+   "cost": "Not found in Nicaragua yet; C$3–6 each is our estimate",
+   "life": "Coated or stainless near the sea; plain zinc-plated rusts first (estimate)",
+   "use": "Every fixing; ~30–40 per sheet in the hurricane pattern (estimate)"
+  },
+  {
+   "name": "Hurricane strap or welded steel loop",
+   "cost": "Not priced yet (estimate: a few hundred córdobas per house)",
+   "life": "As long as the ring beam, if galvanized and embedded",
+   "use": "Every rafter to the ring beam"
+  },
+  {
+   "name": "Purlins (clavadores), wood or C-steel",
+   "cost": "Not priced this run",
+   "life": "Wood: only durable or treated heartwood, kept dry; steel: galvanized, painted near the sea",
+   "use": "At ≤60 cm; long screws at every rafter"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324987.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324986.jpg.htm",
+   "author": "Iain Mill",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Damaged homes in the Bahamas after Hurricane Wilma, 2005 (Wikipedia file 'Hurricane wilma devastation.jpg'). Engineers in the Caribbean report the same order every time: the sheeting goes first, then the frame."
+  },
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/303/30332.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/256/25611.jpg.htm",
+   "author": "United States Geological Survey",
+   "license": "Public domain (US Government work)",
+   "license_url": "https://www.usgs.gov/information-policy-and-instructions/copyrights-and-credits",
+   "caption": "Damage in Tegucigalpa, Honduras, after Hurricane Mitch, 1998 (file 'Mitch-Tegucigalpa Damage.JPG'). Most of Mitch's damage came from rain, floods and landslides: in Central America, a roof has to beat the water as well as the wind."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3246/324614.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3246/324613.jpg.htm",
+   "author": "Dedon Johashen",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "Thatched-roof houses in Guyana (file 'Thatched roof houses in Guyana-.jpg'). Tropical builders always used pitch to shed rain; zinc lets you build flatter, but that is no reason to."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "View of León, Nicaragua, on the hot Pacific side like Aposentillo (file 'León, Nicaragua 2.jpg'). Before you pick a pitch, walk the old town and note which roofs have survived decades of rain and earthquakes."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "How to install and repair zinc sheets — #Construdato (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=8Zig3KDkmZs"
+  },
+  {
+   "t": "5 mistakes when installing your Zincalum roof (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=a5M-Qj6QNrE"
+  },
+  {
+   "t": "Building a zinc roof for a house from scratch, step by step (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=8ns0-bAp59s"
+  },
+  {
+   "t": "How to install a zinc roof on a pergola (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=g95ORkUY6IU"
+  },
+  {
+   "t": "Zinc roof tile: advantages, disadvantages and installation (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=OK8JYrr36jI"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Techos y ventilación",
+   "title": "Inclínalo a 25–30° y atorníllalo en la cresta: el techo de zinc que aguanta la lluvia del Caribe y no se vuela",
+   "hook": "Ricardo, la mejora más barata de un techo de zinc en Nicaragua es geometría y tornillos: 25–30° en vez del 20% mínimo de la etiqueta, techo a cuatro aguas, y tornillos con arandela en la cresta, el doble en aleros y cumbrera. Son 2–4 láminas más por casa; el que se vuela cuesta las ~28 (cálculo nuestro: 66 m² de lámina ÷ 2.34 m² por lámina).",
+   "segments": [
+    {
+     "title": "El 20% de la etiqueta es el piso, no la meta",
+     "text": "Ternium, uno de los grandes fabricantes del zinc que se vende en Nicaragua, pone 20% como pendiente mínima para su lámina ondulada Zintro. Son unos 11°. Más plano, dice su catálogo, el agua se mete al techo. También piden un traslape de 20 cm donde una lámina cubre a la otra.\n\nEse número es por la lluvia, no por el viento. Y tu lado Caribe recibe mucha lluvia: las tierras bajas del Caribe reciben 2,500–6,500 mm al año, la zona más lluviosa de Centroamérica. El Pacífico recibe mucho menos: unos 1,000–1,500 mm en las laderas occidentales de la meseta, y de las tierras bajas del Pacífico solo se dice que reciben 'considerablemente menos' que el Caribe.\n\nLa vieja regla de la FAO para edificios de finca dice lo mismo: más inclinado es más seguro. La lámina ondulada a 12° necesita traslapes de 150 mm; a 18°, bastan 100 mm.\n\nO sea, la etiqueta te dice dónde empiezan las goteras. No te dice dónde se detiene un huracán."
+    },
+    {
+     "title": "Hazlo a 25–30°: de dos a cuatro láminas más te compran un techo que el viento empuja menos",
+     "text": "Todas las fuentes serias después de los grandes huracanes del Caribe caen en el mismo número. Investigadores franceses (CSTB) encontraron que una pendiente de 30° tuvo las presiones de viento más bajas. La guía de 2024 del Jamaica Gleaner dice que 30° es lo óptimo, que menos de 20° tiende a levantarse y más de 35° recibe más fuerza del viento. La guía del gobierno francés después de Irma para San Martín: menos de 20° es riesgo alto de que se vuele; apunta a unos 30°, aleros cortos, cuatro aguas. La guía de huracanes de la OPS pide al menos 20° en techos a dos aguas y 22.6° a cuatro aguas.\n\nY hazlo a cuatro aguas. Las presiones pico del viento pueden ser hasta 50% menores en un techo a cuatro aguas que a dos aguas. Además te quitas el triángulo alto de bloque en cada punta del techo a dos aguas: en una casa de 6 m de ancho, un techo a 30° deja una culata de unos 1.7 m de alto, una víctima clásica de sismos y huracanes (cálculo nuestro).\n\n¿Cuánto cuesta? El área del techo crece con 1/cos del ángulo. De 11° a 25° sube como 8% de lámina; a 30°, como 13% (cálculo nuestro). En un techo de 60 m² de casa de trabajador son 2–4 láminas de 12 pies más, unos C$760–2,080 a C$380–520 cada una. Las vigas salen un poco más largas.",
+     "roi": {
+      "cost": "Unos C$760–2,080 más de lámina por techo de 60 m² (cálculo propio con precios de referencia), más vigas algo más largas y trabajo de limatesas (estimado)",
+      "result": "Un techo en la franja de pendiente donde las pruebas dieron menos presión de viento, y que bota la lluvia del Caribe rápido",
+      "avoid": "Goteras en los traslapes de techos planos, y el riesgo de voladura bajo 20° del que advierte la guía de Irma",
+      "verdict": "Hazlo siempre: 25° en el Pacífico, 25–30° a cuatro aguas en el Caribe"
+     }
+    },
+    {
+     "title": "Tornillos, no clavos: en la cresta, en cada cresta en las orillas, clavadores a 60 cm",
+     "text": "Después del huracán Melissa (2025), el ingeniero estructural David Goldson le dijo al Gleaner que en casi todas las fotos de Black River se fue la lámina y quedaron las estructuras. Su opinión: los clavos de zinc solo aguantan como hasta un huracán categoría 2, así que hay que cambiarlos por tornillos. Es la opinión de un ingeniero, pero todas las guías que leímos coinciden en tornillos.\n\nEste es el patrón, de cuatro fuentes que coinciden bastante:\n• Tornillos con arandela que selle. Ternium diseña su fijación para vientos de 200 km/h con tornillo autotaladrante y arandela de neopreno: 4 tornillos por clavador en cada lámina.\n• En la cresta de la onda. El ingeniero de San Martín después de Irma: tornillos arriba de la onda, al menos 3 cm dentro de la madera, como máximo cada 25 cm en el centro y cada 12.5 cm en las orillas. Vio tornillos con arandelas pequeñas arrancados de la lámina donde los fijaron en la parte plana.\n• Más apretado en las orillas. La lista de normas mínimas de la OEA: una fijación en cada onda en alero y cumbrera, y cada dos ondas en lo demás. (Una lámina más vieja de la OEA para calibre 26 permite cada dos en las orillas y cada tres en el centro; tomamos la regla más estricta, que además cuadra con los 12.5 cm en las orillas.)\n• Clavadores cerca. OEA: clavadores y vigas a no más de 2 pies (61 cm).\n\nLa arandela debe sellar, no aplastarse (PNNL). Una cresta hundida es un golpe donde la lámina se rompe primero.",
+     "roi": {
+      "cost": "Unos 30–40 tornillos por lámina de 12 pies en vez de ~12 clavos (ambos estimados): más o menos C$2,500–5,000 más por techo de 60 m² (estimado; todavía no encontramos precio de tornillo en Nicaragua)",
+      "result": "Láminas que se quedan en la estructura. Ternium califica su patrón de tornillos para 200 km/h",
+      "avoid": "Perder unas 28 láminas, C$10,600–14,600 a precios de referencia (cálculo propio), más todo lo que se moja abajo",
+      "verdict": "Hazlo en todos los techos, también en las casas de trabajadores"
+     }
+    },
+    {
+     "title": "La trampa del 'calibre': una lámina vendida como 28 puede tener 0.18 mm",
+     "text": "En Nicaragua, los números de calibre mienten. El propio catálogo de Ternium pone la lámina ondulada '26' en 0.38–0.46 mm, la '28' en 0.31 mm, la '28mm (calibre 30)' en 0.23 mm y la '28mm Com' (calibre 33) en apenas 0.18 mm. El mismo nombre en la factura, menos de la mitad del acero.\n\nLas guías del Caribe piden mucho más. La OEA recomienda calibre 24 (el 24 de Ternium es 0.53–0.56 mm) y nunca más delgado que 26. El ingeniero de San Martín quiere al menos 0.75 mm, porque las láminas delgadas son 'demasiado flexibles'.\n\nSolución: compra por milímetros medidos. Lleva un pie de rey de unos C$300 (estimado) al depósito y rechaza todo lo que tenga menos de 0.40 mm para casas (nuestra regla de trabajo). Cerca del mar, pide aluzinc (Zintro Alum, AZ50: 55% aluminio) o lámina pintada en vez de galvanizada simple; la galvanizada simple de Ternium trae 100–180 g/m² de zinc (G33–G60).\n\nSegundo error: guardar láminas en el suelo. Ternium dice: bajo techo, seco, ventilado, sobre tarimas, y no por mucho tiempo. Barre las virutas del taladro el mismo día, o te dejan puntos de óxido en el recubrimiento."
+    },
+    {
+     "title": "Cuba y San Martín: lo que islas pobres aprendieron de los huracanes",
+     "text": "Cuba (guía familiar del PNUD): clavadores a no más de 1.2 m, un tornillo cada tres ondas (228 mm), láminas traslapadas 1.5 ondas, y el alero, 'punto más vulnerable del techo', a no más de 300 mm de la pared. El techo nuevo se ancla con lazos de acero soldados a las varillas de una viga corona. Si la casa no tiene viga corona, primero la construyen.\n\nSan Martín (después de Irma, 2017): vigas cada 61 cm amarradas a la viga corona con una varilla continua y estribos cada 20 cm; clavadores cada 80 cm para lámina de 0.75 mm, dobles cerca de orillas y cumbrera; aleros de más de 30 cm solo con ingeniería.\n\nQué copiar: aleros cortos en el techo de la casa, y una viga corona con anclajes en cada viga. El ingeniero del Gleaner dice lo mismo de la cadena: primero falla la lámina, después la estructura, después las paredes. Tu corredor profundo pasa a ser su propio techo más liviano, hecho para fallar solo. Esa es la próxima lección."
+    }
+   ],
+   "tiers": {
+    "cheap": "Techo a dos aguas a 25°, lámina galvanizada de 0.40 mm, tornillos con arandela en el patrón de Ternium (4 por clavador en cada lámina), clavadores a 60 cm, vigas amarradas a la viga corona. Sirve para casas de trabajadores en el Pacífico.",
+    "smart": "Techo a cuatro aguas a 25–30°, lámina de aluzinc o pintada de 0.43–0.46 mm, tornillos en la cresta, en cada cresta en aleros, cumbrera y limatesas, traslapes de 20 cm, aleros ≤50 cm. Lo normal para todas las casas en los dos sitios.",
+    "premium": "Techo a cuatro aguas a 30° en aluzinc pintado de 0.53 mm (calibre 24), tornillos inoxidables o recubiertos con arandela EPDM, clavadores a 50–60 cm, amarres de huracán calculados por ingeniero, aislante de foil abajo. Para la casa de playa y todo lo de La Cruz."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Usa techo a cuatro aguas a 25°. El viento es menos extremo que en el Caribe, pero el aire salado se come la lámina galvanizada simple y los tornillos baratos: usa aluzinc o lámina pintada y tornillos recubiertos o inoxidables a menos de ~900 m del mar (PNNL dice inoxidable a menos de 3,000 pies). El peligro de sismo en Chinandega es alto, así que un techo liviano y bien amarrado es bueno: nada de culatas de bloque."
+    },
+    "caribbean": {
+     "why": "Sube a techo a cuatro aguas de 25–30° con lámina de 0.43–0.53 mm, clavadores a 60 cm o menos, el patrón completo de tornillos en todo el techo y amarres en cada viga. Aquí llueven 2,500–6,500 mm al año, así que el traslape de 20 cm y la pendiente cuentan cada semana, no solo en un huracán. Usa clavadores tratados o de madera durable y secos; el comején y la pudrición atacan la madera mojada."
+    }
+   },
+   "safety": "Las caídas matan más techeros que los huracanes: a 30° (58% de pendiente) nadie camina sobre la lámina. Usa escalera de techo enganchada en la cumbrera, arnés amarrado a la estructura, y pisa solo sobre las líneas de clavadores. Nunca trabajes en el techo con viento, lluvia o rayos. Las orillas de la lámina cortan: guantes y manga larga. Huracán: el techo vale lo que vale la cadena clavador-viga-viga corona: amarra cada viga. Un techo a cuatro aguas y todo lo de la casa de playa debe revisarlo un ingeniero (aplica el RNC-07). No hagas culatas altas de bloque en la zona sísmica de Chinandega.",
+   "steps": [
+    "Escoge techo a cuatro aguas. Define la pendiente: 25° en el Pacífico, 25–30° en el Caribe. 25° = sube 47 cm por metro; 30° = 58 cm por metro.",
+    "Amarra cada viga a la viga corona con un fleje o un lazo de acero soldado antes de subir cualquier lámina.",
+    "Fija los clavadores a 60 cm o menos, dos tornillos largos en cada cruce con viga. Dóblalos en la primera fila del alero y junto a la cumbrera y las limatesas.",
+    "Mide la lámina con pie de rey en el depósito. Rechaza todo lo que tenga menos de 0.40 mm. Cerca del mar, compra aluzinc o lámina pintada.",
+    "Pon las láminas desde el alero hacia arriba, contra el lado del viento, con traslapes de 20 cm y el traslape lateral que pida el fabricante. Deja el alero del techo de la casa en 30–50 cm.",
+    "Marca antes las líneas de tornillos en cada clavador. Atornilla en la cresta, ≥3 cm dentro de la madera, en cada cresta en aleros, cumbrera y limatesas, cada dos en el centro (a ≤25 cm). Usa taladro con tope: la arandela sella, la cresta no se hunde.",
+    "Cumbrera y tapas de limatesa: un tornillo en cada cresta. Barre todas las virutas el mismo día.",
+    "Revisión final después del primer aguacero: mira hacia arriba desde adentro de día buscando agujeritos de luz, y recorre los aleros buscando tornillos flojos. Revisa cada año antes de la temporada de huracanes (junio)."
+   ],
+   "materials": [
+    {
+     "name": "Lámina ondulada de 12 pies, ≥0.40 mm (Ternium Zintro / Zintro Alum)",
+     "cost": "C$380–520 por lámina (rango de referencia); SINSA tiene 0.45 mm C26 pero hoy no mostraba precio",
+     "life": "Décadas si es aluzinc o pintada, sin virutas ni madera mojada (estimado)",
+     "use": "Cubierta, en los dos sitios"
+    },
+    {
+     "name": "Tornillo autotaladrante de techo con arandela",
+     "cost": "Aún sin precio en Nicaragua; C$3–6 cada uno es estimado nuestro",
+     "life": "Recubierto o inoxidable cerca del mar; el zincado simple se oxida primero (estimado)",
+     "use": "Cada fijación; ~30–40 por lámina en el patrón de huracán (estimado)"
+    },
+    {
+     "name": "Fleje de huracán o lazo de acero soldado",
+     "cost": "Sin precio todavía (estimado: unos cientos de córdobas por casa)",
+     "life": "Lo que dure la viga corona, si va galvanizado y empotrado",
+     "use": "Cada viga a la viga corona"
+    },
+    {
+     "name": "Clavadores, de madera o perfil C de acero",
+     "cost": "Sin precio en esta corrida",
+     "life": "Madera: solo corazón durable o tratado, y seco; acero: galvanizado, pintado cerca del mar",
+     "use": "A ≤60 cm; tornillos largos en cada viga"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Casas dañadas en las Bahamas después del huracán Wilma, 2005 (archivo de Wikipedia 'Hurricane wilma devastation.jpg'). Los ingenieros del Caribe reportan siempre el mismo orden: primero se va la lámina, después la estructura."
+    },
+    {
+     "caption": "Daños en Tegucigalpa, Honduras, después del huracán Mitch, 1998 (archivo 'Mitch-Tegucigalpa Damage.JPG'). Casi todo el daño de Mitch vino de lluvia, inundaciones y deslaves: en Centroamérica, el techo tiene que ganarle al agua además de al viento."
+    },
+    {
+     "caption": "Casas con techo de paja en Guyana (archivo 'Thatched roof houses in Guyana-.jpg'). Los constructores del trópico siempre usaron la pendiente para botar la lluvia; el zinc te deja hacerlo más plano, pero eso no es razón para hacerlo."
+    },
+    {
+     "caption": "Vista de León, Nicaragua, en el Pacífico caliente como Aposentillo (archivo 'León, Nicaragua 2.jpg'). Antes de escoger la pendiente, camina el centro viejo y fíjate qué techos han sobrevivido décadas de lluvia y sismos."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "#Construdato ¿Cómo instalar y reparar planchas de zinc?"
+    },
+    {
+     "t": "5 errores al instalar tu techo Zincalum"
+    },
+    {
+     "t": "Construcción de techo de zinc para casa desde cero, paso a paso"
+    },
+    {
+     "t": "Cómo instalar un techo de zinc en una pérgola"
+    },
+    {
+     "t": "Teja de zinc: ventajas, desventajas e instalación"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Techo de zinc que no se vuela</text><rect x=\"20\" y=\"150\" width=\"12\" height=\"50\" fill=\"#3a4a3c\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"18\" y=\"144\" width=\"16\" height=\"7\" fill=\"#555\" stroke=\"#ecebe4\" stroke-width=\"1\"/><line x1=\"6\" y1=\"200\" x2=\"200\" y2=\"200\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/><line x1=\"10.0\" y1=\"151.0\" x2=\"161.6\" y2=\"63.5\" stroke=\"#b08a5a\" stroke-width=\"4\"/><rect x=\"13.9\" y=\"141.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 16.9 147.0)\"/><rect x=\"36.4\" y=\"128.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 39.4 134.0)\"/><rect x=\"59.0\" y=\"115.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 62.0 121.0)\"/><rect x=\"81.5\" y=\"102.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 84.5 108.0)\"/><rect x=\"104.0\" y=\"89.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 107.0 95.0)\"/><rect x=\"126.5\" y=\"76.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 129.5 82.0)\"/><rect x=\"149.0\" y=\"63.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 152.0 69.0)\"/><line x1=\"1.3\" y1=\"147.9\" x2=\"93.1\" y2=\"94.9\" stroke=\"#ecebe4\" stroke-width=\"2.2\"/><line x1=\"81.0\" y1=\"101.9\" x2=\"162.4\" y2=\"54.9\" stroke=\"#ecebe4\" stroke-width=\"2.2\"/><line x1=\"85.5\" y1=\"90.5\" x2=\"66.5\" y2=\"64.5\" stroke=\"#7fb3d9\" stroke-width=\"0.8\"/><text x=\"30.5\" y=\"61.5\" fill=\"#7fb3d9\" font-size=\"8.5\">traslape 20 cm</text><path d=\"M 52 151 A 42 42 0 0 0 46.4 130\" stroke=\"#d9774a\" fill=\"none\" stroke-width=\"1.2\"/><line x1=\"10\" y1=\"151\" x2=\"70\" y2=\"151\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><text x=\"56\" y=\"140\" fill=\"#d9774a\" font-size=\"10\" font-weight=\"bold\">25–30°</text><text x=\"56\" y=\"164\" fill=\"#d9774a\" font-size=\"8\">no 11° (20%)</text><text x=\"112\" y=\"118\" fill=\"#d9a066\" font-size=\"8.5\">clavadores ≤ 60 cm</text><text x=\"36\" y=\"188\" fill=\"#ecebe4\" font-size=\"8\">Alero de la casa ≤ 30–50 cm</text><text x=\"36\" y=\"197\" fill=\"#b9bdb5\" font-size=\"7.5\">Cada viga amarrada a la viga corona</text><text x=\"120\" y=\"46\" fill=\"#6fbf73\" font-size=\"8.5\">cumbrera: tornillo en cada cresta</text><rect x=\"230\" y=\"24\" width=\"124\" height=\"104\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\" rx=\"4\"/><text x=\"236\" y=\"37\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"bold\">Tornillo en la cresta</text><path d=\"M 236 80 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0\" stroke=\"#ecebe4\" fill=\"none\" stroke-width=\"1.6\"/><rect x=\"236\" y=\"88\" width=\"112\" height=\"12\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"243\" y1=\"60\" x2=\"243\" y2=\"97\" stroke=\"#d9774a\" stroke-width=\"2\"/><rect x=\"238\" y=\"70\" width=\"10\" height=\"3\" fill=\"#6fbf73\"/><line x1=\"299\" y1=\"60\" x2=\"299\" y2=\"97\" stroke=\"#d9774a\" stroke-width=\"2\"/><rect x=\"294\" y=\"70\" width=\"10\" height=\"3\" fill=\"#6fbf73\"/><text x=\"236\" y=\"54\" fill=\"#d9774a\" font-size=\"7.5\">cresta, nunca en el valle</text><text x=\"236\" y=\"111\" fill=\"#6fbf73\" font-size=\"7.5\">arandela EPDM: firme, sin aplastar</text><text x=\"236\" y=\"122\" fill=\"#b9bdb5\" font-size=\"7.5\">≥ 3 cm dentro del clavador</text><rect x=\"230\" y=\"136\" width=\"124\" height=\"66\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\" rx=\"4\"/><text x=\"236\" y=\"149\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"bold\">Patrón de tornillos</text><rect x=\"236\" y=\"155\" width=\"112\" height=\"10\" fill=\"#d9774a\" opacity=\"0.75\"/><text x=\"239\" y=\"163\" fill=\"#1d1f22\" font-size=\"7.5\">Alero: cada cresta</text><rect x=\"236\" y=\"168\" width=\"112\" height=\"16\" fill=\"#3d5a6b\"/><text x=\"239\" y=\"179\" fill=\"#ecebe4\" font-size=\"7.5\">Centro: cada 2.ª cresta, ≤ 25 cm</text><rect x=\"236\" y=\"187\" width=\"112\" height=\"10\" fill=\"#d9774a\" opacity=\"0.75\"/><text x=\"239\" y=\"195\" fill=\"#1d1f22\" font-size=\"7.5\">Cumbrera y limatesas: cada cresta</text><text x=\"10\" y=\"215\" fill=\"#b9bdb5\" font-size=\"7.5\">Primero techo a cuatro aguas. Compra la lámina por mm medidos (≥ 0.40), no por 'calibre'.</text></svg>"
+  },
+  "pt": {
+   "theme": "Telhados e ventilação",
+   "title": "Incline a 25–30° e parafuse na crista: o telhado de zinco que aguenta a chuva do Caribe e não voa",
+   "hook": "Ricardo, a melhoria mais barata de um telhado de zinco na Nicarágua é geometria e parafusos: 25–30° em vez dos 20% mínimos da etiqueta, telhado de quatro águas, e parafusos com arruela na crista, em dobro nos beirais e na cumeeira. São 2–4 telhas a mais por casa; o que voa custa as ~28 (cálculo nosso: 66 m² de telha ÷ 2,34 m² por telha).",
+   "segments": [
+    {
+     "title": "Os 20% da etiqueta são o piso, não a meta",
+     "text": "A Ternium, um dos grandes fabricantes do zinco vendido na Nicarágua, põe 20% como inclinação mínima para sua telha ondulada Zintro. São uns 11°. Mais plano, diz o catálogo, a água entra no telhado. Também pedem uma sobreposição de 20 cm onde uma telha cobre a outra.\n\nEsse número é pela chuva, não pelo vento. E o seu lado Caribe recebe muita chuva: as terras baixas do Caribe recebem 2.500–6.500 mm por ano, a parte mais chuvosa da América Central. O Pacífico recebe bem menos: uns 1.000–1.500 mm nas encostas ocidentais do planalto, e das terras baixas do Pacífico só se diz que recebem 'consideravelmente menos' que o Caribe.\n\nA velha regra da FAO para construções rurais diz o mesmo: mais inclinado é mais seguro. Telha ondulada a 12° precisa de sobreposição de 150 mm; a 18°, bastam 100 mm.\n\nOu seja, a etiqueta diz onde começam as goteiras. Não diz onde um furacão para."
+    },
+    {
+     "title": "Faça a 25–30°: de duas a quatro telhas a mais compram um telhado que o vento empurra menos",
+     "text": "Todas as fontes sérias depois dos grandes furacões do Caribe chegam ao mesmo número. Pesquisadores franceses (CSTB) acharam que a inclinação de 30° teve as menores pressões de vento. O guia de 2024 do Jamaica Gleaner diz que 30° é o ótimo, que menos de 20° tende a levantar e mais de 35° recebe mais força do vento. O guia do governo francês depois do Irma para Saint-Martin: menos de 20° é alto risco de arrancamento; mire uns 30°, beirais curtos, quatro águas. O guia de furacões da OPAS pede ao menos 20° em duas águas e 22,6° em quatro águas.\n\nE faça de quatro águas. As pressões de pico do vento podem ser até 50% menores num telhado de quatro águas que num de duas. Além disso some o triângulo alto de bloco em cada ponta do telhado de duas águas: numa casa de 6 m de largura, um telhado a 30° deixa uma empena de uns 1,7 m de altura, vítima clássica de terremotos e furacões (cálculo nosso).\n\nQuanto custa? A área do telhado cresce com 1/cos do ângulo. De 11° a 25° sobe uns 8% de telha; a 30°, uns 13% (cálculo nosso). Num telhado de 60 m² de casa de trabalhador são 2–4 telhas de 12 pés a mais, uns C$760–2.080 a C$380–520 cada. Os caibros ficam um pouco mais longos.",
+     "roi": {
+      "cost": "Uns C$760–2.080 a mais de telha por telhado de 60 m² (cálculo próprio com preços de referência), mais caibros um pouco mais longos e trabalho nos espigões (estimativa)",
+      "result": "Um telhado na faixa de inclinação em que os testes deram menos pressão de vento, e que escoa rápido a chuva do Caribe",
+      "avoid": "Goteiras nas sobreposições de telhados planos, e o risco de arrancamento abaixo de 20° que o guia do Irma aponta",
+      "verdict": "Faça sempre: 25° no Pacífico, 25–30° em quatro águas no Caribe"
+     }
+    },
+    {
+     "title": "Parafusos, não pregos: na crista, em toda crista nas bordas, terças a 60 cm",
+     "text": "Depois do furacão Melissa (2025), o engenheiro estrutural David Goldson disse ao Gleaner que na maioria das fotos de Black River as telhas foram embora e as estruturas ficaram. A opinião dele: pregos de zinco só aguentam até mais ou menos um furacão categoria 2, então é preciso trocar por parafusos. É a opinião de um engenheiro, mas todos os guias que lemos concordam com parafusos.\n\nEste é o padrão, de quatro fontes que concordam bastante:\n• Parafusos com arruela de vedação. A Ternium projeta sua fixação para ventos de 200 km/h com parafuso autobrocante e arruela de neoprene: 4 parafusos por terça em cada telha.\n• Na crista da onda. O engenheiro de Sint Maarten depois do Irma: parafusos em cima da onda, ao menos 3 cm dentro da madeira, no máximo a cada 25 cm no meio e 12,5 cm nas bordas. Ele viu parafusos com arruelas pequenas arrancados da telha onde fixaram na parte plana.\n• Mais apertado nas bordas. A lista de normas mínimas da OEA: uma fixação em cada onda no beiral e na cumeeira, e a cada duas ondas no resto. (Um slide mais antigo da OEA para calibre 26 permite a cada 2 nas bordas e a cada 3 no meio; ficamos com a regra mais rígida, que também bate com os 12,5 cm nas bordas.)\n• Terças próximas. OEA: terças e caibros a no máximo 2 pés (61 cm).\n\nA arruela deve vedar, não ser esmagada (PNNL). Uma crista amassada é o ponto onde a telha rasga primeiro.",
+     "roi": {
+      "cost": "Uns 30–40 parafusos por telha de 12 pés em vez de ~12 pregos (ambos estimativas): mais ou menos C$2.500–5.000 a mais por telhado de 60 m² (estimativa; ainda não achamos preço de parafuso na Nicarágua)",
+      "result": "Telhas que ficam na estrutura. A Ternium classifica seu padrão de parafusos para 200 km/h",
+      "avoid": "Perder umas 28 telhas, C$10.600–14.600 a preços de referência (cálculo próprio), mais tudo o que molha embaixo",
+      "verdict": "Faça em todo telhado, inclusive nas casas de trabalhadores"
+     }
+    },
+    {
+     "title": "A armadilha do 'calibre': uma telha vendida como 28 pode ter 0,18 mm",
+     "text": "Na Nicarágua, os números de calibre mentem. O próprio catálogo da Ternium põe a telha ondulada '26' em 0,38–0,46 mm, a '28' em 0,31 mm, a '28mm (calibre 30)' em 0,23 mm e a '28mm Com' (calibre 33) em apenas 0,18 mm. O mesmo nome na nota, menos da metade do aço.\n\nOs guias do Caribe pedem bem mais. A OEA recomenda calibre 24 (o 24 da Ternium tem 0,53–0,56 mm) e nunca mais fino que 26. O engenheiro de Sint Maarten quer ao menos 0,75 mm, porque telhas finas são 'flexíveis demais'.\n\nSolução: compre por milímetros medidos. Leve um paquímetro de uns C$300 (estimativa) ao depósito e recuse tudo abaixo de 0,40 mm para casas (nossa regra de trabalho). Perto do mar, peça zincalume (Zintro Alum, AZ50: 55% alumínio) ou telha pintada em vez de galvanizada simples; a galvanizada simples da Ternium vem com 100–180 g/m² de zinco (G33–G60).\n\nSegundo erro: guardar telhas no chão. A Ternium diz: coberto, seco, ventilado, sobre paletes, e não por muito tempo. Varra as limalhas da furadeira no mesmo dia, ou elas deixam pontos de ferrugem no revestimento."
+    },
+    {
+     "title": "Cuba e Sint Maarten: o que ilhas pobres aprenderam com os furacões",
+     "text": "Cuba (guia familiar do PNUD): terças a no máximo 1,2 m, um parafuso a cada três ondas (228 mm), telhas sobrepostas 1,5 onda, e o beiral, 'ponto mais vulnerável do telhado', a no máximo 300 mm da parede. O telhado novo é ancorado com laços de aço soldados aos ferros de uma cinta. Se a casa não tem cinta, primeiro constroem uma.\n\nSint Maarten (depois do Irma, 2017): caibros a cada 61 cm amarrados à cinta com uma barra contínua e estribos a cada 20 cm; terças a cada 80 cm para telha de 0,75 mm, dobradas perto das bordas e da cumeeira; beirais acima de 30 cm só com engenharia.\n\nO que copiar: beirais curtos no telhado da casa, e uma cinta com ancoragens em cada caibro. O engenheiro do Gleaner diz o mesmo da corrente: primeiro falha a telha, depois a estrutura, depois as paredes. Sua varanda funda vira um telhado próprio, mais leve, feito para falhar sozinho. Essa é a próxima lição."
+    }
+   ],
+   "tiers": {
+    "cheap": "Telhado de duas águas a 25°, telha galvanizada de 0,40 mm, parafusos com arruela no padrão da Ternium (4 por terça em cada telha), terças a 60 cm, caibros amarrados à cinta. Serve para casas de trabalhadores no Pacífico.",
+    "smart": "Telhado de quatro águas a 25–30°, telha de zincalume ou pintada de 0,43–0,46 mm, parafusos na crista, em toda crista em beirais, cumeeira e espigões, sobreposições de 20 cm, beirais ≤50 cm. O padrão para todas as casas nos dois lugares.",
+    "premium": "Telhado de quatro águas a 30° em zincalume pintado de 0,53 mm (calibre 24), parafusos inox ou revestidos com arruela EPDM, terças a 50–60 cm, amarrações de furacão calculadas por engenheiro, manta de alumínio embaixo. Para a casa de praia e tudo em La Cruz."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Use telhado de quatro águas a 25°. O vento é menos extremo que no Caribe, mas o ar salgado come a telha galvanizada simples e os parafusos baratos: use zincalume ou telha pintada e parafusos revestidos ou inox a menos de ~900 m do mar (o PNNL diz inox a menos de 3.000 pés). O perigo de terremoto em Chinandega é alto, então um telhado leve e bem amarrado é bom: nada de empenas de bloco."
+    },
+    "caribbean": {
+     "why": "Suba para telhado de quatro águas de 25–30° com telha de 0,43–0,53 mm, terças a 60 cm ou menos, o padrão completo de parafusos no telhado todo e amarrações em cada caibro. Aqui chovem 2.500–6.500 mm por ano, então a sobreposição de 20 cm e a inclinação contam toda semana, não só num furacão. Use terças tratadas ou de madeira durável e secas; cupim e podridão atacam madeira molhada."
+    }
+   },
+   "safety": "Quedas matam mais telhadistas que furacões: a 30° (58% de inclinação) ninguém anda sobre a telha. Use escada de telhado enganchada na cumeeira, cinto amarrado à estrutura, e pise só sobre as linhas das terças. Nunca trabalhe no telhado com vento, chuva ou raios. As bordas da telha cortam: luvas e manga comprida. Furacão: o telhado vale o que vale a corrente terça-caibro-cinta: amarre cada caibro. Um telhado de quatro águas e tudo da casa de praia deve ser revisado por um engenheiro (vale o RNC-07). Não faça empenas altas de bloco na zona sísmica de Chinandega.",
+   "steps": [
+    "Escolha telhado de quatro águas. Defina a inclinação: 25° no Pacífico, 25–30° no Caribe. 25° = sobe 47 cm por metro; 30° = 58 cm por metro.",
+    "Amarre cada caibro à cinta com uma fita metálica ou um laço de aço soldado antes de subir qualquer telha.",
+    "Fixe as terças a 60 cm ou menos, dois parafusos longos em cada cruzamento com caibro. Dobre na primeira fiada do beiral e junto da cumeeira e dos espigões.",
+    "Meça a telha com paquímetro no depósito. Recuse tudo abaixo de 0,40 mm. Perto do mar, compre zincalume ou telha pintada.",
+    "Coloque as telhas do beiral para cima, contra o lado do vento, com sobreposição de 20 cm e a sobreposição lateral que o fabricante pede. Deixe o beiral do telhado da casa em 30–50 cm.",
+    "Marque antes as linhas de parafusos em cada terça. Parafuse na crista, ≥3 cm dentro da madeira, em toda crista em beirais, cumeeira e espigões, a cada 2.ª no meio (a ≤25 cm). Use furadeira com limitador: a arruela veda, a crista não amassa.",
+    "Cumeeira e capas dos espigões: um parafuso em cada crista. Varra todas as limalhas no mesmo dia.",
+    "Verificação final depois da primeira chuva forte: olhe para cima de dentro, de dia, procurando furinhos de luz, e percorra os beirais procurando parafusos frouxos. Revise todo ano antes da temporada de furacões (junho)."
+   ],
+   "materials": [
+    {
+     "name": "Telha ondulada de 12 pés, ≥0,40 mm (Ternium Zintro / Zintro Alum)",
+     "cost": "C$380–520 por telha (faixa de referência); a SINSA tem 0,45 mm C26 mas hoje não mostrava preço",
+     "life": "Décadas se for zincalume ou pintada, sem limalhas nem madeira molhada (estimativa)",
+     "use": "Cobertura, nos dois lugares"
+    },
+    {
+     "name": "Parafuso autobrocante de telhado com arruela",
+     "cost": "Ainda sem preço na Nicarágua; C$3–6 cada é estimativa nossa",
+     "life": "Revestido ou inox perto do mar; o zincado simples enferruja primeiro (estimativa)",
+     "use": "Cada fixação; ~30–40 por telha no padrão de furacão (estimativa)"
+    },
+    {
+     "name": "Fita anti-furacão ou laço de aço soldado",
+     "cost": "Sem preço ainda (estimativa: algumas centenas de córdobas por casa)",
+     "life": "O quanto durar a cinta, se galvanizado e embutido",
+     "use": "Cada caibro à cinta"
+    },
+    {
+     "name": "Terças, de madeira ou perfil C de aço",
+     "cost": "Sem preço nesta rodada",
+     "life": "Madeira: só cerne durável ou tratado, e seco; aço: galvanizado, pintado perto do mar",
+     "use": "A ≤60 cm; parafusos longos em cada caibro"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Casas danificadas nas Bahamas depois do furacão Wilma, 2005 (arquivo da Wikipédia 'Hurricane wilma devastation.jpg'). Engenheiros do Caribe relatam sempre a mesma ordem: primeiro vão as telhas, depois a estrutura."
+    },
+    {
+     "caption": "Danos em Tegucigalpa, Honduras, depois do furacão Mitch, 1998 (arquivo 'Mitch-Tegucigalpa Damage.JPG'). Quase todo o dano do Mitch veio de chuva, enchentes e deslizamentos: na América Central, o telhado tem de vencer a água além do vento."
+    },
+    {
+     "caption": "Casas com telhado de palha na Guiana (arquivo 'Thatched roof houses in Guyana-.jpg'). Os construtores dos trópicos sempre usaram a inclinação para escoar a chuva; o zinco deixa fazer mais plano, mas isso não é motivo para fazer."
+    },
+    {
+     "caption": "Vista de León, Nicarágua, no Pacífico quente como Aposentillo (arquivo 'León, Nicaragua 2.jpg'). Antes de escolher a inclinação, ande pelo centro antigo e veja quais telhados sobreviveram décadas de chuva e terremotos."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "#Construdato Como instalar e consertar telhas de zinco (em espanhol)"
+    },
+    {
+     "t": "5 erros ao instalar seu telhado Zincalum (em espanhol)"
+    },
+    {
+     "t": "Construção de telhado de zinco para casa do zero, passo a passo (em espanhol)"
+    },
+    {
+     "t": "Como instalar um telhado de zinco numa pérgola (em espanhol)"
+    },
+    {
+     "t": "Telha de zinco: vantagens, desvantagens e instalação (em espanhol)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Telhado de zinco que não voa</text><rect x=\"20\" y=\"150\" width=\"12\" height=\"50\" fill=\"#3a4a3c\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"18\" y=\"144\" width=\"16\" height=\"7\" fill=\"#555\" stroke=\"#ecebe4\" stroke-width=\"1\"/><line x1=\"6\" y1=\"200\" x2=\"200\" y2=\"200\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/><line x1=\"10.0\" y1=\"151.0\" x2=\"161.6\" y2=\"63.5\" stroke=\"#b08a5a\" stroke-width=\"4\"/><rect x=\"13.9\" y=\"141.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 16.9 147.0)\"/><rect x=\"36.4\" y=\"128.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 39.4 134.0)\"/><rect x=\"59.0\" y=\"115.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 62.0 121.0)\"/><rect x=\"81.5\" y=\"102.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 84.5 108.0)\"/><rect x=\"104.0\" y=\"89.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 107.0 95.0)\"/><rect x=\"126.5\" y=\"76.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 129.5 82.0)\"/><rect x=\"149.0\" y=\"63.0\" width=\"6\" height=\"6\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\" transform=\"rotate(-30 152.0 69.0)\"/><line x1=\"1.3\" y1=\"147.9\" x2=\"93.1\" y2=\"94.9\" stroke=\"#ecebe4\" stroke-width=\"2.2\"/><line x1=\"81.0\" y1=\"101.9\" x2=\"162.4\" y2=\"54.9\" stroke=\"#ecebe4\" stroke-width=\"2.2\"/><line x1=\"85.5\" y1=\"90.5\" x2=\"66.5\" y2=\"64.5\" stroke=\"#7fb3d9\" stroke-width=\"0.8\"/><text x=\"30.5\" y=\"61.5\" fill=\"#7fb3d9\" font-size=\"8.5\">sobreposição 20 cm</text><path d=\"M 52 151 A 42 42 0 0 0 46.4 130\" stroke=\"#d9774a\" fill=\"none\" stroke-width=\"1.2\"/><line x1=\"10\" y1=\"151\" x2=\"70\" y2=\"151\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3 2\"/><text x=\"56\" y=\"140\" fill=\"#d9774a\" font-size=\"10\" font-weight=\"bold\">25–30°</text><text x=\"56\" y=\"164\" fill=\"#d9774a\" font-size=\"8\">não 11° (20%)</text><text x=\"112\" y=\"118\" fill=\"#d9a066\" font-size=\"8.5\">terças ≤ 60 cm</text><text x=\"36\" y=\"188\" fill=\"#ecebe4\" font-size=\"8\">Beiral da casa ≤ 30–50 cm</text><text x=\"36\" y=\"197\" fill=\"#b9bdb5\" font-size=\"7.5\">Cada caibro amarrado à cinta</text><text x=\"120\" y=\"46\" fill=\"#6fbf73\" font-size=\"8.5\">cumeeira: parafuso em toda crista</text><rect x=\"230\" y=\"24\" width=\"124\" height=\"104\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\" rx=\"4\"/><text x=\"236\" y=\"37\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"bold\">Parafuso na crista</text><path d=\"M 236 80 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0 q 7 -14 14 0 q 7 14 14 0\" stroke=\"#ecebe4\" fill=\"none\" stroke-width=\"1.6\"/><rect x=\"236\" y=\"88\" width=\"112\" height=\"12\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"243\" y1=\"60\" x2=\"243\" y2=\"97\" stroke=\"#d9774a\" stroke-width=\"2\"/><rect x=\"238\" y=\"70\" width=\"10\" height=\"3\" fill=\"#6fbf73\"/><line x1=\"299\" y1=\"60\" x2=\"299\" y2=\"97\" stroke=\"#d9774a\" stroke-width=\"2\"/><rect x=\"294\" y=\"70\" width=\"10\" height=\"3\" fill=\"#6fbf73\"/><text x=\"236\" y=\"54\" fill=\"#d9774a\" font-size=\"7.5\">crista, nunca no vale</text><text x=\"236\" y=\"111\" fill=\"#6fbf73\" font-size=\"7.5\">arruela EPDM: firme, sem esmagar</text><text x=\"236\" y=\"122\" fill=\"#b9bdb5\" font-size=\"7.5\">≥ 3 cm dentro da terça</text><rect x=\"230\" y=\"136\" width=\"124\" height=\"66\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\" rx=\"4\"/><text x=\"236\" y=\"149\" fill=\"#ecebe4\" font-size=\"8.5\" font-weight=\"bold\">Padrão de parafusos</text><rect x=\"236\" y=\"155\" width=\"112\" height=\"10\" fill=\"#d9774a\" opacity=\"0.75\"/><text x=\"239\" y=\"163\" fill=\"#1d1f22\" font-size=\"7.5\">Beiral: toda crista</text><rect x=\"236\" y=\"168\" width=\"112\" height=\"16\" fill=\"#3d5a6b\"/><text x=\"239\" y=\"179\" fill=\"#ecebe4\" font-size=\"7.5\">Meio: a cada 2.ª crista, ≤ 25 cm</text><rect x=\"236\" y=\"187\" width=\"112\" height=\"10\" fill=\"#d9774a\" opacity=\"0.75\"/><text x=\"239\" y=\"195\" fill=\"#1d1f22\" font-size=\"7.5\">Cumeeira e espigões: toda crista</text><text x=\"10\" y=\"215\" fill=\"#b9bdb5\" font-size=\"7.5\">Telhado de quatro águas primeiro. Compre a telha por mm medidos (≥ 0,40), não por 'calibre'.</text></svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "Ternium — Nicaragua roofing catalog (Zintro TO-70: 20% minimum pitch, 20 cm lap, gauges in mm, screws for 200 km/h)",
+   "u": "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+  },
+  {
+   "t": "Ternium — good practice for roof installation (coatings G33–G60, AZ50; galvanized screws with washers)",
+   "u": "https://amcen.ternium.com/media/d21jk21n/buenas-prácticas-supervisión-e-intalación-techos-webinar-tx-ics-abr20.pdf"
+  },
+  {
+   "t": "JLC 2009 — storm-resistant building shapes (30° slope had the lowest wind pressures; overhangs ≤50 cm)",
+   "u": "https://www.jlconline.com/projects/disaster-resistant-building/experts-advocate-storm-resistant-building-shapes_o/"
+  },
+  {
+   "t": "PNNL Building America — hip vs gable roof (peak pressures up to 50% lower on hips)",
+   "u": "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof"
+  },
+  {
+   "t": "Jamaica Gleaner 2024 — Stormproof your roof (30° optimal; under 20° prone to uplift; 450–600 mm rafters)",
+   "u": "https://past.jamaica-gleaner.com/article/lead-stories/20240722/stormproof-your-roof"
+  },
+  {
+   "t": "Jamaica Gleaner 2025 — after Hurricane Melissa: replace zinc nails with screws",
+   "u": "https://jamaica-gleaner.com/article/business/20251203/zinc-still-roofing-material-choice-storm-victims-restore-homes"
+  },
+  {
+   "t": "DEAL Guadeloupe 2018 — good-practice guide after Hurricane Irma (under 20° high blow-off risk; ~30°, small overhangs, four slopes)",
+   "u": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/gp-guide_de_bonnes_pratiques_irmav03_24.05.2018_eng_bd.pdf"
+  },
+  {
+   "t": "The Daily Herald (Sint Maarten) 2017 — hurricane-resistant metal sheeting roofs (screws on the crest, 25 cm / 12.5 cm)",
+   "u": "https://thedailyherald.sx/supplements/weekender/hurricane-resistant-metal-sheeting-roofs"
+  },
+  {
+   "t": "OAS Caribbean Disaster Mitigation — galvanized sheets: 24 gauge recommended; fixings every 2nd corrugation at eaves and ridge",
+   "u": "https://oas.org/cdmp/document/connect/tsld017.htm"
+  },
+  {
+   "t": "OAS Caribbean Disaster Mitigation — screws or nails with large washers; every corrugation near eaves and ridge",
+   "u": "https://oas.org/cdmp/document/connect/tsld020.htm"
+  },
+  {
+   "t": "OAS — minimum standards checklist (22–30° slope, purlins ≤2 ft, never thinner than 26 gauge)",
+   "u": "https://www.oas.org/cdmp/document/toolkit/minstds.htm"
+  },
+  {
+   "t": "PAHO 2022 — Category 5 hurricane-resisting buildings (gable ≥20°, hip ≥22.6°)",
+   "u": "https://paho.org/sites/default/files/2022-07/category5-hurricane-resistingbuildings-en-2022.pdf"
+  },
+  {
+   "t": "FAO Farm Structures — corrugated sheet: 12° with 150 mm laps, 18° with 100 mm",
+   "u": "https://www.fao.org/4/s1250e/S1250E0l.htm"
+  },
+  {
+   "t": "UNDP Cuba — family guide to fitting roofs (purlins ≤1.2 m, eave ≤300 mm, anchors welded to the ring beam)",
+   "u": "https://www.undp.org/sites/g/files/zskgke326/files/2022-11/Gu%C3%ADa%20familiar%20colocaci%C3%B3n%20de%20techos.pdf"
+  },
+  {
+   "t": "PNNL Building America — metal roofs (gasketed screws; washer seals but is not crushed; stainless within ~900 m of salt water)",
+   "u": "https://basc.pnnl.gov/resource-guides/metal-roofs"
+  },
+  {
+   "t": "PNNL Building America — porch roof uplift table (29 lb/ft² at 110 mph, 45 at 130 mph)",
+   "u": "https://basc.pnnl.gov/resource-guides/porches-carports-and-deck-attachments"
+  },
+  {
+   "t": "Country Studies (Library of Congress) — Nicaragua climate: Caribbean lowlands 2,500–6,500 mm a year",
+   "u": "https://countrystudies.us/nicaragua/21.htm"
+  },
+  {
+   "t": "SINSA — corrugated zinc C26, 12 ft, 0.45 mm (out of stock, no price shown, read 2026-12-18)",
+   "u": "https://www.sinsa.com.ni/zinc-corrugado-met-c26-12-pies-045mm-126394789/p"
+  },
+  {
+   "t": "LoVendoAqui — Nicaragua material prices 2026 (12-ft zinc sheet C$380–520, reference)",
+   "u": "https://www.lovendoaqui.com/blog/precios-materiales-construccion-nicaragua-2026"
+  },
+  {
+   "t": "ThinkHazard — Chinandega, earthquake hazard high",
+   "u": "https://www.thinkhazard.org/en/report/2189-nicaragua-chinandega/EQ"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Separate veranda roof: deep shade that can fail alone",
+   "why": "Tomorrow: overhangs. R's deep corredor vs the 30–50 cm hurricane eave limit",
+   "found": "Short house eaves: UNDP Cuba ≤300 mm, Sint Maarten engineer >30 cm only with engineering, CSTB ≤50 cm and 'disconnect overhangs structurally from the main building'. PNNL porch uplift 29 lb/ft² at 110 mph, 45 at 130 mph (~142 and 220 kg/m², own conversion). Next: post-to-footing strap and a veranda roof that is lower and separate.",
+   "links": [
+    "https://www.jlconline.com/projects/disaster-resistant-building/experts-advocate-storm-resistant-building-shapes_o/",
+    "https://basc.pnnl.gov/resource-guides/porches-carports-and-deck-attachments"
+   ]
+  },
+  {
+   "topic": "Heat under zinc: what cools most per córdoba",
+   "why": "Week 4: insulation under zinc",
+   "found": "Prodex AD10 ~C$302/m² (SINSA); foil up to −5 °C at ceiling (UWI abstract), Campinas −1.5 °C attic peak. Still to read: ORNL radiation-control guide. Skeptic adds: foil underlay also stops condensation drip.",
+   "links": [
+    "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/roof_attic_thermal_radiation_control.pdf",
+    "https://uwispace.sta.uwi.edu/bitstreams/e43882ff-52bb-484d-ae16-ee4b0d5beb1a/download"
+   ]
+  },
+  {
+   "topic": "Nicaraguan price of roofing screws and hurricane straps",
+   "why": "Today's ROI used estimates; need real C$",
+   "found": "SINSA category pages render products by JavaScript (not readable from the run). Ternium catalog names 'tornillo autotaladrante con arandela de neopreno'. Next: SINSA/Ferretería Lugo product pages found by search for 'tornillo punta broca techo' and 'fleje huracán'.",
+   "links": [
+    "https://www.sinsa.com.ni/categoria/C_622_61/zinc",
+    "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+   ]
+  }
+ ],
+ "inspected": true
+}
