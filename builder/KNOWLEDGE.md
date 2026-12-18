@@ -133,6 +133,10 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Termites travel inside hollow block and pass a 1/32 in (0.79 mm) crack → fill cells or pour a solid cap, and leave the underside visible. [NC State; CMHA TEK 03-09A]
 - Outdoor mosaic: cement thinset, not organic adhesive; every joint grouted; tilt or crown horizontal surfaces; never seal before setting the tile. [mosaicartsupply.com]
 
+- Week-3 synthesis (weekly 2026-12-18): tropical furniture fails from trapped water, loose joints and hidden termites, not wear. Four rules run through all seven lessons: (1) let air under and through it (slats, gaps, open bellies, woven seats); (2) keep end grain and feet off wet floors (epoxy pads, glides, 10–15 cm legs, estimate); (3) make it repairable (bolts and pegs you can re-tighten, loose slats, zip-off covers); (4) tie tall things to SOLID structure (columns, bond beam, grout-filled cells). Build one prototype, test it, then repeat with jigs and gauges.
+- Drywood termite heat kill needs the wood CORE hot, not the surface: UC IPM whole-structure standard ≥120°F (~49 °C) held ≥33 min; Scheffrahn et al. 1997 complete kill at 54.4 °C core for 1 h; a recent lab study ~49.6 °C for 2 h under a heat-sink effect; wood on concrete/tile and toe-kick voids are heat sinks; a 9 cm embedded wooden test cube stayed steadily >46 °C during the field treatment and the authors say thicker wood needs longer heating (Tay & James 2021, Insects 12:1090, Honolulu, Cryptotermes brevis). → a sunny afternoon or a hot car is NOT a treatment for a thick infested piece (judgement); quarantine and inspect every piece before it enters the house; licensed applicator for infestations. [ipm.ucanr.edu pn7440; PMC8707951]
+- Uysal 2024 detail (verified 2026-12-18 on the article page): beech Fagus orientalis, red-oak dowels; M&T 204.29 Nm (SD 24.34), dowel 153.53 (SD 4.98); non-glued staple 5 mm gap 90.41 Nm; gluing raised staple capacity 34.8/33.7/56.0% (2.5/5/10 mm gaps); non-glued staple reliability 65.7/86.5/74.4% (from the page summary). [bioresources.cnr.ncsu.edu]
+
 ## Regional techniques (by country)
 | Country / region | Technique | Why it works | Fit for Nicaragua |
 |---|---|---|---|
@@ -163,6 +167,8 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 | Spain (Park Güell) | Trencadís: ceramic-factory waste set as mosaic on a ~150 m bench of repeated 1.5 m modules | Free finish, follows curves, sheds water if grouted and sloped | Build — use R's own tile-workshop rejects |
 
 ## Open questions to research next
+- Field data: how hot does the core of a 5–7 cm teak or cedro post get in a black plastic 'solar bag' at 12°N, and for how long? (Would make a cheap furniture quarantine treatment if it reaches ~50 °C for 1 h — unproven.)
+- Nicaraguan prices for 316 stainless bed bolts/barrel nuts and hardwood dowels (SINSA, Ferretería Lugo) — still missing after Week 3.
 - Nicaraguan price of polyester hammock cord, outdoor acrylic/olefin fabric, vinyl mesh and reticulated foam; which fibre are Hamacas Nica's chairs ('manila gruesa')?
 - Measured drying time (hours) of quick-dry vs ordinary foam at 80–90% RH — no maker gives a number.
 - Which RNC-07 seismic zone are Aposentillo and La Cruz de Río Grande in (map figure)? Soil type at each site?
