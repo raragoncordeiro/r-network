@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-18",
  "candidates": [
   {
    "id": "nica-drilling",
@@ -1768,6 +1768,74 @@
    "contact_url": "",
    "first_seen": "2026-12-15",
    "last_checked": "2026-12-15"
+  },
+  {
+   "id": "cevedi-unan-leon",
+   "role": "veterinario",
+   "type": "empresa",
+   "name": "CEVEDI – Centro Veterinario de Diagnóstico e Investigación, UNAN-León",
+   "title": "Laboratorio de diagnóstico veterinario (microbiología, serología)",
+   "org": "Escuela de Ciencias Agrarias y Veterinarias, UNAN-León",
+   "where": "León (el más cercano a Aposentillo)",
+   "fit": "Responde la pregunta de The Chief: es el laboratorio que ha hecho la prueba de leptospirosis (MAT, microaglutinación) en sueros de bovinos en Nicaragua, y está en León. Tu veterinario puede llevar ahí la sangre de las vacas vacías/abortadas para lepto; para brucelosis, IBR y BVD usa IPSA.",
+   "evidence": "Rev Panam Salud Pública 2018;42:e26 (Chávez et al.): MAT según protocolo OMS, con panel de cepas de referencia que el CNDR entregó al laboratorio de microbiología del CEVEDI; 263 sueros 2014–2016 (36 de bovinos) de 10 departamentos, incl. León y Chinandega; 14.1% de todos los animales (todas las especies) fueron reactores. Alternativa en Managua: laboratorio de referencia de Leptospira del CNDR-MINSA, donde una tesis UNA (sept. 2022) corrió MAT y ELISA IgM en 64 sueros bovinos (https://cenida.una.edu.ni/Tesis/tnl73s586.pdf). No publica precio: hay que llamar.",
+   "score": 4,
+   "source": "https://scielosp.org/pdf/rpsp/2018.v42/e26/es",
+   "contact": "",
+   "contact_url": "https://www.unanleon.edu.ni/",
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18"
+  },
+  {
+   "id": "luis-toribio-sequeira-una",
+   "role": "reproduccion",
+   "type": "persona",
+   "name": "Ing. Luis Toribio Sequeira, MSc.",
+   "title": "Docente investigador, autor de 'Andrología e Inseminación Artificial'",
+   "org": "Universidad Nacional Agraria (UNA)",
+   "where": "Managua",
+   "fit": "Escribió el texto de la UNA sobre examen de toros (andrología) y biología del semen: la persona para enseñar a tu veterinario o capataz a hacer el examen andrológico y decidir qué toros dejar con 25 vacas cada uno. Ojo: es Ing. (no MV); para sacar sangre y firmar brucelosis necesitas un MV acreditado por IPSA.",
+   "evidence": "Libro UNA (2015) 'Andrología e Inseminación Artificial', autor Ing. Luis Toribio Sequeira MSc., docente investigador: examen del toro, biología del semen, brucelosis e IBR como causa de orquitis. No publica contacto: búscalo por la UNA.",
+   "score": 4,
+   "source": "https://repositorio.una.edu.ni/3183/1/nl10s480.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18"
+  },
+  {
+   "id": "julio-omar-lopez-flores-una",
+   "role": "veterinario",
+   "type": "persona",
+   "name": "Dr. Julio Omar López Flores, M.Sc.",
+   "title": "Asesor de tesis de Medicina Veterinaria (UNA)",
+   "org": "Asesor de trabajo de graduación, UNA (no confirma empleo)",
+   "where": "Managua; caso en Telpaneca, Madriz",
+   "fit": "Asesoró una propuesta de plan sanitario para una finca bovina que incluye examen de órganos reproductivos del toro cada 6 meses, prueba de fertilidad del toro y diagnóstico de brucelosis y TB (la tesis también menciona palpación de vacas preñadas y registro de celos). Es justo el paquete que pide The Chief; pregúntale si atiende fincas en Chinandega.",
+   "evidence": "Trabajo especial de graduación, Lic. Medicina Veterinaria UNA (marzo 2023): 'Propuesta de plan sanitario en la unidad de producción bovina Finca Loma Verde, en el periodo de mayo a noviembre, Telpaneca, Madriz, 2022'. Las pruebas de brucelosis/TB quedaron en el plan pero no se hicieron. No publica contacto.",
+   "score": 3,
+   "source": "https://repositorio.una.edu.ni/4660/1/tenl70v335.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18"
+  },
+  {
+   "id": "agroveterinaria-la-ternera-leon",
+   "role": "veterinario",
+   "type": "empresa",
+   "name": "Agroveterinaria La Ternera",
+   "title": "Agroveterinaria",
+   "org": "Agroveterinaria La Ternera",
+   "where": "León",
+   "fit": "Punto de partida práctico en León: llama y pregunta qué veterinario de ganado recomiendan para visitar Aposentillo (proteína sérica en terneros con refractómetro, examen de toros, sangrado de vacas). La ficha no describe servicios: no está confirmado que atiendan bovinos.",
+   "evidence": "Ficha en directorio de empresas (categoría 'Mascotas y Animales', León) con teléfono de servicio al cliente; sin descripción ni fechas.",
+   "score": 2,
+   "source": "https://ni.eldirectorio.co/empresas/leon/mascotas-y-animales/agroveterinaria-la-ternera-21360",
+   "contact": "Tel. (505) 315 1471 (número de 7 dígitos publicado; puede haber cambiado a 8 dígitos)",
+   "contact_url": "https://ni.eldirectorio.co/empresas/leon/mascotas-y-animales/agroveterinaria-la-ternera-21360",
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18"
   }
  ],
  "channels": [
@@ -1900,16 +1968,21 @@
    "n": "UCC – curso de ecografía reproductiva bovina",
    "url": "https://ucc.edu.ni/formacion-especializada-en-ecografia-bovina/",
    "how": "El 1 de junio de 2026 la UCC inició un curso de ecografía bovina para 15 veterinarios: pide referidos de participantes que den servicio en finca (tel. 2277 1931, ucc@ucc.edu.ni)."
+  },
+  {
+   "n": "BuscaNi – veterinarias en Chinandega",
+   "url": "https://buscani.com/vendedor/96",
+   "how": "Perfil de un solo anunciante en BuscaNi que publica fichas de varias veterinarias de Chinandega y El Viejo (p. ej. 'Veterinaria el Vacuno'), con botón de WhatsApp. Ábrelos desde tu teléfono y pregunta quién hace visitas a fincas de ganado; nuestro lector no pudo abrir las fichas."
   }
  ],
  "removed": [],
- "hook": "Hey R, ya tienes dónde analizar el agua de Aposentillo: el laboratorio CIRA de la UNAN-Managua (jefe: Jonathan Herrera Merlo, tel. +505 2278 6981) mide sulfato, sólidos disueltos y nitrato; no publica precio, hay que pedirlo. También encontré a Walter Solórzano, tutor de un diseño de riego para 3.55 ha de pasto: C$103,298/ha en materiales, bomba y excavación.",
+ "hook": "Hey R, el laboratorio para leptospirosis está en León: el CEVEDI de la UNAN-León ya hizo la prueba MAT en sangre de vacas (brucelosis, IBR y BVD siguen en IPSA). Todavía no encontré un veterinario de ganado en León/Chinandega con teléfono publicado: llama a Agroveterinaria La Ternera (León) y pide referencia.",
  "tr": {
   "pt": {
-   "hook": "Hey R, você já tem onde analisar a água de Aposentillo: o laboratório CIRA da UNAN-Managua (chefe: Jonathan Herrera Merlo, tel. +505 2278 6981) mede sulfato, sólidos dissolvidos e nitrato; não publica preço, é preciso pedir. Também encontrei Walter Solórzano, orientador de um projeto de irrigação para 3,55 ha de pasto: C$103.298/ha em materiais, bomba e escavação."
+   "hook": "Hey R, o laboratório para leptospirose fica em León: o CEVEDI da UNAN-León já fez o teste MAT em sangue de vacas (brucelose, IBR e BVD continuam no IPSA). Ainda não achei um veterinário de gado em León/Chinandega com telefone publicado: ligue para a Agroveterinaria La Ternera (León) e peça indicação."
   },
   "en": {
-   "hook": "Hey R, you now have a place to test Aposentillo's water: the CIRA lab at UNAN-Managua (head: Jonathan Herrera Merlo, tel. +505 2278 6981) measures sulfate, dissolved solids and nitrate; it publishes no price, so ask for a quote. I also found Walter Solórzano, thesis tutor on an irrigation design for 3.55 ha of pasture: C$103,298/ha in materials, pump and excavation."
+   "hook": "Hey R, the leptospirosis lab is in León: UNAN-León's CEVEDI has already run the MAT test on cow blood (brucellosis, IBR and BVD stay at IPSA). I still haven't found a cattle vet in León/Chinandega with a published phone: call Agroveterinaria La Ternera (León) and ask for a referral."
   }
  }
 }
