@@ -1,0 +1,745 @@
+{
+ "date": "2026-12-18",
+ "hook": "Hey R, on Nicaraguan milk routes (Matiguás/Muy Muy) the centre where milk took 4½ hours to reach the cold tank graded only 66% class A, vs 88–93% where it took under 3½ hours — and class A paid C$0.75/L more than B. Also: in Brazil, 200 instead of 100 kg N/ha on Mombaça almost doubled the margin per hectare, but the third 100 kg barely paid.",
+ "papers": [
+  {
+   "title": "Cadena de valor de leche refrigerada en los centros de acopio de La Bruja, El Saiz, Pancasan y Maizama de la cooperativa Nicacentro en Muy Muy y Matiguás, Matagalpa, Febrero – Julio 2010",
+   "authors": "Herrera Y, Mendoza Matamoros MC",
+   "year": 2011,
+   "journal": "Undergraduate thesis (Agronegocios), Universidad Nacional Agraria, Managua",
+   "lang": "es",
+   "url": "https://cenida.una.edu.ni/Tesis/tnl01m539.pdf",
+   "open_access": true,
+   "region": "Central America – Nicaragua (Matagalpa: Muy Muy, Matiguás)",
+   "climate": "tropical",
+   "topic": "dairy milk quality (collection & cooling)",
+   "finding": "Four cooled collection centres of the Nicacentro cooperative (309 producers, 31 surveyed, 10 farms observed, Feb–Jul 2010). Milk graded by reductase test (class A 4–5 h, B 2–4 h, C 0–2 h), done only 3 times a week. Overall 79.3% of milk class A, 15.4% B, 1.6% C, 3.6% excess. Class A by centre followed the time from milking to the centre: La Bruja 93.0% (166 min), El Saiz 88.0% (197 min; the thesis annex says 80.0%), Maizama 88.7% (209 min), Pancasán 65.6% A, 17.9% B, 5.1% C (270 min). Rainy-season farm price: A C$6.75, B 6.00, C 5.00, excess 4.00 per litre. Milk arrives at 30–35 °C (stated, not measured). 63% of farms wash udders before milking, 28% never (self-reported; on the 10 farms observed, milkers did not wash udders); plastic buckets rinsed in drinking troughs were seen. Context: Acevedo & Castillo 2007 (UNA, Chontales, 1,440 samples, 9.3 million L): 17% class B. No bacterial counts and no cooling cost in either thesis.",
+   "simple": "Where milk reached the cooling tank in under 3½ hours, 88–93% was class A. Where it took 4½ hours, only 66%. Class A paid C$0.75 more per litre than B. Speed to the cold tank and clean hands decide your price.",
+   "analogy": "Milk is like fish at the dock: same catch, but the boat that gets to the ice first gets the top price.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk graded class A, by collection centre (minutes from milking to tank)",
+    "labels": [
+     "La Bruja (166 min)",
+     "El Saiz (197 min)",
+     "Maizama (209 min)",
+     "Pancasán (270 min)"
+    ],
+    "values": [
+     93.0,
+     88.0,
+     88.7,
+     65.6
+    ],
+    "unit": "% of litres class A",
+    "highlight": 3,
+    "note": "Herrera & Mendoza 2011, §6.2.2 and Fig. 8"
+   },
+   "apply": {
+    "finca": "Milk at Aposentillo and La Cruz should reach a cold tank within ~3 hours: time each route once, door to tank.",
+    "dairy": "For your plant: pay by class (reductase or bacteria count) and put collection points so no route passes ~3 hours; the worst route here lost a third of its milk to lower classes.",
+    "broker": "",
+    "msc": "Observational: 4 centres, time and grade move together but distance, farm size and hygiene are mixed in."
+   },
+   "links": [
+    "Adds to Coelho 2021 (Viçosa): there dirty milk cut cheese yield; here it cuts the price the farmer gets — two sides of the same litre.",
+    "Agrees with Jurado-Gámez 2020 (SCC): quality losses are invisible until you test every batch."
+   ],
+   "quiz": [
+    {
+     "q": "At the slowest centre (270 min), what share of milk was class A?",
+     "options": [
+      "About 93%",
+      "About 66%",
+      "About 40%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much more did class A pay than class B in the rains?",
+     "options": [
+      "C$0.75 per litre",
+      "C$0.10 per litre",
+      "C$2 per litre"
+     ],
+     "a": 0
+    },
+    {
+     "q": "For your plant, what is the first thing to fix?",
+     "options": [
+      "Buy a bigger tank",
+      "Route time from milking to cold tank under ~3 h + grade every batch",
+      "Pay the same for all milk"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Milk to a cold tank in < ~3½ h + udder and hand washing",
+    "result": "88–93% class A vs 66% on a 4½-h route; class A +C$0.75/L over B (rainy season 2010)",
+    "cost": "Not reported. If the slow centre reached ~88% A, the average gain is only ~C$0.17/L across all its milk (estimate) — before any cooling cost",
+    "confidence": "low-medium — 4 centres, observational, reductase only 3×/week, no temperature or bacteria measured"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "This IS Nicaragua (Matiguás/Muy Muy), same price system. Aposentillo is hotter, so time matters even more there; at La Cruz the problem is roads in the rains. Use it to design the plant's routes and price grid."
+   },
+   "evidence": "D",
+   "caveat": "Skeptic: only 4 centres, and time travels with distance, roads, farm size and hygiene, so time is not proven to be the cause. The +C$0.75/L is only for litres that move up from B; across all milk the slow centre would gain about C$0.17/L (estimate).",
+   "transfer": "medium",
+   "trial": "For 4 weeks, test reductase (or send to a lab for bacteria count) on every delivery from 6 farms; write down milking time and arrival time at the tank; plot class vs minutes to find your own cut-off."
+  },
+  {
+   "title": "Pastagens: condicionantes econômicos e seus efeitos nas decisões de formação e manejo",
+   "authors": "Pereira MA, Costa FP, Montagner DB, Euclides VPB, Araújo AR, Barbosa RA, Souza JABA",
+   "year": 2020,
+   "journal": "Embrapa Gado de Corte, Comunicado Técnico 150",
+   "lang": "pt",
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1123956/1/COT-150-FInal-em-Alta.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Campo Grande, MS)",
+   "climate": "tropical",
+   "topic": "soils & pasture fertilization (economics)",
+   "finding": "Partial budgets on Embrapa grazing trials, 2019 prices (arroba R$152.75). Mombaça, rotational grazing, 120 Brangus steers, 3 years, all paddocks get 200 kg/ha 0-20-20 each year, then 100/200/300 kg N/ha: stocking 3.15/4.65/5.50 AU/ha, ADG 0.488/0.587/0.639 kg/d, gain 824/1,261/1,576 kg LW/ha; maintenance cost R$1,233/1,656/2,186 per ha; economic margin R$1,679/3,148/3,536 per ha; benefit/cost 1.71/2.09/2.00. So N100→N200 = R$423 more fertilizer for +R$1,469 margin; N200→N300 = R$530 more for +R$388. Example budget: 130 kg urea/ha (R$230) → carcass 7 → 11 @/ha, +R$330/ha net. Cited (Kichel 2002, 1995–2001): unfertilized pasture gross margin 1.5 @/ha vs 6.3 @/ha with yearly maintenance fertilizer; without maintenance, stocking fell ~8% per year.",
+   "simple": "On Mombaça, going from 100 to 200 kg nitrogen per hectare cost R$423 more and almost doubled the margin (R$1,679 → 3,148/ha). The third 100 kg cost R$530 and added only R$388. Fertilize, but stop near the middle dose.",
+   "analogy": "Like adding a second milker to a big herd pays fast, a third one mostly stands around.",
+   "chart": {
+    "type": "bars",
+    "title": "Economic margin by nitrogen dose, Mombaça (R$/ha/yr, 2019)",
+    "labels": [
+     "100 kg N",
+     "200 kg N",
+     "300 kg N"
+    ],
+    "values": [
+     1679,
+     3148,
+     3536
+    ],
+    "unit": "R$/ha/yr",
+    "highlight": 1,
+    "note": "Table 3; all doses also got 200 kg/ha 0-20-20"
+   },
+   "apply": {
+    "finca": "La Cruz (rains most of the year): split urea on the best paddocks only and add animals to eat the extra grass; Aposentillo: only in the rainy months.",
+    "dairy": "Same logic for milking-cow paddocks: fertilize the paddocks closest to the parlour first.",
+    "broker": "Land with maintained, fertilized pasture carries ~1.5× more cattle: value it on carrying capacity, not hectares.",
+    "msc": "No zero-N plot in the Mombaça trial; the 'without fertilizer' number comes from another study (Kichel 2002)."
+   },
+   "links": [
+    "Agrees with da Silva 2026 (review, 34 studies): N raises gain per hectare through more animals, little per animal — here ADG rose only 0.49 → 0.64.",
+    "Adds the money to Lenzi 2009 (Arachis): if a legume replaces ~half the N, the costly third step can be skipped."
+   ],
+   "quiz": [
+    {
+     "q": "Going from 100 to 200 kg N/ha, how much did margin rise?",
+     "options": [
+      "About R$400/ha",
+      "About R$1,470/ha",
+      "About R$3,000/ha"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did the third 100 kg N add to margin?",
+     "options": [
+      "About R$390/ha",
+      "About R$1,500/ha",
+      "It lost money"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Fertilizer only pays if…",
+     "options": [
+      "You add animals to eat the extra grass",
+      "You keep the same number of cows",
+      "You fertilize in the dry season"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Maintenance P-K + nitrogen 200 kg/ha/yr on Mombaça (rotational)",
+    "result": "Margin R$3,148 vs 1,679/ha at 100 kg N; 4.65 vs 3.15 AU/ha; 1,261 vs 824 kg LW/ha",
+    "cost": "R$1,656/ha/yr maintenance (vs 1,233) at 2019 prices + capital for ~1.5 more AU/ha (not in the budget)",
+    "confidence": "medium — 3-yr grazing trial, 120 steers, but partial budget, no zero-N control, cattle capital left out"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz: rain all year suits N, but heavy rain washes urea away — split it and avoid waterlogged paddocks (Mombaça does poorly there). Aposentillo: only during the rains; dry-season feed still caps the herd. Check Nicaraguan urea vs cattle prices before scaling."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: the Mombaça trial had no zero-N plot, so 'fertilizing vs not' is not tested here; the margin leaves out the money tied up in ~1.5 extra AU/ha; finishing steers, not cows; Nicaraguan urea/beef price ratio and leaching at La Cruz differ.",
+   "transfer": "medium",
+   "trial": "La Cruz, two similar paddocks of good grass for one rainy season: one at ~100 kg N/ha (split in 3), one at ~200 kg N/ha (split in 4); adjust animals to grass height; weigh testers every 60 days; cost per extra kg gained."
+  },
+  {
+   "title": "Conception rates and calving intervals of different beef breeds at a farm in the semi-arid region of Namibia",
+   "authors": "Samkange A, Kandiwa E, Mushonga B, Bishi A, Muradzikwa E, Madzingira O",
+   "year": 2019,
+   "journal": "Tropical Animal Health and Production (doi 10.1007/s11250-019-01876-4)",
+   "lang": "en",
+   "url": "https://repository.unam.edu.na/server/api/core/bitstreams/74c14bef-c990-4a76-a191-9a0db0975da2/content",
+   "open_access": true,
+   "region": "Namibia – Khomas (Neudamm farm)",
+   "climate": "semi-arid",
+   "topic": "reproduction × breed",
+   "finding": "Farm records 2004–2017, Neudamm (Khomas, 409 ± 196 mm rain/yr), natural service, ≤90-day season, cows bred at BCS 3/5, 1,804 cow-breedings, 91 bulls (~20 cows/bull). Conception: Nguni 78.3% (199/254), Afrikaner 70.9% (1,047/1,476), Simmental 64.9% (48/74); overall 71.7%, ranging ~51% (2007, 160 mm rain) to ~85% (2013). Calving interval: Nguni 366 ± 35 d, Afrikaner 487 ± 62 d, Simmental 484 ± 110 d; 51% of Nguni intervals ≤1 yr vs 27% Afrikaner, 32% Simmental. Afrikaner cows >10 yr conceived 60.4% vs 72.9% at 4–10 yr. Bull age had no effect (70.7–72.1%). The paper contradicts itself on whether Nguni vs Afrikaner conception differs significantly.",
+   "simple": "Small, local Nguni cows calved every 366 days; bigger Afrikaner and Simmental every ~485. Half the Nguni recalved within a year, only 1 in 4 Afrikaner. Old Afrikaner cows (>10 yr) got pregnant 60% vs 73% in their prime.",
+   "analogy": "Like a pickup that starts every morning versus a bigger truck that misses one trip in three: the small one hauls more over the year.",
+   "chart": {
+    "type": "bars",
+    "title": "Calving interval by breed, Namibia semi-arid farm",
+    "labels": [
+     "Nguni",
+     "Simmental",
+     "Afrikaner"
+    ],
+    "values": [
+     366,
+     484,
+     487
+    ],
+    "unit": "days",
+    "highlight": 0,
+    "note": "Abstract/Results, n = 103 / 35 / 382 intervals"
+   },
+   "apply": {
+    "finca": "Write down each cow's calving date: list cows with calving interval >450 days and cows >10 years; those are the first to sell in a dry year.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Breed is mixed with herd size, cow age and year; interval only counts cows that calved again (survivor bias)."
+   },
+   "links": [
+    "Agrees with Lepen 1996 (Namibia) and Muntean 2018 (Texas): moderate, adapted cows wean more per cow kept.",
+    "Adds to Martínez 2021 (Veracruz): the open cow is the cost — here a 487-day average means many Afrikaner cows skipped a season."
+   ],
+   "quiz": [
+    {
+     "q": "Calving interval of the Nguni cows?",
+     "options": [
+      "366 days",
+      "487 days",
+      "600 days"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Conception of Afrikaner cows over 10 years old vs 4–10 years?",
+     "options": [
+      "60% vs 73%",
+      "73% vs 60%",
+      "Same"
+     ],
+     "a": 0
+    },
+    {
+     "q": "First step for your herd?",
+     "options": [
+      "Import Nguni",
+      "Record calving dates and flag cows >450 days and >10 years",
+      "Buy older bulls"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Small adapted breed (Nguni) instead of larger breeds; culling cows >10 yr",
+    "result": "Calving interval 366 vs ~485 d; conception 78 vs 71% (Afrikaner); cows >10 yr 60 vs 73%",
+    "cost": "Not reported. Nguni are not available in Nicaragua; the culling rule costs only records",
+    "confidence": "low-medium — 14 years of one farm's records, uneven groups (103/382/35), breed mixed with age and year, internal contradiction on significance"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "The breed itself doesn't transfer (no Nguni in Nicaragua; your adapted equivalents are Brahman crosses and Criollo/Reyna). The lesson does: in a dry place, small adapted cows recalve sooner. Aposentillo's dry season is the closest match; at La Cruz feed is less limiting."
+   },
+   "evidence": "D",
+   "caveat": "Skeptic: breed is confounded with herd group, cow age and years; interval only counts cows that calved again; with a 90-day season, 487 days means missed seasons, so calves per 100 cows follow conception (78 vs 71), not 100 vs 75. Old-cow culling only pays if heifers are cheaper and conceive better.",
+   "transfer": "low",
+   "trial": "Pull 3 years of calving dates for both farms; compute each cow's interval; compare cows by type (Brahman, F1, dairy cross) and age (>10 yr); sell the bottom 10% before the next dry season and compare next year's calving %."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Heat stress — cooling crossbred dairy cows (holding-pen spray + fans), Brazil (PT)",
+   "why": "Aposentillo's hot months: does cooling pay in liters per cow for Girolando-type cows?",
+   "found": "Candidates found by search (not opened): a UFU repository paper on holding-pen cooling and a Redalyc animal-production article.",
+   "next": "Keep kg milk/cow/day cooled vs not, THI, equipment and water/electricity cost, payback.",
+   "sources": [
+    {
+     "t": "UFU — Influência do resfriamento no curral (candidate)",
+     "u": "https://repositorio.ufu.br/bitstream/123456789/47265/1/Influ%c3%aanciaResfriamentoCurral.pdf"
+    },
+    {
+     "t": "Redalyc 303158407018 (candidate)",
+     "u": "https://www.redalyc.org/journal/3031/303158407018/303158407018.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Argentina (3 papers) — early weaning economics in cow-calf herds (ES)",
+   "why": "A drought tool for Aposentillo: what it costs per extra pregnant cow.",
+   "found": "Candidates found by search (not opened): UCA repository document and a UNNE repository file.",
+   "next": "Keep pregnancy % early-weaned vs normal, calf ration cost, calf weight at normal weaning, margin per cow.",
+   "sources": [
+    {
+     "t": "UCA repository doc 337 (candidate)",
+     "u": "https://repositorio.uca.edu.ar/bitstream/123456789/337/1/doc.pdf"
+    },
+    {
+     "t": "UNNE repository 5221d4b7 (candidate)",
+     "u": "https://repositorio.unne.edu.ar/bitstreams/5221d4b7-5a70-4585-9b45-ae602c89e1cf/download"
+    }
+   ]
+  },
+  {
+   "topic": "Texas (2 papers) — buy hay vs produce hay, cow-calf economics (EN)",
+   "why": "Dry-season feed decision at Aposentillo: make your own or buy.",
+   "found": "Candidates found by search (not opened): Texas A&M AgriLife economic-impact fact sheet and an AgEcon Search paper.",
+   "next": "Keep cost per ton and per cow-day, net return per cow under each option, break-even hay price.",
+   "sources": [
+    {
+     "t": "AgriLife: purchasing vs producing hay, South Texas (candidate)",
+     "u": "https://agrilifeextension.tamu.edu/asset-external/economic-impact-of-beef-cattle-best-management-practices-in-south-texas-purchasing-vs-producing-hay"
+    },
+    {
+     "t": "AgEcon Search 302996 (candidate)",
+     "u": "https://ageconsearch.umn.edu/record/302996/files/JAFEEconomicImpact.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en rutas de leche de Nicaragua (Matiguás/Muy Muy) el centro donde la leche tardó 4½ horas en llegar al tanque frío sacó solo 66% clase A, frente a 88–93% donde tardó menos de 3½ horas — y la clase A pagó C$0,75/L más que la B. Además: en Brasil, 200 en vez de 100 kg de N/ha en Mombaça casi duplicó el margen por hectárea, pero los terceros 100 kg apenas pagaron.",
+   "papers": [
+    {
+     "finding": "Cuatro centros de acopio con enfriamiento de la cooperativa Nicacentro (309 productores, 31 encuestados, 10 fincas observadas, feb–jul 2010). Leche clasificada por reductasa (clase A 4–5 h, B 2–4 h, C 0–2 h), hecha solo 3 veces por semana. En total 79,3% clase A, 15,4% B, 1,6% C, 3,6% excedente. La clase A por centro siguió al tiempo del ordeño al centro: La Bruja 93,0% (166 min), El Saiz 88,0% (197 min; el anexo de la tesis dice 80,0%), Maizama 88,7% (209 min), Pancasán 65,6% A, 17,9% B, 5,1% C (270 min). Precio al productor en invierno: A C$6,75, B 6,00, C 5,00, excedente 4,00 por litro. La leche llega a 30–35 °C (dicho, no medido). 63% de las fincas lava ubres antes del ordeño, 28% nunca (declarado; en las 10 fincas observadas los ordeñadores no lavaban ubres); se vieron baldes plásticos enjuagados en bebederos. Contexto: Acevedo y Castillo 2007 (UNA, Chontales, 1.440 muestras, 9,3 millones de L): 17% clase B. Ninguna tesis tiene conteos bacterianos ni costo de enfriar.",
+     "simple": "Donde la leche llegó al tanque frío en menos de 3½ horas, 88–93% fue clase A. Donde tardó 4½ horas, solo 66%. La clase A pagó C$0,75 más por litro que la B. La rapidez al tanque frío y las manos limpias deciden tu precio.",
+     "analogy": "La leche es como el pescado en el muelle: misma pesca, pero la lancha que llega primero al hielo cobra el mejor precio.",
+     "chart": {
+      "title": "Leche clase A por centro de acopio (minutos del ordeño al tanque)",
+      "labels": [
+       "La Bruja (166 min)",
+       "El Saiz (197 min)",
+       "Maizama (209 min)",
+       "Pancasán (270 min)"
+      ]
+     },
+     "apply": {
+      "finca": "La leche de Aposentillo y La Cruz debe llegar a un tanque frío en ~3 horas: mide cada ruta una vez, de la finca al tanque.",
+      "dairy": "Para tu planta: paga por clase (reductasa o conteo bacteriano) y ubica los puntos de acopio para que ninguna ruta pase de ~3 horas; aquí la peor ruta perdió un tercio de su leche a clases bajas.",
+      "broker": "",
+      "msc": "Observacional: 4 centros; tiempo y clase van juntos, pero distancia, tamaño de finca e higiene están mezclados."
+     },
+     "links": [
+      "Suma a Coelho 2021 (Viçosa): allí la leche sucia bajó el rendimiento de queso; aquí baja el precio al productor — dos caras del mismo litro.",
+      "Coincide con Jurado-Gámez 2020 (CCS): las pérdidas de calidad no se ven hasta que analizas cada entrega."
+     ],
+     "quiz": [
+      {
+       "q": "En el centro más lento (270 min), ¿qué parte de la leche fue clase A?",
+       "options": [
+        "Cerca de 93%",
+        "Cerca de 66%",
+        "Cerca de 40%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuánto más pagó la clase A que la B en invierno?",
+       "options": [
+        "C$0,75 por litro",
+        "C$0,10 por litro",
+        "C$2 por litro"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Para tu planta, ¿qué arreglas primero?",
+       "options": [
+        "Comprar un tanque más grande",
+        "Tiempo del ordeño al tanque frío bajo ~3 h + clasificar cada entrega",
+        "Pagar igual toda la leche"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Leche al tanque frío en < ~3½ h + lavado de ubres y manos",
+      "result": "88–93% clase A vs 66% en una ruta de 4½ h; clase A +C$0,75/L sobre la B (invierno 2010)",
+      "cost": "No reportado. Si el centro lento llegara a ~88% A, la ganancia media es solo ~C$0,17/L sobre toda su leche (estimado) — antes del costo de enfriar",
+      "confidence": "baja-media — 4 centros, observacional, reductasa solo 3×/semana, sin medir temperatura ni bacterias"
+     },
+     "nicaragua": {
+      "why": "ESTO es Nicaragua (Matiguás/Muy Muy), el mismo sistema de precios. Aposentillo es más caliente, así que el tiempo pesa aún más; en La Cruz el problema son los caminos en invierno. Úsalo para diseñar las rutas y la tabla de precios de la planta."
+     },
+     "caveat": "Skeptic: solo 4 centros, y el tiempo va junto con distancia, caminos, tamaño de finca e higiene, así que no está probado que el tiempo sea la causa. Los +C$0,75/L son solo para los litros que suben de B; sobre toda la leche el centro lento ganaría unos C$0,17/L (estimado).",
+     "trial": "Durante 4 semanas, haz reductasa (o manda a laboratorio conteo bacteriano) en cada entrega de 6 fincas; anota hora de ordeño y hora de llegada al tanque; grafica clase vs minutos para encontrar tu propio límite."
+    },
+    {
+     "finding": "Presupuestos parciales sobre ensayos de pastoreo de Embrapa, precios de 2019 (arroba R$152,75). Mombaça, pastoreo rotativo, 120 novillos Brangus, 3 años, todos los potreros con 200 kg/ha de 0-20-20 al año y luego 100/200/300 kg N/ha: carga 3,15/4,65/5,50 UA/ha, ganancia diaria 0,488/0,587/0,639 kg, 824/1.261/1.576 kg PV/ha; costo de mantenimiento R$1.233/1.656/2.186 por ha; margen económico R$1.679/3.148/3.536 por ha; beneficio/costo 1,71/2,09/2,00. O sea, de N100 a N200 = R$423 más de abono por +R$1.469 de margen; de N200 a N300 = R$530 más por +R$388. Presupuesto de ejemplo: 130 kg urea/ha (R$230) → canal 7 → 11 @/ha, +R$330/ha neto. Citado (Kichel 2002, 1995–2001): margen bruto 1,5 @/ha sin abono vs 6,3 @/ha con abono de mantenimiento anual; sin mantenimiento la carga cayó ~8% por año.",
+     "simple": "En Mombaça, pasar de 100 a 200 kg de nitrógeno por hectárea costó R$423 más y casi duplicó el margen (R$1.679 → 3.148/ha). Los terceros 100 kg costaron R$530 y sumaron solo R$388. Abona, pero quédate cerca de la dosis media.",
+     "analogy": "Como sumar un segundo ordeñador en un hato grande paga rápido; un tercero casi solo mira.",
+     "chart": {
+      "title": "Margen económico por dosis de nitrógeno, Mombaça (R$/ha/año, 2019)",
+      "labels": [
+       "100 kg N",
+       "200 kg N",
+       "300 kg N"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz (llueve casi todo el año): urea dividida solo en los mejores potreros y más animales para comer el pasto extra; Aposentillo: solo en los meses de lluvia.",
+      "dairy": "Misma lógica en los potreros de las vacas de ordeño: abona primero los más cercanos a la sala.",
+      "broker": "Una tierra con pasto mantenido y abonado carga ~1,5× más ganado: valórala por capacidad de carga, no por hectáreas.",
+      "msc": "El ensayo de Mombaça no tiene parcela sin N; el número 'sin abono' viene de otro estudio (Kichel 2002)."
+     },
+     "links": [
+      "Coincide con da Silva 2026 (revisión, 34 estudios): el N sube la ganancia por hectárea con más animales, poco por animal — aquí la ganancia diaria solo pasó de 0,49 a 0,64.",
+      "Pone plata a Lenzi 2009 (Arachis): si una leguminosa reemplaza ~la mitad del N, puedes saltarte el tercer paso, el caro."
+     ],
+     "quiz": [
+      {
+       "q": "De 100 a 200 kg N/ha, ¿cuánto subió el margen?",
+       "options": [
+        "Unos R$400/ha",
+        "Unos R$1.470/ha",
+        "Unos R$3.000/ha"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué sumaron al margen los terceros 100 kg de N?",
+       "options": [
+        "Unos R$390/ha",
+        "Unos R$1.500/ha",
+        "Perdieron plata"
+       ],
+       "a": 0
+      },
+      {
+       "q": "El abono solo paga si…",
+       "options": [
+        "Metes más animales para comer el pasto extra",
+        "Dejas el mismo número de vacas",
+        "Abonas en el verano seco"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Mantenimiento P-K + nitrógeno 200 kg/ha/año en Mombaça (rotativo)",
+      "result": "Margen R$3.148 vs 1.679/ha con 100 kg N; 4,65 vs 3,15 UA/ha; 1.261 vs 824 kg PV/ha",
+      "cost": "R$1.656/ha/año de mantenimiento (vs 1.233) a precios de 2019 + capital para ~1,5 UA/ha más (fuera del presupuesto)",
+      "confidence": "media — ensayo de pastoreo de 3 años, 120 novillos, pero presupuesto parcial, sin testigo sin N, sin contar el capital en ganado"
+     },
+     "nicaragua": {
+      "why": "La Cruz: la lluvia de todo el año favorece el N, pero los aguaceros lavan la urea — divídela y evita potreros encharcados (Mombaça no aguanta el encharcamiento). Aposentillo: solo en invierno; el alimento del verano sigue limitando el hato. Revisa precios de urea vs ganado en Nicaragua antes de escalar."
+     },
+     "caveat": "Skeptic: el ensayo de Mombaça no tiene parcela sin N, así que 'abonar vs no' no está probado aquí; el margen deja fuera la plata en las ~1,5 UA/ha extra; son novillos de engorde, no vacas; la relación precio urea/carne en Nicaragua y el lavado en La Cruz son otros.",
+     "trial": "La Cruz, dos potreros parecidos de buen pasto por un invierno: uno con ~100 kg N/ha (en 3 partes), otro con ~200 kg N/ha (en 4 partes); ajusta animales a la altura del pasto; pesa animales testigo cada 60 días; costo por kg extra ganado."
+    },
+    {
+     "finding": "Registros de finca 2004–2017, Neudamm (Khomas, 409 ± 196 mm de lluvia/año), monta natural, temporada de ≤90 días, vacas servidas con condición 3/5, 1.804 servicios, 91 toros (~20 vacas/toro). Concepción: Nguni 78,3% (199/254), Afrikaner 70,9% (1.047/1.476), Simmental 64,9% (48/74); total 71,7%, de ~51% (2007, 160 mm) a ~85% (2013). Intervalo entre partos: Nguni 366 ± 35 d, Afrikaner 487 ± 62 d, Simmental 484 ± 110 d; 51% de los intervalos Nguni ≤1 año vs 27% Afrikaner, 32% Simmental. Vacas Afrikaner >10 años concibieron 60,4% vs 72,9% a los 4–10 años. La edad del toro no tuvo efecto (70,7–72,1%). El paper se contradice sobre si Nguni vs Afrikaner difiere significativamente en concepción.",
+     "simple": "Las vacas Nguni, chicas y locales, parieron cada 366 días; las Afrikaner y Simmental, más grandes, cada ~485. La mitad de las Nguni volvió a parir en un año, solo 1 de 4 Afrikaner. Las Afrikaner viejas (>10 años) preñaron 60% vs 73% en su mejor edad.",
+     "analogy": "Como una camioneta que arranca todas las mañanas frente a un camión más grande que pierde uno de cada tres viajes: la chica acarrea más en el año.",
+     "chart": {
+      "title": "Intervalo entre partos por raza, finca semiárida de Namibia",
+      "labels": [
+       "Nguni",
+       "Simmental",
+       "Afrikaner"
+      ]
+     },
+     "apply": {
+      "finca": "Anota la fecha de parto de cada vaca: lista las vacas con intervalo >450 días y las de >10 años; son las primeras a vender en un año seco.",
+      "dairy": "",
+      "broker": "",
+      "msc": "La raza está mezclada con tamaño de hato, edad de vaca y año; el intervalo solo cuenta vacas que volvieron a parir (sesgo de sobrevivientes)."
+     },
+     "links": [
+      "Coincide con Lepen 1996 (Namibia) y Muntean 2018 (Texas): vacas moderadas y adaptadas destetan más por vaca mantenida.",
+      "Suma a Martínez 2021 (Veracruz): el costo es la vaca vacía — aquí un promedio de 487 días quiere decir que muchas Afrikaner perdieron una temporada."
+     ],
+     "quiz": [
+      {
+       "q": "¿Intervalo entre partos de las vacas Nguni?",
+       "options": [
+        "366 días",
+        "487 días",
+        "600 días"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Concepción de vacas Afrikaner de más de 10 años vs 4–10 años?",
+       "options": [
+        "60% vs 73%",
+        "73% vs 60%",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Primer paso para tu hato?",
+       "options": [
+        "Importar Nguni",
+        "Anotar fechas de parto y marcar vacas >450 días y >10 años",
+        "Comprar toros más viejos"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Raza chica adaptada (Nguni) en vez de razas más grandes; descartar vacas >10 años",
+      "result": "Intervalo entre partos 366 vs ~485 d; concepción 78 vs 71% (Afrikaner); vacas >10 años 60 vs 73%",
+      "cost": "No reportado. No hay Nguni en Nicaragua; la regla de descarte solo cuesta llevar registros",
+      "confidence": "baja-media — 14 años de registros de una finca, grupos desiguales (103/382/35), raza mezclada con edad y año, contradicción interna sobre significancia"
+     },
+     "nicaragua": {
+      "why": "La raza no se traslada (no hay Nguni en Nicaragua; tus equivalentes adaptados son cruces Brahman y Criollo/Reyna). La lección sí: en un lugar seco, la vaca chica adaptada vuelve a parir antes. El verano de Aposentillo es lo más parecido; en La Cruz el alimento limita menos."
+     },
+     "caveat": "Skeptic: la raza está mezclada con grupo de hato, edad de vaca y años; el intervalo solo cuenta vacas que volvieron a parir; con temporada de 90 días, 487 días significa temporadas perdidas, así que los terneros por 100 vacas siguen la concepción (78 vs 71), no 100 vs 75. Descartar vacas viejas solo paga si las novillas son más baratas y preñan mejor.",
+     "trial": "Saca 3 años de fechas de parto de las dos fincas; calcula el intervalo de cada vaca; compara por tipo (Brahman, F1, cruce lechero) y edad (>10 años); vende el 10% peor antes del próximo verano y compara el % de parición del año siguiente."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Estrés por calor — enfriar vacas lecheras cruzadas (aspersión en corral de espera + ventiladores), Brasil (PT)",
+     "why": "Meses calientes de Aposentillo: ¿enfriar paga en litros por vaca tipo Girolando?",
+     "found": "Candidatos encontrados (no abiertos): un trabajo del repositorio UFU sobre enfriamiento en el corral de espera y un artículo de Redalyc.",
+     "next": "Guardar kg leche/vaca/día con y sin enfriamiento, ITH, costo de equipo, agua y luz, retorno."
+    },
+    {
+     "topic": "Argentina (3 papers) — economía del destete precoz en cría (ES)",
+     "why": "Herramienta de sequía para Aposentillo: cuánto cuesta cada vaca preñada extra.",
+     "found": "Candidatos encontrados (no abiertos): documento del repositorio UCA y archivo del repositorio UNNE.",
+     "next": "Guardar % de preñez destete precoz vs normal, costo de la ración del ternero, peso al destete normal, margen por vaca."
+    },
+    {
+     "topic": "Texas (2 papers) — comprar heno vs producirlo, economía de cría (EN)",
+     "why": "Decisión de alimento de verano en Aposentillo: hacerlo tú o comprarlo.",
+     "found": "Candidatos encontrados (no abiertos): ficha de impacto económico de Texas A&M AgriLife y un paper en AgEcon Search.",
+     "next": "Guardar costo por tonelada y por vaca-día, retorno neto por vaca en cada opción, precio de equilibrio del heno."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, em rotas de leite da Nicarágua (Matiguás/Muy Muy) o posto onde o leite levou 4½ horas para chegar ao tanque frio teve só 66% classe A, contra 88–93% onde levou menos de 3½ horas — e a classe A pagou C$0,75/L a mais que a B. E mais: no Brasil, 200 em vez de 100 kg de N/ha no Mombaça quase dobrou a margem por hectare, mas os terceiros 100 kg mal pagaram.",
+   "papers": [
+    {
+     "finding": "Quatro postos de resfriamento da cooperativa Nicacentro (309 produtores, 31 entrevistados, 10 fazendas observadas, fev–jul 2010). Leite classificado pela redutase (classe A 4–5 h, B 2–4 h, C 0–2 h), feita só 3 vezes por semana. No total 79,3% classe A, 15,4% B, 1,6% C, 3,6% excedente. A classe A por posto seguiu o tempo da ordenha ao posto: La Bruja 93,0% (166 min), El Saiz 88,0% (197 min; o anexo da tese diz 80,0%), Maizama 88,7% (209 min), Pancasán 65,6% A, 17,9% B, 5,1% C (270 min). Preço ao produtor nas águas: A C$6,75, B 6,00, C 5,00, excedente 4,00 por litro. O leite chega a 30–35 °C (afirmado, não medido). 63% das fazendas lavam o úbere antes da ordenha, 28% nunca (declarado; nas 10 fazendas observadas os ordenhadores não lavavam o úbere); viram-se baldes plásticos enxaguados no bebedouro. Contexto: Acevedo e Castillo 2007 (UNA, Chontales, 1.440 amostras, 9,3 milhões de L): 17% classe B. Nenhuma tese traz contagem bacteriana nem custo de resfriar.",
+     "simple": "Onde o leite chegou ao tanque frio em menos de 3½ horas, 88–93% foi classe A. Onde levou 4½ horas, só 66%. A classe A pagou C$0,75 a mais por litro que a B. Rapidez até o tanque e mãos limpas decidem seu preço.",
+     "analogy": "Leite é como peixe no cais: mesma pesca, mas o barco que chega primeiro ao gelo leva o melhor preço.",
+     "chart": {
+      "title": "Leite classe A por posto de coleta (minutos da ordenha ao tanque)",
+      "labels": [
+       "La Bruja (166 min)",
+       "El Saiz (197 min)",
+       "Maizama (209 min)",
+       "Pancasán (270 min)"
+      ]
+     },
+     "apply": {
+      "finca": "O leite de Aposentillo e La Cruz deve chegar a um tanque frio em ~3 horas: cronometre cada rota uma vez, da fazenda ao tanque.",
+      "dairy": "Para seu laticínio: pague por classe (redutase ou CBT) e posicione os postos para que nenhuma rota passe de ~3 horas; aqui a pior rota perdeu um terço do leite para classes baixas.",
+      "broker": "",
+      "msc": "Observacional: 4 postos; tempo e classe andam juntos, mas distância, tamanho da fazenda e higiene estão misturados."
+     },
+     "links": [
+      "Soma a Coelho 2021 (Viçosa): lá leite sujo baixou o rendimento de queijo; aqui baixa o preço ao produtor — dois lados do mesmo litro.",
+      "Concorda com Jurado-Gámez 2020 (CCS): perdas de qualidade não aparecem até você testar cada entrega."
+     ],
+     "quiz": [
+      {
+       "q": "No posto mais lento (270 min), quanto do leite foi classe A?",
+       "options": [
+        "Cerca de 93%",
+        "Cerca de 66%",
+        "Cerca de 40%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Quanto a classe A pagou a mais que a B nas águas?",
+       "options": [
+        "C$0,75 por litro",
+        "C$0,10 por litro",
+        "C$2 por litro"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Para seu laticínio, o que corrigir primeiro?",
+       "options": [
+        "Comprar um tanque maior",
+        "Tempo da ordenha ao tanque frio abaixo de ~3 h + classificar cada entrega",
+        "Pagar igual por todo leite"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Leite no tanque frio em < ~3½ h + lavar úbere e mãos",
+      "result": "88–93% classe A vs 66% numa rota de 4½ h; classe A +C$0,75/L sobre a B (águas 2010)",
+      "cost": "Não informado. Se o posto lento chegasse a ~88% A, o ganho médio seria só ~C$0,17/L sobre todo o leite (estimativa) — antes do custo de resfriar",
+      "confidence": "baixa-média — 4 postos, observacional, redutase só 3×/semana, sem medir temperatura nem bactérias"
+     },
+     "nicaragua": {
+      "why": "ISTO é a Nicarágua (Matiguás/Muy Muy), mesmo sistema de preços. Aposentillo é mais quente, então o tempo pesa ainda mais; em La Cruz o problema são as estradas nas águas. Use para desenhar as rotas e a tabela de preços do laticínio."
+     },
+     "caveat": "Skeptic: só 4 postos, e o tempo anda junto com distância, estradas, tamanho da fazenda e higiene, então não está provado que o tempo seja a causa. Os +C$0,75/L valem só para os litros que sobem da B; sobre todo o leite o posto lento ganharia uns C$0,17/L (estimativa).",
+     "trial": "Por 4 semanas, faça redutase (ou mande ao laboratório para CBT) em cada entrega de 6 fazendas; anote hora da ordenha e hora de chegada ao tanque; faça o gráfico classe × minutos para achar seu próprio limite."
+    },
+    {
+     "finding": "Orçamentos parciais sobre ensaios de pastejo da Embrapa, preços de 2019 (arroba R$152,75). Mombaça, pastejo rotacionado, 120 novilhos Brangus, 3 anos, todos os piquetes com 200 kg/ha de 0-20-20 por ano e depois 100/200/300 kg N/ha: taxa de lotação 3,15/4,65/5,50 UA/ha, GMD 0,488/0,587/0,639 kg, 824/1.261/1.576 kg PV/ha; custo de manutenção R$1.233/1.656/2.186 por ha; margem econômica R$1.679/3.148/3.536 por ha; benefício/custo 1,71/2,09/2,00. Ou seja, de N100 para N200 = R$423 a mais de adubo por +R$1.469 de margem; de N200 para N300 = R$530 a mais por +R$388. Orçamento-exemplo: 130 kg ureia/ha (R$230) → carcaça 7 → 11 @/ha, +R$330/ha líquido. Citado (Kichel 2002, 1995–2001): margem bruta 1,5 @/ha sem adubo vs 6,3 @/ha com adubação de manutenção anual; sem manutenção a lotação caiu ~8% ao ano.",
+     "simple": "No Mombaça, passar de 100 para 200 kg de nitrogênio por hectare custou R$423 a mais e quase dobrou a margem (R$1.679 → 3.148/ha). Os terceiros 100 kg custaram R$530 e somaram só R$388. Aduba, mas pare perto da dose média.",
+     "analogy": "Como pôr um segundo ordenhador num rebanho grande paga rápido; o terceiro quase só olha.",
+     "chart": {
+      "title": "Margem econômica por dose de nitrogênio, Mombaça (R$/ha/ano, 2019)",
+      "labels": [
+       "100 kg N",
+       "200 kg N",
+       "300 kg N"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz (chove quase o ano todo): ureia parcelada só nos melhores piquetes e mais animais para comer o pasto extra; Aposentillo: só nos meses de chuva.",
+      "dairy": "Mesma lógica nos piquetes das vacas em lactação: aduba primeiro os mais perto da sala.",
+      "broker": "Terra com pasto mantido e adubado carrega ~1,5× mais gado: avalie pela capacidade de suporte, não pelos hectares.",
+      "msc": "O ensaio do Mombaça não tem parcela sem N; o número 'sem adubo' vem de outro estudo (Kichel 2002)."
+     },
+     "links": [
+      "Concorda com da Silva 2026 (revisão, 34 estudos): o N sobe o ganho por hectare com mais animais, pouco por animal — aqui o GMD só foi de 0,49 a 0,64.",
+      "Põe dinheiro em Lenzi 2009 (Arachis): se uma leguminosa substitui ~metade do N, dá para pular o terceiro passo, o caro."
+     ],
+     "quiz": [
+      {
+       "q": "De 100 para 200 kg N/ha, quanto subiu a margem?",
+       "options": [
+        "Uns R$400/ha",
+        "Uns R$1.470/ha",
+        "Uns R$3.000/ha"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O que os terceiros 100 kg de N somaram à margem?",
+       "options": [
+        "Uns R$390/ha",
+        "Uns R$1.500/ha",
+        "Deram prejuízo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O adubo só paga se…",
+       "options": [
+        "Você põe mais animais para comer o pasto extra",
+        "Mantém o mesmo número de vacas",
+        "Aduba na seca"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Manutenção P-K + nitrogênio 200 kg/ha/ano em Mombaça (rotacionado)",
+      "result": "Margem R$3.148 vs 1.679/ha com 100 kg N; 4,65 vs 3,15 UA/ha; 1.261 vs 824 kg PV/ha",
+      "cost": "R$1.656/ha/ano de manutenção (vs 1.233) a preços de 2019 + capital para ~1,5 UA/ha a mais (fora do orçamento)",
+      "confidence": "média — ensaio de pastejo de 3 anos, 120 novilhos, mas orçamento parcial, sem testemunha sem N, sem contar o capital em gado"
+     },
+     "nicaragua": {
+      "why": "La Cruz: chuva o ano todo favorece o N, mas os temporais lavam a ureia — parcele e evite piquetes encharcados (Mombaça não tolera encharcamento). Aposentillo: só nas águas; a comida da seca continua limitando o rebanho. Confira preços de ureia vs boi na Nicarágua antes de escalar."
+     },
+     "caveat": "Skeptic: o ensaio do Mombaça não tem parcela sem N, então 'adubar vs não' não está testado aqui; a margem deixa fora o dinheiro das ~1,5 UA/ha extra; são novilhos de terminação, não vacas; a relação preço ureia/arroba na Nicarágua e a lixiviação em La Cruz são outras.",
+     "trial": "La Cruz, dois piquetes parecidos de bom capim por uma estação chuvosa: um com ~100 kg N/ha (em 3 parcelas), outro com ~200 kg N/ha (em 4); ajuste os animais à altura do pasto; pese animais-teste a cada 60 dias; custo por kg extra ganho."
+    },
+    {
+     "finding": "Registros de fazenda 2004–2017, Neudamm (Khomas, 409 ± 196 mm de chuva/ano), monta natural, estação de ≤90 dias, vacas cobertas com escore 3/5, 1.804 coberturas, 91 touros (~20 vacas/touro). Concepção: Nguni 78,3% (199/254), Afrikaner 70,9% (1.047/1.476), Simmental 64,9% (48/74); total 71,7%, de ~51% (2007, 160 mm) a ~85% (2013). Intervalo entre partos: Nguni 366 ± 35 d, Afrikaner 487 ± 62 d, Simmental 484 ± 110 d; 51% dos intervalos Nguni ≤1 ano vs 27% Afrikaner, 32% Simmental. Vacas Afrikaner >10 anos conceberam 60,4% vs 72,9% aos 4–10 anos. A idade do touro não teve efeito (70,7–72,1%). O artigo se contradiz sobre se Nguni vs Afrikaner difere significativamente na concepção.",
+     "simple": "As vacas Nguni, pequenas e locais, pariram a cada 366 dias; Afrikaner e Simmental, maiores, a cada ~485. Metade das Nguni pariu de novo em um ano, só 1 em 4 Afrikaner. Afrikaner velhas (>10 anos) emprenharam 60% vs 73% na melhor idade.",
+     "analogy": "Como uma caminhonete que pega toda manhã frente a um caminhão maior que perde uma viagem em cada três: a pequena carrega mais no ano.",
+     "chart": {
+      "title": "Intervalo entre partos por raça, fazenda semiárida da Namíbia",
+      "labels": [
+       "Nguni",
+       "Simmental",
+       "Afrikaner"
+      ]
+     },
+     "apply": {
+      "finca": "Anote a data de parto de cada vaca: liste as com intervalo >450 dias e as com >10 anos; são as primeiras a vender num ano seco.",
+      "dairy": "",
+      "broker": "",
+      "msc": "A raça está misturada com tamanho do rebanho, idade da vaca e ano; o intervalo só conta vacas que pariram de novo (viés de sobrevivência)."
+     },
+     "links": [
+      "Concorda com Lepen 1996 (Namíbia) e Muntean 2018 (Texas): vacas moderadas e adaptadas desmamam mais por vaca mantida.",
+      "Soma a Martínez 2021 (Veracruz): o custo é a vaca vazia — aqui uma média de 487 dias quer dizer que muitas Afrikaner perderam uma estação."
+     ],
+     "quiz": [
+      {
+       "q": "Intervalo entre partos das vacas Nguni?",
+       "options": [
+        "366 dias",
+        "487 dias",
+        "600 dias"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Concepção de vacas Afrikaner com mais de 10 anos vs 4–10 anos?",
+       "options": [
+        "60% vs 73%",
+        "73% vs 60%",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Primeiro passo para seu rebanho?",
+       "options": [
+        "Importar Nguni",
+        "Anotar datas de parto e marcar vacas >450 dias e >10 anos",
+        "Comprar touros mais velhos"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Raça pequena adaptada (Nguni) em vez de raças maiores; descartar vacas >10 anos",
+      "result": "Intervalo entre partos 366 vs ~485 d; concepção 78 vs 71% (Afrikaner); vacas >10 anos 60 vs 73%",
+      "cost": "Não informado. Não há Nguni na Nicarágua; a regra de descarte só custa manter registros",
+      "confidence": "baixa-média — 14 anos de registros de uma fazenda, grupos desiguais (103/382/35), raça misturada com idade e ano, contradição interna sobre significância"
+     },
+     "nicaragua": {
+      "why": "A raça não se transfere (não há Nguni na Nicarágua; seus equivalentes adaptados são cruzados Brahman e Crioulo/Reyna). A lição sim: em lugar seco, a vaca pequena adaptada volta a parir antes. A seca de Aposentillo é o mais parecido; em La Cruz a comida limita menos."
+     },
+     "caveat": "Skeptic: a raça está misturada com grupo de rebanho, idade da vaca e anos; o intervalo só conta vacas que pariram de novo; com estação de 90 dias, 487 dias significa estações perdidas, então bezerros por 100 vacas seguem a concepção (78 vs 71), não 100 vs 75. Descartar vacas velhas só paga se as novilhas forem mais baratas e emprenharem melhor.",
+     "trial": "Puxe 3 anos de datas de parto das duas fazendas; calcule o intervalo de cada vaca; compare por tipo (Brahman, F1, mestiça leiteira) e idade (>10 anos); venda os 10% piores antes da próxima seca e compare a % de parição do ano seguinte."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Estresse térmico — resfriar vacas leiteiras mestiças (aspersão na sala de espera + ventiladores), Brasil (PT)",
+     "why": "Meses quentes de Aposentillo: resfriar paga em litros por vaca tipo Girolando?",
+     "found": "Candidatos encontrados (não abertos): um trabalho do repositório UFU sobre resfriamento na sala de espera e um artigo da Redalyc.",
+     "next": "Guardar kg leite/vaca/dia com e sem resfriamento, ITU, custo de equipamento, água e energia, retorno."
+    },
+    {
+     "topic": "Argentina (3 papers) — economia do desmame precoce na cria (ES)",
+     "why": "Ferramenta de seca para Aposentillo: quanto custa cada vaca prenhe a mais.",
+     "found": "Candidatos encontrados (não abertos): documento do repositório UCA e arquivo do repositório UNNE.",
+     "next": "Guardar % de prenhez desmame precoce vs normal, custo da ração do bezerro, peso à desmama normal, margem por vaca."
+    },
+    {
+     "topic": "Texas (2 papers) — comprar feno vs produzir, economia de cria (EN)",
+     "why": "Decisão de comida da seca em Aposentillo: fazer ou comprar.",
+     "found": "Candidatos encontrados (não abertos): ficha de impacto econômico da Texas A&M AgriLife e um artigo no AgEcon Search.",
+     "next": "Guardar custo por tonelada e por vaca-dia, retorno líquido por vaca em cada opção, preço de equilíbrio do feno."
+    }
+   ]
+  }
+ }
+}
