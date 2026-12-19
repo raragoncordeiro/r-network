@@ -926,7 +926,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-17-1';
+  const APP_VER = '2026-12-18-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5276,6 +5276,56 @@ function tabBT(){
   return h;
 }
 
+function tabSem(){
+  const DS = (S.daily_summaries || []).slice().sort((a, b) => a.date < b.date ? -1 : 1);
+  if (!DS.length) return '<div class="tb-card"><h3>📋 Reporte semanal</h3><div class="tb-mu">Aparece después del primer resumen de cierre (4:10 PM).</div></div>';
+  // the 5 most recent trading days
+  const W = DS.slice(-5);
+  const sum = (k) => W.reduce((a, d) => a + (d[k] || 0), 0);
+  const n = sum('trades'), pnl = sum('net_pnl'), costs = sum('costs');
+  const wins = W.reduce((a, d) => a + (d.win_rate_pct != null ? d.win_rate_pct / 100 * d.trades : 0), 0);
+  const wr = n ? 100 * wins / n : null;
+  const L = W.reduce((a, d) => ({n: a.n + d.by_side.long.n, p: a.p + d.by_side.long.pnl}), {n: 0, p: 0});
+  const Sh = W.reduce((a, d) => ({n: a.n + d.by_side.short.n, p: a.p + d.by_side.short.pnl}), {n: 0, p: 0});
+  const hasR = W.some(d => d.day_return_pct != null), hasQ = W.some(d => d.bench_day_return_pct != null);
+  const botR = hasR ? W.reduce((a, d) => a * (1 + (d.day_return_pct || 0) / 100), 1) - 1 : null;
+  const qR = hasQ ? W.reduce((a, d) => a * (1 + (d.bench_day_return_pct || 0) / 100), 1) - 1 : null;
+  const rej = {}; W.forEach(d => (d.rejections || []).forEach(r => rej[r.reason] = (rej[r.reason] || 0) + r.n));
+  const rejTop = Object.entries(rej).sort((a, b) => b[1] - a[1]);
+  const worstDay = W.reduce((a, d) => d.net_pnl < a.net_pnl ? d : a, W[0]);
+  const oos = (S.backtest && S.backtest.out_of_sample) || {};
+  const errs = W.reduce((a, d) => a + (d.errors ? d.errors.length : 0), 0);
+  const worsts = W.filter(d => d.worst).map(d => d.worst);
+  const stopsInWorst = worsts.filter(t => t.exit_reason === 'stop_loss').length;
+  // mistakes found in the data
+  const M = [];
+  if (pnl < 0 && costs > Math.abs(pnl) * 0.4) M.push(['💸 Los costos pesaron', `Pagó ${usd(costs)} en costos frente a ${usd(pnl)} de resultado. Demasiados trades pequeños: conviene exigir señales más fuertes.`]);
+  if (L.n && Sh.n && L.p < 0 && L.p < Sh.p) M.push(['📉 Las compras fueron el problema', `Compras ${usd(L.p)} en ${L.n} trades vs cortos ${usd(Sh.p)} en ${Sh.n}. El mercado no acompañó las tendencias alcistas.`]);
+  if (Sh.n && Sh.p < 0 && Sh.p < L.p) M.push(['📈 Los cortos fueron el problema', `Cortos ${usd(Sh.p)} en ${Sh.n} trades vs compras ${usd(L.p)}.`]);
+  if (wr != null && oos.win_rate_pct && wr < oos.win_rate_pct - 10) M.push(['🎯 Acertó menos que en el backtest', `${num(wr, 1)}% esta semana vs ${num(oos.win_rate_pct, 1)}% esperado. Si sigue así 3 días, la pausa automática lo detiene.`]);
+  if (worsts.length && stopsInWorst >= Math.ceil(worsts.length / 2)) M.push(['🛑 Las peores salidas fueron stops', `${stopsInWorst} de los ${worsts.length} peores trades diarios terminaron en stop-loss: entradas que se dieron vuelta rápido.`]);
+  if (rejTop.length && rejTop[0][1] > 20) M.push(['🚧 Límites que frenaron señales', rejTop.slice(0, 3).map(([k, v]) => `${REJ[k] || k}: ${v}`).join(' · ') + '. Es el control de riesgo funcionando; no es un error, pero muestra dónde está el cuello de botella.']);
+  if (qR != null && botR != null && qR > botR + 0.005) M.push(['🐢 Le ganó comprar y mantener', `Bot ${pct(100 * botR)} vs ${esc(S.cumulative.benchmark)} ${pct(100 * qR)} en la semana.`]);
+  if (errs) M.push(['⚠️ Errores técnicos', `${errs} errores registrados. Revisa la lista de errores arriba.`]);
+  // adjustments
+  const PR = ((S.review || {}).proposals || []).filter(p => p.status === 'pending');
+  let h = `<div class="tb-card"><h3>📋 Semana ${esc(W[0].date.slice(5))} → ${esc(W[W.length - 1].date.slice(5))}</h3>
+    <div class="tb-kg">${kpi('P&L semana', usd(pnl), botR == null ? '' : pct(100 * botR), cls(pnl))}${kpi('Trades', n, num(n / W.length, 1) + ' por día')}
+    ${kpi('Acierto', wr == null ? '—' : num(wr, 1) + '%', oos.win_rate_pct ? 'backtest ' + num(oos.win_rate_pct, 1) + '%' : '')}${kpi(esc(S.cumulative.benchmark) + ' semana', qR == null ? '—' : pct(100 * qR), 'comprar y mantener', cls(qR))}
+    ${kpi('Costos', usd(costs), 'spread + deslizamiento')}${kpi('Peor día', usd(worstDay.net_pnl), esc(worstDay.date.slice(5)), 'tb-dn')}</div></div>`;
+  h += `<div class="tb-card"><h3>🗓️ Día por día</h3>${W.map(d => `<details class="tb-tr"><summary><b>${esc(d.date.slice(5))}</b>&nbsp;${d.trades} trades · ${d.win_rate_pct ?? '—'}% <span class="tb-r ${cls(d.net_pnl)}">${usd(d.net_pnl)}</span></summary>
+    <div class="tb-why">Compras ${d.by_side.long.n} (${usd(d.by_side.long.pnl)}) · Cortos ${d.by_side.short.n} (${usd(d.by_side.short.pnl)}) · costos ${usd(d.costs)}<br>
+    ${d.day_return_pct != null ? `Bot ${pct(d.day_return_pct)} vs ${esc(S.cumulative.benchmark)} ${pct(d.bench_day_return_pct)}<br>` : ''}
+    ${d.best ? `✅ Mejor: ${esc(d.best.sym)} ${sideTxt(d.best.side)} ${usd(d.best.net_pnl, 2)} (${esc(SIG[d.best.signal] || d.best.signal)})<br>❌ Peor: ${esc(d.worst.sym)} ${sideTxt(d.worst.side)} ${usd(d.worst.net_pnl, 2)} — ${esc(EXIT[d.worst.exit_reason] || d.worst.exit_reason)}<br>` : ''}
+    ${(d.rejections || []).length ? 'Bloqueadas: ' + d.rejections.slice(0, 3).map(r => `${esc(REJ[r.reason] || r.reason)} ${r.n}`).join(', ') : ''}</div></details>`).join('')}</div>`;
+  h += `<div class="tb-card"><h3>🔍 Errores de la semana</h3>${M.length ? M.map(([t, x]) => `<div class="tb-li" style="display:block"><b>${t}</b><div class="tb-mu" style="margin-top:2px">${x}</div></div>`).join('') : '<div class="tb-mu">Nada fuera de lo esperado esta semana.</div>'}</div>`;
+  h += `<div class="tb-card"><h3>🔧 Dónde ajustar</h3>${PR.length ? PR.map(p => `<div class="tb-li" style="display:block"><b>${esc(p.title)}</b> <span class="tb-badge2 ${p.recommended ? 'ok' : 'no'}">${p.recommended ? 'RECOMENDADA' : 'NO RECOMENDADA'}</span>
+      <div class="tb-mu">${esc(KEYTXT[p.change.key] || p.change.key)}: ${esc(fmtV(p.change.from))} → ${esc(fmtV(p.change.value))} · backtest ${usd(p.base.net_pnl)} → ${usd(p.test.net_pnl)}</div></div>`).join('') + '<div class="tb-mu" style="margin-top:6px">Apruébalas o recházalas en la pestaña 🧪 Backtest.</div>'
+    : '<div class="tb-mu">No hay correcciones pendientes. La revisión diaria propone cambios solo cuando los prueba en el backtest.</div>'}
+    <div class="tb-mu" style="margin-top:8px">Una semana es muy poca muestra: un ajuste solo vale si también mejora en el backtest de meses.</div></div>`;
+  return h;
+}
+
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -5291,7 +5341,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['hoy', '⚡', 'Hoy'], ['rend', '📈', 'Rendimiento'], ['bt', '🧪', 'Backtest'], ['real', '💵', 'Real $']];
+  const TABS = [['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -5302,7 +5352,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + (S ? '' : setup());
