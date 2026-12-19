@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-19",
+ "hook": "Hey R, I reviewed 79 new ads (30 are copies of ads already listed) and 0 passed Filete, so no deal today. New Filé Mignon: San Simian Lodge, a working lakefront hotel on Laguna de Apoyo, now $500k after $650k → $585k (−23%). For the orphanage, a 5-bedroom house in Colonia Nicarao was cut to $84k ($16.8k per bedroom, risk 3).",
+ "deals": [],
+ "orphanage": [
+  {
+   "id": "32881992",
+   "cat": "casas",
+   "loc": "Colonia Nicarao, Managua",
+   "price": 84000,
+   "risk": 3,
+   "rent": "n/a",
+   "source": "encuentra24 (robot data; ad page stopped by a permission prompt)",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/house-for-sale-in-colonia-nicarao-managua-5-bed-2-bath-us-84-000/32881992",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/88/19/92/32881992_d766a4ee31be66d9b181dfbf81f13d42-e5a8c41",
+   "title": "Colonia Nicarao, Managua — 5-bd / 2-ba house, 259 m², cut $93k → $84k",
+   "metric": "$16.8k per bedroom, $324/m². 10% below the $93k asked for what looks like the same house by another agent (32889308: 259 m², 5 bd, $93k, left the portal Dec 17). The other two active Nicarao houses ask $93k (252 m², 5 bd) and $95k (225 m², 4 bd); a KW 4-bd 224 m² at $89k (31461776) left after Dec 18. Only 2 active comps (3 with the $93k copy that left), so it does not meet R's ≥5-comp rule: an orphanage option, not a deal.",
+   "value": "Comps: $89–95k (n=2 active + the $89k KW ad that left). Build cost alone (estimate): 259 m² × $450 × 0.6 for an older house ≈ $70k, which leaves ≈$14k for the lot. A KW ad titled 'House sold in Central Zone Colonia Nicarao' (29192312, 242 m², 3 bd) asked $65k and left Dec 14.",
+   "why": "Five bedrooms in a central, established barrio for under $85k, about $5–11k below every other Nicarao ad. Cheaper 5-bd houses exist in Managua (Villa Reconciliación $43k, San Judas $48k, Tiscapa $75k), but this one is the larger house (259 m²). 259 m² is not a round number of varas (≈371 vr²), so it is probably the house, not the lot. Elio Pérez Molina is cutting his stock this week (Diriamba, Nicarao, La Fuente).",
+   "bear": "Only 2 baths for 5 bedrooms, no lot size, no photos read. A 3-bd house in the same barrio was marked sold at $65k, so $84k may still be the full price for an old house. If the $93k copy left because it sold, this one may be gone soon or be the same sold house.",
+   "verify": [
+    "Escritura inscrita, libertad de gravamen, catastro, solvencia municipal",
+    "Is it the same house as the $93k copy (32889308), and why did that ad leave?",
+    "Lot size, roof and plumbing age; street flooding; zoning for a children's home"
+   ]
+  }
+ ],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "No deal today: 79 new ads, 30 are copies",
+   "detail": "Edmundo Delgadillo posted 39, of which 30 repeat the title and price of his own ads already listed. 18 new houses, 17 land, 31 house rentals; 0 new fincas. None of the 79 has a photo. The Las Jaguitas quinta ($180k, 3,795 m²) is now posted 8 times by 6 accounts and the Villa Rubén Darío 3-bd ($69.3k) 5 times: same house, not new stock."
+  },
+  {
+   "headline": "9 price changes: Elio Pérez Molina keeps cutting",
+   "detail": "Colonia Nicarao 5-bd $93k → $84k and Barrio La Fuente 5-bd/4-ba 293 m² $113.5k → $110k (both Elio Pérez Molina, who cut Diriamba yesterday). El Rodeo (Santo Domingo) lot $115k → $82.5k (−28%, no size given). Masachapa rustic beach house $65k → $55k. One raise: Santo Domingo 155 m² $139k → $145k. Rentals: El Rodeo $3,300 → $2,200, Las Colinas condo $1,600 → $1,100, Las Cumbres $1,600 → $1,500 a month, office module $500 → $450."
+  },
+  {
+   "headline": "Legacy + Angela Gutiérrez are back: not a sale",
+   "detail": "Yesterday their 82 ads all left in one night. Today 77 of the 82 are back, including the irrigated Santa Teresa finca (31838050, $270k; RE/MAX copy $260k). It was a one-night drop, so yesterday's exit does not count as a sale."
+  },
+  {
+   "headline": "Robot still capped: 647 exits, 712 returns",
+   "detail": "Robot 2.0.1 for the 10th night, houses at 4,498. 633 of 647 exits are houses (REAL ESTATE AGENT 158, KW 124 + 71) and 705 of 1,445 pending exits came back, so pending is now 1,387. Only 14 non-house exits. Land listings are 2,135, up from 2,050 a week ago (+4%), mostly reposts."
+  },
+  {
+   "headline": "Since Nov 30: 1,405 listings added, 1,865 off the portal now",
+   "detail": "Added: 503 houses, 353 house rentals, 219 land, 108 shop rentals, 63 beach. Off the portal: 1,432 houses, 175 house rentals, 112 land. Off the portal is not sold; the house cap inflates it. Full 30 days arrives Dec 30."
+  },
+  {
+   "headline": "Photos of exits: 1,155/1,188 kept (97.2%)",
+   "detail": "Exits in the last 7 days with a photo. New ads are the problem: 0 of 79 today and 59 of 919 active ads first seen since Dec 9 have a photo (6.4%). Robot ad pages were stopped by a permission prompt, so I could not test whether exit photos still load."
+  },
+  {
+   "headline": "My record: 67 picks, 9 hits, 1 miss — hit rate 90% (provisional)",
+   "detail": "11 picks have left the market. Most house-pick exits are inside the robot's house cap and Santa Teresa came back today, so none count as confirmed sales until robot 2.0.2."
+  }
+ ],
+ "watch": "Photos and the robot: 0 of today's 79 new ads have a photo and the robot is still 2.0.1 (houses capped at 4,498). Load robot 2.0.2 (extension/r-robot.zip) on your PC. Then one call: ask Elio Pérez Molina whether the Nicarao 5-bd is the same house as the $93k ad that left on Dec 17, and for its lot size.",
+ "prep": [
+  {
+   "topic": "San Simian Lodge: income and title",
+   "why": "Price fell $650k → $500k; a hotel is worth its income, and inside the Apoyo reserve permits decide what you can keep or build.",
+   "found": "Ad (stored copy Oct 13): 6 cabins / 20 guests, restaurant, beach bar, 2,001 m² lot, community water with tanks, 'profitable', 9.4 on Booking.com; no title, no revenue figures. Still listed on Expedia and Hotels.com.",
+   "next": "Find room rates on booking sites → estimate gross income at 50–60% occupancy (estimate) → value at a cap rate; look for MARENA rules for the Apoyo reserve shore.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-beachfront-homes-and-lots/lakefront-boutique-hotel-in-laguna-de-apoyo-reserve-san-simian-lodge/31830503",
+    "https://www.expedia.com/Managua-Hotels-San-Simian-Lodge.h39164643.Hotel-Information"
+   ]
+  },
+  {
+   "topic": "Colonia Nicarao 5-bd: same house as the $93k copy?",
+   "why": "If the $93k copy (32889308) left because it sold, $84k is a re-list of a sold house; if not, it is the cheapest of the Nicarao 5-bd ads.",
+   "found": "32881992 $84k (Elio Pérez Molina) and 32889308 $93k (REAL ESTATE AGENT, left Dec 17): both 259 m², 5 bd, 2 ba. KW 'House sold' 29192312 $65k 242 m² left Dec 14.",
+   "next": "Watch whether 32889308 returns; search the ad text for lot size and the street; compare photos if the photo host opens.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/house-for-sale-in-colonia-nicarao-managua-5-bed-2-bath-us-84-000/32881992",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/tp-colonia-nicarao-u-93-000/32889308"
+   ]
+  },
+  {
+   "topic": "El Timal / Malacatoya 5 mz at $10k",
+   "why": "$2k per mz vs $10–12k per mz for other El Timal land (n=4): a 5× gap is a size error, derechos or flood land by Lake Managua.",
+   "found": "33351969, private seller Apolonio Lopez Guido, 35,130 m² = 5.0 mz, no photo, first seen Dec 9. Other El Timal land: $48–50k for 4–5 mz (Edmundo Delgadillo ×3, Marvin Vasquez).",
+   "next": "Read the ad for title type, road and flooding; if it is clean, it is a cheap test plot for irrigated pasture.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/finca-5-manzanas-ubicada-en-el-timal-malacatoya/33351969",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/terreno-en-el-timal-tipitapa/31287751"
+   ]
+  }
+ ],
+ "filet": [
+  "31830503"
+ ],
+ "scan": {
+  "reviewed": 12209,
+  "new": 79,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-19 08:43 UTC)",
+   "encuentra24 ad 31830503 (stored copy, Oct 13)",
+   "Expedia / Hotels.com (San Simian Lodge still listed as a hotel)"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-19T08:43:41.416Z",
+  "note": "Robot 2.0.1, houses capped at 4,498. Opened: 31830503 (stored copy of Oct 13). Not opened: 32881992 and 33232066 (permission prompt, nobody to approve), 31461776 (site error). Prep from Dec 18: Diriamba 32470789 $125k / 32480120 $140k unchanged, 31641215 still out; Los Altos 33397363 still $15k, comarca not found; Carretera Sur 33232066 still $200k, built m² still unknown. Photo host not tested. Not Monday: no macro. No open [Broker] issues."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, revisé 79 anuncios nuevos (30 son copias de anuncios ya listados) y 0 pasaron Filete, así que hoy no hay ganga. Nuevo en Filé Mignon: San Simian Lodge, un hotel funcionando a la orilla de la Laguna de Apoyo, ahora a $500k después de $650k → $585k (−23%). Para el orfanato, una casa de 5 cuartos en Colonia Nicarao bajó a $84k ($16.8k por cuarto, riesgo 3).",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Colonia Nicarao, Managua — casa de 5 hab / 2 baños, 259 m², rebajada de $93k a $84k",
+     "metric": "$16.8k por cuarto, $324/m². 10% bajo los $93k que pedía otro agente por lo que parece la misma casa (32889308: 259 m², 5 hab, $93k, salió del portal el 17 dic). Las otras dos casas activas en Nicarao piden $93k (252 m², 5 hab) y $95k (225 m², 4 hab); una de KW de 4 hab y 224 m² a $89k (31461776) salió después del 18 dic. Solo 2 comparables activos (3 con la copia de $93k que salió), así que no cumple tu regla de ≥5: es una opción para el orfanato, no una ganga.",
+     "value": "Comparables: $89–95k (n=2 activos + el de KW a $89k que salió). Solo el costo de construcción (estimado): 259 m² × $450 × 0.6 por ser casa vieja ≈ $70k, lo que deja ≈$14k para el terreno. Un anuncio de KW titulado 'Casa vendida en zona central, Colonia Nicarao' (29192312, 242 m², 3 hab) pedía $65k y salió el 14 dic.",
+     "why": "Cinco cuartos en un barrio central y consolidado por menos de $85k, unos $5–11k debajo de todos los demás anuncios de Nicarao. Hay casas de 5 hab más baratas en Managua (Villa Reconciliación $43k, San Judas $48k, Tiscapa $75k), pero esta es la casa más grande (259 m²). 259 m² no es un número redondo de varas (≈371 vr²), así que probablemente es la casa y no el lote. Elio Pérez Molina está rebajando su inventario esta semana (Diriamba, Nicarao, La Fuente).",
+     "bear": "Solo 2 baños para 5 cuartos, sin tamaño de lote y sin fotos revisadas. Una casa de 3 hab en el mismo barrio se marcó vendida a $65k, así que $84k puede ser el precio completo de una casa vieja. Si la copia de $93k salió porque se vendió, esta puede desaparecer pronto o ser la misma casa vendida.",
+     "verify": [
+      "Escritura inscrita, libertad de gravamen, catastro, solvencia municipal",
+      "¿Es la misma casa que la copia de $93k (32889308) y por qué salió ese anuncio?",
+      "Tamaño del lote, edad del techo y la tubería; si la calle se inunda; uso de suelo para un hogar de niños"
+     ]
+    }
+   ],
+   "fincas": [],
+   "market": [
+    {
+     "headline": "Sin ganga hoy: 79 anuncios nuevos, 30 son copias",
+     "detail": "Edmundo Delgadillo publicó 39, de los cuales 30 repiten título y precio de sus propios anuncios ya listados. 18 casas nuevas, 17 terrenos, 31 casas en renta; 0 fincas nuevas. Ninguno de los 79 tiene foto. La quinta de Las Jaguitas ($180k, 3,795 m²) ya está publicada 8 veces por 6 cuentas y la casa de 3 hab en Villa Rubén Darío ($69.3k) 5 veces: la misma casa, no inventario nuevo."
+    },
+    {
+     "headline": "9 cambios de precio: Elio Pérez Molina sigue rebajando",
+     "detail": "Colonia Nicarao 5 hab $93k → $84k y Barrio La Fuente 5 hab/4 baños 293 m² $113.5k → $110k (ambas de Elio Pérez Molina, que ayer rebajó la de Diriamba). Lote en El Rodeo (Santo Domingo) $115k → $82.5k (−28%, sin tamaño). Casa rústica de playa en Masachapa $65k → $55k. Una subida: Santo Domingo 155 m² $139k → $145k. Rentas: El Rodeo $3,300 → $2,200, condominio Las Colinas $1,600 → $1,100, Las Cumbres $1,600 → $1,500 al mes, módulo de oficina $500 → $450."
+    },
+    {
+     "headline": "Legacy + Angela Gutiérrez volvieron: no fue venta",
+     "detail": "Ayer sus 82 anuncios salieron en una noche. Hoy 77 de los 82 volvieron, incluida la finca con riego de Santa Teresa (31838050, $270k; copia de RE/MAX $260k). Fue una caída de una noche, así que la salida de ayer no cuenta como venta."
+    },
+    {
+     "headline": "Robot aún con tope: 647 salidas, 712 regresos",
+     "detail": "Robot 2.0.1 por 10.ª noche, casas en 4,498. 633 de 647 salidas son casas (REAL ESTATE AGENT 158, KW 124 + 71) y 705 de 1,445 salidas pendientes regresaron, así que quedan 1,387 pendientes. Solo 14 salidas que no son casas. Terrenos: 2,135, contra 2,050 hace una semana (+4%), casi todo republicaciones."
+    },
+    {
+     "headline": "Desde el 30 nov: 1,405 anuncios agregados, 1,865 fuera del portal hoy",
+     "detail": "Agregados: 503 casas, 353 casas en renta, 219 terrenos, 108 locales en renta, 63 de playa. Fuera del portal: 1,432 casas, 175 casas en renta, 112 terrenos. Fuera del portal no es vendido; el tope de casas lo infla. Los 30 días completos llegan el 30 dic."
+    },
+    {
+     "headline": "Fotos de salidas: 1,155/1,188 conservan foto (97.2%)",
+     "detail": "Salidas de los últimos 7 días con foto. El problema son los anuncios nuevos: 0 de 79 hoy y 59 de 919 activos vistos desde el 9 dic tienen foto (6.4%). Las páginas de anuncios del robot quedaron detenidas por un aviso de permiso, así que no pude probar si las fotos de salidas siguen cargando."
+    },
+    {
+     "headline": "Mi récord: 67 picks, 9 aciertos, 1 fallo — 90% de acierto (provisional)",
+     "detail": "11 picks salieron del mercado. La mayoría de las salidas de casas están dentro del tope del robot y Santa Teresa volvió hoy, así que ninguna cuenta como venta confirmada hasta el robot 2.0.2."
+    }
+   ],
+   "watch": "Fotos y robot: 0 de los 79 anuncios nuevos de hoy tienen foto y el robot sigue en 2.0.1 (casas topadas en 4,498). Carga el robot 2.0.2 (extension/r-robot.zip) en tu PC. Después, una llamada: pregúntale a Elio Pérez Molina si la casa de 5 hab en Nicarao es la misma del anuncio de $93k que salió el 17 dic, y el tamaño del lote.",
+   "prep": [
+    {
+     "topic": "San Simian Lodge: ingresos y escritura",
+     "why": "El precio bajó de $650k a $500k; un hotel vale lo que produce, y dentro de la reserva de Apoyo los permisos deciden qué puedes mantener o construir.",
+     "found": "Anuncio (copia guardada del 13 oct): 6 cabañas / 20 huéspedes, restaurante, bar de playa, lote de 2,001 m², agua comunitaria con tanques, 'rentable', 9.4 en Booking.com; sin escritura ni cifras de ingresos. Sigue en Expedia y Hotels.com.",
+     "next": "Buscar tarifas en sitios de reserva → estimar ingreso bruto al 50–60% de ocupación (estimado) → valorar por tasa de capitalización; buscar las reglas de MARENA para la orilla de la reserva de Apoyo."
+    },
+    {
+     "topic": "Colonia Nicarao 5 hab: ¿la misma casa que la copia de $93k?",
+     "why": "Si la copia de $93k (32889308) salió porque se vendió, $84k es la re-publicación de una casa vendida; si no, es la más barata de los anuncios de 5 hab en Nicarao.",
+     "found": "32881992 $84k (Elio Pérez Molina) y 32889308 $93k (REAL ESTATE AGENT, salió el 17 dic): ambas 259 m², 5 hab, 2 baños. KW 'Casa vendida' 29192312 $65k 242 m² salió el 14 dic.",
+     "next": "Ver si 32889308 vuelve; buscar en el texto del anuncio el tamaño del lote y la calle; comparar fotos si el servidor de fotos abre."
+    },
+    {
+     "topic": "El Timal / Malacatoya: 5 mz a $10k",
+     "why": "$2k por mz contra $10–12k por mz de otros terrenos en El Timal (n=4): una brecha de 5× es error de tamaño, derechos o tierra que se inunda junto al Lago de Managua.",
+     "found": "33351969, vendedor particular Apolonio Lopez Guido, 35,130 m² = 5.0 mz, sin foto, visto desde el 9 dic. Otros terrenos en El Timal: $48–50k por 4–5 mz (Edmundo Delgadillo ×3, Marvin Vasquez).",
+     "next": "Leer el anuncio: tipo de título, camino e inundaciones; si está limpio, es un lote barato para probar pasto con riego."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, revisei 79 anúncios novos (30 são cópias de anúncios já listados) e 0 passaram no Filete, então hoje não há pechincha. Novo no Filé Mignon: San Simian Lodge, um hotel funcionando à beira da Laguna de Apoyo, agora a $500k depois de $650k → $585k (−23%). Para o orfanato, uma casa de 5 quartos na Colonia Nicarao caiu para $84k ($16,8k por quarto, risco 3).",
+   "deals": [],
+   "orphanage": [
+    {
+     "title": "Colonia Nicarao, Manágua — casa de 5 quartos / 2 banheiros, 259 m², reduzida de $93k para $84k",
+     "metric": "$16,8k por quarto, $324/m². 10% abaixo dos $93k que outro corretor pedia pelo que parece a mesma casa (32889308: 259 m², 5 quartos, $93k, saiu do portal em 17/dez). As outras duas casas ativas em Nicarao pedem $93k (252 m², 5 quartos) e $95k (225 m², 4 quartos); uma da KW de 4 quartos e 224 m² a $89k (31461776) saiu depois de 18/dez. Só 2 comparáveis ativos (3 com a cópia de $93k que saiu), então não cumpre sua regra de ≥5: é uma opção para o orfanato, não uma pechincha.",
+     "value": "Comparáveis: $89–95k (n=2 ativos + o da KW a $89k que saiu). Só o custo de construção (estimativa): 259 m² × $450 × 0,6 por ser casa antiga ≈ $70k, o que deixa ≈$14k para o terreno. Um anúncio da KW intitulado 'Casa vendida na zona central, Colonia Nicarao' (29192312, 242 m², 3 quartos) pedia $65k e saiu em 14/dez.",
+     "why": "Cinco quartos num bairro central e consolidado por menos de $85k, uns $5–11k abaixo de todos os outros anúncios de Nicarao. Há casas de 5 quartos mais baratas em Manágua (Villa Reconciliación $43k, San Judas $48k, Tiscapa $75k), mas esta é a casa maior (259 m²). 259 m² não é um número redondo de varas (≈371 vr²), então provavelmente é a casa, não o lote. Elio Pérez Molina está reduzindo o estoque dele esta semana (Diriamba, Nicarao, La Fuente).",
+     "bear": "Só 2 banheiros para 5 quartos, sem tamanho do lote e sem fotos lidas. Uma casa de 3 quartos no mesmo bairro foi marcada vendida a $65k, então $84k pode ser o preço cheio de uma casa antiga. Se a cópia de $93k saiu porque vendeu, esta pode sumir logo ou ser a mesma casa vendida.",
+     "verify": [
+      "Escritura inscrita, libertad de gravamen, catastro, solvencia municipal",
+      "É a mesma casa da cópia de $93k (32889308), e por que esse anúncio saiu?",
+      "Tamanho do lote, idade do telhado e do encanamento; se a rua alaga; zoneamento para um lar de crianças"
+     ]
+    }
+   ],
+   "fincas": [],
+   "market": [
+    {
+     "headline": "Sem pechincha hoje: 79 anúncios novos, 30 são cópias",
+     "detail": "Edmundo Delgadillo publicou 39, dos quais 30 repetem título e preço de anúncios dele já listados. 18 casas novas, 17 terrenos, 31 casas para alugar; 0 fazendas novas. Nenhum dos 79 tem foto. A chácara de Las Jaguitas ($180k, 3.795 m²) já está publicada 8 vezes por 6 contas e a casa de 3 quartos em Villa Rubén Darío ($69,3k) 5 vezes: a mesma casa, não estoque novo."
+    },
+    {
+     "headline": "9 mudanças de preço: Elio Pérez Molina continua reduzindo",
+     "detail": "Colonia Nicarao 5 quartos $93k → $84k e Barrio La Fuente 5 quartos/4 banheiros 293 m² $113,5k → $110k (ambas de Elio Pérez Molina, que ontem reduziu a de Diriamba). Lote em El Rodeo (Santo Domingo) $115k → $82,5k (−28%, sem tamanho). Casa rústica de praia em Masachapa $65k → $55k. Uma alta: Santo Domingo 155 m² $139k → $145k. Aluguéis: El Rodeo $3.300 → $2.200, condomínio Las Colinas $1.600 → $1.100, Las Cumbres $1.600 → $1.500 por mês, módulo de escritório $500 → $450."
+    },
+    {
+     "headline": "Legacy + Angela Gutiérrez voltaram: não foi venda",
+     "detail": "Ontem os 82 anúncios delas saíram numa noite. Hoje 77 dos 82 voltaram, incluindo a fazenda irrigada de Santa Teresa (31838050, $270k; cópia da RE/MAX $260k). Foi uma queda de uma noite, então a saída de ontem não conta como venda."
+    },
+    {
+     "headline": "Robô ainda com teto: 647 saídas, 712 retornos",
+     "detail": "Robô 2.0.1 pela 10.ª noite, casas em 4.498. 633 de 647 saídas são casas (REAL ESTATE AGENT 158, KW 124 + 71) e 705 de 1.445 saídas pendentes voltaram, então restam 1.387 pendentes. Só 14 saídas que não são casas. Terrenos: 2.135, contra 2.050 há uma semana (+4%), quase tudo republicação."
+    },
+    {
+     "headline": "Desde 30/nov: 1.405 anúncios adicionados, 1.865 fora do portal hoje",
+     "detail": "Adicionados: 503 casas, 353 casas para alugar, 219 terrenos, 108 lojas para alugar, 63 de praia. Fora do portal: 1.432 casas, 175 casas para alugar, 112 terrenos. Fora do portal não é vendido; o teto de casas infla o número. Os 30 dias completos chegam em 30/dez."
+    },
+    {
+     "headline": "Fotos das saídas: 1.155/1.188 mantêm foto (97,2%)",
+     "detail": "Saídas dos últimos 7 dias com foto. O problema são os anúncios novos: 0 de 79 hoje e 59 de 919 ativos vistos desde 9/dez têm foto (6,4%). As páginas de anúncio do robô foram paradas por um aviso de permissão, então não consegui testar se as fotos das saídas ainda carregam."
+    },
+    {
+     "headline": "Meu placar: 67 picks, 9 acertos, 1 erro — 90% de acerto (provisório)",
+     "detail": "11 picks saíram do mercado. A maioria das saídas de casas está dentro do teto do robô e Santa Teresa voltou hoje, então nenhuma conta como venda confirmada até o robô 2.0.2."
+    }
+   ],
+   "watch": "Fotos e robô: 0 dos 79 anúncios novos de hoje têm foto e o robô continua no 2.0.1 (casas limitadas a 4.498). Carregue o robô 2.0.2 (extension/r-robot.zip) no seu PC. Depois, uma ligação: pergunte a Elio Pérez Molina se a casa de 5 quartos em Nicarao é a mesma do anúncio de $93k que saiu em 17/dez, e o tamanho do lote.",
+   "prep": [
+    {
+     "topic": "San Simian Lodge: receita e escritura",
+     "why": "O preço caiu de $650k para $500k; um hotel vale o que rende, e dentro da reserva de Apoyo as licenças decidem o que você pode manter ou construir.",
+     "found": "Anúncio (cópia salva de 13/out): 6 cabanas / 20 hóspedes, restaurante, bar de praia, lote de 2.001 m², água comunitária com tanques, 'rentável', 9,4 no Booking.com; sem escritura nem números de receita. Continua no Expedia e Hotels.com.",
+     "next": "Buscar diárias nos sites de reserva → estimar receita bruta com 50–60% de ocupação (estimativa) → avaliar por taxa de capitalização; buscar as regras do MARENA para a margem da reserva de Apoyo."
+    },
+    {
+     "topic": "Colonia Nicarao 5 quartos: a mesma casa da cópia de $93k?",
+     "why": "Se a cópia de $93k (32889308) saiu porque vendeu, $84k é a republicação de uma casa vendida; se não, é a mais barata dos anúncios de 5 quartos em Nicarao.",
+     "found": "32881992 $84k (Elio Pérez Molina) e 32889308 $93k (REAL ESTATE AGENT, saiu em 17/dez): ambas 259 m², 5 quartos, 2 banheiros. KW 'Casa vendida' 29192312 $65k 242 m² saiu em 14/dez.",
+     "next": "Ver se 32889308 volta; buscar no texto do anúncio o tamanho do lote e a rua; comparar fotos se o servidor de fotos abrir."
+    },
+    {
+     "topic": "El Timal / Malacatoya: 5 mz por $10k",
+     "why": "$2k por mz contra $10–12k por mz de outros terrenos em El Timal (n=4): uma diferença de 5× é erro de tamanho, direitos de posse ou terra que alaga junto ao Lago de Manágua.",
+     "found": "33351969, vendedor particular Apolonio Lopez Guido, 35.130 m² = 5,0 mz, sem foto, visto desde 9/dez. Outros terrenos em El Timal: $48–50k por 4–5 mz (Edmundo Delgadillo ×3, Marvin Vasquez).",
+     "next": "Ler o anúncio: tipo de título, estrada e alagamento; se estiver limpo, é um lote barato para testar pasto irrigado."
+    }
+   ]
+  }
+ }
+}
