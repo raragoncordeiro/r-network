@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-19",
+ "hello": "⚠️ The Robot ran last night but is still on 2.0.1 for the 10th night (647 exits, 633 of them houses = the cap, not sales): load 2.0.2 on the Mac (extension/r-robot.zip → chrome://extensions → Load unpacked). The Broker hit permission prompts for the 4th day (2 ad pages unread): set the Broker's scheduled task to automatic approval. Hey R, here's what I have for you today: early weaning lifted second-calf heifers from 64% to 89% pregnant — at today's maize and calf prices it pays ~2 to 1 on thin young cows, not on fat adults; a Texas model says sell cows early in a drought instead of buying feed (+$100–146k cash over 10 years, 200 cows); and a 5-bedroom Colonia Nicarao house cut to $84k for the orphanage.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Early-wean only the thin young cows: ~2 to 1",
+   "text": "Neuquén trial, 320 cows: weaning at 2–4 months lifted pregnancy 76→91%; second-calf heifers 64→89%, adult cows 81→92%. Cost per calf: ~64 kg concentrate (at maize C$1,041/qq wholesale, The Buyer Dec 17 ≈ C$1,470) + 7.3 kg less calf (× C$110–161/kg, La Chontaleña Nov 26 ≈ C$800–1,175) ≈ C$2,270–2,650. On 20 thin young cows: +5 calves × ~145 kg × C$110–161 ≈ C$80–117k for C$45–53k; on adult cows +2 calves ≈ C$35–51k — breakeven at best (my estimate; auction price 23 days old). Run the Scholar's 20 vs 20 trial at Aposentillo this dry season.",
+   "go": "scholar",
+   "ref": "https://repositorio.uca.edu.ar/bitstream/123456789/337/1/doc.pdf"
+  },
+  {
+   "agent": "scholar",
+   "title": "Write the Aposentillo drought rule now: sell before you buy feed",
+   "text": "Texas, 200-cow ranch, 10-year simulation: feeding bought hay through drought (3.65 t + 0.73 t cubes per cow per year) ended with $327k cash; destocking 75–100% early ended with $437–473k (+$10–15k net income a year). Low confidence (model, 2011 prices), but the rule fits a sure 5–6-month dry season. Order to sell: open cows, culls, older steers. A 400 kg cull cow ≈ C$25,200–32,400 (C$63–81/kg, Nov 26, estimate). Option: move animals to La Cruz instead of selling.",
+   "go": "scholar",
+   "ref": "https://ageconsearch.umn.edu/record/302996/files/JAFEEconomicImpact.pdf"
+  },
+  {
+   "agent": "broker",
+   "title": "Colonia Nicarao 5-bd house cut to $84k (orphanage)",
+   "text": "259 m², 5 bd / 2 ba, $93k → $84k ($16.8k per bedroom, $324/m², risk 3); the other Nicarao 5-bd ads ask $93–95k, but only 2 comps. Build cost alone ≈ $70k (estimate). One call to Elio Pérez Molina: is it the same house as the $93k ad that left Dec 17, and the lot size? Also new Filé Mignon: San Simian Lodge (Apoyo) $650k → $500k, worth its income — no revenue figures yet.",
+   "go": "broker",
+   "ref": "32881992"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time (10:55): give the 3 m corredor its own lower roof on a ledger instead of stretched house rafters, so a lifted veranda roof can't take the house roof (≈C$2,000–4,000, estimate). Notebook +10.",
+   "kb_lines": 237
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time (7:10): 79 new ads (30 copies, 0 with photo), 0 Filete, no deal; orphanage Nicarao 5-bd $84k; Filé Mignon San Simian Lodge $500k. Legacy's 82 ads came back (yesterday's exit was not a sale). 4th day of permission prompts: 2 ad pages unread. Notebook +5.",
+   "kb_lines": 153
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time (7:40): 3 papers on 3 topics — early weaning Argentina (ES), drought destock vs hay Texas (EN), holding-pen cooling Brazil (PT: −33 breaths/min, milk unchanged). Yesterday's prep used, 3 new. Notebook +8.",
+   "kb_lines": 253
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last run Thu Dec 17 (2 days old); next Mon Dec 21, 8:22. Maize C$1,041/qq wholesale. Auction still Nov 26 (23 days), no farm milk price. Notebook unchanged (42).",
+   "kb_lines": 42
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last run Fri Dec 18 (108 candidates); next Tue Dec 22, 8:47. Still no cattle vet with a phone near Aposentillo.",
+   "kb_lines": 66
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol 09:14: no missing runs. No [RUN], urgent or [Chief] message open.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran (Dec 19 08:43 UTC, 415 pages, 12,209 active, reader ok) but 10th night on 2.0.1: houses stop at 4,498, so exits are not sales. 0 of 79 new ads with photo. Load 2.0.2 on the Mac; I can't do it remotely.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Sunday: The Builder, The Broker and The Scholar as usual, plus my weekly review. The Buyer returns Mon Dec 21, The Scout Tue Dec 22.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ El robot corrió anoche pero sigue en 2.0.1 por 10ª noche (647 salidas, 633 son casas = el tope, no ventas): carga la 2.0.2 en la Mac (extension/r-robot.zip → chrome://extensions → Cargar descomprimida). The Broker chocó con avisos de permiso por 4º día (2 anuncios sin leer): pon la tarea programada de The Broker en aprobación automática. Hey R, esto es lo que tengo para ti hoy: el destete precoz subió las vacas de segundo parto de 64% a 89% preñadas — con el maíz y el ternero de hoy paga ~2 a 1 en vacas jóvenes flacas, no en adultas gordas; un modelo de Texas dice vender vacas temprano en sequía en vez de comprar comida (+$100–146k de caja en 10 años, 200 vacas); y una casa de 5 cuartos en Colonia Nicarao bajó a $84k para el orfanato.",
+   "top": [
+    {
+     "title": "Destete precoz solo en las vacas jóvenes flacas: ~2 a 1",
+     "text": "Ensayo en Neuquén, 320 vacas: destetar a los 2–4 meses subió la preñez de 76→91%; vacas de segundo parto 64→89%, adultas 81→92%. Costo por ternero: ~64 kg de concentrado (con maíz a C$1,041/qq mayorista, The Buyer 17 dic ≈ C$1,470) + 7.3 kg menos de ternero (× C$110–161/kg, La Chontaleña 26 nov ≈ C$800–1,175) ≈ C$2,270–2,650. En 20 vacas jóvenes flacas: +5 terneros × ~145 kg × C$110–161 ≈ C$80–117k por C$45–53k; en vacas adultas +2 terneros ≈ C$35–51k — empate como mucho (mi estimado; precio de subasta de hace 23 días). Haz el ensayo 20 vs 20 de The Scholar en Aposentillo esta seca."
+    },
+    {
+     "title": "Escribe ya la regla de sequía de Aposentillo: vende antes de comprar comida",
+     "text": "Texas, finca de 200 vacas, simulación a 10 años: alimentar con heno comprado durante la sequía (3.65 t + 0.73 t de cubos por vaca al año) terminó con $327k de caja; descargar 75–100% temprano terminó con $437–473k (+$10–15k de ingreso neto al año). Confianza baja (modelo, precios 2011), pero la regla calza con una seca segura de 5–6 meses. Orden de venta: vacas vacías, descartes, novillos mayores. Una vaca de descarte de 400 kg ≈ C$25,200–32,400 (C$63–81/kg, 26 nov, estimado). Opción: mover animales a La Cruz en vez de vender."
+    },
+    {
+     "title": "Casa de 5 cuartos en Colonia Nicarao bajó a $84k (orfanato)",
+     "text": "259 m², 5 cuartos / 2 baños, $93k → $84k ($16.8k por cuarto, $324/m², riesgo 3); las otras casas de 5 cuartos en Nicarao piden $93–95k, pero solo hay 2 comparables. Solo construir costaría ≈ $70k (estimado). Una llamada a Elio Pérez Molina: ¿es la misma casa del anuncio de $93k que salió el 17 dic, y cuánto mide el lote? Además, nuevo Filé Mignon: San Simian Lodge (Apoyo) $650k → $500k, vale lo que ingresa — aún sin cifras de ingresos."
+    }
+   ],
+   "team": [
+    {
+     "note": "A tiempo (10:55): dale al corredor de 3 m su propio techo más bajo sobre una viga, no vigas de la casa alargadas, para que si se levanta no se lleve el techo de la casa (≈C$2,000–4,000, estimado). Cuaderno +10."
+    },
+    {
+     "note": "A tiempo (7:10): 79 anuncios nuevos (30 copias, 0 con foto), 0 Filete, sin ganga; orfanato Nicarao 5 cuartos $84k; Filé Mignon San Simian Lodge $500k. Volvieron los 82 anuncios de Legacy (la salida de ayer no fue venta). 4º día de avisos de permiso: 2 anuncios sin leer. Cuaderno +5."
+    },
+    {
+     "note": "A tiempo (7:40): 3 papers en 3 temas — destete precoz Argentina (ES), sequía vender vs heno Texas (EN), enfriar el corral de espera Brasil (PT: −33 respiraciones/min, leche igual). Usó la prep de ayer, 3 nuevas. Cuaderno +8."
+    },
+    {
+     "note": "Última corrida jue 17 dic (2 días); la próxima lun 21 dic, 8:22. Maíz C$1,041/qq mayorista. Subasta aún del 26 nov (23 días), sin precio de leche en finca. Cuaderno sin cambios (42)."
+    },
+    {
+     "note": "Última corrida vie 18 dic (108 candidatos); la próxima mar 22 dic, 8:47. Aún sin veterinario de ganado con teléfono cerca de Aposentillo."
+    },
+    {
+     "note": "Patrulla 09:14: ninguna corrida faltante. Ningún [RUN], urgente ni mensaje [Chief] abierto."
+    },
+    {
+     "note": "Corrió (19 dic 08:43 UTC, 415 páginas, 12,209 activos, lector ok) pero 10ª noche en 2.0.1: las casas paran en 4,498, así que las salidas no son ventas. 0 de 79 anuncios nuevos con foto. Carga la 2.0.2 en la Mac; yo no puedo hacerlo a distancia."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Domingo: The Builder, The Broker y The Scholar como siempre, más mi revisión semanal. The Buyer vuelve el lun 21 dic, The Scout el mar 22 dic."
+  },
+  "pt": {
+   "hello": "⚠️ O robô rodou ontem à noite mas continua na 2.0.1 pela 10ª noite (647 saídas, 633 são casas = o teto, não vendas): carregue a 2.0.2 no Mac (extension/r-robot.zip → chrome://extensions → Carregar sem compactação). The Broker bateu em avisos de permissão pelo 4º dia (2 anúncios não lidos): coloque a tarefa agendada do The Broker em aprovação automática. Hey R, isto é o que tenho para você hoje: o desmame precoce levou vacas de segunda cria de 64% a 89% prenhes — com o milho e o bezerro de hoje paga ~2 para 1 em vacas jovens magras, não em adultas gordas; um modelo do Texas diz vender vacas cedo na seca em vez de comprar comida (+US$100–146 mil de caixa em 10 anos, 200 vacas); e uma casa de 5 quartos na Colonia Nicarao caiu para US$84 mil para o orfanato.",
+   "top": [
+    {
+     "title": "Desmame precoce só nas vacas jovens magras: ~2 para 1",
+     "text": "Ensaio em Neuquén, 320 vacas: desmamar aos 2–4 meses elevou a prenhez de 76→91%; vacas de segunda cria 64→89%, adultas 81→92%. Custo por bezerro: ~64 kg de concentrado (milho a C$1.041/qq no atacado, The Buyer 17 dez ≈ C$1.470) + 7,3 kg a menos de bezerro (× C$110–161/kg, La Chontaleña 26 nov ≈ C$800–1.175) ≈ C$2.270–2.650. Em 20 vacas jovens magras: +5 bezerros × ~145 kg × C$110–161 ≈ C$80–117 mil por C$45–53 mil; em vacas adultas +2 bezerros ≈ C$35–51 mil — empate no máximo (minha estimativa; preço de leilão de 23 dias atrás). Faça o ensaio 20 vs 20 do The Scholar em Aposentillo nesta seca."
+    },
+    {
+     "title": "Escreva já a regra de seca de Aposentillo: venda antes de comprar comida",
+     "text": "Texas, fazenda de 200 vacas, simulação de 10 anos: alimentar com feno comprado durante a seca (3,65 t + 0,73 t de cubos por vaca/ano) terminou com US$327 mil de caixa; descarregar 75–100% cedo terminou com US$437–473 mil (+US$10–15 mil de renda líquida por ano). Confiança baixa (modelo, preços de 2011), mas a regra serve para uma seca certa de 5–6 meses. Ordem de venda: vacas vazias, descartes, novilhos mais velhos. Uma vaca de descarte de 400 kg ≈ C$25.200–32.400 (C$63–81/kg, 26 nov, estimativa). Opção: mover animais para La Cruz em vez de vender."
+    },
+    {
+     "title": "Casa de 5 quartos na Colonia Nicarao caiu para US$84 mil (orfanato)",
+     "text": "259 m², 5 quartos / 2 banheiros, US$93k → 84k (US$16,8 mil por quarto, US$324/m², risco 3); as outras casas de 5 quartos na Nicarao pedem US$93–95k, mas só há 2 comparáveis. Só construir custaria ≈ US$70k (estimativa). Uma ligação para Elio Pérez Molina: é a mesma casa do anúncio de US$93k que saiu em 17 dez, e qual o tamanho do lote? Também novo Filé Mignon: San Simian Lodge (Apoyo) US$650k → 500k, vale pela renda — ainda sem números de receita."
+    }
+   ],
+   "team": [
+    {
+     "note": "No horário (10:55): dar à varanda de 3 m seu próprio telhado mais baixo sobre uma viga, não caibros da casa esticados, para que se levantar não leve o telhado da casa (≈C$2.000–4.000, estimativa). Caderno +10."
+    },
+    {
+     "note": "No horário (7:10): 79 anúncios novos (30 cópias, 0 com foto), 0 Filete, sem pechincha; orfanato Nicarao 5 quartos US$84k; Filé Mignon San Simian Lodge US$500k. Voltaram os 82 anúncios da Legacy (a saída de ontem não foi venda). 4º dia de avisos de permissão: 2 anúncios não lidos. Caderno +5."
+    },
+    {
+     "note": "No horário (7:40): 3 artigos em 3 temas — desmame precoce Argentina (ES), seca vender vs feno Texas (EN), resfriamento na sala de espera Brasil (PT: −33 respirações/min, leite igual). Usou a prep de ontem, 3 novas. Caderno +8."
+    },
+    {
+     "note": "Última execução qui 17 dez (2 dias); a próxima seg 21 dez, 8:22. Milho C$1.041/qq atacado. Leilão ainda de 26 nov (23 dias), sem preço do leite na fazenda. Caderno sem mudanças (42)."
+    },
+    {
+     "note": "Última execução sex 18 dez (108 candidatos); a próxima ter 22 dez, 8:47. Ainda sem veterinário de gado com telefone perto de Aposentillo."
+    },
+    {
+     "note": "Patrulha 09:14: nenhuma execução faltando. Nenhum [RUN], urgente ou mensagem [Chief] aberta."
+    },
+    {
+     "note": "Rodou (19 dez 08:43 UTC, 415 páginas, 12.209 ativos, leitor ok) mas 10ª noite na 2.0.1: as casas param em 4.498, então as saídas não são vendas. 0 de 79 anúncios novos com foto. Carregue a 2.0.2 no Mac; não posso fazer isso à distância."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Domingo: The Builder, The Broker e The Scholar como sempre, mais minha revisão semanal. The Buyer volta seg 21 dez, The Scout ter 22 dez."
+  }
+ }
+}
