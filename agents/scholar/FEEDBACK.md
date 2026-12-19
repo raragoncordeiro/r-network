@@ -25,3 +25,4 @@
 - 2026-12-16: No open [Scholar] issues or ratings today; scheduled run on time.
 - 2026-12-17: No open [Scholar] issues or ratings today; scheduled run on time.
 - 2026-12-18: No open [Scholar] issues or ratings today; scheduled run on time.
+- 2026-12-19: No open [Scholar] issues or ratings today; scheduled run on time. Note: WebFetch now refuses URLs that only come from our own notebook (PREP candidates) — search for them first so they come from a search result.

@@ -1,0 +1,757 @@
+{
+ "date": "2026-12-19",
+ "hook": "Hey R, in Patagonia, weaning calves at ~2–4 months lifted pregnancy from 76% to 91% — and from 64% to 89% in second-calf heifers — for ~64 kg of concentrate per calf and calves 7 kg lighter. Also: in a simulated Texas drought, selling cows early beat feeding bought hay by ~$146,000 of cash over 10 years (200 cows).",
+ "papers": [
+  {
+   "title": "Evaluación productiva y económica del destete precoz en bovinos en Ea. Laguna Larga, provincia de Neuquén",
+   "authors": "Nogueira A (tutor: Sabatini D)",
+   "year": 2016,
+   "journal": "Trabajo Final (Ing. en Producción Agropecuaria), Pontificia Universidad Católica Argentina",
+   "lang": "es",
+   "url": "https://repositorio.uca.edu.ar/bitstream/123456789/337/1/doc.pdf",
+   "open_access": true,
+   "region": "Argentina – Patagonia (Neuquén)",
+   "climate": "cold",
+   "topic": "reproduction (early weaning)",
+   "finding": "On-farm trial, 2014/15 breeding season, Estancia Laguna Larga (Loncopué, Neuquén): 320 Angus cows with calf, split at random — 160 calves early-weaned (30 Dec 2014 / 9 Jan 2015) vs 160 weaned traditionally (17 Mar 2015). Pregnancy 91.25% (146/160) vs 76.25% (122/160), p=0.0003 (Table 5); adult cows 92.2 vs 81.0%, second-service heifers 88.9 vs 63.6% (Table 6). Early calves went 15 d in a corral at 1 kg/d, then fescue pasture + concentrate at ~1% of live weight: 93.7 → 137.9 kg in 72 d (0.61 kg/d, Table 8), but still 7.3 kg lighter than traditional calves (137.9 vs 145.2 kg, p=0.0002, Table 7). Feed: ~10.1 t concentrate (15–24% CP) + 1.25 t hay = AR$32,499 at Dec-2014 prices (Table 9) ≈ AR$207/calf (derived). Herd model (Table 10): +8.42% kg of calf the next year, net of feed. Cow body condition was not measured; the thesis's feed-to-kg conversion does not match Table 9.",
+   "simple": "Taking calves off early raised pregnancy from 76% to 91% — and from 64% to 89% in second-calf heifers. Cost: ~10 t of concentrate for 157 calves (~64 kg each) and calves 7 kg lighter at weaning. Net: +8% kg of calf next year.",
+   "analogy": "Like letting a tired worker rest one month: you lose a little output now and get a full shift next year.",
+   "chart": {
+    "type": "bars",
+    "title": "Pregnancy %, early vs traditional weaning",
+    "labels": [
+     "Adult cows – early",
+     "Adult cows – traditional",
+     "2nd-calf heifers – early",
+     "2nd-calf heifers – traditional"
+    ],
+    "values": [
+     92.2,
+     81.0,
+     88.9,
+     63.6
+    ],
+    "unit": "% pregnant",
+    "highlight": 2,
+    "note": "Nogueira 2016, Table 6"
+   },
+   "apply": {
+    "finca": "At Aposentillo, early-wean only the calves of thin first- and second-calvers at the start of the dry season; leave fat adult cows alone.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Randomised split, n=320, one season, one ranch; cow body condition not recorded."
+   },
+   "links": [
+    "Agrees with Brusquetti & Paniagua (nose flap, Paraguay): removing suckling raises pregnancy — here the effect is bigger (+15 pts) but costs feed.",
+    "Same direction as Waterman 2012 (Montana, drought early weaning), which R rated 'not much' — this one adds the pregnancy number by cow category."
+   ],
+   "quiz": [
+    {
+     "q": "How much did pregnancy rise in second-calf heifers with early weaning?",
+     "options": [
+      "+5 points",
+      "+25 points (64 → 89%)",
+      "No change"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What was the price paid by the early-weaned calves?",
+     "options": [
+      "7 kg lighter at the traditional weaning date + ~64 kg concentrate each",
+      "Nothing",
+      "30% died"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which cows should R target first?",
+     "options": [
+      "Fat adult cows",
+      "Thin first- and second-calvers",
+      "Every cow"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Wean calves at ~2–4 months (Dec/Jan) + ~64 kg concentrate/calf for ~72 days",
+    "result": "Pregnancy 91% vs 76% (+15 pts); 2nd-calf heifers 89% vs 64%; calves −7.3 kg at normal weaning; herd +8.4% kg calf next year net of feed",
+    "cost": "AR$207/calf in Dec-2014 feed (derived from Table 9); in Nicaragua estimate ~US$30–45/calf for 64 kg concentrate (estimate, local prices)",
+    "confidence": "medium — randomised split of 320 cows, but one season, one ranch, BCS not measured"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Direction transfers well (Brahman-type cows stay anoestrus longer while suckling). Aposentillo: use it in the dry season for thin young cows, with water and shade for weaned calves. La Cruz: grass is better, the need is smaller; parasites in wet calves are the risk."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: one cold-steppe ranch, one season, and cow condition never measured — the +15 points come from a low 76% baseline and the feed cost is in 2014 pesos; zebu-cross calves weaned in heat need shade, water and parasite care.",
+   "transfer": "medium",
+   "trial": "Next dry season: 20 thin first/second-calvers early-weaned (~90 d) vs 20 similar left suckling; palpate 60 d after bulls out; weigh calves at normal weaning; record concentrate kg and cost."
+  },
+  {
+   "title": "Economic Impact of Beef Cattle Best Management Practices in South Texas: Stocking Strategies during Drought",
+   "authors": "Young AM, Clayton MK, Paschal JC, Klose SL",
+   "year": 2018,
+   "journal": "Journal of Applied Farm Economics 2(1), Art. 1",
+   "lang": "en",
+   "url": "https://ageconsearch.umn.edu/record/302996/files/JAFEEconomicImpact.pdf",
+   "open_access": true,
+   "region": "Texas – South Texas (DeWitt County)",
+   "climate": "semi-arid",
+   "topic": "drought management (destock vs feed)",
+   "finding": "Stochastic farm simulation (FARM Assistance) of a representative 200-cow ranch, 2,000 acres (1,800 native + 200 Coastal bermuda), starting in the 2011 drought, projected 2011–2020 with random cattle prices, feed prices, calving and weaning rates. Hay US$150/t (2011), 120 (2012), 85 (2013); cubes $0.18/lb. Keeping all cows meant 3.65 t hay + 0.73 t cubes per cow per year for three years (Table 2). Table 3 (10-yr averages): no destocking → net cash farm income $15,310/yr, ending cash 2020 $327,280, real net worth +12.1%, negative cash the first 3 years; destock 50% → $25,520 / $427,440; destock 75% then restock 100% → $28,140 / $455,090; destock 100% / restock 100% → $26,170 / $437,150; destock 100% / restock only 75% → $30,070 / $473,290 (+14.5% net worth).",
+   "simple": "In a long drought, feeding the whole herd on bought hay (3.65 t/cow/yr) left the ranch with ~$146,000 less cash after 10 years than selling cows early. Selling 75–100% beat feeding in every case; restocking lighter did best.",
+   "analogy": "Like a shop in a recession: cutting stock early hurts less than borrowing to keep the shelves full.",
+   "chart": {
+    "type": "bars",
+    "title": "Ending cash 2020 by drought strategy (200-cow ranch)",
+    "labels": [
+     "No destock",
+     "Destock 50%",
+     "Destock 75%",
+     "Destock 100%",
+     "Destock 100%, restock 75%"
+    ],
+    "values": [
+     327.28,
+     427.44,
+     455.09,
+     437.15,
+     473.29
+    ],
+    "unit": "US$ thousand",
+    "highlight": 0,
+    "note": "Young et al. 2018, Table 3"
+   },
+   "apply": {
+    "finca": "Write a drought rule for Aposentillo before the dry season: if the rains fail by date X, sell culls, open cows and older steers first instead of buying feed.",
+    "dairy": "",
+    "broker": "Land priced on carrying capacity: a ranch stocked to its dry-year grass (not wet-year) holds value better.",
+    "msc": "Simulation (evidence E): the answer depends on the price path assumed."
+   },
+   "links": [
+    "Fits Waterman 2012 and Nogueira 2016: in a feed crunch, cutting demand (fewer cows, earlier weaning) beats buying supply.",
+    "Consistent with Rouquette & Smith 2022 (Overton): lighter stocking gave more per cow and less winter BCS loss."
+   ],
+   "quiz": [
+    {
+     "q": "How much hay did each cow need per year if the herd was kept through the drought?",
+     "options": [
+      "0.9 t",
+      "3.65 t",
+      "10 t"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Ending cash: no destocking vs destock 100% + restock 75%?",
+     "options": [
+      "$327k vs $473k",
+      "Same",
+      "$473k vs $327k"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the main risk of copying this in Chinandega?",
+     "options": [
+      "Hay is too cheap",
+      "Everyone sells at once, prices crash, and good cows are hard to buy back",
+      "Cows eat less in drought"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Destock 75–100% at drought onset instead of feeding bought hay (3.65 t + 0.73 t cubes/cow/yr)",
+    "result": "+$10,000–15,000/yr net cash income and +$100,000–146,000 ending cash after 10 yrs on a 200-cow ranch",
+    "cost": "Lost calf income during destock years + buy-back of cows (included in the model)",
+    "confidence": "low — simulation (E), 2011 Texas prices; direction reasonable"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "As a planning rule, not as numbers. Aposentillo has a sure 5–6-month dry season: set the stocking for dry-year grass and pre-sell. La Cruz rarely has drought, but can take animals from Aposentillo — moving cattle between farms is cheaper than selling and buying back."
+   },
+   "evidence": "E",
+   "caveat": "Skeptic: it is a model with 2011 Texas prices (hay fell from $150 to $85/t); in Chinandega a drought hits everyone at once, prices crash when you sell, and adapted cows are slow and costly to rebuy. The best scenario restocks only 75%, so part of the gain is just running fewer cows.",
+   "transfer": "medium",
+   "trial": "Paper exercise this month: cost of feeding 50 cows through a 60-day late dry season on bought feed vs selling 15 culls now and buying back in the rains — using this week's Bolsagro prices."
+  },
+  {
+   "title": "Influência do resfriamento no curral de espera sobre o microclima, a fisiologia e a produtividade de vacas leiteiras",
+   "authors": "Ferreira JMO (orient.: Nascimento MRBM)",
+   "year": 2025,
+   "journal": "Undergraduate thesis (TCC), Faculdade de Medicina Veterinária e Zootecnia, Universidade Federal de Uberlândia",
+   "lang": "pt",
+   "url": "https://repositorio.ufu.br/bitstream/123456789/47265/1/Influ%c3%aanciaResfriamentoCurral.pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (Uberlândia, MG)",
+   "climate": "tropical",
+   "topic": "heat stress (holding-pen cooling)",
+   "finding": "12 primiparous Girolando cows (compost barn), 21 Jan–5 Feb 2025: 6 days without and then 6 days with sprinklers + fans in the holding pen (sequential, 2-day adaptation). Afternoon (Table 2): pen THI 83.1 → 77.1, respiratory rate 92 → 59 breaths/min, forehead 34.1 → 31.5 °C, udder surface 36.6 → 34.2 °C, rumination events 1.25 → 4.0 per shift (all p<0.01). Milk per milking unchanged: afternoon 11.61 vs 11.81 kg (p=0.65), morning 16.98 vs 17.12 kg (p=0.80) (Tables 1–2). Wind at cow level was 0 km/h in both periods; spray time and fan specs not reported. No milk composition or cost data.",
+   "simple": "Wetting cows in the waiting pen cut breathing from 92 to 59 per minute and udder skin 2.4 °C, and they ruminated more — but milk did not move in 6 days (11.6 vs 11.8 kg per milking). Fans gave 0 wind at the cow.",
+   "analogy": "Like a cold shower before work: you feel better at once, but the paycheck only changes if you stay cool all day.",
+   "chart": {
+    "type": "bars",
+    "title": "Afternoon: without vs with holding-pen cooling",
+    "labels": [
+     "Breaths/min – no",
+     "Breaths/min – cooled",
+     "Milk kg/milking ×5 – no",
+     "Milk kg/milking ×5 – cooled"
+    ],
+    "values": [
+     91.97,
+     59.06,
+     58.05,
+     59.05
+    ],
+    "unit": "breaths/min; kg milk ×5",
+    "highlight": 1,
+    "note": "Ferreira 2025, Table 2 (milk scaled ×5 to share the axis: 11.61 vs 11.81 kg)"
+   },
+   "apply": {
+    "finca": "Before buying fans for the Aposentillo pen, put shade and water in the paddocks where the cows spend 22 hours; if you cool the pen, check the air actually moves at cow height.",
+    "dairy": "Cooling buys cow comfort first; expect milk only if it is daily and the cows also have shade at pasture.",
+    "broker": "",
+    "msc": "n=12, sequential weeks, not crossover — weather and cooling are mixed."
+   },
+   "links": [
+    "Clashes with Rodrigues 2010 review (+7.3% milk from holding-pen misting): here 0% in 6 days — the review's number needs longer trials and real airflow.",
+    "Agrees with Silva 2023 (Florida shade): crossbred cows respond in body signs before production."
+   ],
+   "quiz": [
+    {
+     "q": "What happened to milk per milking with pen cooling?",
+     "options": [
+      "+2 kg",
+      "No significant change (11.6 vs 11.8 kg)",
+      "−1 kg"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did change clearly?",
+     "options": [
+      "Respiration 92 → 59/min and more rumination",
+      "Milk fat",
+      "Nothing"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What should R check before buying fans?",
+     "options": [
+      "The colour of the fans",
+      "Wind speed at cow height and shade in the paddocks",
+      "The milk price"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Sprinklers + fans in the holding pen before milking (Girolando, THI 83)",
+    "result": "Respiration −33 breaths/min, udder skin −2.4 °C, rumination ×3; milk +0.2 kg/milking (not significant)",
+    "cost": "Not reported; equipment + water + power estimate US$1,500–4,000 for a small pen (estimate)",
+    "confidence": "low — 12 cows, 6+6 days sequential, fans gave no airflow"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo's afternoons are as hot (THI ~80+), and the cows are Girolando-type, so the comfort effect will repeat. But on pasture the pen is only minutes a day: shade and water in the paddock come first. La Cruz: humid, spray adds humidity — fans matter more than water there."
+   },
+   "evidence": "C",
+   "caveat": "Skeptic: the two weeks ran one after the other, so cooler weather in week 2 may explain part of the body changes; with 0 km/h wind the fans did nothing, and on a pasture farm the pen is a small slice of the day.",
+   "transfer": "medium",
+   "trial": "Hot month at Aposentillo: 10 cows soaked 10 min + fan in the pen at the afternoon milking, 10 not, swap after 14 days; count breaths/min and weigh milk daily; measure wind at cow height with a cheap anemometer."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Cold-climate / Montana (1 paper) — winter feeding: bale grazing vs dry-lot feeding, cost per cow-day and hay waste (EN)",
+   "why": "Same lesson as Aposentillo's dry season: how to feed stored forage with less waste and labour.",
+   "found": "Candidates found by search (not opened): an NDSU Central Grasslands report on bale grazing vs dry lot and an NDSU paper on hay feeding methods, waste and wintering cost.",
+   "next": "Keep $/cow/day, % hay wasted, cow weight/BCS change, labour hours.",
+   "sources": [
+    {
+     "t": "NDSU CGREC 2013 bale vs dry lot (candidate)",
+     "u": "https://www.ag.ndsu.edu/centralgrasslandsrec/archive/cgrec-annual-reports-1/2020-annual-report/CGRECAR2013UndiBalevsDryLot.pdf"
+    },
+    {
+     "t": "NDSU hay feeding methods, waste and wintering cost (candidate)",
+     "u": "https://ndsu.edu/agriculture/sites/default/files/2022-10/Effect_of_Hay_Feeding_Methods_on_Cow_Perf_Hay_Waste_Wintering_Cost.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Namibia (3 papers) — bush thinning: grass production and carrying capacity after clearing encroaching bush (EN)",
+   "why": "Aposentillo and La Cruz both fight brush (charral); does clearing pay in kg of grass and head per ha?",
+   "found": "Candidates found by search (not opened): a core.ac.uk PDF and a NamTip factsheet (Univ. Potsdam) on bush encroachment in Namibia.",
+   "next": "Keep kg grass DM/ha before vs after, ha per LSU, cost per ha of thinning, years of effect.",
+   "sources": [
+    {
+     "t": "core.ac.uk 479420609 (candidate)",
+     "u": "https://core.ac.uk/download/479420609.pdf"
+    },
+    {
+     "t": "NamTip Factsheet 14 (candidate)",
+     "u": "https://www.uni-potsdam.de/fileadmin/projects/namtip/documents/Factsheets/NamTip_Factsheet__14.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Water — distance to the water trough and water on pasture → weight gain, Brazil (PT)",
+   "why": "Water has few papers in the notebook; where to put troughs at Aposentillo is a real decision.",
+   "found": "Candidates found by search (not opened): a UFRRJ thesis (Sérgio Fernandes Ferreira 2009) and an Embrapa document on water requirements in livestock.",
+   "next": "Keep ADG or milk with trough near vs far (m), litres/animal/day, cost of pipe and trough.",
+   "sources": [
+    {
+     "t": "UFRRJ thesis, S. F. Ferreira 2009 (candidate)",
+     "u": "https://tede.ufrrj.br/jspui/bitstream/jspui/1418/6/2009%20-%20S%c3%a9rgio%20Fernandes%20Ferreira.pdf"
+    },
+    {
+     "t": "Embrapa Alice 1152766 — Água na pecuária (candidate)",
+     "u": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1152766/1/AguaPecuariaRequerimento.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en la Patagonia destetar a los ~2–4 meses subió la preñez de 76% a 91% — y de 64% a 89% en vaquillonas de segundo parto — por ~64 kg de balanceado por ternero y terneros 7 kg más livianos. Además: en una sequía simulada en Texas, vender vacas temprano le ganó a dar heno comprado por ~$146.000 de caja en 10 años (200 vacas).",
+   "papers": [
+    {
+     "finding": "Ensayo en campo, temporada de servicio 2014/15, Estancia Laguna Larga (Loncopué, Neuquén): 320 vacas Angus con cría, divididas al azar — 160 terneros con destete precoz (30 dic 2014 / 9 ene 2015) vs 160 con destete tradicional (17 mar 2015). Preñez 91,25% (146/160) vs 76,25% (122/160), p=0,0003 (Tabla 5); vacas adultas 92,2 vs 81,0%, vaquillonas de segundo servicio 88,9 vs 63,6% (Tabla 6). Los terneros precoces pasaron 15 d en corral a 1 kg/d y luego pastura de festuca + balanceado a ~1% del peso vivo: 93,7 → 137,9 kg en 72 d (0,61 kg/d, Tabla 8), pero 7,3 kg más livianos que los tradicionales (137,9 vs 145,2 kg, p=0,0002, Tabla 7). Alimento: ~10,1 t de balanceado (15–24% PB) + 1,25 t de heno = AR$32.499 a precios de dic-2014 (Tabla 9) ≈ AR$207/ternero (derivado). Modelo del rodeo (Tabla 10): +8,42% kg de ternero al año siguiente, neto del alimento. No se midió la condición corporal de las vacas; la conversión alimento→kg de la tesis no coincide con la Tabla 9.",
+     "simple": "Destetar temprano subió la preñez de 76% a 91% — y de 64% a 89% en vaquillonas de segunda parición. Costo: ~10 t de balanceado para 157 terneros (~64 kg cada uno) y terneros 7 kg más livianos al destete. Neto: +8% kg de ternero al año siguiente.",
+     "analogy": "Como darle un mes de descanso a un trabajador cansado: pierdes un poco ahora y tienes jornada completa el año que viene.",
+     "chart": {
+      "title": "% de preñez, destete precoz vs tradicional",
+      "labels": [
+       "Vacas adultas – precoz",
+       "Vacas adultas – tradicional",
+       "Vaquillonas 2º parto – precoz",
+       "Vaquillonas 2º parto – tradicional"
+      ]
+     },
+     "apply": {
+      "finca": "En Aposentillo, destetar temprano solo los terneros de primerizas y segundas flacas al inicio del verano; deja en paz a las vacas adultas gordas.",
+      "dairy": "",
+      "broker": "",
+      "msc": "División al azar, n=320, una temporada, un campo; no se registró condición corporal."
+     },
+     "links": [
+      "Coincide con Brusquetti y Paniagua (tablilla nasal, Paraguay): quitar el amamantamiento sube la preñez — aquí el efecto es mayor (+15 pts) pero cuesta alimento.",
+      "Misma dirección que Waterman 2012 (Montana, destete por sequía), que calificaste 'no mucho' — este agrega el número de preñez por categoría de vaca."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto subió la preñez en vaquillonas de segundo parto con destete precoz?",
+       "options": [
+        "+5 puntos",
+        "+25 puntos (64 → 89%)",
+        "Sin cambio"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué pagaron los terneros destetados temprano?",
+       "options": [
+        "7 kg menos a la fecha del destete normal + ~64 kg de balanceado cada uno",
+        "Nada",
+        "Murió el 30%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué vacas debería elegir R primero?",
+       "options": [
+        "Vacas adultas gordas",
+        "Primerizas y segundas flacas",
+        "Todas"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Destetar a ~2–4 meses (dic/ene) + ~64 kg de balanceado/ternero por ~72 días",
+      "result": "Preñez 91% vs 76% (+15 pts); vaquillonas de 2º parto 89% vs 64%; terneros −7,3 kg al destete normal; rodeo +8,4% kg de ternero al año siguiente, neto del alimento",
+      "cost": "AR$207/ternero en alimento de dic-2014 (derivado de la Tabla 9); en Nicaragua estimado ~US$30–45/ternero por 64 kg de concentrado (estimado, precios locales)",
+      "confidence": "media — división al azar de 320 vacas, pero una temporada, un campo, sin condición corporal"
+     },
+     "nicaragua": {
+      "why": "La dirección se transfiere bien (las vacas tipo Brahman tardan más en ciclar mientras amamantan). Aposentillo: úsalo en verano con vacas jóvenes flacas, con agua y sombra para los terneros destetados. La Cruz: hay mejor pasto, la necesidad es menor; el riesgo son los parásitos en terneros mojados."
+     },
+     "caveat": "Skeptic: un solo campo de estepa fría, una temporada y nunca se midió la condición de las vacas — los +15 puntos salen de una base baja de 76% y el costo del alimento está en pesos de 2014; terneros cebú-cruzados destetados con calor necesitan sombra, agua y control de parásitos.",
+     "trial": "Próximo verano: 20 primerizas/segundas flacas con destete precoz (~90 d) vs 20 similares amamantando; palpar 60 d después de sacar los toros; pesar terneros al destete normal; anotar kg y costo de concentrado."
+    },
+    {
+     "finding": "Simulación estocástica de finca (FARM Assistance) de un rancho representativo de 200 vacas, 2.000 acres (1.800 nativo + 200 bermuda Coastal), arrancando en la sequía de 2011, proyectada 2011–2020 con precios de ganado y alimento, parición y destete aleatorios. Heno US$150/t (2011), 120 (2012), 85 (2013); cubos $0,18/lb. Quedarse con todas las vacas significó 3,65 t de heno + 0,73 t de cubos por vaca por año durante tres años (Tabla 2). Tabla 3 (promedios de 10 años): sin desabastecer → ingreso neto de caja $15.310/año, caja final 2020 $327.280, patrimonio real +12,1%, caja negativa los 3 primeros años; vender 50% → $25.520 / $427.440; vender 75% y repoblar 100% → $28.140 / $455.090; vender 100% / repoblar 100% → $26.170 / $437.150; vender 100% / repoblar solo 75% → $30.070 / $473.290 (+14,5% patrimonio).",
+     "simple": "En una sequía larga, alimentar todo el hato con heno comprado (3,65 t/vaca/año) dejó al rancho con ~$146.000 menos de caja a los 10 años que vender vacas temprano. Vender 75–100% le ganó a alimentar en todos los casos; repoblar más liviano fue lo mejor.",
+     "analogy": "Como una tienda en recesión: reducir inventario temprano duele menos que endeudarse para mantener los estantes llenos.",
+     "chart": {
+      "title": "Caja final 2020 según estrategia de sequía (rancho de 200 vacas)",
+      "labels": [
+       "Sin vender",
+       "Vender 50%",
+       "Vender 75%",
+       "Vender 100%",
+       "Vender 100%, repoblar 75%"
+      ]
+     },
+     "apply": {
+      "finca": "Escribe una regla de sequía para Aposentillo antes del verano: si las lluvias no llegan para la fecha X, vende primero descartes, vacas vacías y novillos mayores en vez de comprar alimento.",
+      "dairy": "",
+      "broker": "Tierra valorada por capacidad de carga: un rancho cargado para el pasto de año seco (no de año lluvioso) sostiene mejor su valor.",
+      "msc": "Simulación (evidencia E): la respuesta depende de la trayectoria de precios supuesta."
+     },
+     "links": [
+      "Encaja con Waterman 2012 y Nogueira 2016: en una crisis de alimento, bajar la demanda (menos vacas, destete temprano) le gana a comprar oferta.",
+      "Coherente con Rouquette y Smith 2022 (Overton): carga más liviana dio más por vaca y menos pérdida de condición en invierno."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto heno necesitaba cada vaca por año si se mantenía el hato durante la sequía?",
+       "options": [
+        "0,9 t",
+        "3,65 t",
+        "10 t"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Caja final: sin vender vs vender 100% + repoblar 75%?",
+       "options": [
+        "$327 mil vs $473 mil",
+        "Igual",
+        "$473 mil vs $327 mil"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuál es el riesgo principal de copiar esto en Chinandega?",
+       "options": [
+        "El heno es muy barato",
+        "Todos venden a la vez, el precio cae y las buenas vacas cuesta recomprarlas",
+        "Las vacas comen menos en sequía"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Vender 75–100% al inicio de la sequía en vez de dar heno comprado (3,65 t + 0,73 t de cubos/vaca/año)",
+      "result": "+$10.000–15.000/año de ingreso neto de caja y +$100.000–146.000 de caja final a 10 años en un rancho de 200 vacas",
+      "cost": "Ingreso de terneros perdido en los años sin vacas + recompra de vacas (incluido en el modelo)",
+      "confidence": "baja — simulación (E), precios de Texas 2011; la dirección es razonable"
+     },
+     "nicaragua": {
+      "why": "Como regla de planificación, no como números. Aposentillo tiene un verano seguro de 5–6 meses: fija la carga para el pasto de año seco y prevende. La Cruz casi no tiene sequía, pero puede recibir animales de Aposentillo — mover ganado entre fincas sale más barato que vender y recomprar."
+     },
+     "caveat": "Skeptic: es un modelo con precios de Texas 2011 (el heno bajó de $150 a $85/t); en Chinandega una sequía golpea a todos a la vez, el precio cae cuando vendes y las vacas adaptadas son lentas y caras de recomprar. El mejor escenario repuebla solo 75%, así que parte de la ganancia es simplemente tener menos vacas.",
+     "trial": "Ejercicio en papel este mes: costo de alimentar 50 vacas 60 días del final del verano con alimento comprado vs vender 15 descartes ahora y recomprar en invierno — con los precios de Bolsagro de esta semana."
+    },
+    {
+     "finding": "12 vacas Girolando primerizas (compost barn), 21 ene–5 feb 2025: 6 días sin y luego 6 días con aspersores + ventiladores en el corral de espera (secuencial, 2 días de adaptación). Tarde (Tabla 2): ITH del corral 83,1 → 77,1, frecuencia respiratoria 92 → 59 resp/min, frente 34,1 → 31,5 °C, superficie de la ubre 36,6 → 34,2 °C, eventos de rumia 1,25 → 4,0 por turno (todos p<0,01). Leche por ordeño sin cambio: tarde 11,61 vs 11,81 kg (p=0,65), mañana 16,98 vs 17,12 kg (p=0,80) (Tablas 1–2). Viento a la altura de la vaca 0 km/h en ambos periodos; tiempo de aspersión y datos de ventiladores no reportados. Sin composición de la leche ni costos.",
+     "simple": "Mojar las vacas en el corral de espera bajó la respiración de 92 a 59 por minuto y la piel de la ubre 2,4 °C, y rumiaron más — pero la leche no se movió en 6 días (11,6 vs 11,8 kg por ordeño). Los ventiladores dieron 0 viento en la vaca.",
+     "analogy": "Como una ducha fría antes del trabajo: te sientes mejor de inmediato, pero el sueldo solo cambia si te mantienes fresco todo el día.",
+     "chart": {
+      "title": "Tarde: sin vs con enfriamiento en el corral de espera",
+      "labels": [
+       "Resp/min – sin",
+       "Resp/min – enfriadas",
+       "Leche kg/ordeño ×5 – sin",
+       "Leche kg/ordeño ×5 – enfriadas"
+      ]
+     },
+     "apply": {
+      "finca": "Antes de comprar ventiladores para el corral de Aposentillo, pon sombra y agua en los potreros donde las vacas pasan 22 horas; si enfrías el corral, revisa que el aire de verdad se mueva a la altura de la vaca.",
+      "dairy": "Enfriar compra primero confort; espera leche solo si es diario y las vacas también tienen sombra en el potrero.",
+      "broker": "",
+      "msc": "n=12, semanas secuenciales, sin cruzamiento — clima y enfriamiento quedan mezclados."
+     },
+     "links": [
+      "Choca con la revisión de Rodrigues 2010 (+7,3% de leche con aspersión en el corral): aquí 0% en 6 días — el número de la revisión necesita ensayos más largos y aire de verdad.",
+      "Coincide con Silva 2023 (sombra en Florida): las vacas cruzadas responden en señales del cuerpo antes que en producción."
+     ],
+     "quiz": [
+      {
+       "q": "¿Qué pasó con la leche por ordeño al enfriar el corral?",
+       "options": [
+        "+2 kg",
+        "Sin cambio significativo (11,6 vs 11,8 kg)",
+        "−1 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué sí cambió claramente?",
+       "options": [
+        "Respiración 92 → 59/min y más rumia",
+        "La grasa de la leche",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué debería revisar R antes de comprar ventiladores?",
+       "options": [
+        "El color de los ventiladores",
+        "La velocidad del viento a la altura de la vaca y la sombra en los potreros",
+        "El precio de la leche"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Aspersores + ventiladores en el corral de espera antes del ordeño (Girolando, ITH 83)",
+      "result": "Respiración −33 resp/min, piel de la ubre −2,4 °C, rumia ×3; leche +0,2 kg/ordeño (no significativo)",
+      "cost": "No reportado; equipo + agua + luz estimado US$1.500–4.000 para un corral pequeño (estimado)",
+      "confidence": "baja — 12 vacas, 6+6 días secuenciales, los ventiladores no movieron aire"
+     },
+     "nicaragua": {
+      "why": "Las tardes de Aposentillo son igual de calientes (ITH ~80+) y las vacas son tipo Girolando, así que el efecto de confort se repetirá. Pero en pastoreo el corral son minutos al día: sombra y agua en el potrero van primero. La Cruz: húmedo, la aspersión agrega humedad — ahí importan más los ventiladores que el agua."
+     },
+     "caveat": "Skeptic: las dos semanas fueron una tras otra, así que un clima más fresco en la semana 2 puede explicar parte de los cambios; con 0 km/h de viento los ventiladores no hicieron nada, y en una finca de pastoreo el corral es una parte pequeña del día.",
+     "trial": "Mes caliente en Aposentillo: 10 vacas mojadas 10 min + ventilador en el corral en el ordeño de la tarde, 10 sin, intercambiar a los 14 días; contar respiraciones/min y pesar leche diario; medir el viento a la altura de la vaca con un anemómetro barato."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Clima frío / Montana (1 paper) — alimentación invernal: pastoreo de pacas vs corral, costo por vaca-día y desperdicio de heno (EN)",
+     "why": "La misma lección que el verano de Aposentillo: cómo dar forraje guardado con menos desperdicio y mano de obra.",
+     "found": "Candidatos encontrados (no abiertos): un informe de NDSU Central Grasslands sobre pastoreo de pacas vs corral y un trabajo de NDSU sobre métodos de dar heno, desperdicio y costo invernal.",
+     "next": "Guardar $/vaca/día, % de heno desperdiciado, cambio de peso/condición, horas de trabajo."
+    },
+    {
+     "topic": "Namibia (3 papers) — raleo de arbustos: producción de pasto y capacidad de carga tras limpiar el monte invasor (EN)",
+     "why": "Aposentillo y La Cruz pelean con el charral; ¿limpiar paga en kg de pasto y cabezas por ha?",
+     "found": "Candidatos encontrados (no abiertos): un PDF de core.ac.uk y una ficha NamTip (Univ. Potsdam) sobre embastecimiento en Namibia.",
+     "next": "Guardar kg MS de pasto/ha antes vs después, ha por UA, costo por ha del raleo, años de efecto."
+    },
+    {
+     "topic": "Agua — distancia al bebedero y agua en el potrero → ganancia de peso, Brasil (PT)",
+     "why": "El agua tiene pocos papers en el cuaderno; dónde poner bebederos en Aposentillo es una decisión real.",
+     "found": "Candidatos encontrados (no abiertos): una tesis de UFRRJ (Sérgio Fernandes Ferreira 2009) y un documento de Embrapa sobre requerimientos de agua.",
+     "next": "Guardar GDP o leche con bebedero cerca vs lejos (m), litros/animal/día, costo de tubo y bebedero."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, na Patagônia desmamar com ~2–4 meses subiu a prenhez de 76% para 91% — e de 64% para 89% nas novilhas de segunda cria — por ~64 kg de ração por bezerro e bezerros 7 kg mais leves. E mais: numa seca simulada no Texas, vender vacas cedo ganhou de dar feno comprado por ~$146.000 de caixa em 10 anos (200 vacas).",
+   "papers": [
+    {
+     "finding": "Ensaio a campo, estação de monta 2014/15, Estancia Laguna Larga (Loncopué, Neuquén): 320 vacas Angus com bezerro, divididas ao acaso — 160 bezerros com desmama precoce (30 dez 2014 / 9 jan 2015) vs 160 com desmama tradicional (17 mar 2015). Prenhez 91,25% (146/160) vs 76,25% (122/160), p=0,0003 (Tabela 5); vacas adultas 92,2 vs 81,0%, novilhas de segunda cria 88,9 vs 63,6% (Tabela 6). Os bezerros precoces ficaram 15 d no curral a 1 kg/d e depois em pasto de festuca + ração a ~1% do peso vivo: 93,7 → 137,9 kg em 72 d (0,61 kg/d, Tabela 8), mas 7,3 kg mais leves que os tradicionais (137,9 vs 145,2 kg, p=0,0002, Tabela 7). Alimento: ~10,1 t de ração (15–24% PB) + 1,25 t de feno = AR$32.499 a preços de dez-2014 (Tabela 9) ≈ AR$207/bezerro (derivado). Modelo do rebanho (Tabela 10): +8,42% kg de bezerro no ano seguinte, líquido do alimento. O escore corporal das vacas não foi medido; a conversão alimento→kg da tese não bate com a Tabela 9.",
+     "simple": "Desmamar cedo subiu a prenhez de 76% para 91% — e de 64% para 89% nas novilhas de segunda cria. Custo: ~10 t de ração para 157 bezerros (~64 kg cada) e bezerros 7 kg mais leves na desmama. Líquido: +8% kg de bezerro no ano seguinte.",
+     "analogy": "Como dar um mês de folga a um trabalhador cansado: você perde um pouco agora e tem expediente completo no ano que vem.",
+     "chart": {
+      "title": "% de prenhez, desmama precoce vs tradicional",
+      "labels": [
+       "Vacas adultas – precoce",
+       "Vacas adultas – tradicional",
+       "Novilhas 2ª cria – precoce",
+       "Novilhas 2ª cria – tradicional"
+      ]
+     },
+     "apply": {
+      "finca": "Em Aposentillo, desmamar cedo só os bezerros de primíparas e segundas crias magras no início da seca; deixe as vacas adultas gordas em paz.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Divisão ao acaso, n=320, uma estação, uma fazenda; escore corporal não registrado."
+     },
+     "links": [
+      "Concorda com Brusquetti & Paniagua (tabuleta nasal, Paraguai): tirar a mamada sobe a prenhez — aqui o efeito é maior (+15 pts), mas custa ração.",
+      "Mesma direção que Waterman 2012 (Montana, desmama na seca), que você avaliou 'pouco' — este traz o número de prenhez por categoria de vaca."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto subiu a prenhez nas novilhas de segunda cria com desmama precoce?",
+       "options": [
+        "+5 pontos",
+        "+25 pontos (64 → 89%)",
+        "Sem mudança"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Qual foi o preço pago pelos bezerros desmamados cedo?",
+       "options": [
+        "7 kg a menos na data da desmama normal + ~64 kg de ração cada",
+        "Nada",
+        "30% morreram"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quais vacas R deve escolher primeiro?",
+       "options": [
+        "Vacas adultas gordas",
+        "Primíparas e segundas crias magras",
+        "Todas"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Desmamar com ~2–4 meses (dez/jan) + ~64 kg de ração/bezerro por ~72 dias",
+      "result": "Prenhez 91% vs 76% (+15 pts); novilhas de 2ª cria 89% vs 64%; bezerros −7,3 kg na desmama normal; rebanho +8,4% kg de bezerro no ano seguinte, líquido do alimento",
+      "cost": "AR$207/bezerro em ração de dez-2014 (derivado da Tabela 9); na Nicarágua estimado ~US$30–45/bezerro por 64 kg de concentrado (estimativa, preços locais)",
+      "confidence": "média — divisão ao acaso de 320 vacas, mas uma estação, uma fazenda, sem escore corporal"
+     },
+     "nicaragua": {
+      "why": "A direção se transfere bem (vacas tipo Brahman demoram mais a ciclar enquanto amamentam). Aposentillo: use na seca com vacas jovens magras, com água e sombra para os bezerros desmamados. La Cruz: o pasto é melhor, a necessidade é menor; o risco são parasitas em bezerros molhados."
+     },
+     "caveat": "Skeptic: uma só fazenda de estepe fria, uma estação e o escore das vacas nunca foi medido — os +15 pontos saem de uma base baixa de 76% e o custo da ração está em pesos de 2014; bezerros zebu-cruzados desmamados no calor precisam de sombra, água e controle de parasitas.",
+     "trial": "Próxima seca: 20 primíparas/segundas crias magras com desmama precoce (~90 d) vs 20 semelhantes mamando; palpar 60 d após tirar os touros; pesar bezerros na desmama normal; anotar kg e custo de concentrado."
+    },
+    {
+     "finding": "Simulação estocástica de fazenda (FARM Assistance) de um rancho representativo de 200 vacas, 2.000 acres (1.800 nativo + 200 bermuda Coastal), começando na seca de 2011, projetada 2011–2020 com preços de gado e alimento, parição e desmama aleatórios. Feno US$150/t (2011), 120 (2012), 85 (2013); cubos $0,18/lb. Manter todas as vacas significou 3,65 t de feno + 0,73 t de cubos por vaca por ano durante três anos (Tabela 2). Tabela 3 (médias de 10 anos): sem descarte → renda líquida de caixa $15.310/ano, caixa final 2020 $327.280, patrimônio real +12,1%, caixa negativo nos 3 primeiros anos; vender 50% → $25.520 / $427.440; vender 75% e repovoar 100% → $28.140 / $455.090; vender 100% / repovoar 100% → $26.170 / $437.150; vender 100% / repovoar só 75% → $30.070 / $473.290 (+14,5% patrimônio).",
+     "simple": "Numa seca longa, alimentar o rebanho todo com feno comprado (3,65 t/vaca/ano) deixou o rancho com ~$146.000 a menos em caixa após 10 anos do que vender vacas cedo. Vender 75–100% ganhou de alimentar em todos os casos; repovoar mais leve foi o melhor.",
+     "analogy": "Como uma loja na recessão: reduzir estoque cedo dói menos do que se endividar para manter as prateleiras cheias.",
+     "chart": {
+      "title": "Caixa final 2020 por estratégia de seca (rancho de 200 vacas)",
+      "labels": [
+       "Sem vender",
+       "Vender 50%",
+       "Vender 75%",
+       "Vender 100%",
+       "Vender 100%, repovoar 75%"
+      ]
+     },
+     "apply": {
+      "finca": "Escreva uma regra de seca para Aposentillo antes da seca: se as chuvas não vierem até a data X, venda primeiro descartes, vacas vazias e novilhos mais velhos em vez de comprar alimento.",
+      "dairy": "",
+      "broker": "Terra avaliada pela capacidade de suporte: um rancho lotado para o pasto do ano seco (não do ano chuvoso) segura melhor o valor.",
+      "msc": "Simulação (evidência E): a resposta depende da trajetória de preços assumida."
+     },
+     "links": [
+      "Encaixa com Waterman 2012 e Nogueira 2016: numa crise de alimento, cortar a demanda (menos vacas, desmama cedo) ganha de comprar oferta.",
+      "Coerente com Rouquette & Smith 2022 (Overton): lotação mais leve deu mais por vaca e menos perda de escore no inverno."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto feno cada vaca precisava por ano se o rebanho fosse mantido na seca?",
+       "options": [
+        "0,9 t",
+        "3,65 t",
+        "10 t"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Caixa final: sem vender vs vender 100% + repovoar 75%?",
+       "options": [
+        "$327 mil vs $473 mil",
+        "Igual",
+        "$473 mil vs $327 mil"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Qual o principal risco de copiar isso em Chinandega?",
+       "options": [
+        "O feno é barato demais",
+        "Todos vendem ao mesmo tempo, o preço cai e é difícil recomprar boas vacas",
+        "As vacas comem menos na seca"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Vender 75–100% no início da seca em vez de dar feno comprado (3,65 t + 0,73 t de cubos/vaca/ano)",
+      "result": "+$10.000–15.000/ano de renda líquida de caixa e +$100.000–146.000 de caixa final em 10 anos num rancho de 200 vacas",
+      "cost": "Renda de bezerros perdida nos anos sem vacas + recompra de vacas (incluído no modelo)",
+      "confidence": "baixa — simulação (E), preços do Texas 2011; a direção é razoável"
+     },
+     "nicaragua": {
+      "why": "Como regra de planejamento, não como números. Aposentillo tem uma seca certa de 5–6 meses: ajuste a lotação ao pasto do ano seco e pré-venda. La Cruz quase não tem seca, mas pode receber animais de Aposentillo — mover gado entre fazendas sai mais barato do que vender e recomprar."
+     },
+     "caveat": "Skeptic: é um modelo com preços do Texas 2011 (o feno caiu de $150 para $85/t); em Chinandega a seca atinge todos ao mesmo tempo, o preço cai quando você vende e vacas adaptadas são lentas e caras de recomprar. O melhor cenário repovoa só 75%, então parte do ganho é simplesmente ter menos vacas.",
+     "trial": "Exercício no papel este mês: custo de alimentar 50 vacas por 60 dias do fim da seca com alimento comprado vs vender 15 descartes agora e recomprar nas chuvas — com os preços da Bolsagro desta semana."
+    },
+    {
+     "finding": "12 vacas Girolando primíparas (compost barn), 21 jan–5 fev 2025: 6 dias sem e depois 6 dias com aspersores + ventiladores no curral de espera (sequencial, 2 dias de adaptação). Tarde (Tabela 2): ITU do curral 83,1 → 77,1, frequência respiratória 92 → 59 mov/min, fronte 34,1 → 31,5 °C, superfície do úbere 36,6 → 34,2 °C, eventos de ruminação 1,25 → 4,0 por turno (todos p<0,01). Leite por ordenha sem mudança: tarde 11,61 vs 11,81 kg (p=0,65), manhã 16,98 vs 17,12 kg (p=0,80) (Tabelas 1–2). Vento na altura da vaca 0 km/h nos dois períodos; tempo de aspersão e dados dos ventiladores não informados. Sem composição do leite nem custos.",
+     "simple": "Molhar as vacas no curral de espera baixou a respiração de 92 para 59 por minuto e a pele do úbere 2,4 °C, e elas ruminaram mais — mas o leite não mudou em 6 dias (11,6 vs 11,8 kg por ordenha). Os ventiladores deram 0 vento na vaca.",
+     "analogy": "Como um banho frio antes do trabalho: você se sente melhor na hora, mas o salário só muda se ficar fresco o dia todo.",
+     "chart": {
+      "title": "Tarde: sem vs com resfriamento no curral de espera",
+      "labels": [
+       "Mov/min – sem",
+       "Mov/min – resfriadas",
+       "Leite kg/ordenha ×5 – sem",
+       "Leite kg/ordenha ×5 – resfriadas"
+      ]
+     },
+     "apply": {
+      "finca": "Antes de comprar ventiladores para o curral de Aposentillo, ponha sombra e água nos piquetes onde as vacas passam 22 horas; se resfriar o curral, confira se o ar realmente se move na altura da vaca.",
+      "dairy": "Resfriar compra primeiro conforto; espere leite só se for diário e as vacas também tiverem sombra no pasto.",
+      "broker": "",
+      "msc": "n=12, semanas sequenciais, sem crossover — clima e resfriamento ficam misturados."
+     },
+     "links": [
+      "Bate de frente com a revisão de Rodrigues 2010 (+7,3% de leite com aspersão no curral): aqui 0% em 6 dias — o número da revisão precisa de ensaios mais longos e ar de verdade.",
+      "Concorda com Silva 2023 (sombra na Flórida): vacas cruzadas respondem em sinais do corpo antes da produção."
+     ],
+     "quiz": [
+      {
+       "q": "O que aconteceu com o leite por ordenha ao resfriar o curral?",
+       "options": [
+        "+2 kg",
+        "Sem mudança significativa (11,6 vs 11,8 kg)",
+        "−1 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O que mudou claramente?",
+       "options": [
+        "Respiração 92 → 59/min e mais ruminação",
+        "A gordura do leite",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que R deve conferir antes de comprar ventiladores?",
+       "options": [
+        "A cor dos ventiladores",
+        "A velocidade do vento na altura da vaca e a sombra nos piquetes",
+        "O preço do leite"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Aspersores + ventiladores no curral de espera antes da ordenha (Girolando, ITU 83)",
+      "result": "Respiração −33 mov/min, pele do úbere −2,4 °C, ruminação ×3; leite +0,2 kg/ordenha (não significativo)",
+      "cost": "Não informado; equipamento + água + energia estimado US$1.500–4.000 para um curral pequeno (estimativa)",
+      "confidence": "baixa — 12 vacas, 6+6 dias sequenciais, os ventiladores não moveram ar"
+     },
+     "nicaragua": {
+      "why": "As tardes de Aposentillo são igualmente quentes (ITU ~80+) e as vacas são tipo Girolando, então o efeito de conforto vai se repetir. Mas no pasto o curral são minutos por dia: sombra e água no piquete vêm primeiro. La Cruz: úmido, a aspersão aumenta a umidade — lá os ventiladores importam mais que a água."
+     },
+     "caveat": "Skeptic: as duas semanas foram uma depois da outra, então um clima mais fresco na semana 2 pode explicar parte das mudanças; com 0 km/h de vento os ventiladores não fizeram nada, e numa fazenda a pasto o curral é uma fatia pequena do dia.",
+     "trial": "Mês quente em Aposentillo: 10 vacas molhadas 10 min + ventilador no curral na ordenha da tarde, 10 sem, trocar após 14 dias; contar respirações/min e pesar o leite diariamente; medir o vento na altura da vaca com um anemômetro barato."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Clima frio / Montana (1 paper) — alimentação de inverno: pastejo de fardos vs confinamento, custo por vaca-dia e perda de feno (EN)",
+     "why": "A mesma lição da seca de Aposentillo: como dar forragem conservada com menos perda e mão de obra.",
+     "found": "Candidatos encontrados (não abertos): um relatório da NDSU Central Grasslands sobre pastejo de fardos vs confinamento e um trabalho da NDSU sobre métodos de fornecer feno, perdas e custo de inverno.",
+     "next": "Guardar $/vaca/dia, % de feno perdido, mudança de peso/escore, horas de trabalho."
+    },
+    {
+     "topic": "Namíbia (3 papers) — raleamento de arbustos: produção de capim e capacidade de suporte após limpar o mato invasor (EN)",
+     "why": "Aposentillo e La Cruz brigam com o mato (charral); limpar paga em kg de capim e cabeças por ha?",
+     "found": "Candidatos encontrados (não abertos): um PDF do core.ac.uk e uma ficha NamTip (Univ. Potsdam) sobre adensamento de arbustos na Namíbia.",
+     "next": "Guardar kg MS de capim/ha antes vs depois, ha por UA, custo por ha do raleamento, anos de efeito."
+    },
+    {
+     "topic": "Água — distância ao bebedouro e água no pasto → ganho de peso, Brasil (PT)",
+     "why": "Água tem poucos papers no caderno; onde pôr bebedouros em Aposentillo é uma decisão real.",
+     "found": "Candidatos encontrados (não abertos): uma tese da UFRRJ (Sérgio Fernandes Ferreira 2009) e um documento da Embrapa sobre exigência de água.",
+     "next": "Guardar GMD ou leite com bebedouro perto vs longe (m), litros/animal/dia, custo de cano e bebedouro."
+    }
+   ]
+  }
+ }
+}
