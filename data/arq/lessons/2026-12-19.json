@@ -1,0 +1,636 @@
+{
+ "id": "2026-12-19",
+ "date": "2026-12-19",
+ "week": 4,
+ "theme": "Roofs & ventilation",
+ "title": "Give the corredor its own roof: deep shade that can fail without taking the house",
+ "hook": "Hey Ricardo, keep the house eaves at 45 cm and hang your 3 m corredor on its own lower roof, not on stretched house rafters. Every Caribbean hurricane guide says the same thing: an extended veranda roof that lifts takes the main roof with it. The fix costs a ledger, bolts and a flashing strip (about C$2,000–4,000, estimate).",
+ "hotspots": [
+  "overhangs",
+  "veranda",
+  "columns"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "The veranda is where the roof starts to go",
+   "text": "IBHS, the US insurance research lab, calls porches and overhangs 'wind damage amplifiers'. Wind gets under them and pushes up. The usual failures are the post-to-foundation connection and roofs fixed to the fascia instead of the framing. Once one connection lets go, the failure can run through the rest of the roof.\n\nThe numbers are big. The PNNL porch table gives a net uplift of 45 lb/ft² for a 130 mph (design) wind: about 220 kg on every square metre of veranda roof. At 150 mph it is 63 lb/ft², about 308 kg/m² (our conversion, ×4.88). A flatter pitch makes it worse: the North Carolina table shows 41.2 lb/ft² at 4:12 against 33.6 at 12:12 for the same 140 mph wind.\n\nAnd this is not theory for La Cruz. Hurricane Felix came ashore near Punta Gorda on Nicaragua's Caribbean coast in 2007 with 140 kt winds (about 160 mph). That's why our Caribbean numbers below use the 150 mph row, not the 130.",
+   "sources": [
+    {
+     "t": "IBHS — Wind damage amplifiers: porches, patio covers and overhangs",
+     "u": "https://ibhs.org/wind/wind-damage-amplifiers-porches-patio-covers-overhangs/"
+    },
+    {
+     "t": "PNNL Building America Solution Center — Porches, carports and deck attachments (net uplift table, connections)",
+     "u": "https://basc.pnnl.gov/resource-guides/porches-carports-and-deck-attachments"
+    },
+    {
+     "t": "North Carolina OSFM — High-wind porch post uplift (uplift by pitch and wind speed, tributary-area method)",
+     "u": "https://ncosfm.gov/residential/4508-high-wind-porch-post-uplift/open"
+    },
+    {
+     "t": "NHC Tropical Cyclone Report — Hurricane Felix 2007 (140 kt at landfall near Punta Gorda, Nicaragua)",
+     "u": "https://www.nhc.noaa.gov/data/tcr/AL062007_Felix.pdf"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Stop the house rafters at 45 cm. Start a separate veranda roof under them.",
+   "text": "Four Caribbean guides say it almost word for word. OAS checklist: 'Patio/veranda roof is separate from house roof.' OAS hurricane manual: separate full porch roofs 'so that during hurricane failure of the porch, the main structure will not be damaged.' Habitat for Humanity (Dominica): 'We should not extend the main roof of our house to cover a veranda… if wind blows this roof off it will also blow the main roof off.' Jamaica CRDC: 'Separate patio roofs from the main roof, or they may blow off together.'\n\nSo: house eaves short (Habitat draws 45 cm max; OAS says 20 cm open), and the corredor gets its own lean-to at 15° (27%), above Ternium's 20% minimum for zinc. Its high edge sits on a ledger beam bolted to the face of the house's ring beam, just under the house eave. The house eave overlaps it; a flashing strip screwed to the veranda sheets only, tucked under the house eave, closes the gap.\n\nYou buy the same sheets either way. The extra is one ledger beam, bolts every 60 cm (our working rule, engineer to confirm) and a flashing strip.",
+   "roi": {
+    "cost": "About C$2,000–4,000 per house for the ledger, bolts and flashing (estimate)",
+    "result": "If the corredor roof fails in a storm, the house roof stays on",
+    "avoid": "Losing the whole house roof (~28 sheets, C$10.6–14.6k in sheet alone, from yesterday's math) plus rain damage inside",
+    "standout": 3,
+    "verdict": "Always do it"
+   },
+   "sources": [
+    {
+     "t": "OAS Caribbean Disaster Mitigation Project — Minimum standards checklist (winds to 130 mph)",
+     "u": "https://www.oas.org/cdmp/document/toolkit/minstds.htm"
+    },
+    {
+     "t": "OAS CDMP — Hurricane procedures manual, section IV (porches, eaves, columns)",
+     "u": "https://oas.org/cdmp/document/chaman/chasect4.html"
+    },
+    {
+     "t": "Habitat for Humanity — Hurricane resilient wooden houses (Dominica guide)",
+     "u": "https://www.habitat.org/sites/default/files/20171011_HURRICANE%20RESILIENT%20WOODEN%20HOUSES_WEB.compressed.pdf"
+    },
+    {
+     "t": "CRDC Jamaica — A safe roof retrofit booklet",
+     "u": "https://huairou.org/wp-content/uploads/2015/12/BookletSafeRoofRetrofit_JamaicaCRDC.pdf"
+    },
+    {
+     "t": "Ternium — Nicaragua roofing catalog (20% minimum pitch for Zintro)",
+     "u": "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+    }
+   ]
+  },
+  {
+   "type": "showme",
+   "title": "How many kilos pull on each post? Do this math before you pour.",
+   "text": "Method from the North Carolina fire marshal: uplift per m² × the roof area each post holds.\n\nExample: corredor 3 m deep, posts every 2 m on the outer edge, inner edge on the ledger. Each inside post holds half the depth × the spacing = 1.5 × 2 = 3 m². A corner post holds half that.\n• Pacific (130 mph row, ~220 kg/m²): 3 × 220 ≈ 660 kg up per post.\n• Caribbean (150 mph row, ~308 kg/m²): 3 × 308 ≈ 920 kg up per post.\n• The ledger takes the other half: about 330 kg (Pacific) to 460 kg (Caribbean) per metre of wall.\n\nThe footing must weigh more than that pull. US design practice counts only 60% of dead weight against wind (standard US load-combination practice, our estimate of the margin; not yet checked against RNC-07). So the footing should weigh about 660 ÷ 0.6 ≈ 1,100 kg on the Pacific and 920 ÷ 0.6 ≈ 1,540 kg on the Caribbean side. Concrete weighs about 2,400 kg/m³: an 80×80×75 cm block ≈ 1,150 kg; a 100×100×70 cm block ≈ 1,680 kg (our math). With posts at 3 m instead of 2 m, every number goes up 50%.\n\nAll of this is our own math from US tables, so the beach house veranda gets an engineer's check.",
+   "sources": [
+    {
+     "t": "North Carolina OSFM — High-wind porch post uplift (uplift by pitch and wind speed, tributary-area method)",
+     "u": "https://ncosfm.gov/residential/4508-high-wind-porch-post-uplift/open"
+    },
+    {
+     "t": "PNNL Building America Solution Center — Porches, carports and deck attachments (net uplift table, connections)",
+     "u": "https://basc.pnnl.gov/resource-guides/porches-carports-and-deck-attachments"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Tie every post at both ends, brace it, and lift its foot off the concrete",
+   "text": "BASC and the IBHS FORTIFIED standard ask for a metal connector at the top and bottom of every post, and a hurricane clip at every rafter-to-beam joint. NC adds that the post-base connector must be anchored into the footing that resists the uplift.\n\nThe bought option: Simpson's ABU66Z standoff post base is rated 2,475 lb (~1,120 kg) uplift, holds the post 1 in (2.5 cm) off the concrete, and sells for about US$41.64 online. Its galvanized finish is not for salt air: within about 1 km of the sea (estimate) use the stainless version (listed at US$209.99) or a local welded U-strap hot-dip galvanized after welding, with two ½ in bolts through the post and rebar legs cast into a 30×30 cm pedestal.\n\nAdd 45° knee braces (legs about 60 cm, estimate) from each post to the beam, in both directions. Without them, posts with pinned ends rack sideways in wind and in Chinandega's earthquakes.",
+   "roi": {
+    "cost": "Per post: footing cement ~3.5–5 bags (C$1,300–2,600 at C$365–523/bag) + post base ~C$1,500 imported (US$41.64 at ~C$36.6/US$) or C$600–1,200 welded locally (estimates) → about C$10,000–20,000 for a 5-post corredor (estimate)",
+    "result": "Each post holds ~660–920 kg of pull with margin; the corredor stays put in most storms",
+    "avoid": "Posts lifting out of the ground, the roof flying as debris into your own house or a worker's house",
+    "standout": 2,
+    "verdict": "Do it on every corredor; engineer for the beach house"
+   },
+   "sources": [
+    {
+     "t": "PNNL Building America Solution Center — Porches, carports and deck attachments (net uplift table, connections)",
+     "u": "https://basc.pnnl.gov/resource-guides/porches-carports-and-deck-attachments"
+    },
+    {
+     "t": "North Carolina OSFM — High-wind porch post uplift (uplift by pitch and wind speed, tributary-area method)",
+     "u": "https://ncosfm.gov/residential/4508-high-wind-porch-post-uplift/open"
+    },
+    {
+     "t": "Simpson Strong-Tie catalog — ABA/ABU/ABW adjustable and standoff post bases (ABU66Z 2,475 lb uplift)",
+     "u": "https://cdn.shopify.com/s/files/1/0761/8854/9424/files/ABA_ABU_ABW_Adjustable_and_Standoff_Post_Bases.pdf"
+    },
+    {
+     "t": "Tool Nut — Simpson ABU66Z price (US$41.64 sale)",
+     "u": "https://www.toolnut.com/products/simpson-strong-tie-zmax-galvanized-adjustable-standoff-post-base-for-6x6-abu66z"
+    },
+    {
+     "t": "Do it Best — Simpson ABU66S stainless post base (listed US$209.99)",
+     "u": "https://www.doitbest.com/product/135750/simpson-strong-tie-abu-stainless-steel-adjustable-post-base-for-6x6-135750/"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Four ways a corredor kills a roof",
+   "text": "1) Extending the house rafters 3 m to make the veranda. The guides above all say no.\n2) A 'half porch' closed on three sides. OAS: wind trapped under an open or half porch raises uplift. Keep the corredor open, or build a strong ceiling.\n3) Ledger nailed to the fascia board. IBHS lists fascia attachments as a common failure. Bolt into the concrete ring beam, ½ in every 60 cm (our working rule, engineer to confirm). If the house has no real ring beam, put a second line of posts against the wall instead.\n4) Post foot buried in concrete. It rots at the line where water sits. Keep it 2.5 cm up on a steel base. And on the Caribbean side, wood that isn't heartwood or treated lasts only a few years (Skeptic, estimate): heartwood or treated posts only.",
+   "sources": [
+    {
+     "t": "OAS CDMP — Hurricane procedures manual, section IV (porches, eaves, columns)",
+     "u": "https://oas.org/cdmp/document/chaman/chasect4.html"
+    },
+    {
+     "t": "IBHS — Wind damage amplifiers: porches, patio covers and overhangs",
+     "u": "https://ibhs.org/wind/wind-damage-amplifiers-porches-patio-covers-overhangs/"
+    },
+    {
+     "t": "Simpson Strong-Tie catalog — ABA/ABU/ABW adjustable and standoff post bases (ABU66Z 2,475 lb uplift)",
+     "u": "https://cdn.shopify.com/s/files/1/0761/8854/9424/files/ABA_ABU_ABW_Adjustable_and_Standoff_Post_Bases.pdf"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Worker houses on the Pacific: corredor 2 m deep, its own lean-to at 15°, 10×10 cm heartwood posts (size: estimate) every 2 m on welded, hot-dip galvanized U-straps cast into 80×80×75 cm footings, knee braces, ledger bolted to the ring beam.",
+  "smart": "Default for both sites: corredor 2.5–3 m deep at 15°, 12–15 cm heartwood posts (size: estimate) every 2 m, standoff bases, straps or clips at the top of every post and every rafter, ledger bolted ½ in every 60 cm into the ring beam, flashing on the veranda sheets only, house eaves ≤45 cm. Caribbean footings 100×100×70 cm.",
+  "premium": "Beach house: a fully free-standing veranda frame on its own two lines of posts (no ledger), engineered for the RNC-07 wind and seismic loads, stainless 316 connectors, aluminium-zinc or painted sheet, plus vertical lattice or planting on the east and west sides."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Salt air and earthquakes matter more here than hurricanes. Use the 130 mph numbers (≈660 kg per post at 2 m spacing, footing ≈1,100 kg), stainless or hot-dip galvanized connectors near the beach, and knee braces for the earthquake. Shade both long sides: at ~12.6°N the noon sun is in the south in December and in the north in June (our math)."
+  },
+  "caribbean": {
+   "verdict": "Build",
+   "why": "This is exactly the site the Caribbean guides were written for. Use the 150 mph row (≈920 kg per post at 2 m, footing ≈1,540 kg or more), heartwood or treated posts, 2.5 cm standoff, and size the veranda gutter for the house roof water that lands on it. If the water table is high, a buried footing weighs less (concrete under water acts like ~1,400 kg/m³, our math: 2,400 − 1,000): get the engineer to size it."
+  }
+ },
+ "safety": "Uplift numbers here are our math from US tables (PNNL, North Carolina), not a design: the beach house and anything at La Cruz need an engineer's check against Nicaragua's RNC-07 wind and seismic loads. Felix hit the Caribbean coast at about 160 mph, above the 150 mph row we used. PNNL warns that 'breakaway' structures become flying debris: a separate veranda roof is a fuse that protects the house roof, not permission to build it weak. Brace posts for earthquakes. Before a hurricane, take down hammocks and move furniture off the corredor. Work from a scaffold, not from the zinc.",
+ "steps": [
+  "Set the house walls tall enough: about 3.2 m to the top of the ring beam, so a 15° veranda roof (0.80 m drop over 3 m) still leaves ~2.1–2.3 m at the outer beam (our math).",
+  "Cut the house rafters for a 45 cm eave (no more). Never extend them over the corredor.",
+  "Bolt a heartwood ledger to the face of the ring beam, just under the house eave (½ in bolts every 60 cm as our working rule, washers, small spacers so the wood doesn't touch the wall).",
+  "Mark posts every 2 m. Dig and pour footings: 80×80×75 cm Pacific, 100×100×70 cm Caribbean, with rebar legs or the post base cast into a 30×30 cm pedestal.",
+  "Stand the posts on the bases 2.5 cm off the concrete, bolt them, then fix the outer beam with a strap or clip on each post top.",
+  "Fit rafters at 15° with a hurricane clip at both ends of each, then 45° knee braces in both directions.",
+  "Purlins at 60 cm (as in yesterday's lesson), zinc sheets screwed on the crest as in yesterday's lesson, and the flashing screwed to the veranda sheets only, tucked under the house eave.",
+  "On the east and west ends, add lattice, shutters or planting: the low sun gets under any roof."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Separate veranda roof: shade that can't take the house</text><line x1=\"5\" y1=\"190\" x2=\"355\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"70\" width=\"18\" height=\"120\" fill=\"#3a4a3c\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"36\" y=\"62\" width=\"26\" height=\"10\" fill=\"#555\" stroke=\"#ecebe4\" stroke-width=\"1\"/><line x1=\"80\" y1=\"56\" x2=\"10\" y2=\"24\" stroke=\"#b08a5a\" stroke-width=\"3\"/><line x1=\"82\" y1=\"55\" x2=\"8\" y2=\"21\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><text x=\"64\" y=\"44\" fill=\"#d9774a\" font-size=\"8\">eave ≤45 cm</text><rect x=\"58\" y=\"80\" width=\"7\" height=\"9\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"60\" y1=\"78\" x2=\"270\" y2=\"134\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><line x1=\"62\" y1=\"82\" x2=\"268\" y2=\"137\" stroke=\"#b08a5a\" stroke-width=\"3\"/><text x=\"105\" y=\"104\" fill=\"#ecebe4\" font-size=\"7.5\" transform=\"rotate(15 105 104)\">own lean-to, 15° (27%)</text><path d=\"M60 74 L80 60\" stroke=\"#6fbf73\" stroke-width=\"2\"/><text x=\"84\" y=\"68\" fill=\"#6fbf73\" font-size=\"7.5\">flashing on veranda only</text><rect x=\"252\" y=\"136\" width=\"9\" height=\"46\" fill=\"#b08a5a\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"252\" y1=\"152\" x2=\"232\" y2=\"131\" stroke=\"#b08a5a\" stroke-width=\"3\"/><text x=\"176\" y=\"150\" fill=\"#ecebe4\" font-size=\"7.5\">knee brace 45°</text><rect x=\"249\" y=\"182\" width=\"15\" height=\"4\" fill=\"#6fbf73\"/><rect x=\"246\" y=\"186\" width=\"21\" height=\"10\" fill=\"#888\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><rect x=\"232\" y=\"196\" width=\"49\" height=\"20\" fill=\"#777\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/><text x=\"268\" y=\"184\" fill=\"#6fbf73\" font-size=\"7.5\" text-anchor=\"start\">standoff base</text><text x=\"285\" y=\"208\" fill=\"#ecebe4\" font-size=\"7.5\">heavy footing</text><path d=\"M215 112 L215 90 M210 96 L215 90 L220 96\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M165 98 L165 76 M160 82 L165 76 L170 82\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"222\" y=\"94\" fill=\"#d9774a\" font-size=\"8\">uplift</text><rect x=\"250\" y=\"130\" width=\"13\" height=\"5\" fill=\"#6fbf73\"/><text x=\"272\" y=\"126\" fill=\"#6fbf73\" font-size=\"7.5\">strap</text><text x=\"8\" y=\"120\" fill=\"#ecebe4\" font-size=\"8\" transform=\"rotate(-90 30 120)\">HOUSE: own roof</text><line x1=\"70\" y1=\"134\" x2=\"62\" y2=\"91\" stroke=\"#d9a066\" stroke-width=\"0.7\"/><text x=\"66\" y=\"142\" fill=\"#d9a066\" font-size=\"7.5\">ledger into ring beam</text><text x=\"80\" y=\"182\" fill=\"#ecebe4\" font-size=\"7.5\">2.5–3 m of shade, posts every 2 m</text><line x1=\"62\" y1=\"174\" x2=\"256\" y2=\"174\" stroke=\"#ecebe4\" stroke-width=\"0.6\" stroke-dasharray=\"3 2\"/></svg>",
+ "videos": [
+  {
+   "t": "Fixing and securing pergolas and other wooden garden structures — Bricocrack (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=2Zah9KXQYIE"
+  },
+  {
+   "t": "Tutorial: how to build a wooden or aluminium roof or terrace, video 2 of 3 (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=NayWTv4daq4"
+  },
+  {
+   "t": "How to level a footing to set a treated eucalyptus post (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=bYY0WIyOLLU"
+  }
+ ],
+ "refs": [
+  {
+   "t": "OAS CDMP — Hurricane procedures manual, section IV (porches, eaves, columns)",
+   "u": "https://oas.org/cdmp/document/chaman/chasect4.html"
+  },
+  {
+   "t": "Habitat for Humanity — Hurricane resilient wooden houses (Dominica guide)",
+   "u": "https://www.habitat.org/sites/default/files/20171011_HURRICANE%20RESILIENT%20WOODEN%20HOUSES_WEB.compressed.pdf"
+  },
+  {
+   "t": "PNNL Building America Solution Center — Porches, carports and deck attachments (net uplift table, connections)",
+   "u": "https://basc.pnnl.gov/resource-guides/porches-carports-and-deck-attachments"
+  }
+ ],
+ "crew_es": [
+  "El techo de la casa termina en 45 cm de alero. No se alargan las vigas para el corredor.",
+  "El corredor lleva su propio techo, más bajo, a 15°. Su viga de arriba va con pernos de ½ cada 60 cm a la viga corona, nunca a la fascia.",
+  "Postes cada 2 m. Zapata grande: 80×80×75 cm en el Pacífico, 100×100×70 cm en el Caribe.",
+  "El poste no toca el concreto: va parado en la base de acero, 2.5 cm arriba.",
+  "Cada poste lleva fleje o clip arriba y abajo. Cada viga del techo lleva clip de huracán en las dos puntas.",
+  "Riostras a 45° en cada poste, para los dos lados.",
+  "El botaguas se atornilla solo al techo del corredor y se mete debajo del alero de la casa.",
+  "Nadie camina sobre la lámina. Andamio, arnés, y no se trabaja con viento ni lluvia."
+ ],
+ "materials": [
+  {
+   "name": "Standoff post base (e.g. Simpson ABU66Z / stainless ABU66S)",
+   "cost": "US$41.64 galvanized; US$209.99 stainless (US online listings); not yet found in Nicaragua",
+   "life": "Galvanized rusts fast in salt air; stainless for the beach (estimate)",
+   "use": "Post foot, lifts wood 2.5 cm off concrete"
+  },
+  {
+   "name": "Welded U-strap, hot-dip galvanized after welding (local welder)",
+   "cost": "C$600–1,200 each (estimate)",
+   "life": "Decades if galvanized after welding; paint alone fails near the sea (estimate)",
+   "use": "Local alternative post base with 2 × ½ in bolts"
+  },
+  {
+   "name": "Concrete footing (cement 42.5 kg)",
+   "cost": "C$365–523 per bag (Tipitapa / SINSA); ~3.5–5 bags per footing (estimate)",
+   "life": "50+ years if kept dry above ground (estimate)",
+   "use": "The dead weight that holds the post down"
+  },
+  {
+   "name": "½ in galvanized bolts with washers",
+   "cost": "Not priced yet (estimate C$40–80 each)",
+   "life": "Coated or stainless near the sea (estimate)",
+   "use": "Ledger into ring beam, post into base"
+  },
+  {
+   "name": "Zinc flashing strip (botaguas)",
+   "cost": "Cut from a sheet, ~C$380–520 per 12-ft sheet (reference range in COSTS.md, estimate)",
+   "life": "Same as the roof",
+   "use": "Closes the gap between house eave and veranda roof"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/4468/37478879700_b4b812c12c_b.jpg",
+   "page": "https://www.flickr.com/photos/dhsgov/37478879700",
+   "author": "J.T. Blatty / FEMA (U.S. Department of Homeland Security)",
+   "license": "Public domain (US Government work)",
+   "license_url": "https://www.usa.gov/government-copyright",
+   "caption": "Workers put a blue tarp on a roof damaged by Hurricane Irma, Cudjoe Key, Florida, 2017. When a roof opens, the rain does the rest: that's why the veranda must not be able to pull the house roof off."
+  },
+  {
+   "src": "https://live.staticflickr.com/8172/29123200595_d7ab6f64f7_b.jpg",
+   "page": "https://www.flickr.com/photos/sasha-india/29123200595/",
+   "author": "Sasha India",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A roof at the 'El Jardín de la Vida' project on Ometepe, Nicaragua (photo page gives only the title). Look at how the roof is built and where it stops before copying any local roof."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_de_Granada_en_Nicaragua.JPG?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Calles_de_Granada_en_Nicaragua.JPG",
+   "author": "ElmerGuevara",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A street in Granada, Nicaragua, with eaves over the doors and sidewalk. On your sites, the deep shade comes from the corredor's own roof, while the house eave stays short."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/JapanHomes006_FOUNDATION_STONE.jpg?width=600",
+   "page": "https://commons.wikimedia.org/wiki/File:JapanHomes006_FOUNDATION_STONE.jpg",
+   "author": "Edward S. Morse",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "caption": "Japan, 1886: posts standing on stones above the ground. Same idea as today's standoff base: the post foot never sits in water."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Fixing and securing pergolas and other wooden garden structures — Bricocrack (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=2Zah9KXQYIE"
+  },
+  {
+   "t": "Tutorial: how to build a wooden or aluminium roof or terrace, video 2 of 3 (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=NayWTv4daq4"
+  },
+  {
+   "t": "How to level a footing to set a treated eucalyptus post (in Portuguese)",
+   "u": "https://www.youtube.com/watch?v=bYY0WIyOLLU"
+  },
+  {
+   "t": "How to install a Simpson ABU66 post base (in English)",
+   "u": "https://www.youtube.com/watch?v=xYZy0nsAn-g"
+  },
+  {
+   "t": "Why do Florida roofs use hurricane clips? (in English)",
+   "u": "https://www.youtube.com/watch?v=Iee6DpUY3Cc"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Techos y ventilación",
+   "title": "Dale al corredor su propio techo: sombra profunda que puede fallar sin llevarse la casa",
+   "hook": "Ricardo, deja los aleros de la casa en 45 cm y cuelga tu corredor de 3 m en su propio techo, más bajo, no en las vigas de la casa alargadas. Todas las guías de huracanes del Caribe dicen lo mismo: el techo de corredor alargado que se levanta se lleva el techo principal. La solución cuesta una viga, pernos y un botaguas (unos C$2,000–4,000, estimado).",
+   "segments": [
+    {
+     "title": "El corredor es por donde el techo se empieza a ir",
+     "text": "IBHS, el laboratorio de los seguros en EE. UU., llama a los porches y aleros 'amplificadores del daño por viento'. El viento se mete debajo y empuja hacia arriba. Las fallas típicas son la unión del poste con la fundación y techos fijados a la fascia en vez de a la estructura. Cuando una unión se suelta, la falla puede correr por el resto del techo.\n\nLos números son grandes. La tabla de porches de PNNL da una succión neta de 45 lb/pie² con viento de diseño de 130 mph: unos 220 kg en cada metro cuadrado de techo de corredor. A 150 mph son 63 lb/pie², unos 308 kg/m² (conversión nuestra, ×4.88). Una pendiente más plana empeora: la tabla de Carolina del Norte da 41.2 lb/pie² a 4:12 contra 33.6 a 12:12 con el mismo viento de 140 mph.\n\nY para La Cruz no es teoría. El huracán Félix entró cerca de Punta Gorda, en la costa Caribe de Nicaragua, en 2007 con vientos de 140 nudos (unas 160 mph). Por eso nuestros números del Caribe usan la fila de 150 mph, no la de 130."
+    },
+    {
+     "title": "Corta las vigas de la casa a 45 cm. Empieza un techo de corredor aparte debajo de ellas.",
+     "text": "Cuatro guías del Caribe lo dicen casi igual. Lista de la OEA: el techo del patio/corredor va separado del techo de la casa. Manual de huracanes de la OEA: separa los techos de porche 'para que si el porche falla en el huracán, la estructura principal no se dañe'. Hábitat para la Humanidad (Dominica): no alargues el techo principal para cubrir el corredor, 'si el viento se lo lleva, también se lleva el techo principal'. CRDC Jamaica: separa los techos de patio del techo principal, 'o se pueden volar juntos'.\n\nEntonces: aleros de la casa cortos (Hábitat dibuja 45 cm máximo; la OEA dice 20 cm abiertos), y el corredor lleva su propio techo de una sola agua a 15° (27%), por encima del mínimo de 20% de Ternium para zinc. Su borde alto descansa en una viga atornillada a la cara de la viga corona de la casa, justo debajo del alero de la casa. El alero de la casa lo cubre; un botaguas atornillado solo a las láminas del corredor, metido debajo del alero, cierra el hueco.\n\nLas láminas las compras igual. Lo extra es una viga, pernos cada 60 cm (nuestra regla de trabajo, la confirma el ingeniero) y un botaguas.",
+     "roi": {
+      "cost": "Unos C$2,000–4,000 por casa en viga, pernos y botaguas (estimado)",
+      "result": "Si el techo del corredor falla en una tormenta, el techo de la casa se queda",
+      "avoid": "Perder todo el techo de la casa (~28 láminas, C$10.6–14.6 mil solo en lámina, según el cálculo de ayer) más el daño de la lluvia adentro",
+      "verdict": "Hazlo siempre"
+     }
+    },
+    {
+     "title": "¿Cuántos kilos jalan cada poste? Haz esta cuenta antes de chorrear.",
+     "text": "Método del jefe de bomberos de Carolina del Norte: succión por m² × el área de techo que carga cada poste.\n\nEjemplo: corredor de 3 m de fondo, postes cada 2 m en el borde de afuera, borde de adentro en la viga pegada a la casa. Cada poste del medio carga la mitad del fondo × la separación = 1.5 × 2 = 3 m². Un poste de esquina carga la mitad.\n• Pacífico (fila de 130 mph, ~220 kg/m²): 3 × 220 ≈ 660 kg hacia arriba por poste.\n• Caribe (fila de 150 mph, ~308 kg/m²): 3 × 308 ≈ 920 kg hacia arriba por poste.\n• La viga pegada a la casa carga la otra mitad: unos 330 kg (Pacífico) a 460 kg (Caribe) por metro de pared.\n\nLa zapata tiene que pesar más que ese jalón. En el diseño de EE. UU. solo cuenta el 60% del peso propio contra el viento (práctica estándar de combinaciones de carga en EE. UU., nuestro estimado del margen; todavía no revisado contra el RNC-07). Entonces la zapata debe pesar unos 660 ÷ 0.6 ≈ 1,100 kg en el Pacífico y 920 ÷ 0.6 ≈ 1,540 kg en el Caribe. El concreto pesa unos 2,400 kg/m³: un bloque de 80×80×75 cm ≈ 1,150 kg; uno de 100×100×70 cm ≈ 1,680 kg (cálculo nuestro). Con postes a 3 m en vez de 2 m, todos los números suben 50%.\n\nTodo esto es cálculo nuestro con tablas de EE. UU.; el corredor de la casa de playa lo revisa un ingeniero."
+    },
+    {
+     "title": "Amarra cada poste arriba y abajo, arriostralo y despega su pie del concreto",
+     "text": "BASC y la norma IBHS FORTIFIED piden un conector metálico arriba y abajo de cada poste, y un clip de huracán en cada unión de cuartón de techo con viga. Carolina del Norte agrega que el conector de la base debe ir anclado a la zapata que resiste la succión.\n\nLa opción comprada: la base Simpson ABU66Z aguanta 2,475 lb (~1,120 kg) de succión, deja el poste 1 pulgada (2.5 cm) separado del concreto y cuesta unos US$41.64 en línea. Su galvanizado no es para aire salado: a menos de ~1 km del mar (estimado) usa la versión inoxidable (anunciada a US$209.99) o una U soldada por un soldador local y galvanizada en caliente después de soldar, con dos pernos de ½ pulgada que atraviesan el poste y patas de varilla metidas en un pedestal de 30×30 cm.\n\nPon riostras a 45° (patas de unos 60 cm, estimado) de cada poste a la viga, en las dos direcciones. Sin ellas, postes con uniones articuladas se ladean con el viento y con los terremotos de Chinandega.",
+     "roi": {
+      "cost": "Por poste: cemento de zapata ~3.5–5 bolsas (C$1,300–2,600 a C$365–523/bolsa) + base ~C$1,500 importada (US$41.64 a ~C$36.6/US$) o C$600–1,200 soldada aquí (estimados) → unos C$10,000–20,000 por corredor de 5 postes (estimado)",
+      "result": "Cada poste aguanta ~660–920 kg de jalón con margen; el corredor se queda en la mayoría de las tormentas",
+      "avoid": "Postes que se salen del suelo, el techo volando como escombro contra tu casa o la de un trabajador",
+      "verdict": "Hazlo en todo corredor; ingeniero para la casa de playa"
+     }
+    },
+    {
+     "title": "Cuatro formas en que un corredor mata un techo",
+     "text": "1) Alargar las vigas de la casa 3 m para hacer el corredor. Todas las guías de arriba dicen que no.\n2) Un 'medio porche' cerrado por tres lados. OEA: el viento atrapado debajo de un porche abierto o medio cerrado sube la succión. Deja el corredor abierto o haz un cielo fuerte.\n3) Viga clavada a la fascia. IBHS pone las uniones a la fascia como falla común. Atornilla a la viga corona de concreto, ½ pulgada cada 60 cm (nuestra regla de trabajo, la confirma el ingeniero). Si la casa no tiene viga corona de verdad, pon otra línea de postes pegada a la pared.\n4) Pie del poste enterrado en concreto. Se pudre en la línea donde se queda el agua. Déjalo 2.5 cm arriba en una base de acero. Y en el Caribe, la madera que no es duramen ni tratada dura solo unos años (The Skeptic, estimado): solo postes de duramen o tratados."
+    }
+   ],
+   "tiers": {
+    "cheap": "Casas de trabajadores en el Pacífico: corredor de 2 m, techo propio a 15°, postes de duramen de 10×10 cm (medida estimada) cada 2 m sobre U soldadas y galvanizadas en caliente metidas en zapatas de 80×80×75 cm, riostras, viga atornillada a la viga corona.",
+    "smart": "Lo normal en los dos sitios: corredor de 2.5–3 m a 15°, postes de duramen de 12–15 cm (medida estimada) cada 2 m, bases separadas del piso, flejes o clips arriba de cada poste y en cada viga, viga atornillada con ½ pulgada cada 60 cm a la viga corona, botaguas solo en las láminas del corredor, aleros de la casa ≤45 cm. Zapatas en el Caribe de 100×100×70 cm.",
+    "premium": "Casa de playa: estructura de corredor totalmente independiente sobre dos líneas de postes propias (sin viga pegada a la casa), diseñada por ingeniero para viento y sismo del RNC-07, conectores inoxidables 316, lámina aluzinc o pintada, y celosía o plantas en los lados este y oeste."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Aquí pesan más el aire salado y los terremotos que los huracanes. Usa los números de 130 mph (≈660 kg por poste a 2 m, zapata ≈1,100 kg), conectores inoxidables o galvanizados en caliente cerca de la playa y riostras por el sismo. Dale sombra a los dos lados largos: a ~12.6°N el sol del mediodía está al sur en diciembre y al norte en junio (cálculo nuestro)."
+    },
+    "caribbean": {
+     "why": "Este es justo el sitio para el que se escribieron las guías del Caribe. Usa la fila de 150 mph (≈920 kg por poste a 2 m, zapata ≈1,540 kg o más), postes de duramen o tratados, 2.5 cm de separación, y calcula el canal del corredor para el agua del techo de la casa que cae encima. Si el agua del suelo está alta, una zapata enterrada pesa menos (el concreto bajo agua actúa como ~1,400 kg/m³, cálculo nuestro: 2,400 − 1,000): que el ingeniero la dimensione."
+    }
+   },
+   "safety": "Los números de succión aquí son cálculo nuestro con tablas de EE. UU. (PNNL, Carolina del Norte), no un diseño: la casa de playa y todo lo de La Cruz necesitan revisión de un ingeniero con las cargas de viento y sismo del RNC-07. Félix pegó en la costa Caribe a unas 160 mph, más que la fila de 150 mph que usamos. PNNL advierte que las estructuras 'que se desprenden' se vuelven escombro volando: un techo de corredor separado es un fusible que protege el techo de la casa, no un permiso para hacerlo débil. Arriostra los postes por los terremotos. Antes de un huracán, baja las hamacas y saca los muebles del corredor. Trabaja desde un andamio, no encima del zinc.",
+   "steps": [
+    "Haz las paredes de la casa bastante altas: unos 3.2 m hasta arriba de la viga corona, para que un techo de corredor a 15° (baja 0.80 m en 3 m) deje ~2.1–2.3 m en la viga de afuera (cálculo nuestro).",
+    "Corta las vigas de la casa para un alero de 45 cm (no más). Nunca las alargues sobre el corredor.",
+    "Atornilla una viga de duramen a la cara de la viga corona, justo debajo del alero de la casa (pernos de ½ pulgada cada 60 cm como regla nuestra, arandelas, separadores pequeños para que la madera no toque la pared).",
+    "Marca postes cada 2 m. Excava y chorrea zapatas: 80×80×75 cm en el Pacífico, 100×100×70 cm en el Caribe, con patas de varilla o la base metida en un pedestal de 30×30 cm.",
+    "Coloca los postes en las bases a 2.5 cm del concreto, atorníllalos, y fija la viga de afuera con un fleje o clip arriba de cada poste.",
+    "Pon las vigas del techo a 15° con un clip de huracán en las dos puntas de cada una, y después riostras a 45° en las dos direcciones.",
+    "Clavadores a 60 cm (como en la lección de ayer), láminas de zinc atornilladas en la cresta como en la lección de ayer, y el botaguas atornillado solo a las láminas del corredor, metido debajo del alero de la casa.",
+    "En los lados este y oeste, pon celosía, persianas o plantas: el sol bajo se mete debajo de cualquier techo."
+   ],
+   "materials": [
+    {
+     "name": "Base de poste separada del piso (p. ej. Simpson ABU66Z / inoxidable ABU66S)",
+     "cost": "US$41.64 galvanizada; US$209.99 inoxidable (anuncios en línea de EE. UU.); todavía no encontrada en Nicaragua",
+     "life": "La galvanizada se oxida rápido con aire salado; inoxidable para la playa (estimado)",
+     "use": "Pie del poste, levanta la madera 2.5 cm del concreto"
+    },
+    {
+     "name": "U soldada, galvanizada en caliente después de soldar (soldador local)",
+     "cost": "C$600–1,200 cada una (estimado)",
+     "life": "Décadas si se galvaniza después de soldar; solo pintura falla cerca del mar (estimado)",
+     "use": "Base de poste local con 2 pernos de ½ pulgada"
+    },
+    {
+     "name": "Zapata de concreto (cemento 42.5 kg)",
+     "cost": "C$365–523 la bolsa (Tipitapa / SINSA); ~3.5–5 bolsas por zapata (estimado)",
+     "life": "50+ años si se mantiene seca sobre el suelo (estimado)",
+     "use": "El peso que sujeta el poste"
+    },
+    {
+     "name": "Pernos galvanizados de ½ pulgada con arandela",
+     "cost": "Sin precio todavía (estimado C$40–80 cada uno)",
+     "life": "Recubiertos o inoxidables cerca del mar (estimado)",
+     "use": "Viga a la viga corona, poste a la base"
+    },
+    {
+     "name": "Botaguas de zinc",
+     "cost": "Cortado de una lámina, ~C$380–520 por lámina de 12 pies (rango de referencia en COSTS.md, estimado)",
+     "life": "Igual que el techo",
+     "use": "Cierra el hueco entre el alero de la casa y el techo del corredor"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Trabajadores ponen un plástico azul en un techo dañado por el huracán Irma, Cudjoe Key, Florida, 2017. Cuando un techo se abre, la lluvia hace el resto: por eso el corredor no debe poder arrancar el techo de la casa."
+    },
+    {
+     "caption": "Un techo en el proyecto 'El Jardín de la Vida' en Ometepe, Nicaragua (la página de la foto solo da el título). Mira cómo está hecho el techo y dónde termina antes de copiar cualquier techo local."
+    },
+    {
+     "caption": "Una calle de Granada, Nicaragua, con aleros sobre las puertas y la acera. En tus sitios, la sombra profunda la da el techo propio del corredor, y el alero de la casa se queda corto."
+    },
+    {
+     "caption": "Japón, 1886: postes parados sobre piedras, arriba del suelo. La misma idea de la base separada de hoy: el pie del poste nunca se queda en el agua."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Fijar y asegurar pérgolas y otras estructuras de madera en el jardín — Bricocrack"
+    },
+    {
+     "t": "Tutorial: cómo construir un techo o terraza de madera o aluminio, video 2 de 3"
+    },
+    {
+     "t": "Cómo nivelar una zapata para asentar un poste de eucalipto tratado (en portugués)"
+    },
+    {
+     "t": "Cómo instalar una base de poste Simpson ABU66 (en inglés)"
+    },
+    {
+     "t": "¿Por qué los techos de Florida usan clips de huracán? (en inglés)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Techo de corredor separado: sombra que no se lleva la casa</text><line x1=\"5\" y1=\"190\" x2=\"355\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"70\" width=\"18\" height=\"120\" fill=\"#3a4a3c\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"36\" y=\"62\" width=\"26\" height=\"10\" fill=\"#555\" stroke=\"#ecebe4\" stroke-width=\"1\"/><line x1=\"80\" y1=\"56\" x2=\"10\" y2=\"24\" stroke=\"#b08a5a\" stroke-width=\"3\"/><line x1=\"82\" y1=\"55\" x2=\"8\" y2=\"21\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><text x=\"64\" y=\"44\" fill=\"#d9774a\" font-size=\"8\">alero ≤45 cm</text><rect x=\"58\" y=\"80\" width=\"7\" height=\"9\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"60\" y1=\"78\" x2=\"270\" y2=\"134\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><line x1=\"62\" y1=\"82\" x2=\"268\" y2=\"137\" stroke=\"#b08a5a\" stroke-width=\"3\"/><text x=\"105\" y=\"104\" fill=\"#ecebe4\" font-size=\"7.5\" transform=\"rotate(15 105 104)\">techo propio, 15° (27%)</text><path d=\"M60 74 L80 60\" stroke=\"#6fbf73\" stroke-width=\"2\"/><text x=\"84\" y=\"68\" fill=\"#6fbf73\" font-size=\"7.5\">botaguas solo en el corredor</text><rect x=\"252\" y=\"136\" width=\"9\" height=\"46\" fill=\"#b08a5a\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"252\" y1=\"152\" x2=\"232\" y2=\"131\" stroke=\"#b08a5a\" stroke-width=\"3\"/><text x=\"176\" y=\"150\" fill=\"#ecebe4\" font-size=\"7.5\">riostra a 45°</text><rect x=\"249\" y=\"182\" width=\"15\" height=\"4\" fill=\"#6fbf73\"/><rect x=\"246\" y=\"186\" width=\"21\" height=\"10\" fill=\"#888\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><rect x=\"232\" y=\"196\" width=\"49\" height=\"20\" fill=\"#777\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/><text x=\"268\" y=\"184\" fill=\"#6fbf73\" font-size=\"7.5\" text-anchor=\"start\">base despegada</text><text x=\"285\" y=\"208\" fill=\"#ecebe4\" font-size=\"7.5\">zapata pesada</text><path d=\"M215 112 L215 90 M210 96 L215 90 L220 96\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M165 98 L165 76 M160 82 L165 76 L170 82\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"222\" y=\"94\" fill=\"#d9774a\" font-size=\"8\">succión</text><rect x=\"250\" y=\"130\" width=\"13\" height=\"5\" fill=\"#6fbf73\"/><text x=\"272\" y=\"126\" fill=\"#6fbf73\" font-size=\"7.5\">fleje</text><text x=\"8\" y=\"120\" fill=\"#ecebe4\" font-size=\"8\" transform=\"rotate(-90 30 120)\">CASA: techo propio</text><line x1=\"70\" y1=\"134\" x2=\"62\" y2=\"91\" stroke=\"#d9a066\" stroke-width=\"0.7\"/><text x=\"66\" y=\"142\" fill=\"#d9a066\" font-size=\"7.5\">viga pegada a la viga corona</text><text x=\"80\" y=\"182\" fill=\"#ecebe4\" font-size=\"7.5\">2.5–3 m de sombra, postes cada 2 m</text><line x1=\"62\" y1=\"174\" x2=\"256\" y2=\"174\" stroke=\"#ecebe4\" stroke-width=\"0.6\" stroke-dasharray=\"3 2\"/></svg>"
+  },
+  "pt": {
+   "theme": "Telhados e ventilação",
+   "title": "Dê à varanda o seu próprio telhado: sombra funda que pode falhar sem levar a casa",
+   "hook": "Ricardo, deixe os beirais da casa em 45 cm e pendure sua varanda de 3 m num telhado próprio, mais baixo, não nas vigas da casa esticadas. Todos os guias de furacão do Caribe dizem o mesmo: o telhado de varanda esticado que levanta leva junto o telhado principal. A solução custa uma viga, parafusos e um rufo (uns C$2.000–4.000, estimativa).",
+   "segments": [
+    {
+     "title": "A varanda é por onde o telhado começa a ir embora",
+     "text": "O IBHS, laboratório das seguradoras dos EUA, chama varandas e beirais de 'amplificadores de dano por vento'. O vento entra embaixo e empurra para cima. As falhas típicas são a ligação do pilar com a fundação e telhados presos na testeira em vez da estrutura. Quando uma ligação solta, a falha pode correr pelo resto do telhado.\n\nOs números são grandes. A tabela de varandas do PNNL dá sucção líquida de 45 lb/pé² com vento de projeto de 130 mph: uns 220 kg em cada metro quadrado de telhado de varanda. A 150 mph são 63 lb/pé², uns 308 kg/m² (nossa conversão, ×4,88). Inclinação mais plana piora: a tabela da Carolina do Norte dá 41,2 lb/pé² em 4:12 contra 33,6 em 12:12 com o mesmo vento de 140 mph.\n\nE para La Cruz não é teoria. O furacão Felix entrou perto de Punta Gorda, na costa caribenha da Nicarágua, em 2007 com ventos de 140 nós (umas 160 mph). Por isso nossos números do Caribe usam a linha de 150 mph, não a de 130."
+    },
+    {
+     "title": "Corte as vigas da casa em 45 cm. Comece um telhado de varanda separado embaixo delas.",
+     "text": "Quatro guias do Caribe dizem quase igual. Checklist da OEA: o telhado do pátio/varanda é separado do telhado da casa. Manual de furacões da OEA: separe os telhados de varanda 'para que, se a varanda falhar no furacão, a estrutura principal não seja danificada'. Habitat para a Humanidade (Dominica): não estique o telhado principal para cobrir a varanda, 'se o vento levar esse telhado, leva também o principal'. CRDC Jamaica: separe os telhados de pátio do principal, 'ou podem voar juntos'.\n\nEntão: beirais da casa curtos (o Habitat desenha 45 cm no máximo; a OEA diz 20 cm abertos), e a varanda ganha seu próprio telhado de uma água a 15° (27%), acima do mínimo de 20% da Ternium para zinco. A borda alta apoia numa viga parafusada na face da cinta de amarração da casa, logo abaixo do beiral da casa. O beiral da casa a cobre; um rufo parafusado só nas telhas da varanda, enfiado sob o beiral, fecha a fresta.\n\nAs telhas você compra de qualquer jeito. O extra é uma viga, parafusos a cada 60 cm (nossa regra de trabalho, o engenheiro confirma) e um rufo.",
+     "roi": {
+      "cost": "Uns C$2.000–4.000 por casa em viga, parafusos e rufo (estimativa)",
+      "result": "Se o telhado da varanda falhar numa tempestade, o telhado da casa fica",
+      "avoid": "Perder todo o telhado da casa (~28 telhas, C$10,6–14,6 mil só em telha, pela conta de ontem) mais o dano da chuva dentro",
+      "verdict": "Faça sempre"
+     }
+    },
+    {
+     "title": "Quantos quilos puxam cada pilar? Faça esta conta antes de concretar.",
+     "text": "Método do corpo de bombeiros da Carolina do Norte: sucção por m² × a área de telhado que cada pilar segura.\n\nExemplo: varanda de 3 m de fundo, pilares a cada 2 m na borda de fora, borda de dentro na viga presa na casa. Cada pilar do meio segura metade do fundo × o espaçamento = 1,5 × 2 = 3 m². Um pilar de canto segura a metade.\n• Pacífico (linha de 130 mph, ~220 kg/m²): 3 × 220 ≈ 660 kg para cima por pilar.\n• Caribe (linha de 150 mph, ~308 kg/m²): 3 × 308 ≈ 920 kg para cima por pilar.\n• A viga presa na casa leva a outra metade: uns 330 kg (Pacífico) a 460 kg (Caribe) por metro de parede.\n\nA sapata tem que pesar mais que esse puxão. No projeto dos EUA só conta 60% do peso próprio contra o vento (prática padrão de combinação de cargas nos EUA, nossa estimativa da folga; ainda não conferido com o RNC-07). Então a sapata deve pesar uns 660 ÷ 0,6 ≈ 1.100 kg no Pacífico e 920 ÷ 0,6 ≈ 1.540 kg no Caribe. O concreto pesa uns 2.400 kg/m³: um bloco de 80×80×75 cm ≈ 1.150 kg; um de 100×100×70 cm ≈ 1.680 kg (nossa conta). Com pilares a 3 m em vez de 2 m, todos os números sobem 50%.\n\nTudo isso é conta nossa com tabelas dos EUA; a varanda da casa de praia passa por um engenheiro."
+    },
+    {
+     "title": "Amarre cada pilar em cima e embaixo, contravente e tire o pé do concreto",
+     "text": "O BASC e a norma IBHS FORTIFIED pedem um conector metálico em cima e embaixo de cada pilar, e um clipe de furacão em cada encontro de caibro com viga. A Carolina do Norte acrescenta que o conector da base deve ser ancorado na sapata que resiste à sucção.\n\nA opção comprada: a base Simpson ABU66Z aguenta 2.475 lb (~1.120 kg) de sucção, deixa o pilar 1 polegada (2,5 cm) afastado do concreto e custa uns US$41,64 on-line. O galvanizado dela não é para ar salgado: a menos de ~1 km do mar (estimativa) use a versão inox (anunciada a US$209,99) ou um U soldado por serralheiro local e galvanizado a fogo depois de soldar, com dois parafusos de ½ polegada atravessando o pilar e pernas de vergalhão num pedestal de 30×30 cm.\n\nPonha mãos-francesas a 45° (pernas de uns 60 cm, estimativa) de cada pilar até a viga, nas duas direções. Sem elas, pilares com ligações articuladas tombam de lado com o vento e com os terremotos de Chinandega.",
+     "roi": {
+      "cost": "Por pilar: cimento da sapata ~3,5–5 sacos (C$1.300–2.600 a C$365–523/saco) + base ~C$1.500 importada (US$41,64 a ~C$36,6/US$) ou C$600–1.200 soldada aqui (estimativas) → uns C$10.000–20.000 por varanda de 5 pilares (estimativa)",
+      "result": "Cada pilar segura ~660–920 kg de puxão com folga; a varanda fica na maioria das tempestades",
+      "avoid": "Pilares saindo do chão, o telhado voando como entulho contra a sua casa ou a de um trabalhador",
+      "verdict": "Faça em toda varanda; engenheiro na casa de praia"
+     }
+    },
+    {
+     "title": "Quatro jeitos de uma varanda matar um telhado",
+     "text": "1) Esticar as vigas da casa 3 m para fazer a varanda. Todos os guias acima dizem não.\n2) Uma 'meia varanda' fechada em três lados. OEA: o vento preso embaixo de uma varanda aberta ou meio fechada aumenta a sucção. Deixe a varanda aberta ou faça um forro forte.\n3) Viga pregada na testeira. O IBHS aponta ligações na testeira como falha comum. Parafuse na cinta de concreto, ½ polegada a cada 60 cm (nossa regra de trabalho, o engenheiro confirma). Se a casa não tem cinta de verdade, ponha outra linha de pilares encostada na parede.\n4) Pé do pilar enterrado no concreto. Apodrece na linha onde a água fica. Deixe 2,5 cm acima numa base de aço. E no Caribe, madeira que não é cerne nem tratada dura só alguns anos (The Skeptic, estimativa): só pilares de cerne ou tratados."
+    }
+   ],
+   "tiers": {
+    "cheap": "Casas de trabalhadores no Pacífico: varanda de 2 m, telhado próprio a 15°, pilares de cerne de 10×10 cm (medida estimada) a cada 2 m sobre U soldados e galvanizados a fogo chumbados em sapatas de 80×80×75 cm, mãos-francesas, viga parafusada na cinta.",
+    "smart": "Padrão nos dois sítios: varanda de 2,5–3 m a 15°, pilares de cerne de 12–15 cm (medida estimada) a cada 2 m, bases afastadas do piso, fitas ou clipes no topo de cada pilar e em cada caibro, viga parafusada com ½ polegada a cada 60 cm na cinta, rufo só nas telhas da varanda, beirais da casa ≤45 cm. Sapatas no Caribe de 100×100×70 cm.",
+    "premium": "Casa de praia: estrutura de varanda totalmente independente sobre duas linhas de pilares próprias (sem viga presa na casa), calculada por engenheiro para vento e sismo do RNC-07, conectores inox 316, telha aluzinc ou pintada, e treliça ou plantas nos lados leste e oeste."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Aqui pesam mais o ar salgado e os terremotos que os furacões. Use os números de 130 mph (≈660 kg por pilar a 2 m, sapata ≈1.100 kg), conectores inox ou galvanizados a fogo perto da praia e mãos-francesas por causa do sismo. Faça sombra nos dois lados compridos: a ~12,6°N o sol do meio-dia fica ao sul em dezembro e ao norte em junho (nossa conta)."
+    },
+    "caribbean": {
+     "why": "Este é exatamente o sítio para o qual os guias do Caribe foram escritos. Use a linha de 150 mph (≈920 kg por pilar a 2 m, sapata ≈1.540 kg ou mais), pilares de cerne ou tratados, 2,5 cm de afastamento, e dimensione a calha da varanda para a água do telhado da casa que cai nela. Se o lençol freático for alto, uma sapata enterrada pesa menos (concreto debaixo d'água age como ~1.400 kg/m³, nossa conta: 2.400 − 1.000): o engenheiro dimensiona."
+    }
+   },
+   "safety": "Os números de sucção aqui são conta nossa com tabelas dos EUA (PNNL, Carolina do Norte), não um projeto: a casa de praia e tudo em La Cruz precisam da revisão de um engenheiro com as cargas de vento e sismo do RNC-07. O Felix bateu na costa caribenha a umas 160 mph, acima da linha de 150 mph que usamos. O PNNL avisa que estruturas 'que se soltam' viram entulho voando: um telhado de varanda separado é um fusível que protege o telhado da casa, não licença para fazê-lo fraco. Contravente os pilares por causa dos terremotos. Antes de um furacão, tire as redes e os móveis da varanda. Trabalhe de um andaime, não em cima do zinco.",
+   "steps": [
+    "Faça as paredes da casa altas o bastante: uns 3,2 m até o topo da cinta, para que um telhado de varanda a 15° (cai 0,80 m em 3 m) deixe ~2,1–2,3 m na viga de fora (nossa conta).",
+    "Corte as vigas da casa para um beiral de 45 cm (não mais). Nunca as estique sobre a varanda.",
+    "Parafuse uma viga de cerne na face da cinta, logo abaixo do beiral da casa (parafusos de ½ polegada a cada 60 cm como regra nossa, arruelas, pequenos espaçadores para a madeira não tocar a parede).",
+    "Marque pilares a cada 2 m. Cave e concrete as sapatas: 80×80×75 cm no Pacífico, 100×100×70 cm no Caribe, com pernas de vergalhão ou a base chumbada num pedestal de 30×30 cm.",
+    "Ponha os pilares nas bases a 2,5 cm do concreto, parafuse, e prenda a viga de fora com fita ou clipe no topo de cada pilar.",
+    "Coloque os caibros a 15° com um clipe de furacão nas duas pontas de cada um, depois mãos-francesas a 45° nas duas direções.",
+    "Terças a 60 cm (como na lição de ontem), telhas de zinco parafusadas na crista como na lição de ontem, e o rufo parafusado só nas telhas da varanda, enfiado sob o beiral da casa.",
+    "Nos lados leste e oeste, ponha treliça, venezianas ou plantas: o sol baixo entra debaixo de qualquer telhado."
+   ],
+   "materials": [
+    {
+     "name": "Base de pilar afastada do piso (ex. Simpson ABU66Z / inox ABU66S)",
+     "cost": "US$41,64 galvanizada; US$209,99 inox (anúncios on-line nos EUA); ainda não encontrada na Nicarágua",
+     "life": "A galvanizada enferruja rápido no ar salgado; inox para a praia (estimativa)",
+     "use": "Pé do pilar, levanta a madeira 2,5 cm do concreto"
+    },
+    {
+     "name": "U soldado, galvanizado a fogo depois de soldar (serralheiro local)",
+     "cost": "C$600–1.200 cada (estimativa)",
+     "life": "Décadas se galvanizado depois de soldar; só tinta falha perto do mar (estimativa)",
+     "use": "Base de pilar local com 2 parafusos de ½ polegada"
+    },
+    {
+     "name": "Sapata de concreto (cimento 42,5 kg)",
+     "cost": "C$365–523 o saco (Tipitapa / SINSA); ~3,5–5 sacos por sapata (estimativa)",
+     "life": "50+ anos se mantida seca acima do chão (estimativa)",
+     "use": "O peso que segura o pilar"
+    },
+    {
+     "name": "Parafusos galvanizados de ½ polegada com arruela",
+     "cost": "Sem preço ainda (estimativa C$40–80 cada)",
+     "life": "Revestidos ou inox perto do mar (estimativa)",
+     "use": "Viga na cinta, pilar na base"
+    },
+    {
+     "name": "Rufo de zinco",
+     "cost": "Cortado de uma telha, ~C$380–520 por telha de 12 pés (faixa de referência em COSTS.md, estimativa)",
+     "life": "Igual ao telhado",
+     "use": "Fecha a fresta entre o beiral da casa e o telhado da varanda"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Trabalhadores colocam uma lona azul num telhado danificado pelo furacão Irma, Cudjoe Key, Flórida, 2017. Quando um telhado abre, a chuva faz o resto: por isso a varanda não pode conseguir arrancar o telhado da casa."
+    },
+    {
+     "caption": "Um telhado no projeto 'El Jardín de la Vida' em Ometepe, Nicarágua (a página da foto só dá o título). Veja como o telhado é feito e onde termina antes de copiar qualquer telhado local."
+    },
+    {
+     "caption": "Uma rua de Granada, Nicarágua, com beirais sobre as portas e a calçada. Nos seus sítios, a sombra funda vem do telhado próprio da varanda, e o beiral da casa fica curto."
+    },
+    {
+     "caption": "Japão, 1886: pilares em pé sobre pedras, acima do chão. A mesma ideia da base afastada de hoje: o pé do pilar nunca fica na água."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Fixar e segurar pérgolas e outras estruturas de madeira no jardim — Bricocrack (em espanhol)"
+    },
+    {
+     "t": "Tutorial: como construir um telhado ou terraço de madeira ou alumínio, vídeo 2 de 3 (em espanhol)"
+    },
+    {
+     "t": "Como nivelar sapata para assentar pilar de eucalipto tratado"
+    },
+    {
+     "t": "Como instalar uma base de pilar Simpson ABU66 (em inglês)"
+    },
+    {
+     "t": "Por que os telhados da Flórida usam clipes de furacão? (em inglês)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"14\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Telhado da varanda separado: sombra que não leva a casa</text><line x1=\"5\" y1=\"190\" x2=\"355\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"70\" width=\"18\" height=\"120\" fill=\"#3a4a3c\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"36\" y=\"62\" width=\"26\" height=\"10\" fill=\"#555\" stroke=\"#ecebe4\" stroke-width=\"1\"/><line x1=\"80\" y1=\"56\" x2=\"10\" y2=\"24\" stroke=\"#b08a5a\" stroke-width=\"3\"/><line x1=\"82\" y1=\"55\" x2=\"8\" y2=\"21\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><text x=\"64\" y=\"44\" fill=\"#d9774a\" font-size=\"8\">beiral ≤45 cm</text><rect x=\"58\" y=\"80\" width=\"7\" height=\"9\" fill=\"#d9a066\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"60\" y1=\"78\" x2=\"270\" y2=\"134\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><line x1=\"62\" y1=\"82\" x2=\"268\" y2=\"137\" stroke=\"#b08a5a\" stroke-width=\"3\"/><text x=\"105\" y=\"104\" fill=\"#ecebe4\" font-size=\"7.5\" transform=\"rotate(15 105 104)\">telhado próprio, 15° (27%)</text><path d=\"M60 74 L80 60\" stroke=\"#6fbf73\" stroke-width=\"2\"/><text x=\"84\" y=\"68\" fill=\"#6fbf73\" font-size=\"7.5\">rufo só na varanda</text><rect x=\"252\" y=\"136\" width=\"9\" height=\"46\" fill=\"#b08a5a\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><line x1=\"252\" y1=\"152\" x2=\"232\" y2=\"131\" stroke=\"#b08a5a\" stroke-width=\"3\"/><text x=\"176\" y=\"150\" fill=\"#ecebe4\" font-size=\"7.5\">mão-francesa 45°</text><rect x=\"249\" y=\"182\" width=\"15\" height=\"4\" fill=\"#6fbf73\"/><rect x=\"246\" y=\"186\" width=\"21\" height=\"10\" fill=\"#888\" stroke=\"#ecebe4\" stroke-width=\"0.6\"/><rect x=\"232\" y=\"196\" width=\"49\" height=\"20\" fill=\"#777\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/><text x=\"268\" y=\"184\" fill=\"#6fbf73\" font-size=\"7.5\" text-anchor=\"start\">base afastada</text><text x=\"285\" y=\"208\" fill=\"#ecebe4\" font-size=\"7.5\">sapata pesada</text><path d=\"M215 112 L215 90 M210 96 L215 90 L220 96\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M165 98 L165 76 M160 82 L165 76 L170 82\" stroke=\"#d9774a\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"222\" y=\"94\" fill=\"#d9774a\" font-size=\"8\">sucção</text><rect x=\"250\" y=\"130\" width=\"13\" height=\"5\" fill=\"#6fbf73\"/><text x=\"272\" y=\"126\" fill=\"#6fbf73\" font-size=\"7.5\">fita</text><text x=\"8\" y=\"120\" fill=\"#ecebe4\" font-size=\"8\" transform=\"rotate(-90 30 120)\">CASA: telhado próprio</text><line x1=\"70\" y1=\"134\" x2=\"62\" y2=\"91\" stroke=\"#d9a066\" stroke-width=\"0.7\"/><text x=\"66\" y=\"142\" fill=\"#d9a066\" font-size=\"7.5\">viga presa na cinta</text><text x=\"80\" y=\"182\" fill=\"#ecebe4\" font-size=\"7.5\">2.5–3 m de sombra, pilares a cada 2 m</text><line x1=\"62\" y1=\"174\" x2=\"256\" y2=\"174\" stroke=\"#ecebe4\" stroke-width=\"0.6\" stroke-dasharray=\"3 2\"/></svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "OAS Caribbean Disaster Mitigation Project — Minimum standards checklist (winds to 130 mph)",
+   "u": "https://www.oas.org/cdmp/document/toolkit/minstds.htm"
+  },
+  {
+   "t": "OAS CDMP — Hurricane procedures manual, section IV (porches, eaves, columns)",
+   "u": "https://oas.org/cdmp/document/chaman/chasect4.html"
+  },
+  {
+   "t": "Habitat for Humanity — Hurricane resilient wooden houses (Dominica guide)",
+   "u": "https://www.habitat.org/sites/default/files/20171011_HURRICANE%20RESILIENT%20WOODEN%20HOUSES_WEB.compressed.pdf"
+  },
+  {
+   "t": "CRDC Jamaica — A safe roof retrofit booklet",
+   "u": "https://huairou.org/wp-content/uploads/2015/12/BookletSafeRoofRetrofit_JamaicaCRDC.pdf"
+  },
+  {
+   "t": "IBHS — Wind damage amplifiers: porches, patio covers and overhangs",
+   "u": "https://ibhs.org/wind/wind-damage-amplifiers-porches-patio-covers-overhangs/"
+  },
+  {
+   "t": "PNNL Building America Solution Center — Porches, carports and deck attachments (net uplift table, connections)",
+   "u": "https://basc.pnnl.gov/resource-guides/porches-carports-and-deck-attachments"
+  },
+  {
+   "t": "North Carolina OSFM — High-wind porch post uplift (uplift by pitch and wind speed, tributary-area method)",
+   "u": "https://ncosfm.gov/residential/4508-high-wind-porch-post-uplift/open"
+  },
+  {
+   "t": "YourHome (Australian Government) — Shading (hot humid: shade all walls, 50% of height; vertical shade east/west)",
+   "u": "https://www.yourhome.gov.au/passive-design/shading"
+  },
+  {
+   "t": "Simpson Strong-Tie catalog — ABA/ABU/ABW adjustable and standoff post bases (ABU66Z 2,475 lb uplift)",
+   "u": "https://cdn.shopify.com/s/files/1/0761/8854/9424/files/ABA_ABU_ABW_Adjustable_and_Standoff_Post_Bases.pdf"
+  },
+  {
+   "t": "Tool Nut — Simpson ABU66Z price (US$41.64 sale)",
+   "u": "https://www.toolnut.com/products/simpson-strong-tie-zmax-galvanized-adjustable-standoff-post-base-for-6x6-abu66z"
+  },
+  {
+   "t": "Do it Best — Simpson ABU66S stainless post base (listed US$209.99)",
+   "u": "https://www.doitbest.com/product/135750/simpson-strong-tie-abu-stainless-steel-adjustable-post-base-for-6x6-135750/"
+  },
+  {
+   "t": "NHC Tropical Cyclone Report — Hurricane Felix 2007 (140 kt at landfall near Punta Gorda, Nicaragua)",
+   "u": "https://www.nhc.noaa.gov/data/tcr/AL062007_Felix.pdf"
+  },
+  {
+   "t": "Ternium — Nicaragua roofing catalog (20% minimum pitch for Zintro)",
+   "u": "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+  },
+  {
+   "t": "UNI / COSUDE — Guía de construcción segura, tomo 1 (Nicaragua)",
+   "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Heat under zinc: paint, foil or ceiling — °C per córdoba",
+   "why": "Next Week-4 lesson: insulation under zinc",
+   "found": "Gambia test houses (galvanized roof, mud walls): white roof 1.74 °C and red 1.23 °C cooler indoors at 21–24 h; daily max −0.93 °C (white). FSEC Florida: white metal roof cut roof-related heat gain ~47%, Galvalume 32%, galvanized 22%; whole-house white metal ~20% of cooling (FPL). Earlier: Prodex AD10 ~C$302/m² (SINSA), UWI foil up to −5 °C. Next: compare cost per m² of white paint vs foil.",
+   "links": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8555212",
+    "https://basc.pnnl.gov/sites/default/files/resource/ParkerD21-6.pdf",
+    "https://www.sinsa.com.ni/aislante-termico-de-espuma-ad10-prodex-rollo122mtsx20mtsx10mmaluminioaluminio-100928121/p"
+   ]
+  },
+  {
+   "topic": "Reflective foil rolls sold in Central America",
+   "why": "Find a cheaper foil than Prodex AD10 and its real specs",
+   "found": "Plastimex (Guatemala/Panama) 'rollo aislante térmico 2 caras': 1.22 × 10 m, 3 or 5 mm PE foam with aluminium both sides, claims 97% of radiant heat reflected, Class A flame retardant; no prices in the catalog. Next: Nicaraguan price and the air-gap rule (foil only works facing an air space).",
+   "links": [
+    "https://plastimexsa.com/guatemala/wp-content/uploads/2024/11/CATALOGO-AISLANTE-TERMICO-PLASTIMEX-2024.pdf"
+   ]
+  },
+  {
+   "topic": "Cool paint on whole buildings (Singapore)",
+   "why": "Cheap win candidate for worker houses",
+   "found": "NTU Singapore field test: cool-coated roofs and walls reflected ~50% more sunlight and absorbed up to 40% less heat; street air up to 2 °C cooler at ~4 pm; no energy % given. Next: a paint product available in Nicaragua and how fast it gets dirty in dust/salt.",
+   "links": [
+    "https://www3.ntu.edu.sg/CorpComms2/Documents/2024/03_Mar/PhysOrg_240325_coolpaint.pdf"
+   ]
+  }
+ ],
+ "inspected": true
+}

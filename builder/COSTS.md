@@ -53,6 +53,10 @@
 | Ceramic floor tile, reference | m² | C$200–650 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
 | Minimum wage, construction sector (from 2026-03-01) | month | C$13,848.23 (≈ C$533/day at ÷26, own math) | laprensani.com 2026-03-05 | 2026-12-17 |
 | 2.4 m block bench, materials (derived) | 1 bench | C$2,300–4,450 (estimate from the prices above) | own calc, lesson 2026-12-17 | 2026-12-17 |
+| Simpson ABU66Z standoff post base, galvanized ZMAX (US online, not Nicaragua) | 1 unit | US$41.64 sale (reg. US$48.99); 2,475 lb uplift | toolnut.com; Simpson catalog | 2026-12-19 |
+| Simpson ABU66S stainless post base (US online) | 1 unit | US$209.99 (meta-tag price, body not confirmed) | doitbest.com | 2026-12-19 |
+| Simpson APB44 post base (Chile, reference) | 1 unit | CLP 25,990 | easy.cl | 2026-12-19 |
+| Corredor post footing, 80×80×75 cm Pacific / 100×100×70 cm Caribbean (derived) | 1 footing | ≈3.4 / 4.9 bags cement ≈ C$1,240–2,560 cement only (estimate, ~7 bags/m³) | own calc, lesson 2026-12-19 | 2026-12-19 |
 | Exchange rate (app setting) | C$ per US$ | 36.62 | R∞ app default | 2026-12-01 |
 
 To find (2026-12-04: searched piedra cantera / bolón / cemento prices — Encuentra24, Facebook Marketplace and La Prensa (materials index articles 2026-07-15, 2026-11-20) not reachable from the run; reference only: US field stone 'as little as $20/ton' (masonrymagazine.com 2018), 4-ft dry wall ≈ 1,000 lb stone per linear foot ≈ 1.5 t/m (finehomebuilding.com). Still to find: piedra cantera per unit, piedra bolón per m³/viaje, crushed stone (piedra triturada) per m³, 4-in perforated pipe. Searched 2026-12-01, no reliable public price found yet): heartwood teak vs cedro per pulgada, guanacaste/cenízaro slabs; also cement bag, zinc roofing sheet, cedro/laurel per board-foot (pulgada), lime bag, clay roof tile, day labor (albañil, ayudante, carpintero) — Chinandega and Caribbean side.
@@ -74,3 +78,5 @@ Still to find (2026-12-16): dry hardwood posts and rails per piece, galvanized b
 Found 2026-12-17: block, rebar, sand, gravel, zinc and tile prices (above). Still to find: thinset and grout price, soft sealant, real mason day rate in Chinandega and La Cruz, transport to La Cruz.
 
 Still to find (2026-12-18): roofing self-drilling screws with washer (per 100), hurricane straps, C-purlins; SINSA zinc category renders by JavaScript (221 products, filter range C$354–2,416) so per-gauge prices were not readable. Ternium sheet thicknesses by 'calibre' (for buying by mm): 26 = 0.38–0.46, 28 = 0.31, '28mm' (cal. 30) = 0.23, '28mm Com' (cal. 33) = 0.18, 24 = 0.53–0.56 mm (Ternium Nicaragua catalog).
+
+Still to find (2026-12-19): any post base or hurricane strap sold in Nicaragua; local welder price for a U-strap + hot-dip galvanizing; ½ in galvanized bolts; ready-mix or concrete per m³ near Chinandega.
