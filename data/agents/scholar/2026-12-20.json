@@ -1,0 +1,737 @@
+{
+ "date": "2026-12-20",
+ "hook": "Hey R, in Namibia clearing invading bush nearly doubled grass growth (133 → 246 g/m²/yr) for the first 5–15 years — then the bush came back and grass fell to 165 by year 30–40, so budget follow-up, not a one-off clearing. Also: bulls with tree shade drank 28% less water (14.9 vs 20.7 L/day).",
+ "papers": [
+  {
+   "title": "Performance of Beef Cattle Housed in a Dry Lot or on Bale-grazed Pasture in Winter",
+   "authors": "Undi M, Sedivec K, Becker S",
+   "year": 2020,
+   "journal": "NDSU Central Grasslands Research Extension Center, 2020 Annual Report",
+   "lang": "en",
+   "url": "https://www.ag.ndsu.edu/centralgrasslandsrec/archive/cgrec-annual-reports-1/2020-annual-report/CGRECAR2013UndiBalevsDryLot.pdf",
+   "open_access": true,
+   "region": "Cold-climate intensification – North Dakota",
+   "climate": "cold",
+   "topic": "winter / dry-season feeding (bale grazing)",
+   "finding": "Four winters (2016–2019), Streeter, North Dakota: each year 32–40 pregnant, non-lactating Angus cows (~620 kg) split into 4 weight-matched groups — 2 bale-grazing on 1.3 ha paddocks (40 round grass-hay bales per paddock, 4 bales opened at a time behind electric fence) vs 2 in dry-lot pens with a hay feeder; same hay (7.9% CP, 55.1% TDN). Cow daily gain 0.07 vs −0.08 kg/d and BCS change −0.08 vs −0.21 (both P<0.05, Table 2); final weight 625 vs 618 kg (NS). Calves born the next spring: birth and weaning weights not different (heifers weaned 255 vs 247 kg, bulls 272 vs 273 kg, Table 3). Hay waste, labour, fuel and cost were not measured. Context (Turbiville et al., NDSU Dickinson, one 8-week (56-d) study, 49 dry cows): grazing swathed oats cost US$0.67 vs 0.89/head/day for dry-lot oat hay (P=0.29, 3-treatment test) but cows gained less (0.59 vs 0.95 kg/d, P=0.05).",
+   "simple": "Leaving hay bales out in the paddock (4 at a time behind an electric wire) kept cows as well as feeding them in a corral: −0.08 vs −0.21 BCS over winter, same calves next year. No tractor trips every day — but waste and cost were not measured.",
+   "analogy": "Like a buffet set up in the field instead of carrying plates to the dining room — the cows eat the same, you stop being the waiter.",
+   "chart": {
+    "type": "bars",
+    "title": "Body condition lost over winter (BCS points)",
+    "labels": [
+     "Bale grazing on pasture",
+     "Dry lot + hay feeder"
+    ],
+    "values": [
+     0.08,
+     0.21
+    ],
+    "unit": "BCS points lost",
+    "highlight": 0,
+    "note": "Undi et al. 2020, Table 2 (4 winters)"
+   },
+   "apply": {
+    "finca": "Aposentillo dry season: put purchased/own bales in a paddock behind a movable electric wire, open 3–4 at a time; weigh what's left before moving the wire.",
+    "dairy": "Use for dry cows and heifers only; milking cows stay on the measured ration near the parlour.",
+    "broker": "",
+    "msc": "Pen/paddock is the experimental unit (2 per treatment per year); annual report, not peer-reviewed."
+   },
+   "links": [
+    "Same logic as Young 2018 (Texas drought): feeding hay is where the money goes — here the saving is labour/machinery, not hay.",
+    "Turbiville (NDSU, context) is the only one with cost: swath grazing −25% cost per head/day but lower gain."
+   ],
+   "quiz": [
+    {
+     "q": "How much body condition did bale-grazed cows lose over winter vs dry-lot cows?",
+     "options": [
+      "−0.08 vs −0.21 BCS",
+      "−1.0 vs −0.5 BCS",
+      "Both gained 1 point"
+     ],
+     "a": 0
+    },
+    {
+     "q": "In the swath-grazing context study, what was the cost per head per day?",
+     "options": [
+      "US$0.67 grazing vs 0.89 dry lot",
+      "US$2 vs 1",
+      "Same cost"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where would R test bale grazing first?",
+     "options": [
+      "Milking cows at La Cruz in the rains",
+      "Dry cows/heifers at Aposentillo in the dry season",
+      "Calves in the corral"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Feed round bales in the paddock (4 at a time, electric fence) instead of hauling hay to a corral feeder",
+    "result": "Cow BCS change −0.08 vs −0.21 (P<0.05); ADG 0.07 vs −0.08 kg/d; calf weights next year unchanged",
+    "cost": "Not measured in this study. Context: swath grazing US$0.67 vs 0.89/head/day dry lot (Turbiville, NDSU, P=0.29). Estimate for R: electric wire + charger US$150–300 per paddock; saves daily tractor/labour.",
+    "confidence": "medium-low — 4 winters but only 2 groups per treatment per year; annual report; no waste or cost data"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: dry-season hay/bale feeding of dry cows and heifers is the closest use — fewer tractor trips, manure stays on the paddock. Risk: heat, termites and dust spoil bales left out longer than in a North Dakota winter → open only 3–4 days' worth. La Cruz: bales rot in the rain — Skip."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: shows bale grazing does not hurt dry cows, but says nothing about hay waste, labour or money saved — and nothing about lactating Brahman crosses on hot, dusty, termite-prone ground.",
+   "transfer": "low",
+   "trial": "Aposentillo, next dry season: 20 dry cows bale-grazing (4 bales at a time, wire moved when ≤10 cm of hay left) vs 20 fed in the corral; weigh/estimate hay left on the ground, count tractor hours, BCS at 0/30/60 d."
+  },
+  {
+   "title": "Does bush thinning restore rangelands in the long term? (NamTip Factsheet #14)",
+   "authors": "Amputu V, Tielbörger K, Hamunyela N et al.",
+   "year": 2026,
+   "journal": "NamTip consortium factsheet (Univ. Potsdam / Tübingen / UNAM), February 2026",
+   "lang": "en",
+   "url": "https://www.uni-potsdam.de/fileadmin/projects/namtip/documents/Factsheets/NamTip_Factsheet__14.pdf",
+   "open_access": true,
+   "region": "Namibia – Greater Waterberg",
+   "climate": "semi-arid",
+   "topic": "rangeland & bush control",
+   "finding": "2024 survey on one freehold farm in the Greater Waterberg Landscape (Namibia), comparing never-thinned bush with sites 3–7, 11–20 and 29–41 years after bush thinning (method and replicates not stated, no statistics). Herbaceous productivity 133 / 246 / 220 / 165 g/m²/yr; perennial grass cover 12 / 30 / 24 / 36%; woody biomass 2,843 / 1,051 / 6,798 / 7,458 kg/ha; woody cover <2 m 17 / 5 / 10 / 11%. Authors: productivity rises after thinning but declines after ~20 years; re-thinning and aftercare may be needed after 20–30 years. Cost context (Nghikembua et al. 2021, Forestry 94:551, same region, citing a 2017 report): manual thinning N$1,000–3,000/ha at ~0.19 ha per man-day; chemical N$500–2,600/ha.",
+   "simple": "Clearing invading bush nearly doubled grass growth (133 → 246 g/m² a year, ≈1.3 → 2.5 t/ha) for the first 5–15 years; by 30–40 years the bush was back and grass fell to 165. Manual clearing ≈ N$1,000–3,000/ha (2017).",
+   "analogy": "Like weeding a garden: a big harvest the next seasons, but if you never weed again the jungle comes back.",
+   "chart": {
+    "type": "line",
+    "title": "Grass growth by years since bush thinning (g/m²/yr)",
+    "labels": [
+     "Never thinned",
+     "3–7 yrs",
+     "11–20 yrs",
+     "29–41 yrs"
+    ],
+    "values": [
+     133,
+     246,
+     220,
+     165
+    ],
+    "unit": "g/m²/yr",
+    "highlight": 1,
+    "note": "NamTip Factsheet #14, results table"
+   },
+   "apply": {
+    "finca": "Aposentillo: clear charral in the worst paddocks, then plan a cheap follow-up (machete/spot herbicide on regrowth) every 2–3 years — in Chinandega's rain it returns far faster than in Namibia.",
+    "dairy": "",
+    "broker": "Brush-covered pasture is a fixable discount when valuing farms: price the clearing (~man-days/ha) into the offer.",
+    "msc": "Space-for-time chronosequence, one farm, no replicates or statistics — direction only."
+   },
+   "links": [
+    "Agrees with Zimmermann 2009 (Namibia fencelines): thinned land carried 51 vs 36 kg LW/ha — now we know the gain fades after ~20 years.",
+    "Adds what Zimmermann lacked: how long the effect lasts (≈20 yr in 400–450 mm)."
+   ],
+   "quiz": [
+    {
+     "q": "How much did grass growth rise 3–7 years after thinning?",
+     "options": [
+      "From 133 to 246 g/m²/yr (≈+85%)",
+      "No change",
+      "From 133 to 1,000"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What happened 29–41 years after thinning?",
+     "options": [
+      "Grass kept rising",
+      "Bush came back (7,458 kg/ha) and grass fell to 165",
+      "Grass disappeared"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What should R budget when clearing charral?",
+     "options": [
+      "A single clearing forever",
+      "Clearing + follow-up control of regrowth",
+      "Nothing — burn only"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Thin encroaching bush (manual or chemical) on degraded savanna",
+    "result": "Herbaceous productivity 133 → 246 g/m²/yr (+85%) at 3–7 yrs, 220 at 11–20 yrs, 165 at 29–41 yrs; perennial grass cover 12 → 30%",
+    "cost": "Manual N$1,000–3,000/ha, chemical N$500–2,600/ha (2017, cited in Nghikembua 2021) ≈ US$75–225/ha manual (estimate, 2017 FX); 0.19 ha per man-day",
+    "confidence": "low — factsheet of a one-farm survey, no replicates or statistics; costs are cited, not measured"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo (dry Pacific, charral/espino): same logic — clearing frees grass — but higher rainfall means faster regrowth, so maintenance every few years, not every 20. La Cruz: regrowth is even faster; only clear if you can keep grazing pressure and follow-up."
+   },
+   "evidence": "D",
+   "caveat": "The Skeptic: a single unreplicated snapshot from a much drier biome — expect faster regrowth in Chinandega and budget follow-up control every few years, not every 20–30.",
+   "transfer": "low",
+   "trial": "Aposentillo: 2 ha cleared (machete + spot treatment of stumps) next to 2 ha left; clip 10 quadrats each at the end of the rains for 3 years; log man-days/ha and regrowth stems per 100 m²."
+  },
+  {
+   "title": "Consumo hídrico diário de touros Canchim criados a pasto e avaliado por monitoramento eletrônico",
+   "authors": "Sousa AJC, Barreto AN, Piloto VR, … Garcia AR",
+   "year": 2024,
+   "journal": "33º Congresso Brasileiro de Zootecnia (abstract), Embrapa Pecuária Sudeste",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1168319/1/Consumo-Hidrico-de-Touros-Canchim-sob-Monitoramento-Eletronico.pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (São Carlos SP)",
+   "climate": "tropical",
+   "topic": "water (intake × shade)",
+   "finding": "Six Canchim bulls (5/8 Charolais × 3/8 zebu, 527 kg, 30 months) on intensive rotational grazing for three months: 3 in full-sun pasture vs 3 in an integrated crop-livestock-forest system with trees (iLPF), each drinking from individual electronic drinkers (Intergado). Water intake 20.7 ± 12.4 vs 14.9 ± 6.7 L/day (−5.8 L, −28%, P<0.05); black-globe temperature 29.12 vs 26.88 °C; visits to the drinker 1.8 vs 1.5/day; total drinking time 13.5 vs 3.5 min/day. Weight gain, feed intake, season and costs not reported (congress abstract).",
+   "simple": "Bulls with tree shade drank 28% less water — 14.9 vs 20.7 litres a day — and the air under the trees was 2.2 °C cooler. Fewer trips to the trough. Gain and cost not reported.",
+   "analogy": "Like a worker in the shade versus one in the sun: same job, but one needs a lot less water.",
+   "chart": {
+    "type": "bars",
+    "title": "Water drunk per bull per day (L)",
+    "labels": [
+     "Full sun",
+     "With trees (iLPF)"
+    ],
+    "values": [
+     20.7,
+     14.9
+    ],
+    "unit": "L/bull/day",
+    "highlight": 1,
+    "note": "Sousa et al. 2024, abstract"
+   },
+   "apply": {
+    "finca": "Aposentillo: in paddocks without trees, plan troughs/wells for the sun figure (peak demand); trees around troughs and in resting areas lower demand and heat.",
+    "dairy": "Milking cows drink far more than these bulls — still, shade near water lowers the heat load that drives intake.",
+    "broker": "Tree cover in pastures is worth something when valuing dry-zone land: less water needed per head.",
+    "msc": "n = 3 vs 3, one paddock per system, congress abstract — very weak."
+   },
+   "links": [
+    "Agrees with Betancourt 2005 (Matiguás): tree cover helps in the dry season (+0.91 L milk/cow); here the gain is less water drunk.",
+    "Fits Bica 2021 (trough vs pond): water access matters — shade lowers how much has to be delivered."
+   ],
+   "quiz": [
+    {
+     "q": "How much less water did bulls with tree shade drink?",
+     "options": [
+      "About 6 L/day (−28%)",
+      "50 L/day",
+      "None"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much cooler was the black-globe temperature under trees?",
+     "options": [
+      "~2.2 °C",
+      "~10 °C",
+      "0 °C"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Should R shrink well/pump capacity because of this paper?",
+     "options": [
+      "Yes, by 28%",
+      "No — size for peak demand in full sun; treat shade as a margin",
+      "Yes, by half"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Tree shade in the grazing system (crop-livestock-forest vs full sun)",
+    "result": "Water intake 14.9 vs 20.7 L/bull/day (−5.8 L, −28%, P<0.05); black-globe −2.24 °C; drinking time 3.5 vs 13.5 min/day",
+    "cost": "Not reported. Estimate: natural regeneration/protecting existing trees ≈ low; planted trees need 2–4 years",
+    "confidence": "low — 6 bulls (3 per system, one paddock each), 3 months, congress abstract"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Aposentillo dry season: water is the bottleneck — keep and plant trees near troughs and in resting areas; it lowers heat load and water demand, but don't cut pump/well sizing on this number. La Cruz: water is not limiting; shade still helps heat."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: −6 L/day rests on 3 vs 3 bulls in one paddock each, and bulls under trees may have eaten wetter grass — size wells and pumps for peak demand in full sun.",
+   "transfer": "medium",
+   "trial": "Aposentillo March–April: a water meter (~US$40–60) on the trough of a treeless paddock and of a shaded paddock, same group size; read daily for 2 weeks, then swap groups."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Montana (1 paper) — cow size/efficiency: big vs moderate cows, feed intake and calf weaned (EN)",
+   "why": "Which cow size makes the most kg of calf per kg of grass — key for choosing bulls and replacement heifers.",
+   "found": "Candidates found by search (not opened): Montana State ScholarWorks thesis on grazing, intake and milk of beef cows by efficiency class and size; NMSU bulletin B217 on cow efficiency.",
+   "next": "Keep kg weaned per cow and per kg cow weight, forage intake by cow size, open rate.",
+   "sources": [
+    {
+     "t": "MSU ScholarWorks — beef cows of varying efficiency and size (candidate)",
+     "u": "https://scholarworks.montana.edu/handle/1/14864"
+    },
+    {
+     "t": "NMSU B217 Beef cow efficiency in the Southwest (candidate)",
+     "u": "https://pubs.nmsu.edu/_b/B217.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Mexico (4 papers) — dual-purpose genetic group (Brown Swiss/Holstein × zebu): milk per lactation and calving interval, Veracruz (ES)",
+   "why": "R's dairy: which cross gives the most milk per day of calving interval in hot lowlands.",
+   "found": "Candidates found by search (not opened): Redalyc 49519040006 and Rev Biológico Agropecuaria Tuxpan 2013 article on dual-purpose cattle.",
+   "next": "Keep milk/lactation, lactation length, calving interval, by genetic group; n cows/herds.",
+   "sources": [
+    {
+     "t": "Redalyc 49519040006 (candidate)",
+     "u": "https://www.redalyc.org/pdf/495/49519040006.pdf"
+    },
+    {
+     "t": "Rev Biológico Agropecuaria Tuxpan 2013 (candidate)",
+     "u": "https://biblat.unam.mx/hevila/RevistabiologicoagropecuariaTuxpan/2013/no1/7.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Forages & silage — corn vs sorghum silage for dairy cows: milk and cost per kg (PT)",
+   "why": "Aposentillo dry-season dairy: which silage crop to grow for the plant's milk supply.",
+   "found": "Candidates found by search (not opened): Nascimento 2008 RBZ (HAL) and an open-access Pesq Agropec Trop paper on sorghum silage + concentrate for dairy cows.",
+   "next": "Keep milk kg/cow/d, DM yield/ha, cost per t silage and per kg milk.",
+   "sources": [
+    {
+     "t": "Nascimento 2008 R Bras Zootec (candidate)",
+     "u": "https://hal.inrae.fr/hal-02665703v1/file/2008_Nascimento_R%20Bras%20Zootec_1.pdf"
+    },
+    {
+     "t": "Pesq Agropec Trop — sorghum silage + concentrate (candidate)",
+     "u": "https://www.scielo.br/j/pat/a/97LqpjyfWWwwFCkTVvTKFPt/?lang=en"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en Namibia limpiar el monte invasor casi duplicó el crecimiento del pasto (133 → 246 g/m²/año) en los primeros 5–15 años — luego el monte volvió y el pasto bajó a 165 a los 30–40 años, así que presupuesta el repaso, no una sola limpieza. Además: toros con sombra de árboles tomaron 28% menos agua (14,9 vs 20,7 L/día).",
+   "papers": [
+    {
+     "finding": "Cuatro inviernos (2016–2019), Streeter, Dakota del Norte: cada año 32–40 vacas Angus preñadas, secas (~620 kg), en 4 grupos de peso similar — 2 con pastoreo de rollos en potreros de 1,3 ha (40 rollos de heno de pasto por potrero, 4 abiertos a la vez tras cerca eléctrica) vs 2 en corral con comedero de heno; mismo heno (7,9% PB, 55,1% NDT). Ganancia diaria 0,07 vs −0,08 kg/d y cambio de condición corporal −0,08 vs −0,21 (ambos P<0,05, Tabla 2); peso final 625 vs 618 kg (NS). Terneros de la primavera siguiente: pesos al nacer y al destete sin diferencia (hembras 255 vs 247 kg, machos 272 vs 273 kg, Tabla 3). No se midió desperdicio de heno, mano de obra, combustible ni costo. Contexto (Turbiville et al., NDSU Dickinson, un estudio de 8 semanas (56 d), 49 vacas secas): pastorear avena en hilera costó US$0,67 vs 0,89/cabeza/día del heno en corral (P=0,29) pero las vacas ganaron menos (0,59 vs 0,95 kg/d, P=0,05).",
+     "simple": "Dejar los rollos en el potrero (4 a la vez tras un hilo eléctrico) mantuvo a las vacas igual que darles heno en el corral: −0,08 vs −0,21 de condición en el invierno, mismos terneros el año siguiente. Sin viajes diarios de tractor — pero no midieron desperdicio ni costo.",
+     "analogy": "Como montar un bufé en el potrero en vez de llevar los platos al comedor: las vacas comen igual y tú dejas de ser el mesero.",
+     "chart": {
+      "title": "Condición corporal perdida en el invierno (puntos)",
+      "labels": [
+       "Rollos en el potrero",
+       "Corral + comedero"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo en verano: pon los rollos comprados/propios en un potrero tras un hilo eléctrico móvil, abre 3–4 a la vez; pesa lo que queda antes de mover el hilo.",
+      "dairy": "Solo para vacas secas y novillas; las de ordeño siguen con su ración medida cerca de la sala.",
+      "broker": "",
+      "msc": "La unidad experimental es el corral/potrero (2 por tratamiento por año); informe anual, sin revisión por pares."
+     },
+     "links": [
+      "Misma lógica que Young 2018 (sequía en Texas): dar heno es donde se va la plata — aquí el ahorro es mano de obra/maquinaria, no heno.",
+      "Turbiville (NDSU, contexto) es el único con costo: pastoreo en hilera −25% de costo por cabeza/día pero menos ganancia."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta condición corporal perdieron en el invierno las vacas con rollos en el potrero vs las del corral?",
+       "options": [
+        "−0,08 vs −0,21",
+        "−1,0 vs −0,5",
+        "Las dos ganaron 1 punto"
+       ],
+       "a": 0
+      },
+      {
+       "q": "En el estudio de contexto (pastoreo en hilera), ¿cuál fue el costo por cabeza por día?",
+       "options": [
+        "US$0,67 pastoreo vs 0,89 corral",
+        "US$2 vs 1",
+        "Igual costo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Dónde probarías primero los rollos en el potrero?",
+       "options": [
+        "Vacas de ordeño en La Cruz en invierno",
+        "Vacas secas/novillas en Aposentillo en verano",
+        "Terneros en el corral"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Dar los rollos en el potrero (4 a la vez, cerca eléctrica) en vez de llevar el heno a un comedero en corral",
+      "result": "Cambio de condición −0,08 vs −0,21 (P<0,05); ganancia 0,07 vs −0,08 kg/d; pesos de terneros al año siguiente sin cambio",
+      "cost": "No medido en este estudio. Contexto: pastoreo en hilera US$0,67 vs 0,89/cabeza/día en corral (Turbiville, NDSU, P=0,29). Estimación para ti: hilo + energizador US$150–300 por potrero; ahorra tractor/mano de obra diaria.",
+      "confidence": "media-baja — 4 inviernos pero solo 2 grupos por tratamiento por año; informe anual; sin datos de desperdicio ni costo"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: el uso más cercano es dar heno/rollos en verano a vacas secas y novillas — menos viajes de tractor, el estiércol queda en el potrero. Riesgo: calor, comején y polvo dañan los rollos más que en el invierno de Dakota → abre solo 3–4 días de comida. La Cruz: los rollos se pudren con la lluvia — no aplica."
+     },
+     "caveat": "The Skeptic: demuestra que no perjudica a vacas secas, pero no dice nada de desperdicio, mano de obra ni plata ahorrada — ni de vacas cruzadas Brahman en ordeño sobre suelo caliente, polvoso y con comején.",
+     "trial": "Aposentillo, próximo verano: 20 vacas secas con rollos en el potrero (4 a la vez; mover el hilo cuando queden ≤10 cm) vs 20 alimentadas en corral; estimar el heno que queda en el suelo, contar horas de tractor, condición a los 0/30/60 d."
+    },
+    {
+     "finding": "Encuesta de 2024 en una finca privada del paisaje Greater Waterberg (Namibia), comparando monte nunca raleado con sitios a 3–7, 11–20 y 29–41 años del raleo (método y repeticiones no indicados, sin estadística). Productividad herbácea 133 / 246 / 220 / 165 g/m²/año; cobertura de gramíneas perennes 12 / 30 / 24 / 36%; biomasa leñosa 2.843 / 1.051 / 6.798 / 7.458 kg/ha; cobertura leñosa <2 m 17 / 5 / 10 / 11%. Los autores: la productividad sube tras el raleo pero baja después de ~20 años; puede hacer falta re-ralear y dar mantenimiento a los 20–30 años. Costo de contexto (Nghikembua et al. 2021, Forestry 94:551, misma región, citando un informe de 2017): raleo manual N$1.000–3.000/ha a ~0,19 ha por jornal; químico N$500–2.600/ha.",
+     "simple": "Limpiar el monte invasor casi duplicó el crecimiento del pasto (133 → 246 g/m² al año, ≈1,3 → 2,5 t/ha) en los primeros 5–15 años; a los 30–40 años el monte había vuelto y el pasto bajó a 165. Limpieza manual ≈ N$1.000–3.000/ha (2017).",
+     "analogy": "Como desyerbar una huerta: gran cosecha las temporadas siguientes, pero si no vuelves a desyerbar el monte regresa.",
+     "chart": {
+      "title": "Crecimiento del pasto según años desde el raleo (g/m²/año)",
+      "labels": [
+       "Nunca raleado",
+       "3–7 años",
+       "11–20 años",
+       "29–41 años"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: limpia el charral de los peores potreros y planifica un repaso barato (machete/herbicida puntual al rebrote) cada 2–3 años — con la lluvia de Chinandega vuelve mucho más rápido que en Namibia.",
+      "dairy": "",
+      "broker": "Un potrero enmontado es un descuento que se puede corregir al valorar fincas: incluye el costo de limpieza (~jornales/ha) en la oferta.",
+      "msc": "Cronosecuencia espacio-por-tiempo, una finca, sin repeticiones ni estadística — solo la dirección."
+     },
+     "links": [
+      "Coincide con Zimmermann 2009 (cercas en Namibia): lo raleado cargaba 51 vs 36 kg PV/ha — ahora sabemos que la ganancia se apaga a los ~20 años.",
+      "Aporta lo que faltaba en Zimmermann: cuánto dura el efecto (≈20 años con 400–450 mm)."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto subió el crecimiento del pasto 3–7 años después del raleo?",
+       "options": [
+        "De 133 a 246 g/m²/año (≈+85%)",
+        "Sin cambio",
+        "De 133 a 1.000"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué pasó 29–41 años después del raleo?",
+       "options": [
+        "El pasto siguió subiendo",
+        "El monte volvió (7.458 kg/ha) y el pasto bajó a 165",
+        "El pasto desapareció"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué debes presupuestar al limpiar charral?",
+       "options": [
+        "Una sola limpieza para siempre",
+        "Limpieza + control del rebrote",
+        "Nada — solo quemar"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Ralear el monte invasor (manual o químico) en sabana degradada",
+      "result": "Productividad herbácea 133 → 246 g/m²/año (+85%) a 3–7 años, 220 a 11–20 años, 165 a 29–41 años; cobertura de perennes 12 → 30%",
+      "cost": "Manual N$1.000–3.000/ha, químico N$500–2.600/ha (2017, citado en Nghikembua 2021) ≈ US$75–225/ha manual (estimación, cambio 2017); 0,19 ha por jornal",
+      "confidence": "baja — hoja informativa de una encuesta en una finca, sin repeticiones ni estadística; costos citados, no medidos"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (Pacífico seco, charral/espino): misma lógica — limpiar libera pasto — pero con más lluvia rebrota más rápido, así que mantenimiento cada pocos años, no cada 20. La Cruz: rebrota aún más rápido; limpia solo si puedes mantener la carga y el repaso."
+     },
+     "caveat": "The Skeptic: una foto única sin repeticiones de un bioma mucho más seco — espera rebrote más rápido en Chinandega y presupuesta control cada pocos años, no cada 20–30.",
+     "trial": "Aposentillo: 2 ha limpias (machete + tratamiento de tocones) junto a 2 ha sin limpiar; cortar 10 cuadros en cada una al final del invierno por 3 años; anotar jornales/ha y rebrotes por 100 m²."
+    },
+    {
+     "finding": "Seis toros Canchim (5/8 Charolais × 3/8 cebú, 527 kg, 30 meses) en pastoreo rotacional intensivo por tres meses: 3 a pleno sol vs 3 en un sistema integrado cultivo-ganadería-bosque con árboles (iLPF), cada uno con bebederos electrónicos individuales (Intergado). Consumo de agua 20,7 ± 12,4 vs 14,9 ± 6,7 L/día (−5,8 L, −28%, P<0,05); temperatura de globo negro 29,12 vs 26,88 °C; visitas al bebedero 1,8 vs 1,5/día; tiempo total bebiendo 13,5 vs 3,5 min/día. No reporta ganancia de peso, consumo de alimento, época ni costos (resumen de congreso).",
+     "simple": "Los toros con sombra de árboles tomaron 28% menos agua — 14,9 vs 20,7 litros al día — y bajo los árboles hacía 2,2 °C menos. Menos viajes al bebedero. No reporta ganancia ni costo.",
+     "analogy": "Como un peón a la sombra frente a uno al sol: mismo trabajo, pero uno necesita mucha menos agua.",
+     "chart": {
+      "title": "Agua tomada por toro por día (L)",
+      "labels": [
+       "Pleno sol",
+       "Con árboles (iLPF)"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: en potreros sin árboles, dimensiona bebederos/pozos con la cifra al sol (demanda pico); árboles junto al bebedero y en sesteaderos bajan la demanda y el calor.",
+      "dairy": "Las vacas de ordeño toman mucho más que estos toros — aun así, sombra cerca del agua baja el calor que dispara el consumo.",
+      "broker": "La cobertura de árboles en los potreros vale algo al valorar tierra en zona seca: menos agua por cabeza.",
+      "msc": "n = 3 vs 3, un potrero por sistema, resumen de congreso — muy débil."
+     },
+     "links": [
+      "Coincide con Betancourt 2005 (Matiguás): los árboles ayudan en verano (+0,91 L de leche/vaca); aquí la ganancia es menos agua tomada.",
+      "Encaja con Bica 2021 (bebedero vs laguna): el acceso al agua importa — la sombra baja cuánto hay que entregar."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta agua menos tomaron los toros con sombra de árboles?",
+       "options": [
+        "Unos 6 L/día (−28%)",
+        "50 L/día",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuánto más fresca fue la temperatura de globo negro bajo los árboles?",
+       "options": [
+        "~2,2 °C",
+        "~10 °C",
+        "0 °C"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Deberías achicar el pozo o la bomba por este paper?",
+       "options": [
+        "Sí, un 28%",
+        "No — dimensiona para la demanda pico al sol; la sombra es un margen",
+        "Sí, a la mitad"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Sombra de árboles en el sistema de pastoreo (cultivo-ganadería-bosque vs pleno sol)",
+      "result": "Consumo de agua 14,9 vs 20,7 L/toro/día (−5,8 L, −28%, P<0,05); globo negro −2,24 °C; tiempo bebiendo 3,5 vs 13,5 min/día",
+      "cost": "No reportado. Estimación: regeneración natural/proteger árboles existentes ≈ bajo; árboles sembrados tardan 2–4 años",
+      "confidence": "baja — 6 toros (3 por sistema, un potrero cada uno), 3 meses, resumen de congreso"
+     },
+     "nicaragua": {
+      "why": "Aposentillo en verano: el agua es el cuello de botella — conserva y siembra árboles cerca de bebederos y sesteaderos; baja el calor y la demanda de agua, pero no reduzcas el tamaño de pozo/bomba por esta cifra. La Cruz: el agua no limita; la sombra igual ayuda con el calor."
+     },
+     "caveat": "The Skeptic: los −6 L/día se basan en 3 vs 3 toros en un potrero cada uno, y los toros bajo árboles quizá comieron pasto más húmedo — dimensiona pozos y bombas para la demanda pico al sol.",
+     "trial": "Aposentillo marzo–abril: un medidor de agua (~US$40–60) en el bebedero de un potrero sin árboles y en uno con sombra, mismo tamaño de grupo; leer a diario 2 semanas y luego intercambiar los grupos."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Montana (1 paper) — tamaño y eficiencia de la vaca: vacas grandes vs moderadas, consumo y ternero destetado (EN)",
+     "why": "Qué tamaño de vaca produce más kg de ternero por kg de pasto — clave para elegir toros y novillas de reemplazo.",
+     "found": "Candidatos encontrados (sin abrir): tesis de Montana State sobre pastoreo, consumo y leche de vacas por eficiencia y tamaño; boletín NMSU B217.",
+     "next": "Anotar kg destetados por vaca y por kg de vaca, consumo por tamaño, % vacías."
+    },
+    {
+     "topic": "México (4 papers) — grupo genético doble propósito (Suizo/Holstein × cebú): leche por lactancia e intervalo entre partos, Veracruz (ES)",
+     "why": "Tu lechería: qué cruce da más leche por día de intervalo entre partos en tierra caliente.",
+     "found": "Candidatos encontrados (sin abrir): Redalyc 49519040006 y Rev. Biológico Agropecuaria Tuxpan 2013.",
+     "next": "Anotar leche/lactancia, duración, intervalo entre partos por grupo genético; n vacas/hatos."
+    },
+    {
+     "topic": "Forrajes y ensilaje — ensilaje de maíz vs sorgo para vacas lecheras: leche y costo por kg (PT)",
+     "why": "Lechería de Aposentillo en verano: qué cultivo ensilar para abastecer la planta.",
+     "found": "Candidatos encontrados (sin abrir): Nascimento 2008 RBZ y un artículo abierto de Pesq Agropec Trop sobre ensilaje de sorgo + concentrado.",
+     "next": "Anotar kg leche/vaca/d, t MS/ha, costo por t de ensilaje y por kg de leche."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, na Namíbia limpar o mato invasor quase dobrou o crescimento do capim (133 → 246 g/m²/ano) nos primeiros 5–15 anos — depois o mato voltou e o capim caiu para 165 aos 30–40 anos, então orce o repasse, não uma limpeza só. E mais: touros com sombra de árvores beberam 28% menos água (14,9 vs 20,7 L/dia).",
+   "papers": [
+    {
+     "finding": "Quatro invernos (2016–2019), Streeter, Dakota do Norte: a cada ano 32–40 vacas Angus prenhes, secas (~620 kg), em 4 grupos de peso semelhante — 2 em pastejo de fardos em piquetes de 1,3 ha (40 fardos redondos de feno de capim por piquete, 4 abertos por vez atrás de cerca elétrica) vs 2 em curral (dry lot) com cocho de feno; mesmo feno (7,9% PB, 55,1% NDT). Ganho diário 0,07 vs −0,08 kg/d e mudança de escore corporal −0,08 vs −0,21 (ambos P<0,05, Tabela 2); peso final 625 vs 618 kg (NS). Bezerros da primavera seguinte: pesos ao nascer e à desmama iguais (fêmeas 255 vs 247 kg, machos 272 vs 273 kg, Tabela 3). Desperdício de feno, mão de obra, combustível e custo não foram medidos. Contexto (Turbiville et al., NDSU Dickinson, um estudo de 8 semanas (56 d), 49 vacas secas): pastejar aveia enleirada custou US$0,67 vs 0,89/cabeça/dia do feno no curral (P=0,29), mas as vacas ganharam menos (0,59 vs 0,95 kg/d, P=0,05).",
+     "simple": "Deixar os fardos no piquete (4 por vez atrás de um fio elétrico) manteve as vacas tão bem quanto dar feno no curral: −0,08 vs −0,21 de escore no inverno, mesmos bezerros no ano seguinte. Sem viagens diárias de trator — mas não mediram desperdício nem custo.",
+     "analogy": "Como montar um bufê no pasto em vez de levar os pratos até a sala: as vacas comem igual e você deixa de ser o garçom.",
+     "chart": {
+      "title": "Escore corporal perdido no inverno (pontos)",
+      "labels": [
+       "Fardos no piquete",
+       "Curral + cocho"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo na seca: coloque os fardos comprados/próprios num piquete atrás de um fio elétrico móvel, abra 3–4 por vez; pese a sobra antes de mudar o fio.",
+      "dairy": "Só para vacas secas e novilhas; as em lactação continuam com a ração medida perto da sala.",
+      "broker": "",
+      "msc": "A unidade experimental é o curral/piquete (2 por tratamento por ano); relatório anual, sem revisão por pares."
+     },
+     "links": [
+      "Mesma lógica de Young 2018 (seca no Texas): dar feno é onde vai o dinheiro — aqui a economia é mão de obra/máquina, não feno.",
+      "Turbiville (NDSU, contexto) é o único com custo: pastejo de leiras −25% de custo por cabeça/dia, mas menor ganho."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto escore corporal as vacas com fardos no piquete perderam no inverno vs as do curral?",
+       "options": [
+        "−0,08 vs −0,21",
+        "−1,0 vs −0,5",
+        "As duas ganharam 1 ponto"
+       ],
+       "a": 0
+      },
+      {
+       "q": "No estudo de contexto (pastejo de leiras), qual foi o custo por cabeça por dia?",
+       "options": [
+        "US$0,67 pastejo vs 0,89 curral",
+        "US$2 vs 1",
+        "Mesmo custo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Onde você testaria primeiro os fardos no piquete?",
+       "options": [
+        "Vacas em lactação em La Cruz nas águas",
+        "Vacas secas/novilhas em Aposentillo na seca",
+        "Bezerros no curral"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Dar os fardos no piquete (4 por vez, cerca elétrica) em vez de levar o feno a um cocho no curral",
+      "result": "Mudança de escore −0,08 vs −0,21 (P<0,05); ganho 0,07 vs −0,08 kg/d; pesos dos bezerros no ano seguinte sem mudança",
+      "cost": "Não medido neste estudo. Contexto: pastejo de leiras US$0,67 vs 0,89/cabeça/dia no curral (Turbiville, NDSU, P=0,29). Estimativa para você: fio + eletrificador US$150–300 por piquete; economiza trator/mão de obra diária.",
+      "confidence": "média-baixa — 4 invernos mas só 2 grupos por tratamento por ano; relatório anual; sem dados de desperdício ou custo"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: o uso mais próximo é dar feno/fardos na seca a vacas secas e novilhas — menos viagens de trator, o esterco fica no piquete. Risco: calor, cupim e poeira estragam os fardos mais que no inverno de Dakota → abra só 3–4 dias de comida. La Cruz: os fardos apodrecem com a chuva — não se aplica."
+     },
+     "caveat": "The Skeptic: mostra que não prejudica vacas secas, mas não diz nada sobre desperdício, mão de obra ou dinheiro economizado — nem sobre vacas mestiças Brahman em lactação em chão quente, poeirento e com cupim.",
+     "trial": "Aposentillo, próxima seca: 20 vacas secas com fardos no piquete (4 por vez; mudar o fio quando sobrar ≤10 cm) vs 20 alimentadas no curral; estimar o feno que sobra no chão, contar horas de trator, escore aos 0/30/60 d."
+    },
+    {
+     "finding": "Levantamento de 2024 numa fazenda privada da paisagem Greater Waterberg (Namíbia), comparando mato nunca raleado com áreas a 3–7, 11–20 e 29–41 anos do raleamento (método e repetições não informados, sem estatística). Produtividade herbácea 133 / 246 / 220 / 165 g/m²/ano; cobertura de gramíneas perenes 12 / 30 / 24 / 36%; biomassa lenhosa 2.843 / 1.051 / 6.798 / 7.458 kg/ha; cobertura lenhosa <2 m 17 / 5 / 10 / 11%. Os autores: a produtividade sobe após o raleamento mas cai depois de ~20 anos; pode ser preciso re-ralear e fazer manutenção aos 20–30 anos. Custo de contexto (Nghikembua et al. 2021, Forestry 94:551, mesma região, citando um relatório de 2017): raleamento manual N$1.000–3.000/ha a ~0,19 ha por diária; químico N$500–2.600/ha.",
+     "simple": "Limpar o mato invasor quase dobrou o crescimento do capim (133 → 246 g/m² por ano, ≈1,3 → 2,5 t/ha) nos primeiros 5–15 anos; aos 30–40 anos o mato tinha voltado e o capim caiu para 165. Limpeza manual ≈ N$1.000–3.000/ha (2017).",
+     "analogy": "Como capinar uma horta: grande colheita nas safras seguintes, mas se nunca mais capinar o mato volta.",
+     "chart": {
+      "title": "Crescimento do capim por anos desde o raleamento (g/m²/ano)",
+      "labels": [
+       "Nunca raleado",
+       "3–7 anos",
+       "11–20 anos",
+       "29–41 anos"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: limpe o charral dos piores piquetes e planeje um repasse barato (facão/herbicida pontual na rebrota) a cada 2–3 anos — com a chuva de Chinandega volta muito mais rápido que na Namíbia.",
+      "dairy": "",
+      "broker": "Pasto enjuquirado é um desconto corrigível ao avaliar fazendas: inclua o custo de limpeza (~diárias/ha) na oferta.",
+      "msc": "Cronossequência espaço-por-tempo, uma fazenda, sem repetições nem estatística — só a direção."
+     },
+     "links": [
+      "Concorda com Zimmermann 2009 (cercas na Namíbia): o raleado suportava 51 vs 36 kg PV/ha — agora sabemos que o ganho some depois de ~20 anos.",
+      "Traz o que faltava em Zimmermann: quanto dura o efeito (≈20 anos com 400–450 mm)."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto subiu o crescimento do capim 3–7 anos após o raleamento?",
+       "options": [
+        "De 133 para 246 g/m²/ano (≈+85%)",
+        "Sem mudança",
+        "De 133 para 1.000"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que aconteceu 29–41 anos após o raleamento?",
+       "options": [
+        "O capim continuou subindo",
+        "O mato voltou (7.458 kg/ha) e o capim caiu para 165",
+        "O capim sumiu"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O que você deve orçar ao limpar charral?",
+       "options": [
+        "Uma única limpeza para sempre",
+        "Limpeza + controle da rebrota",
+        "Nada — só queimar"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Ralear o mato invasor (manual ou químico) em savana degradada",
+      "result": "Produtividade herbácea 133 → 246 g/m²/ano (+85%) a 3–7 anos, 220 a 11–20 anos, 165 a 29–41 anos; cobertura de perenes 12 → 30%",
+      "cost": "Manual N$1.000–3.000/ha, químico N$500–2.600/ha (2017, citado em Nghikembua 2021) ≈ US$75–225/ha manual (estimativa, câmbio 2017); 0,19 ha por diária",
+      "confidence": "baixa — informativo de um levantamento numa fazenda, sem repetições nem estatística; custos citados, não medidos"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (Pacífico seco, charral/espinheiro): mesma lógica — limpar libera capim — mas com mais chuva rebrota mais rápido, então manutenção a cada poucos anos, não a cada 20. La Cruz: rebrota ainda mais rápido; limpe só se puder manter a lotação e o repasse."
+     },
+     "caveat": "The Skeptic: uma foto única sem repetições de um bioma muito mais seco — espere rebrota mais rápida em Chinandega e orce controle a cada poucos anos, não a cada 20–30.",
+     "trial": "Aposentillo: 2 ha limpos (facão + tratamento de tocos) ao lado de 2 ha sem limpar; cortar 10 quadros em cada um no fim das águas por 3 anos; anotar diárias/ha e rebrotas por 100 m²."
+    },
+    {
+     "finding": "Seis touros Canchim (5/8 Charolês × 3/8 zebu, 527 kg, 30 meses) em pastejo rotacionado intensivo por três meses: 3 a pleno sol vs 3 em integração lavoura-pecuária-floresta com árvores (iLPF), cada um com bebedouros eletrônicos individuais (Intergado). Consumo de água 20,7 ± 12,4 vs 14,9 ± 6,7 L/dia (−5,8 L, −28%, P<0,05); temperatura de globo negro 29,12 vs 26,88 °C; visitas ao bebedouro 1,8 vs 1,5/dia; tempo total bebendo 13,5 vs 3,5 min/dia. Não informa ganho de peso, consumo de alimento, época nem custos (resumo de congresso).",
+     "simple": "Touros com sombra de árvores beberam 28% menos água — 14,9 vs 20,7 litros por dia — e sob as árvores fazia 2,2 °C a menos. Menos idas ao bebedouro. Ganho e custo não informados.",
+     "analogy": "Como um peão na sombra versus um no sol: mesmo serviço, mas um precisa de muito menos água.",
+     "chart": {
+      "title": "Água bebida por touro por dia (L)",
+      "labels": [
+       "Pleno sol",
+       "Com árvores (iLPF)"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: em piquetes sem árvores, dimensione bebedouros/poços pelo número ao sol (demanda de pico); árvores junto ao bebedouro e nas malhadas reduzem a demanda e o calor.",
+      "dairy": "Vacas em lactação bebem muito mais que estes touros — mesmo assim, sombra perto da água reduz o calor que puxa o consumo.",
+      "broker": "Cobertura de árvores no pasto vale algo ao avaliar terra em zona seca: menos água por cabeça.",
+      "msc": "n = 3 vs 3, um piquete por sistema, resumo de congresso — muito fraco."
+     },
+     "links": [
+      "Concorda com Betancourt 2005 (Matiguás): árvores ajudam na seca (+0,91 L de leite/vaca); aqui o ganho é menos água bebida.",
+      "Combina com Bica 2021 (bebedouro vs açude): o acesso à água importa — a sombra reduz quanto precisa ser entregue."
+     ],
+     "quiz": [
+      {
+       "q": "Quanta água a menos beberam os touros com sombra de árvores?",
+       "options": [
+        "Cerca de 6 L/dia (−28%)",
+        "50 L/dia",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quanto mais fresca foi a temperatura de globo negro sob as árvores?",
+       "options": [
+        "~2,2 °C",
+        "~10 °C",
+        "0 °C"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Você deveria reduzir o poço ou a bomba por causa deste trabalho?",
+       "options": [
+        "Sim, 28%",
+        "Não — dimensione para o pico ao sol; a sombra é uma margem",
+        "Sim, pela metade"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Sombra de árvores no sistema de pastejo (iLPF vs pleno sol)",
+      "result": "Consumo de água 14,9 vs 20,7 L/touro/dia (−5,8 L, −28%, P<0,05); globo negro −2,24 °C; tempo bebendo 3,5 vs 13,5 min/dia",
+      "cost": "Não informado. Estimativa: regeneração natural/proteger árvores existentes ≈ baixo; árvores plantadas levam 2–4 anos",
+      "confidence": "baixa — 6 touros (3 por sistema, um piquete cada), 3 meses, resumo de congresso"
+     },
+     "nicaragua": {
+      "why": "Aposentillo na seca: a água é o gargalo — conserve e plante árvores perto de bebedouros e malhadas; reduz calor e demanda de água, mas não diminua poço/bomba por esse número. La Cruz: água não limita; a sombra ainda ajuda no calor."
+     },
+     "caveat": "The Skeptic: os −6 L/dia vêm de 3 vs 3 touros num piquete cada, e os touros sob árvores talvez tenham comido capim mais úmido — dimensione poços e bombas para o pico ao sol.",
+     "trial": "Aposentillo março–abril: um hidrômetro (~US$40–60) no bebedouro de um piquete sem árvores e de um com sombra, mesmo tamanho de lote; ler diariamente por 2 semanas e depois trocar os lotes."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Montana (1 trabalho) — tamanho e eficiência da vaca: vacas grandes vs moderadas, consumo e bezerro desmamado (EN)",
+     "why": "Qual tamanho de vaca produz mais kg de bezerro por kg de capim — chave para escolher touros e novilhas de reposição.",
+     "found": "Candidatos encontrados (não abertos): tese da Montana State sobre pastejo, consumo e leite de vacas por eficiência e tamanho; boletim NMSU B217.",
+     "next": "Anotar kg desmamados por vaca e por kg de vaca, consumo por tamanho, % vazias."
+    },
+    {
+     "topic": "México (4 trabalhos) — grupo genético dupla aptidão (Pardo-Suíço/Holandês × zebu): leite por lactação e intervalo de partos, Veracruz (ES)",
+     "why": "Seu laticínio: qual cruzamento dá mais leite por dia de intervalo de partos em clima quente.",
+     "found": "Candidatos encontrados (não abertos): Redalyc 49519040006 e Rev. Biológico Agropecuaria Tuxpan 2013.",
+     "next": "Anotar leite/lactação, duração, intervalo de partos por grupo genético; n vacas/rebanhos."
+    },
+    {
+     "topic": "Forragens e silagem — silagem de milho vs sorgo para vacas leiteiras: leite e custo por kg (PT)",
+     "why": "Leite de Aposentillo na seca: qual cultura ensilar para abastecer a planta.",
+     "found": "Candidatos encontrados (não abertos): Nascimento 2008 RBZ e um artigo aberto da Pesq Agropec Trop sobre silagem de sorgo + concentrado.",
+     "next": "Anotar kg leite/vaca/d, t MS/ha, custo por t de silagem e por kg de leite."
+    }
+   ]
+  }
+ }
+}
