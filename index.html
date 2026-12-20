@@ -303,6 +303,7 @@ body:not(.tbot) #tbotApp{display:none!important}
 .tb-ab{display:flex;gap:8px;margin-top:8px}.tb-ab button{flex:1;border:none;border-radius:10px;padding:10px;font-size:15px;font-weight:700}
 .tb-yes{background:var(--ok);color:#000}.tb-no{background:var(--card);color:var(--txt);border:1px solid var(--line)!important}
 .tb-set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:13px}.tb-set>div{flex:1;min-width:0}
+.tb-hint{color:#7fb3ff!important;margin-top:2px}.tb-guide summary{cursor:pointer;font-size:14px}.tb-guide ol{margin:6px 0 8px 18px;padding:0}.tb-guide li{margin:3px 0}
 .tb-set.wide{flex-direction:column;align-items:stretch}.tb-set.wide input{width:100%}
 .tb-set small{display:block;color:var(--mut);font-size:11px}.tb-set.ch{background:color-mix(in srgb,var(--late) 10%,transparent);border-radius:8px;padding:6px}.tb-was{color:var(--late)!important}
 .tb-setbar{position:sticky;bottom:8px;display:flex;gap:8px;margin:10px 0;z-index:5}.tb-setbar button{flex:1;border:none;border-radius:12px;padding:12px;font-size:14px;font-weight:700}
@@ -931,7 +932,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-19-2';
+  const APP_VER = '2026-12-19-4';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5471,7 +5472,7 @@ function tabSem(){
 
 const SETG = [
   ['Señal de tendencia', [['strategy.ema_fast', 'EMA rápida (velas)', '12 = 1 hora'], ['strategy.ema_slow', 'EMA lenta (velas)', '48 = 4 horas'],
-    ['strategy.min_trend_strength', 'Fuerza mín. de tendencia (ATR)', 'Más alto = menos trades, más fuertes'], ['strategy.trend_z_max', 'Estiramiento máx. vs VWAP (z)', 'No entra si el precio ya se alejó mucho']]],
+    ['strategy.min_trend_strength', 'Fuerza mín. de tendencia (ATR)', ''], ['strategy.trend_z_max', 'Estiramiento máx. vs VWAP (z)', 'No entra si el precio ya se alejó mucho']]],
   ['Señal de rebote', [['strategy.fade_z', 'Rebote desde (z)', 'Más alto = solo extremos'], ['strategy.fade_max_half_life', 'Vida media máx. (velas)', '0 = sin rebotes']]],
   ['Salidas', [['strategy.stop_atr', 'Stop-loss (× ATR)', ''], ['strategy.target_atr', 'Toma de ganancia (× ATR)', ''], ['strategy.cooldown_bars', 'Espera para re-entrar (velas)', '']]],
   ['Filtros', [['schedule.entry_start', 'Primera entrada (hora NY)', ''], ['schedule.entry_cutoff_min', 'Sin entradas antes del cierre (min)', ''],
@@ -5490,6 +5491,39 @@ async function loadSettings(){
   if (tab === 'set') render();
 }
 const T3 = (es, en, pt) => ({es, en, pt})[LG()] || es;
+const HELP3 = {'12 = 1 hora': ['12 = 1 hora', '12 = 1 hour', '12 = 1 hora'], '48 = 4 horas': ['48 = 4 horas', '48 = 4 hours', '48 = 4 horas']};
+const HINT = {
+  'strategy.min_trend_strength': ['↑ menos trades, más fuertes, menos costos · ↓ más trades, más ruido', '↑ fewer, stronger trades, lower costs · ↓ more trades, more noise', '↑ menos trades, mais fortes, menos custos · ↓ mais trades, mais ruído'],
+  'strategy.stop_atr': ['↑ aguanta los meneos pero pierde más · ↓ lo sacan más seguido', '↑ survives wiggles but loses more · ↓ gets stopped out more often', '↑ aguenta as oscilações mas perde mais · ↓ é estopado mais vezes'],
+  'strategy.target_atr': ['↑ ganancias grandes, llegan menos · ↓ ganancias chicas, llegan más', '↑ big wins, reached less often · ↓ small wins, reached more often', '↑ ganhos grandes, chegam menos · ↓ ganhos pequenos, chegam mais'],
+  'strategy.cooldown_bars': ['↑ menos re-entradas en la misma acción · ↓ re-entra rápido', '↑ fewer repeat trades on the same stock · ↓ re-enters fast', '↑ menos reentradas na mesma ação · ↓ reentra rápido'],
+  'risk.risk_per_trade_pct': ['↑ posiciones más grandes, ganancias y pérdidas más grandes · ↓ más chicas', '↑ bigger positions, bigger gains and losses · ↓ smaller', '↑ posições maiores, ganhos e perdas maiores · ↓ menores'],
+  'risk.max_short_usd': ['↑ permite más cortos · ↓ menos cortos', '↑ allows more shorts · ↓ fewer shorts', '↑ permite mais vendidos · ↓ menos vendidos'],
+  'schedule.entry_start': ['Más tarde = evita la apertura ruidosa · Más temprano = opera la apertura', 'Later = skips the noisy open · Earlier = trades the open', 'Mais tarde = evita a abertura ruidosa · Mais cedo = opera a abertura'],
+  'risk.allow_shorts': ['Apagado = solo compras', 'Off = long-only', 'Desligado = só compras'],
+};
+const GUIDE = [
+`<b>¿Cómo sé el resultado de mi cambio?</b>
+<ol><li>Cambia un valor (se pone amarillo y muestra el anterior).</li><li>Toca <b>🧪 Probar</b> y espera 5–10 min (se actualiza solo).</li>
+<li>Compara <b>Actual vs Con cambio</b> en los últimos 180 días: ganancia, Sharpe, caída, acierto, trades/día, costos.</li>
+<li>Dice <b>"Mejor que lo actual"</b> solo si: más ganancia + mejor Sharpe + mejora en ≥60% de los bloques.</li></ol>
+<b>Después de aplicar:</b> mira la hora en 🕘 Historial y compara los días antes y después en 📋 Semana.<br>
+<b>Regla:</b> cambia <b>un ajuste a la vez</b>. Si cambias 3, no sabrás cuál ayudó.<br>
+<b>Ejemplo:</b> el problema principal es que opera demasiado (24/día, $41K en costos). Prueba <b>Fuerza mín. de tendencia = 1.0</b> → 🧪 Probar.`,
+`<b>How do I know the outcome of my change?</b>
+<ol><li>Change a value (it turns yellow and shows the old one).</li><li>Tap <b>🧪 Test first</b> and wait 5–10 min (refreshes itself).</li>
+<li>Compare <b>Current vs With change</b> on the last 180 days: profit, Sharpe, drawdown, win rate, trades/day, costs.</li>
+<li>It says <b>"Better than current"</b> only if: more profit + better Sharpe + improves in ≥60% of blocks.</li></ol>
+<b>After applying:</b> check the time in 🕘 History and compare days before vs after in 📋 Week.<br>
+<b>Rule:</b> change <b>one setting at a time</b>. Change 3 and you won't know which helped.<br>
+<b>Example:</b> the main problem is it trades too much (24/day, $41K in costs). Try <b>Min trend strength = 1.0</b> → 🧪 Test first.`,
+`<b>Como sei o resultado da minha mudança?</b>
+<ol><li>Mude um valor (fica amarelo e mostra o anterior).</li><li>Toque <b>🧪 Testar</b> e espere 5–10 min (atualiza sozinho).</li>
+<li>Compare <b>Atual vs Com mudança</b> nos últimos 180 dias: lucro, Sharpe, queda, acerto, trades/dia, custos.</li>
+<li>Diz <b>"Melhor que o atual"</b> só se: mais lucro + Sharpe melhor + melhora em ≥60% dos blocos.</li></ol>
+<b>Depois de aplicar:</b> veja a hora no 🕘 Histórico e compare os dias antes e depois em 📋 Semana.<br>
+<b>Regra:</b> mude <b>um ajuste por vez</b>. Mudando 3, você não saberá qual ajudou.<br>
+<b>Exemplo:</b> o problema principal é que opera demais (24/dia, $41K em custos). Teste <b>Força mín. da tendência = 1.0</b> → 🧪 Testar.`];
 function fmtSet(v){ return Array.isArray(v) ? v.join(', ') : v; }
 function setField([key, label, help]){
   const d = SETS && SETS[key]; if (!d) return '';
@@ -5500,7 +5534,7 @@ function setField([key, label, help]){
   else if (d.type === 'list') inp = `<input class="tb-in" data-sk="${key}" value="${esc(fmtSet(val))}" style="margin:4px 0">`;
   else if (d.type === 'time') inp = `<input class="tb-in" type="time" data-sk="${key}" value="${esc(val)}" style="margin:4px 0;width:120px">`;
   else inp = `<input class="tb-in" type="number" inputmode="decimal" data-sk="${key}" min="${d.min}" max="${d.max}" step="${d.step}" value="${esc(val)}" style="margin:4px 0;width:110px;text-align:right">`;
-  return `<div class="tb-set ${ch ? 'ch' : ''} ${d.type === 'list' ? 'wide' : ''}"><div><b>${esc(label)}</b>${help ? `<small data-notr>${esc(TR(help))}</small>` : ''}${d.effect === 'tomorrow' ? `<small data-notr>🌅 ${T3('aplica mañana', 'applies tomorrow', 'vale amanhã')}</small>` : ''}${ch ? `<small class="tb-was" data-notr>${T3('antes', 'was', 'antes')}: ${esc(fmtSet(d.value))}</small>` : ''}</div>${inp}</div>`;
+  return `<div class="tb-set ${ch ? 'ch' : ''} ${d.type === 'list' ? 'wide' : ''}"><div><b>${esc(label)}</b>${help ? `<small data-notr>${esc(HELP3[help] ? T3(...HELP3[help]) : TR(help))}</small>` : ''}${HINT[key] ? `<small class="tb-hint" data-notr>${esc(T3(...HINT[key]))}</small>` : ''}${d.effect === 'tomorrow' ? `<small data-notr>🌅 ${T3('aplica mañana', 'applies tomorrow', 'vale amanhã')}</small>` : ''}${ch ? `<small class="tb-was" data-notr>${T3('antes', 'was', 'antes')}: ${esc(fmtSet(d.value))}</small>` : ''}</div>${inp}</div>`;
 }
 async function postSettings(path, msg){
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
@@ -5519,10 +5553,10 @@ async function postSettings(path, msg){
 function testBox(){
   const J = S.settings && S.settings.test_job; if (!J) return '';
   const lines = Object.entries(J.changes || {}).map(([k, v]) => `${esc(k.split('.')[1])} → ${esc(fmtSet(v))}`).join(' · ');
-  if (J.status === 'running') return `<div class="tb-card"><h3>🧪 Probando…</h3><div class="tb-mu">${lines}</div><div class="tb-mu" data-notr>${T3('Empezó', 'Started', 'Começou')} ${hm(J.started)}. ${T3('Unos minutos; esta pantalla se actualiza sola.', 'A few minutes; this screen refreshes itself.', 'Alguns minutos; esta tela se atualiza sozinha.')}</div></div>`;
-  if (J.status === 'error') return `<div class="tb-card"><h3>🧪 La prueba falló</h3><div class="tb-mu">${lines}</div><div class="tb-alert">${esc(J.error)}</div></div>`;
+  if (J.status === 'running') return `<div class="tb-card"><h3 data-notr>🧪 ${T3('Probando…', 'Testing…', 'Testando…')}</h3><div class="tb-mu">${lines}</div><div class="tb-mu" data-notr>${T3('Empezó', 'Started', 'Começou')} ${hm(J.started)}. ${T3('Unos minutos; esta pantalla se actualiza sola.', 'A few minutes; this screen refreshes itself.', 'Alguns minutos; esta tela se atualiza sozinha.')}</div></div>`;
+  if (J.status === 'error') return `<div class="tb-card"><h3 data-notr>🧪 ${T3('La prueba falló', 'Test failed', 'O teste falhou')}</h3><div class="tb-mu">${lines}</div><div class="tb-alert">${esc(J.error)}</div></div>`;
   const b = J.base, t = J.test, row = (lab, x, y, good) => `<tr><td>${lab}</td><td>${x}</td><td class="${good ? 'tb-up' : 'tb-dn'}">${y}</td></tr>`;
-  return `<div class="tb-card"><h3>🧪 Resultado de la prueba</h3><div class="tb-mu">${lines} · ${esc(J.period || '')}</div>
+  return `<div class="tb-card"><h3 data-notr>🧪 ${T3('Resultado de la prueba', 'Test result', 'Resultado do teste')}</h3><div class="tb-mu">${lines} · ${esc(J.period || '')}</div>
     <div class="tb-rd-all ${J.better ? 'ok' : 'no'}">${J.better ? 'Mejor que lo actual' : 'No es mejor que lo actual'}</div>
     <table class="tb-t"><tr><th></th><th>Actual</th><th>Con cambio</th></tr>
     ${row('Ganancia neta', usd(b.net_pnl), usd(t.net_pnl), t.net_pnl > b.net_pnl)}${row('Sharpe', num(b.sharpe_annual), num(t.sharpe_annual), t.sharpe_annual > b.sharpe_annual)}
@@ -5534,14 +5568,15 @@ function tabSet(){
   if (SETERR) return `<div class="tb-alert">${esc(SETERR)} — ${TR('Actualiza el servidor (rbot-intraday v4) para cambiar ajustes desde la app.')}</div>`;
   if (!SETS) { loadSettings(); return '<div class="tb-mu" style="padding:20px;text-align:center">…</div>'; }
   const n = Object.keys(DIRTY).filter(k => JSON.stringify(DIRTY[k]) !== JSON.stringify(SETS[k].value)).length;
-  let h = `<div class="tb-card"><h3>⚙️ Ajustes del bot</h3><div class="tb-mu" data-notr>${T3('Cambia un valor y luego: <b>🧪 Probar</b> (backtest de los últimos 180 días contra lo actual) o <b>✅ Aplicar</b> (desde el próximo ciclo de 5 min; las posiciones abiertas mantienen su stop).',
+  let h = `<div class="tb-card"><h3 data-notr>⚙️ ${T3('Ajustes del bot', 'Bot settings', 'Ajustes do bot')}</h3><div class="tb-mu" data-notr>${T3('Cambia un valor y luego: <b>🧪 Probar</b> (backtest de los últimos 180 días contra lo actual) o <b>✅ Aplicar</b> (desde el próximo ciclo de 5 min; las posiciones abiertas mantienen su stop).',
    'Change a value, then: <b>🧪 Test first</b> (backtest of the last 180 days vs. current) or <b>✅ Apply</b> (from the next 5-min cycle; open positions keep their stop).',
    'Mude um valor e depois: <b>🧪 Testar</b> (backtest dos últimos 180 dias vs. o atual) ou <b>✅ Aplicar</b> (a partir do próximo ciclo de 5 min; posições abertas mantêm o stop).')}</div></div>`;
+  h += `<details class="tb-card tb-guide" data-notr ${localStorage.getItem('tb.guide') ? '' : 'open'}><summary><b>❓ ${T3('Cómo usar esto', 'How to use this', 'Como usar isto')}</b></summary><div class="tb-mu">${T3(...GUIDE)}</div></details>`;
   h += testBox();
   h += SETG.map(([title, items]) => `<div class="tb-card"><h3>${esc(title)}</h3>${items.map(setField).join('')}</div>`).join('');
   h += `<div class="tb-setbar"><button class="tb-no" id="tbSetReset" ${n ? '' : 'disabled'}>↺</button><button class="tb-no" id="tbSetTest" data-notr ${n ? '' : 'disabled'}>🧪 ${T3('Probar', 'Test first', 'Testar')} (${n})</button><button class="tb-yes" id="tbSetApply" data-notr ${n ? '' : 'disabled'}>✅ ${T3('Aplicar', 'Apply', 'Aplicar')} (${n})</button></div>`;
   const L = (S.settings && S.settings.log) || [];
-  if (L.length) h += `<div class="tb-card"><h3>🕘 Historial de cambios</h3>${L.map(l => `<div class="tb-li"><small class="tb-mu">${esc(l.ts.slice(5, 16).replace('T', ' '))}</small> <b>${esc(l.key.split('.')[1])}</b> ${esc(l.old)} → ${esc(l.new)}</div>`).join('')}</div>`;
+  if (L.length) h += `<div class="tb-card"><h3 data-notr>🕘 ${T3('Historial de cambios', 'Change history', 'Histórico de mudanças')}</h3>${L.map(l => `<div class="tb-li"><small class="tb-mu">${esc(l.ts.slice(5, 16).replace('T', ' '))}</small> <b>${esc(l.key.split('.')[1])}</b> ${esc(l.old)} → ${esc(l.new)}</div>`).join('')}</div>`;
   return h;
 }
 function bindSet(box){
@@ -5552,6 +5587,7 @@ function bindSet(box){
       else if (d.type === 'list') v = String(v).split(',').map(x => x.trim().toUpperCase()).filter(Boolean);
       DIRTY[k] = v; render(); };
   });
+  box.querySelectorAll('.tb-guide').forEach(d => d.ontoggle = () => { try { d.open ? localStorage.removeItem('tb.guide') : localStorage.setItem('tb.guide', '1'); } catch(e) {} });
   if ($('tbSetReset')) $('tbSetReset').onclick = () => { DIRTY = {}; render(); };
   if ($('tbSetTest')) $('tbSetTest').onclick = () => postSettings('test');
   if ($('tbSetApply')) $('tbSetApply').onclick = () => postSettings('settings', '¿Aplicar estos cambios al bot ahora?');
