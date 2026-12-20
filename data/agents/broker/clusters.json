@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "market_updated": "2026-12-19T08:43:41.416Z",
+ "date": "2026-12-19",
+ "market_updated": "2026-12-20T08:44:01.086Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
@@ -10,10 +10,10 @@
    "dup_share_pct": 19.8
   },
   "casas": {
-   "with_m2": 3774,
+   "with_m2": 3797,
    "clusters": 482,
-   "extra_copies": 1682,
-   "dup_share_pct": 44.6
+   "extra_copies": 1697,
+   "dup_share_pct": 44.7
   },
   "comercial": {
    "with_m2": 342,
@@ -58,22 +58,22 @@
    "dup_share_pct": 16.2
   },
   "renta_aptos": {
-   "with_m2": 197,
+   "with_m2": 196,
    "clusters": 24,
-   "extra_copies": 133,
-   "dup_share_pct": 67.5
+   "extra_copies": 131,
+   "dup_share_pct": 66.8
   },
   "renta_casas": {
-   "with_m2": 1406,
+   "with_m2": 1408,
    "clusters": 156,
-   "extra_copies": 1094,
+   "extra_copies": 1096,
    "dup_share_pct": 77.8
   },
   "renta_local": {
-   "with_m2": 822,
+   "with_m2": 823,
    "clusters": 143,
-   "extra_copies": 403,
-   "dup_share_pct": 49.0
+   "extra_copies": 404,
+   "dup_share_pct": 49.1
   },
   "renta_ofic": {
    "with_m2": 319,
@@ -82,58 +82,40 @@
    "dup_share_pct": 43.6
   },
   "terrenos": {
-   "with_m2": 1866,
-   "clusters": 224,
-   "extra_copies": 480,
-   "dup_share_pct": 25.7
+   "with_m2": 1860,
+   "clusters": 223,
+   "extra_copies": 479,
+   "dup_share_pct": 25.8
   }
  },
  "picks": [
   {
-   "id": "32470789",
-   "section": "deals",
-   "loc": "Diriamba",
-   "price": 125000,
-   "m2": 293,
-   "bd": 4,
-   "ba": 3,
+   "id": "32881992",
+   "section": "orphanage",
+   "loc": "Ciudad Managua",
+   "price": 84000,
+   "m2": 259.24,
+   "bd": 5,
+   "ba": 2,
    "sel": "Elio Antonio Perez Molina",
    "exact_copies": [],
    "near_same_loc": [
     {
-     "id": "32480120",
-     "price": 140000,
-     "m2": 293,
-     "bd": 4,
-     "ba": 3,
-     "loc": "Diriamba",
-     "sel": "REAL ESTATE AGENT Bienes Raices",
+     "id": "32928843",
+     "price": 93000,
+     "m2": 252,
+     "bd": 5,
+     "ba": 2,
+     "loc": "Ciudad Managua",
+     "sel": "kwNicaragua (MIFIC-UCBR-PJ-N 0027-2023)",
      "same_loc": true,
      "fs": "2026-11-30"
     }
    ],
-   "near_other_loc": 4,
+   "near_other_loc": 0,
    "cluster_price_range": [
-    125000,
-    140000
-   ],
-   "is_cheapest_copy": true
-  },
-  {
-   "id": "33232066",
-   "section": "orphanage",
-   "loc": "Carretera Sur",
-   "price": 200000,
-   "m2": 1746.75,
-   "bd": 4,
-   "ba": 3,
-   "sel": "Keller NICARAGUA",
-   "exact_copies": [],
-   "near_same_loc": [],
-   "near_other_loc": 1,
-   "cluster_price_range": [
-    200000,
-    200000
+    84000,
+    93000
    ],
    "is_cheapest_copy": true
   }
