@@ -414,3 +414,10 @@ I18N_PHRASE.push(['🧪 Probar','🧪 Test first','🧪 Testar'],['✅ Aplicar',
  ['(desde el próximo ciclo de 5 min; las posiciones abiertas mantienen su stop).','(from the next 5-min cycle; open positions keep their stop).','(a partir do próximo ciclo de 5 min; posições abertas mantêm o stop).'],
  ['Testing on the last 180 trading days. Takes a few minutes.','Testing on the last 180 trading days. Takes a few minutes.','Testando nos últimos 180 pregões. Leva alguns minutos.'],
  ['Probando…','Testing…','Testando…']);
+Object.assign(I18N_EXACT, {
+'🌐 Universo (🔴 Nasdaq-100 + Russell 2000)':['🌐 Universe (🔴 Nasdaq-100 + Russell 2000)','🌐 Universo (🔴 Nasdaq-100 + Russell 2000)'],'Qué opera':['What it trades','O que opera'],
+'Beta mínima 🔴':['Min beta 🔴','Beta mínimo 🔴'],'Volumen diario mín. 🔴 ($M)':['Min daily volume 🔴 ($M)','Volume diário mín. 🔴 ($M)'],'Precio mínimo 🔴 ($)':['Min price 🔴 ($)','Preço mínimo 🔴 ($)'],
+'Máx. nombres 🔴':['Max names 🔴','Máx. nomes 🔴'],'Buscar en Nasdaq-100':['Search Nasdaq-100','Buscar no Nasdaq-100'],'Buscar en Russell 2000':['Search Russell 2000','Buscar no Russell 2000'],
+'1.0 = se mueve igual que el mercado; 2.0 = el doble':['1.0 = moves like the market; 2.0 = twice as much','1.0 = se move igual ao mercado; 2.0 = o dobro'],
+'Más alto = más líquido, menos costos':['Higher = more liquid, lower costs','Mais alto = mais líquido, menos custos'],'El servidor tiene 1 CPU: 20 es un buen tope':['The server has 1 CPU: 20 is a good cap','O servidor tem 1 CPU: 20 é um bom teto'],
+});

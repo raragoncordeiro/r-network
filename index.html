@@ -304,6 +304,9 @@ body:not(.tbot) #tbotApp{display:none!important}
 .tb-yes{background:var(--ok);color:#000}.tb-no{background:var(--card);color:var(--txt);border:1px solid var(--line)!important}
 .tb-set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:13px}.tb-set>div{flex:1;min-width:0}
 .tb-hint{color:#7fb3ff!important;margin-top:2px}.tb-guide summary{cursor:pointer;font-size:14px}.tb-guide ol{margin:6px 0 8px 18px;padding:0}.tb-guide li{margin:3px 0}
+.tb-sub{font-weight:700;font-size:13px;margin:10px 0 4px}.tb-chips{display:flex;flex-wrap:wrap;gap:5px}
+.tb-chip{font-size:12px;padding:3px 8px;border-radius:999px;font-weight:600}.tb-chip small{opacity:.7;font-weight:500}
+.tb-chip.b{background:color-mix(in srgb,#3b82f6 22%,transparent)}.tb-chip.r{background:color-mix(in srgb,#ef4444 22%,transparent)}
 .tb-set.wide{flex-direction:column;align-items:stretch}.tb-set.wide input{width:100%}
 .tb-set small{display:block;color:var(--mut);font-size:11px}.tb-set.ch{background:color-mix(in srgb,var(--late) 10%,transparent);border-radius:8px;padding:6px}.tb-was{color:var(--late)!important}
 .tb-setbar{position:sticky;bottom:8px;display:flex;gap:8px;margin:10px 0;z-index:5}.tb-setbar button{flex:1;border:none;border-radius:12px;padding:12px;font-size:14px;font-weight:700}
@@ -932,7 +935,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-19-4';
+  const APP_VER = '2026-12-21-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5096,6 +5099,13 @@ I18N_PHRASE.push(['🧪 Probar','🧪 Test first','🧪 Testar'],['✅ Aplicar',
  ['(desde el próximo ciclo de 5 min; las posiciones abiertas mantienen su stop).','(from the next 5-min cycle; open positions keep their stop).','(a partir do próximo ciclo de 5 min; posições abertas mantêm o stop).'],
  ['Testing on the last 180 trading days. Takes a few minutes.','Testing on the last 180 trading days. Takes a few minutes.','Testando nos últimos 180 pregões. Leva alguns minutos.'],
  ['Probando…','Testing…','Testando…']);
+Object.assign(I18N_EXACT, {
+'🌐 Universo (🔴 Nasdaq-100 + Russell 2000)':['🌐 Universe (🔴 Nasdaq-100 + Russell 2000)','🌐 Universo (🔴 Nasdaq-100 + Russell 2000)'],'Qué opera':['What it trades','O que opera'],
+'Beta mínima 🔴':['Min beta 🔴','Beta mínimo 🔴'],'Volumen diario mín. 🔴 ($M)':['Min daily volume 🔴 ($M)','Volume diário mín. 🔴 ($M)'],'Precio mínimo 🔴 ($)':['Min price 🔴 ($)','Preço mínimo 🔴 ($)'],
+'Máx. nombres 🔴':['Max names 🔴','Máx. nomes 🔴'],'Buscar en Nasdaq-100':['Search Nasdaq-100','Buscar no Nasdaq-100'],'Buscar en Russell 2000':['Search Russell 2000','Buscar no Russell 2000'],
+'1.0 = se mueve igual que el mercado; 2.0 = el doble':['1.0 = moves like the market; 2.0 = twice as much','1.0 = se move igual ao mercado; 2.0 = o dobro'],
+'Más alto = más líquido, menos costos':['Higher = more liquid, lower costs','Mais alto = mais líquido, menos custos'],'El servidor tiene 1 CPU: 20 es un buen tope':['The server has 1 CPU: 20 is a good cap','O servidor tem 1 CPU: 20 é um bom teto'],
+});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -5480,8 +5490,51 @@ const SETG = [
   ['Riesgo', [['risk.risk_per_trade_pct', 'Riesgo por trade (% capital)', ''], ['risk.max_position_pct', 'Máx. por posición (%)', ''], ['risk.max_gross_pct', 'Exposición total máx. (%)', ''],
     ['risk.max_short_usd', 'Tope total de cortos ($)', ''], ['risk.max_correlated_pct', 'Máx. correlacionado (%)', ''], ['risk.max_book_es_pct', 'ES máx. del libro (%)', ''],
     ['risk.daily_loss_limit_pct', 'Pérdida diaria máx. (%)', ''], ['risk.allow_shorts', 'Permitir cortos', '']]],
-  ['Tickers', [['tickers.symbols', 'Lista de tickers', 'Separados por coma'], ['strategy.exclude', 'Excluir tickers', 'Separados por coma']]],
+  ['Tickers', [['tickers.symbols', '🔵 Blue chips', 'Separados por coma'], ['strategy.exclude', 'Excluir tickers', 'Separados por coma']]],
+  ['🌐 Universo (🔴 Nasdaq-100 + Russell 2000)', [['universe.mode', 'Qué opera', ''], ['universe.min_beta', 'Beta mínima 🔴', '1.0 = se mueve igual que el mercado; 2.0 = el doble'],
+    ['universe.min_dollar_vol_m', 'Volumen diario mín. 🔴 ($M)', 'Más alto = más líquido, menos costos'], ['universe.min_price', 'Precio mínimo 🔴 ($)', ''],
+    ['universe.max_risky', 'Máx. nombres 🔴', 'El servidor tiene 1 CPU: 20 es un buen tope'], ['universe.include_ndx', 'Buscar en Nasdaq-100', ''], ['universe.include_r2k', 'Buscar en Russell 2000', '']]],
 ];
+const MODE3 = {'blue': ['Solo 🔵 Blue chips', 'Only 🔵 Blue chips', 'Só 🔵 Blue chips'], 'blue+risky': ['🔵 Blue chips + 🔴 Riesgo', '🔵 Blue chips + 🔴 Risky', '🔵 Blue chips + 🔴 Risco'], 'risky': ['Solo 🔴 Riesgo', 'Only 🔴 Risky', 'Só 🔴 Risco']};
+let UNI = null, UNIERR = null;
+async function loadUni(){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/universe?token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.status); UNI = j; UNIERR = null; } catch(e) { UNIERR = e.message; UNI = UNI || {}; }
+  if (tab === 'set' && !Object.keys(DIRTY).length) render();
+}
+async function rebuildUni(){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/universe?token=' + encodeURIComponent(c.token), {method: 'POST'}); const j = await r.json();
+    alert(j.ok ? '🔄 ' + T3('Recalculando el universo. Tarda ~5–15 min.', 'Rebuilding the universe. Takes ~5–15 min.', 'Recalculando o universo. Leva ~5–15 min.') : '❌ ' + (j.errors || []).join('\n'));
+    S = null; load(); } catch(e) { alert(e.message); }
+}
+function uniBox(){
+  if (UNI === null) { loadUni(); return ''; }
+  if (UNIERR && !UNI.blue) return '';
+  const J = (S.universe || {}).job || UNI.job;
+  const chip = (r, red) => `<span class="tb-chip ${red ? 'r' : 'b'}">${esc(r.sym)}${r.beta != null ? ` <small>β${num(r.beta, 1)}</small>` : ''}</span>`;
+  const live = S.universe ? S.universe.risky || [] : [];
+  const T = UNI.counts || {};
+  const why = {beta: T3('beta baja', 'low beta', 'beta baixo'), volume: T3('poco volumen', 'low volume', 'pouco volume'), price: T3('precio', 'price', 'preço'),
+    '5-min data': T3('sin datos de 5 min', 'no 5-min data', 'sem dados de 5 min'), 'no history': T3('poco historial', 'short history', 'pouco histórico'), 'source off': T3('fuente apagada', 'source off', 'fonte desligada')};
+  let h = `<div class="tb-card" data-notr><h3>🌐 ${T3('Universo de hoy', "Today's universe", 'Universo de hoje')}</h3>`;
+  h += `<div class="tb-mu">${T3('Modo activo', 'Active mode', 'Modo ativo')}: <b>${esc(T3(...(MODE3[(UNI.params || {}).mode] || MODE3.blue)))}</b> · ${T3('Calculado', 'Built', 'Calculado')}: ${UNI.built ? esc(UNI.built.slice(5, 16).replace('T', ' ')) : '—'}</div>`;
+  if (J && J.status === 'running') h += `<div class="tb-mu">🔄 ${T3('Recalculando desde', 'Rebuilding since', 'Recalculando desde')} ${hm(J.started)}…</div>`;
+  if (J && J.status === 'error') h += `<div class="tb-alert">${esc(J.error)}</div>`;
+  h += `<div class="tb-sub">🔵 Blue chips (${(UNI.blue || []).length})</div><div class="tb-chips">${(UNI.blue || []).map(r => chip(r, false)).join('')}</div>`;
+  h += `<div class="tb-sub">🔴 ${T3('Riesgo — pasan los filtros', 'Risky — pass the filters', 'Risco — passam nos filtros')} (${(UNI.risky || []).length})</div>`;
+  h += (UNI.risky || []).length ? `<div class="tb-chips">${UNI.risky.map(r => chip(r, true)).join('')}</div>` : `<div class="tb-mu">${T3('Ninguno todavía. Toca 🔄 Recalcular.', 'None yet. Tap 🔄 Rebuild.', 'Nenhum ainda. Toque 🔄 Recalcular.')}</div>`;
+  if ((UNI.risky || []).length) h += `<table class="tb-t"><tr><th></th><th>β</th><th>Vol/año</th><th>$M/día</th><th>${T3('Corto', 'Short', 'Vendido')}</th></tr>${UNI.risky.map(r =>
+    `<tr><td><b>${esc(r.sym)}</b> <small class="tb-mu">${r.list === 'ndx' ? 'NDX' : 'R2K'}</small></td><td>${num(r.beta, 2)}</td><td>${num(r.vol, 0)}%</td><td>${Math.round(r.adv_m)}</td><td>${r.shortable && r.etb ? '✓' : '—'}</td></tr>`).join('')}</table>`;
+  if ((UNI.near_misses || []).length) h += `<div class="tb-mu">${T3('Casi entran (beta un poco baja)', 'Almost in (beta a bit low)', 'Quase entram (beta um pouco baixo)')}: ${UNI.near_misses.map(r => `${esc(r.sym)} β${num(r.beta, 1)}`).join(' · ')}</div>`;
+  const out = Object.entries(T).filter(([k]) => why[k]).map(([k, n]) => `${why[k]} ${n}`).join(' · ');
+  if (out) h += `<div class="tb-mu">${T3('Descartados', 'Left out', 'Descartados')} (${UNI.n_candidates || ''} ${T3('candidatos', 'candidates', 'candidatos')}): ${out}</div>`;
+  if ((UNI.params || {}).mode !== 'blue') h += `<div class="tb-mu">🌅 ${T3('El bot carga esta lista en cada apertura (9:10 AM).', 'The bot loads this list at every open (9:10 AM).', 'O bot carrega esta lista em cada abertura (9:10 AM).')}</div>`;
+  h += `<button class="tb-no" id="tbUniRe" style="width:100%;margin-top:8px;padding:10px;border-radius:10px;border:none;font-weight:700" ${J && J.status === 'running' ? 'disabled' : ''}>🔄 ${T3('Recalcular ahora', 'Rebuild now', 'Recalcular agora')}</button>`;
+  h += `<div class="tb-mu" style="margin-top:6px">${T3('Se recalcula solo cada noche después del cierre.', 'Rebuilds itself every night after the close.', 'Recalcula sozinho toda noite após o fechamento.')}</div></div>`;
+  return h;
+}
 let SETS = null, SETERR = null, DIRTY = {};
 async function loadSettings(){
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
@@ -5530,11 +5583,12 @@ function setField([key, label, help]){
   const val = key in DIRTY ? DIRTY[key] : d.value;
   const ch = key in DIRTY && JSON.stringify(DIRTY[key]) !== JSON.stringify(d.value);
   let inp;
-  if (d.type === 'bool') inp = `<input type="checkbox" data-sk="${key}" ${val ? 'checked' : ''} style="width:22px;height:22px">`;
+  if (d.type === 'choice') inp = `<select class="tb-in" data-sk="${key}" data-notr style="margin:4px 0;width:100%">${(d.min || []).map(o => `<option value="${o}" ${o === val ? 'selected' : ''}>${esc(T3(...(MODE3[o] || [o, o, o])))}</option>`).join('')}</select>`;
+  else if (d.type === 'bool') inp = `<input type="checkbox" data-sk="${key}" ${val ? 'checked' : ''} style="width:22px;height:22px">`;
   else if (d.type === 'list') inp = `<input class="tb-in" data-sk="${key}" value="${esc(fmtSet(val))}" style="margin:4px 0">`;
   else if (d.type === 'time') inp = `<input class="tb-in" type="time" data-sk="${key}" value="${esc(val)}" style="margin:4px 0;width:120px">`;
   else inp = `<input class="tb-in" type="number" inputmode="decimal" data-sk="${key}" min="${d.min}" max="${d.max}" step="${d.step}" value="${esc(val)}" style="margin:4px 0;width:110px;text-align:right">`;
-  return `<div class="tb-set ${ch ? 'ch' : ''} ${d.type === 'list' ? 'wide' : ''}"><div><b>${esc(label)}</b>${help ? `<small data-notr>${esc(HELP3[help] ? T3(...HELP3[help]) : TR(help))}</small>` : ''}${HINT[key] ? `<small class="tb-hint" data-notr>${esc(T3(...HINT[key]))}</small>` : ''}${d.effect === 'tomorrow' ? `<small data-notr>🌅 ${T3('aplica mañana', 'applies tomorrow', 'vale amanhã')}</small>` : ''}${ch ? `<small class="tb-was" data-notr>${T3('antes', 'was', 'antes')}: ${esc(fmtSet(d.value))}</small>` : ''}</div>${inp}</div>`;
+  return `<div class="tb-set ${ch ? 'ch' : ''} ${d.type === 'list' || d.type === 'choice' ? 'wide' : ''}"><div><b>${esc(label)}</b>${help ? `<small data-notr>${esc(HELP3[help] ? T3(...HELP3[help]) : TR(help))}</small>` : ''}${HINT[key] ? `<small class="tb-hint" data-notr>${esc(T3(...HINT[key]))}</small>` : ''}${d.effect === 'tomorrow' ? `<small data-notr>🌅 ${T3('aplica mañana', 'applies tomorrow', 'vale amanhã')}</small>` : ''}${ch ? `<small class="tb-was" data-notr>${T3('antes', 'was', 'antes')}: ${esc(fmtSet(d.value))}</small>` : ''}</div>${inp}</div>`;
 }
 async function postSettings(path, msg){
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
@@ -5545,7 +5599,7 @@ async function postSettings(path, msg){
     const r = await fetch(base + '/' + path + '?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes})});
     const j = await r.json();
     if (!j.ok) { alert('❌ ' + (j.errors || [j.error]).join('\n')); return; }
-    if (path === 'settings') { alert('✅ ' + TR(j.note || 'Aplicado')); DIRTY = {}; await loadSettings(); }
+    if (path === 'settings') { alert('✅ ' + ((j.tomorrow || []).length ? T3('Aplicado. Algunos cambios (tickers/universo) empiezan en la próxima apertura; el resto desde el próximo ciclo de 5 min.', 'Applied. Some changes (tickers/universe) start at the next open; the rest from the next 5-min cycle.', 'Aplicado. Algumas mudanças (tickers/universo) começam na próxima abertura; o resto no próximo ciclo de 5 min.') : T3('Aplicado desde el próximo ciclo de 5 min. Las posiciones abiertas mantienen su stop.', 'Applied from the next 5-min cycle. Open positions keep their stops.', 'Aplicado a partir do próximo ciclo de 5 min. Posições abertas mantêm o stop.'))); DIRTY = {}; UNI = null; await loadSettings(); }
     else alert('🧪 ' + TR(j.note || 'Probando…'));
     S = null; load();
   } catch(e) { alert(TR('No se pudo:') + ' ' + e.message); }
@@ -5575,6 +5629,7 @@ function tabSet(){
   h += testBox();
   h += SETG.map(([title, items]) => `<div class="tb-card"><h3>${esc(title)}</h3>${items.map(setField).join('')}</div>`).join('');
   h += `<div class="tb-setbar"><button class="tb-no" id="tbSetReset" ${n ? '' : 'disabled'}>↺</button><button class="tb-no" id="tbSetTest" data-notr ${n ? '' : 'disabled'}>🧪 ${T3('Probar', 'Test first', 'Testar')} (${n})</button><button class="tb-yes" id="tbSetApply" data-notr ${n ? '' : 'disabled'}>✅ ${T3('Aplicar', 'Apply', 'Aplicar')} (${n})</button></div>`;
+  h += uniBox();
   const L = (S.settings && S.settings.log) || [];
   if (L.length) h += `<div class="tb-card"><h3 data-notr>🕘 ${T3('Historial de cambios', 'Change history', 'Histórico de mudanças')}</h3>${L.map(l => `<div class="tb-li"><small class="tb-mu">${esc(l.ts.slice(5, 16).replace('T', ' '))}</small> <b>${esc(l.key.split('.')[1])}</b> ${esc(l.old)} → ${esc(l.new)}</div>`).join('')}</div>`;
   return h;
@@ -5588,6 +5643,7 @@ function bindSet(box){
       DIRTY[k] = v; render(); };
   });
   box.querySelectorAll('.tb-guide').forEach(d => d.ontoggle = () => { try { d.open ? localStorage.removeItem('tb.guide') : localStorage.setItem('tb.guide', '1'); } catch(e) {} });
+  if ($('tbUniRe')) $('tbUniRe').onclick = rebuildUni;
   if ($('tbSetReset')) $('tbSetReset').onclick = () => { DIRTY = {}; render(); };
   if ($('tbSetTest')) $('tbSetTest').onclick = () => postSettings('test');
   if ($('tbSetApply')) $('tbSetApply').onclick = () => postSettings('settings', '¿Aplicar estos cambios al bot ahora?');
