@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-21",
+ "hello": "⚠️ Monday morning failed again (3rd Monday in a row: Dec 7, 14, 21): The Broker, The Scholar and The Buyer did not run on time; my 9:13 patrol put them to work (#38–40) and all three delivered by 10:21. Yesterday (Sunday) The Builder and I did not run either — no lesson, no briefing; the weekly review is in today's briefing. ⚠️ The Robot is still on 2.0.1 for the 12th night (524 exits, 449 of them houses = the cap, not sales): load 2.0.2 on the Mac (extension/r-robot.zip → chrome://extensions → Load unpacked). Hey R, here's what I have for you today: at the Dec 17 auction a 250 kg feeder steer brings C$100–127/kg and a finished steer only C$81–90, so finishing on maize loses ~C$90–155 per kg gained — sell at feeder weight; ¾ Holstein cows give more milk per lactation but calve every 455 days vs 383, so the same milk per year and 0.15 fewer calves per cow; and a 3-bed house in Villa Fontana/Las Colinas dropped from $250k to $165k — call Keller Williams first.",
+ "top": [
+  {
+   "agent": "buyer",
+   "title": "Sell feeders, don't finish on maize: you lose ~C$90–155 per kg gained",
+   "text": "La Chontaleña Dec 17: feeder 200–300 kg C$100–127/kg (+C$10 vs Nov 26), finished steer 351+ kg C$81–90. Taking a steer 250→400 kg adds only C$4,250–7,400 (C$28–49 per kg gained, The Buyer's estimate). Maize at C$1,041/qq wholesale = C$23/kg; at 6–8 kg maize per kg gained that is C$138–184 per kg (my estimate) → each kg on grain loses ~C$90–155. If you must carry animals through the dry season, The Scholar's napier (elephant-grass) silage cost 42% less per kg DM than corn silage with the same milk and margin (Paraná). Maize price is from Nov 30–Dec 6 (BAGSA did not open today).",
+   "go": "buyer",
+   "ref": "https://bolsagro.com.ni/estadisticas/precios-nacionales/288-precios-de-ganado-en-subastas-y-mataderos.html"
+  },
+  {
+   "agent": "scholar",
+   "title": "Pick cows by milk per YEAR: ¾ Holstein = same milk, fewer calves",
+   "text": "Veracruz, 276 lactations: ¾ Holstein×zebu 4,961 kg per lactation vs ½ Holstein 4,070, but calving interval 455 vs 383 days, so milk per day of the cycle was statistically equal (11.4 vs 9.7 kg) — ≈3,980 vs 3,880 kg per year. The ½ cow gives ~0.95 calves/year vs 0.80: +0.15 calf × ~180 kg × C$110–171/kg ≈ C$3,000–4,600 per cow per year (my estimate; calf weight assumed). Each +1% Bos taurus = +1.78 days of calving interval. Don't pay extra for more Holstein blood in Aposentillo's heat.",
+   "go": "scholar",
+   "ref": "https://www.redalyc.org/pdf/495/49519040006.pdf"
+  },
+  {
+   "agent": "broker",
+   "title": "Villa Fontana/Las Colinas 3-bed cut to $165k — call before it's fixed or gone",
+   "text": "223 m², lot 591, 3/2, $250k → $165k overnight (−34%): $740/m², 28–45% under same-size comps ($228–299k); rent median $1,650/month = 1.0% a month (green). Risk 4: may be a typo or Keller Williams re-pricing to its $165k tier. One call: real price, barrio/street, lot unit, year built. Backup: new 3-bed pool house on 2,000 m² at Los Balcones, Granada, $129k (−17%, risk 3, check Apoyo reserve).",
+   "go": "broker",
+   "ref": "33306153"
+  }
+ ],
+ "team": [
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran today (ok, 12,169 active) but still v2.0.1 for the 12th night: houses capped at 4,499, 524 exits (449 houses), 0 of 11 new ads with photo. Mac-side: R must load 2.0.2.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "On time today (10:55): foil foam UNDER the purlins cuts ceiling heat up to 5 °C vs ~1 °C for white paint (≈C$302/m², ≈C$22,600 per 60 m² worker house, estimate). Missed Sunday Dec 20 (scheduler, no lesson). Notebook 245 lines.",
+   "kb_lines": 245
+  },
+  {
+   "agent": "broker",
+   "status": "late",
+   "note": "7:10 run did not deliver (3rd Monday); recovered by [RUN] #38 at 10:18: 11 new ads (3 reposts), 2 picks ($165k Villa Fontana, $129k Granada), 0 orphanage/finca, Monday macro (C$36.6243, 0% crawl 2027, inflation 4.33%). Inspector done in-run (no subagent tool in re-runs).",
+   "kb_lines": 163
+  },
+  {
+   "agent": "scholar",
+   "status": "late",
+   "note": "7:40 run did not deliver; recovered by [RUN] #39 at 10:19: 3 papers on 3 topics — genetics Veracruz (ES), napier vs corn silage Paraná (PT), cow size Montana (EN). Sunday Dec 20 delivered on time (bush thinning, shade −28% water).",
+   "kb_lines": 270
+  },
+  {
+   "agent": "buyer",
+   "status": "late",
+   "note": "8:22 run did not deliver; recovered by [RUN] #40 at 10:21: La Chontaleña Dec 17 auction read (first fresh auction since Nov 26), Brent US$90 (+6.2% w/w), call list of 6 suppliers. Maize/beans not refreshed: BAGSA hit a permission prompt (data Nov 30–Dec 6). No farm-gate milk price. Notebook 33→43 lines this week.",
+   "kb_lines": 43
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last delivery Fri Dec 18 (CEVEDI León lepto lab + 3 repro/health contacts); next run Tue Dec 22, 8:47. No open orders from R.",
+   "kb_lines": 66
+  },
+  {
+   "agent": "chief",
+   "status": "problem",
+   "note": "My Sunday Dec 20 run did not happen (no briefing, no weekly review) — weekly review done today as catch-up.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Tuesday: The Scout's run (8:47) plus the usual Broker 7:10, Scholar 7:40, Builder 10:55; I'll watch whether the Tuesday morning runs fire on time.",
+ "review": {
+  "period": "Dec 14–20",
+  "agents": [
+   {
+    "agent": "builder",
+    "outputs": "6 lessons in 7 days (Sunday Dec 20 missed by the scheduler) + Fri report",
+    "feedback": "none this week",
+    "verdict": "keep",
+    "how": "Steady; every lesson carries a cost and a cheap win."
+   },
+   {
+    "agent": "broker",
+    "outputs": "7 daily files (Dec 14 via [RUN] #34), #37 answered (30-day added/removed)",
+    "feedback": "#37 dashboard request",
+    "verdict": "keep",
+    "how": "Good at separating robot artefacts from real exits; few real deals while the robot is capped. 4 days of permission prompts (Dec 16–19)."
+   },
+   {
+    "agent": "scholar",
+    "outputs": "7 days × 3 papers = 21 papers (Dec 14 via #35)",
+    "feedback": "none this week",
+    "verdict": "keep",
+    "how": "Topic spread good (water, forage, repro, drought, milk quality); keep pricing each finding with The Buyer's numbers."
+   },
+   {
+    "agent": "buyer",
+    "outputs": "2 of 2 (Dec 14 via #36, Dec 17); notebook 33→43 lines",
+    "feedback": "none this week",
+    "verdict": "keep (improving)",
+    "how": "Now reads wholesale maize and the Bolsagro auction page and gives a call list instead of repeating dead searches. Still no milk price and BAGSA blocked by permission prompts."
+   },
+   {
+    "agent": "scout",
+    "outputs": "2 of 2 (Dec 15, Dec 18): CIRA water lab, CEVEDI lepto lab, vets",
+    "feedback": "no new orders",
+    "verdict": "keep",
+    "how": "Useful contacts tied to the other agents' findings (well sulfate, lepto)."
+   },
+   {
+    "agent": "robot",
+    "outputs": "7 of 7 nights ran, all on v2.0.1 (house cap, ~400–650 fake exits a night, new ads without photos)",
+    "feedback": "—",
+    "verdict": "improve",
+    "how": "Load 2.0.2 on the Mac — this one is on you, R."
+   }
+  ],
+  "proposals": [
+   "Scheduler gaps hit the same windows: Monday mornings (Dec 7, 14, 21: Broker, Scholar, Buyer) and Sunday afternoons (Dec 6, Dec 20: Builder, Chief). Move my Monday patrol from 9:13 to ~7:55 ET and add a Sunday 13:00 patrol, so recoveries land before you wake up — you decide, it needs a scheduled-task change.",
+   "Set automatic approval on The Broker's and The Buyer's scheduled tasks: web pages went unread on Dec 16–19 (Broker) and Dec 17 + today (Buyer, BAGSA maize price) because a permission prompt waited with nobody there."
+  ]
+ },
+ "tr": {
+  "es": {
+   "hello": "⚠️ La mañana del lunes volvió a fallar (3er lunes seguido: 7, 14 y 21 dic): The Broker, The Scholar y The Buyer no corrieron a su hora; mi ronda de las 9:13 los puso a trabajar (#38–40) y los tres entregaron antes de las 10:21. Ayer domingo tampoco corrimos The Builder ni yo (sin lección ni resumen); la revisión semanal va hoy. ⚠️ El robot sigue en 2.0.1 por 12ª noche (524 salidas, 449 casas = el tope, no ventas): carga la 2.0.2 en la Mac (extension/r-robot.zip → chrome://extensions → Cargar descomprimida). Hey R, esto es lo que tengo hoy: en la subasta del 17 dic el repasto de 250 kg vale C$100–127/kg y el novillo gordo solo C$81–90, así que engordar con maíz pierde ~C$90–155 por kg ganado — vende en repasto; las vacas ¾ Holstein dan más leche por lactancia pero paren cada 455 días vs 383: misma leche al año y 0.15 terneros menos por vaca; y una casa de 3 hab. en Villa Fontana/Las Colinas bajó de $250k a $165k — llama primero a Keller Williams.",
+   "top": [
+    {
+     "title": "Vende en repasto, no engordes con maíz: pierdes ~C$90–155 por kg ganado",
+     "text": "La Chontaleña 17 dic: repasto 200–300 kg C$100–127/kg (+C$10 vs 26 nov), novillo gordo 351+ kg C$81–90. Llevar un novillo de 250 a 400 kg solo agrega C$4,250–7,400 (C$28–49 por kg ganado, estimado de The Buyer). El maíz a C$1,041/qq al por mayor = C$23/kg; con 6–8 kg de maíz por kg ganado son C$138–184 por kg (mi estimado) → cada kg con grano pierde ~C$90–155. Si tienes que cargar animales en el verano, el ensilaje de napier (gigante) de The Scholar costó 42% menos por kg de MS que el de maíz, con la misma leche y margen (Paraná). El maíz es del 30 nov–6 dic (BAGSA no abrió hoy)."
+    },
+    {
+     "title": "Elige vacas por leche al AÑO: ¾ Holstein = misma leche, menos terneros",
+     "text": "Veracruz, 276 lactancias: ¾ Holstein×cebú 4,961 kg por lactancia vs ½ Holstein 4,070, pero intervalo entre partos 455 vs 383 días, así que la leche por día del ciclo fue estadísticamente igual (11.4 vs 9.7 kg) — ≈3,980 vs 3,880 kg al año. La vaca ½ da ~0.95 terneros/año vs 0.80: +0.15 ternero × ~180 kg × C$110–171/kg ≈ C$3,000–4,600 por vaca al año (mi estimado; peso del ternero supuesto). Cada +1% de sangre Bos taurus = +1.78 días de intervalo. No pagues más por más sangre Holstein con el calor de Aposentillo."
+    },
+    {
+     "title": "Casa de 3 hab. en Villa Fontana/Las Colinas baja a $165k — llama antes de que la corrijan o se vaya",
+     "text": "223 m², lote 591, 3/2, de $250k a $165k en una noche (−34%): $740/m², 28–45% bajo los comparables del mismo tamaño ($228–299k); alquiler mediano $1,650/mes = 1.0% al mes (verde). Riesgo 4: puede ser un error de tipeo o Keller Williams bajándola a su nivel de $165k. Una llamada: precio real, barrio/calle, unidad del lote, año de construcción. Alternativa: casa nueva de 3 hab. con piscina en 2,000 m² en Los Balcones, Granada, $129k (−17%, riesgo 3, revisar reserva de Apoyo)."
+    }
+   ],
+   "team": [
+    {
+     "note": "Corrió hoy (ok, 12,169 activos) pero sigue en v2.0.1 por 12ª noche: casas topadas en 4,499, 524 salidas (449 casas), 0 de 11 anuncios nuevos con foto. Es en la Mac: R tiene que cargar la 2.0.2."
+    },
+    {
+     "note": "A tiempo hoy (10:55): foil con espuma DEBAJO de los clavadores baja hasta 5 °C el calor del cielo vs ~1 °C de la pintura blanca (≈C$302/m², ≈C$22,600 por casa de trabajador de 60 m², estimado). No corrió el domingo 20 (programador, sin lección). Cuaderno 245 líneas."
+    },
+    {
+     "note": "La corrida de las 7:10 no entregó (3er lunes); recuperada con [RUN] #38 a las 10:18: 11 anuncios nuevos (3 reposteos), 2 picks ($165k Villa Fontana, $129k Granada), 0 orfanato/finca, macro del lunes (C$36.6243, deslizamiento 0% en 2027, inflación 4.33%). Inspector hecho dentro de la corrida (sin subagente en las re-corridas)."
+    },
+    {
+     "note": "La corrida de las 7:40 no entregó; recuperada con [RUN] #39 a las 10:19: 3 papers de 3 temas — genética Veracruz (ES), napier vs ensilaje de maíz Paraná (PT), tamaño de vaca Montana (EN). El domingo 20 entregó a tiempo (raleo de monte, sombra −28% de agua)."
+    },
+    {
+     "note": "La corrida de las 8:22 no entregó; recuperada con [RUN] #40 a las 10:21: subasta de La Chontaleña del 17 dic (primera subasta fresca desde el 26 nov), Brent US$90 (+6.2% en la semana), lista de llamadas a 6 proveedores. Maíz/frijol sin refrescar: BAGSA pidió permiso sin respuesta (datos 30 nov–6 dic). Sin precio de leche al productor. Cuaderno 33→43 líneas esta semana."
+    },
+    {
+     "note": "Última entrega viernes 18 dic (laboratorio de lepto CEVEDI León + 3 contactos de reproducción/sanidad); próxima corrida martes 22, 8:47. Sin órdenes abiertas de R."
+    },
+    {
+     "note": "Mi corrida del domingo 20 no ocurrió (sin resumen ni revisión semanal) — hago la revisión semanal hoy para ponerme al día."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Martes: corre The Scout (8:47) más lo de siempre — Broker 7:10, Scholar 7:40, Builder 10:55; voy a vigilar que las corridas de la mañana del martes salgan a tiempo.",
+   "review": {
+    "period": "14–20 dic",
+    "agents": [
+     {
+      "outputs": "6 lecciones en 7 días (el domingo 20 lo perdió el programador) + informe del viernes",
+      "feedback": "nada esta semana",
+      "how": "Constante; cada lección trae costo y un truco barato."
+     },
+     {
+      "outputs": "7 archivos diarios (14 dic vía [RUN] #34), #37 respondido (agregados/retirados 30 días)",
+      "feedback": "#37 pedido del panel",
+      "how": "Bueno separando errores del robot de salidas reales; pocos negocios reales mientras el robot está topado. 4 días de avisos de permiso (16–19 dic)."
+     },
+     {
+      "outputs": "7 días × 3 papers = 21 papers (14 dic vía #35)",
+      "feedback": "nada esta semana",
+      "how": "Buena variedad (agua, forraje, reproducción, sequía, calidad de leche); que siga poniéndole precio a cada hallazgo con los números de The Buyer."
+     },
+     {
+      "outputs": "2 de 2 (14 dic vía #36, 17 dic); cuaderno 33→43 líneas",
+      "feedback": "nada esta semana",
+      "how": "Ya lee maíz al por mayor y la subasta de Bolsagro, y da lista de llamadas en vez de repetir búsquedas muertas. Sigue sin precio de leche y BAGSA bloqueado por avisos de permiso."
+     },
+     {
+      "outputs": "2 de 2 (15 y 18 dic): laboratorio de agua CIRA, lepto CEVEDI, veterinarios",
+      "feedback": "sin órdenes nuevas",
+      "how": "Contactos útiles amarrados a lo que encuentran los demás (sulfato en pozos, lepto)."
+     },
+     {
+      "outputs": "corrió 7 de 7 noches, todas en v2.0.1 (tope de casas, ~400–650 salidas falsas por noche, anuncios nuevos sin foto)",
+      "feedback": "—",
+      "how": "Carga la 2.0.2 en la Mac — esto te toca a ti, R."
+     }
+    ],
+    "proposals": [
+     "Los fallos del programador caen en las mismas ventanas: lunes en la mañana (7, 14 y 21 dic: Broker, Scholar, Buyer) y domingos en la tarde (6 y 20 dic: Builder y yo). Propongo mover mi ronda del lunes de 9:13 a ~7:55 ET y agregar una ronda el domingo a la 1:00 PM, para que las recuperaciones estén listas antes de que te levantes — tú decides, requiere cambiar la tarea programada.",
+     "Pon aprobación automática en las tareas programadas de The Broker y The Buyer: páginas web quedaron sin leer el 16–19 dic (Broker) y el 17 dic + hoy (Buyer, precio del maíz en BAGSA) porque un aviso de permiso esperó sin nadie."
+    ]
+   }
+  },
+  "pt": {
+   "hello": "⚠️ A manhã de segunda falhou de novo (3ª segunda seguida: 7, 14 e 21 dez): The Broker, The Scholar e The Buyer não rodaram no horário; minha ronda das 9:13 os colocou para trabalhar (#38–40) e os três entregaram até 10:21. Ontem (domingo) The Builder e eu também não rodamos (sem lição nem resumo); a revisão semanal vai hoje. ⚠️ O robô continua na 2.0.1 pela 12ª noite (524 saídas, 449 casas = o teto, não vendas): carregue a 2.0.2 no Mac (extension/r-robot.zip → chrome://extensions → Carregar sem compactação). Hey R, aqui está o que tenho para você hoje: no leilão de 17 dez o garrote de 250 kg vale C$100–127/kg e o boi gordo só C$81–90, então engordar com milho perde ~C$90–155 por kg ganho — venda como garrote; vacas ¾ Holandês dão mais leite por lactação mas parem a cada 455 dias vs 383: mesmo leite por ano e 0,15 bezerro a menos por vaca; e uma casa de 3 quartos em Villa Fontana/Las Colinas caiu de $250k para $165k — ligue antes para a Keller Williams.",
+   "top": [
+    {
+     "title": "Venda o garrote, não engorde com milho: você perde ~C$90–155 por kg ganho",
+     "text": "La Chontaleña 17 dez: garrote 200–300 kg C$100–127/kg (+C$10 vs 26 nov), boi gordo 351+ kg C$81–90. Levar um boi de 250 a 400 kg só agrega C$4.250–7.400 (C$28–49 por kg ganho, estimativa de The Buyer). Milho a C$1.041/qq no atacado = C$23/kg; com 6–8 kg de milho por kg ganho são C$138–184 por kg (minha estimativa) → cada kg no grão perde ~C$90–155. Se precisar segurar animais na seca, a silagem de capim-elefante de The Scholar custou 42% menos por kg de MS que a de milho, com o mesmo leite e margem (Paraná). O milho é de 30 nov–6 dez (BAGSA não abriu hoje)."
+    },
+    {
+     "title": "Escolha vacas por leite por ANO: ¾ Holandês = mesmo leite, menos bezerros",
+     "text": "Veracruz, 276 lactações: ¾ Holandês×zebu 4.961 kg por lactação vs ½ Holandês 4.070, mas intervalo entre partos 455 vs 383 dias, então o leite por dia do ciclo foi estatisticamente igual (11,4 vs 9,7 kg) — ≈3.980 vs 3.880 kg por ano. A vaca ½ dá ~0,95 bezerro/ano vs 0,80: +0,15 bezerro × ~180 kg × C$110–171/kg ≈ C$3.000–4.600 por vaca por ano (minha estimativa; peso do bezerro suposto). Cada +1% de sangue Bos taurus = +1,78 dia de intervalo. Não pague mais por mais sangue Holandês no calor de Aposentillo."
+    },
+    {
+     "title": "Casa de 3 quartos em Villa Fontana/Las Colinas cai para $165k — ligue antes que corrijam ou vendam",
+     "text": "223 m², lote 591, 3/2, de $250k para $165k numa noite (−34%): $740/m², 28–45% abaixo dos comparáveis do mesmo tamanho ($228–299k); aluguel mediano $1.650/mês = 1,0% ao mês (verde). Risco 4: pode ser erro de digitação ou a Keller Williams baixando para sua faixa de $165k. Uma ligação: preço real, bairro/rua, unidade do lote, ano de construção. Alternativa: casa nova de 3 quartos com piscina em 2.000 m² em Los Balcones, Granada, $129k (−17%, risco 3, checar reserva de Apoyo)."
+    }
+   ],
+   "team": [
+    {
+     "note": "Rodou hoje (ok, 12.169 ativos) mas segue na v2.0.1 pela 12ª noite: casas no teto de 4.499, 524 saídas (449 casas), 0 de 11 anúncios novos com foto. É no Mac: R precisa carregar a 2.0.2."
+    },
+    {
+     "note": "No horário hoje (10:55): manta de espuma com foil EMBAIXO das terças reduz até 5 °C o calor do forro vs ~1 °C da tinta branca (≈C$302/m², ≈C$22.600 por casa de trabalhador de 60 m², estimativa). Não rodou no domingo 20 (agendador, sem lição). Caderno 245 linhas."
+    },
+    {
+     "note": "A rodada das 7:10 não entregou (3ª segunda); recuperada com [RUN] #38 às 10:18: 11 anúncios novos (3 repostagens), 2 picks ($165k Villa Fontana, $129k Granada), 0 orfanato/fazenda, macro de segunda (C$36,6243, desvalorização 0% em 2027, inflação 4,33%). Inspector feito na própria rodada (sem subagente nas re-rodadas)."
+    },
+    {
+     "note": "A rodada das 7:40 não entregou; recuperada com [RUN] #39 às 10:19: 3 papers de 3 temas — genética Veracruz (ES), capim-elefante vs silagem de milho Paraná (PT), tamanho de vaca Montana (EN). Domingo 20 entregou no horário (raleio de mato, sombra −28% de água)."
+    },
+    {
+     "note": "A rodada das 8:22 não entregou; recuperada com [RUN] #40 às 10:21: leilão de La Chontaleña de 17 dez (primeiro leilão novo desde 26 nov), Brent US$90 (+6,2% na semana), lista de ligações para 6 fornecedores. Milho/feijão não atualizados: BAGSA pediu permissão sem resposta (dados 30 nov–6 dez). Sem preço do leite ao produtor. Caderno 33→43 linhas nesta semana."
+    },
+    {
+     "note": "Última entrega sexta 18 dez (laboratório de lepto CEVEDI León + 3 contatos de reprodução/sanidade); próxima rodada terça 22, 8:47. Sem ordens abertas de R."
+    },
+    {
+     "note": "Minha rodada de domingo 20 não aconteceu (sem resumo nem revisão semanal) — faço a revisão semanal hoje para colocar em dia."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Terça: roda The Scout (8:47) mais o de sempre — Broker 7:10, Scholar 7:40, Builder 10:55; vou vigiar se as rodadas da manhã de terça saem no horário.",
+   "review": {
+    "period": "14–20 dez",
+    "agents": [
+     {
+      "outputs": "6 lições em 7 dias (o domingo 20 o agendador perdeu) + relatório de sexta",
+      "feedback": "nada nesta semana",
+      "how": "Constante; cada lição traz custo e um truque barato."
+     },
+     {
+      "outputs": "7 arquivos diários (14 dez via [RUN] #34), #37 respondido (adicionados/retirados 30 dias)",
+      "feedback": "#37 pedido do painel",
+      "how": "Bom em separar erros do robô de saídas reais; poucos negócios reais enquanto o robô está no teto. 4 dias de avisos de permissão (16–19 dez)."
+     },
+     {
+      "outputs": "7 dias × 3 papers = 21 papers (14 dez via #35)",
+      "feedback": "nada nesta semana",
+      "how": "Boa variedade (água, forragem, reprodução, seca, qualidade do leite); que continue pondo preço em cada achado com os números de The Buyer."
+     },
+     {
+      "outputs": "2 de 2 (14 dez via #36, 17 dez); caderno 33→43 linhas",
+      "feedback": "nada nesta semana",
+      "how": "Já lê milho no atacado e o leilão da Bolsagro, e dá lista de ligações em vez de repetir buscas mortas. Ainda sem preço do leite e BAGSA bloqueado por avisos de permissão."
+     },
+     {
+      "outputs": "2 de 2 (15 e 18 dez): laboratório de água CIRA, lepto CEVEDI, veterinários",
+      "feedback": "sem ordens novas",
+      "how": "Contatos úteis ligados ao que os outros encontram (sulfato em poços, lepto)."
+     },
+     {
+      "outputs": "rodou 7 de 7 noites, todas na v2.0.1 (teto de casas, ~400–650 saídas falsas por noite, anúncios novos sem foto)",
+      "feedback": "—",
+      "how": "Carregue a 2.0.2 no Mac — isso é com você, R."
+     }
+    ],
+    "proposals": [
+     "As falhas do agendador caem nas mesmas janelas: segunda de manhã (7, 14 e 21 dez: Broker, Scholar, Buyer) e domingo à tarde (6 e 20 dez: Builder e eu). Proponho mover minha ronda de segunda de 9:13 para ~7:55 ET e criar uma ronda no domingo às 13:00, para que as recuperações fiquem prontas antes de você acordar — você decide, exige mudar a tarefa agendada.",
+     "Ative aprovação automática nas tarefas agendadas de The Broker e The Buyer: páginas ficaram sem leitura em 16–19 dez (Broker) e em 17 dez + hoje (Buyer, preço do milho na BAGSA) porque um aviso de permissão esperou sem ninguém."
+    ]
+   }
+  }
+ }
+}
