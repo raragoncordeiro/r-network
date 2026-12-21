@@ -21,6 +21,7 @@
 - Futures when Brownfield fails: profarmer.com "After the Bell" and gx94radio.com closing prices. Compare the same contract month only.
 - When the source/market of an item changes, set prev_usd_kg from the NEW source or null: the app turns it into a % badge.
 - Encuentra24 "alimentos" category: only silage at C$160 (Carazo, unit and date not given). Old milk prices that resurface: VosTV and Confidencial, Feb 2024 (C$16.50–18/L) — not current.
+- 2026-12-21: Bolsagro ganado opened after a WebSearch surfaced the URL (again): La Chontaleña 17 dic posted (3 and 10 dic never posted). bagsa.net + Brownfield Dec 11 refused (permission timeout). ProFarmer 'After the Bell' archive pages give year-ago closes (e.g. 19 dic 2025) for chg_y. EnergyNow weekly oil wrap gives Brent settle + weekly %. Chief 17 dic: for unpublished items use `call_list` in prices.json instead of re-searching.
 ## Supplier directory (businesses only)
 - GuiagroNicaragua, Ciudad Sandino — granos y harinas (maíz, sorgo, soya, harina de soya, maní). WhatsApp (505) 8379-4267, ventas@guiagronicaragua.com
 - Disagro Nicaragua — sal mineralizada 4/6/8%. +505 2249-1640
