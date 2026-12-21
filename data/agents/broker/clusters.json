@@ -1,25 +1,25 @@
 {
- "date": "2026-12-20",
- "market_updated": "2026-12-21T08:44:15.745Z",
+ "date": "2026-12-19",
+ "market_updated": "2026-12-20T08:44:01.086Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
-   "with_m2": 120,
+   "with_m2": 121,
    "clusters": 14,
    "extra_copies": 24,
-   "dup_share_pct": 20.0
+   "dup_share_pct": 19.8
   },
   "casas": {
-   "with_m2": 3774,
-   "clusters": 471,
-   "extra_copies": 1690,
-   "dup_share_pct": 44.8
+   "with_m2": 3797,
+   "clusters": 482,
+   "extra_copies": 1697,
+   "dup_share_pct": 44.7
   },
   "comercial": {
-   "with_m2": 339,
+   "with_m2": 342,
    "clusters": 32,
    "extra_copies": 47,
-   "dup_share_pct": 13.9
+   "dup_share_pct": 13.7
   },
   "edificios": {
    "with_m2": 94,
@@ -28,10 +28,10 @@
    "dup_share_pct": 3.2
   },
   "fincas": {
-   "with_m2": 257,
+   "with_m2": 261,
    "clusters": 24,
    "extra_copies": 37,
-   "dup_share_pct": 14.4
+   "dup_share_pct": 14.2
   },
   "islas": {
    "with_m2": 18,
@@ -40,10 +40,10 @@
    "dup_share_pct": 11.1
   },
   "negocios": {
-   "with_m2": 39,
+   "with_m2": 40,
    "clusters": 3,
    "extra_copies": 3,
-   "dup_share_pct": 7.7
+   "dup_share_pct": 7.5
   },
   "oficinas": {
    "with_m2": 49,
@@ -58,35 +58,66 @@
    "dup_share_pct": 16.2
   },
   "renta_aptos": {
-   "with_m2": 197,
+   "with_m2": 196,
    "clusters": 24,
    "extra_copies": 131,
-   "dup_share_pct": 66.5
+   "dup_share_pct": 66.8
   },
   "renta_casas": {
-   "with_m2": 1396,
-   "clusters": 155,
-   "extra_copies": 1087,
-   "dup_share_pct": 77.9
+   "with_m2": 1408,
+   "clusters": 156,
+   "extra_copies": 1096,
+   "dup_share_pct": 77.8
   },
   "renta_local": {
-   "with_m2": 806,
-   "clusters": 142,
-   "extra_copies": 398,
-   "dup_share_pct": 49.4
+   "with_m2": 823,
+   "clusters": 143,
+   "extra_copies": 404,
+   "dup_share_pct": 49.1
   },
   "renta_ofic": {
-   "with_m2": 316,
+   "with_m2": 319,
    "clusters": 55,
-   "extra_copies": 137,
-   "dup_share_pct": 43.4
+   "extra_copies": 139,
+   "dup_share_pct": 43.6
   },
   "terrenos": {
-   "with_m2": 1840,
-   "clusters": 222,
-   "extra_copies": 478,
-   "dup_share_pct": 26.0
+   "with_m2": 1860,
+   "clusters": 223,
+   "extra_copies": 479,
+   "dup_share_pct": 25.8
   }
  },
- "picks": []
+ "picks": [
+  {
+   "id": "32881992",
+   "section": "orphanage",
+   "loc": "Ciudad Managua",
+   "price": 84000,
+   "m2": 259.24,
+   "bd": 5,
+   "ba": 2,
+   "sel": "Elio Antonio Perez Molina",
+   "exact_copies": [],
+   "near_same_loc": [
+    {
+     "id": "32928843",
+     "price": 93000,
+     "m2": 252,
+     "bd": 5,
+     "ba": 2,
+     "loc": "Ciudad Managua",
+     "sel": "kwNicaragua (MIFIC-UCBR-PJ-N 0027-2023)",
+     "same_loc": true,
+     "fs": "2026-11-30"
+    }
+   ],
+   "near_other_loc": 0,
+   "cluster_price_range": [
+    84000,
+    93000
+   ],
+   "is_cheapest_copy": true
+  }
+ ]
 }
