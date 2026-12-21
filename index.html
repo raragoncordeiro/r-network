@@ -304,6 +304,8 @@ body:not(.tbot) #tbotApp{display:none!important}
 .tb-yes{background:var(--ok);color:#000}.tb-no{background:var(--card);color:var(--txt);border:1px solid var(--line)!important}
 .tb-set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:13px}.tb-set>div{flex:1;min-width:0}
 .tb-hint{color:#7fb3ff!important;margin-top:2px}.tb-guide summary{cursor:pointer;font-size:14px}.tb-guide ol{margin:6px 0 8px 18px;padding:0}.tb-guide li{margin:3px 0}
+.tb-bar{height:6px;border-radius:3px;background:var(--line);margin:6px 0;overflow:hidden}.tb-bar i{display:block;height:100%;background:#22c55e}
+.tb-hind{margin-top:10px;padding:10px;border-radius:10px;border:1px dashed var(--mut);font-size:13px;line-height:1.45}.tb-hind small{color:var(--mut)}
 .tb-sub{font-weight:700;font-size:13px;margin:10px 0 4px}.tb-chips{display:flex;flex-wrap:wrap;gap:5px}
 .tb-chip{font-size:12px;padding:3px 8px;border-radius:999px;font-weight:600}.tb-chip small{opacity:.7;font-weight:500}
 .tb-chip.b{background:color-mix(in srgb,#3b82f6 22%,transparent)}.tb-chip.r{background:color-mix(in srgb,#ef4444 22%,transparent)}
@@ -935,7 +937,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-1';
+  const APP_VER = '2026-12-21-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5618,6 +5620,72 @@ function testBox(){
     ${row('Trades/día', num(b.trades_per_day, 1), num(t.trades_per_day, 1), t.trades_per_day <= b.trades_per_day)}${row('Costos', usd(b.costs), usd(t.costs), t.costs <= b.costs)}
     ${row('Bloques que mejora', '', t.fold_win_pct + '%', t.fold_win_pct >= 60)}</table></div>`;
 }
+
+function optLabel(k){ for (const [, items] of SETG) for (const [kk, lab] of items) if (kk === k) return TR(lab); return k.split('.')[1]; }
+async function startOpt(){
+  if (!confirm(T3('¿Correr el optimizador? Prueba ~60 combinaciones en los últimos 180 días (30–60 min en el servidor). No cambia nada hasta que tú apliques.',
+    'Run the optimizer? It tests ~60 combinations on the last 180 days (30–60 min on the server). Nothing changes until you apply.',
+    'Rodar o otimizador? Testa ~60 combinações nos últimos 180 dias (30–60 min no servidor). Nada muda até você aplicar.'))) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/optimize?token=' + encodeURIComponent(c.token), {method: 'POST'}); const j = await r.json();
+    if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); S = null; load(); } catch(e) { alert(e.message); }
+}
+async function applyOpt(){
+  const J = S.optimizer, ch = (J.winner || {}).changes || {};
+  const warn = J.recommended ? '' : T3('⚠️ NO está recomendado: no ganó en los días de validación. ', '⚠️ NOT recommended: it did not win on the validation days. ', '⚠️ NÃO recomendado: não ganhou nos dias de validação. ');
+  if (!confirm(warn + T3('¿Aplicar estos cambios al bot?', 'Apply these changes to the bot?', 'Aplicar estas mudanças ao bot?'))) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes: ch})});
+    const j = await r.json(); if (!j.ok) { alert('❌ ' + (j.errors || []).join('\n')); return; }
+    alert('✅ ' + T3('Aplicado desde el próximo ciclo de 5 min.', 'Applied from the next 5-min cycle.', 'Aplicado a partir do próximo ciclo de 5 min.')); SETS = null; S = null; load(); } catch(e) { alert(e.message); }
+}
+function optBox(){
+  const J = S.optimizer;
+  let h = `<div class="tb-card" data-notr><h3>🤖 ${T3('Optimizar', 'Optimize', 'Otimizar')}</h3>
+    <div class="tb-mu">${T3('Busca la mejor combinación de ajustes y solo la recomienda si también gana en días que nunca vio. Corre solo cada noche; o tócalo ahora.',
+      'Searches for the best settings combination and only recommends it if it also wins on days it never saw. Runs by itself every night, or tap it now.',
+      'Busca a melhor combinação de ajustes e só recomenda se também ganhar em dias que nunca viu. Roda sozinho toda noite, ou toque agora.')}</div>`;
+  const running = J && J.status === 'running';
+  if (running) {
+    const st = {data: T3('actualizando datos', 'updating data', 'atualizando dados'), models: T3('ajustando modelos', 'fitting models', 'ajustando modelos'),
+      search: T3('probando', 'testing', 'testando')}[J.step] || '…';
+    h += `<div class="tb-mu" style="margin-top:6px">⏳ ${st}${J.total ? ` ${J.done}/${J.total}` : ''} · ${T3('empezó', 'started', 'começou')} ${hm(J.started)}</div>`;
+    if (J.total) h += `<div class="tb-bar"><i style="width:${Math.round(100 * J.done / J.total)}%"></i></div>`;
+  }
+  if (J && J.status === 'error') h += `<div class="tb-alert">${esc(J.error)}</div>`;
+  if (J && J.status === 'done' && J.winner) {
+    const V = {recommended: ['ok', T3('✅ Recomendado: gana también en días que nunca vio', '✅ Recommended: it also wins on days it never saw', '✅ Recomendado: ganha também em dias que nunca viu')],
+      none: ['ok', T3('Tu configuración actual sigue siendo la mejor', 'Your current settings are still the best', 'Sua configuração atual continua a melhor')],
+      failed_holdout: ['no', T3('❌ Se veía mejor, pero perdió en los días que no vio. No aplicar.', "❌ Looked better, but lost on the days it didn't see. Don't apply.", '❌ Parecia melhor, mas perdeu nos dias que não viu. Não aplicar.')],
+      still_losing: ['no', T3('⚠️ Mejor que lo actual, pero sigue perdiendo dinero', '⚠️ Better than current, but still loses money', '⚠️ Melhor que o atual, mas ainda perde dinheiro')],
+      luck: ['no', T3('⚠️ Probablemente suerte (de muchas pruebas, alguna sale bien por azar)', '⚠️ Probably luck (out of many tries, one wins by chance)', '⚠️ Provavelmente sorte (de muitos testes, algum sai bem por acaso)')]}[J.verdict] || ['no', J.verdict];
+    const W = J.winner, C = J.current;
+    const cell = (x, good) => `<td class="${good == null ? '' : good ? 'tb-up' : 'tb-dn'}">${usd(x.net_pnl)}<br><small class="tb-mu">S ${num(x.sharpe_annual, 1)} · ${x.trades} tr</small></td>`;
+    const rowT = (lab, k) => `<tr><td>${lab}</td>${cell(C[k], null)}${cell(W[k], W[k].net_pnl > C[k].net_pnl)}</tr>`;
+    h += `<div class="tb-rd-all ${V[0]}" style="margin-top:8px">${V[1]}</div>`;
+    h += `<div class="tb-mu">${T3('Probó', 'Tested', 'Testou')} ${J.tested} ${T3('combinaciones', 'combinations', 'combinações')} · ${esc(J.period || '')} · ${J.n_syms || ''} tickers · ${T3('terminó', 'finished', 'terminou')} ${esc((J.finished || '').slice(5, 16).replace('T', ' '))}</div>`;
+    h += `<table class="tb-t"><tr><th></th><th>${T3('Actual', 'Current', 'Atual')}</th><th>${T3('Recomendado', 'Recommended', 'Recomendado')}</th></tr>
+      ${rowT(`🔎 ${T3('Búsqueda', 'Search', 'Busca')}<br><small class="tb-mu">${J.search_days} ${T3('días', 'days', 'dias')}</small>`, 'search')}
+      ${rowT(`🧪 <b>${T3('Validación', 'Validation', 'Validação')}</b><br><small class="tb-mu">${J.holdout_days} ${T3('días nunca vistos', 'unseen days', 'dias nunca vistos')}</small>`, 'holdout')}
+      ${rowT(`📅 ${T3('Hoy', 'Today', 'Hoje')}<br><small class="tb-mu">${esc(J.today || '')}</small>`, 'today')}</table>`;
+    if (J.dsr_pct != null) h += `<div class="tb-mu">${T3('Probabilidad de que no sea suerte', 'Probability it is not luck', 'Probabilidade de não ser sorte')} (Deflated Sharpe): <b>${num(J.dsr_pct, 0)}%</b> ${T3('(necesita ≥ 50%)', '(needs ≥ 50%)', '(precisa ≥ 50%)')}</div>`;
+    const ch = Object.entries(W.changes || {});
+    if (ch.length) {
+      h += `<div class="tb-sub">${T3('Cambios propuestos', 'Proposed changes', 'Mudanças propostas')}</div>` + ch.map(([k, v]) =>
+        `<div class="tb-li"><b>${esc(optLabel(k))}</b> ${esc(fmtSet(SETS && SETS[k] ? SETS[k].value : '?'))} → <b>${esc(fmtSet(v))}</b></div>`).join('');
+      h += `<button class="${J.recommended ? 'tb-yes' : 'tb-no'}" id="tbOptApply" style="width:100%;margin-top:8px;padding:11px;border-radius:10px;border:none;font-weight:700">✅ ${T3('Aplicar recomendación', 'Apply recommendation', 'Aplicar recomendação')}</button>`;
+    }
+    const Hn = J.hindsight;
+    if (Hn) h += `<div class="tb-hind"><b>🔍 ${T3('Retrospectivo de hoy', 'Today in hindsight', 'Retrospectivo de hoje')}</b><br>
+      ${T3('Con la mejor combinación elegida <i>después</i> de ver el día', 'With the best combination chosen <i>after</i> seeing the day', 'Com a melhor combinação escolhida <i>depois</i> de ver o dia')}: <b class="${cls(Hn.today.net_pnl)}">${usd(Hn.today.net_pnl)}</b> (${Hn.today.trades} trades) ·
+      ${T3('con lo actual', 'with current', 'com o atual')}: <b class="${cls(C.today.net_pnl)}">${usd(C.today.net_pnl)}</b><br>
+      <small>${T3('Solo describe el pasado: elegir el mejor después de ver el día siempre "gana". No predice mañana; por eso no se aplica solo.',
+        'It only describes the past: picking the best after seeing the day always "wins". It does not predict tomorrow, so it is never applied by itself.',
+        'Só descreve o passado: escolher o melhor depois de ver o dia sempre "ganha". Não prevê amanhã; por isso não se aplica sozinho.')}</small></div>`;
+  }
+  h += `<button class="tb-no" id="tbOptRun" style="width:100%;margin-top:8px;padding:11px;border-radius:10px;border:none;font-weight:700" ${running ? 'disabled' : ''}>🤖 ${T3('Optimizar ahora', 'Optimize now', 'Otimizar agora')}</button></div>`;
+  return h;
+}
 function tabSet(){
   if (SETERR) return `<div class="tb-alert">${esc(SETERR)} — ${TR('Actualiza el servidor (rbot-intraday v4) para cambiar ajustes desde la app.')}</div>`;
   if (!SETS) { loadSettings(); return '<div class="tb-mu" style="padding:20px;text-align:center">…</div>'; }
@@ -5626,6 +5694,7 @@ function tabSet(){
    'Change a value, then: <b>🧪 Test first</b> (backtest of the last 180 days vs. current) or <b>✅ Apply</b> (from the next 5-min cycle; open positions keep their stop).',
    'Mude um valor e depois: <b>🧪 Testar</b> (backtest dos últimos 180 dias vs. o atual) ou <b>✅ Aplicar</b> (a partir do próximo ciclo de 5 min; posições abertas mantêm o stop).')}</div></div>`;
   h += `<details class="tb-card tb-guide" data-notr ${localStorage.getItem('tb.guide') ? '' : 'open'}><summary><b>❓ ${T3('Cómo usar esto', 'How to use this', 'Como usar isto')}</b></summary><div class="tb-mu">${T3(...GUIDE)}</div></details>`;
+  h += optBox();
   h += testBox();
   h += SETG.map(([title, items]) => `<div class="tb-card"><h3>${esc(title)}</h3>${items.map(setField).join('')}</div>`).join('');
   h += `<div class="tb-setbar"><button class="tb-no" id="tbSetReset" ${n ? '' : 'disabled'}>↺</button><button class="tb-no" id="tbSetTest" data-notr ${n ? '' : 'disabled'}>🧪 ${T3('Probar', 'Test first', 'Testar')} (${n})</button><button class="tb-yes" id="tbSetApply" data-notr ${n ? '' : 'disabled'}>✅ ${T3('Aplicar', 'Apply', 'Aplicar')} (${n})</button></div>`;
@@ -5644,6 +5713,8 @@ function bindSet(box){
   });
   box.querySelectorAll('.tb-guide').forEach(d => d.ontoggle = () => { try { d.open ? localStorage.removeItem('tb.guide') : localStorage.setItem('tb.guide', '1'); } catch(e) {} });
   if ($('tbUniRe')) $('tbUniRe').onclick = rebuildUni;
+  if ($('tbOptRun')) $('tbOptRun').onclick = startOpt;
+  if ($('tbOptApply')) $('tbOptApply').onclick = applyOpt;
   if ($('tbSetReset')) $('tbSetReset').onclick = () => { DIRTY = {}; render(); };
   if ($('tbSetTest')) $('tbSetTest').onclick = () => postSettings('test');
   if ($('tbSetApply')) $('tbSetApply').onclick = () => postSettings('settings', '¿Aplicar estos cambios al bot ahora?');
@@ -5722,7 +5793,8 @@ window.tbotRender = () => {
   render(); load();
   if (!timer) timer = setInterval(() => { if (document.body.classList.contains('tbot') && !document.hidden) load(); }, 60000);
   if (!window.tbFast) window.tbFast = setInterval(() => { const J = S && S.settings && S.settings.test_job;
-    if (J && J.status === 'running' && document.body.classList.contains('tbot') && !document.hidden) load(); }, 15000);
+    const O = S && S.optimizer, U = S && S.universe && S.universe.job;
+    if (((J && J.status === 'running') || (O && O.status === 'running') || (U && U.status === 'running')) && document.body.classList.contains('tbot') && !document.hidden) load(); }, 15000);
 };
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('tbot')) load(); });
 if (document.body.classList.contains('tbot')) window.tbotRender();
