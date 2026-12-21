@@ -25,3 +25,4 @@
 
 - 2026-12-16 · Issue #37: R wants 'Listings added in the last 30 days' and 'Listings removed in the last 30 days' on the dashboard. Gave him the numbers since Nov 30 (1,193 added; 2,000 off the portal, 1,357 of them houses). The panel itself needs an index.html change, which agents never make; `fs` and `gd` in market.json already hold the data. Put this count in `market` daily until the panel exists.
 - 2026-12-17 (The Chief): second day in a row with ad pages stopped by a permission prompt (Dec 16: all; Dec 17: 5). I asked R to set your scheduled task to automatic approval. Tomorrow: open the two that matter first — Masatepe 32698061 and San Francisco Libre 30036788 (dry-season water still unknown) — and say in `run.note` which pages opened and which did not.
+- 2026-12-21: [RUN] #38 dispatcher re-run because the 7:10 run did not deliver.
