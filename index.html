@@ -306,6 +306,8 @@ body:not(.tbot) #tbotApp{display:none!important}
 .tb-hint{color:#7fb3ff!important;margin-top:2px}.tb-guide summary{cursor:pointer;font-size:14px}.tb-guide ol{margin:6px 0 8px 18px;padding:0}.tb-guide li{margin:3px 0}
 .tb-bar{height:6px;border-radius:3px;background:var(--line);margin:6px 0;overflow:hidden}.tb-bar i{display:block;height:100%;background:#22c55e}
 .tb-hind{margin-top:10px;padding:10px;border-radius:10px;border:1px dashed var(--mut);font-size:13px;line-height:1.45}.tb-hind small{color:var(--mut)}
+.tb-mrow{display:grid;grid-template-columns:42px 1fr 70px 70px;gap:6px;align-items:center;font-size:12px;margin:2px 0}
+.tb-mbar{position:relative;height:10px;background:var(--line);border-radius:3px}.tb-mbar i{position:absolute;top:0;height:100%;border-radius:3px}.tb-mbar i.up{background:#22c55e}.tb-mbar i.dn{background:#ef4444}
 .tb-sub{font-weight:700;font-size:13px;margin:10px 0 4px}.tb-chips{display:flex;flex-wrap:wrap;gap:5px}
 .tb-chip{font-size:12px;padding:3px 8px;border-radius:999px;font-weight:600}.tb-chip small{opacity:.7;font-weight:500}
 .tb-chip.b{background:color-mix(in srgb,#3b82f6 22%,transparent)}.tb-chip.r{background:color-mix(in srgb,#ef4444 22%,transparent)}
@@ -937,7 +939,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-2';
+  const APP_VER = '2026-12-21-3';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5108,6 +5110,14 @@ Object.assign(I18N_EXACT, {
 '1.0 = se mueve igual que el mercado; 2.0 = el doble':['1.0 = moves like the market; 2.0 = twice as much','1.0 = se move igual ao mercado; 2.0 = o dobro'],
 'Más alto = más líquido, menos costos':['Higher = more liquid, lower costs','Mais alto = mais líquido, menos custos'],'El servidor tiene 1 CPU: 20 es un buen tope':['The server has 1 CPU: 20 is a good cap','O servidor tem 1 CPU: 20 é um bom teto'],
 });
+Object.assign(I18N_EXACT, {
+'Puts activados':['Puts on','Puts ativados'],'Prima por trade (% capital)':['Premium per trade (% capital)','Prêmio por trade (% capital)'],'Es lo máximo que puede perder ese trade':['The most that trade can lose','O máximo que esse trade pode perder'],
+'Máx. puts abiertos':['Max open puts','Máx. puts abertos'],'Primas totales máx. (% capital)':['Max total premiums (% capital)','Prêmios totais máx. (% capital)'],'Delta objetivo':['Target delta','Delta alvo'],
+'0.40 = un poco fuera del dinero':['0.40 = slightly out of the money','0.40 = um pouco fora do dinheiro'],'Vencimiento mín. (días)':['Min expiration (days)','Vencimento mín. (dias)'],'Vencimiento máx. (días)':['Max expiration (days)','Vencimento máx. (dias)'],
+'Stop (% de la prima)':['Stop (% of premium)','Stop (% do prêmio)'],'Objetivo (% de ganancia)':['Target (% gain)','Alvo (% de ganho)'],'Vender cuando falten (días)':['Sell when days left','Vender quando faltarem (dias)'],
+'Máx. días hábiles':['Max trading days','Máx. dias úteis'],'RSI mínimo':['Min RSI','RSI mínimo'],'No compra si ya está sobrevendida':["Won't buy if already oversold",'Não compra se já estiver sobrevendida'],
+'Exigir mercado débil':['Require weak market','Exigir mercado fraco'],'SPY bajo su EMA50 o la acción 5% más débil':['SPY below its EMA50 or the stock 5% weaker','SPY abaixo da EMA50 ou a ação 5% mais fraca'],
+});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -5493,6 +5503,10 @@ const SETG = [
     ['risk.max_short_usd', 'Tope total de cortos ($)', ''], ['risk.max_correlated_pct', 'Máx. correlacionado (%)', ''], ['risk.max_book_es_pct', 'ES máx. del libro (%)', ''],
     ['risk.daily_loss_limit_pct', 'Pérdida diaria máx. (%)', ''], ['risk.allow_shorts', 'Permitir cortos', '']]],
   ['Tickers', [['tickers.symbols', '🔵 Blue chips', 'Separados por coma'], ['strategy.exclude', 'Excluir tickers', 'Separados por coma']]],
+  ['🔻 Puts', [['puts.enabled', 'Puts activados', ''], ['puts.risk_pct', 'Prima por trade (% capital)', 'Es lo máximo que puede perder ese trade'],
+    ['puts.max_positions', 'Máx. puts abiertos', ''], ['puts.max_total_pct', 'Primas totales máx. (% capital)', ''], ['puts.target_delta', 'Delta objetivo', '0.40 = un poco fuera del dinero'],
+    ['puts.dte_min', 'Vencimiento mín. (días)', ''], ['puts.dte_max', 'Vencimiento máx. (días)', ''], ['puts.stop_pct', 'Stop (% de la prima)', ''], ['puts.target_pct', 'Objetivo (% de ganancia)', ''],
+    ['puts.exit_dte', 'Vender cuando falten (días)', ''], ['puts.max_hold_days', 'Máx. días hábiles', ''], ['puts.rsi_min', 'RSI mínimo', 'No compra si ya está sobrevendida'], ['puts.market_filter', 'Exigir mercado débil', 'SPY bajo su EMA50 o la acción 5% más débil']]],
   ['🌐 Universo (🔴 Nasdaq-100 + Russell 2000)', [['universe.mode', 'Qué opera', ''], ['universe.min_beta', 'Beta mínima 🔴', '1.0 = se mueve igual que el mercado; 2.0 = el doble'],
     ['universe.min_dollar_vol_m', 'Volumen diario mín. 🔴 ($M)', 'Más alto = más líquido, menos costos'], ['universe.min_price', 'Precio mínimo 🔴 ($)', ''],
     ['universe.max_risky', 'Máx. nombres 🔴', 'El servidor tiene 1 CPU: 20 es un buen tope'], ['universe.include_ndx', 'Buscar en Nasdaq-100', ''], ['universe.include_r2k', 'Buscar en Russell 2000', '']]],
@@ -5720,6 +5734,88 @@ function bindSet(box){
   if ($('tbSetApply')) $('tbSetApply').onclick = () => postSettings('settings', '¿Aplicar estos cambios al bot ahora?');
 }
 
+
+async function runPutsBT(){
+  if (!confirm(T3('¿Correr el backtest de puts con precios reales de opciones desde feb 2024? Tarda ~10–30 min en el servidor.',
+    'Run the puts backtest on real option prices since Feb 2024? Takes ~10–30 min on the server.',
+    'Rodar o backtest de puts com preços reais de opções desde fev 2024? Leva ~10–30 min no servidor.'))) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/putsbt?token=' + encodeURIComponent(c.token), {method: 'POST'}); const j = await r.json();
+    if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); S = null; load(); } catch(e) { alert(e.message); }
+}
+async function togglePuts(on){
+  if (on && !confirm(T3('¿Activar los puts? El bot comprará puts (paper) cuando vea tendencia bajista.', 'Turn puts on? The bot will buy puts (paper) when it sees a downtrend.', 'Ativar os puts? O bot comprará puts (paper) quando vir tendência de baixa.'))) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes: {'puts.enabled': on}})});
+    const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); SETS = null; S = null; load(); } catch(e) { alert(e.message); }
+}
+const PWHY = {no_downtrend: ['sin tendencia bajista', 'no downtrend', 'sem tendência de baixa'], ema50_not_falling: ['EMA50 no baja', 'EMA50 not falling', 'EMA50 não cai'],
+  no_fresh_break: ['sin ruptura nueva', 'no fresh break', 'sem rompimento novo'], oversold: ['ya sobrevendida', 'already oversold', 'já sobrevendida'],
+  market_not_weak: ['mercado no está débil', 'market not weak', 'mercado não está fraco'], short_history: ['poco historial', 'short history', 'pouco histórico'], ok: ['✅ señal', '✅ signal', '✅ sinal']};
+function tabPuts(){
+  const P = S.puts || {};
+  if (P.error || !P.params) return `<div class="tb-alert" data-notr>${esc(P.error || '')} ${T3('Actualiza el servidor (rbot-intraday v7) para usar puts.', 'Update the server (rbot-intraday v7) to use puts.', 'Atualize o servidor (rbot-intraday v7) para usar puts.')}</div>`;
+  const on = P.params.enabled, B = P.backtest, lvl = P.options_level;
+  let h = `<div class="tb-card" data-notr><h3>🔻 Puts <span class="tb-badge">${T3('solo puts · cero calls', 'puts only · zero calls', 'só puts · zero calls')}</span></h3>
+    <div class="tb-mu">${T3('Cuando una acción está en tendencia bajista confirmada, el bot compra un put (21–45 días, delta ~0.40). Lo máximo que puede perder un trade es la prima, y el stop lo corta a la mitad.',
+      'When a stock is in a confirmed downtrend, the bot buys a put (21–45 days, delta ~0.40). The most a trade can lose is the premium, and the stop cuts that in half.',
+      'Quando uma ação está em tendência de baixa confirmada, o bot compra um put (21–45 dias, delta ~0.40). O máximo que um trade pode perder é o prêmio, e o stop corta pela metade.')}</div>
+    <div class="tb-rd-all ${on ? 'ok' : 'no'}">${on ? T3('🟢 Activado', '🟢 On', '🟢 Ativado') : T3('⚪ Apagado', '⚪ Off', '⚪ Desligado')}</div>
+    ${lvl && lvl.trading != null && lvl.trading < 2 ? `<div class="tb-alert">${T3('Tu cuenta tiene nivel de opciones', 'Your account options level is', 'Sua conta tem nível de opções')} ${lvl.trading}: ${T3('necesita 2+ para comprar puts.', 'needs 2+ to buy puts.', 'precisa 2+ para comprar puts.')}</div>` : ''}
+    <button class="${on ? 'tb-no' : 'tb-yes'}" id="tbPutsTog" style="width:100%;padding:11px;border-radius:10px;border:none;font-weight:700">${on ? T3('Apagar puts', 'Turn puts off', 'Desligar puts') : T3('Activar puts', 'Turn puts on', 'Ativar puts')}</button>
+    ${!on && !(B && B.status === 'done') ? `<div class="tb-mu" style="margin-top:6px">${T3('Recomendado: corre primero el backtest de abajo.', 'Recommended: run the backtest below first.', 'Recomendado: rode primeiro o backtest abaixo.')}</div>` : ''}</div>`;
+  // open positions
+  const O = P.open || [];
+  h += `<div class="tb-card" data-notr><h3>📂 ${T3('Puts abiertos', 'Open puts', 'Puts abertos')} (${O.length})</h3>`;
+  h += O.length ? `<table class="tb-t"><tr><th></th><th>${T3('Strike/Vence', 'Strike/Exp', 'Strike/Venc')}</th><th>${T3('Entrada', 'Entry', 'Entrada')}</th><th>${T3('Ahora', 'Now', 'Agora')}</th><th>P&L</th></tr>${O.map(r =>
+    `<tr><td><b>${esc(r.underlying)}</b><br><small class="tb-mu">${r.qty}x ${r.status === 'pending' ? '⏳' : ''}</small></td><td>$${num(r.strike, 0)}<br><small class="tb-mu">${esc((r.expiration || '').slice(5))}</small></td>
+     <td>${r.entry_price != null ? '$' + num(r.entry_price) : '—'}<br><small class="tb-mu">SL ${r.stop != null ? num(r.stop) : '—'} · TP ${r.target != null ? num(r.target) : '—'}</small></td>
+     <td>${r.last_price != null ? '$' + num(r.last_price) : '—'}</td><td class="${cls(r.unrealized)}">${usd(r.unrealized)}</td></tr>`).join('')}</table>` : `<div class="tb-mu">${T3('Ninguno.', 'None.', 'Nenhum.')}</div>`;
+  const st = P.stats || {};
+  h += `<div class="tb-mu" style="margin-top:6px">${T3('Cerrados', 'Closed', 'Fechados')}: ${st.trades || 0} · P&L <b class="${cls(st.net_pnl)}">${usd(st.net_pnl)}</b> · ${T3('acierto', 'win rate', 'acerto')} ${num(st.win_rate_pct, 0)}%</div></div>`;
+  // signals
+  const G = P.signals || [];
+  if (G.length) {
+    const okk = G.filter(x => x.ok), cnt = {};
+    G.filter(x => !x.ok).forEach(x => cnt[x.reason] = (cnt[x.reason] || 0) + 1);
+    h += `<div class="tb-card" data-notr><h3>🔎 ${T3('Escaneo', 'Scan', 'Varredura')} ${esc(P.signals_date || '')}</h3>`;
+    h += okk.length ? okk.map(x => `<div class="tb-li"><b>${esc(x.sym)}</b> $${num(x.vals.price)} · 20d ${pct(x.vals.ret20_pct, 1)} · RSI ${num(x.vals.rsi, 0)}</div>`).join('') : `<div class="tb-mu">${T3('Sin señales hoy.', 'No signals today.', 'Sem sinais hoje.')}</div>`;
+    h += `<div class="tb-mu">${Object.entries(cnt).map(([k, n]) => `${esc(T3(...(PWHY[k] || [k, k, k])))} ${n}`).join(' · ')}</div></div>`;
+  }
+  // backtest
+  h += `<div class="tb-card" data-notr><h3>🧪 ${T3('Backtest de puts (precios reales)', 'Puts backtest (real prices)', 'Backtest de puts (preços reais)')}</h3>`;
+  if (B && B.status === 'running') h += `<div class="tb-mu">⏳ ${T3('Corriendo desde', 'Running since', 'Rodando desde')} ${hm(B.started)}…</div>`;
+  else if (B && B.status === 'error') h += `<div class="tb-alert">${esc(B.error)}</div>`;
+  else if (B && B.status === 'done') {
+    const V = {works: ['ok', T3('✅ Funciona: gana dinero y gana cuando el mercado baja', '✅ Works: makes money and wins when the market falls', '✅ Funciona: ganha dinheiro e ganha quando o mercado cai')],
+      hedge_only: ['no', T3('🛡️ Solo sirve de seguro: gana en días de caída pero pierde en total', '🛡️ Hedge only: wins on down days but loses overall', '🛡️ Só serve de seguro: ganha em dias de queda mas perde no total')],
+      too_few: ['no', T3('⚠️ Muy pocos trades para concluir', '⚠️ Too few trades to conclude', '⚠️ Poucos trades para concluir')],
+      no_edge: ['no', T3('❌ No tiene ventaja: no activar', '❌ No edge: do not turn on', '❌ Sem vantagem: não ativar')]}[B.verdict] || ['no', B.verdict];
+    h += `<div class="tb-rd-all ${V[0]}">${V[1]}</div><div class="tb-mu">${esc(B.period)} · ${T3('terminó', 'finished', 'terminou')} ${esc((B.finished || '').slice(5, 16).replace('T', ' '))}</div>
+      <table class="tb-t">
+      <tr><td>${T3('Ganancia neta', 'Net profit', 'Lucro líquido')}</td><td class="${cls(B.net_pnl)}">${usd(B.net_pnl)} (${pct(B.return_pct)})</td></tr>
+      <tr><td>Trades · ${T3('acierto', 'win rate', 'acerto')}</td><td>${B.trades} · ${num(B.win_rate_pct, 0)}%</td></tr>
+      <tr><td>${T3('Ganancia prom. / pérdida prom.', 'Avg win / avg loss', 'Ganho médio / perda média')}</td><td>${usd(B.avg_win)} / ${usd(B.avg_loss)}</td></tr>
+      <tr><td>Sharpe · ${T3('caída máx.', 'max drawdown', 'queda máx.')}</td><td>${num(B.sharpe_annual)} · ${num(B.max_drawdown_pct, 1)}%</td></tr>
+      <tr><td>📉 ${T3('Días que SPY cae >1%', 'Days SPY falls >1%', 'Dias que SPY cai >1%')} (${B.n_spy_down_days})</td><td class="${cls(B.pnl_spy_down_days)}">${usd(B.pnl_spy_down_days)}</td></tr>
+      <tr><td>📈 ${T3('Días que SPY sube >1%', 'Days SPY rises >1%', 'Dias que SPY sobe >1%')} (${B.n_spy_up_days})</td><td class="${cls(B.pnl_spy_up_days)}">${usd(B.pnl_spy_up_days)}</td></tr>
+      <tr><td>${T3('Correlación con SPY', 'Correlation with SPY', 'Correlação com SPY')}</td><td>${num(B.corr_with_spy)}</td></tr>
+      <tr><td>${esc(B.benchmark)} ${T3('mismo periodo', 'same period', 'mesmo período')}</td><td>${pct(B.benchmark_return_pct)}</td></tr></table>`;
+    const M = B.months || [], mx = Math.max(1, ...M.map(m => Math.abs(m.pnl)));
+    if (M.length) h += `<div class="tb-sub">${T3('Por mes: puts vs SPY', 'By month: puts vs SPY', 'Por mês: puts vs SPY')}</div>` + M.map(m =>
+      `<div class="tb-mrow"><span>${esc(m.month.slice(2))}</span><span class="tb-mbar"><i class="${m.pnl >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(m.pnl) / mx)}%;${m.pnl >= 0 ? 'left:50%' : 'right:50%'}"></i></span><span class="${cls(m.pnl)}">${usd(m.pnl)}</span><span class="tb-mu">SPY ${pct(m.spy_pct, 1)}</span></div>`).join('');
+    const R = Object.entries(B.exit_reasons || {});
+    if (R.length) h += `<div class="tb-mu" style="margin-top:6px">${T3('Salidas', 'Exits', 'Saídas')}: ${R.map(([k, n]) => `${esc(k)} ${n}`).join(' · ')}</div>`;
+    h += `<div class="tb-mu" style="margin-top:6px">${T3('Ojo: historial de opciones solo desde feb 2024; costos estimados (3% por lado + $0.65/contrato); lista de tickers de hoy.', 'Note: option history only since Feb 2024; costs estimated (3% per side + $0.65/contract); today\'s ticker list.', 'Atenção: histórico de opções só desde fev 2024; custos estimados (3% por lado + $0.65/contrato); lista de tickers de hoje.')}</div>`;
+  } else h += `<div class="tb-mu">${T3('Todavía no se ha corrido.', 'Not run yet.', 'Ainda não rodou.')}</div>`;
+  h += `<button class="tb-no" id="tbPutsBT" style="width:100%;margin-top:8px;padding:11px;border-radius:10px;border:none;font-weight:700" ${B && B.status === 'running' ? 'disabled' : ''}>🧪 ${T3('Correr backtest de puts', 'Run puts backtest', 'Rodar backtest de puts')}</button></div>`;
+  // history
+  const C = P.closed || [];
+  if (C.length) h += `<div class="tb-card" data-notr><h3>🕘 ${T3('Historial', 'History', 'Histórico')}</h3>${C.map(r =>
+    `<div class="tb-li"><small class="tb-mu">${esc((r.exit_ts || '').slice(5, 10))}</small> <b>${esc(r.underlying)}</b> $${num(r.strike, 0)}P ${r.qty}x · ${num(r.entry_price)}→${num(r.exit_price)} · <b class="${cls(r.net_pnl)}">${usd(r.net_pnl)}</b> <small class="tb-mu">${esc(r.exit_reason)}</small></div>`).join('')}</div>`;
+  h += `<div class="tb-mu" data-notr>${T3('Los ajustes de puts (riesgo, delta, stop, objetivo…) están en ⚙️ Ajustes → 🔻 Puts.', 'Puts settings (risk, delta, stop, target…) are in ⚙️ Settings → 🔻 Puts.', 'Os ajustes de puts (risco, delta, stop, alvo…) estão em ⚙️ Ajustes → 🔻 Puts.')}</div>`;
+  return h;
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -5735,7 +5831,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
+  const TABS = [['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -5746,13 +5842,15 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet() : tab === 'put' ? tabPuts() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + (S ? '' : setup());
   box.innerHTML = h;
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; try { localStorage.setItem('tb.tab', tab); } catch(e) {} window.scrollTo(0, 0); render(); });
   if (tab === 'set' && SETS) bindSet(box);
+  if ($('tbPutsBT')) $('tbPutsBT').onclick = runPutsBT;
+  if ($('tbPutsTog')) $('tbPutsTog').onclick = () => togglePuts(!(S.puts && S.puts.params && S.puts.params.enabled));
   if ($('tbExpJ')) $('tbExpJ').onclick = () => exportWeek('json');
   if ($('tbExpC')) $('tbExpC').onclick = () => exportWeek('csv');
   box.querySelectorAll('[data-dec]').forEach(b => b.onclick = () => decideP(b.dataset.id, b.dataset.dec, b.dataset.title));
@@ -5793,8 +5891,8 @@ window.tbotRender = () => {
   render(); load();
   if (!timer) timer = setInterval(() => { if (document.body.classList.contains('tbot') && !document.hidden) load(); }, 60000);
   if (!window.tbFast) window.tbFast = setInterval(() => { const J = S && S.settings && S.settings.test_job;
-    const O = S && S.optimizer, U = S && S.universe && S.universe.job;
-    if (((J && J.status === 'running') || (O && O.status === 'running') || (U && U.status === 'running')) && document.body.classList.contains('tbot') && !document.hidden) load(); }, 15000);
+    const O = S && S.optimizer, U = S && S.universe && S.universe.job, PB = S && S.puts && S.puts.backtest;
+    if (((J && J.status === 'running') || (O && O.status === 'running') || (U && U.status === 'running') || (PB && PB.status === 'running')) && document.body.classList.contains('tbot') && !document.hidden) load(); }, 15000);
 };
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('tbot')) load(); });
 if (document.body.classList.contains('tbot')) window.tbotRender();

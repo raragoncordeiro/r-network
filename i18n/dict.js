@@ -421,3 +421,11 @@ Object.assign(I18N_EXACT, {
 '1.0 = se mueve igual que el mercado; 2.0 = el doble':['1.0 = moves like the market; 2.0 = twice as much','1.0 = se move igual ao mercado; 2.0 = o dobro'],
 'Más alto = más líquido, menos costos':['Higher = more liquid, lower costs','Mais alto = mais líquido, menos custos'],'El servidor tiene 1 CPU: 20 es un buen tope':['The server has 1 CPU: 20 is a good cap','O servidor tem 1 CPU: 20 é um bom teto'],
 });
+Object.assign(I18N_EXACT, {
+'Puts activados':['Puts on','Puts ativados'],'Prima por trade (% capital)':['Premium per trade (% capital)','Prêmio por trade (% capital)'],'Es lo máximo que puede perder ese trade':['The most that trade can lose','O máximo que esse trade pode perder'],
+'Máx. puts abiertos':['Max open puts','Máx. puts abertos'],'Primas totales máx. (% capital)':['Max total premiums (% capital)','Prêmios totais máx. (% capital)'],'Delta objetivo':['Target delta','Delta alvo'],
+'0.40 = un poco fuera del dinero':['0.40 = slightly out of the money','0.40 = um pouco fora do dinheiro'],'Vencimiento mín. (días)':['Min expiration (days)','Vencimento mín. (dias)'],'Vencimiento máx. (días)':['Max expiration (days)','Vencimento máx. (dias)'],
+'Stop (% de la prima)':['Stop (% of premium)','Stop (% do prêmio)'],'Objetivo (% de ganancia)':['Target (% gain)','Alvo (% de ganho)'],'Vender cuando falten (días)':['Sell when days left','Vender quando faltarem (dias)'],
+'Máx. días hábiles':['Max trading days','Máx. dias úteis'],'RSI mínimo':['Min RSI','RSI mínimo'],'No compra si ya está sobrevendida':["Won't buy if already oversold",'Não compra se já estiver sobrevendida'],
+'Exigir mercado débil':['Require weak market','Exigir mercado fraco'],'SPY bajo su EMA50 o la acción 5% más débil':['SPY below its EMA50 or the stock 5% weaker','SPY abaixo da EMA50 ou a ação 5% mais fraca'],
+});
