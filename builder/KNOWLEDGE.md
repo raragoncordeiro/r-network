@@ -85,6 +85,11 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 ## Ventilation & heat
 - Shading in hot humid climates (YourHome, Australian Gov.): 'shade the walls year round and consider shading the whole roof'; north of 27.5°S use eaves ~50% of the floor-to-eave height on both sun faces; east/west sun is low → vertical screens, adjustable blinds, planting (deep verandas still admit very low sun). At ~12.6°N the noon sun is south in December (alt ≈54°) and north in June (≈79°) (own math) → shade both long faces. [yourhome.gov.au/passive-design/shading] (2026-12-19)
 - Metal roof colour, measured (prep for next lesson): Gambia mud-block test houses with galvanized roofs — white roof 1.74 °C, red 1.23 °C cooler indoors at 21–24 h, white −0.93 °C daily max (Malaria J 2021). FSEC Florida: white metal roof ≈47% less roof-related heat gain, Galvalume 32%, galvanized 22%. [pmc.ncbi.nlm.nih.gov PMC8555212; basc.pnnl.gov ParkerD21-6] (2026-12-19)
+- Roof-heat layers ranked by measured effect (2026-12-21): foil under the sheet cut ceiling underside up to 5 °C outdoors (peak), aluminium paint on the underside about half; lab foil −7 °C vs paint −3 °C at 70 °C [UWI, Lewis thesis abstract]. Multifoil radiant barrier, Austin TX 2012: attic air −3.4 °C, attic-generated cooling load −34%, whole house ~4% [Fraunhofer/DOE 2013]. Cool coating on galvanized sheet, Costa Rica: only −0.85 °C sheet surface (2 months, 95 obs., p=0.037) [UCR 2019 via kimuk.conare.ac.cr]. → in humid, cloudy climates top paint ≈1 °C; a low-e face toward an air gap gives several °C. Numbers measure different things — never add them.
+- Aluminium emittance 0.03–0.06; radiant barriers need ≥1 low-e face (≤0.1) facing an air space (ASTM C1313, via Fraunhofer). Foil pressed against the hot sheet loses the effect → mount under the frame, gap = purlin depth (our rule).
+- Hurricane rule for under-sheet layers (Skeptic 2026-12-21, our judgement, no test found): never sandwich foam between sheet and purlin on hurricane roofs — the washer clamps soft foam, loosens under cyclic uplift. Fix foil foam to the underside of purlins/rafters.
+- Condensation under zinc: in humid tropics nightly lows sit within 0.1–1.1 °C of dew point (Dumaguete, PAGASA via AEDO 2026) → bare sheets drip at night. BlueScope: foil laminate stops it if draped so the cold sheet never touches it, laps ~100 mm taped; ventilation alone 'will not completely eliminate the condensation cycle'. ASI 2021: blanket against sheet + impermeable foil below + ventilated roof space. [bluescopesteel.com.au; steel.org.au factsheet #3; aedoconstruction.com]
+- Maker claims vs field data: Sur Thermostyl claims 'hasta 15 °C' interior reduction on metal roofs with no coverage or test conditions on the page (C$1,197.27/gal) vs ~1 °C in independent tests → treat paint °C claims as marketing until tested on site with an IR thermometer. [surnicaragua.com]
 
 ## Earth, block & seismic
 
@@ -179,6 +184,7 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 | Cuba (UNDP family guide) / Sint Maarten (post-Irma) | Short eaves (≤300 mm / ≤30 cm), screws not nails, anchors welded to ring beam, close battens doubled at edges | Roofs fail sheet-first at edges and eaves; short eaves cut uplift | Build — house roof eaves ≤30–50 cm, deep veranda as separate roof |
 | Spain (Park Güell) | Trencadís: ceramic-factory waste set as mosaic on a ~150 m bench of repeated 1.5 m modules | Free finish, follows curves, sheds water if grouted and sloped | Build — use R's own tile-workshop rejects |
 | Caribbean (Dominica, Jamaica, OAS CDMP) | Veranda/gallery with its own lower roof, never the house rafters extended; house eaves ≤45 cm | A veranda roof that lifts can't peel the main roof; short eaves cut uplift | Build — corredor on its own 15° lean-to, posts every 2 m on heavy footings, both sites |
+| Philippines / Australia | Foil-faced blanket or foil laminate under metal sheet, laps taped, roof space ventilated | Night lows ≈ dew point → bare sheet drips; foil stops drip and radiant heat (AEDO; BlueScope; ASI) | Build — under the purlins at both sites; Caribbean mainly for the drip |
 
 ## Open questions to research next
 - Field data: how hot does the core of a 5–7 cm teak or cedro post get in a black plastic 'solar bag' at 12°N, and for how long? (Would make a cheap furniture quarantine treatment if it reaches ~50 °C for 1 h — unproven.)
@@ -231,7 +237,9 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 - Crest vs valley fixing for corrugated sheet on wood purlins: any pull-through / uplift TEST data (most guides say crest; Cuba metal-tile module uses valley).
 - Nicaraguan price of self-drilling roofing screws with EPDM/neoprene washer, hurricane straps and C-purlins; is Zintro Alum sold in Chinandega and on the Caribbean side?
 - Masonry benches: a load or shake test of small dowelled benches; gap width at columns from a code; absorption and wear of R's own fired tiles.
-- Which roof-cooling layer (foil, paint, 10 mm foam, ceiling) saves the most °C per córdoba in humid field tests?
+- Roof cooling (partly answered 2026-12-21: foil under frame > paint): Nicaraguan price of thin foil laminate / 3–5 mm foil foam and of a PVC or fibre-cement ceiling per m²; fire class of Prodex AD10; measured °C of foil vs ceiling in a Central American house.
+- Pull-out / leak test of roofing screws through a foam layer vs bare purlin (to confirm the 'never sandwich foam' rule).
+- Tropical vent-area rule for roof spaces (mm² per m of eave/ridge or % of floor) — Caribbean, Brazil, India sources.
 - Nicaragua RNC-07 basic wind speeds for Chinandega and the Caribbean (Región Autónoma Costa Caribe Sur): what design wind and what pressure coefficients for open porches? (answered in part 2026-12-19 with US tables only)
 - Price in Nicaragua of a standoff post base or a welder-made, hot-dip galvanized post strap; who hot-dip galvanizes in Managua?
 - Water table depth at La Cruz de Río Grande (buoyancy halves footing weight below it).

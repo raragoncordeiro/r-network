@@ -39,6 +39,7 @@
 | Store bunk bed Camarote Capri matrimonial/matrimonial, black, 148 cm tall, 191 cm long (material and max load not stated) | 1 unit | C$8,900.00 | lacuracaonline.com/nicaragua | 2026-12-16 |
 | Used solid-cedar bed, double + single + drawer (asking price) | 1 unit | C$35,000 | encuentra24.com listing | 2026-12-16 |
 | Prodex AD10 insulation, 10 mm foam, aluminium both faces, 1.22 × 20 m | 1 roll (24.4 m²) | C$7,360.00 (≈ C$302/m², own math) | sinsa.com.ni | 2026-12-16 |
+| Sur Thermostyl thermal roof paint (water-based; claims 'up to 15 °C'; coverage not stated) | 1 gallon | C$1,197.27 | surnicaragua.com/product-page/thermostyl | 2026-12-21 |
 | Cement 42.5 kg, reference range | bag | C$300–380 | lovendoaqui.com reference ranges (updated 2026-11-12) | 2026-12-17 |
 | Cement 42.5 kg Canal / Holcim Fuerte | bag | C$365 / C$372 | materialesdeconstruccionelcubano.com, Tipitapa | 2026-12-17 |
 | Block 6 in, reference / ex-plant incl. IVA | 1 unit | C$18–28 / C$21–30 | lovendoaqui.com reference ranges (updated 2026-11-12); arcon.com.ni (2026-11-14) | 2026-12-17 |

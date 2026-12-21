@@ -1,0 +1,614 @@
+{
+ "id": "2026-12-21",
+ "date": "2026-12-21",
+ "week": 4,
+ "theme": "Roofs & ventilation",
+ "title": "Heat under zinc: foil under the frame beats paint on top — °C per córdoba",
+ "hook": "Hey Ricardo, under a bare zinc roof the measured wins are small but real: foil under the sheet cut ceiling heat by up to 5 °C in Trinidad, while white paint bought about 1 °C in Gambia and Costa Rica. Put double-faced foil foam UNDER the purlins (≈C$302/m²; ≈75 m² ≈ C$22,600 per 60 m² worker house when you buy rolls for several houses, own math), never between sheet and purlin, and treat 'up to 15 °C' paint claims as marketing.",
+ "hotspots": [
+  "roofing",
+  "ceilings",
+  "termites-mold"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "Five tests, five different numbers — read what each one measured",
+   "text": "Zinc is a radiator: the sun heats the sheet and the sheet beams heat down at you. What stops that, measured:\n\n• Foil under the sheet (Trinidad, UWI): ceiling underside up to 5 °C cooler outdoors (a peak, not an average); aluminium paint on the underside did about half; in the lab foil −7 °C vs paint −3 °C at 70 °C.\n• Multifoil radiant barrier (Austin, Texas, Fraunhofer/DOE 2013): attic air −3.4 °C average mid-summer, attic-generated cooling load −34%, whole house only ~4%.\n• White galvanized roof (Gambia test houses): indoor daily maximum −0.93 °C, and −1.74 °C at night (21–24 h).\n• Cool coating on galvanized sheet (Universidad de Costa Rica, 2019, 2 months, 95 readings): sheet surface only −0.85 °C on average — 'lower than previous studies found'.\n• White metal roof (Florida, FSEC): −47% roof-related heat gain, Galvalume −32%, plain galvanized −22% (each vs the study's reference roof).\n\nThese measure different things (ceiling surface, attic air, room maximum, sheet surface, heat flow), so don't add them up. The pattern is still clear: in humid, cloudy places paint on top buys about 1 °C; a shiny layer facing an air space buys several.",
+   "sources": [
+    {
+     "t": "Lewis, UWI thesis abstract — Thermal performance enhancement of low-cost tropical roofing via affordable passive strategies (Trinidad)",
+     "u": "https://uwispace.sta.uwi.edu/bitstreams/e43882ff-52bb-484d-ae16-ee4b0d5beb1a/download"
+    },
+    {
+     "t": "Fallahi et al. (Fraunhofer CSE / US DOE Building America, 2013) — Internal roof and attic thermal radiation control, cooling-dominated climates",
+     "u": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/roof_attic_thermal_radiation_control.pdf"
+    },
+    {
+     "t": "Malaria Journal 2021 — roof colour and indoor temperature in Gambian test houses (galvanized roofs)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8555212"
+    },
+    {
+     "t": "Universidad de Costa Rica (2019) — Cool roof coating effect on the surface temperature of rooftops in warm, humid weather (record)",
+     "u": "https://kimuk.conare.ac.cr/Record/PUCR_652ecf2c213a319bbfdaaa217228e9fe"
+    },
+    {
+     "t": "Parker et al. (FSEC) — metal roof colour and roof heat gain, Florida (via PNNL BASC)",
+     "u": "https://basc.pnnl.gov/sites/default/files/resource/ParkerD21-6.pdf"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Double-faced foil foam under the purlins, on every house",
+   "text": "Buy foil-faced foam with aluminium on BOTH faces (SINSA Prodex AD10: 1.22 × 20 m, 10 mm, C$7,360 per roll ≈ C$302/m²). Fix it to the UNDERSIDE of the steel C-purlins, so the sheet still sits bare on steel or wood and every roofing screw clamps on solid. The purlin depth becomes your air gap; the top foil faces that gap, the bottom foil faces the room.\n\nOn a wood rafter + purlin roof, lay it over the rafters before the purlins go on and have the engineer OK the purlin fixing through it (our rule). Makers' guides (BlueScope, ASI) lay foil OVER the purlins; keeping it under is our hurricane judgement, not their rule.\n\nArea, own math: 60 m² floor at 27.5° ≈ 68 m² of slope + ~10% laps ≈ 75 m² ≈ 3.1 rolls of 24.4 m². One house alone = 4 rolls = C$29,440; buying for all 10+ houses ≈ C$22,600 per house. Rough value check (own math, different measures): C$22,600–29,440 for a 3.4–5 °C cut ≈ C$4,500–8,700 per °C. Paint (next segment) comes out worse per °C.\n\nBonus: the foil is the layer that catches the night drip. In humid places nightly lows sit within 0.1–1.1 °C of the dew point (Philippine data), so bare zinc 'rains' inside. BlueScope: a foil laminate catches it if the cold sheet never touches it and laps (~100 mm) are taped — it reduces the drip, ventilation alone 'will not completely eliminate' it.",
+   "roi": {
+    "cost": "≈C$302/m² material; ≈C$22,600–29,440 per 60 m² worker house (own math, SINSA price) + tape and screws (estimate)",
+    "result": "Up to −5 °C at the ceiling (UWI peak), −3.4 °C attic air (Fraunhofer); far less condensation dripping on beds",
+    "avoid": "A hot room you can't sleep in until midnight, wet mattresses and rust spots from night condensation",
+    "standout": 3,
+    "verdict": "Do it on every roof — but under the frame, not on top of it"
+   },
+   "sources": [
+    {
+     "t": "SINSA — Prodex AD10 insulation roll 1.22 × 20 m, 10 mm foam, aluminium both faces (C$7,360)",
+     "u": "https://www.sinsa.com.ni/aislante-termico-de-espuma-ad10-prodex-rollo122mtsx20mtsx10mmaluminioaluminio-100928121/p"
+    },
+    {
+     "t": "Lewis, UWI thesis abstract — Thermal performance enhancement of low-cost tropical roofing via affordable passive strategies (Trinidad)",
+     "u": "https://uwispace.sta.uwi.edu/bitstreams/e43882ff-52bb-484d-ae16-ee4b0d5beb1a/download"
+    },
+    {
+     "t": "Fallahi et al. (Fraunhofer CSE / US DOE Building America, 2013) — Internal roof and attic thermal radiation control, cooling-dominated climates",
+     "u": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/roof_attic_thermal_radiation_control.pdf"
+    },
+    {
+     "t": "AEDO Construction (2026) — Metal roof condensation in the Philippines: dew point, fixes and planning costs",
+     "u": "https://aedoconstruction.com/blog/metal-roof-condensation-philippines/"
+    },
+    {
+     "t": "BlueScope — How to prevent condensation problems under metal roofing",
+     "u": "https://www.bluescopesteel.com.au/howto/prevent-condensation-problems"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Five free details decide whether the foil works at all",
+   "text": "The material is the cost; installing it right is free:\n1. Shiny face toward an AIR GAP. Foil pressed flat against hot metal conducts the heat straight through (aluminium emittance is 0.03–0.06 — Fraunhofer; it only helps facing air: our explanation).\n2. Under the purlins the purlin depth already gives the gap, so keep it snug, not sagging — troughs would hold water. (BlueScope's 'drape' rule is for foil laid OVER purlins: there it must sag so the cold sheet can't touch it.)\n3. Lap 100 mm, upper sheet over lower like roof tiles, and tape every lap with aluminium tape (BlueScope).\n4. Run the bottom edge out past the wall plate over the fascia, so drips leave the house instead of soaking the wall top (our rule).\n5. Keep the roof space ventilated (ASI: practices that restrict ventilation trap water vapour) — and close the eave gaps with mesh against bats and rats.",
+   "roi": {
+    "cost": "Aluminium tape + 30 min of supervision per roof (estimate)",
+    "result": "The same rolls deliver their tested effect instead of half of it",
+    "avoid": "Foil that drips into the room, traps water against the wall plate, or turns into a bat roost",
+    "standout": 2,
+    "verdict": "Always — show the crew a mock-up bay first"
+   },
+   "sources": [
+    {
+     "t": "Fallahi et al. (Fraunhofer CSE / US DOE Building America, 2013) — Internal roof and attic thermal radiation control, cooling-dominated climates",
+     "u": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/roof_attic_thermal_radiation_control.pdf"
+    },
+    {
+     "t": "BlueScope — How to prevent condensation problems under metal roofing",
+     "u": "https://www.bluescopesteel.com.au/howto/prevent-condensation-problems"
+    },
+    {
+     "t": "Australian Steel Institute — Factsheet #3: Blanket and foil insulation of metal roofing (2021)",
+     "u": "https://www.steel.org.au/Membership/media/Australian-Steel-Institute/NCC2022/Blanket-and-foil-insulation-of-metal-roofing.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Believing 'up to 15 °C' on the paint can",
+   "text": "Sur's Thermostyl (C$1,197.27 per gallon) says it 'can reduce up to 15 °C' the inside temperature of a metal roof 'applied at the indicated thickness' — no coverage, no test conditions on the page. Independent field numbers are about 1 °C (Gambia −0.93 °C indoor max; Costa Rica −0.85 °C sheet surface). Singapore's NTU field study found street air up to 2 °C cooler at 4 pm in a cool-paint field study (roofs and walls coated).\n\nRough value, own math with an assumed 10 m² per gallon (estimate): ~68 m² of roof ≈ 7 gallons ≈ C$8,400 for about 1 °C — more córdobas per °C than foil (C$4,500–8,700), and white paint gets dirty and needs recoating (no tropical recoat interval found yet).\n\nUse white paint as a Pacific add-on over the foil, not instead of it.",
+   "sources": [
+    {
+     "t": "Sur Nicaragua — Thermostyl thermal-insulating roof paint (C$1,197.27 per gallon)",
+     "u": "https://www.surnicaragua.com/product-page/thermostyl"
+    },
+    {
+     "t": "Malaria Journal 2021 — roof colour and indoor temperature in Gambian test houses (galvanized roofs)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8555212"
+    },
+    {
+     "t": "Universidad de Costa Rica (2019) — Cool roof coating effect on the surface temperature of rooftops in warm, humid weather (record)",
+     "u": "https://kimuk.conare.ac.cr/Record/PUCR_652ecf2c213a319bbfdaaa217228e9fe"
+    },
+    {
+     "t": "NTU Singapore (2024) — cool paint field study, street air up to 2 °C cooler",
+     "u": "https://www3.ntu.edu.sg/CorpComms2/Documents/2024/03_Mar/PhysOrg_240325_coolpaint.pdf"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "Australia and the Philippines: the condensation half of the story",
+   "text": "Australian Steel Institute (2021): blanket against the sheet underside, impermeable foil below it, roof space ventilated — 'practices that restrict attic ventilation can result in trapping of internal water vapour'. The Philippines, same latitude band as Nicaragua: nightly lows within 0.1–1.1 °C of the dew point month by month at Dumaguete, monthly RH 71–85% (PAGASA via AEDO). AEDO's planning ranges there: foil retrofit under existing sheets ₱500–1,050/m², ceiling with ventilated roof space ₱484–1,127/m² — a ceiling costs about the same as foil, which is why the premium tier below adds one.\n\nLesson for La Cruz: in the Caribbean, foil is first a condensation and comfort layer, and only second a heat layer.",
+   "sources": [
+    {
+     "t": "Australian Steel Institute — Factsheet #3: Blanket and foil insulation of metal roofing (2021)",
+     "u": "https://www.steel.org.au/Membership/media/Australian-Steel-Institute/NCC2022/Blanket-and-foil-insulation-of-metal-roofing.pdf"
+    },
+    {
+     "t": "AEDO Construction (2026) — Metal roof condensation in the Philippines: dew point, fixes and planning costs",
+     "u": "https://aedoconstruction.com/blog/metal-roof-condensation-philippines/"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Bare zinc + foil-faced foam on the bedroom bays only, under the purlins, laps taped (≈C$302/m², SINSA) + eave mesh. Pacific: add white roof paint later if needed.",
+  "smart": "Double-faced foil foam under the purlins over the whole house (≈C$22,600–29,440 per 60 m² house, own math), taped laps, drip edge past the fascia, ventilated roof space with screened eaves and high vents.",
+  "premium": "Smart + a light, ventilated ceiling (PVC or fibre-cement board, price not yet found in Nicaragua) below the foil, and white or light roof sheets on the Pacific house. Ceiling cost in the Philippines is similar to foil (AEDO planning range)."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Sun and the long dry season dominate: foil under the frame gives the biggest °C. A white or light roof is a reasonable add-on here (less cloud than the Caribbean), but salt and dust dull it — plan a wash each dry season (estimate). Keep foam away from cooking fires."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Clouds and 2,500–6,500 mm of rain make paint on top nearly pointless; the foil's main job is stopping the night drip and some radiant heat. Mount it UNDER the purlins only (never between sheet and purlin — hurricane fixing), drain laps out past the fascia, screen the eaves, and inspect yearly for rust spots on the sheet underside."
+  }
+ },
+ "safety": "Hurricane: never lay foam between the zinc and the purlin on the Caribbean roof — the screw washer then clamps on soft foam, loosens under cyclic uplift and leaks (Skeptic's main point; our judgement, no test found). Fix the layer below the frame so the screw pattern from Week 4 stays as taught. Fire: polyethylene foam burns and drips (our rule of caution); keep it out of any roof over a wood/charcoal stove — give the kitchen its own roof or leave it bare there. Plastimex claims Class A for its foil foam; we found no fire rating for Prodex AD10. Electrical: foil conducts — keep wiring in conduit and never staple through cables. On the 25–30° slopes taught on 2026-12-18, work with a harness or a roof ladder. Seismic: the layer weighs little and does not change the structure.",
+ "steps": [
+  "Measure each roof slope, not the floor: area ÷ cos(pitch) + 10% laps (e.g. 60 m² at 27.5° → ~75 m²).",
+  "Pick double-faced foil foam (both faces aluminium) — one face will look at the air gap, the other at the room.",
+  "Build one mock-up bay and check: shiny face toward an air gap, snug (no water-holding troughs), 100 mm laps upper over lower.",
+  "Fix the foil to the underside of the purlins with washered screws or strap battens every 60 cm (estimate); never between sheet and purlin.",
+  "Tape every lap with aluminium tape; run the low edge past the wall plate over the fascia so drips leave the house.",
+  "Keep ventilation: screened openings at the eaves and high up (next lesson); close gaps against bats and rats with mesh.",
+  "No foam over cooking fires; wiring in conduit, nothing stapled through cables.",
+  "Test: at 1–2 pm, IR thermometer on the ceiling side of a foiled bay vs a bare bay — write down the °C."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Foil under the frame, facing an air gap</text><circle cx=\"30\" cy=\"42\" r=\"10\" fill=\"#d9774a\"/><line x1=\"44\" y1=\"50\" x2=\"80\" y2=\"70\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"56\" x2=\"70\" y2=\"80\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><polyline points=\"60,82 75,76 90,82 105,76 120,82 135,76 150,82 165,76 180,82 195,76 210,82 225,76 240,82 255,76 270,82 285,76 300,82 315,76 330,82\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><text x=\"230\" y=\"68\" fill=\"#ecebe4\" font-size=\"9\">zinc 70 °C+ in sun (est.)</text><rect x=\"95\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><rect x=\"200\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><rect x=\"300\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><text x=\"216\" y=\"100\" fill=\"#b08a5a\" font-size=\"8.5\">purlin</text><line x1=\"60\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"110\" y=\"134\" fill=\"#6fbf73\" font-size=\"9\">foil-faced foam, both faces shiny</text><line x1=\"150\" y1=\"84\" x2=\"150\" y2=\"113\" stroke=\"#ecebe4\" stroke-dasharray=\"2,2\"/><text x=\"120\" y=\"98\" fill=\"#ecebe4\" font-size=\"8\">air gap</text><line x1=\"270\" y1=\"86\" x2=\"270\" y2=\"106\" stroke=\"#d9774a\" stroke-width=\"3\"/><line x1=\"270\" y1=\"120\" x2=\"270\" y2=\"136\" stroke=\"#d9774a\" stroke-width=\"1\" /><text x=\"278\" y=\"132\" fill=\"#d9774a\" font-size=\"8.5\">less heat down</text><path d=\"M60,108 L40,116\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"8\" y=\"128\" fill=\"#ecebe4\" font-size=\"8\">drip runs out at eave</text><line x1=\"60\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"70\" y=\"166\" fill=\"#ecebe4\" font-size=\"9\">room / roof space — ventilated</text><rect x=\"8\" y=\"176\" width=\"344\" height=\"40\" rx=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/><text x=\"14\" y=\"190\" fill=\"#6fbf73\" font-size=\"8.5\">Foil: ceiling −5 °C max (UWI); attic air −3.4 °C (Fraunhofer)</text><text x=\"14\" y=\"202\" fill=\"#ecebe4\" font-size=\"8.5\">White paint: indoor max −0.93 °C (Gambia); sheet −0.85 °C (UCR)</text><text x=\"14\" y=\"213\" fill=\"#d9774a\" font-size=\"8.5\">Never sandwich foam between sheet and purlin (hurricane fixing)</text></svg>",
+ "videos": [
+  {
+   "t": "¿Techos de lámina? Elimina el calor con este aislante térmico",
+   "u": "https://www.youtube.com/watch?v=rGekmI73LYo"
+  },
+  {
+   "t": "Instalação de manta térmica (sem remover telhado) e instalação de forro PVC",
+   "u": "https://www.youtube.com/watch?v=ayJ2IVKHETE"
+  },
+  {
+   "t": "Como colocar manta térmica no telhado do jeito certo!",
+   "u": "https://www.youtube.com/watch?v=3P8vJPti_K8"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Fallahi et al. (Fraunhofer CSE / US DOE Building America, 2013) — Internal roof and attic thermal radiation control, cooling-dominated climates",
+   "u": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/roof_attic_thermal_radiation_control.pdf"
+  },
+  {
+   "t": "BlueScope — How to prevent condensation problems under metal roofing",
+   "u": "https://www.bluescopesteel.com.au/howto/prevent-condensation-problems"
+  },
+  {
+   "t": "Australian Steel Institute — Factsheet #3: Blanket and foil insulation of metal roofing (2021)",
+   "u": "https://www.steel.org.au/Membership/media/Australian-Steel-Institute/NCC2022/Blanket-and-foil-insulation-of-metal-roofing.pdf"
+  }
+ ],
+ "crew_es": [
+  "El aislante va DEBAJO del clavador, nunca entre la lámina y el clavador.",
+  "La cara brillante siempre mira a un espacio de aire, no pegada al zinc.",
+  "Déjalo templado, sin bolsas: el agua tiene que correr hacia abajo.",
+  "Traslapa 10 cm, el de arriba sobre el de abajo, y pega cada unión con cinta de aluminio.",
+  "La orilla de abajo sale por encima de la fascia: el agua tiene que salir de la casa.",
+  "Malla en los aleros contra murciélagos y ratas.",
+  "Nada de espuma encima del fogón; no grapes nunca un cable.",
+  "Usa arnés o escalera de techo en la pendiente."
+ ],
+ "materials": [
+  {
+   "name": "Prodex AD10 (10 mm PE foam, aluminium both faces, 1.22 × 20 m)",
+   "cost": "C$7,360 per roll ≈ C$302/m² (SINSA)",
+   "life": "No tropical service-life data found; keep it dry and shaded under the sheet (estimate)",
+   "use": "Under the purlins of every roof; not over stoves"
+  },
+  {
+   "name": "Thin double-faced foil foam 3–5 mm (Plastimex type)",
+   "cost": "No Nicaraguan price found yet",
+   "life": "Unknown (estimate)",
+   "use": "Possible cheaper option for worker houses — find a price first"
+  },
+  {
+   "name": "Sur Thermostyl thermal roof paint",
+   "cost": "C$1,197.27 per gallon (Sur Nicaragua); coverage not stated",
+   "life": "No recoat interval stated; dust and mould dull it (estimate)",
+   "use": "Pacific add-on on top of the sheet, after the foil"
+  },
+  {
+   "name": "Aluminium foil tape",
+   "cost": "Price not yet found in Nicaragua (estimate: small vs rolls)",
+   "life": "As long as the foil if kept dry (estimate)",
+   "use": "Every 100 mm lap"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/4800/40649109602_03fffd4c75_b.jpg",
+   "page": "https://www.flickr.com/photos/number7cloud/40649109602",
+   "author": "Lorie Shaull",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "San Juan, Puerto Rico, March 2018: blue tarps still cover roofs months after Hurricane Maria. Anything you add under the sheet must not weaken how the sheet is screwed down."
+  },
+  {
+   "src": "https://live.staticflickr.com/5206/5258813438_6857b7a7a3_b.jpg",
+   "page": "https://www.flickr.com/photos/walmartcorporate/5258813438",
+   "author": "Walmart Corporate",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A white roof on a big store in Illinois: white reflects sun, but tests in hot, humid places found only about 1 °C indoors — paint is an add-on, not the main fix."
+  },
+  {
+   "src": "https://live.staticflickr.com/8172/29123200595_d7ab6f64f7_b.jpg",
+   "page": "https://www.flickr.com/photos/sasha-india/29123200595/",
+   "author": "Sasha India",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A roof at the 'El Jardín de la Vida' project on Ometepe, Nicaragua. Look up under local roofs: most have no layer at all between the hot sheet and the people below."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "León, Nicaragua, on the hot Pacific side like Aposentillo: a sea of sun-baked roofs. On this side the sun is the enemy; on the Caribbean side it's the night drip."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "¿Techos de lámina? Elimina el calor con este aislante térmico",
+   "u": "https://www.youtube.com/watch?v=rGekmI73LYo"
+  },
+  {
+   "t": "Instalação de manta térmica (sem remover telhado) e instalação de forro PVC",
+   "u": "https://www.youtube.com/watch?v=ayJ2IVKHETE"
+  },
+  {
+   "t": "Como colocar manta térmica no telhado do jeito certo!",
+   "u": "https://www.youtube.com/watch?v=3P8vJPti_K8"
+  },
+  {
+   "t": "Telhado branco pintado com látex comum fica 33% menos quente — teste",
+   "u": "https://www.youtube.com/watch?v=y75xnk0ePvs"
+  },
+  {
+   "t": "RoofingFoil — How to install a radiant barrier in metal or tile roofs",
+   "u": "https://www.youtube.com/watch?v=_lPdS3wwtLo"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Techos y ventilación",
+   "title": "Calor bajo el zinc: foil bajo la estructura le gana a la pintura arriba — °C por córdoba",
+   "hook": "Ricardo, bajo un techo de zinc pelado las mejoras medidas son pequeñas pero reales: el foil bajo la lámina bajó hasta 5 °C el calor del cielo en Trinidad, mientras la pintura blanca dio como 1 °C en Gambia y Costa Rica. Pon espuma con aluminio en las dos caras DEBAJO de los clavadores (≈C$302/m²; ≈75 m² ≈ C$22,600 por casa de trabajador de 60 m² si compras rollos para varias casas, cálculo nuestro), nunca entre lámina y clavador, y toma el 'hasta 15 °C' de las pinturas como publicidad.",
+   "segments": [
+    {
+     "title": "Cinco pruebas, cinco números distintos — fíjate qué midió cada una",
+     "text": "El zinc es un radiador: el sol calienta la lámina y la lámina te tira el calor encima. Lo que lo frena, medido:\n\n• Foil bajo la lámina (Trinidad, UWI): cara inferior del cielo hasta 5 °C más fría al aire libre (un pico, no un promedio); la pintura de aluminio por debajo dio como la mitad; en laboratorio foil −7 °C contra pintura −3 °C a 70 °C.\n• Barrera radiante multicapa (Austin, Texas, Fraunhofer/DOE 2013): aire del entretecho −3.4 °C en promedio a mitad del verano, carga de enfriamiento que viene del entretecho −34%, casa entera solo ~4%.\n• Techo galvanizado pintado de blanco (casas de prueba en Gambia): máxima diaria adentro −0.93 °C, y −1.74 °C de noche (21–24 h).\n• Recubrimiento frío sobre lámina galvanizada (Universidad de Costa Rica, 2019, 2 meses, 95 lecturas): superficie de la lámina solo −0.85 °C en promedio, 'menor que en estudios anteriores'.\n• Techo de metal blanco (Florida, FSEC): −47% de calor que entra por el techo, Galvalume −32%, galvanizado −22% (cada uno contra el techo de referencia del estudio).\n\nMiden cosas distintas (superficie del cielo, aire del entretecho, máxima del cuarto, superficie de la lámina, flujo de calor), así que no los sumes. Pero el patrón es claro: en lugares húmedos y nublados la pintura arriba da como 1 °C; una capa brillante frente a una cámara de aire da varios."
+    },
+    {
+     "title": "Espuma con aluminio en las dos caras, debajo de los clavadores, en cada casa",
+     "text": "Compra espuma con aluminio en LAS DOS caras (SINSA Prodex AD10: 1.22 × 20 m, 10 mm, C$7,360 el rollo ≈ C$302/m²). Fíjala por DEBAJO de los clavadores de perfil C, así la lámina sigue apoyada directo sobre acero o madera y cada tornillo de techo aprieta sobre algo firme. El peralte del clavador es tu cámara de aire; el aluminio de arriba mira esa cámara, el de abajo mira el cuarto.\n\nEn un techo de vigas de madera con clavadores, tiéndela sobre las vigas antes de poner los clavadores y que el ingeniero apruebe cómo se fijan los clavadores a través de ella (regla nuestra). Las guías de los fabricantes (BlueScope, ASI) ponen el foil ENCIMA de los clavadores; ponerlo debajo es criterio nuestro por los huracanes, no regla de ellos.\n\nÁrea, cálculo nuestro: 60 m² de piso a 27.5° ≈ 68 m² de pendiente + ~10% de traslapes ≈ 75 m² ≈ 3.1 rollos de 24.4 m². Una casa sola = 4 rollos = C$29,440; comprando para las 10+ casas ≈ C$22,600 por casa. Valor aproximado (cálculo nuestro, medidas distintas): C$22,600–29,440 por bajar 3.4–5 °C ≈ C$4,500–8,700 por °C. La pintura (siguiente parte) sale peor por °C.\n\nExtra: el foil es la capa que ataja el goteo de la noche. En lugares húmedos la mínima de la noche queda a 0.1–1.1 °C del punto de rocío (datos de Filipinas), así que el zinc pelado 'llueve' adentro. BlueScope: el foil lo ataja si la lámina fría no lo toca y los traslapes (~100 mm) van con cinta — reduce el goteo; la ventilación sola 'no lo elimina por completo'.",
+     "roi": {
+      "cost": "≈C$302/m² de material; ≈C$22,600–29,440 por casa de trabajador de 60 m² (cálculo nuestro, precio SINSA) + cinta y tornillos (estimado)",
+      "result": "Hasta −5 °C en el cielo (pico UWI), −3.4 °C en el aire del entretecho (Fraunhofer); mucho menos goteo de condensación sobre las camas",
+      "avoid": "Un cuarto donde no se puede dormir hasta medianoche, colchones mojados y manchas de óxido por la condensación de la noche",
+      "verdict": "Hazlo en todos los techos — pero debajo de la estructura, no encima"
+     }
+    },
+    {
+     "title": "Cinco detalles gratis deciden si el foil sirve o no",
+     "text": "El material es el gasto; ponerlo bien es gratis:\n1. Cara brillante hacia una CÁMARA DE AIRE. Foil pegado al metal caliente pasa el calor directo (la emitancia del aluminio es 0.03–0.06 — Fraunhofer; solo ayuda si mira al aire: explicación nuestra).\n2. Debajo de los clavadores el peralte ya da la cámara, así que déjalo templado, sin bolsas — las bolsas juntan agua. (La regla de BlueScope de dejarlo colgar es para foil puesto ENCIMA de los clavadores: ahí debe colgar para que la lámina fría no lo toque.)\n3. Traslapa 100 mm, la de arriba sobre la de abajo como tejas, y pega cada traslape con cinta de aluminio (BlueScope).\n4. Saca la orilla de abajo por encima de la solera y de la fascia, para que el goteo salga de la casa y no moje el remate de la pared (regla nuestra).\n5. Mantén ventilado el entretecho (ASI: lo que frena la ventilación atrapa vapor de agua) — y cierra los aleros con malla contra murciélagos y ratas.",
+     "roi": {
+      "cost": "Cinta de aluminio + 30 min de supervisión por techo (estimado)",
+      "result": "Los mismos rollos dan el efecto probado y no la mitad",
+      "avoid": "Foil que gotea al cuarto, que mete agua en la solera o que se vuelve nido de murciélagos",
+      "verdict": "Siempre — enséñale al equipo un tramo de muestra primero"
+     }
+    },
+    {
+     "title": "Creerle al 'hasta 15 °C' del bote de pintura",
+     "text": "El Thermostyl de Sur (C$1,197.27 el galón) dice que 'puede reducir hasta en 15 °C' la temperatura interna de un techo metálico 'aplicada en el espesor indicado' — sin rendimiento ni condiciones de prueba en la página. Los números de campo independientes andan por 1 °C (Gambia −0.93 °C máxima adentro; Costa Rica −0.85 °C en la lámina). El estudio de campo de NTU en Singapur encontró el aire de la calle hasta 2 °C más fresco a las 4 pm en un estudio de campo con pintura fría (techos y paredes pintados).\n\nValor aproximado, cálculo nuestro suponiendo 10 m² por galón (estimado): ~68 m² de techo ≈ 7 galones ≈ C$8,400 por más o menos 1 °C — más córdobas por °C que el foil (C$4,500–8,700), y la pintura blanca se ensucia y hay que repintarla (todavía no encontramos cada cuánto en el trópico).\n\nUsa la pintura blanca como extra en el Pacífico encima del foil, no en vez del foil."
+    },
+    {
+     "title": "Australia y Filipinas: la otra mitad de la historia, la condensación",
+     "text": "Australian Steel Institute (2021): manta pegada debajo de la lámina, foil impermeable debajo de ella, entretecho ventilado — 'lo que restringe la ventilación del entretecho puede atrapar vapor de agua'. Filipinas, en la misma franja de latitud que Nicaragua: mínimas de la noche a 0.1–1.1 °C del punto de rocío mes a mes en Dumaguete, humedad mensual 71–85% (PAGASA vía AEDO). Rangos de planificación de AEDO allá: foil debajo de láminas existentes ₱500–1,050/m², cielo con entretecho ventilado ₱484–1,127/m² — un cielo cuesta más o menos lo mismo que el foil, por eso el nivel premium lo agrega.\n\nLección para La Cruz: en el Caribe el foil es primero una capa contra la condensación y por comodidad, y solo después contra el calor."
+    }
+   ],
+   "tiers": {
+    "cheap": "Zinc pelado + espuma con aluminio solo sobre los cuartos, debajo de los clavadores, traslapes con cinta (≈C$302/m², SINSA) + malla en aleros. Pacífico: pintura blanca después si hace falta.",
+    "smart": "Espuma con aluminio en las dos caras debajo de los clavadores en toda la casa (≈C$22,600–29,440 por casa de 60 m², cálculo nuestro), traslapes con cinta, goteo afuera de la fascia, entretecho ventilado con aleros con malla y ventilas altas.",
+    "premium": "Lo smart + un cielo liviano y ventilado (PVC o fibrocemento, todavía sin precio en Nicaragua) debajo del foil, y láminas blancas o claras en la casa del Pacífico. En Filipinas el cielo cuesta parecido al foil (rango de AEDO)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Aquí mandan el sol y la seca larga: el foil bajo la estructura da los °C más grandes. Un techo blanco o claro es un extra razonable (menos nubes que en el Caribe), pero la sal y el polvo lo opacan — planea lavarlo cada verano (estimado). La espuma lejos del fogón."
+    },
+    "caribbean": {
+     "why": "Las nubes y los 2,500–6,500 mm de lluvia hacen casi inútil la pintura arriba; el trabajo principal del foil es parar el goteo de la noche y algo de calor radiante. Ponlo SOLO debajo de los clavadores (nunca entre lámina y clavador — tornillos en huracán), saca los traslapes por fuera de la fascia, malla en aleros, y revisa cada año si hay óxido por debajo de la lámina."
+    }
+   },
+   "safety": "Huracán: nunca pongas espuma entre el zinc y el clavador en el techo del Caribe — la arandela del tornillo aprieta sobre espuma blanda, se afloja con el viento que sube y baja, y gotea (punto principal de The Skeptic; criterio nuestro, no hallamos prueba). Fija la capa debajo de la estructura y el patrón de tornillos de la Semana 4 queda igual. Fuego: la espuma de polietileno arde y gotea (precaución nuestra); no la pongas en un techo encima de un fogón de leña o carbón — dale a la cocina su propio techo o déjala sin espuma ahí. Plastimex dice Clase A para su espuma con foil; no encontramos clasificación de fuego para el Prodex AD10. Electricidad: el foil conduce — cables siempre en tubo y nunca grapes a través de un cable. En las pendientes de 25–30° de la lección del 2026-12-18 trabaja con arnés o escalera de techo. Sismo: la capa pesa poco y no cambia la estructura.",
+   "steps": [
+    "Mide cada agua del techo, no el piso: área ÷ cos(pendiente) + 10% de traslapes (p. ej. 60 m² a 27.5° → ~75 m²).",
+    "Escoge espuma con aluminio en las dos caras — una cara mira a la cámara de aire, la otra al cuarto.",
+    "Haz un tramo de muestra y revisa: cara brillante hacia una cámara de aire, templado (sin bolsas que junten agua), traslapes de 100 mm, el de arriba sobre el de abajo.",
+    "Fija el foil por debajo de los clavadores con tornillos con arandela o reglillas cada 60 cm (estimado); nunca entre lámina y clavador.",
+    "Pega cada traslape con cinta de aluminio; saca la orilla baja por encima de la solera y la fascia para que el goteo salga de la casa.",
+    "Mantén la ventilación: aberturas con malla en los aleros y arriba (próxima lección); cierra huecos contra murciélagos y ratas.",
+    "Nada de espuma encima de fogones; cables en tubo, nada grapado a través de un cable.",
+    "Prueba: a la 1–2 pm, termómetro infrarrojo en el lado del cuarto de un tramo con foil contra uno sin foil — anota los °C."
+   ],
+   "materials": [
+    {
+     "name": "Prodex AD10 (espuma PE de 10 mm, aluminio en las dos caras, 1.22 × 20 m)",
+     "cost": "C$7,360 el rollo ≈ C$302/m² (SINSA)",
+     "life": "No hallamos datos de vida útil en el trópico; mantenlo seco y a la sombra bajo la lámina (estimado)",
+     "use": "Debajo de los clavadores en todos los techos; no encima de fogones"
+    },
+    {
+     "name": "Espuma delgada con aluminio en dos caras 3–5 mm (tipo Plastimex)",
+     "cost": "Todavía sin precio en Nicaragua",
+     "life": "Desconocida (estimado)",
+     "use": "Posible opción más barata para casas de trabajadores — primero buscar precio"
+    },
+    {
+     "name": "Pintura térmica para techo Sur Thermostyl",
+     "cost": "C$1,197.27 el galón (Sur Nicaragua); rendimiento no indicado",
+     "life": "No indica cada cuánto repintar; el polvo y el moho la opacan (estimado)",
+     "use": "Extra en el Pacífico encima de la lámina, después del foil"
+    },
+    {
+     "name": "Cinta de aluminio",
+     "cost": "Precio todavía no encontrado en Nicaragua (estimado: poco al lado de los rollos)",
+     "life": "Lo mismo que el foil si se mantiene seca (estimado)",
+     "use": "En cada traslape de 100 mm"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "San Juan, Puerto Rico, marzo de 2018: lonas azules todavía tapan techos meses después del huracán María. Lo que pongas debajo de la lámina no debe debilitar cómo va atornillada."
+    },
+    {
+     "caption": "Un techo blanco en una tienda grande en Illinois: el blanco refleja el sol, pero las pruebas en lugares calientes y húmedos dieron solo como 1 °C adentro — la pintura es un extra, no la solución principal."
+    },
+    {
+     "caption": "Un techo en el proyecto 'El Jardín de la Vida' en Ometepe, Nicaragua. Mira debajo de los techos de la zona: casi ninguno tiene nada entre la lámina caliente y la gente."
+    },
+    {
+     "caption": "León, Nicaragua, en el Pacífico caliente como Aposentillo: un mar de techos al sol. De este lado el enemigo es el sol; del lado Caribe es el goteo de la noche."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "¿Techos de lámina? Elimina el calor con este aislante térmico"
+    },
+    {
+     "t": "Instalación de manta térmica (sin quitar el techo) y cielo de PVC (en portugués)"
+    },
+    {
+     "t": "Cómo poner manta térmica en el techo de la forma correcta (en portugués)"
+    },
+    {
+     "t": "Techo blanco pintado con látex común queda 33% menos caliente — prueba (en portugués)"
+    },
+    {
+     "t": "RoofingFoil — cómo instalar una barrera radiante en techos de metal o teja (en inglés)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Foil bajo la estructura, frente a una cámara de aire</text><circle cx=\"30\" cy=\"42\" r=\"10\" fill=\"#d9774a\"/><line x1=\"44\" y1=\"50\" x2=\"80\" y2=\"70\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"56\" x2=\"70\" y2=\"80\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><polyline points=\"60,82 75,76 90,82 105,76 120,82 135,76 150,82 165,76 180,82 195,76 210,82 225,76 240,82 255,76 270,82 285,76 300,82 315,76 330,82\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><text x=\"230\" y=\"68\" fill=\"#ecebe4\" font-size=\"9\">zinc 70 °C+ al sol (est.)</text><rect x=\"95\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><rect x=\"200\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><rect x=\"300\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><text x=\"216\" y=\"100\" fill=\"#b08a5a\" font-size=\"8.5\">clavador</text><line x1=\"60\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"110\" y=\"134\" fill=\"#6fbf73\" font-size=\"9\">espuma con aluminio, dos caras</text><line x1=\"150\" y1=\"84\" x2=\"150\" y2=\"113\" stroke=\"#ecebe4\" stroke-dasharray=\"2,2\"/><text x=\"120\" y=\"98\" fill=\"#ecebe4\" font-size=\"8\">cámara aire</text><line x1=\"270\" y1=\"86\" x2=\"270\" y2=\"106\" stroke=\"#d9774a\" stroke-width=\"3\"/><line x1=\"270\" y1=\"120\" x2=\"270\" y2=\"136\" stroke=\"#d9774a\" stroke-width=\"1\" /><text x=\"278\" y=\"132\" fill=\"#d9774a\" font-size=\"8.5\">menos calor abajo</text><path d=\"M60,108 L40,116\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"8\" y=\"128\" fill=\"#ecebe4\" font-size=\"8\">el goteo sale al alero</text><line x1=\"60\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"70\" y=\"166\" fill=\"#ecebe4\" font-size=\"9\">cuarto / entretecho — ventilado</text><rect x=\"8\" y=\"176\" width=\"344\" height=\"40\" rx=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/><text x=\"14\" y=\"190\" fill=\"#6fbf73\" font-size=\"8.5\">Foil: cielo −5 °C máx (UWI); aire entretecho −3.4 °C (Fraunhofer)</text><text x=\"14\" y=\"202\" fill=\"#ecebe4\" font-size=\"8.5\">Pintura blanca: máx interior −0.93 °C (Gambia); lámina −0.85 °C (UCR)</text><text x=\"14\" y=\"213\" fill=\"#d9774a\" font-size=\"8.5\">Nunca espuma entre lámina y clavador (tornillos en huracán)</text></svg>"
+  },
+  "pt": {
+   "theme": "Telhados e ventilação",
+   "title": "Calor sob o zinco: manta sob a estrutura ganha da tinta em cima — °C por córdoba",
+   "hook": "Ricardo, sob um telhado de zinco nu os ganhos medidos são pequenos mas reais: a manta sob a telha baixou até 5 °C o calor do forro em Trinidad, enquanto a tinta branca deu cerca de 1 °C na Gâmbia e na Costa Rica. Coloque espuma com alumínio nas duas faces SOB as terças (≈C$302/m²; ≈75 m² ≈ C$22.600 por casa de trabalhador de 60 m² comprando rolos para várias casas, conta nossa), nunca entre a telha e a terça, e trate o 'até 15 °C' das tintas como propaganda.",
+   "segments": [
+    {
+     "title": "Cinco testes, cinco números diferentes — veja o que cada um mediu",
+     "text": "O zinco é um radiador: o sol esquenta a telha e a telha joga o calor em cima de você. O que segura isso, medido:\n\n• Manta sob a telha (Trinidad, UWI): face inferior do forro até 5 °C mais fria ao ar livre (um pico, não uma média); tinta de alumínio por baixo deu cerca da metade; em laboratório manta −7 °C contra tinta −3 °C a 70 °C.\n• Barreira radiante multicamada (Austin, Texas, Fraunhofer/DOE 2013): ar do sótão −3.4 °C em média no meio do verão, carga de resfriamento vinda do sótão −34%, casa inteira só ~4%.\n• Telhado galvanizado pintado de branco (casas de teste na Gâmbia): máxima diária dentro −0.93 °C, e −1.74 °C à noite (21–24 h).\n• Revestimento frio sobre telha galvanizada (Universidade da Costa Rica, 2019, 2 meses, 95 leituras): superfície da telha só −0.85 °C em média, 'menor que em estudos anteriores'.\n• Telhado de metal branco (Flórida, FSEC): −47% de calor que entra pelo telhado, Galvalume −32%, galvanizado −22% (cada um contra o telhado de referência do estudo).\n\nMedem coisas diferentes (superfície do forro, ar do sótão, máxima do cômodo, superfície da telha, fluxo de calor), então não some. Mas o padrão é claro: em lugares úmidos e nublados a tinta em cima dá cerca de 1 °C; uma camada brilhante de frente para um vão de ar dá vários."
+    },
+    {
+     "title": "Espuma com alumínio nas duas faces, sob as terças, em cada casa",
+     "text": "Compre espuma com alumínio nas DUAS faces (SINSA Prodex AD10: 1.22 × 20 m, 10 mm, C$7.360 o rolo ≈ C$302/m²). Fixe POR BAIXO das terças de perfil C, assim a telha continua apoiada direto no aço ou na madeira e cada parafuso aperta sobre algo firme. A altura da terça vira o vão de ar; o alumínio de cima olha para esse vão, o de baixo olha para o cômodo.\n\nNum telhado de vigas de madeira com terças, estenda sobre as vigas antes de pôr as terças e peça ao engenheiro para aprovar a fixação das terças através dela (regra nossa). Os guias dos fabricantes (BlueScope, ASI) põem a manta SOBRE as terças; colocar por baixo é critério nosso por causa dos furacões, não regra deles.\n\nÁrea, conta nossa: 60 m² de piso a 27.5° ≈ 68 m² de caimento + ~10% de sobreposição ≈ 75 m² ≈ 3,1 rolos de 24,4 m². Uma casa só = 4 rolos = C$29.440; comprando para as 10+ casas ≈ C$22.600 por casa. Valor aproximado (conta nossa, medidas diferentes): C$22.600–29.440 por baixar 3.4–5 °C ≈ C$4.500–8.700 por °C. A tinta (próxima parte) sai pior por °C.\n\nBônus: a manta é a camada que segura o gotejamento da noite. Em lugares úmidos a mínima da noite fica a 0.1–1.1 °C do ponto de orvalho (dados das Filipinas), então o zinco nu 'chove' por dentro. BlueScope: a manta segura se a telha fria não a tocar e as sobreposições (~100 mm) levarem fita — reduz o gotejamento; só a ventilação 'não elimina por completo'.",
+     "roi": {
+      "cost": "≈C$302/m² de material; ≈C$22.600–29.440 por casa de trabalhador de 60 m² (conta nossa, preço SINSA) + fita e parafusos (estimativa)",
+      "result": "Até −5 °C no forro (pico UWI), −3.4 °C no ar do sótão (Fraunhofer); muito menos gotejamento de condensação sobre as camas",
+      "avoid": "Um quarto onde não dá para dormir até meia-noite, colchões molhados e manchas de ferrugem pela condensação da noite",
+      "verdict": "Faça em todos os telhados — mas sob a estrutura, não em cima"
+     }
+    },
+    {
+     "title": "Cinco detalhes grátis decidem se a manta funciona ou não",
+     "text": "O material é o gasto; instalar certo é grátis:\n1. Face brilhante para um VÃO DE AR. Manta colada no metal quente passa o calor direto (a emitância do alumínio é 0.03–0.06 — Fraunhofer; só ajuda olhando para o ar: explicação nossa).\n2. Sob as terças a altura da terça já dá o vão, então deixe esticada, sem barrigas — barrigas juntam água. (A regra da BlueScope de deixar cair é para manta posta SOBRE as terças: ali ela deve cair para a telha fria não tocar.)\n3. Sobreponha 100 mm, a de cima sobre a de baixo como telhas, e cole cada sobreposição com fita de alumínio (BlueScope).\n4. Leve a borda de baixo por cima do frechal e da testeira, para que a gota saia da casa e não molhe o topo da parede (regra nossa).\n5. Mantenha o sótão ventilado (ASI: o que restringe a ventilação prende vapor de água) — e feche os beirais com tela contra morcegos e ratos.",
+     "roi": {
+      "cost": "Fita de alumínio + 30 min de supervisão por telhado (estimativa)",
+      "result": "Os mesmos rolos dão o efeito testado e não a metade",
+      "avoid": "Manta que pinga no quarto, que joga água no frechal ou que vira ninho de morcegos",
+      "verdict": "Sempre — mostre à equipe um trecho de amostra primeiro"
+     }
+    },
+    {
+     "title": "Acreditar no 'até 15 °C' da lata de tinta",
+     "text": "O Thermostyl da Sur (C$1.197,27 o galão) diz que 'pode reduzir até 15 °C' a temperatura interna de um telhado metálico 'aplicado na espessura indicada' — sem rendimento nem condições de teste na página. Os números de campo independentes ficam em cerca de 1 °C (Gâmbia −0.93 °C máxima interna; Costa Rica −0.85 °C na telha). O estudo de campo da NTU em Cingapura achou o ar da rua até 2 °C mais fresco às 16 h num estudo de campo com tinta fria (telhados e paredes pintados).\n\nValor aproximado, conta nossa supondo 10 m² por galão (estimativa): ~68 m² de telhado ≈ 7 galões ≈ C$8.400 por cerca de 1 °C — mais córdobas por °C que a manta (C$4.500–8.700), e a tinta branca suja e precisa repintar (ainda não achamos o intervalo nos trópicos).\n\nUse a tinta branca como extra no Pacífico por cima da manta, não no lugar dela."
+    },
+    {
+     "title": "Austrália e Filipinas: a outra metade da história, a condensação",
+     "text": "Australian Steel Institute (2021): manta colada sob a telha, folha impermeável abaixo dela, sótão ventilado — 'práticas que restringem a ventilação do sótão podem prender vapor de água'. Filipinas, na mesma faixa de latitude da Nicarágua: mínimas da noite a 0.1–1.1 °C do ponto de orvalho mês a mês em Dumaguete, umidade mensal 71–85% (PAGASA via AEDO). Faixas de planejamento da AEDO lá: manta sob telhas existentes ₱500–1.050/m², forro com sótão ventilado ₱484–1.127/m² — um forro custa mais ou menos o mesmo que a manta, por isso o nível premium o inclui.\n\nLição para La Cruz: no Caribe a manta é primeiro uma camada contra a condensação e pelo conforto, e só depois contra o calor."
+    }
+   ],
+   "tiers": {
+    "cheap": "Zinco nu + espuma com alumínio só sobre os quartos, sob as terças, sobreposições com fita (≈C$302/m², SINSA) + tela nos beirais. Pacífico: tinta branca depois se precisar.",
+    "smart": "Espuma com alumínio nas duas faces sob as terças na casa toda (≈C$22.600–29.440 por casa de 60 m², conta nossa), sobreposições com fita, gota para fora da testeira, sótão ventilado com beirais telados e aberturas altas.",
+    "premium": "O smart + um forro leve e ventilado (PVC ou fibrocimento, ainda sem preço na Nicarágua) sob a manta, e telhas brancas ou claras na casa do Pacífico. Nas Filipinas o forro custa parecido com a manta (faixa da AEDO)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Aqui mandam o sol e a seca longa: a manta sob a estrutura dá os maiores °C. Um telhado branco ou claro é um extra razoável (menos nuvens que no Caribe), mas sal e poeira o opacam — planeje lavar a cada estação seca (estimativa). Espuma longe do fogão."
+    },
+    "caribbean": {
+     "why": "Nuvens e 2.500–6.500 mm de chuva tornam quase inútil a tinta em cima; o trabalho principal da manta é parar o gotejamento da noite e parte do calor radiante. Coloque SÓ sob as terças (nunca entre telha e terça — parafusos no furacão), leve as sobreposições para fora da testeira, tela nos beirais, e revise todo ano se há ferrugem sob a telha."
+    }
+   },
+   "safety": "Furacão: nunca coloque espuma entre o zinco e a terça no telhado do Caribe — a arruela do parafuso aperta sobre espuma mole, afrouxa com o vento que sobe e desce, e vaza (ponto principal de The Skeptic; critério nosso, não achamos teste). Fixe a camada sob a estrutura e o padrão de parafusos da Semana 4 fica igual. Fogo: a espuma de polietileno queima e pinga (cautela nossa); não a coloque num telhado sobre fogão a lenha ou carvão — dê à cozinha um telhado próprio ou deixe sem espuma ali. A Plastimex declara Classe A para sua espuma com alumínio; não achamos classificação de fogo para o Prodex AD10. Eletricidade: o alumínio conduz — fios sempre em eletroduto e nunca grampeie através de um fio. Nos caimentos de 25–30° da lição de 2026-12-18 trabalhe com cinto ou escada de telhado. Sismo: a camada pesa pouco e não muda a estrutura.",
+   "steps": [
+    "Meça cada água do telhado, não o piso: área ÷ cos(inclinação) + 10% de sobreposição (ex. 60 m² a 27.5° → ~75 m²).",
+    "Escolha espuma com alumínio nas duas faces — uma face olha para o vão de ar, a outra para o cômodo.",
+    "Faça um trecho de amostra e confira: face brilhante para um vão de ar, esticada (sem barrigas que juntem água), sobreposição de 100 mm, a de cima sobre a de baixo.",
+    "Fixe a manta por baixo das terças com parafusos com arruela ou ripas a cada 60 cm (estimativa); nunca entre telha e terça.",
+    "Cole cada sobreposição com fita de alumínio; leve a borda baixa por cima do frechal e da testeira para que a gota saia da casa.",
+    "Mantenha a ventilação: aberturas teladas nos beirais e no alto (próxima lição); feche frestas contra morcegos e ratos.",
+    "Nada de espuma sobre fogões; fios em eletroduto, nada grampeado através de um fio.",
+    "Teste: às 13–14 h, termômetro infravermelho no lado do cômodo de um trecho com manta contra um sem — anote os °C."
+   ],
+   "materials": [
+    {
+     "name": "Prodex AD10 (espuma PE de 10 mm, alumínio nas duas faces, 1.22 × 20 m)",
+     "cost": "C$7.360 o rolo ≈ C$302/m² (SINSA)",
+     "life": "Não achamos dados de vida útil nos trópicos; mantenha seco e na sombra sob a telha (estimativa)",
+     "use": "Sob as terças em todos os telhados; não sobre fogões"
+    },
+    {
+     "name": "Espuma fina com alumínio nas duas faces 3–5 mm (tipo Plastimex)",
+     "cost": "Ainda sem preço na Nicarágua",
+     "life": "Desconhecida (estimativa)",
+     "use": "Possível opção mais barata para casas de trabalhadores — primeiro achar preço"
+    },
+    {
+     "name": "Tinta térmica para telhado Sur Thermostyl",
+     "cost": "C$1.197,27 o galão (Sur Nicarágua); rendimento não informado",
+     "life": "Não informa quando repintar; poeira e mofo a opacam (estimativa)",
+     "use": "Extra no Pacífico por cima da telha, depois da manta"
+    },
+    {
+     "name": "Fita de alumínio",
+     "cost": "Preço ainda não achado na Nicarágua (estimativa: pouco perto dos rolos)",
+     "life": "O mesmo que a manta se ficar seca (estimativa)",
+     "use": "Em cada sobreposição de 100 mm"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "San Juan, Porto Rico, março de 2018: lonas azuis ainda cobrem telhados meses depois do furacão Maria. O que você coloca sob a telha não pode enfraquecer como ela é parafusada."
+    },
+    {
+     "caption": "Um telhado branco numa loja grande em Illinois: o branco reflete o sol, mas os testes em lugares quentes e úmidos deram só cerca de 1 °C dentro — a tinta é um extra, não a solução principal."
+    },
+    {
+     "caption": "Um telhado no projeto 'El Jardín de la Vida' em Ometepe, Nicarágua. Olhe sob os telhados da região: quase nenhum tem algo entre a telha quente e as pessoas."
+    },
+    {
+     "caption": "León, Nicarágua, no Pacífico quente como Aposentillo: um mar de telhados ao sol. Deste lado o inimigo é o sol; do lado Caribe é o gotejamento da noite."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Telhados de chapa? Elimine o calor com este isolante térmico (em espanhol)"
+    },
+    {
+     "t": "Instalação de manta térmica (sem remover telhado) e instalação de forro PVC"
+    },
+    {
+     "t": "Como colocar manta térmica no telhado do jeito certo!"
+    },
+    {
+     "t": "Telhado branco pintado com látex comum fica 33% menos quente — teste"
+    },
+    {
+     "t": "RoofingFoil — como instalar uma barreira radiante em telhados de metal ou telha (em inglês)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Manta sob a estrutura, de frente para um vão de ar</text><circle cx=\"30\" cy=\"42\" r=\"10\" fill=\"#d9774a\"/><line x1=\"44\" y1=\"50\" x2=\"80\" y2=\"70\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"56\" x2=\"70\" y2=\"80\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><polyline points=\"60,82 75,76 90,82 105,76 120,82 135,76 150,82 165,76 180,82 195,76 210,82 225,76 240,82 255,76 270,82 285,76 300,82 315,76 330,82\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><text x=\"230\" y=\"68\" fill=\"#ecebe4\" font-size=\"9\">zinco 70 °C+ ao sol (est.)</text><rect x=\"95\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><rect x=\"200\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><rect x=\"300\" y=\"84\" width=\"14\" height=\"22\" fill=\"#b08a5a\"/><text x=\"216\" y=\"100\" fill=\"#b08a5a\" font-size=\"8.5\">terça</text><line x1=\"60\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"110\" y=\"134\" fill=\"#6fbf73\" font-size=\"9\">espuma com alumínio, duas faces</text><line x1=\"150\" y1=\"84\" x2=\"150\" y2=\"113\" stroke=\"#ecebe4\" stroke-dasharray=\"2,2\"/><text x=\"120\" y=\"98\" fill=\"#ecebe4\" font-size=\"8\">vão de ar</text><line x1=\"270\" y1=\"86\" x2=\"270\" y2=\"106\" stroke=\"#d9774a\" stroke-width=\"3\"/><line x1=\"270\" y1=\"120\" x2=\"270\" y2=\"136\" stroke=\"#d9774a\" stroke-width=\"1\" /><text x=\"278\" y=\"132\" fill=\"#d9774a\" font-size=\"8.5\">menos calor embaixo</text><path d=\"M60,108 L40,116\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"8\" y=\"128\" fill=\"#ecebe4\" font-size=\"8\">a gota sai no beiral</text><line x1=\"60\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"70\" y=\"166\" fill=\"#ecebe4\" font-size=\"9\">cômodo / sótão — ventilado</text><rect x=\"8\" y=\"176\" width=\"344\" height=\"40\" rx=\"4\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"0.8\"/><text x=\"14\" y=\"190\" fill=\"#6fbf73\" font-size=\"8.5\">Manta: forro −5 °C máx (UWI); ar do sótão −3.4 °C (Fraunhofer)</text><text x=\"14\" y=\"202\" fill=\"#ecebe4\" font-size=\"8.5\">Tinta branca: máx interna −0.93 °C (Gâmbia); telha −0.85 °C (UCR)</text><text x=\"14\" y=\"213\" fill=\"#d9774a\" font-size=\"8.5\">Nunca espuma entre telha e terça (parafusos no furacão)</text></svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "Lewis, UWI thesis abstract — Thermal performance enhancement of low-cost tropical roofing via affordable passive strategies (Trinidad)",
+   "u": "https://uwispace.sta.uwi.edu/bitstreams/e43882ff-52bb-484d-ae16-ee4b0d5beb1a/download"
+  },
+  {
+   "t": "Fallahi et al. (Fraunhofer CSE / US DOE Building America, 2013) — Internal roof and attic thermal radiation control, cooling-dominated climates",
+   "u": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/roof_attic_thermal_radiation_control.pdf"
+  },
+  {
+   "t": "Malaria Journal 2021 — roof colour and indoor temperature in Gambian test houses (galvanized roofs)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8555212"
+  },
+  {
+   "t": "Universidad de Costa Rica (2019) — Cool roof coating effect on the surface temperature of rooftops in warm, humid weather (record)",
+   "u": "https://kimuk.conare.ac.cr/Record/PUCR_652ecf2c213a319bbfdaaa217228e9fe"
+  },
+  {
+   "t": "Parker et al. (FSEC) — metal roof colour and roof heat gain, Florida (via PNNL BASC)",
+   "u": "https://basc.pnnl.gov/sites/default/files/resource/ParkerD21-6.pdf"
+  },
+  {
+   "t": "BlueScope — How to prevent condensation problems under metal roofing",
+   "u": "https://www.bluescopesteel.com.au/howto/prevent-condensation-problems"
+  },
+  {
+   "t": "Australian Steel Institute — Factsheet #3: Blanket and foil insulation of metal roofing (2021)",
+   "u": "https://www.steel.org.au/Membership/media/Australian-Steel-Institute/NCC2022/Blanket-and-foil-insulation-of-metal-roofing.pdf"
+  },
+  {
+   "t": "AEDO Construction (2026) — Metal roof condensation in the Philippines: dew point, fixes and planning costs",
+   "u": "https://aedoconstruction.com/blog/metal-roof-condensation-philippines/"
+  },
+  {
+   "t": "SINSA — Prodex AD10 insulation roll 1.22 × 20 m, 10 mm foam, aluminium both faces (C$7,360)",
+   "u": "https://www.sinsa.com.ni/aislante-termico-de-espuma-ad10-prodex-rollo122mtsx20mtsx10mmaluminioaluminio-100928121/p"
+  },
+  {
+   "t": "Sur Nicaragua — Thermostyl thermal-insulating roof paint (C$1,197.27 per gallon)",
+   "u": "https://www.surnicaragua.com/product-page/thermostyl"
+  },
+  {
+   "t": "Plastimex 2024 catalogue — double-faced foil foam rolls (3/5 mm), Class A claim",
+   "u": "https://plastimexsa.com/guatemala/wp-content/uploads/2024/11/CATALOGO-AISLANTE-TERMICO-PLASTIMEX-2024.pdf"
+  },
+  {
+   "t": "Library of Congress Country Studies — Nicaragua: climate (Caribbean lowlands 2,500–6,500 mm/yr)",
+   "u": "http://countrystudies.us/nicaragua/21.htm"
+  },
+  {
+   "t": "NTU Singapore (2024) — cool paint field study, street air up to 2 °C cooler",
+   "u": "https://www3.ntu.edu.sg/CorpComms2/Documents/2024/03_Mar/PhysOrg_240325_coolpaint.pdf"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "High vents: how much opening at eave and ridge",
+   "why": "Next Week-4 lesson (high vents) — the foil only works with a ventilated roof space",
+   "found": "AEDO cites the Australian NCC 2022 (via Lysaght PAB14): 7,000 mm² per metre at the eaves + 5,000 mm² per metre high up (not a tropical code). ASI: ventilation at ridge and eave, 'may be augmented with a roof space ventilator'. BlueScope: ventilation 'will not completely eliminate the condensation cycle'. Next: a tropical rule (Caribbean/Brazil/India) for vent area per m² of floor, and stack-effect numbers.",
+   "links": [
+    "https://aedoconstruction.com/blog/metal-roof-condensation-philippines/",
+    "https://www.steel.org.au/Membership/media/Australian-Steel-Institute/NCC2022/Blanket-and-foil-insulation-of-metal-roofing.pdf"
+   ]
+  },
+  {
+   "topic": "Cheaper foil for 10+ worker houses",
+   "why": "Prodex AD10 ≈ C$22,600 per house; a thin laminate may give most of the radiant effect",
+   "found": "Plastimex 3/5 mm double-faced foil foam (catalogue, no price); Brazil sells 1-face and 2-face 'manta de subcobertura' rolls (Telhanorte/Brasfoil listings). Next: Nicaraguan price of thin foil laminate or 3–5 mm foil foam, and fire class.",
+   "links": [
+    "https://plastimexsa.com/guatemala/wp-content/uploads/2024/11/CATALOGO-AISLANTE-TERMICO-PLASTIMEX-2024.pdf",
+    "https://www.telhanorte.com.br/tecido-isolante-termico-2-fases-15m2-brasfoil-1770314/p"
+   ]
+  },
+  {
+   "topic": "Gutters for Caribbean downpours",
+   "why": "Week-4 rotation: gutters after vents",
+   "found": "Caribbean lowlands 2,500–6,500 mm/yr (countrystudies). Next: design rainfall intensity (mm/h) for Bluefields/La Cruz and gutter size per m² of roof; galvanized vs PVC gutter life in salt air.",
+   "links": [
+    "http://countrystudies.us/nicaragua/21.htm"
+   ]
+  }
+ ],
+ "inspected": true
+}
