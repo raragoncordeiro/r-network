@@ -352,6 +352,8 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 #ckAuto.on{outline:2px solid #22c55e}
 .ck-chips{display:flex;gap:5px;overflow-x:auto;padding:2px 0 8px}.ck-chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card,#15151c);color:inherit;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;position:relative}
 .ck-chips button.on{background:#2563eb;border-color:#2563eb;color:#fff}.ck-chips i{font-style:normal;background:#f97316;color:#fff;border-radius:999px;font-size:10px;padding:0 5px;margin-left:4px}
+.ck-gbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px}.ck-gbar b{font-size:14px}
+.ck-gbar button{border:1px solid #f97316;background:transparent;color:#f97316;border-radius:999px;padding:6px 11px;font-size:12px;font-weight:700}.ck-gbar button:disabled{border-color:var(--line);color:var(--mut)}
 .ck-panel{background:var(--card,#15151c);border:1px solid var(--line);border-radius:12px;padding:4px 10px;margin-bottom:8px}
 .sl{padding:7px 0;border-bottom:1px solid var(--line)}.sl:last-child{border-bottom:none}.sl.ch{background:color-mix(in srgb,#f97316 9%,transparent);margin:0 -10px;padding:7px 10px}
 .sl-h{display:flex;align-items:center;gap:6px;font-size:13px}.sl-h b{flex:1;font-weight:600}.sl-h output{font-weight:800;font-size:14px;min-width:46px;text-align:right}
@@ -995,7 +997,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-8';
+  const APP_VER = '2026-12-21-9';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6077,7 +6079,10 @@ function tabSet2(){
   let h = `<div class="ck" id="tbCock" data-notr>${cockpitHTML()}</div>`;
   h += `<div class="ck-chips" data-notr>${groups.map(([t]) => { const c = GCHIP[t] || ['•', t, t, t], k = cnt(t);
     return `<button data-grp="${esc(t)}" class="${t === SGRP ? 'on' : ''}">${c[0]} ${esc(T3(c[1], c[2], c[3]))}${k ? `<i>${k}</i>` : ''}</button>`; }).join('')}</div>`;
-  h += `<div class="ck-panel" data-notr>${(SETG.find(g => g[0] === SGRP) || [, []])[1].map(slRow).join('')}</div>`;
+  const gItems = (SETG.find(g => g[0] === SGRP) || [, []])[1], gc = GCHIP[SGRP] || ['•', SGRP, SGRP, SGRP];
+  const gDiff = gItems.filter(([k]) => SETS[k] && k in ORIG && JSON.stringify(sv(k)) !== JSON.stringify(ORIG[k])).length;
+  h += `<div class="ck-gbar" data-notr><b>${gc[0]} ${esc(T3(gc[1], gc[2], gc[3]))}</b><button id="ckGReset" ${gDiff ? '' : 'disabled'}>⟲ ${T3('Originales de este grupo', 'Reset this group', 'Originais deste grupo')}${gDiff ? ` (${gDiff})` : ''}</button></div>`;
+  h += `<div class="ck-panel" data-notr>${gItems.map(slRow).join('')}</div>`;
   if (SGRP.includes('Universo')) h += uniBox();
   h += `<details class="tb-card ck-det" data-notr><summary><b>🤖 ${T3('Optimizar (búsqueda grande, 30–60 min)', 'Optimize (big search, 30–60 min)', 'Otimizar (busca grande, 30–60 min)')}</b>${S.optimizer && S.optimizer.status === 'running' ? ` · ⏳ ${S.optimizer.pct || 0}%` : ''}</summary>${optBox().replace(/^<div class="tb-card" data-notr>/, '<div>')}</details>`;
   const L = (S.settings && S.settings.log) || [];
@@ -6092,6 +6097,12 @@ function refreshCockpit(){ const el = $('tbCock'); if (el) { el.innerHTML = cock
 function bindCock(){
   if ($('ckUndo')) $('ckUndo').onclick = () => { DIRTY = {}; render(); };
   if ($('ckOrig')) $('ckOrig').onclick = resetOrig;
+  if ($('ckGReset')) $('ckGReset').onclick = () => {
+    const items = (SETG.find(g => g[0] === SGRP) || [, []])[1];
+    items.forEach(([k]) => { if (!SETS[k] || !(k in ORIG)) return;
+      if (JSON.stringify(SETS[k].value) === JSON.stringify(ORIG[k])) delete DIRTY[k]; else DIRTY[k] = ORIG[k]; });
+    render(); scheduleTest();
+  };
   if ($('ckAuto')) $('ckAuto').onclick = () => { AUTOT = !AUTOT; try { localStorage.setItem('tb.autot', AUTOT ? '1' : '0'); } catch(e) {} if (AUTOT) scheduleTest(); refreshCockpit(); };
   if ($('ckApply')) $('ckApply').onclick = () => postSettings('settings', '¿Aplicar estos cambios al bot ahora?');
 }
