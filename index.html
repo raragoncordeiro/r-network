@@ -1001,7 +1001,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-10';
+  const APP_VER = '2026-12-21-11';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5288,7 +5288,7 @@ async function load(){
     const j = await r.json();
     if (!r.ok) throw new Error(j.error || ('HTTP ' + r.status));
     S = j; err = null;
-  } catch(e) { err = e.message || String(e); }
+  } catch(e) { err = e.message || String(e); clearTimeout(window.tbRetry); window.tbRetry = setTimeout(load, 5000); }
   busy = false;
   if (document.body.classList.contains('tbot') && !(tab === 'set' && Object.keys(DIRTY).length)) render();
 }
@@ -5389,7 +5389,7 @@ async function decideP(id, action, title){
     const j = await r.json();
     alert(j.ok ? (action === 'apply' ? '✅ ' + TR(j.note || 'Aplicado') : '❌ ' + TR('Rechazada. No se vuelve a proponer en 10 días.')) : (TR('No se pudo:') + ' ' + (j.error || r.status)));
   } catch(e) { alert(TR('No se pudo:') + ' ' + e.message); }
-  S = null; load();
+  load();
 }
 
 function reviewBox(){
@@ -5586,7 +5586,7 @@ async function rebuildUni(){
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
   try { const r = await fetch(base + '/universe?token=' + encodeURIComponent(c.token), {method: 'POST'}); const j = await r.json();
     alert(j.ok ? '🔄 ' + T3('Recalculando el universo. Tarda ~5–15 min.', 'Rebuilding the universe. Takes ~5–15 min.', 'Recalculando o universo. Leva ~5–15 min.') : '❌ ' + (j.errors || []).join('\n'));
-    S = null; load(); } catch(e) { alert(e.message); }
+    load(); } catch(e) { alert(e.message); }
 }
 function uniBox(){
   if (UNI === null) { loadUni(); return ''; }
@@ -5685,7 +5685,7 @@ async function postSettings(path, msg){
     if (!j.ok) { alert('❌ ' + (j.errors || [j.error]).join('\n')); return; }
     if (path === 'settings') { alert('✅ ' + ((j.tomorrow || []).length ? T3('Aplicado. Algunos cambios (tickers/universo) empiezan en la próxima apertura; el resto desde el próximo ciclo de 5 min.', 'Applied. Some changes (tickers/universe) start at the next open; the rest from the next 5-min cycle.', 'Aplicado. Algumas mudanças (tickers/universo) começam na próxima abertura; o resto no próximo ciclo de 5 min.') : T3('Aplicado desde el próximo ciclo de 5 min. Las posiciones abiertas mantienen su stop.', 'Applied from the next 5-min cycle. Open positions keep their stops.', 'Aplicado a partir do próximo ciclo de 5 min. Posições abertas mantêm o stop.'))); DIRTY = {}; UNI = null; await loadSettings(); }
     else alert('🧪 ' + TR(j.note || 'Probando…'));
-    S = null; load();
+    load();
   } catch(e) { alert(TR('No se pudo:') + ' ' + e.message); }
 }
 function testBox(){
@@ -5710,7 +5710,7 @@ async function startOpt(){
     'Rodar o otimizador? Testa ~60 combinações nos últimos 180 dias (30–60 min no servidor). Nada muda até você aplicar.'))) return;
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
   try { const r = await fetch(base + '/optimize?token=' + encodeURIComponent(c.token), {method: 'POST'}); const j = await r.json();
-    if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); S = null; load(); } catch(e) { alert(e.message); }
+    if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); load(); } catch(e) { alert(e.message); }
 }
 async function applyOpt(){
   const J = S.optimizer, ch = (J.winner || {}).changes || {};
@@ -5719,7 +5719,7 @@ async function applyOpt(){
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
   try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes: ch})});
     const j = await r.json(); if (!j.ok) { alert('❌ ' + (j.errors || []).join('\n')); return; }
-    alert('✅ ' + T3('Aplicado desde el próximo ciclo de 5 min.', 'Applied from the next 5-min cycle.', 'Aplicado a partir do próximo ciclo de 5 min.')); SETS = null; S = null; load(); } catch(e) { alert(e.message); }
+    alert('✅ ' + T3('Aplicado desde el próximo ciclo de 5 min.', 'Applied from the next 5-min cycle.', 'Aplicado a partir do próximo ciclo de 5 min.')); SETS = null; load(); } catch(e) { alert(e.message); }
 }
 function optBox(){
   const J = S.optimizer;
@@ -5809,13 +5809,13 @@ async function runPutsBT(){
     'Rodar o backtest de puts com preços reais de opções desde fev 2024? Leva ~10–30 min no servidor.'))) return;
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
   try { const r = await fetch(base + '/putsbt?token=' + encodeURIComponent(c.token), {method: 'POST'}); const j = await r.json();
-    if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); S = null; load(); } catch(e) { alert(e.message); }
+    if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); load(); } catch(e) { alert(e.message); }
 }
 async function togglePuts(on){
   if (on && !confirm(T3('¿Activar los puts? El bot comprará puts (paper) cuando vea tendencia bajista.', 'Turn puts on? The bot will buy puts (paper) when it sees a downtrend.', 'Ativar os puts? O bot comprará puts (paper) quando vir tendência de baixa.'))) return;
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
   try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes: {'puts.enabled': on}})});
-    const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); SETS = null; S = null; load(); } catch(e) { alert(e.message); }
+    const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); SETS = null; load(); } catch(e) { alert(e.message); }
 }
 const PWHY = {no_downtrend: ['sin tendencia bajista', 'no downtrend', 'sem tendência de baixa'], ema50_not_falling: ['EMA50 no baja', 'EMA50 not falling', 'EMA50 não cai'],
   no_fresh_break: ['sin ruptura nueva', 'no fresh break', 'sem rompimento novo'], oversold: ['ya sobrevendida', 'already oversold', 'já sobrevendida'],
@@ -6129,8 +6129,9 @@ function pollTest(){
   clearTimeout(TPOLL);
   TPOLL = setTimeout(async () => {
     const c = cfg();
-    try { const r = await fetch(c.url + (c.url.includes('?') ? '&' : '?') + 'token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
-      if (S && j.settings) { S.settings = j.settings; S.optimizer = j.optimizer; } } catch(e) {}
+    try { const j = await jobGet('test'); if (S && S.settings && j) S.settings.test_job = j; } catch(e) {
+      try { const r = await fetch(c.url + (c.url.includes('?') ? '&' : '?') + 'token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
+        if (S && j.settings) { S.settings = j.settings; S.optimizer = j.optimizer; } } catch(e2) {} }
     refreshCockpit();
     const J = S && S.settings && S.settings.test_job;
     if (J && J.status === 'running' && tab === 'set') pollTest();
@@ -6170,11 +6171,17 @@ async function startRerun(){
     const j = await r.json(); if (!j.ok) { alert('❌ ' + (j.errors || [j.error]).join('\n')); return; }
     S.rerun = {id: j.id, status: 'running', pct: 0}; render(); pollRerun(); } catch(e) { alert(e.message); }
 }
+async function jobGet(name){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  const r = await fetch(base + '/job?name=' + name + '&token=' + encodeURIComponent(c.token), {cache: 'no-store'});
+  if (!r.ok) throw new Error(r.status); return (await r.json()).job;
+}
 function pollRerun(){
   clearTimeout(RRPOLL);
   RRPOLL = setTimeout(async () => {
     const c = cfg();
-    try { const r = await fetch(c.url + (c.url.includes('?') ? '&' : '?') + 'token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json(); if (S) S.rerun = j.rerun; } catch(e) {}
+    try { const j = await jobGet('rerun'); if (S && j) S.rerun = j; } catch(e) {
+      try { const r = await fetch(c.url + (c.url.includes('?') ? '&' : '?') + 'token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json(); if (S) S.rerun = j.rerun; } catch(e2) {} }
     if (tab === 'rr') render();
     if (S && S.rerun && S.rerun.status === 'running') pollRerun();
   }, 1500);
@@ -6255,7 +6262,8 @@ function render(){
     h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
-  if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + (S ? '' : setup());
+  if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
+  else if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + setup();
   box.innerHTML = h;
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; try { localStorage.setItem('tb.tab', tab); } catch(e) {} window.scrollTo(0, 0); render(); });
   if (tab === 'set' && SETS) bindSet2(box);
