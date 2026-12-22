@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-22",
+ "hook": "Hey R, I reviewed 74 new ads (42 from one agent, none with a photo) and 0 passed Filete; one house passes your rule: a 4-bed, 4.5-bath, 312 m² house in La Estancia de Santo Domingo at $289k, the cheapest 4-bed ask there (24% below the other 4-beds, n=6), but the Devil's Advocate thinks it is just the entry price for condo units (risk 3). kwNicaragua cut three Masaya houses today (one $110k → $85k); after cleaning the comps it is fair, not a deal.",
+ "deals": [
+  {
+   "id": "32461447",
+   "title": "Elegant house in condominium, La Estancia de Santo Domingo — 4 bd / 4.5 ba, 312 m²",
+   "cat": "casas",
+   "loc": "La Estancia de Santo Domingo, Santo Domingo (Managua)",
+   "price": 289000,
+   "metric": "$926/m²; price 24% below Estancia de Santo Domingo 4-bd houses of 250–390 m² (median $382.5k, n=6; ≈15% below on $/m²); 23% below Santo Domingo same-size $/m² ($1,200, n=146 deduped)",
+   "value": "two methods: comps ≈ $341–383k (Estancia $1,094–1,226/m² × 312: 4-bd comps median to the ½–2× set) · land + build ≈ $151–253k (lot 350–450 m² × $90 + 312 m² × $450–800 × 0.85 for age, estimate; lot size unknown)",
+   "why": "Cheapest 4-bedroom asking price inside La Estancia de Santo Domingo: the other 4-bd houses there ask $310–420k, and Santo Domingo 4-bd rents are deep ($2,350/month median, n=236).",
+   "bear": "The Devil's Advocate says $289k is the entry price for the smaller condo units inside Estancia, not a discount: 250 m² asks $290k, 381 m² 4-bd $310k, three 468 m² houses $290k. The same seller has posted it 4 times (one repost today) with no price change since at least Nov 30, which suggests (3 weeks of data) it is not selling at this price.",
+   "risk": 3,
+   "verify": [
+    "built m² vs lot m², and the lot size compared with the 468 m² houses at $290k",
+    "HOA fee and condominium rules",
+    "escritura inscrita, libertad de gravamen, catastro, solvencia municipal"
+   ],
+   "rent": "yellow",
+   "rent_note": "Santo Domingo 4-bd rent median $2,350/month (n=236) ÷ $289k = 0.81% a month (Estancia 4-bd rents $1,500–4,500, median $2,500, n=9)",
+   "copies": [
+    "32196920",
+    "32455877",
+    "33409109"
+   ],
+   "source": "encuentra24 (robot)",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/elegant-house-for-sale-in-condominium-la-estancia-de-santo-domingo/32461447",
+   "img": "https://photos.encuentra24.com/t_or_fh_m/f_auto/v1/ni/32/46/14/47/32461447_44daea698d9def9a5e3d9a097bd38c29-9705196"
+  }
+ ],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "74 new ads, 0 with photo; 817 exits, 485 returns",
+   "detail": "Active 11,911 (−258 vs Monday). New: Edmundo Delgadillo 42 of 74 (several reposts of his own ads, e.g. the Estancia house), 22 houses, 20 house rentals, 9 lots; 0 of 74 have a photo. Exits: 508 houses, Keller Williams 461 + kwNicaragua 42 — robot 2.0.1 house cap (4,498 houses), so these are likely cap churn, not confirmed sales. 485 earlier exits came back (REAL ESTATE AGENT 144, kwNicaragua 66, Aurora 30)."
+  },
+  {
+   "headline": "9 price changes: kwNicaragua cut three Masaya houses at once",
+   "detail": "Masaya 'Parque La Reforma' 3-bd 350 m² $110k → $85k (−23%): 20% below Masaya same-size on raw comps, but only ≈8% below after the Devil's Advocate removed commercial, mixed-use and other-town ads (n=8, median $92.5k), and 350 m² is probably the lot → fair, not a deal. Masaya 5-bd 465 m² $90k → $85k; Masaya 3-bd 141 m² $90k → $85k. Nindirí (Los Brenes) 14,000 m² lot $520k → $320k (−38%) = $22.9/m², now in line with Nindirí land (≈$21/m², n=11). Diriamba 3-bd 215 m² $85k → $79.5k, Palmetto 4-bd $158k → $153k, Granada 2-bd 127 m² $70k → $65k (cheap end of Granada, but only 3 same-size comps and a generic pin). Bolonia apartment rental $450 → $480. Data error: a Las Colinas rental jumped $850 → $3,500 with '1 m²'."
+  },
+  {
+   "headline": "Since Nov 30: 1,543 listings added, 2,301 off the portal now",
+   "detail": "Counted from fs (first seen) and a (active) in market.json. 'Off the portal' is not 'sold': many house exits are the robot cap and come back. The dashboard panel for this still needs an app change (index.html), which agents don't make."
+  },
+  {
+   "headline": "Photos of exits: 1,436/1,521 still have a photo id (94.4%)",
+   "detail": "Listings that left in the last 7 days and still have a photo id. My test loads of the photo host were refused by this run's network settings (HTTP 403 from the proxy), so I could not check whether Encuentra24 deletes the photos. New ads since Dec 9 with a photo: 63 of 1,094 (5.8%)."
+  },
+  {
+   "headline": "Yesterday's picks: both still at their price",
+   "detail": "Villa Fontana/Las Colinas 223 m² (33306153) still $165k on day 2; one of Keller Williams' two other $165k 'Villa Fontana' houses (31108759, 312 m²) left today. Los Balcones, Granada (32101638) and its copy 33405651 both still $129k. Legacy Soluciones + Angela Gutiérrez: 0 of 97 ads active, 2nd night in a row (on Dec 18 they came back after one night), Santa Teresa finca pick 31838050 still out; its RE/MAX copy 32078162 is still listed at $260k."
+  },
+  {
+   "headline": "My record: 70 picks, 5 hits, 1 miss — hit rate 83% (provisional)",
+   "detail": "Today's 1 pick brings the total to 70. 8 picks have left the market (11% vs 16.2% for the market). Most house-pick exits sit inside the robot's house cap and the Santa Teresa finca exit is the Legacy/Angela drop, so none count as confirmed sales until robot 2.0.2."
+  }
+ ],
+ "watch": "Legacy Soluciones + Angela Gutiérrez (97 ads, incl. the Santa Teresa finca pick) are out for a 2nd night: if they are still out tomorrow, it is a real removal, not a sale. Also load robot 2.0.2 (extension/r-robot.zip) on your PC: houses have been capped at ≈4,499 for 13 nights and only 5.8% of new ads since Dec 9 have a photo.",
+ "prep": [
+  {
+   "topic": "Estancia 312 m² condo: built vs lot, HOA, same unit as others?",
+   "why": "The pick passes your rule on 4-bd Estancia comps, but the Devil's Advocate thinks $289k is just the condo-unit entry price.",
+   "found": "Edmundo Delgadillo, 4 posts at $289k (32461447, 32196920, 32455877, repost 33409109 today), 4/4.5, 312 m²; Estancia condo units: 250 m² $290k (33209809), 381 m² 4-bd $310k (32873872), 468 m² 3-bd $290k ×3.",
+   "next": "Find the ad text by web search: built vs lot, HOA, year; does Edmundo cut it after the repost?",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/elegant-house-for-sale-in-condominium-la-estancia-de-santo-domingo/32461447"
+   ]
+  },
+  {
+   "topic": "Masaya 'Parque La Reforma' $85k: same house as 33315463?",
+   "why": "kwNicaragua cut 3 Masaya houses today; a 'Calle La Reforma' 3/2 230 m² at $90k (33315463) left Dec 21.",
+   "found": "33099992 3/2 350 m² (probably lot) $110k → $85k; cleaned Masaya comps median $92.5k (n=8) → ≈8% below, fair.",
+   "next": "Does 33315463 come back; built m², condition, and whether 'IS SOLD' in the title is literal (machine-translated 'se vende').",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/ag-is-sold-property-by-the-masaya-reform-park/33099992"
+   ]
+  },
+  {
+   "topic": "Legacy/Angela 97-ad drop: day 3",
+   "why": "If the group stays out a third night it is a real removal; it holds the Santa Teresa finca pick, which must not count as a sale.",
+   "found": "0 of 97 active Dec 22 (2nd night); Dec 18 drop reversed in one night; RE/MAX copy of Santa Teresa 32078162 still $260k.",
+   "next": "Count returns tomorrow; if still 0, mark the group's scorecard exits as 'removed', not sold.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 11911,
+  "new": 74,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-22 08:44 UTC)",
+   "discovernica.com (Granada islands)",
+   "web search: encuentra24 Estancia de Santo Domingo results"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-22T08:44:09.486Z",
+  "note": "Scheduled 7:10 ET run on fresh data (robot 2.0.1, 13th night of the house cap). Not Monday (no macro). No open [Broker] issues. Opened: discovernica 7120 (Granada island, stored copy); encuentra24 32248527 (Isleta El Recedo) failed with a client error; photo host refused (403). Filé Mignon: nothing new qualified — Isleta El Recedo (first seen Dec 15) is a copy of two Nov 30 ads at $525k for 520 m² ($1,008/m², already the top of the islet range). Devil's Advocate (subagent) cut Masaya 33099992 from deal to market (≈8% below on cleaned comps) and kept Estancia at risk 3; Granada 33272469 rejected (n=3). No orphanage pick (nothing new in a good barrio with ≥5 bd) and no finca pick (0 new fincas, 0 finca price changes, 2 finca exits). Inspector (subagent): fixed 8 → 9 price changes (added Masaya 141 m² and Bolonia rental), Estancia rents n=9 $1,500–4,500, comps band $341–383k, metric wording (price vs $/m²), 'likely cap churn', 'photo id', bear hedged. All other numbers, URLs and JSON verified."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, revisé 74 anuncios nuevos (42 de un solo agente, ninguno con foto) y 0 pasaron Filete; una casa pasa tu regla: 4 hab, 4.5 baños, 312 m² en La Estancia de Santo Domingo a $289k, la de 4 hab más barata ahí (24% bajo las otras de 4 hab, n=6), pero The Devil's Advocate cree que es solo el precio de entrada de las unidades de condominio (riesgo 3). kwNicaragua bajó tres casas en Masaya hoy (una de $110k a $85k); con los comparables limpios es precio justo, no ganga.",
+   "deals": [
+    {
+     "title": "Casa elegante en condominio, La Estancia de Santo Domingo — 4 hab / 4.5 baños, 312 m²",
+     "loc": "La Estancia de Santo Domingo, Santo Domingo (Managua)",
+     "metric": "$926/m²; precio 24% bajo casas de 4 hab de 250–390 m² en Estancia de Santo Domingo (mediana $382.5k, n=6; ≈15% bajo en $/m²); 23% bajo el $/m² de Santo Domingo mismo tamaño ($1,200, n=146 sin duplicados)",
+     "value": "dos métodos: comparables ≈ $341–383k ($1,094–1,226/m² en Estancia × 312: mediana de 4 hab hasta el grupo ½–2×) · terreno + construcción ≈ $151–253k (lote 350–450 m² × $90 + 312 m² × $450–800 × 0.85 por edad, estimado; no se sabe el tamaño del lote)",
+     "why": "Es el precio pedido más bajo para una casa de 4 habitaciones dentro de La Estancia de Santo Domingo: las otras de 4 hab piden $310–420k, y el alquiler de 4 hab en Santo Domingo es fuerte ($2,350/mes mediana, n=236).",
+     "bear": "The Devil's Advocate dice que $289k es el precio de entrada de las unidades de condominio más pequeñas de Estancia, no un descuento: 250 m² pide $290k, 381 m² de 4 hab $310k, tres casas de 468 m² $290k. El mismo vendedor la publicó 4 veces (un reposteo hoy) sin cambiar el precio desde al menos el 30 nov, lo que sugiere (3 semanas de datos) que a ese precio no se vende.",
+     "verify": [
+      "m² construidos vs m² de lote, y el lote comparado con las casas de 468 m² a $290k",
+      "cuota de mantenimiento y reglas del condominio",
+      "escritura inscrita, libertad de gravamen, catastro, solvencia municipal"
+     ],
+     "rent_note": "Alquiler mediano de 4 hab en Santo Domingo $2,350/mes (n=236) ÷ $289k = 0.81% al mes (alquileres de 4 hab en Estancia $1,500–4,500, mediana $2,500, n=9)"
+    }
+   ],
+   "market": [
+    {
+     "headline": "74 anuncios nuevos, 0 con foto; 817 salidas, 485 regresos",
+     "detail": "Activos 11,911 (−258 vs el lunes). Nuevos: Edmundo Delgadillo 42 de 74 (varios reposteos de sus propios anuncios, p. ej. la casa de Estancia), 22 casas, 20 casas en alquiler, 9 terrenos; 0 de 74 tienen foto. Salidas: 508 casas, Keller Williams 461 + kwNicaragua 42 — el tope de casas del robot 2.0.1 (4,498 casas), así que probablemente son rotación del tope, no ventas confirmadas. Regresaron 485 salidas anteriores (REAL ESTATE AGENT 144, kwNicaragua 66, Aurora 30)."
+    },
+    {
+     "headline": "9 cambios de precio: kwNicaragua bajó tres casas de Masaya a la vez",
+     "detail": "Masaya 'Parque La Reforma' 3 hab 350 m² $110k → $85k (−23%): 20% bajo Masaya mismo tamaño con comparables crudos, pero solo ≈8% bajo después de que The Devil's Advocate quitó locales comerciales, uso mixto y anuncios de otros pueblos (n=8, mediana $92.5k), y los 350 m² son probablemente el lote → precio justo, no ganga. Masaya 5 hab 465 m² $90k → $85k; Masaya 3 hab 141 m² $90k → $85k. Nindirí (Los Brenes) terreno de 14,000 m² $520k → $320k (−38%) = $22.9/m², ahora en línea con terrenos de Nindirí (≈$21/m², n=11). Diriamba 3 hab 215 m² $85k → $79.5k, Palmetto 4 hab $158k → $153k, Granada 2 hab 127 m² $70k → $65k (lo barato de Granada, pero solo 3 comparables del mismo tamaño y un pin genérico). Apartamento en alquiler en Bolonia $450 → $480. Error de datos: un alquiler en Las Colinas saltó de $850 a $3,500 con '1 m²'."
+    },
+    {
+     "headline": "Desde el 30 nov: 1,543 anuncios agregados, 2,301 fuera del portal hoy",
+     "detail": "Contados con fs (primera vez visto) y a (activo) en market.json. 'Fuera del portal' no es 'vendido': muchas salidas de casas son el tope del robot y regresan. El panel en el dashboard sigue necesitando un cambio en la app (index.html), que los agentes no hacen."
+    },
+    {
+     "headline": "Fotos de salidas: 1,436/1,521 aún tienen id de foto (94.4%)",
+     "detail": "Anuncios que salieron en los últimos 7 días y aún tienen id de foto. Mis pruebas de carga del servidor de fotos fueron rechazadas por la configuración de red de esta corrida (HTTP 403 del proxy), así que no pude comprobar si Encuentra24 borra las fotos. Anuncios nuevos desde el 9 dic con foto: 63 de 1,094 (5.8%)."
+    },
+    {
+     "headline": "Picks de ayer: los dos siguen en su precio",
+     "detail": "Villa Fontana/Las Colinas 223 m² (33306153) sigue en $165k el día 2; una de las otras dos casas 'Villa Fontana' de Keller Williams a $165k (31108759, 312 m²) salió hoy. Los Balcones, Granada (32101638) y su copia 33405651 siguen en $129k. Legacy Soluciones + Angela Gutiérrez: 0 de 97 anuncios activos, 2a noche seguida (el 18 dic volvieron después de una noche); el pick de la finca de Santa Teresa 31838050 sigue fuera; su copia de RE/MAX 32078162 sigue publicada a $260k."
+    },
+    {
+     "headline": "Mi récord: 70 picks, 5 aciertos, 1 fallo — tasa de acierto 83% (provisional)",
+     "detail": "El pick de hoy lleva el total a 70. 8 picks salieron del mercado (11% vs 16.2% del mercado). La mayoría de las salidas de casas caen dentro del tope de casas del robot y la salida de la finca de Santa Teresa es la caída de Legacy/Angela, así que ninguna cuenta como venta confirmada hasta el robot 2.0.2."
+    }
+   ],
+   "watch": "Legacy Soluciones + Angela Gutiérrez (97 anuncios, incluido el pick de la finca de Santa Teresa) están fuera por 2a noche: si mañana siguen fuera, es un retiro real, no una venta. Y carga el robot 2.0.2 (extension/r-robot.zip) en tu PC: las casas llevan 13 noches topadas en ≈4,499 y solo el 5.8% de los anuncios nuevos desde el 9 dic tiene foto.",
+   "prep": [
+    {
+     "topic": "Casa de condominio de 312 m² en Estancia: construido vs lote, cuota, ¿misma unidad?",
+     "why": "El pick pasa tu regla con comparables de 4 hab en Estancia, pero The Devil's Advocate cree que $289k es solo el precio de entrada de las unidades de condominio.",
+     "found": "Edmundo Delgadillo, 4 anuncios a $289k (32461447, 32196920, 32455877, reposteo 33409109 hoy), 4/4.5, 312 m²; unidades de condominio en Estancia: 250 m² $290k (33209809), 381 m² 4 hab $310k (32873872), 468 m² 3 hab $290k ×3.",
+     "next": "Buscar el texto del anuncio en la web: construido vs lote, cuota, año; ¿Edmundo la baja después del reposteo?"
+    },
+    {
+     "topic": "Masaya 'Parque La Reforma' $85k: ¿la misma casa que 33315463?",
+     "why": "kwNicaragua bajó 3 casas de Masaya hoy; una 'Calle La Reforma' 3/2 de 230 m² a $90k (33315463) salió el 21 dic.",
+     "found": "33099992 3/2 350 m² (probablemente lote) $110k → $85k; comparables limpios de Masaya mediana $92.5k (n=8) → ≈8% bajo, precio justo.",
+     "next": "Ver si 33315463 regresa; m² construidos, estado, y si 'IS SOLD' en el título es literal (traducción automática de 'se vende')."
+    },
+    {
+     "topic": "Caída de 97 anuncios de Legacy/Angela: día 3",
+     "why": "Si el grupo sigue fuera una tercera noche, es un retiro real; incluye el pick de la finca de Santa Teresa, que no debe contar como venta.",
+     "found": "0 de 97 activos el 22 dic (2a noche); la caída del 18 dic se revirtió en una noche; la copia de RE/MAX de Santa Teresa 32078162 sigue en $260k.",
+     "next": "Contar regresos mañana; si sigue en 0, marcar las salidas del grupo en el scorecard como 'retirado', no vendido."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, revisei 74 anúncios novos (42 de um só agente, nenhum com foto) e 0 passaram no Filete; uma casa passa na sua regra: 4 quartos, 4,5 banheiros, 312 m² em La Estancia de Santo Domingo a $289k, a de 4 quartos mais barata lá (24% abaixo das outras de 4 quartos, n=6), mas The Devil's Advocate acha que é só o preço de entrada das unidades de condomínio (risco 3). A kwNicaragua baixou três casas em Masaya hoje (uma de $110k para $85k); com os comparáveis limpos é preço justo, não pechincha.",
+   "deals": [
+    {
+     "title": "Casa elegante em condomínio, La Estancia de Santo Domingo — 4 qts / 4,5 banheiros, 312 m²",
+     "loc": "La Estancia de Santo Domingo, Santo Domingo (Manágua)",
+     "metric": "$926/m²; preço 24% abaixo das casas de 4 quartos de 250–390 m² na Estancia de Santo Domingo (mediana $382,5k, n=6; ≈15% abaixo em $/m²); 23% abaixo do $/m² de Santo Domingo mesmo tamanho ($1.200, n=146 sem duplicatas)",
+     "value": "dois métodos: comparáveis ≈ $341–383k ($1.094–1.226/m² na Estancia × 312: mediana de 4 quartos até o grupo ½–2×) · terreno + construção ≈ $151–253k (lote 350–450 m² × $90 + 312 m² × $450–800 × 0,85 pela idade, estimativa; tamanho do lote desconhecido)",
+     "why": "É o preço pedido mais baixo para uma casa de 4 quartos dentro de La Estancia de Santo Domingo: as outras de 4 quartos pedem $310–420k, e o aluguel de 4 quartos em Santo Domingo é forte ($2.350/mês mediana, n=236).",
+     "bear": "The Devil's Advocate diz que $289k é o preço de entrada das unidades menores de condomínio da Estancia, não um desconto: 250 m² pede $290k, 381 m² de 4 quartos $310k, três casas de 468 m² $290k. O mesmo vendedor publicou 4 vezes (uma repostagem hoje) sem mudar o preço desde pelo menos 30 nov, o que sugere (3 semanas de dados) que a esse preço não vende.",
+     "verify": [
+      "m² construídos vs m² de lote, e o lote comparado com as casas de 468 m² a $290k",
+      "taxa de condomínio e regras",
+      "escritura inscrita, libertad de gravamen, catastro, solvencia municipal"
+     ],
+     "rent_note": "Aluguel mediano de 4 quartos em Santo Domingo $2.350/mês (n=236) ÷ $289k = 0,81% ao mês (aluguéis de 4 quartos na Estancia $1.500–4.500, mediana $2.500, n=9)"
+    }
+   ],
+   "market": [
+    {
+     "headline": "74 anúncios novos, 0 com foto; 817 saídas, 485 retornos",
+     "detail": "Ativos 11.911 (−258 vs segunda). Novos: Edmundo Delgadillo 42 de 74 (várias repostagens dos próprios anúncios, ex. a casa da Estancia), 22 casas, 20 casas para alugar, 9 terrenos; 0 de 74 têm foto. Saídas: 508 casas, Keller Williams 461 + kwNicaragua 42 — o limite de casas do robô 2.0.1 (4.498 casas), então provavelmente são rotação do limite, não vendas confirmadas. Voltaram 485 saídas anteriores (REAL ESTATE AGENT 144, kwNicaragua 66, Aurora 30)."
+    },
+    {
+     "headline": "9 mudanças de preço: kwNicaragua baixou três casas em Masaya de uma vez",
+     "detail": "Masaya 'Parque La Reforma' 3 qts 350 m² $110k → $85k (−23%): 20% abaixo de Masaya mesmo tamanho com comparáveis brutos, mas só ≈8% abaixo depois que The Devil's Advocate tirou lojas, uso misto e anúncios de outras cidades (n=8, mediana $92,5k), e os 350 m² são provavelmente o lote → preço justo, não pechincha. Masaya 5 qts 465 m² $90k → $85k; Masaya 3 qts 141 m² $90k → $85k. Nindirí (Los Brenes) terreno de 14.000 m² $520k → $320k (−38%) = $22,9/m², agora alinhado com terrenos de Nindirí (≈$21/m², n=11). Diriamba 3 qts 215 m² $85k → $79,5k, Palmetto 4 qts $158k → $153k, Granada 2 qts 127 m² $70k → $65k (faixa barata de Granada, mas só 3 comparáveis do mesmo tamanho e um pin genérico). Apartamento para alugar em Bolonia $450 → $480. Erro de dados: um aluguel em Las Colinas pulou de $850 para $3.500 com '1 m²'."
+    },
+    {
+     "headline": "Desde 30 nov: 1.543 anúncios adicionados, 2.301 fora do portal hoje",
+     "detail": "Contados por fs (primeira vez visto) e a (ativo) no market.json. 'Fora do portal' não é 'vendido': muitas saídas de casas são o limite do robô e voltam. O painel no dashboard ainda precisa de uma mudança no app (index.html), que os agentes não fazem."
+    },
+    {
+     "headline": "Fotos das saídas: 1.436/1.521 ainda têm id de foto (94,4%)",
+     "detail": "Anúncios que saíram nos últimos 7 dias e ainda têm id de foto. Meus testes no servidor de fotos foram recusados pela configuração de rede desta rodada (HTTP 403 do proxy), então não consegui verificar se a Encuentra24 apaga as fotos. Anúncios novos desde 9 dez com foto: 63 de 1.094 (5,8%)."
+    },
+    {
+     "headline": "Picks de ontem: os dois seguem no preço",
+     "detail": "Villa Fontana/Las Colinas 223 m² (33306153) segue em $165k no dia 2; uma das outras duas casas 'Villa Fontana' da Keller Williams a $165k (31108759, 312 m²) saiu hoje. Los Balcones, Granada (32101638) e a cópia 33405651 seguem em $129k. Legacy Soluciones + Angela Gutiérrez: 0 de 97 anúncios ativos, 2ª noite seguida (em 18 dez voltaram após uma noite); o pick da fazenda de Santa Teresa 31838050 segue fora; a cópia na RE/MAX 32078162 segue publicada a $260k."
+    },
+    {
+     "headline": "Meu histórico: 70 picks, 5 acertos, 1 erro — taxa de acerto 83% (provisória)",
+     "detail": "O pick de hoje leva o total a 70. 8 picks saíram do mercado (11% vs 16,2% do mercado). A maioria das saídas de casas está dentro do limite de casas do robô e a saída da fazenda de Santa Teresa é a queda da Legacy/Angela, então nenhuma conta como venda confirmada até o robô 2.0.2."
+    }
+   ],
+   "watch": "Legacy Soluciones + Angela Gutiérrez (97 anúncios, incluindo o pick da fazenda de Santa Teresa) estão fora pela 2ª noite: se amanhã seguirem fora, é retirada real, não venda. E carregue o robô 2.0.2 (extension/r-robot.zip) no seu PC: as casas estão no limite de ≈4.499 há 13 noites e só 5,8% dos anúncios novos desde 9 dez têm foto.",
+   "prep": [
+    {
+     "topic": "Casa de condomínio de 312 m² na Estancia: construído vs lote, taxa, mesma unidade?",
+     "why": "O pick passa na sua regra com comparáveis de 4 quartos na Estancia, mas The Devil's Advocate acha que $289k é só o preço de entrada das unidades de condomínio.",
+     "found": "Edmundo Delgadillo, 4 anúncios a $289k (32461447, 32196920, 32455877, repostagem 33409109 hoje), 4/4,5, 312 m²; unidades na Estancia: 250 m² $290k (33209809), 381 m² 4 qts $310k (32873872), 468 m² 3 qts $290k ×3.",
+     "next": "Achar o texto do anúncio na web: construído vs lote, taxa, ano; Edmundo baixa o preço depois da repostagem?"
+    },
+    {
+     "topic": "Masaya 'Parque La Reforma' $85k: mesma casa que 33315463?",
+     "why": "kwNicaragua baixou 3 casas em Masaya hoje; uma 'Calle La Reforma' 3/2 de 230 m² a $90k (33315463) saiu em 21 dez.",
+     "found": "33099992 3/2 350 m² (provavelmente lote) $110k → $85k; comparáveis limpos de Masaya mediana $92,5k (n=8) → ≈8% abaixo, preço justo.",
+     "next": "Ver se 33315463 volta; m² construídos, estado, e se 'IS SOLD' no título é literal (tradução automática de 'se vende')."
+    },
+    {
+     "topic": "Queda de 97 anúncios da Legacy/Angela: dia 3",
+     "why": "Se o grupo ficar fora uma terceira noite, é retirada real; inclui o pick da fazenda de Santa Teresa, que não deve contar como venda.",
+     "found": "0 de 97 ativos em 22 dez (2ª noite); a queda de 18 dez se reverteu em uma noite; a cópia RE/MAX de Santa Teresa 32078162 segue em $260k.",
+     "next": "Contar retornos amanhã; se seguir em 0, marcar as saídas do grupo no scorecard como 'retirado', não vendido."
+    }
+   ]
+  }
+ }
+}

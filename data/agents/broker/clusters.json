@@ -1,92 +1,141 @@
 {
- "date": "2026-12-20",
- "market_updated": "2026-12-21T08:44:15.745Z",
+ "date": "2026-12-21",
+ "market_updated": "2026-12-22T08:44:09.486Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
-   "with_m2": 120,
-   "clusters": 14,
-   "extra_copies": 24,
-   "dup_share_pct": 20.0
+   "with_m2": 113,
+   "clusters": 12,
+   "extra_copies": 22,
+   "dup_share_pct": 19.5
   },
   "casas": {
-   "with_m2": 3774,
-   "clusters": 471,
-   "extra_copies": 1690,
-   "dup_share_pct": 44.8
+   "with_m2": 3771,
+   "clusters": 482,
+   "extra_copies": 1695,
+   "dup_share_pct": 44.9
   },
   "comercial": {
-   "with_m2": 339,
-   "clusters": 32,
-   "extra_copies": 47,
-   "dup_share_pct": 13.9
+   "with_m2": 318,
+   "clusters": 31,
+   "extra_copies": 46,
+   "dup_share_pct": 14.5
   },
   "edificios": {
-   "with_m2": 94,
+   "with_m2": 91,
    "clusters": 3,
    "extra_copies": 3,
-   "dup_share_pct": 3.2
+   "dup_share_pct": 3.3
   },
   "fincas": {
-   "with_m2": 257,
+   "with_m2": 255,
    "clusters": 24,
    "extra_copies": 37,
-   "dup_share_pct": 14.4
+   "dup_share_pct": 14.5
   },
   "islas": {
-   "with_m2": 18,
+   "with_m2": 17,
    "clusters": 1,
    "extra_copies": 2,
-   "dup_share_pct": 11.1
+   "dup_share_pct": 11.8
   },
   "negocios": {
-   "with_m2": 39,
+   "with_m2": 38,
    "clusters": 3,
    "extra_copies": 3,
-   "dup_share_pct": 7.7
+   "dup_share_pct": 7.9
   },
   "oficinas": {
-   "with_m2": 49,
+   "with_m2": 48,
    "clusters": 6,
    "extra_copies": 6,
-   "dup_share_pct": 12.2
+   "dup_share_pct": 12.5
   },
   "playa": {
-   "with_m2": 167,
+   "with_m2": 163,
    "clusters": 19,
    "extra_copies": 27,
-   "dup_share_pct": 16.2
+   "dup_share_pct": 16.6
   },
   "renta_aptos": {
-   "with_m2": 197,
-   "clusters": 24,
-   "extra_copies": 131,
-   "dup_share_pct": 66.5
+   "with_m2": 187,
+   "clusters": 19,
+   "extra_copies": 123,
+   "dup_share_pct": 65.8
   },
   "renta_casas": {
-   "with_m2": 1396,
-   "clusters": 155,
-   "extra_copies": 1087,
+   "with_m2": 1320,
+   "clusters": 145,
+   "extra_copies": 1028,
    "dup_share_pct": 77.9
   },
   "renta_local": {
-   "with_m2": 806,
-   "clusters": 142,
-   "extra_copies": 398,
-   "dup_share_pct": 49.4
+   "with_m2": 764,
+   "clusters": 135,
+   "extra_copies": 381,
+   "dup_share_pct": 49.9
   },
   "renta_ofic": {
-   "with_m2": 316,
-   "clusters": 55,
-   "extra_copies": 137,
-   "dup_share_pct": 43.4
+   "with_m2": 302,
+   "clusters": 52,
+   "extra_copies": 136,
+   "dup_share_pct": 45.0
   },
   "terrenos": {
-   "with_m2": 1840,
-   "clusters": 222,
-   "extra_copies": 478,
-   "dup_share_pct": 26.0
+   "with_m2": 1779,
+   "clusters": 214,
+   "extra_copies": 469,
+   "dup_share_pct": 26.4
   }
  },
- "picks": []
+ "picks": [
+  {
+   "id": "33306153",
+   "section": "deals",
+   "loc": "Villa Fontana",
+   "price": 165000,
+   "m2": 223,
+   "bd": 3,
+   "ba": 2,
+   "sel": "Keller NICARAGUA",
+   "exact_copies": [],
+   "near_same_loc": [],
+   "near_other_loc": 3,
+   "cluster_price_range": [
+    165000,
+    165000
+   ],
+   "is_cheapest_copy": true
+  },
+  {
+   "id": "32101638",
+   "section": "deals",
+   "loc": "Granada",
+   "price": 129000,
+   "m2": 2000,
+   "bd": 3,
+   "ba": 2.5,
+   "sel": "Christiam Umanzor",
+   "exact_copies": [],
+   "near_same_loc": [
+    {
+     "id": "33405651",
+     "price": 129000,
+     "m2": 2000,
+     "bd": null,
+     "ba": null,
+     "loc": "Granada",
+     "sel": "Cinzia Tropea",
+     "same_loc": true,
+     "fs": "2026-12-21"
+    }
+   ],
+   "near_other_loc": 0,
+   "cluster_price_range": [
+    129000,
+    129000
+   ],
+   "is_cheapest_copy": true
+  }
+ ]
 }
