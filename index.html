@@ -347,7 +347,8 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .ck-res.up .ck-v,.ck-res.up .ck-d{color:#22c55e}.ck-res.dn .ck-v,.ck-res.dn .ck-d{color:#ef4444}.ck-res.mid .ck-v,.ck-res.mid .ck-d{color:#eab308}.ck-res.stale{opacity:.55}
 .ck-t{width:100%;font-size:12px;border-collapse:collapse;margin:4px 0}.ck-t th{font-size:10px;color:var(--mut);font-weight:600}.ck-t td,.ck-t th{padding:2px 3px;text-align:right}.ck-t td:first-child,.ck-t th:first-child{text-align:left;color:var(--mut)}
 .ck-t td.up{color:#22c55e;font-weight:800}.ck-t td.dn{color:#ef4444;font-weight:800}.ck-res.zero .ck-v{color:var(--mut)}
-.ck-btns{display:grid;grid-template-columns:44px 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
+.ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
+.ck-btns{display:grid;grid-template-columns:44px auto 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
 #ckAuto.on{outline:2px solid #22c55e}
 .ck-chips{display:flex;gap:5px;overflow-x:auto;padding:2px 0 8px}.ck-chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card,#15151c);color:inherit;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;position:relative}
 .ck-chips button.on{background:#2563eb;border-color:#2563eb;color:#fff}.ck-chips i{font-style:normal;background:#f97316;color:#fff;border-radius:999px;font-size:10px;padding:0 5px;margin-left:4px}
@@ -994,7 +995,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-7';
+  const APP_VER = '2026-12-21-8';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5628,6 +5629,7 @@ const HINT = {
   'risk.daily_loss_limit_pct': ['↑ deja perder más antes de parar el día · ↓ para antes', '↑ lets it lose more before stopping the day · ↓ stops sooner', '↑ deixa perder mais antes de parar · ↓ para antes'],
   'risk.max_short_usd': ['↑ permite más cortos · ↓ menos cortos', '↑ allows more shorts · ↓ fewer shorts', '↑ permite mais vendidos · ↓ menos vendidos'],
   'schedule.entry_start': ['Más tarde = evita la apertura ruidosa · Más temprano = opera la apertura', 'Later = skips the noisy open · Earlier = trades the open', 'Mais tarde = evita a abertura ruidosa · Mais cedo = opera a abertura'],
+  'strategy.min_p_calm': ['↑ solo opera con mercado muy calmado (1 = casi nunca opera) · ↓ opera siempre (0)', '↑ trades only in a very calm market (1 = almost never trades) · ↓ always trades (0)', '↑ só opera com mercado muito calmo (1 = quase nunca opera) · ↓ opera sempre (0)'],
   'risk.allow_shorts': ['Apagado = solo compras', 'Off = long-only', 'Desligado = só compras'],
 };
 const GUIDE = [
@@ -5965,6 +5967,22 @@ let AUTOT = (() => { try { return localStorage.getItem('tb.autot') !== '0'; } ca
 let TTIMER = null, TPOLL = null, LASTTEST = '';
 function sv(k){ return k in DIRTY ? DIRTY[k] : (SETS && SETS[k] ? SETS[k].value : null); }
 function nChanged(){ return Object.keys(DIRTY).filter(k => SETS[k] && JSON.stringify(DIRTY[k]) !== JSON.stringify(SETS[k].value)).length; }
+const ORIG = {'strategy.ema_fast': 12, 'strategy.ema_slow': 48, 'strategy.trend_z_max': 2.0, 'strategy.min_trend_strength': 0.0, 'strategy.fade_z': 2.5,
+  'strategy.fade_max_half_life': 12, 'strategy.stop_atr': 2.0, 'strategy.target_atr': 3.0, 'strategy.cooldown_bars': 3, 'strategy.garch_shock_mult': 3.0,
+  'strategy.min_p_calm': 0.0, 'strategy.stress_size_mult': 0.5, 'strategy.exclude': [], 'schedule.entry_start': '09:45', 'schedule.entry_cutoff_min': 30,
+  'risk.risk_per_trade_pct': 0.25, 'risk.max_position_pct': 10.0, 'risk.max_gross_pct': 60.0, 'risk.max_short_usd': 5000.0, 'risk.max_correlated_pct': 25.0,
+  'risk.max_book_es_pct': 1.5, 'risk.daily_loss_limit_pct': 1.0, 'risk.allow_shorts': true,
+  'puts.enabled': false, 'puts.risk_pct': 0.5, 'puts.max_positions': 5, 'puts.max_total_pct': 3.0, 'puts.target_delta': 0.4, 'puts.dte_min': 21, 'puts.dte_max': 45,
+  'puts.stop_pct': 50.0, 'puts.target_pct': 100.0, 'puts.exit_dte': 7, 'puts.max_hold_days': 15, 'puts.rsi_min': 30.0, 'puts.market_filter': true,
+  'universe.mode': 'blue', 'universe.min_beta': 1.3, 'universe.min_dollar_vol_m': 150.0, 'universe.min_price': 10.0, 'universe.max_risky': 20,
+  'universe.include_ndx': true, 'universe.include_r2k': true};
+function resetOrig(){
+  if (!confirm(T3('¿Volver TODOS los ajustes a los originales? (Tu lista de tickers no cambia.) Luego revisa el resultado y toca ✅ Aplicar.',
+    'Put ALL settings back to the originals? (Your ticker list stays.) Then check the result and tap ✅ Apply.',
+    'Voltar TODOS os ajustes aos originais? (Sua lista de tickers não muda.) Depois veja o resultado e toque ✅ Aplicar.'))) return;
+  DIRTY = {}; Object.entries(ORIG).forEach(([k, v]) => { if (SETS[k] && JSON.stringify(SETS[k].value) !== JSON.stringify(v)) DIRTY[k] = v; });
+  render(); scheduleTest();
+}
 function quickObj(){ const q = {}; Object.entries(changesObj()).forEach(([k, v]) => { if (!k.startsWith('puts.') && !k.startsWith('universe.') && !k.startsWith('tickers.')) q[k] = v; }); return q; }
 function changesObj(){ const o = {}; Object.keys(DIRTY).forEach(k => { if (SETS[k] && JSON.stringify(DIRTY[k]) !== JSON.stringify(SETS[k].value)) o[k] = DIRTY[k]; }); return o; }
 function riskScore(get){
@@ -6010,16 +6028,23 @@ function cockpitHTML(){
     const row = (lab, a, b) => `<tr><td>${lab}</td><td>${usd(a)}</td><td class="${b > a + 0.5 ? 'up' : b < a - 0.5 ? 'dn' : ''}">${usd(b)}</td></tr>`;
     res = `<div class="ck-res ${cls2}${stale ? ' stale' : ''}"><div class="ck-v">${v}</div>
       <table class="ck-t"><tr><th></th><th>${T3('Actual', 'Now', 'Atual')}</th><th>${T3('Nuevo', 'New', 'Novo')}</th></tr>
-      ${row(T3('Total', 'Total', 'Total') + ` <small>${Math.round(dB)}d</small>`, B.net_pnl, X.net_pnl)}${row(T3('Prom./día', 'Avg/day', 'Média/dia'), avgB, avgX)}
+      ${row(T3('Total', 'Total', 'Total') + (days(B) || days(X) ? ` <small>${Math.round(Math.max(days(B), days(X)))}d</small>` : ''), B.net_pnl, X.net_pnl)}${row(T3('Prom./día', 'Avg/day', 'Média/dia'), avgB, avgX)}
       ${B.today_pnl != null && X.today_pnl != null ? row(T3('Último día', 'Last day', 'Último dia'), B.today_pnl, X.today_pnl) : ''}</table>
       <small>Sharpe ${num(B.sharpe_annual, 1)} → <b>${num(X.sharpe_annual, 1)}</b> · ${num(X.trades_per_day, 0)} trades/${T3('día', 'day', 'dia')} · ${T3('mejora', 'improves', 'melhora')} ${num(X.fold_win_pct, 0)}% ${T3('bloques', 'blocks', 'blocos')}</small>
       ${why ? `<small>${why}</small>` : ''}${stale ? `<small>⏳ ${T3('cambiaste algo: recalculando…', 'you changed something: recalculating…', 'você mudou algo: recalculando…')}</small>` : ''}</div>`;
   } else res = `<div class="ck-idle">${T3('Esperando…', 'Waiting…', 'Esperando…')}</div>`;
   return `<div class="ck-row"><div class="ck-risk"><small>${T3('NIVEL DE RIESGO', 'RISK LEVEL', 'NÍVEL DE RISCO')}</small>${gaugeSVG(now, L[0])}<b class="${L[0]}">${L[1]}</b>${now !== was ? `<small>${T3('antes', 'was', 'antes')} ${was}</small>` : ''}</div>
     <div class="ck-test"><small>${T3('RESULTADO vs LO ACTUAL', 'RESULT vs CURRENT', 'RESULTADO vs O ATUAL')} · ${T3('últimos ~6 meses', 'last ~6 months', 'últimos ~6 meses')}</small>${res}</div></div>
-    <div class="ck-btns"><button class="tb-no" id="ckUndo" ${n ? '' : 'disabled'}>↺</button>
+    ${zeroWarn()}<div class="ck-btns"><button class="tb-no" id="ckUndo" ${n ? '' : 'disabled'} title="undo">↺</button><button class="tb-no" id="ckOrig">⟲ ${T3('Originales', 'Originals', 'Originais')}</button>
       <button class="tb-no ${AUTOT ? 'on' : ''}" id="ckAuto">⚡ ${T3('Auto-prueba', 'Auto-test', 'Auto-teste')} ${AUTOT ? 'ON' : 'OFF'}</button>
       <button class="tb-yes" id="ckApply" ${n ? '' : 'disabled'}>✅ ${T3('Aplicar', 'Apply', 'Aplicar')} (${n})</button></div>`;
+}
+function zeroWarn(){
+  const J = S && S.settings && S.settings.test_job;
+  const pc = sv('strategy.min_p_calm');
+  if (pc != null && pc >= 0.95) return `<div class="ck-warn">⛔ ${T3('"P(calma) mínima" está en', '"Min P(calm)" is at', '"P(calma) mínima" está em')} ${num(pc, 2)}: ${T3('el bot casi nunca encuentra el mercado tan calmado, así que NO opera. Ponlo en 0 (🕘 Filtros).', 'the market is almost never that calm, so the bot does NOT trade. Set it to 0 (🕘 Filters).', 'o mercado quase nunca está tão calmo, então o bot NÃO opera. Coloque 0 (🕘 Filtros).')}</div>`;
+  if (J && J.status === 'done' && J.base && !J.base.trades) return `<div class="ck-warn">⛔ ${T3('Tu configuración ACTUAL (la que ya aplicaste) hace 0 trades. Toca ⟲ Originales o afloja los filtros.', 'Your CURRENT (applied) settings make 0 trades. Tap ⟲ Originals or loosen the filters.', 'Sua configuração ATUAL (aplicada) faz 0 trades. Toque ⟲ Originais ou afrouxe os filtros.')}</div>`;
+  return '';
 }
 function hintEnds(key){
   const h = HINT[key]; if (!h) return null;
@@ -6066,6 +6091,7 @@ function tabSet2(){
 function refreshCockpit(){ const el = $('tbCock'); if (el) { el.innerHTML = cockpitHTML(); bindCock(); } }
 function bindCock(){
   if ($('ckUndo')) $('ckUndo').onclick = () => { DIRTY = {}; render(); };
+  if ($('ckOrig')) $('ckOrig').onclick = resetOrig;
   if ($('ckAuto')) $('ckAuto').onclick = () => { AUTOT = !AUTOT; try { localStorage.setItem('tb.autot', AUTOT ? '1' : '0'); } catch(e) {} if (AUTOT) scheduleTest(); refreshCockpit(); };
   if ($('ckApply')) $('ckApply').onclick = () => postSettings('settings', '¿Aplicar estos cambios al bot ahora?');
 }
