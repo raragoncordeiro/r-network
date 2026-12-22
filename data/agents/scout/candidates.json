@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-22",
  "candidates": [
   {
    "id": "nica-drilling",
@@ -214,13 +214,13 @@
    "org": "Asesor de tesis en UNA Sede Regional Camoapa (afiliación no indicada)",
    "where": "Camoapa, Boaco",
    "fit": "Asesoró un estudio de vacas lecheras gestantes por trasplante de embriones en una finca de Camoapa, Boaco: contacto local con experiencia en seguimiento reproductivo de TE.",
-   "evidence": "Tesis UNA Camoapa 'Caracterización reproductiva de vacas lecheras en gestación por trasplante de embriones en finca Santa Isabel, Comarca Matamba, Camoapa-Boaco' (feb–jun 2020); coasesor con M.V. Willmord Jirón Aragón.",
+   "evidence": "Tesis UNA Camoapa 'Caracterización reproductiva de vacas lecheras en gestación por trasplante de embriones en finca Santa Isabel, Comarca Matamba, Camoapa-Boaco' (feb–jun 2020); coasesor con M.V. Willmord Jirón Aragón. También coasesor (con Luis G. Hernández Malueños) de tesis UNA Camoapa 2020: OVSYNCH clásico vs 56 h en vacas lecheras anéstricas, finca El Arroyo, comarca Wabule, Matagalpa — C$1,165.44 por vaca preñada (promedio de los 20 animales, ambos protocolos) (https://cenida.una.edu.ni/Tesis/tnl53g216e.pdf).",
    "score": 3,
    "source": "https://repositorio.una.edu.ni/4238/1/tnl53o77c.pdf",
    "contact": "",
    "contact_url": "",
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-22"
   },
   {
    "id": "embrio-export",
@@ -1812,13 +1812,13 @@
    "org": "Asesor de trabajo de graduación, UNA (no confirma empleo)",
    "where": "Managua; caso en Telpaneca, Madriz",
    "fit": "Asesoró una propuesta de plan sanitario para una finca bovina que incluye examen de órganos reproductivos del toro cada 6 meses, prueba de fertilidad del toro y diagnóstico de brucelosis y TB (la tesis también menciona palpación de vacas preñadas y registro de celos). Es justo el paquete que pide The Chief; pregúntale si atiende fincas en Chinandega.",
-   "evidence": "Trabajo especial de graduación, Lic. Medicina Veterinaria UNA (marzo 2023): 'Propuesta de plan sanitario en la unidad de producción bovina Finca Loma Verde, en el periodo de mayo a noviembre, Telpaneca, Madriz, 2022'. Las pruebas de brucelosis/TB quedaron en el plan pero no se hicieron. No publica contacto.",
+   "evidence": "Trabajo especial de graduación, Lic. Medicina Veterinaria UNA (marzo 2023): 'Propuesta de plan sanitario en la unidad de producción bovina Finca Loma Verde, en el periodo de mayo a noviembre, Telpaneca, Madriz, 2022'. Las pruebas de brucelosis/TB quedaron en el plan pero no se hicieron. No publica contacto. También asesor de tesis UNA 2011 de transferencia de embriones en receptoras con/sin CIDR (Malacatoya, Granada; 63% retención sin CIDR; https://cenida.una.edu.ni/Tesis/tnl10f156.pdf) y de Ovsynch modificado en Matagalpa (2021; https://cenida.una.edu.ni/Tesis/tnl53d812.pdf).",
    "score": 3,
    "source": "https://repositorio.una.edu.ni/4660/1/tenl70v335.pdf",
    "contact": "",
    "contact_url": "",
    "first_seen": "2026-12-18",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-22"
   },
   {
    "id": "agroveterinaria-la-ternera-leon",
@@ -1836,6 +1836,159 @@
    "contact_url": "https://ni.eldirectorio.co/empresas/leon/mascotas-y-animales/agroveterinaria-la-ternera-21360",
    "first_seen": "2026-12-18",
    "last_checked": "2026-12-18"
+  },
+  {
+   "id": "willmord-jiron-aragon",
+   "role": "reproduccion",
+   "type": "persona",
+   "name": "MV. Willmord Jenitzio Jirón Aragón",
+   "title": "Médico veterinario, asesor de tesis de IATF",
+   "org": "Asesor de tesis en UNA Sede Camoapa (empleador no indicado)",
+   "where": "Boaco / Chontales",
+   "fit": "Ha guiado dos ensayos de IATF en fincas lecheras de Chontales con costo por vaca preñada: justo lo que necesitas para decidir protocolo y si reusar implantes.",
+   "evidence": "Tesis UNA Camoapa 2014 (Finca Jalisco, Comalapa, Chontales): DIB vs Bay OvSynch en 36 vacas, concepción global 61.11% (https://cenida.una.edu.ni/Tesis/tnl53l864.pdf). Tesis UNA Camoapa 2023 (Finca La Esperanza, Santo Domingo, Chontales): implantes de progesterona nuevos 40% vs reusados 20% de preñez; $103.33 vs $174.15 por vaca preñada. También coasesor de la tesis de TE de Camoapa (2020). No publica contacto.",
+   "score": 4,
+   "source": "https://cenida.una.edu.ni/Tesis/tnl53m539e.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "victor-arroyo-benavidez",
+   "role": "reproduccion",
+   "type": "persona",
+   "name": "MVZ Víctor Alejandro Arroyo Benavidez",
+   "title": "Médico veterinario zootecnista, coasesor de tesis",
+   "org": "Coasesor de tesis UNA (empleador no indicado)",
+   "where": "San Ramón, Matagalpa",
+   "fit": "Coasesoró un ensayo de Ovsynch modificado para vacas en anestro posparto en una finca lechera de Matagalpa: experiencia práctica en sacar vacas vacías del anestro.",
+   "evidence": "Tesis UNA Facultad de Ciencia Animal (enero 2021): 'Método Ovsynch modificado en vacas con diferentes días de lactancia en la finca El Arroyo, comarca Wabule, Matagalpa' (30 vacas anéstricas; 7 preñadas y otras 12 ciclando (63% retornó a ciclicidad)). Coasesor con Julio Omar López Flores. No publica contacto.",
+   "score": 3,
+   "source": "https://cenida.una.edu.ni/Tesis/tnl53d812.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "hector-osmany-centeno",
+   "role": "riego",
+   "type": "persona",
+   "name": "Ing. Héctor Osmany Centeno",
+   "title": "Ingeniero, asesor de monografía de Ingeniería Agrícola",
+   "org": "Asesor de monografía en la UNI (empleador no indicado)",
+   "where": "El Viejo, Chinandega (caso)",
+   "fit": "Asesoró un diseño de riego por carrete (Bauer) con bomba diésel en El Viejo, Chinandega, a minutos de Aposentillo: conoce suelos, bombeo y costos de riego en tu zona del Pacífico.",
+   "evidence": "Monografía UNI, Fac. Tecnología de la Construcción (marzo 2020): riego por carrete para caña, finca La Reforma No. 2 (Ingenio Monte Rosa), El Viejo: 6 carretes Bauer, bomba 1,300 gpm, US$1,784.76 de inversión por ha. Tutor: José Méndez Úbeda (ya está en tu carpeta). Es caña, no pasto. No publica contacto.",
+   "score": 3,
+   "source": "https://ribuni.uni.edu.ni/3338/1/94675.PDF",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "henry-duarte-canales",
+   "role": "riego",
+   "type": "persona",
+   "name": "MSc. Henry Duarte Canales",
+   "title": "Asesor de pasantía de Ingeniería Agrícola",
+   "org": "Asesor de pasantía en la UNA, Facultad de Agronomía (empleador no indicado)",
+   "where": "Masaya (caso)",
+   "fit": "Coasesoró el diseño de riego por cañones para pasto de corte Guinea Mombaza: mismo pasto y mismo problema (regar pasto en verano) que tienes en la finca.",
+   "evidence": "Pasantía UNA, Ing. Agrícola (dic. 2020), Casa McGregor + finca El Plantel (Masaya): riego por cañones para 9 ha de Guinea Mombaza (prueba de infiltración, bomba, tubería PVC 4\"). Coasesores: Ing. Elvin Lagos Pineda e Ing. Mauricio Barreda. Costo total US$1,011.33 por manzana (equipo US$863.89, instalación US$98.89, tubería PVC US$48.56; Anexo 9); bomba sumergible de 100 HP. No publica contacto.",
+   "score": 3,
+   "source": "https://repositorio.una.edu.ni/4247/1/tnf06p585.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "isidro-salinas-marcenaro",
+   "role": "agronomo",
+   "type": "persona",
+   "name": "Ing. Isidro Salinas Marcenaro",
+   "title": "Ingeniero, docente del diplomado TECNOAGRO (UNA)",
+   "org": "Facilitador del diplomado TECNOAGRO 2025, UNA",
+   "where": "Managua (nacional)",
+   "fit": "Da el tema 'Uso eficiente de agua en los cultivos y ganado' en el diplomado de riego de la UNA: sabe calcular láminas e intervalos de riego; pregúntale si diseña agua para potreros.",
+   "evidence": "UNA, Diplomado TECNOAGRO 2025 IV Edición, Módulo 1 'Riego eficiente en los cultivos', Tema 3 (febrero 2025), facilitador Ing. Isidro Salinas Marcenaro. El texto no trae un caso de ganado. No publica contacto.",
+   "score": 3,
+   "source": "https://una.edu.ni/wp-content/uploads/2025/02/tema3.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "yader-molina-lagos",
+   "role": "hidraulico",
+   "type": "persona",
+   "name": "M.Sc. Yader Molina Lagos",
+   "title": "Tutor de monografía de Ingeniería Civil",
+   "org": "Tutor de monografía en la UNI, Fac. Tecnología de la Construcción (empleador no indicado)",
+   "where": "Telica, León (caso)",
+   "fit": "Tutoró un sistema completo pozo → bomba sumergible → tanque → red en León: es la misma cadena que necesitas (pozo, bomba, tanque, tubería a potreros), y cerca de Aposentillo.",
+   "evidence": "Monografía UNI (agosto 2021): prefactibilidad de un mini acueducto por bombeo eléctrico (MABE) para Los Cocos, Verónica Lacayo y El Panal, Telica, León (2,754 personas). Agua para personas, no ganado. No publica contacto.",
+   "score": 3,
+   "source": "https://ribuni.uni.edu.ni/4228/1/96028.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "ricardo-fajardo-gonzalez",
+   "role": "hidraulico",
+   "type": "persona",
+   "name": "M.Sc. Ing. Ricardo Javier Fajardo González",
+   "title": "Tutor de monografía de Ingeniería Civil",
+   "org": "Tutor de monografía (repositorio RIBUNI-UNI; empleador no indicado)",
+   "where": "Diriomo, Granada (caso)",
+   "fit": "Tutoró el rediseño de un sistema con pozo nuevo, bomba de 30 HP y tanque metálico de 60,000 galones: sabe dimensionar bomba y tanque, la parte más cara de tu red de agua.",
+   "evidence": "Monografía de Ingeniería Civil (mayo 2024): evaluación y rediseño del MABE de La Escoba, Diriomo: pozo 150 gpm, bomba 30 HP (435 ft), tanque metálico 60,000 gal, 2,668 m de PVC 6\". Agua para personas, no ganado. No publica contacto.",
+   "score": 3,
+   "source": "https://ribuni.uni.edu.ni/6424/1/103827.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "martha-rayo-rodriguez",
+   "role": "zootecnista",
+   "type": "persona",
+   "name": "Martha Nohemí Rayo Rodríguez, M.Sc.",
+   "title": "Asesora de trabajo de graduación (Zootecnia)",
+   "org": "Asesora en la UNA, Facultad de Ciencia Animal, Depto. de Zootecnia (empleador no indicado)",
+   "where": "Managua (nacional)",
+   "fit": "Asesoró un manual de manejo de vacas lecheras que cubre bebederos, corrales, sala de ordeño y tanque de frío: útil para planear la infraestructura del ordeño.",
+   "evidence": "Trabajo especial de graduación UNA (abril 2022): 'Manual didáctico para manejo de vacas en producción láctea con diferentes sistemas de explotación' (bebederos, corral de espera, foso de ordeño, tanque de refrigeración). Manual general, sin caso de finca. No publica contacto.",
+   "score": 3,
+   "source": "https://cenida.una.edu.ni/Tesis/tne21a283.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "alexander-benavidez-rodriguez",
+   "role": "veterinario",
+   "type": "persona",
+   "name": "Alexander Benavidez Rodriguez",
+   "title": "Veterinario, MSc Mejora Genética (según su perfil)",
+   "org": "Perfil de miembro en Engormix (autodeclarado; empleador no indicado)",
+   "where": "Chinandega",
+   "fit": "Único veterinario de ganado que encontré que dice estar en Chinandega, con maestría en mejora genética: candidato para preguntar por palpación, IA y examen de toros cerca de Aposentillo.",
+   "evidence": "Perfil Engormix: 'Veterinario MSc Mejora Genetica', Chinandega, Nicaragua; comentarios en foros de lechería y ganadería (ene–oct 2020). Autodeclarado, sin servicios listados; Engormix solo permite contactarlo a clientes.",
+   "score": 2,
+   "source": "https://www.engormix.com/mbr-1894412/alexander-benavidez-rodriguez-veterinario-msc-mejora-genetica",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
   }
  ],
  "channels": [
@@ -1973,16 +2126,21 @@
    "n": "BuscaNi – veterinarias en Chinandega",
    "url": "https://buscani.com/vendedor/96",
    "how": "Perfil de un solo anunciante en BuscaNi que publica fichas de varias veterinarias de Chinandega y El Viejo (p. ej. 'Veterinaria el Vacuno'), con botón de WhatsApp. Ábrelos desde tu teléfono y pregunta quién hace visitas a fincas de ganado; nuestro lector no pudo abrir las fichas."
+  },
+  {
+   "n": "UNA – Diplomado TECNOAGRO (riego eficiente)",
+   "url": "https://una.edu.ni/wp-content/uploads/2025/02/tema3.pdf",
+   "how": "Los facilitadores del módulo de riego (Isidro Salinas, Franklyn Zapata, Joel Angulo) dan clases a productores: pide a la UNA el contacto o inscribe a tu encargado."
   }
  ],
  "removed": [],
- "hook": "Hey R, el laboratorio para leptospirosis está en León: el CEVEDI de la UNAN-León ya hizo la prueba MAT en sangre de vacas (brucelosis, IBR y BVD siguen en IPSA). Todavía no encontré un veterinario de ganado en León/Chinandega con teléfono publicado: llama a Agroveterinaria La Ternera (León) y pide referencia.",
+ "hook": "Hey R, encontré a quien ya midió el costo de la IATF en Chontales: el MV Willmord Jirón Aragón (implantes nuevos $103 por vaca preñada vs $174 reusados). Para tu red de agua sumé 2 ingenieros que diseñan pozo → bomba → tanque (uno con caso en Telica, León) y un asesor de riego con caso en El Viejo, Chinandega.",
  "tr": {
   "pt": {
-   "hook": "Hey R, o laboratório para leptospirose fica em León: o CEVEDI da UNAN-León já fez o teste MAT em sangue de vacas (brucelose, IBR e BVD continuam no IPSA). Ainda não achei um veterinário de gado em León/Chinandega com telefone publicado: ligue para a Agroveterinaria La Ternera (León) e peça indicação."
+   "hook": "Hey R, achei quem já mediu o custo da IATF em Chontales: o MV Willmord Jirón Aragón (implantes novos $103 por vaca prenha vs $174 reutilizados). Para sua rede de água somei 2 engenheiros que projetam poço → bomba → tanque (um com caso em Telica, León) e um assessor de irrigação com caso em El Viejo, Chinandega."
   },
   "en": {
-   "hook": "Hey R, the leptospirosis lab is in León: UNAN-León's CEVEDI has already run the MAT test on cow blood (brucellosis, IBR and BVD stay at IPSA). I still haven't found a cattle vet in León/Chinandega with a published phone: call Agroveterinaria La Ternera (León) and ask for a referral."
+   "hook": "Hey R, I found someone who already measured the cost of TAI in Chontales: vet Willmord Jirón Aragón (new implants $103 per pregnant cow vs $174 reused). For your water network I added 2 engineers who design well → pump → tank (one with a case in Telica, León) and an irrigation advisor with a case in El Viejo, Chinandega."
   }
  }
 }

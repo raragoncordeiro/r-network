@@ -35,6 +35,8 @@
 - **Water limits for cattle (NDSU):** sulfate <500 mg/L calves, <1,000 adults; 1,000–2,000 at risk; above 2,000–3,000 possible polio/death. TDS <3,000 satisfactory. Nitrate limit differs ~4x if reported as NO3 or NO3-N — ask the lab (https://www.ndsu.edu/veterinary-diagnostic-laboratory/livestock-water-bulletin). General sampling: clean plastic bottle, 1 quart+, rinse with the same water, fill completely (NDSU AS2053).
 - **2026-12-15 other sources:** RIBUNI 78xx numbers = 2026 theses (riego de pasto, semiestabulado) with cost tables. UNA Camoapa theses → IA advisors in Boaco. UCC (repositorio.ucc.edu.ni) → embryo theses. Engormix vets in Nicaragua are mostly pigs/general. faganic.com and Encuentra24 lawyer/surveyor ads fail. Justia lawyers: all Managua.
 
+- **2026-12-22 (Tue run):** IATF cost data lives in UNA Camoapa theses (cenida tnl53*): Chontales/Matagalpa cases with $ per pregnant cow → advisors Willmord Jirón Aragón, Robell Masís, José Adán Robles, Julio O. López Flores, Víctor Arroyo. RIBUNI rural drinking-water MABE monographs (well → submersible pump → tank → network) are the best proxy for a ranch water-network designer: tutors Yader Molina Lagos (Telica, León), Ricardo Fajardo González (Diriomo), Henry Loasiga, José Ángel Baltodano Maldonado (Estelí, small tank — not added). UNA TECNOAGRO 2025 diploma PDFs (una.edu.ni/wp-content/uploads/2025/02-03) name irrigation facilitators (Isidro Salinas Marcenaro, Franklyn Zapata Quiñonez, Joel Angulo Rocha). Pasture irrigation cost: cañones Guinea Mombaza US$1,011.33/mz (UNA pasantía 2020, Masaya). Reel irrigation El Viejo US$1,784.76/ha (caña, UNI 2020). Engormix Chinandega profiles: only Alexander Benavidez Rodriguez claims vet + MSc; others are producers/students; contact paywalled. Camoapa agroveterinarias list (UNA thesis 2024, tne20d812) names 12 shops but no cattle services stated.
+
 ## Privacy lessons (Inspector)
 - Source PDFs (La Calera, URACCAN, UAM) print authors' personal yahoo/gmail — never copy them; Engormix shows street addresses — never copy.
 - Don't upgrade titles ("Dr. MV", "doctorado") beyond what the page says; check partnership status (La Campesina's Rikolto alliance had ENDED).
@@ -45,6 +47,8 @@
 - Don't claim affiliation (e.g., "works at INBRA") unless the page says it; one-time news quotes ≠ track record.
 - CazVid/freelancer CVs: page may show only a first name while the URL leaks surnames — drop them.
 - Check that a 'new' thesis isn't another upload of one already cited (Omri/Tipitapa was).
+- Thesis costs printed with '$' only — write '$', not 'US$'. A whole-trial average cost is not a per-protocol cost. Don't use contact_url for a second source document; cite it in evidence.
+- Engormix contact tool is for paying clients only → contact_url empty.
 
 ## What R likes (from ratings)
 (no ratings yet)
