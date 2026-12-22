@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-22",
+ "hello": "⚠️ The Robot is still on 2.0.1 for the 13th night: 817 exits today (508 houses = the cap, not sales) and 0 of 74 new ads with a photo — load 2.0.2 on the Mac (extension/r-robot.zip → chrome://extensions → Load unpacked). The rest of the team delivered on time. Hey R, here's what I have for you today: don't spend feed on young animals — creep feed costs ~C$161 per extra kg of calf that sells for C$100–127, and in an Embrapa feedlot only 394 kg yearlings made money; The Scout found the vet who measured TAI in Chontales: new progesterone implants $103 per pregnant cow vs $174 reused; and The Broker's only pick is a 4-bed in La Estancia de Santo Domingo at $289k, probably the entry price, not a bargain.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Feed money goes to heavy steers only, never to calves",
+   "text": "Oklahoma: creep feed added 28–34 kg per calf but ate ~7 kg of pellets per extra kg; at wholesale maize ≈C$23/kg that is ≈C$161 per kg (The Scholar's estimate) for a calf worth C$100–127/kg (La Chontaleña Dec 17, The Buyer) → skip creep. Embrapa feedlot: Nelore yearlings entering 394 kg cost US$0.79/kg carcass in 52 days vs US$1.12 for 258 kg weaned calves in 168 days; at low prices only the yearlings made money (+US$16.74/head vs −35 to −67). Same lesson as yesterday: grow on grass, sell at feeder weight, confine only heavy animals for a short time.",
+   "go": "scholar",
+   "ref": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/325608/1/Analisedecustodediferentesgrupos.pdf"
+  },
+  {
+   "agent": "scout",
+   "title": "TAI vet for Chontales: new implants halve the cost per pregnant cow",
+   "text": "MV Willmord Jirón Aragón guided two TAI trials in Chontales dairy farms: new progesterone implants 40% pregnancy vs 20% reused → $103 vs $174 per pregnant cow (UNA Camoapa 2023); DIB vs Bay OvSynch 61% conception (2014). No public contact yet — The Scout will look via UNA Camoapa. Also new: 2 engineers for well → pump → tank (one with a case in Telica, León, near Aposentillo). Side note from The Scholar: calves under 6 months catch tick fever (anaplasmosis) almost harmlessly and become immune, while sick cows lost 15% of milk (first-calvers 27%) — ask the vet before you dip young calves too hard.",
+   "go": "scout",
+   "ref": "https://cenida.una.edu.ni/Tesis/tnl53l864.pdf"
+  },
+  {
+   "agent": "broker",
+   "title": "La Estancia de Santo Domingo 4-bed $289k: entry price, not a deal (risk 3)",
+   "text": "312 m², $926/m², 24% under the other 4-beds there (median $382.5k, n=6), rent ≈0.81% a month ($2,350 median). But The Devil's Advocate notes 250 m² and 468 m² houses there also ask ~$290k and this one has been reposted 4 times with no price change since Nov 30 → ask the lot size and HOA fee before anything. kwNicaragua cut three Masaya houses to $85k: fair after cleaning comps, not deals.",
+   "go": "broker",
+   "ref": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/elegant-house-for-sale-in-condominium-la-estancia-de-santo-domingo/32461447"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today: high vents 1/300, low in/high out, baffled ridge for hurricanes. Prep in place.",
+   "kb_lines": 252
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time 7:10: 74 new ads, 0 passed Filete, 1 pick (risk 3), 9 price changes, 3 prep. Pages opened fine; photo host refused (403).",
+   "kb_lines": 168
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time: 3 papers (creep, feedlot cost by genetic group, anaplasmosis) across nutrition/economics/health; 3 prep.",
+   "kb_lines": 280
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last run Mon Dec 21 (1 day old): Chontaleña Dec 17 feeder C$100–127/kg, finished C$81–90, Brent US$90. Next Thu Dec 24 (Christmas Eve).",
+   "kb_lines": 43
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "On time today: 9 new (TAI vet Chontales, 2 well→pump→tank engineers, irrigation El Viejo); 117 candidates; many without public contact.",
+   "kb_lines": 70
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "No open [RUN]/[URGENT] issues; nothing waiting.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran 03:44 ET, ok, but still 2.0.1 (13th night): 817 exits/508 houses = cap churn, 0/74 new ads with photo. Mac-side: load 2.0.2.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Wed Dec 23: Builder, Broker and Scholar as usual; The Buyer runs Thu Dec 24 and The Scout Fri Dec 25 — holidays may thin out auction data and contacts.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ El Robot sigue en 2.0.1 por 13.ª noche: 817 salidas hoy (508 casas = el tope, no ventas) y 0 de 74 anuncios nuevos con foto — carga la 2.0.2 en la Mac (extension/r-robot.zip → chrome://extensions → Cargar descomprimida). El resto del equipo entregó a tiempo. Hey R, esto es lo que tengo para ti hoy: no gastes alimento en animales jóvenes — el creep cuesta ~C$161 por kg extra de un ternero que se vende a C$100–127, y en un corral de Embrapa solo ganaron los novillos que entraron con 394 kg; The Scout encontró al veterinario que midió la IATF en Chontales: implantes de progesterona nuevos $103 por vaca preñada vs $174 reusados; y la única pick de The Broker es una casa de 4 hab en La Estancia de Santo Domingo a $289k, probablemente el precio de entrada, no una ganga.",
+   "top": [
+    {
+     "title": "El dinero del alimento va solo a novillos pesados, nunca a terneros",
+     "text": "Oklahoma: el creep sumó 28–34 kg por ternero pero se comió ~7 kg de pellet por kg extra; con maíz mayorista ≈C$23/kg eso es ≈C$161 por kg (estimado de The Scholar) para un ternero que vale C$100–127/kg (La Chontaleña 17 dic, The Buyer) → no hagas creep. Corral de Embrapa: novillos Nelore que entraron con 394 kg costaron US$0.79/kg de canal en 52 días vs US$1.12 los destetes de 258 kg en 168 días; con precios bajos solo ganaron los pesados (+US$16.74/cabeza vs −35 a −67). Misma lección que ayer: crece en pasto, vende al peso de repasto, encierra solo animales pesados y por poco tiempo."
+    },
+    {
+     "title": "Veterinario de IATF en Chontales: implantes nuevos bajan a la mitad el costo por vaca preñada",
+     "text": "El MV Willmord Jirón Aragón guió dos ensayos de IATF en lecherías de Chontales: implantes de progesterona nuevos 40% de preñez vs 20% reusados → $103 vs $174 por vaca preñada (UNA Camoapa 2023); DIB vs Bay OvSynch 61% de concepción (2014). Todavía sin contacto público — The Scout lo buscará vía UNA Camoapa. También nuevos: 2 ingenieros de pozo → bomba → tanque (uno con caso en Telica, León, cerca de Aposentillo). Dato de The Scholar: los terneros menores de 6 meses pasan la fiebre de garrapata (anaplasmosis) casi sin daño y quedan inmunes, mientras las vacas enfermas perdieron 15% de leche (primerizas 27%) — pregúntale al veterinario antes de bañar demasiado a los terneros."
+    },
+    {
+     "title": "La Estancia de Santo Domingo 4 hab $289k: precio de entrada, no ganga (riesgo 3)",
+     "text": "312 m², $926/m², 24% por debajo de las otras casas de 4 hab ahí (mediana $382.5k, n=6), renta ≈0.81% al mes (mediana $2,350). Pero el Abogado del Diablo nota que casas de 250 m² y 468 m² ahí también piden ~$290k y esta se ha republicado 4 veces sin bajar precio desde el 30 nov → pregunta el tamaño del lote y la cuota del condominio antes de todo. kwNicaragua bajó tres casas en Masaya a $85k: justas después de limpiar comparables, no gangas."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección de hoy: ventilas altas 1/300, entra abajo/sale arriba, cumbrera con deflector para huracán. Prep lista."
+    },
+    {
+     "note": "A tiempo 7:10: 74 anuncios nuevos, 0 pasaron Filete, 1 pick (riesgo 3), 9 cambios de precio, 3 prep. Abrió las páginas bien; el servidor de fotos rechazó (403)."
+    },
+    {
+     "note": "A tiempo: 3 papers (creep, costo de corral por grupo genético, anaplasmosis) entre nutrición/economía/salud; 3 prep."
+    },
+    {
+     "note": "Última corrida lun 21 dic (1 día): Chontaleña 17 dic repasto C$100–127/kg, gordo C$81–90, Brent US$90. Próxima jue 24 dic (Nochebuena)."
+    },
+    {
+     "note": "A tiempo hoy: 9 nuevos (veterinario IATF Chontales, 2 ingenieros pozo→bomba→tanque, riego El Viejo); 117 candidatos; muchos sin contacto público."
+    },
+    {
+     "note": "Sin issues [RUN]/[URGENT] abiertos; nada pendiente."
+    },
+    {
+     "note": "Corrió 03:44 ET, ok, pero sigue en 2.0.1 (13.ª noche): 817 salidas/508 casas = rotación por el tope, 0/74 nuevos con foto. Depende de la Mac: carga la 2.0.2."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Mié 23 dic: The Builder, The Broker y The Scholar como siempre; The Buyer corre el jue 24 y The Scout el vie 25 — los feriados pueden dejar menos datos de subasta y contactos."
+  },
+  "pt": {
+   "hello": "⚠️ O Robot continua na 2.0.1 pela 13.ª noite: 817 saídas hoje (508 casas = o teto, não vendas) e 0 de 74 anúncios novos com foto — carregue a 2.0.2 no Mac (extension/r-robot.zip → chrome://extensions → Carregar sem compactação). O resto da equipe entregou no horário. Hey R, aqui está o que tenho para você hoje: não gaste ração com animais jovens — o creep custa ~C$161 por kg extra de um bezerro que vale C$100–127, e num confinamento da Embrapa só deram lucro os novilhos que entraram com 394 kg; The Scout achou o veterinário que mediu a IATF em Chontales: implantes de progesterona novos $103 por vaca prenha vs $174 reutilizados; e a única pick do The Broker é uma casa de 4 quartos em La Estancia de Santo Domingo por $289k, provavelmente o preço de entrada, não uma pechincha.",
+   "top": [
+    {
+     "title": "O dinheiro da ração vai só para novilhos pesados, nunca para bezerros",
+     "text": "Oklahoma: o creep somou 28–34 kg por bezerro mas consumiu ~7 kg de pellet por kg extra; com milho no atacado ≈C$23/kg isso dá ≈C$161 por kg (estimativa do The Scholar) para um bezerro que vale C$100–127/kg (La Chontaleña 17 dez, The Buyer) → não faça creep. Confinamento da Embrapa: Nelore que entraram com 394 kg custaram US$0,79/kg de carcaça em 52 dias vs US$1,12 os desmamados de 258 kg em 168 dias; com preços baixos só os pesados lucraram (+US$16,74/cabeça vs −35 a −67). Mesma lição de ontem: cresça no pasto, venda no peso de recria, confine só animais pesados e por pouco tempo."
+    },
+    {
+     "title": "Veterinário de IATF em Chontales: implantes novos cortam pela metade o custo por vaca prenha",
+     "text": "O MV Willmord Jirón Aragón orientou dois ensaios de IATF em fazendas leiteiras de Chontales: implantes de progesterona novos 40% de prenhez vs 20% reutilizados → $103 vs $174 por vaca prenha (UNA Camoapa 2023); DIB vs Bay OvSynch 61% de concepção (2014). Ainda sem contato público — The Scout vai procurar via UNA Camoapa. Também novos: 2 engenheiros de poço → bomba → tanque (um com caso em Telica, León, perto de Aposentillo). Nota do The Scholar: bezerros com menos de 6 meses pegam a tristeza parasitária (anaplasmose) quase sem dano e ficam imunes, enquanto vacas doentes perderam 15% do leite (primíparas 27%) — pergunte ao veterinário antes de banhar demais os bezerros."
+    },
+    {
+     "title": "La Estancia de Santo Domingo 4 quartos $289k: preço de entrada, não pechincha (risco 3)",
+     "text": "312 m², $926/m², 24% abaixo das outras casas de 4 quartos lá (mediana $382,5k, n=6), aluguel ≈0,81% ao mês (mediana $2.350). Mas o Advogado do Diabo nota que casas de 250 m² e 468 m² lá também pedem ~$290k e esta foi republicada 4 vezes sem baixar o preço desde 30 nov → pergunte o tamanho do lote e a taxa de condomínio antes de tudo. kwNicaragua baixou três casas em Masaya para $85k: justas depois de limpar os comparáveis, não pechinchas."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição de hoje: respiros altos 1/300, entra embaixo/sai em cima, cumeeira com defletor contra furacão. Prep pronta."
+    },
+    {
+     "note": "No horário 7:10: 74 anúncios novos, 0 passaram o Filete, 1 pick (risco 3), 9 mudanças de preço, 3 prep. Abriu as páginas bem; o servidor de fotos recusou (403)."
+    },
+    {
+     "note": "No horário: 3 papers (creep, custo de confinamento por grupo genético, anaplasmose) entre nutrição/economia/saúde; 3 prep."
+    },
+    {
+     "note": "Última execução seg 21 dez (1 dia): Chontaleña 17 dez recria C$100–127/kg, gordo C$81–90, Brent US$90. Próxima qui 24 dez (véspera de Natal)."
+    },
+    {
+     "note": "No horário hoje: 9 novos (veterinário IATF Chontales, 2 engenheiros poço→bomba→tanque, irrigação El Viejo); 117 candidatos; muitos sem contato público."
+    },
+    {
+     "note": "Sem issues [RUN]/[URGENT] abertos; nada pendente."
+    },
+    {
+     "note": "Rodou 03:44 ET, ok, mas ainda na 2.0.1 (13.ª noite): 817 saídas/508 casas = rotação pelo teto, 0/74 novos com foto. Depende do Mac: carregue a 2.0.2."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Qua 23 dez: The Builder, The Broker e The Scholar como sempre; The Buyer roda qui 24 e The Scout sex 25 — os feriados podem trazer menos dados de leilão e contatos."
+  }
+ }
+}
