@@ -335,6 +335,32 @@ body:not(.tbot) #tbotApp{display:none!important}
 .dk-ln .t{color:#64748b;margin-right:6px}.dk-ln .a{display:inline-block;min-width:44px;text-align:center;border-radius:4px;padding:0 4px;margin-right:6px;font-weight:700;font-size:9.5px}
 .dk-ln .a.g{background:#1d4ed8;color:#fff}.dk-ln .a.x{background:#166534;color:#fff}.dk-ln .a.b{background:#7f1d1d;color:#fecaca}.dk-ln .a.p{background:#9a3412;color:#fff}.dk-ln .a.s{background:#334155;color:#cbd5e1}
 .dk-ln b{color:#e2e8f0;margin-right:6px}.dk-ln .r{color:#94a3b8}.dk-ln .d{color:#64748b;padding-left:50px;font-size:9.5px}
+.ck{position:sticky;top:0;z-index:6;background:var(--bg,#0b0b0f);padding:6px 0 8px;margin:0 0 6px}
+.ck-row{display:grid;grid-template-columns:1fr 1.25fr;gap:8px}.ck-risk,.ck-test{background:var(--card,#15151c);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;min-height:118px}
+.ck-risk small,.ck-test>small{display:block;font-size:10px;letter-spacing:.06em;color:var(--mut)}.ck-risk b{display:block;font-size:11.5px;line-height:1.2}
+.ck-g{width:100%;max-width:150px;display:block;margin:2px auto 0}.ck-g path{fill:none;stroke-width:9;stroke-linecap:butt}.g-low{stroke:#22c55e}.g-mid{stroke:#eab308}.g-high{stroke:#f97316}.g-ext{stroke:#ef4444}
+.g-n{stroke:var(--fg,#fff);stroke-width:3;stroke-linecap:round}.g-c{fill:var(--fg,#fff)}.g-t{font-size:15px;font-weight:800;text-anchor:middle;fill:var(--fg,#fff)}
+b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab308}b.high,.g-t.high{color:#f97316;fill:#f97316}b.ext,.g-t.ext{color:#ef4444;fill:#ef4444}
+.ck-idle{font-size:12px;color:var(--mut);padding:14px 4px}.ck-run{padding:6px 2px}.ck-pct{font-size:30px;font-weight:800;line-height:1.1}.ck-bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0}
+.ck-bar i{display:block;height:100%;background:linear-gradient(90deg,#3b82f6,#22c55e);transition:width .4s}.ck-run small{font-size:11px;color:var(--mut)}
+.ck-res{padding:4px 2px}.ck-v{font-size:16px;font-weight:800}.ck-d{font-size:22px;font-weight:800}.ck-res small{display:block;font-size:10.5px;color:var(--mut);margin-top:2px}
+.ck-res.up .ck-v,.ck-res.up .ck-d{color:#22c55e}.ck-res.dn .ck-v,.ck-res.dn .ck-d{color:#ef4444}.ck-res.mid .ck-v,.ck-res.mid .ck-d{color:#eab308}.ck-res.stale{opacity:.55}
+.ck-btns{display:grid;grid-template-columns:44px 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
+#ckAuto.on{outline:2px solid #22c55e}
+.ck-chips{display:flex;gap:5px;overflow-x:auto;padding:2px 0 8px}.ck-chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card,#15151c);color:inherit;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;position:relative}
+.ck-chips button.on{background:#2563eb;border-color:#2563eb;color:#fff}.ck-chips i{font-style:normal;background:#f97316;color:#fff;border-radius:999px;font-size:10px;padding:0 5px;margin-left:4px}
+.ck-panel{background:var(--card,#15151c);border:1px solid var(--line);border-radius:12px;padding:4px 10px;margin-bottom:8px}
+.sl{padding:7px 0;border-bottom:1px solid var(--line)}.sl:last-child{border-bottom:none}.sl.ch{background:color-mix(in srgb,#f97316 9%,transparent);margin:0 -10px;padding:7px 10px}
+.sl-h{display:flex;align-items:center;gap:6px;font-size:13px}.sl-h b{flex:1;font-weight:600}.sl-h output{font-weight:800;font-size:14px;min-width:46px;text-align:right}
+.sl-was{color:#f97316;font-size:10.5px;cursor:pointer;white-space:nowrap}
+.sl input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:3px;margin:8px 0 2px;background:linear-gradient(90deg,#3b82f6 var(--f,50%),var(--line) var(--f,50%))}
+.sl input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid #3b82f6;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.sl input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid #3b82f6}
+.sl-e{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:var(--mut)}.sl-e span:last-child{text-align:right}.sl-tm{font-size:10px;color:var(--mut)}
+.sw{position:relative;width:44px;height:26px;flex:0 0 44px}.sw input{opacity:0;width:0;height:0}.sw i{position:absolute;inset:0;border-radius:13px;background:var(--line);transition:.2s}
+.sw i:before{content:'';position:absolute;width:20px;height:20px;left:3px;top:3px;border-radius:50%;background:#fff;transition:.2s}.sw input:checked+i{background:#22c55e}.sw input:checked+i:before{transform:translateX(18px)}
+.seg{display:flex;gap:4px;margin-top:6px}.seg button{flex:1;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:7px 4px;font-size:11.5px}.seg button.on{background:#2563eb;border-color:#2563eb;color:#fff}
+.ck-det summary{cursor:pointer;font-size:13.5px}
 .tb-sub{font-weight:700;font-size:13px;margin:10px 0 4px}.tb-chips{display:flex;flex-wrap:wrap;gap:5px}
 .tb-chip{font-size:12px;padding:3px 8px;border-radius:999px;font-weight:600}.tb-chip small{opacity:.7;font-weight:500}
 .tb-chip.b{background:color-mix(in srgb,#3b82f6 22%,transparent)}.tb-chip.r{background:color-mix(in srgb,#ef4444 22%,transparent)}
@@ -966,7 +992,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-4';
+  const APP_VER = '2026-12-21-5';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5690,8 +5716,8 @@ function optBox(){
   if (running) {
     const st = {data: T3('actualizando datos', 'updating data', 'atualizando dados'), models: T3('ajustando modelos', 'fitting models', 'ajustando modelos'),
       search: T3('probando', 'testing', 'testando')}[J.step] || '…';
-    h += `<div class="tb-mu" style="margin-top:6px">⏳ ${st}${J.total ? ` ${J.done}/${J.total}` : ''} · ${T3('empezó', 'started', 'começou')} ${hm(J.started)}</div>`;
-    if (J.total) h += `<div class="tb-bar"><i style="width:${Math.round(100 * J.done / J.total)}%"></i></div>`;
+    const op = J.pct != null ? J.pct : (J.total ? Math.round(100 * J.done / J.total) : 0);
+    h += `<div class="ck-run" style="margin-top:8px"><div class="ck-pct">${op}%</div><div class="ck-bar"><i style="width:${op}%"></i></div><small>⏳ ${st}${J.total ? ` ${J.done}/${J.total}` : ''} · ${T3('empezó', 'started', 'começou')} ${hm(J.started)}</small></div>`;
   }
   if (J && J.status === 'error') h += `<div class="tb-alert">${esc(J.error)}</div>`;
   if (J && J.status === 'done' && J.winner) {
@@ -5923,6 +5949,157 @@ function tabDesk(){
     return `<div class="dk-ln"><span class="t">${esc(x.ts.slice(11, 16))}</span><span class="a ${a[1]}">${lab}</span><b>${esc(x.sym)}</b><span class="r">${esc(String(x.reason || '').replace(/(\d+\.\d{2})\d+/g, '$1'))}</span><div class="d">↳ ${esc(det)}</div></div>`; }).join('') || `<div class="tb-mu">${T3('Nada todavía hoy.', 'Nothing yet today.', 'Nada ainda hoje.')}</div>`}</div>`;
   return h + '</div>';
 }
+
+/* ===== ⚙️ Settings v2: compact cockpit — sliders, live risk score, auto quick-test with % ===== */
+const GCHIP = {'Señal de tendencia': ['📈', 'Tendencia', 'Trend', 'Tendência'], 'Señal de rebote': ['↩️', 'Rebote', 'Bounce', 'Repique'], 'Salidas': ['🚪', 'Salidas', 'Exits', 'Saídas'],
+  'Filtros': ['🕘', 'Filtros', 'Filters', 'Filtros'], 'Riesgo': ['🛡️', 'Riesgo', 'Risk', 'Risco'], 'Tickers': ['🔵', 'Tickers', 'Tickers', 'Tickers'],
+  '🔻 Puts': ['🔻', 'Puts', 'Puts', 'Puts'], '🌐 Universo (🔴 Nasdaq-100 + Russell 2000)': ['🌐', 'Universo', 'Universe', 'Universo']};
+let SGRP = (() => { try { return localStorage.getItem('tb.sgrp') || 'Señal de tendencia'; } catch(e) { return 'Señal de tendencia'; } })();
+let AUTOT = (() => { try { return localStorage.getItem('tb.autot') !== '0'; } catch(e) { return true; } })();
+let TTIMER = null, TPOLL = null, LASTTEST = '';
+function sv(k){ return k in DIRTY ? DIRTY[k] : (SETS && SETS[k] ? SETS[k].value : null); }
+function nChanged(){ return Object.keys(DIRTY).filter(k => SETS[k] && JSON.stringify(DIRTY[k]) !== JSON.stringify(SETS[k].value)).length; }
+function changesObj(){ const o = {}; Object.keys(DIRTY).forEach(k => { if (SETS[k] && JSON.stringify(DIRTY[k]) !== JSON.stringify(SETS[k].value)) o[k] = DIRTY[k]; }); return o; }
+function riskScore(get){
+  const n = (k, mx) => Math.max(0, Math.min(1, (Number(get(k)) || 0) / mx));
+  const mode = get('universe.mode'), puts = get('puts.enabled');
+  let r = 30 * n('risk.risk_per_trade_pct', 1) + 10 * n('risk.max_position_pct', 25) + 12 * n('risk.max_gross_pct', 100)
+    + (get('risk.allow_shorts') ? 10 * n('risk.max_short_usd', 50000) : 0) + 8 * n('risk.daily_loss_limit_pct', 5)
+    + (puts ? 15 * Math.min(1, n('puts.risk_pct', 2) * 0.5 + n('puts.max_total_pct', 10) * 0.5) : 0)
+    + (mode === 'risky' ? 10 : mode === 'blue+risky' ? 6 : 0) + (mode !== 'blue' ? 5 * (1 - n('universe.min_beta', 3)) : 0);
+  return Math.round(Math.max(0, Math.min(100, r)));
+}
+function riskLabel(x){ return x < 25 ? ['low', T3('Bajo riesgo · ganancias chicas', 'Low risk · small gains', 'Baixo risco · ganhos pequenos')] :
+  x < 50 ? ['mid', T3('Moderado', 'Moderate', 'Moderado')] : x < 75 ? ['high', T3('Alto riesgo · alta recompensa', 'High risk · high reward', 'Alto risco · alta recompensa')] :
+  ['ext', T3('Extremo · puede quebrar la cuenta', 'Extreme · can blow up the account', 'Extremo · pode quebrar a conta')]; }
+function gaugeSVG(x, cl){
+  const a = Math.PI * (1 - x / 100), cx = 60, cy = 56, R = 46, nx = cx + 38 * Math.cos(a), ny = cy - 38 * Math.sin(a);
+  const arc = (f0, f1, c) => { const a0 = Math.PI * (1 - f0), a1 = Math.PI * (1 - f1);
+    return `<path d="M${cx + R * Math.cos(a0)},${cy - R * Math.sin(a0)} A${R},${R} 0 0 1 ${cx + R * Math.cos(a1)},${cy - R * Math.sin(a1)}" class="g-${c}"/>`; };
+  return `<svg viewBox="0 0 120 66" class="ck-g">${arc(0, .25, 'low')}${arc(.25, .5, 'mid')}${arc(.5, .75, 'high')}${arc(.75, 1, 'ext')}
+    <line x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" class="g-n"/><circle cx="${cx}" cy="${cy}" r="4" class="g-c"/><text x="${cx}" y="${cy - 12}" class="g-t ${cl}">${x}</text></svg>`;
+}
+function cockpitHTML(){
+  const n = nChanged(), now = riskScore(sv), was = riskScore(k => SETS && SETS[k] ? SETS[k].value : null), L = riskLabel(now);
+  const J = S && S.settings && S.settings.test_job;
+  let res;
+  if (!n && !(J && J.status === 'running')) res = `<div class="ck-idle">${T3('Mueve cualquier barra: la prueba corre sola y te dice si vas mejor o peor.', 'Move any slider: the test runs by itself and tells you if you are doing better or worse.', 'Mexa qualquer barra: o teste roda sozinho e diz se está melhor ou pior.')}</div>`;
+  else if (J && J.status === 'running') {
+    const p = J.pct || 0, st = {models: T3('preparando modelos (solo la 1ª vez del día)', 'preparing models (first time today only)', 'preparando modelos (só a 1ª vez do dia)'),
+      base: T3('midiendo lo actual', 'measuring current', 'medindo o atual'), test: T3('probando tu cambio', 'testing your change', 'testando sua mudança')}[J.step] || T3('empezando', 'starting', 'começando');
+    res = `<div class="ck-run"><div class="ck-pct">${p}%</div><div class="ck-bar"><i style="width:${p}%"></i></div><small>${st}…</small></div>`;
+  } else if (J && J.status === 'error') res = `<div class="tb-alert" style="margin:0">${esc(J.error)}</div>`;
+  else if (J && J.status === 'done' && J.test && J.base) {
+    const d = J.test.net_pnl - J.base.net_pnl, stale = JSON.stringify(J.changes || {}) !== JSON.stringify(changesObj());
+    const good = J.better, cls2 = good ? 'up' : d > 0 ? 'mid' : 'dn';
+    res = `<div class="ck-res ${cls2}${stale ? ' stale' : ''}"><div class="ck-v">${good ? '✅ ' + T3('MEJOR', 'BETTER', 'MELHOR') : d > 0 ? '🟡 ' + T3('DUDOSO', 'UNSURE', 'DUVIDOSO') : '❌ ' + T3('PEOR', 'WORSE', 'PIOR')}</div>
+      <div class="ck-d">${d >= 0 ? '+' : ''}${usd(d)}</div><small>Sharpe ${num(J.base.sharpe_annual, 1)} → <b>${num(J.test.sharpe_annual, 1)}</b> · ${num(J.test.trades_per_day, 0)} trades/${T3('día', 'day', 'dia')} · ${T3('mejora', 'improves', 'melhora')} ${num(J.test.fold_win_pct, 0)}% ${T3('bloques', 'blocks', 'blocos')}</small>
+      ${stale ? `<small>⏳ ${T3('cambiaste algo: recalculando…', 'you changed something: recalculating…', 'você mudou algo: recalculando…')}</small>` : ''}</div>`;
+  } else res = `<div class="ck-idle">${T3('Esperando…', 'Waiting…', 'Esperando…')}</div>`;
+  return `<div class="ck-row"><div class="ck-risk"><small>${T3('NIVEL DE RIESGO', 'RISK LEVEL', 'NÍVEL DE RISCO')}</small>${gaugeSVG(now, L[0])}<b class="${L[0]}">${L[1]}</b>${now !== was ? `<small>${T3('antes', 'was', 'antes')} ${was}</small>` : ''}</div>
+    <div class="ck-test"><small>${T3('RESULTADO vs LO ACTUAL', 'RESULT vs CURRENT', 'RESULTADO vs O ATUAL')} · ${T3('últimos ~6 meses', 'last ~6 months', 'últimos ~6 meses')}</small>${res}</div></div>
+    <div class="ck-btns"><button class="tb-no" id="ckUndo" ${n ? '' : 'disabled'}>↺</button>
+      <button class="tb-no ${AUTOT ? 'on' : ''}" id="ckAuto">⚡ ${T3('Auto-prueba', 'Auto-test', 'Auto-teste')} ${AUTOT ? 'ON' : 'OFF'}</button>
+      <button class="tb-yes" id="ckApply" ${n ? '' : 'disabled'}>✅ ${T3('Aplicar', 'Apply', 'Aplicar')} (${n})</button></div>`;
+}
+function hintEnds(key){
+  const h = HINT[key]; if (!h) return null;
+  const t = T3(...h).split(' · '); const up = t.find(x => x.startsWith('↑')), dn = t.find(x => x.startsWith('↓'));
+  return up && dn ? [dn.replace('↓', '').trim(), up.replace('↑', '').trim()] : null;
+}
+function timesList(lo, hi){ const o = []; let [h, m] = lo.split(':').map(Number); const [H, M] = hi.split(':').map(Number);
+  while (h * 60 + m <= H * 60 + M) { o.push(String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0')); m += 5; if (m >= 60) { h++; m -= 60; } } return o; }
+function slRow([key, label, help]){
+  const d = SETS && SETS[key]; if (!d) return '';
+  const val = sv(key), ch = key in DIRTY && JSON.stringify(DIRTY[key]) !== JSON.stringify(d.value);
+  const lab = esc(TR(label)), was = ch ? `<small class="sl-was" data-undo="${key}">${T3('antes', 'was', 'antes')} ${esc(fmtSet(d.value))} ↺</small>` : '';
+  if (d.type === 'bool') return `<div class="sl ${ch ? 'ch' : ''}"><div class="sl-h"><b>${lab}</b>${was}<label class="sw"><input type="checkbox" data-sk="${key}" ${val ? 'checked' : ''}><i></i></label></div></div>`;
+  if (d.type === 'choice') return `<div class="sl ${ch ? 'ch' : ''}"><div class="sl-h"><b>${lab}</b>${was}</div><div class="seg">${(d.min || []).map(o => `<button data-sk="${key}" data-v="${o}" class="${o === val ? 'on' : ''}">${esc(T3(...(MODE3[o] || [o, o, o])))}</button>`).join('')}</div></div>`;
+  if (d.type === 'list') return `<div class="sl ${ch ? 'ch' : ''}"><div class="sl-h"><b>${lab}</b>${was}</div><input class="tb-in" data-sk="${key}" value="${esc(fmtSet(val))}" style="margin:4px 0 0"></div>`;
+  let mn = d.min, mx = d.max, st = d.step, v = val, out = val;
+  if (d.type === 'time') { const L = timesList(d.min, d.max); mn = 0; mx = L.length - 1; st = 1; v = Math.max(0, L.indexOf(val)); }
+  const ends = hintEnds(key) || [String(d.type === 'time' ? d.min : mn), String(d.type === 'time' ? d.max : mx)];
+  const fill = Math.round(100 * (v - mn) / ((mx - mn) || 1));
+  return `<div class="sl ${ch ? 'ch' : ''}"><div class="sl-h"><b>${lab}</b>${was}<output id="o-${key.replace('.', '-')}">${esc(fmtSet(out))}</output></div>
+    <input type="range" data-sk="${key}" min="${mn}" max="${mx}" step="${st}" value="${v}" style="--f:${fill}%">
+    <div class="sl-e"><span>${esc(ends[0])}</span><span>${esc(ends[1])}</span></div>${d.effect === 'tomorrow' ? `<small class="sl-tm">🌅 ${T3('aplica mañana', 'applies tomorrow', 'vale amanhã')}</small>` : ''}</div>`;
+}
+function tabSet2(){
+  if (SETERR) return `<div class="tb-alert">${esc(SETERR)} — ${TR('Actualiza el servidor (rbot-intraday v4) para cambiar ajustes desde la app.')}</div>`;
+  if (!SETS) { loadSettings(); return '<div class="tb-mu" style="padding:20px;text-align:center">…</div>'; }
+  const groups = SETG.filter(([t, items]) => items.some(([k]) => SETS[k]));
+  if (!groups.some(([t]) => t === SGRP)) SGRP = groups[0][0];
+  const cnt = t => (SETG.find(g => g[0] === t)[1]).filter(([k]) => k in DIRTY && SETS[k] && JSON.stringify(DIRTY[k]) !== JSON.stringify(SETS[k].value)).length;
+  let h = `<div class="ck" id="tbCock" data-notr>${cockpitHTML()}</div>`;
+  h += `<div class="ck-chips" data-notr>${groups.map(([t]) => { const c = GCHIP[t] || ['•', t, t, t], k = cnt(t);
+    return `<button data-grp="${esc(t)}" class="${t === SGRP ? 'on' : ''}">${c[0]} ${esc(T3(c[1], c[2], c[3]))}${k ? `<i>${k}</i>` : ''}</button>`; }).join('')}</div>`;
+  h += `<div class="ck-panel" data-notr>${(SETG.find(g => g[0] === SGRP) || [, []])[1].map(slRow).join('')}</div>`;
+  if (SGRP.includes('Universo')) h += uniBox();
+  h += `<details class="tb-card ck-det" data-notr><summary><b>🤖 ${T3('Optimizar (búsqueda grande, 30–60 min)', 'Optimize (big search, 30–60 min)', 'Otimizar (busca grande, 30–60 min)')}</b>${S.optimizer && S.optimizer.status === 'running' ? ` · ⏳ ${S.optimizer.pct || 0}%` : ''}</summary>${optBox().replace(/^<div class="tb-card" data-notr>/, '<div>')}</details>`;
+  const L = (S.settings && S.settings.log) || [];
+  if (L.length) h += `<details class="tb-card ck-det" data-notr><summary><b>🕘 ${T3('Historial de cambios', 'Change history', 'Histórico de mudanças')}</b> (${L.length})</summary>${L.map(l => `<div class="tb-li"><small class="tb-mu">${esc(l.ts.slice(5, 16).replace('T', ' '))}</small> <b>${esc(l.key.split('.')[1])}</b> ${esc(l.old)} → ${esc(l.new)}</div>`).join('')}</details>`;
+  h += `<details class="tb-card ck-det" data-notr><summary><b>❓ ${T3('Cómo funciona', 'How it works', 'Como funciona')}</b></summary><div class="tb-mu">${T3(
+    '1) Elige un grupo arriba y mueve las barras. 2) El medidor de RIESGO cambia al instante (cuánto puede ganar o perder la cuenta). 3) Con ⚡ Auto-prueba, cada cambio corre una prueba rápida contra lo actual en los últimos ~6 meses y te dice MEJOR / DUDOSO / PEOR con el % de avance. 4) ✅ Aplicar lo manda al bot. Cambia una cosa a la vez para saber qué ayudó.',
+    '1) Pick a group above and move the sliders. 2) The RISK gauge updates instantly (how much the account can win or lose). 3) With ⚡ Auto-test, every change runs a quick test vs current on the last ~6 months and says BETTER / UNSURE / WORSE with % progress. 4) ✅ Apply sends it to the bot. Change one thing at a time to know what helped.',
+    '1) Escolha um grupo acima e mexa as barras. 2) O medidor de RISCO muda na hora (quanto a conta pode ganhar ou perder). 3) Com ⚡ Auto-teste, cada mudança roda um teste rápido vs o atual nos últimos ~6 meses e diz MELHOR / DUVIDOSO / PIOR com o % de progresso. 4) ✅ Aplicar manda ao bot. Mude uma coisa por vez para saber o que ajudou.')}</div></details>`;
+  return h;
+}
+function refreshCockpit(){ const el = $('tbCock'); if (el) { el.innerHTML = cockpitHTML(); bindCock(); } }
+function bindCock(){
+  if ($('ckUndo')) $('ckUndo').onclick = () => { DIRTY = {}; render(); };
+  if ($('ckAuto')) $('ckAuto').onclick = () => { AUTOT = !AUTOT; try { localStorage.setItem('tb.autot', AUTOT ? '1' : '0'); } catch(e) {} if (AUTOT) scheduleTest(); refreshCockpit(); };
+  if ($('ckApply')) $('ckApply').onclick = () => postSettings('settings', '¿Aplicar estos cambios al bot ahora?');
+}
+function scheduleTest(){
+  clearTimeout(TTIMER);
+  if (!AUTOT) return;
+  TTIMER = setTimeout(async () => {
+    const ch = changesObj(), q = {};
+    Object.entries(ch).forEach(([k, v]) => { if (!k.startsWith('puts.') && !k.startsWith('universe.') && !k.startsWith('tickers.')) q[k] = v; });
+    const key = JSON.stringify(q);
+    if (!Object.keys(q).length || key === LASTTEST) return;
+    LASTTEST = key;
+    const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+    try { const r = await fetch(base + '/test?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes: q})});
+      const j = await r.json(); if (!j.ok) { LASTTEST = ''; return; }
+      if (S && S.settings) S.settings.test_job = {status: 'running', pct: 0, step: 'start', changes: q};
+      refreshCockpit(); pollTest(); } catch(e) { LASTTEST = ''; }
+  }, 1200);
+}
+function pollTest(){
+  clearTimeout(TPOLL);
+  TPOLL = setTimeout(async () => {
+    const c = cfg();
+    try { const r = await fetch(c.url + (c.url.includes('?') ? '&' : '?') + 'token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
+      if (S && j.settings) { S.settings = j.settings; S.optimizer = j.optimizer; } } catch(e) {}
+    refreshCockpit();
+    const J = S && S.settings && S.settings.test_job;
+    if (J && J.status === 'running' && tab === 'set') pollTest();
+  }, 1500);
+}
+function bindSet2(box){
+  bindCock();
+  box.querySelectorAll('[data-grp]').forEach(b => b.onclick = () => { SGRP = b.dataset.grp; try { localStorage.setItem('tb.sgrp', SGRP); } catch(e) {} render(); });
+  box.querySelectorAll('[data-undo]').forEach(b => b.onclick = () => { delete DIRTY[b.dataset.undo]; render(); scheduleTest(); });
+  box.querySelectorAll('[data-sk]').forEach(el => {
+    const k = el.dataset.sk, d = SETS[k]; if (!d) return;
+    const conv = () => {
+      if (d.type === 'bool') return el.checked;
+      if (d.type === 'choice') return el.dataset.v;
+      if (d.type === 'list') return String(el.value).split(',').map(x => x.trim().toUpperCase()).filter(Boolean);
+      if (d.type === 'time') return timesList(d.min, d.max)[+el.value];
+      return d.type === 'int' ? parseInt(el.value, 10) : parseFloat(el.value);
+    };
+    if (d.type === 'choice') { el.onclick = () => { DIRTY[k] = conv(); render(); scheduleTest(); }; return; }
+    if (el.type === 'range') el.oninput = () => { const v = conv(), o = $('o-' + k.replace('.', '-')); if (o) o.textContent = fmtSet(v);
+      el.style.setProperty('--f', Math.round(100 * (el.value - el.min) / ((el.max - el.min) || 1)) + '%'); DIRTY[k] = v; refreshCockpit(); };
+    el.onchange = () => { DIRTY[k] = conv(); render(); scheduleTest(); };
+  });
+  if ($('tbUniRe')) $('tbUniRe').onclick = rebuildUni;
+  if ($('tbOptRun')) $('tbOptRun').onclick = startOpt;
+  if ($('tbOptApply')) $('tbOptApply').onclick = applyOpt;
+  const J = S && S.settings && S.settings.test_job; if (J && J.status === 'running') pollTest();
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -5949,13 +6126,13 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + (S ? '' : setup());
   box.innerHTML = h;
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; try { localStorage.setItem('tb.tab', tab); } catch(e) {} window.scrollTo(0, 0); render(); });
-  if (tab === 'set' && SETS) bindSet(box);
+  if (tab === 'set' && SETS) bindSet2(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
   if ($('tbPutsBT')) $('tbPutsBT').onclick = runPutsBT;
   if ($('tbPutsTog')) $('tbPutsTog').onclick = () => togglePuts(!(S.puts && S.puts.params && S.puts.params.enabled));
