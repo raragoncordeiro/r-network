@@ -430,3 +430,9 @@ Object.assign(I18N_EXACT, {
 'Exigir mercado débil':['Require weak market','Exigir mercado fraco'],'SPY bajo su EMA50 o la acción 5% más débil':['SPY below its EMA50 or the stock 5% weaker','SPY abaixo da EMA50 ou a ação 5% mais fraca'],
 });
 Object.assign(I18N_EXACT, {'Repetir':['Rerun','Repetir']});
+Object.assign(I18N_EXACT, {
+'Cerebro activado':['Brain on','Cérebro ativado'],'Regresión logística + valor esperado después de costos':['Logistic regression + expected value after costs','Regressão logística + valor esperado após custos'],
+'Cómo decide':['How it decides','Como decide'],'EV mínimo (ATR)':['Min EV (ATR)','EV mínimo (ATR)'],'Ganancia esperada mínima después de costos':['Minimum expected gain after costs','Ganho esperado mínimo após custos'],
+'Señales aceptadas (objetivo)':['Accepted signals (target)','Sinais aceitos (alvo)'],'Umbral adaptativo: % de señales que deja pasar':['Adaptive threshold: % of signals it lets through','Limiar adaptativo: % de sinais que deixa passar'],
+'Velocidad del umbral':['Threshold speed','Velocidade do limiar'],'Tamaño por Kelly':['Kelly sizing','Tamanho por Kelly'],'Fracción de Kelly':['Kelly fraction','Fração de Kelly'],'0.5 = medio Kelly':['0.5 = half Kelly','0.5 = meio Kelly'],
+});

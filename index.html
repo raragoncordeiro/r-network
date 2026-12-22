@@ -1001,7 +1001,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-11';
+  const APP_VER = '2026-12-22-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5181,6 +5181,12 @@ Object.assign(I18N_EXACT, {
 'Exigir mercado débil':['Require weak market','Exigir mercado fraco'],'SPY bajo su EMA50 o la acción 5% más débil':['SPY below its EMA50 or the stock 5% weaker','SPY abaixo da EMA50 ou a ação 5% mais fraca'],
 });
 Object.assign(I18N_EXACT, {'Repetir':['Rerun','Repetir']});
+Object.assign(I18N_EXACT, {
+'Cerebro activado':['Brain on','Cérebro ativado'],'Regresión logística + valor esperado después de costos':['Logistic regression + expected value after costs','Regressão logística + valor esperado após custos'],
+'Cómo decide':['How it decides','Como decide'],'EV mínimo (ATR)':['Min EV (ATR)','EV mínimo (ATR)'],'Ganancia esperada mínima después de costos':['Minimum expected gain after costs','Ganho esperado mínimo após custos'],
+'Señales aceptadas (objetivo)':['Accepted signals (target)','Sinais aceitos (alvo)'],'Umbral adaptativo: % de señales que deja pasar':['Adaptive threshold: % of signals it lets through','Limiar adaptativo: % de sinais que deixa passar'],
+'Velocidad del umbral':['Threshold speed','Velocidade do limiar'],'Tamaño por Kelly':['Kelly sizing','Tamanho por Kelly'],'Fracción de Kelly':['Kelly fraction','Fração de Kelly'],'0.5 = medio Kelly':['0.5 = half Kelly','0.5 = meio Kelly'],
+});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -5566,6 +5572,9 @@ const SETG = [
     ['risk.max_short_usd', 'Tope total de cortos ($)', ''], ['risk.max_correlated_pct', 'Máx. correlacionado (%)', ''], ['risk.max_book_es_pct', 'ES máx. del libro (%)', ''],
     ['risk.daily_loss_limit_pct', 'Pérdida diaria máx. (%)', ''], ['risk.allow_shorts', 'Permitir cortos', '']]],
   ['Tickers', [['tickers.symbols', '🔵 Blue chips', 'Separados por coma'], ['strategy.exclude', 'Excluir tickers', 'Separados por coma']]],
+  ['🧠 Cerebro', [['brain.enabled', 'Cerebro activado', 'Regresión logística + valor esperado después de costos'], ['brain.mode', 'Cómo decide', ''],
+    ['brain.min_ev', 'EV mínimo (ATR)', 'Ganancia esperada mínima después de costos'], ['brain.target_accept', 'Señales aceptadas (objetivo)', 'Umbral adaptativo: % de señales que deja pasar'],
+    ['brain.eta', 'Velocidad del umbral', ''], ['brain.kelly', 'Tamaño por Kelly', 'f = k·μ/σ²'], ['brain.kelly_frac', 'Fracción de Kelly', '0.5 = medio Kelly']]],
   ['🔻 Puts', [['puts.enabled', 'Puts activados', ''], ['puts.risk_pct', 'Prima por trade (% capital)', 'Es lo máximo que puede perder ese trade'],
     ['puts.max_positions', 'Máx. puts abiertos', ''], ['puts.max_total_pct', 'Primas totales máx. (% capital)', ''], ['puts.target_delta', 'Delta objetivo', '0.40 = un poco fuera del dinero'],
     ['puts.dte_min', 'Vencimiento mín. (días)', ''], ['puts.dte_max', 'Vencimiento máx. (días)', ''], ['puts.stop_pct', 'Stop (% de la prima)', ''], ['puts.target_pct', 'Objetivo (% de ganancia)', ''],
@@ -5574,7 +5583,8 @@ const SETG = [
     ['universe.min_dollar_vol_m', 'Volumen diario mín. 🔴 ($M)', 'Más alto = más líquido, menos costos'], ['universe.min_price', 'Precio mínimo 🔴 ($)', ''],
     ['universe.max_risky', 'Máx. nombres 🔴', 'El servidor tiene 1 CPU: 20 es un buen tope'], ['universe.include_ndx', 'Buscar en Nasdaq-100', ''], ['universe.include_r2k', 'Buscar en Russell 2000', '']]],
 ];
-const MODE3 = {'blue': ['Solo 🔵 Blue chips', 'Only 🔵 Blue chips', 'Só 🔵 Blue chips'], 'blue+risky': ['🔵 Blue chips + 🔴 Riesgo', '🔵 Blue chips + 🔴 Risky', '🔵 Blue chips + 🔴 Risco'], 'risky': ['Solo 🔴 Riesgo', 'Only 🔴 Risky', 'Só 🔴 Risco']};
+const MODE3 = {'filter': ['Filtro: revisa las señales de las reglas', 'Filter: checks the rules\' signals', 'Filtro: revisa os sinais das regras'],
+  'free': ['Libre: propone sus propios trades', 'Free: proposes its own trades', 'Livre: propõe seus próprios trades'], 'blue': ['Solo 🔵 Blue chips', 'Only 🔵 Blue chips', 'Só 🔵 Blue chips'], 'blue+risky': ['🔵 Blue chips + 🔴 Riesgo', '🔵 Blue chips + 🔴 Risky', '🔵 Blue chips + 🔴 Risco'], 'risky': ['Solo 🔴 Riesgo', 'Only 🔴 Risky', 'Só 🔴 Risco']};
 let UNI = null, UNIERR = null;
 async function loadUni(){
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
@@ -5636,6 +5646,9 @@ const HINT = {
   'risk.daily_loss_limit_pct': ['↑ deja perder más antes de parar el día · ↓ para antes', '↑ lets it lose more before stopping the day · ↓ stops sooner', '↑ deixa perder mais antes de parar · ↓ para antes'],
   'risk.max_short_usd': ['↑ permite más cortos · ↓ menos cortos', '↑ allows more shorts · ↓ fewer shorts', '↑ permite mais vendidos · ↓ menos vendidos'],
   'schedule.entry_start': ['Más tarde = evita la apertura ruidosa · Más temprano = opera la apertura', 'Later = skips the noisy open · Earlier = trades the open', 'Mais tarde = evita a abertura ruidosa · Mais cedo = opera a abertura'],
+  'brain.min_ev': ['↑ solo trades con mucha ventaja esperada · ↓ acepta ventajas chicas', '↑ only trades with a big expected edge · ↓ accepts small edges', '↑ só trades com muita vantagem · ↓ aceita vantagens pequenas'],
+  'brain.target_accept': ['↑ deja pasar más señales (más trades) · ↓ solo las mejores señales', '↑ more trades · ↓ only the best signals', '↑ mais trades · ↓ só os melhores sinais'],
+  'brain.kelly_frac': ['↑ apuesta más fuerte cuando hay ventaja · ↓ más prudente', '↑ bets harder when there is an edge · ↓ more cautious', '↑ aposta mais forte quando há vantagem · ↓ mais prudente'],
   'strategy.min_p_calm': ['↑ solo opera con mercado muy calmado (1 = casi nunca opera) · ↓ opera siempre (0)', '↑ trades only in a very calm market (1 = almost never trades) · ↓ always trades (0)', '↑ só opera com mercado muito calmo (1 = quase nunca opera) · ↓ opera sempre (0)'],
   'risk.allow_shorts': ['Apagado = solo compras', 'Off = long-only', 'Desligado = só compras'],
 };
@@ -5968,7 +5981,7 @@ function tabDesk(){
 /* ===== ⚙️ Settings v2: compact cockpit — sliders, live risk score, auto quick-test with % ===== */
 const GCHIP = {'Señal de tendencia': ['📈', 'Tendencia', 'Trend', 'Tendência'], 'Señal de rebote': ['↩️', 'Rebote', 'Bounce', 'Repique'], 'Salidas': ['🚪', 'Salidas', 'Exits', 'Saídas'],
   'Filtros': ['🕘', 'Filtros', 'Filters', 'Filtros'], 'Riesgo': ['🛡️', 'Riesgo', 'Risk', 'Risco'], 'Tickers': ['🔵', 'Tickers', 'Tickers', 'Tickers'],
-  '🔻 Puts': ['🔻', 'Puts', 'Puts', 'Puts'], '🌐 Universo (🔴 Nasdaq-100 + Russell 2000)': ['🌐', 'Universo', 'Universe', 'Universo']};
+  '🧠 Cerebro': ['🧠', 'Cerebro', 'Brain', 'Cérebro'],   '🔻 Puts': ['🔻', 'Puts', 'Puts', 'Puts'], '🌐 Universo (🔴 Nasdaq-100 + Russell 2000)': ['🌐', 'Universo', 'Universe', 'Universo']};
 let SGRP = (() => { try { return localStorage.getItem('tb.sgrp') || 'Señal de tendencia'; } catch(e) { return 'Señal de tendencia'; } })();
 let AUTOT = (() => { try { return localStorage.getItem('tb.autot') !== '0'; } catch(e) { return true; } })();
 let TTIMER = null, TPOLL = null, LASTTEST = '';
@@ -5979,6 +5992,7 @@ const ORIG = {'strategy.ema_fast': 12, 'strategy.ema_slow': 48, 'strategy.trend_
   'strategy.min_p_calm': 0.0, 'strategy.stress_size_mult': 0.5, 'strategy.exclude': [], 'schedule.entry_start': '09:45', 'schedule.entry_cutoff_min': 30,
   'risk.risk_per_trade_pct': 0.25, 'risk.max_position_pct': 10.0, 'risk.max_gross_pct': 60.0, 'risk.max_short_usd': 5000.0, 'risk.max_correlated_pct': 25.0,
   'risk.max_book_es_pct': 1.5, 'risk.daily_loss_limit_pct': 1.0, 'risk.allow_shorts': true,
+  'brain.enabled': false, 'brain.mode': 'filter', 'brain.min_ev': 0.0, 'brain.target_accept': 0.25, 'brain.eta': 0.02, 'brain.kelly': true, 'brain.kelly_frac': 0.5,
   'puts.enabled': false, 'puts.risk_pct': 0.5, 'puts.max_positions': 5, 'puts.max_total_pct': 3.0, 'puts.target_delta': 0.4, 'puts.dte_min': 21, 'puts.dte_max': 45,
   'puts.stop_pct': 50.0, 'puts.target_pct': 100.0, 'puts.exit_dte': 7, 'puts.max_hold_days': 15, 'puts.rsi_min': 30.0, 'puts.market_filter': true,
   'universe.mode': 'blue', 'universe.min_beta': 1.3, 'universe.min_dollar_vol_m': 150.0, 'universe.min_price': 10.0, 'universe.max_risky': 20,
@@ -6089,6 +6103,17 @@ function tabSet2(){
   h += `<div class="ck-gbar" data-notr><b>${gc[0]} ${esc(T3(gc[1], gc[2], gc[3]))}</b><button id="ckGReset" ${gDiff ? '' : 'disabled'}>⟲ ${T3('Originales de este grupo', 'Reset this group', 'Originais deste grupo')}${gDiff ? ` (${gDiff})` : ''}</button></div>`;
   h += `<div class="ck-panel" data-notr>${gItems.map(slRow).join('')}</div>`;
   if (SGRP.includes('Universo')) h += uniBox();
+  if (SGRP === '🧠 Cerebro') h += `<div class="tb-card" data-notr><h3>🧠 ${T3('Qué hace el cerebro', 'What the brain does', 'O que o cérebro faz')}</h3>${[
+    ['1', 'Roll', T3('estima el spread real de cada acción con sus velas → costo de verdad', 'estimates each stock\'s real spread from its bars → true cost', 'estima o spread real de cada ação → custo de verdade')],
+    ['3', 'Z-score', T3('qué tan lejos está el precio de su VWAP', 'how far price is from its VWAP', 'quão longe o preço está do VWAP')],
+    ['5', T3('Logística', 'Logistic', 'Logística'), T3('combina 10 señales (z, tendencia, retornos, fuerza vs SPY, Parkinson, GARCH, régimen, hora, spread) en P(ganar)', 'combines 10 signals (z, trend, returns, strength vs SPY, Parkinson, GARCH, regime, time, spread) into P(win)', 'combina 10 sinais em P(ganhar)')],
+    ['6', 'EV', T3('p·W − (1−p)·L − costos: si no paga sus costos, no entra', 'p·W − (1−p)·L − costs: if it doesn\'t pay its costs, no trade', 'p·W − (1−p)·L − custos: se não paga os custos, não entra')],
+    ['7', T3('Umbral adaptativo', 'Adaptive threshold', 'Limiar adaptativo'), T3('se vuelve más exigente si pasan demasiadas señales', 'gets stricter if too many signals pass', 'fica mais exigente se passam sinais demais')],
+    ['8', 'Parkinson', T3('volatilidad con máximos y mínimos de cada vela', 'volatility from each bar\'s high and low', 'volatilidade com máximas e mínimas')],
+    ['9', 'Kelly ½', T3('tamaño según la ventaja real de cada trade', 'size from each trade\'s real edge', 'tamanho pela vantagem real de cada trade')],
+    ['10', 'ES', T3('límite de pérdida extrema del libro (ya activo)', 'book tail-loss limit (already on)', 'limite de perda extrema (já ativo)')]
+  ].map(([n, t, d]) => `<div class="tb-li"><b>#${n} ${t}</b> · <span class="tb-mu">${d}</span></div>`).join('')}
+  <div class="tb-mu" style="margin-top:6px">${T3('Se entrena cada mañana solo con los 60 días anteriores. Prueba ON vs OFF aquí y en ⏪ Repetir antes de aplicar.', 'Trained every morning only on the prior 60 days. Test ON vs OFF here and in ⏪ Rerun before applying.', 'Treinado toda manhã só com os 60 dias anteriores. Teste ON vs OFF aqui e em ⏪ Repetir antes de aplicar.')}</div></div>`;
   h += `<details class="tb-card ck-det" data-notr><summary><b>🤖 ${T3('Optimizar (búsqueda grande, 30–60 min)', 'Optimize (big search, 30–60 min)', 'Otimizar (busca grande, 30–60 min)')}</b>${S.optimizer && S.optimizer.status === 'running' ? ` · ⏳ ${S.optimizer.pct || 0}%` : ''}</summary>${optBox().replace(/^<div class="tb-card" data-notr>/, '<div>')}</details>`;
   const L = (S.settings && S.settings.log) || [];
   if (L.length) h += `<details class="tb-card ck-det" data-notr><summary><b>🕘 ${T3('Historial de cambios', 'Change history', 'Histórico de mudanças')}</b> (${L.length})</summary>${L.map(l => `<div class="tb-li"><small class="tb-mu">${esc(l.ts.slice(5, 16).replace('T', ' '))}</small> <b>${esc(l.key.split('.')[1])}</b> ${esc(l.old)} → ${esc(l.new)}</div>`).join('')}</details>`;
