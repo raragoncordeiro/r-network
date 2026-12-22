@@ -351,6 +351,10 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .rr-tiles .dk-tile{background:var(--card,#15151c);border-color:var(--line)}.rr-tiles .dk-tile b{color:inherit}
 .rr-d{display:grid;grid-template-columns:40px 1fr 82px 62px;gap:6px;align-items:center;font-size:12px;margin:5px 0}.rr-d span:nth-child(3){text-align:right}
 .rr-real{height:4px!important;margin-top:3px;opacity:.7}
+.tb-night{margin:0 0 8px;padding:9px 11px;border-radius:10px;background:color-mix(in srgb,#6366f1 20%,transparent);border:1px solid #6366f1;font-size:13px}
+.tb-moon{display:inline-block;margin-left:6px;font-size:11px;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,#6366f1 25%,transparent);color:#c7d2fe;font-weight:700}
+.tb-sell{margin-top:8px;border:1px solid #ef4444;background:transparent;color:#ef4444;border-radius:8px;padding:7px 12px;font-weight:700;font-size:12.5px}
+.tb-sell.all{float:right;margin:0;padding:4px 10px;font-size:11.5px}.tb-sell.sm{margin-top:3px;padding:2px 7px}
 .ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
 .ck-btns{display:grid;grid-template-columns:44px auto 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
 #ckAuto.on{outline:2px solid #22c55e}
@@ -1001,7 +1005,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-22-1';
+  const APP_VER = '2026-12-22-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5187,6 +5191,8 @@ Object.assign(I18N_EXACT, {
 'Señales aceptadas (objetivo)':['Accepted signals (target)','Sinais aceitos (alvo)'],'Umbral adaptativo: % de señales que deja pasar':['Adaptive threshold: % of signals it lets through','Limiar adaptativo: % de sinais que deixa passar'],
 'Velocidad del umbral':['Threshold speed','Velocidade do limiar'],'Tamaño por Kelly':['Kelly sizing','Tamanho por Kelly'],'Fracción de Kelly':['Kelly fraction','Fração de Kelly'],'0.5 = medio Kelly':['0.5 = half Kelly','0.5 = meio Kelly'],
 });
+Object.assign(I18N_EXACT, {'Mantener de un día a otro':['Hold overnight','Manter de um dia para outro'],'Apagado = vende todo antes del cierre':['Off = sells everything before the close','Desligado = vende tudo antes do fechamento'],
+'Máx. días manteniendo':['Max days holding','Máx. dias mantendo'],'Días hábiles; luego vende al cierre':['Trading days; then sells at the close','Dias úteis; depois vende no fechamento'],'Ninguna.':['None.','Nenhuma.']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -5342,13 +5348,29 @@ function tradeRow(t){
     ${open ? '' : `<br><b>Salida</b> ${num(t.exit_price)} — ${esc(EXIT[t.exit_reason] || t.exit_reason)} · costos ${usd(t.costs, 2)}`}</div></details>`;
 }
 
+async function sellReq(body, label){
+  if (!confirm(T3('¿Vender ', 'Sell ', 'Vender ') + label + '?')) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/close?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+    const j = await r.json(); alert(j.ok ? '🖐 ' + T3('Enviado. El bot vende en ~10 segundos (si el mercado está abierto; si no, en la apertura).', 'Sent. The bot sells within ~10 seconds (if the market is open; otherwise at the open).', 'Enviado. O bot vende em ~10 segundos (se o mercado estiver aberto; senão, na abertura).') : '❌ ' + (j.errors || []).join('\n'));
+    load(); } catch(e) { alert(e.message); }
+}
+function nightBanner(){
+  const O = (S.positions || []).filter(p => p.days_held >= 1);
+  if (!O.length) return '';
+  return `<div class="tb-night" data-notr>🌙 <b>${O.length} ${O.length === 1 ? T3('posición de más de 1 día', 'position held over 1 day', 'posição de mais de 1 dia') : T3('posiciones de más de 1 día', 'positions held over 1 day', 'posições de mais de 1 dia')}</b>: ${O.map(p => `${esc(p.sym)} (${p.days_held}${T3('d', 'd', 'd')})`).join(' · ')}</div>`;
+}
 function tabHoy(){
   const T = S.today, st = T.stats, P = S.positions;
   let h = `<div class="tb-kg">${kpi('P&L de hoy', usd(T.day_pnl), '', cls(T.day_pnl))}${kpi('Trades hoy', st.trades)}
     ${kpi('Acierto hoy', st.win_rate_pct == null ? '—' : st.win_rate_pct + '%')}${kpi('Caída máx. hoy', S.today.day_max_drawdown_pct == null ? '—' : num(S.today.day_max_drawdown_pct) + '%')}</div>`;
-  h += `<div class="tb-card"><h3>📌 Posiciones abiertas (${P.length})</h3>${P.length ? P.map(p => `<details class="tb-tr"><summary><span class="tb-tag ${p.side}">${sideTxt(p.side)}</span> <b>${esc(p.sym)}</b> ${p.qty} @ ${num(p.entry_price)}
+  h = nightBanner() + h;
+  h += `<div class="tb-card"><h3>📌 Posiciones abiertas (${P.length})${P.length > 1 ? `<button class="tb-sell all" data-sellall="1" data-notr>🖐 ${T3('Vender todo', 'Sell all', 'Vender tudo')}</button>` : ''}</h3>${P.length ? P.map(p => `<details class="tb-tr"><summary><span class="tb-tag ${p.side}">${sideTxt(p.side)}</span> <b>${esc(p.sym)}</b> ${p.qty} @ ${num(p.entry_price)}
+      ${p.days_held >= 1 ? `<span class="tb-moon" data-notr>🌙 ${p.days_held}${T3(' día', ' day', ' dia')}${p.days_held > 1 ? 's' : ''}</span>` : ''}
       <span class="tb-r ${cls(p.unrealized)}">${usd(p.unrealized, 2)}</span></summary><div class="tb-why"><b>Por qué:</b> ${esc(SIG[p.signal] || p.signal)} — ${esc(why(p.why))}<br>
-      <b>Stop</b> ${num(p.stop)}${p.target ? ' · <b>objetivo</b> ' + num(p.target) : ''} · precio ${num(p.price)}<br><b>Funciones:</b> ${esc(p.functions || '')}</div></details>`).join('') : '<div class="tb-mu">Ninguna. Todo se cierra antes de las 3:55 PM.</div>'}</div>`;
+      <b>Stop</b> ${num(p.stop)}${p.target ? ' · <b>objetivo</b> ' + num(p.target) : ''} · precio ${num(p.price)}<br><b>Funciones:</b> ${esc(p.functions || '')}<br>
+      <small class="tb-mu" data-notr>${T3('Abierta', 'Opened', 'Aberta')} ${esc((p.entry_ts || '').slice(5, 16).replace('T', ' '))}</small></div>
+      <div data-notr>${p.selling ? `<div class="tb-mu">⏳ ${T3('vendiendo…', 'selling…', 'vendendo…')}</div>` : `<button class="tb-sell" data-sell="${esc(p.sym)}">🖐 ${T3('Vender', 'Sell', 'Vender')} ${esc(p.sym)}</button>`}</div></details>`).join('') : '<div class="tb-mu">Ninguna.</div>'}</div>`;
   h += `<div class="tb-card"><h3>🧾 Trades de hoy</h3>${T.trades.length ? T.trades.map(tradeRow).join('') : '<div class="tb-mu">Sin trades todavía hoy. El bot solo opera cuando hay señal.</div>'}</div>`;
   if (T.rejections && T.rejections.length) h += `<div class="tb-card"><h3>🚫 Señales descartadas por riesgo (hoy)</h3>${T.rejections.map(r => `<div class="tb-li">${esc(REJ[r.reason] || r.reason)} <b>${r.n}</b></div>`).join('')}</div>`;
   return h;
@@ -5565,7 +5587,8 @@ const SETG = [
   ['Señal de tendencia', [['strategy.ema_fast', 'EMA rápida (velas)', '12 = 1 hora'], ['strategy.ema_slow', 'EMA lenta (velas)', '48 = 4 horas'],
     ['strategy.min_trend_strength', 'Fuerza mín. de tendencia (ATR)', ''], ['strategy.trend_z_max', 'Estiramiento máx. vs VWAP (z)', 'No entra si el precio ya se alejó mucho']]],
   ['Señal de rebote', [['strategy.fade_z', 'Rebote desde (z)', 'Más alto = solo extremos'], ['strategy.fade_max_half_life', 'Vida media máx. (velas)', '0 = sin rebotes']]],
-  ['Salidas', [['strategy.stop_atr', 'Stop-loss (× ATR)', ''], ['strategy.target_atr', 'Toma de ganancia (× ATR)', ''], ['strategy.cooldown_bars', 'Espera para re-entrar (velas)', '']]],
+  ['Salidas', [['schedule.hold_overnight', 'Mantener de un día a otro', 'Apagado = vende todo antes del cierre'], ['schedule.max_hold_days', 'Máx. días manteniendo', 'Días hábiles; luego vende al cierre'],
+    ['strategy.stop_atr', 'Stop-loss (× ATR)', ''], ['strategy.target_atr', 'Toma de ganancia (× ATR)', ''], ['strategy.cooldown_bars', 'Espera para re-entrar (velas)', '']]],
   ['Filtros', [['schedule.entry_start', 'Primera entrada (hora NY)', ''], ['schedule.entry_cutoff_min', 'Sin entradas antes del cierre (min)', ''],
     ['strategy.garch_shock_mult', 'Volatilidad máx. (× normal)', ''], ['strategy.min_p_calm', 'P(calma) mínima', '0 = opera siempre'], ['strategy.stress_size_mult', 'Tamaño en mercado estresado (×)', '']]],
   ['Riesgo', [['risk.risk_per_trade_pct', 'Riesgo por trade (% capital)', ''], ['risk.max_position_pct', 'Máx. por posición (%)', ''], ['risk.max_gross_pct', 'Exposición total máx. (%)', ''],
@@ -5851,7 +5874,7 @@ function tabPuts(){
   h += O.length ? `<table class="tb-t"><tr><th></th><th>${T3('Strike/Vence', 'Strike/Exp', 'Strike/Venc')}</th><th>${T3('Entrada', 'Entry', 'Entrada')}</th><th>${T3('Ahora', 'Now', 'Agora')}</th><th>P&L</th></tr>${O.map(r =>
     `<tr><td><b>${esc(r.underlying)}</b><br><small class="tb-mu">${r.qty}x ${r.status === 'pending' ? '⏳' : ''}</small></td><td>$${num(r.strike, 0)}<br><small class="tb-mu">${esc((r.expiration || '').slice(5))}</small></td>
      <td>${r.entry_price != null ? '$' + num(r.entry_price) : '—'}<br><small class="tb-mu">SL ${r.stop != null ? num(r.stop) : '—'} · TP ${r.target != null ? num(r.target) : '—'}</small></td>
-     <td>${r.last_price != null ? '$' + num(r.last_price) : '—'}</td><td class="${cls(r.unrealized)}">${usd(r.unrealized)}</td></tr>`).join('')}</table>` : `<div class="tb-mu">${T3('Ninguno.', 'None.', 'Nenhum.')}</div>`;
+     <td>${r.last_price != null ? '$' + num(r.last_price) : '—'}</td><td class="${cls(r.unrealized)}">${usd(r.unrealized)}${r.status === 'open' ? `<br><button class="tb-sell sm" data-sellput="${r.id}" data-lab="${esc(r.underlying)} $${num(r.strike, 0)}">🖐</button>` : ''}</td></tr>`).join('')}</table>` : `<div class="tb-mu">${T3('Ninguno.', 'None.', 'Nenhum.')}</div>`;
   const st = P.stats || {};
   h += `<div class="tb-mu" style="margin-top:6px">${T3('Cerrados', 'Closed', 'Fechados')}: ${st.trades || 0} · P&L <b class="${cls(st.net_pnl)}">${usd(st.net_pnl)}</b> · ${T3('acierto', 'win rate', 'acerto')} ${num(st.win_rate_pct, 0)}%</div></div>`;
   // signals
@@ -5953,7 +5976,7 @@ function tabDesk(){
   if (DESKERR && !DESK) return `<div class="tb-alert" data-notr>${esc(DESKERR)} — ${T3('Actualiza el servidor (rbot-intraday v8) para ver el Desk.', 'Update the server (rbot-intraday v8) to see the Desk.', 'Atualize o servidor (rbot-intraday v8) para ver o Desk.')}</div>`;
   const D = DESK, F = D.funnel || {};
   const tile = (lab, val, cl = '') => `<div class="dk-tile"><small>${lab}</small><b class="${cl}">${val}</b></div>`;
-  let h = `<div class="dk" data-notr><div class="dk-head"><span>R∞ <b>DESK</b> · ${esc(D.day)} · PAPER</span><span class="dk-live">● ${T3('en vivo', 'live', 'ao vivo')} ${hm(D.generated)}</span></div>`;
+  let h = nightBanner() + `<div class="dk" data-notr><div class="dk-head"><span>R∞ <b>DESK</b> · ${esc(D.day)} · PAPER</span><span class="dk-live">● ${T3('en vivo', 'live', 'ao vivo')} ${hm(D.generated)}</span></div>`;
   h += `<div class="dk-tiles">${tile(T3('Capital', 'Equity', 'Capital'), usd(D.equity))}${tile(T3('Hoy', 'Today', 'Hoje'), `${usd(D.day_pnl)}<br><small>${pct(D.day_pct)}</small>`, cls(D.day_pnl))}
     ${tile(D.benchmark + ' ' + T3('hoy', 'today', 'hoje'), pct(D.bench_day_pct), cls(D.bench_day_pct))}${tile(T3('Acierto', 'Win rate', 'Acerto'), num(D.win_rate_pct, 0) + '%')}
     ${tile(T3('Mejor', 'Best', 'Melhor'), usd(D.best), cls(D.best))}${tile('🔻 Puts', D.puts_open)}</div>`;
@@ -5992,6 +6015,7 @@ const ORIG = {'strategy.ema_fast': 12, 'strategy.ema_slow': 48, 'strategy.trend_
   'strategy.min_p_calm': 0.0, 'strategy.stress_size_mult': 0.5, 'strategy.exclude': [], 'schedule.entry_start': '09:45', 'schedule.entry_cutoff_min': 30,
   'risk.risk_per_trade_pct': 0.25, 'risk.max_position_pct': 10.0, 'risk.max_gross_pct': 60.0, 'risk.max_short_usd': 5000.0, 'risk.max_correlated_pct': 25.0,
   'risk.max_book_es_pct': 1.5, 'risk.daily_loss_limit_pct': 1.0, 'risk.allow_shorts': true,
+  'schedule.hold_overnight': false, 'schedule.max_hold_days': 5,
   'brain.enabled': false, 'brain.mode': 'filter', 'brain.min_ev': 0.0, 'brain.target_accept': 0.25, 'brain.eta': 0.02, 'brain.kelly': true, 'brain.kelly_frac': 0.5,
   'puts.enabled': false, 'puts.risk_pct': 0.5, 'puts.max_positions': 5, 'puts.max_total_pct': 3.0, 'puts.target_delta': 0.4, 'puts.dte_min': 21, 'puts.dte_max': 45,
   'puts.stop_pct': 50.0, 'puts.target_pct': 100.0, 'puts.exit_dte': 7, 'puts.max_hold_days': 15, 'puts.rsi_min': 30.0, 'puts.market_filter': true,
@@ -6294,6 +6318,9 @@ function render(){
   if (tab === 'set' && SETS) bindSet2(box);
   if (tab === 'rr' && S) bindRerun(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
+  box.querySelectorAll('[data-sell]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({sym: el.dataset.sell}, el.dataset.sell); });
+  box.querySelectorAll('[data-sellall]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({all: true}, T3('TODAS las posiciones', 'ALL positions', 'TODAS as posições')); });
+  box.querySelectorAll('[data-sellput]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({put_id: +el.dataset.sellput}, 'put ' + el.dataset.lab); });
   if ($('tbPutsBT')) $('tbPutsBT').onclick = runPutsBT;
   if ($('tbPutsTog')) $('tbPutsTog').onclick = () => togglePuts(!(S.puts && S.puts.params && S.puts.params.enabled));
   if ($('tbExpJ')) $('tbExpJ').onclick = () => exportWeek('json');

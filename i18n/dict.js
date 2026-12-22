@@ -436,3 +436,5 @@ Object.assign(I18N_EXACT, {
 'Señales aceptadas (objetivo)':['Accepted signals (target)','Sinais aceitos (alvo)'],'Umbral adaptativo: % de señales que deja pasar':['Adaptive threshold: % of signals it lets through','Limiar adaptativo: % de sinais que deixa passar'],
 'Velocidad del umbral':['Threshold speed','Velocidade do limiar'],'Tamaño por Kelly':['Kelly sizing','Tamanho por Kelly'],'Fracción de Kelly':['Kelly fraction','Fração de Kelly'],'0.5 = medio Kelly':['0.5 = half Kelly','0.5 = meio Kelly'],
 });
+Object.assign(I18N_EXACT, {'Mantener de un día a otro':['Hold overnight','Manter de um dia para outro'],'Apagado = vende todo antes del cierre':['Off = sells everything before the close','Desligado = vende tudo antes do fechamento'],
+'Máx. días manteniendo':['Max days holding','Máx. dias mantendo'],'Días hábiles; luego vende al cierre':['Trading days; then sells at the close','Dias úteis; depois vende no fechamento'],'Ninguna.':['None.','Nenhuma.']});
