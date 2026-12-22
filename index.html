@@ -345,6 +345,8 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .ck-bar i{display:block;height:100%;background:linear-gradient(90deg,#3b82f6,#22c55e);transition:width .4s}.ck-run small{font-size:11px;color:var(--mut)}
 .ck-res{padding:4px 2px}.ck-v{font-size:16px;font-weight:800}.ck-d{font-size:22px;font-weight:800}.ck-res small{display:block;font-size:10.5px;color:var(--mut);margin-top:2px}
 .ck-res.up .ck-v,.ck-res.up .ck-d{color:#22c55e}.ck-res.dn .ck-v,.ck-res.dn .ck-d{color:#ef4444}.ck-res.mid .ck-v,.ck-res.mid .ck-d{color:#eab308}.ck-res.stale{opacity:.55}
+.ck-t{width:100%;font-size:12px;border-collapse:collapse;margin:4px 0}.ck-t th{font-size:10px;color:var(--mut);font-weight:600}.ck-t td,.ck-t th{padding:2px 3px;text-align:right}.ck-t td:first-child,.ck-t th:first-child{text-align:left;color:var(--mut)}
+.ck-t td.up{color:#22c55e;font-weight:800}.ck-t td.dn{color:#ef4444;font-weight:800}.ck-res.zero .ck-v{color:var(--mut)}
 .ck-btns{display:grid;grid-template-columns:44px 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
 #ckAuto.on{outline:2px solid #22c55e}
 .ck-chips{display:flex;gap:5px;overflow-x:auto;padding:2px 0 8px}.ck-chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card,#15151c);color:inherit;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;position:relative}
@@ -992,7 +994,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-5';
+  const APP_VER = '2026-12-21-7';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5619,7 +5621,11 @@ const HINT = {
   'strategy.stop_atr': ['↑ aguanta los meneos pero pierde más · ↓ lo sacan más seguido', '↑ survives wiggles but loses more · ↓ gets stopped out more often', '↑ aguenta as oscilações mas perde mais · ↓ é estopado mais vezes'],
   'strategy.target_atr': ['↑ ganancias grandes, llegan menos · ↓ ganancias chicas, llegan más', '↑ big wins, reached less often · ↓ small wins, reached more often', '↑ ganhos grandes, chegam menos · ↓ ganhos pequenos, chegam mais'],
   'strategy.cooldown_bars': ['↑ menos re-entradas en la misma acción · ↓ re-entra rápido', '↑ fewer repeat trades on the same stock · ↓ re-enters fast', '↑ menos reentradas na mesma ação · ↓ reentra rápido'],
-  'risk.risk_per_trade_pct': ['↑ posiciones más grandes, ganancias y pérdidas más grandes · ↓ más chicas', '↑ bigger positions, bigger gains and losses · ↓ smaller', '↑ posições maiores, ganhos e perdas maiores · ↓ menores'],
+  'risk.risk_per_trade_pct': ['↑ más grande (casi siempre lo limita "Máx. por posición") · ↓ más chica', '↑ bigger (usually capped by "Max per position") · ↓ smaller', '↑ maior (quase sempre limitado por "Máx. por posição") · ↓ menor'],
+  'risk.max_position_pct': ['↑ posiciones más grandes: ganancias Y pérdidas más grandes · ↓ más chicas', '↑ bigger positions: bigger gains AND losses · ↓ smaller', '↑ posições maiores: ganhos E perdas maiores · ↓ menores'],
+  'risk.max_correlated_pct': ['↑ permite más acciones parecidas a la vez · ↓ diversifica más', '↑ allows more similar stocks at once · ↓ diversifies more', '↑ permite mais ações parecidas · ↓ diversifica mais'],
+  'risk.max_gross_pct': ['↑ más capital invertido a la vez · ↓ menos', '↑ more capital deployed at once · ↓ less', '↑ mais capital investido · ↓ menos'],
+  'risk.daily_loss_limit_pct': ['↑ deja perder más antes de parar el día · ↓ para antes', '↑ lets it lose more before stopping the day · ↓ stops sooner', '↑ deixa perder mais antes de parar · ↓ para antes'],
   'risk.max_short_usd': ['↑ permite más cortos · ↓ menos cortos', '↑ allows more shorts · ↓ fewer shorts', '↑ permite mais vendidos · ↓ menos vendidos'],
   'schedule.entry_start': ['Más tarde = evita la apertura ruidosa · Más temprano = opera la apertura', 'Later = skips the noisy open · Earlier = trades the open', 'Mais tarde = evita a abertura ruidosa · Mais cedo = opera a abertura'],
   'risk.allow_shorts': ['Apagado = solo compras', 'Off = long-only', 'Desligado = só compras'],
@@ -5959,6 +5965,7 @@ let AUTOT = (() => { try { return localStorage.getItem('tb.autot') !== '0'; } ca
 let TTIMER = null, TPOLL = null, LASTTEST = '';
 function sv(k){ return k in DIRTY ? DIRTY[k] : (SETS && SETS[k] ? SETS[k].value : null); }
 function nChanged(){ return Object.keys(DIRTY).filter(k => SETS[k] && JSON.stringify(DIRTY[k]) !== JSON.stringify(SETS[k].value)).length; }
+function quickObj(){ const q = {}; Object.entries(changesObj()).forEach(([k, v]) => { if (!k.startsWith('puts.') && !k.startsWith('universe.') && !k.startsWith('tickers.')) q[k] = v; }); return q; }
 function changesObj(){ const o = {}; Object.keys(DIRTY).forEach(k => { if (SETS[k] && JSON.stringify(DIRTY[k]) !== JSON.stringify(SETS[k].value)) o[k] = DIRTY[k]; }); return o; }
 function riskScore(get){
   const n = (k, mx) => Math.max(0, Math.min(1, (Number(get(k)) || 0) / mx));
@@ -5983,18 +5990,30 @@ function cockpitHTML(){
   const n = nChanged(), now = riskScore(sv), was = riskScore(k => SETS && SETS[k] ? SETS[k].value : null), L = riskLabel(now);
   const J = S && S.settings && S.settings.test_job;
   let res;
-  if (!n && !(J && J.status === 'running')) res = `<div class="ck-idle">${T3('Mueve cualquier barra: la prueba corre sola y te dice si vas mejor o peor.', 'Move any slider: the test runs by itself and tells you if you are doing better or worse.', 'Mexa qualquer barra: o teste roda sozinho e diz se está melhor ou pior.')}</div>`;
+  if (n && !Object.keys(quickObj()).length && !(J && J.status === 'running')) res = `<div class="ck-idle">${T3('Puts, universo y tickers no se prueban aquí: usa 🔻 Puts → backtest, o 🌐 Universo.', 'Puts, universe and tickers are not tested here: use 🔻 Puts → backtest, or 🌐 Universe.', 'Puts, universo e tickers não são testados aqui: use 🔻 Puts → backtest, ou 🌐 Universo.')}</div>`;
+  else if (!n && !(J && J.status === 'running')) res = `<div class="ck-idle">${T3('Mueve cualquier barra: la prueba corre sola y te dice si vas mejor o peor.', 'Move any slider: the test runs by itself and tells you if you are doing better or worse.', 'Mexa qualquer barra: o teste roda sozinho e diz se está melhor ou pior.')}</div>`;
   else if (J && J.status === 'running') {
     const p = J.pct || 0, st = {models: T3('preparando modelos (solo la 1ª vez del día)', 'preparing models (first time today only)', 'preparando modelos (só a 1ª vez do dia)'),
       base: T3('midiendo lo actual', 'measuring current', 'medindo o atual'), test: T3('probando tu cambio', 'testing your change', 'testando sua mudança')}[J.step] || T3('empezando', 'starting', 'começando');
     res = `<div class="ck-run"><div class="ck-pct">${p}%</div><div class="ck-bar"><i style="width:${p}%"></i></div><small>${st}…</small></div>`;
   } else if (J && J.status === 'error') res = `<div class="tb-alert" style="margin:0">${esc(J.error)}</div>`;
   else if (J && J.status === 'done' && J.test && J.base) {
-    const d = J.test.net_pnl - J.base.net_pnl, stale = JSON.stringify(J.changes || {}) !== JSON.stringify(changesObj());
-    const good = J.better, cls2 = good ? 'up' : d > 0 ? 'mid' : 'dn';
-    res = `<div class="ck-res ${cls2}${stale ? ' stale' : ''}"><div class="ck-v">${good ? '✅ ' + T3('MEJOR', 'BETTER', 'MELHOR') : d > 0 ? '🟡 ' + T3('DUDOSO', 'UNSURE', 'DUVIDOSO') : '❌ ' + T3('PEOR', 'WORSE', 'PIOR')}</div>
-      <div class="ck-d">${d >= 0 ? '+' : ''}${usd(d)}</div><small>Sharpe ${num(J.base.sharpe_annual, 1)} → <b>${num(J.test.sharpe_annual, 1)}</b> · ${num(J.test.trades_per_day, 0)} trades/${T3('día', 'day', 'dia')} · ${T3('mejora', 'improves', 'melhora')} ${num(J.test.fold_win_pct, 0)}% ${T3('bloques', 'blocks', 'blocos')}</small>
-      ${stale ? `<small>⏳ ${T3('cambiaste algo: recalculando…', 'you changed something: recalculating…', 'você mudou algo: recalculando…')}</small>` : ''}</div>`;
+    const B = J.base, X = J.test, d = X.net_pnl - B.net_pnl, stale = JSON.stringify(J.changes || {}) !== JSON.stringify(quickObj());
+    const same = Math.abs(d) < 0.5 && B.trades === X.trades;
+    const days = m => m.trades_per_day ? m.trades / m.trades_per_day : 0, dB = days(B) || 1, dX = days(X) || 1;
+    const avgB = B.net_pnl / dB, avgX = X.net_pnl / dX;
+    const good = J.better, cls2 = same ? 'zero' : good ? 'up' : d > 0 ? 'mid' : 'dn';
+    const v = !X.trades ? '⚠️ ' + T3('0 TRADES', '0 TRADES', '0 TRADES') : same ? '⚪ ' + T3('SIN EFECTO', 'NO EFFECT', 'SEM EFEITO') : good ? '✅ ' + T3('MEJOR', 'BETTER', 'MELHOR') : d > 0 ? '🟡 ' + T3('DUDOSO', 'UNSURE', 'DUVIDOSO') : '❌ ' + T3('PEOR', 'WORSE', 'PIOR');
+    const why = !X.trades ? T3('Con estos ajustes el bot no hace ningún trade (por eso Sharpe 0.0). Algún filtro está demasiado estricto: aflójalo.', 'With these settings the bot makes no trades (that is why Sharpe is 0.0). A filter is too strict: loosen it.', 'Com estes ajustes o bot não faz nenhum trade (por isso Sharpe 0.0). Algum filtro está estrito demais: afrouxe.')
+      : same ? T3('Este ajuste no cambió ningún trade: otro límite manda.', 'This setting changed no trade: another limit is in charge.', 'Este ajuste não mudou nenhum trade: outro limite manda.')
+      : !good && d > 0 ? T3('Gana más $ pero con más riesgo (Sharpe baja) o solo en pocos bloques.', 'Makes more $ but with more risk (Sharpe drops) or only in a few blocks.', 'Ganha mais $ mas com mais risco (Sharpe cai) ou só em poucos blocos.') : '';
+    const row = (lab, a, b) => `<tr><td>${lab}</td><td>${usd(a)}</td><td class="${b > a + 0.5 ? 'up' : b < a - 0.5 ? 'dn' : ''}">${usd(b)}</td></tr>`;
+    res = `<div class="ck-res ${cls2}${stale ? ' stale' : ''}"><div class="ck-v">${v}</div>
+      <table class="ck-t"><tr><th></th><th>${T3('Actual', 'Now', 'Atual')}</th><th>${T3('Nuevo', 'New', 'Novo')}</th></tr>
+      ${row(T3('Total', 'Total', 'Total') + ` <small>${Math.round(dB)}d</small>`, B.net_pnl, X.net_pnl)}${row(T3('Prom./día', 'Avg/day', 'Média/dia'), avgB, avgX)}
+      ${B.today_pnl != null && X.today_pnl != null ? row(T3('Último día', 'Last day', 'Último dia'), B.today_pnl, X.today_pnl) : ''}</table>
+      <small>Sharpe ${num(B.sharpe_annual, 1)} → <b>${num(X.sharpe_annual, 1)}</b> · ${num(X.trades_per_day, 0)} trades/${T3('día', 'day', 'dia')} · ${T3('mejora', 'improves', 'melhora')} ${num(X.fold_win_pct, 0)}% ${T3('bloques', 'blocks', 'blocos')}</small>
+      ${why ? `<small>${why}</small>` : ''}${stale ? `<small>⏳ ${T3('cambiaste algo: recalculando…', 'you changed something: recalculating…', 'você mudou algo: recalculando…')}</small>` : ''}</div>`;
   } else res = `<div class="ck-idle">${T3('Esperando…', 'Waiting…', 'Esperando…')}</div>`;
   return `<div class="ck-row"><div class="ck-risk"><small>${T3('NIVEL DE RIESGO', 'RISK LEVEL', 'NÍVEL DE RISCO')}</small>${gaugeSVG(now, L[0])}<b class="${L[0]}">${L[1]}</b>${now !== was ? `<small>${T3('antes', 'was', 'antes')} ${was}</small>` : ''}</div>
     <div class="ck-test"><small>${T3('RESULTADO vs LO ACTUAL', 'RESULT vs CURRENT', 'RESULTADO vs O ATUAL')} · ${T3('últimos ~6 meses', 'last ~6 months', 'últimos ~6 meses')}</small>${res}</div></div>
@@ -6054,9 +6073,7 @@ function scheduleTest(){
   clearTimeout(TTIMER);
   if (!AUTOT) return;
   TTIMER = setTimeout(async () => {
-    const ch = changesObj(), q = {};
-    Object.entries(ch).forEach(([k, v]) => { if (!k.startsWith('puts.') && !k.startsWith('universe.') && !k.startsWith('tickers.')) q[k] = v; });
-    const key = JSON.stringify(q);
+    const q = quickObj(), key = JSON.stringify(q);
     if (!Object.keys(q).length || key === LASTTEST) return;
     LASTTEST = key;
     const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
