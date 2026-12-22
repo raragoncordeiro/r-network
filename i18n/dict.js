@@ -438,3 +438,4 @@ Object.assign(I18N_EXACT, {
 });
 Object.assign(I18N_EXACT, {'Mantener de un día a otro':['Hold overnight','Manter de um dia para outro'],'Apagado = vende todo antes del cierre':['Off = sells everything before the close','Desligado = vende tudo antes do fechamento'],
 'Máx. días manteniendo':['Max days holding','Máx. dias mantendo'],'Días hábiles; luego vende al cierre':['Trading days; then sells at the close','Dias úteis; depois vende no fechamento'],'Ninguna.':['None.','Nenhuma.']});
+Object.assign(I18N_EXACT, {'Finanzas':['Financials','Finanças']});

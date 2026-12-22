@@ -355,8 +355,12 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .tb-moon{display:inline-block;margin-left:6px;font-size:11px;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,#6366f1 25%,transparent);color:#c7d2fe;font-weight:700}
 .tb-sell{margin-top:8px;border:1px solid #ef4444;background:transparent;color:#ef4444;border-radius:8px;padding:7px 12px;font-weight:700;font-size:12.5px}
 .tb-sell.all{float:right;margin:0;padding:4px 10px;font-size:11.5px}.tb-sell.sm{margin-top:3px;padding:2px 7px}
+.fin-w{display:grid;grid-template-columns:96px 1fr 76px;gap:6px;align-items:center;font-size:12.5px;margin:4px 0}.fin-w b{text-align:right}
+.rr-tiles .dk-tile em{display:block;font-style:normal;font-size:10px;color:var(--mut);margin-top:2px}
+.fin-t td,.fin-t th{font-size:11.5px;padding:4px 3px;white-space:nowrap}.fin-tax{display:flex;gap:10px;margin:6px 0}.fin-tax label{flex:1;font-size:12px;color:var(--mut)}
+.fin-tax input{width:100%;margin-top:3px;background:var(--card,#15151c);color:inherit;border:1px solid var(--line);border-radius:8px;padding:7px}
 .ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
-.ck-btns{display:grid;grid-template-columns:44px auto 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
+.ck-btns{display:grid;grid-template-columns:40px auto auto 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
 #ckAuto.on{outline:2px solid #22c55e}
 .ck-chips{display:flex;gap:5px;overflow-x:auto;padding:2px 0 8px}.ck-chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card,#15151c);color:inherit;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;position:relative}
 .ck-chips button.on{background:#2563eb;border-color:#2563eb;color:#fff}.ck-chips i{font-style:normal;background:#f97316;color:#fff;border-radius:999px;font-size:10px;padding:0 5px;margin-left:4px}
@@ -1005,7 +1009,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-22-2';
+  const APP_VER = '2026-12-22-3';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5193,6 +5197,7 @@ Object.assign(I18N_EXACT, {
 });
 Object.assign(I18N_EXACT, {'Mantener de un día a otro':['Hold overnight','Manter de um dia para outro'],'Apagado = vende todo antes del cierre':['Off = sells everything before the close','Desligado = vende tudo antes do fechamento'],
 'Máx. días manteniendo':['Max days holding','Máx. dias mantendo'],'Días hábiles; luego vende al cierre':['Trading days; then sells at the close','Dias úteis; depois vende no fechamento'],'Ninguna.':['None.','Nenhuma.']});
+Object.assign(I18N_EXACT, {'Finanzas':['Financials','Finanças']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -6080,7 +6085,7 @@ function cockpitHTML(){
   } else res = `<div class="ck-idle">${T3('Esperando…', 'Waiting…', 'Esperando…')}</div>`;
   return `<div class="ck-row"><div class="ck-risk"><small>${T3('NIVEL DE RIESGO', 'RISK LEVEL', 'NÍVEL DE RISCO')}</small>${gaugeSVG(now, L[0])}<b class="${L[0]}">${L[1]}</b>${now !== was ? `<small>${T3('antes', 'was', 'antes')} ${was}</small>` : ''}</div>
     <div class="ck-test"><small>${T3('RESULTADO vs LO ACTUAL', 'RESULT vs CURRENT', 'RESULTADO vs O ATUAL')} · ${T3('últimos ~6 meses', 'last ~6 months', 'últimos ~6 meses')}</small>${res}</div></div>
-    ${zeroWarn()}<div class="ck-btns"><button class="tb-no" id="ckUndo" ${n ? '' : 'disabled'} title="undo">↺</button><button class="tb-no" id="ckOrig">⟲ ${T3('Originales', 'Originals', 'Originais')}</button>
+    ${zeroWarn()}<div class="ck-btns"><button class="tb-no" id="ckUndo" ${n ? '' : 'disabled'} title="undo">↺</button><button class="tb-no" id="ckOrig">⟲ ${T3('Originales', 'Originals', 'Originais')}</button><button class="tb-no" id="ck50">🎯 50/${T3('día', 'day', 'dia')}</button>
       <button class="tb-no ${AUTOT ? 'on' : ''}" id="ckAuto">⚡ ${T3('Auto-prueba', 'Auto-test', 'Auto-teste')} ${AUTOT ? 'ON' : 'OFF'}</button>
       <button class="tb-yes" id="ckApply" ${n ? '' : 'disabled'}>✅ ${T3('Aplicar', 'Apply', 'Aplicar')} (${n})</button></div>`;
 }
@@ -6151,6 +6156,7 @@ function refreshCockpit(){ const el = $('tbCock'); if (el) { el.innerHTML = cock
 function bindCock(){
   if ($('ckUndo')) $('ckUndo').onclick = () => { DIRTY = {}; render(); };
   if ($('ckOrig')) $('ckOrig').onclick = resetOrig;
+  if ($('ck50')) $('ck50').onclick = preset50;
   if ($('ckGReset')) $('ckGReset').onclick = () => {
     const items = (SETG.find(g => g[0] === SGRP) || [, []])[1];
     items.forEach(([k]) => { if (!SETS[k] || !(k in ORIG)) return;
@@ -6282,6 +6288,77 @@ function bindRerun(box){
   if (!SETS && !SETERR) loadSettings();
   if (S.rerun && S.rerun.status === 'running') pollRerun();
 }
+
+/* ===== 💰 Financials: did the day make sense after costs and taxes? ===== */
+let FIN = null, FINERR = null, FINP = (() => { try { return localStorage.getItem('tb.finp') || '30'; } catch(e) { return '30'; } })();
+let TAX = (() => { try { return JSON.parse(localStorage.getItem('tb.tax') || '{"fed":24,"state":6.37}'); } catch(e) { return {fed: 24, state: 6.37}; } })();
+async function loadFin(){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/financials?days=400&token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.status); FIN = j; FINERR = null; } catch(e) { FINERR = e.message; }
+  if (tab === 'fin') render();
+}
+function tabFin(){
+  if (!FIN && !FINERR) { loadFin(); return '<div class="tb-mu" style="padding:30px;text-align:center">…</div>'; }
+  if (FINERR && !FIN) return `<div class="tb-alert" data-notr>${esc(FINERR)} — ${T3('Actualiza el servidor (rbot-intraday v14) para ver Finanzas.', 'Update the server (rbot-intraday v14) to see Financials.', 'Atualize o servidor (rbot-intraday v14) para ver Finanças.')}</div>`;
+  const rate = (Number(TAX.fed) || 0) / 100 + (Number(TAX.state) || 0) / 100;
+  const all = FIN.days || [], today = all.length ? all[all.length - 1].date : '';
+  const cut = FINP === 'ytd' ? today.slice(0, 4) + '-01-01' : FINP === '1' ? today : new Date(Date.now() - (+FINP) * 864e5).toISOString().slice(0, 10);
+  const D = all.filter(d => d.date >= cut);
+  const sum = k => D.reduce((a, d) => a + (d[k] || 0), 0);
+  const gross = sum('gross') + sum('puts_net') + sum('puts_costs'), costs = sum('costs') + sum('puts_costs'), net = sum('net') + sum('puts_net');
+  const tax = Math.max(net, 0) * rate, after = net - tax, n = sum('trades') + sum('puts');
+  const qqq = D.reduce((a, d) => a + (d.bench_pct != null && d.equity ? d.equity * d.bench_pct / 100 : 0), 0);
+  const sense = after > 0 && after > qqq;
+  const per = p => [p, {'1': T3('Hoy', 'Today', 'Hoje'), '7': T3('7 días', '7 days', '7 dias'), '30': T3('30 días', '30 days', '30 dias'), 'ytd': T3('Año', 'Year', 'Ano')}[p]];
+  const tile = (l, v, c = '', sub = '') => `<div class="dk-tile"><small>${l}</small><b class="${c}">${v}</b>${sub ? `<em>${sub}</em>` : ''}</div>`;
+  let h = `<div class="tb-card" data-notr><h3>💰 ${T3('Finanzas', 'Financials', 'Finanças')}</h3>
+    <div class="seg">${['1', '7', '30', 'ytd'].map(p => per(p)).map(([p, l]) => `<button data-finp="${p}" class="${FINP === p ? 'on' : ''}">${l}</button>`).join('')}</div>
+    <div class="rr-tiles dk-tiles" style="margin-top:8px">${tile(T3('Bruto', 'Gross', 'Bruto'), usd(gross), cls(gross), T3('antes de costos', 'before costs', 'antes de custos'))}
+      ${tile(T3('Costos', 'Costs', 'Custos'), usd(-costs), 'tb-dn', `${n} trades · ${usd(n ? costs / n : 0, 2)}/trade`)}
+      ${tile(T3('Neto', 'Net', 'Líquido'), usd(net), cls(net), T3('antes de impuestos', 'before taxes', 'antes de impostos'))}
+      ${tile(T3('Impuestos est.', 'Est. taxes', 'Impostos est.'), usd(-tax), tax ? 'tb-dn' : '', `${num(rate * 100, 1)}%`)}
+      ${tile(T3('Te queda', 'You keep', 'Fica com você'), usd(after), cls(after), T3('después de todo', 'after everything', 'depois de tudo'))}
+      ${tile(T3('QQQ mismo capital', 'QQQ same capital', 'QQQ mesmo capital'), usd(qqq), cls(qqq), T3('comprar y mantener', 'buy & hold', 'comprar e manter'))}</div>
+    <div class="tb-rd-all ${sense ? 'ok' : 'no'}" style="margin-top:8px">${!D.length ? T3('Sin trades cerrados en este periodo', 'No closed trades in this period', 'Sem trades fechados neste período')
+      : sense ? '✅ ' + T3('Tuvo sentido: ganó después de costos e impuestos, y más que QQQ', 'Made sense: profitable after costs and taxes, and beat QQQ', 'Fez sentido: lucrou após custos e impostos, e mais que QQQ')
+      : after > 0 ? '🟡 ' + T3('Ganó, pero menos que solo tener QQQ', 'Profitable, but less than just holding QQQ', 'Lucrou, mas menos que só ter QQQ')
+      : after > qqq ? '🟡 ' + T3('Perdió, pero menos que QQQ (el mercado bajó)', 'Lost, but less than QQQ (the market fell)', 'Perdeu, mas menos que QQQ (o mercado caiu)')
+      : '❌ ' + T3('No tuvo sentido: perdió después de costos', 'Did not make sense: lost after costs', 'Não fez sentido: perdeu após custos')}</div>`;
+  // waterfall
+  const mx = Math.max(1, Math.abs(gross), Math.abs(net), costs);
+  const bar = (l, v, c) => `<div class="fin-w"><span>${l}</span><div class="tb-mbar"><i class="${c}" style="width:${Math.round(50 * Math.abs(v) / mx)}%;${v >= 0 ? 'left:50%' : 'right:50%'}"></i></div><b class="${cls(v)}">${usd(v)}</b></div>`;
+  h += `<div class="tb-sub">${T3('De bruto a lo que te queda', 'From gross to what you keep', 'Do bruto ao que fica')}</div>${bar(T3('Bruto', 'Gross', 'Bruto'), gross, gross >= 0 ? 'up' : 'dn')}${bar('− ' + T3('Costos', 'Costs', 'Custos'), -costs, 'dn')}${bar('− ' + T3('Impuestos', 'Taxes', 'Impostos'), -tax, 'dn')}${bar('= ' + T3('Te queda', 'You keep', 'Fica'), after, after >= 0 ? 'up' : 'dn')}`;
+  if (n) h += `<div class="tb-mu" style="margin-top:6px">${T3('Cada trade ganó en promedio', 'Each trade made on average', 'Cada trade ganhou em média')} <b>${usd(gross / n, 2)}</b> ${T3('antes de costos y costó', 'before costs and cost', 'antes de custos e custou')} <b>${usd(costs / n, 2)}</b>. ${gross / n > costs / n ? T3('La ventaja cubre los costos.', 'The edge covers the costs.', 'A vantagem cobre os custos.') : T3('Los costos se comen la ventaja: más trades = más pérdida.', 'Costs eat the edge: more trades = more loss.', 'Os custos comem a vantagem: mais trades = mais perda.')}</div>`;
+  h += `</div>`;
+  // per day
+  if (D.length) h += `<div class="tb-card" data-notr><h3>📅 ${T3('Por día', 'By day', 'Por dia')}</h3><div style="overflow-x:auto"><table class="tb-t fin-t"><tr><th>${T3('Día', 'Day', 'Dia')}</th><th>#</th><th>${T3('Bruto', 'Gross', 'Bruto')}</th><th>${T3('Costos', 'Costs', 'Custos')}</th><th>${T3('Neto', 'Net', 'Líq.')}</th><th>${T3('Imp.', 'Tax', 'Imp.')}</th><th>${T3('Queda', 'Keep', 'Fica')}</th><th>QQQ</th><th></th></tr>
+    ${D.slice().reverse().map(d => { const g = d.gross + d.puts_net + d.puts_costs, c = d.costs + d.puts_costs, nt = d.net + d.puts_net, tx = Math.max(nt, 0) * rate, k = nt - tx, q = d.bench_pct != null && d.equity ? d.equity * d.bench_pct / 100 : null;
+      return `<tr><td>${esc(d.date.slice(5))}${d.overnight ? ' 🌙' : ''}</td><td>${d.trades + d.puts}</td><td class="${cls(g)}">${usd(g)}</td><td class="tb-dn">${usd(-c)}</td><td class="${cls(nt)}">${usd(nt)}</td><td>${usd(-tx)}</td><td class="${cls(k)}"><b>${usd(k)}</b></td><td class="${cls(q)}">${q == null ? '—' : usd(q)}</td><td>${k > 0 && (q == null || k > q) ? '✅' : k > 0 || (q != null && k > q) ? '🟡' : '❌'}</td></tr>`; }).join('')}</table></div>
+    </div>`;
+  h += `<div class="tb-card" data-notr><h3>🧾 ${T3('Impuestos (tu tasa)', 'Taxes (your rate)', 'Impostos (sua taxa)')}</h3>
+    <div class="fin-tax"><label>${T3('Federal (corto plazo) %', 'Federal (short-term) %', 'Federal (curto prazo) %')}<input type="number" step="0.1" id="taxFed" value="${esc(TAX.fed)}"></label>
+    <label>${T3('Estatal %', 'State %', 'Estadual %')}<input type="number" step="0.01" id="taxState" value="${esc(TAX.state)}"></label></div>
+    <div class="tb-mu">${T3('Ganancias de trades de menos de 1 año pagan como ingreso normal (tu tramo federal + estado; NJ ≈ 6.37% para muchos ingresos). Las comisiones y tarifas ya están en Costos; el spread ya está en los precios de compra/venta. Es una estimación, no asesoría fiscal; en paper trading no hay impuestos reales.',
+      'Gains on trades held under 1 year are taxed as ordinary income (your federal bracket + state; NJ ≈ 6.37% for many incomes). Commissions and fees are already in Costs; the spread is already in the fill prices. This is an estimate, not tax advice; paper trading has no real taxes.',
+      'Ganhos de trades de menos de 1 ano são tributados como renda normal (sua faixa federal + estado). Comissões e taxas já estão em Custos; o spread já está nos preços. É uma estimativa, não assessoria fiscal; em paper trading não há impostos reais.')}</div></div>`;
+  return h;
+}
+function bindFin(box){
+  box.querySelectorAll('[data-finp]').forEach(b => b.onclick = () => { FINP = b.dataset.finp; try { localStorage.setItem('tb.finp', FINP); } catch(e) {} render(); });
+  const sv2 = () => { TAX = {fed: parseFloat($('taxFed').value) || 0, state: parseFloat($('taxState').value) || 0}; try { localStorage.setItem('tb.tax', JSON.stringify(TAX)); } catch(e) {} render(); };
+  if ($('taxFed')) $('taxFed').onchange = sv2; if ($('taxState')) $('taxState').onchange = sv2;
+}
+const PRESET50 = {'universe.mode': 'blue+risky', 'universe.max_risky': 60, 'universe.min_beta': 1.0, 'universe.min_dollar_vol_m': 80.0,
+  'strategy.min_trend_strength': 0.2, 'strategy.cooldown_bars': 1, 'strategy.min_p_calm': 0.0, 'schedule.entry_start': '09:35', 'schedule.entry_cutoff_min': 15,
+  'risk.max_gross_pct': 100.0, 'risk.max_position_pct': 4.0, 'risk.max_short_usd': 20000.0, 'risk.max_correlated_pct': 50.0};
+function preset50(){
+  if (!confirm(T3('Preset "50 trades/día": más tickers (🔵+60🔴), filtros más sueltos y posiciones más chicas (4%) para que quepan ~25 a la vez. Revisa el resultado (trades/día y $) antes de aplicar.',
+    'Preset "50 trades/day": more tickers (🔵+60🔴), looser filters and smaller positions (4%) so ~25 fit at once. Check the result (trades/day and $) before applying.',
+    'Preset "50 trades/dia": mais tickers, filtros mais soltos e posições menores (4%). Veja o resultado antes de aplicar.'))) return;
+  Object.entries(PRESET50).forEach(([k, v]) => { if (SETS[k]) { if (JSON.stringify(SETS[k].value) === JSON.stringify(v)) delete DIRTY[k]; else DIRTY[k] = v; } });
+  render(); scheduleTest();
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -6297,7 +6374,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
+  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -6308,7 +6385,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
@@ -6317,6 +6394,7 @@ function render(){
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; try { localStorage.setItem('tb.tab', tab); } catch(e) {} window.scrollTo(0, 0); render(); });
   if (tab === 'set' && SETS) bindSet2(box);
   if (tab === 'rr' && S) bindRerun(box);
+  if (tab === 'fin') bindFin(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
   box.querySelectorAll('[data-sell]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({sym: el.dataset.sell}, el.dataset.sell); });
   box.querySelectorAll('[data-sellall]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({all: true}, T3('TODAS las posiciones', 'ALL positions', 'TODAS as posições')); });
