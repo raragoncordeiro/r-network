@@ -28,3 +28,4 @@
 - 2026-12-19: No open [Scholar] issues or ratings today; scheduled run on time. Note: WebFetch now refuses URLs that only come from our own notebook (PREP candidates) — search for them first so they come from a search result.
 - 2026-12-20: No open [Scholar] issues or ratings today; scheduled run on time.
 - 2026-12-21: [RUN] #39 dispatcher re-run because the 7:40 run did not deliver. Today's normal 3 papers (Veracruz genetic groups, elephant-grass vs corn silage, Montana cow size). No [Scholar] ratings issue open.
+- 2026-12-22: No open [Scholar] issues or ratings today; scheduled run on time.

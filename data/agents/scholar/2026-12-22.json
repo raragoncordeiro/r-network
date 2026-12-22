@@ -1,0 +1,761 @@
+{
+ "date": "2026-12-22",
+ "hook": "Hey R, creep feeding added 28–34 kg per calf at weaning in Oklahoma, but each extra kg ate ~7 kg of pellets — it barely paid there (+US$3 to +US$6 per calf, before feeder and labour). With wholesale corn at ~C$23/kg and calves at C$100–127/kg here, each extra kg would cost ~C$161: skip it for the herd. Also: a cow sick with tick fever lost 1.1 kg milk/day, and calves under 6 months build their immunity almost for free.",
+ "papers": [
+  {
+   "title": "Epidemiología e impacto económico de la anaplasmosis en el valle geográfico del río Cauca",
+   "authors": "González EF, Corrier DE, Todorovic RA, López G",
+   "year": 1978,
+   "journal": "Revista Colombiana de Ciencias Pecuarias 1(3):202–215",
+   "lang": "es",
+   "url": "https://revistas.udea.edu.co/index.php/rccp/article/download/349735/20808112/250770",
+   "open_access": true,
+   "region": "Colombia – Cauca river valley (>1,000 m)",
+   "climate": "tropical",
+   "topic": "health & parasites (tick fever / anaplasmosis)",
+   "finding": "Cross-sectional survey of 12 farms (~1,023 cattle, mostly Holstein plus some zebu×criollo) in the Cauca valley (>1,000 m, ~1,000 mm). Antibodies: Anaplasma marginale 58.7% (farm range 13–98%), Babesia bigemina 56.9%, B. bovis (then 'B. argentina') 38.7%. Carriers on blood smear by age (Table 4): Anaplasma 2.4% at 0–6 months, 35.2% at 6–12 months, 27.4% at 1–2 years, 7.0% in adults; mean hematocrit lowest at 1–2 years (24% vs 31% in young calves). Records of one dairy farm 1970–75 (56 milking cows): 42 clinical anaplasmosis cases, 8 deaths, 11 abortions; affected cows gave 13.9 vs 16.3 lb milk/day (6.3 vs 7.4 kg, −15%, P<0.01), first-calvers 10.4 vs 14.3 lb (4.7 vs 6.5 kg, −27%), and affected first-calvers had 139 vs 63 dry days. Farms with strict tick control had fewer antibodies but more clinical cases. No costs reported (scan of a 1978 paper; some table values hard to read).",
+   "simple": "A cow sick with anaplasmosis gave ~1.1 kg less milk a day (6.3 vs 7.4 kg; first-calvers −1.8 kg). Calves under 6 months almost never carried it; risk peaked at 6–24 months. Heavy tick control left cows without immunity — and more of them got sick.",
+   "analogy": "Like chickenpox: catch it as a kid and you're immune; catch it as an adult and it knocks you flat.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk per day, healthy vs cows with clinical anaplasmosis (kg)",
+    "labels": [
+     "1st lactation – healthy",
+     "1st lactation – sick",
+     "All lactations – healthy",
+     "All lactations – sick"
+    ],
+    "values": [
+     6.5,
+     4.7,
+     7.4,
+     6.3
+    ],
+    "unit": "kg/cow/day",
+    "highlight": 3,
+    "note": "González et al. 1978, text + Table 8 (lb converted to kg)"
+   },
+   "apply": {
+    "finca": "At La Cruz let calves under 6 months meet some ticks (treat by count, not calendar) so they build immunity; watch 6–24-month stock and any animal moved from Aposentillo or bought from dry areas — those are the ones that get sick.",
+    "dairy": "Each clinical case in a milking cow ≈ −1.1 kg/day for the rest of the lactation; at ~US$0.40/L that is roughly US$100+ per case before treatment, abortion or death (estimate).",
+    "broker": "",
+    "msc": "Classic field evidence of 'enzootic stability': serology + age strata + farm records."
+   },
+   "links": [
+    "Fits Castañeda 2021 (tick threshold): treat by count, not calendar — over-control can break herd immunity.",
+    "Adds to Muchenje 2007 (South Africa): calendar dipping is not automatically better; immunity and adapted genetics matter."
+   ],
+   "quiz": [
+    {
+     "q": "Milk per day, cows with clinical anaplasmosis vs healthy (all lactations)?",
+     "options": [
+      "6.3 vs 7.4 kg",
+      "3 vs 10 kg",
+      "The same"
+     ],
+     "a": 0
+    },
+    {
+     "q": "At what age were Anaplasma carriers most common?",
+     "options": [
+      "0–6 months",
+      "6–12 months (35%)",
+      "Adult cows"
+     ],
+     "a": 1
+    },
+    {
+     "q": "R buys 20 heifers from a dry, tick-free area for La Cruz. Best move?",
+     "options": [
+      "Nothing, they are adults",
+      "Vet plan first: blood test or vaccine, watch closely, oxytetracycline on hand",
+      "Dip them weekly forever"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Let calves <6 months build tick immunity; protect immune-naive animals (vaccine/premunition or close watch)",
+    "result": "Avoid −1.1 kg milk/cow/day (−15%) per clinical case; on one farm 8 deaths and 11 abortions in 56 cows over 6 years",
+    "cost": "Oxytetracycline 10 mg/kg × 5 days ≈ US$5–15 per case (estimate); vaccine cost not reported",
+    "confidence": "low — D, 1978 observational, Holstein at >1,000 m, milk data from one farm, OCR scan"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz (wet, many ticks) is where this matters: Brahman crosses born there are usually stable; the risk is dairy-type or bought animals and young stock 6–24 months. Aposentillo has fewer ticks, so animals raised there may arrive at La Cruz without immunity."
+   },
+   "evidence": "D",
+   "caveat": "The Skeptic: 1970s Holstein dairy at >1,000 m; the milk loss compares cows that got sick vs cows that didn't, and those cows may differ in other ways; no weight or cost data.",
+   "transfer": "medium",
+   "trial": "Bleed 10 young animals at La Cruz and 10 at Aposentillo for Anaplasma/Babesia serology (~US$10–20/sample, estimate); if Aposentillo stock is negative, vaccinate or watch closely before moving them to La Cruz."
+  },
+  {
+   "title": "Análise de custos de diferentes grupos genéticos de bovinos de corte terminados em confinamento",
+   "authors": "Ferreira IC, Silva MA, Reis RP, Euclides Filho K, Figueiredo GR",
+   "year": 2004,
+   "journal": "Arquivo Brasileiro de Medicina Veterinária e Zootecnia 56(3):385–391",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/325608/1/Analisedecustodediferentesgrupos.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Campo Grande, MS)",
+   "climate": "tropical",
+   "topic": "intensification & economics (feedlot cost by entry weight / genetic group)",
+   "finding": "149 intact males in 9 genetic groups finished in an Embrapa feedlot (Campo Grande MS, Jul–Dec 2000) on 50:50 corn silage:concentrate until visual fat cover; ADG 1.32–1.70 kg/d. Feed was 80.2–83.9% of variable operating cost (concentrate alone 58.9–64.6%). Variable cost per kg carcass (Table 5): Nelore yearlings (entered 394 kg, 52 d on feed) US$0.79, Brangus (391 kg, 62 d) 0.82, vs Nelore weaned calves (258 kg, 168 d) 1.12 and ½ Valdostana (306 kg, 152 d) 1.11. At June-2002 prices (US$0.99/kg carcass) only Nelore yearlings made money (+US$16.74/head; Brangus −3.04, the rest −35 to −67); at 1997–2002 average prices (US$1.27/kg) all groups were positive (+6 to +95). Revenue assumed a 56% carcass yield.",
+   "simple": "Heavy steers (~390 kg) fed 52–62 days made carcass at US$0.79–0.82/kg; light calves (~250 kg) fed 5½ months cost US$1.11–1.12/kg. Feed was 80–84% of the cost. At low beef prices only the short, heavy group made money.",
+   "analogy": "Like a taxi paid per trip, not per hour: the shorter the stay, the less the feed eats the margin.",
+   "chart": {
+    "type": "bars",
+    "title": "Feedlot variable cost per kg carcass (US$)",
+    "labels": [
+     "Nelore yearling (52 d)",
+     "Brangus (62 d)",
+     "½Canchim¼Sim¼Nel (166 d)",
+     "½ Simmental (114 d)",
+     "½ Valdostana (152 d)",
+     "Nelore weaned (168 d)"
+    ],
+    "values": [
+     0.79,
+     0.82,
+     0.95,
+     1.04,
+     1.11,
+     1.12
+    ],
+    "unit": "US$/kg carcass",
+    "highlight": 0,
+    "note": "Ferreira et al. 2004, Table 5 (CopVMe); days on feed Table 3"
+   },
+   "apply": {
+    "finca": "If R ever confines steers at Aposentillo in the dry season: only heavy animals (~380–400 kg) for ~60 days, never light calves for months.",
+    "dairy": "",
+    "broker": "Feedlot margin lives on the buy–sell spread: at La Chontaleña (17 Dec) feeder steers 200–300 kg brought C$100–127/kg vs fat steers 351+ kg C$81–90/kg (The Buyer) — with a negative spread, fattening light animals loses money.",
+    "msc": "Cost-structure benchmark: feed 80–84% of variable cost, concentrate ~60%."
+   },
+   "links": [
+    "Same direction as Dias 2016 (Nelore feedlot, MS): short high-grain period, margin R$200–256/head driven by purchase price.",
+    "Jirón 2015 (Nicaragua): molasses-urea roughly halved feed cost per kg gained — the lever is feed, which is 80%+ of the cost."
+   ],
+   "quiz": [
+    {
+     "q": "Share of feedlot variable cost that was feed?",
+     "options": [
+      "About 30%",
+      "80–84%",
+      "50%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Cost per kg carcass, heavy Nelore yearlings (52 d) vs weaned calves (168 d)?",
+     "options": [
+      "US$0.79 vs 1.12",
+      "US$1.12 vs 0.79",
+      "The same"
+     ],
+     "a": 0
+    },
+    {
+     "q": "In Nicaragua today feeder steers sell for more per kg than fat steers. What does that mean for a feedlot?",
+     "options": [
+      "It always pays",
+      "Every kg added must cover the price lost per kg — usually a loss with light animals",
+      "Price doesn't matter"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Feedlot only heavy steers (~390 kg) for ~50–60 days instead of light calves for 150–170 days",
+    "result": "Variable cost US$0.79–0.82 vs 1.11–1.12 per kg carcass (−27–29%); only group profitable at low prices (+US$16.74/head)",
+    "cost": "Feed = 80–84% of variable cost; ration US$107–132/t (2000–02 prices)",
+    "confidence": "medium — C, 149 animals, one Embrapa trial, unequal groups (12–39), entry weight and age confounded with genetics; revenue at assumed 56% yield"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "A short dry-season finish of heavy steers on cheap local feed (molasses, sorghum silage) at Aposentillo could work, but today Nicaraguan buyers pay less per kg for fat than for feeder steers, so run the numbers per batch with The Buyer's prices. La Cruz is too wet for a dirt feedlot."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: 2000–2002 prices and US$ costs; groups differ in entry weight, age and size at the same time, so genetics and days on feed can't be separated; margins swing from loss to profit with price alone.",
+   "transfer": "medium",
+   "trial": "On paper first: next batch of 10 heavy steers — purchase price, 60 d × feed cost/day, expected ADG ~1.2 kg/d, sale price (Bolsagro/La Chontaleña). Go only if the margin stays positive at a 10% lower sale price."
+  },
+  {
+   "title": "Effect of Level of Cow Winter Nutrition and Calf Creep Feeding on Fall Calving System Productivity",
+   "authors": "Mayo SJ, Lalman DL, Selk GE, Wettemann RP, Buchanan DS",
+   "year": 2002,
+   "journal": "Oklahoma Agricultural Experiment Station, Animal Science Research Report 2002",
+   "lang": "en",
+   "url": "https://extension.okstate.edu/programs/beef-extension/research-reports/site-files/documents/2002/2-mayo.pdf",
+   "open_access": true,
+   "region": "US southern plains – Oklahoma (Stillwater)",
+   "climate": "temperate",
+   "topic": "calf rearing (creep feeding economics)",
+   "finding": "2×2 factorial, 107 fall-calving Angus and Hereford×Angus cows on native tallgrass, 2 years, 2 pasture groups per treatment. Creep (20% CP pellet, ad lib, January to mid-April) intake 1.6–2.0 kg/calf/day (3.6–4.3 lb). Weaning weight in July (Table 1): 316 vs 282 kg with low cow supplement and 318 vs 291 kg with high, +28–34 kg (P<0.05). Creep per kg extra gain: 4.7–5.2 by April, 6.8–7.1 by weaning, because creep calves gained 7% less on summer grass (79% of the winter advantage kept). Creep did not change cow weight or BCS. Economics (Table 2; creep US$160/t, calf US$0.55/lb): creep cost US$28–33/calf; net vs no creep +US$2.91 with low cow supplement and ~+US$5.61 with high (derived: −9.21 vs −14.82, both against the low/no-creep control). Equipment and labour excluded. Text claims a '32% improvement in conversion' that does not match the table ratios.",
+   "simple": "Creep pellets (1.6–2 kg/calf/day for ~3½ months) added 28–34 kg at weaning, but each extra kg took about 7 kg of feed. In Oklahoma it barely paid (+US$3 to +US$6 per calf, before feeder and labour). With Nicaraguan corn at ~C$23/kg it would lose money.",
+   "analogy": "Like paying 95 cents to get a dollar back — before you count the feeder and the labour.",
+   "chart": {
+    "type": "bars",
+    "title": "Weaning weight with vs without creep (kg)",
+    "labels": [
+     "No creep – low cow suppl.",
+     "Creep – low cow suppl.",
+     "No creep – high cow suppl.",
+     "Creep – high cow suppl."
+    ],
+    "values": [
+     282,
+     316,
+     291,
+     318
+    ],
+    "unit": "kg",
+    "highlight": 1,
+    "note": "Mayo et al. 2002, Table 1 (lb converted to kg)"
+   },
+   "apply": {
+    "finca": "Don't creep the whole calf crop. At most, calves of first-calvers or thin cows in the Aposentillo dry season, and only when 1 kg of calf is worth ≥7 kg of creep feed.",
+    "dairy": "",
+    "broker": "Rule of thumb: creep pays when calf price per kg ÷ feed price per kg > ~7. Today ≈ C$100–127/kg calf ÷ ~C$23/kg wholesale corn (BAGSA C$1,041/qq, The Buyer) ≈ 4–5.5 → no (estimate).",
+    "msc": "Compensatory gain: ~21% of the creep advantage was lost on summer pasture."
+   },
+   "links": [
+    "Matches Slanac 2007 (Chaco): low-dose protein for growing heifers was about break-even at ~US$2.1 per extra kg — feeding young stock rarely makes big money.",
+    "A different lever from Nogueira 2016 (early weaning): that paid through +15 pts cow pregnancy; creep here did nothing for cow BCS."
+   ],
+   "quiz": [
+    {
+     "q": "Extra weaning weight from creep in Oklahoma?",
+     "options": [
+      "+5 kg",
+      "+28–34 kg",
+      "+100 kg"
+     ],
+     "a": 1
+    },
+    {
+     "q": "kg of creep feed per extra kg of calf at weaning?",
+     "options": [
+      "About 2",
+      "6.8–7.1",
+      "15"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Calf C$110/kg, corn-based creep C$23/kg, 7 kg feed per extra kg. Does creep pay?",
+     "options": [
+      "Yes, big profit",
+      "No: each extra kg costs ~C$161 and sells for C$110",
+      "Can't tell"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Creep pellet 20% CP ad lib, ~1.6–2.0 kg/calf/day for ~100 days",
+    "result": "+28–34 kg weaning weight (+10–12%); 6.8–7.1 kg feed per extra kg; cow BCS unchanged",
+    "cost": "US$28–33/calf (2002); net ~+US$3 to +US$6/calf before equipment and labour; in Nicaragua ~C$161 of feed per extra kg worth C$100–127 (estimate)",
+    "confidence": "medium — C, 107 cows, 2 years, 2 pastures/treatment; Angus on winter tallgrass; research report, not peer-reviewed"
+   },
+   "nicaragua": {
+    "fit": "Skip",
+    "why": "Calves at Aposentillo and La Cruz are zebu crosses on lower-milk dams, which can raise the creep response, but feed prices here make each extra kg cost more than it sells for. Better money: cow nutrition, early weaning of thin cows, cheap protein (Leucaena, urea lick)."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: temperate Angus on dormant winter prairie at US 2002 prices; calves of low-milk zebu cows may respond better (~4–5 kg feed per kg), which could flip the math if a cheap homemade creep is used.",
+   "transfer": "low",
+   "trial": "Only if tempted: 10 calves of first-calvers with a cheap homemade creep (sorghum + Leucaena/soy) vs 10 without, 90 dry-season days; weigh feed daily; stop if it takes >6 kg feed per extra kg."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Venezuela (dual-purpose) — supplementing milking cows on pasture: kg milk and cost per extra litre (ES)",
+   "why": "Venezuela/Colombia lowlands are our least-covered region and the closest system to La Cruz.",
+   "found": "Candidates found by search (not opened): Zootecnia Tropical (ve.scielo) 27(3) art02 and 29(4) art05.",
+   "next": "Keep kg milk/cow/day with vs without supplement, kg supplement eaten, cost per extra litre, breed fraction.",
+   "sources": [
+    {
+     "t": "Zootecnia Tropical 27(3) art02 (candidate)",
+     "u": "https://ve.scielo.org/pdf/zt/v27n3/art02.pdf"
+    },
+    {
+     "t": "Zootecnia Tropical 29(4) art05 (candidate)",
+     "u": "https://ve.scielo.org/pdf/zt/v29n4/art05.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Silvopastoral — Nelore steer gain under trees vs open Brachiaria, Brazil (PT)",
+   "why": "Trees for shade at Aposentillo: does the grass lost under the canopy cost more than the heat-stress gain?",
+   "found": "Candidates found by search (not opened): Embrapa Alice 1080284 (Nelore steers in silvopastoral systems) and Embrapa BOP 42 (ten years of silvopastoral research).",
+   "next": "Keep ADG, kg LW/ha, tree density and shade %, forage mass under trees vs open.",
+   "sources": [
+    {
+     "t": "Embrapa Alice 1080284 (candidate)",
+     "u": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1080284/1/DesempenhodenovilhosNeloreemsistemassilvipastoris.pdf"
+    },
+    {
+     "t": "Embrapa BOP 42 (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1131760/1/BOP-42-Dez-Anos-Pesq-SSilvip.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Texas — brush (mesquite) control: grass, stocking and cattle returns vs cost per acre (EN)",
+   "why": "Charral/brush at Aposentillo: Texas has decades of numbers on what brush control pays and how long it lasts.",
+   "found": "Candidates found by search (not opened): core.ac.uk 18488716 and Texas A&M forages 'Weed and Brush Management in Texas'.",
+   "next": "Keep forage kg/ha or stocking before vs after, $/ha treatment, years of effect, payback.",
+   "sources": [
+    {
+     "t": "core.ac.uk 18488716 (candidate)",
+     "u": "https://core.ac.uk/download/18488716.pdf"
+    },
+    {
+     "t": "TAMU Weed and Brush Management in Texas (candidate)",
+     "u": "https://forages.tamu.edu/wp-content/uploads/sites/26/legacy-files/PDF/Weed%20and%20Brush%20Management%20in%20Texas_Redmon_baumannrev.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, el creep feeding agregó 28–34 kg por ternero al destete en Oklahoma, pero cada kg extra se comió ~7 kg de pellet — allá apenas pagó (+US$3 a +US$6 por ternero, sin contar comedero ni mano de obra). Con el maíz al por mayor a ~C$23/kg y el ternero a C$100–127/kg aquí, cada kg extra costaría ~C$161: no lo uses en el hato. Además: una vaca enferma de fiebre de garrapata perdió 1,1 kg de leche al día, y los terneros de menos de 6 meses se inmunizan casi gratis.",
+   "papers": [
+    {
+     "finding": "Encuesta transversal en 12 fincas (~1.023 bovinos, sobre todo Holstein y algo de cebú×criollo) del valle del Cauca (>1.000 m, ~1.000 mm). Anticuerpos: Anaplasma marginale 58,7% (rango por finca 13–98%), Babesia bigemina 56,9%, B. bovis (entonces 'B. argentina') 38,7%. Portadores en frotis por edad (Cuadro 4): Anaplasma 2,4% a 0–6 meses, 35,2% a 6–12 meses, 27,4% a 1–2 años, 7,0% en adultas; hematocrito más bajo a 1–2 años (24% vs 31% en terneros). Registros de una lechería 1970–75 (56 vacas en ordeño): 42 casos clínicos, 8 muertes, 11 abortos; las vacas enfermas dieron 13,9 vs 16,3 lb/día (6,3 vs 7,4 kg, −15%, P<0,01), las de primer parto 10,4 vs 14,3 lb (4,7 vs 6,5 kg, −27%) y tuvieron 139 vs 63 días secas. Las fincas con control estricto de garrapata tenían menos anticuerpos pero MÁS casos clínicos. Sin costos (escaneo de 1978; algunos valores de cuadros difíciles de leer).",
+     "simple": "Una vaca enferma de anaplasmosis dio ~1,1 kg menos de leche al día (6,3 vs 7,4 kg; primerizas −1,8 kg). Los terneros de menos de 6 meses casi nunca la portaban; el riesgo pico fue de 6 a 24 meses. El control exagerado de garrapata dejó vacas sin inmunidad — y más enfermas.",
+     "analogy": "Como la varicela: si te da de niño quedas inmune; si te da de adulto, te tumba.",
+     "chart": {
+      "title": "Leche por día, vacas sanas vs con anaplasmosis clínica (kg)",
+      "labels": [
+       "1ª lactancia – sana",
+       "1ª lactancia – enferma",
+       "Todas – sana",
+       "Todas – enferma"
+      ]
+     },
+     "apply": {
+      "finca": "En La Cruz deja que los terneros de menos de 6 meses tengan contacto con algo de garrapata (baña por conteo, no por calendario) para que se inmunicen; vigila el ganado de 6–24 meses y cualquier animal que llegue de Aposentillo o comprado en zonas secas — esos son los que se enferman.",
+      "dairy": "Cada caso clínico en una vaca de ordeño ≈ −1,1 kg/día el resto de la lactancia; a ~US$0,40/L son más de ~US$100 por caso antes de tratamiento, aborto o muerte (estimación).",
+      "broker": "",
+      "msc": "Evidencia de campo clásica de 'estabilidad enzoótica': serología + estratos de edad + registros de finca."
+     },
+     "links": [
+      "Coincide con Castañeda 2021 (umbral de garrapata): tratar por conteo, no por calendario — el sobrecontrol rompe la inmunidad del hato.",
+      "Suma a Muchenje 2007 (Sudáfrica): bañar por calendario no es automáticamente mejor; importan la inmunidad y la genética adaptada."
+     ],
+     "quiz": [
+      {
+       "q": "Leche por día, vacas con anaplasmosis clínica vs sanas (todas las lactancias)?",
+       "options": [
+        "6,3 vs 7,4 kg",
+        "3 vs 10 kg",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿A qué edad había más portadores de Anaplasma?",
+       "options": [
+        "0–6 meses",
+        "6–12 meses (35%)",
+        "Vacas adultas"
+       ],
+       "a": 1
+      },
+      {
+       "q": "R compra 20 novillas de una zona seca sin garrapata para La Cruz. ¿Qué conviene?",
+       "options": [
+        "Nada, son adultas",
+        "Plan con el veterinario primero: análisis de sangre o vacuna, vigilancia y oxitetraciclina a mano",
+        "Bañarlas cada semana para siempre"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Dejar que los terneros <6 meses se inmunicen contra garrapata; proteger a los animales sin inmunidad (vacuna/premunición o vigilancia)",
+      "result": "Evitar −1,1 kg de leche/vaca/día (−15%) por caso clínico; en una finca 8 muertes y 11 abortos en 56 vacas en 6 años",
+      "cost": "Oxitetraciclina 10 mg/kg × 5 días ≈ US$5–15 por caso (estimación); costo de vacuna no reportado",
+      "confidence": "baja — D, observacional de 1978, Holstein a >1.000 m, datos de leche de una sola finca, escaneo OCR"
+     },
+     "nicaragua": {
+      "why": "En La Cruz (húmeda, mucha garrapata) es donde esto importa: los cruces Brahman nacidos ahí suelen estar estables; el riesgo son los animales lecheros o comprados y el ganado joven de 6–24 meses. Aposentillo tiene menos garrapata, así que lo criado ahí puede llegar a La Cruz sin inmunidad."
+     },
+     "caveat": "The Skeptic: lechería Holstein de los años 70 a >1.000 m; la pérdida de leche compara vacas que se enfermaron con las que no, y pueden diferir en otras cosas; sin datos de peso ni costos.",
+     "trial": "Sangra 10 animales jóvenes en La Cruz y 10 en Aposentillo para serología de Anaplasma/Babesia (~US$10–20/muestra, estimación); si los de Aposentillo salen negativos, vacuna o vigílalos de cerca antes de moverlos a La Cruz."
+    },
+    {
+     "finding": "149 machos enteros de 9 grupos genéticos terminados en un corral de Embrapa (Campo Grande MS, jul–dic 2000) con 50:50 ensilaje de maíz:concentrado hasta cobertura de grasa visual; GDP 1,32–1,70 kg/d. El alimento fue 80,2–83,9% del costo operativo variable (solo el concentrado 58,9–64,6%). Costo variable por kg de canal (Cuadro 5): Nelore sobreaño (entró con 394 kg, 52 d) US$0,79, Brangus (391 kg, 62 d) 0,82, vs Nelore destetado (258 kg, 168 d) 1,12 y ½ Valdostana (306 kg, 152 d) 1,11. Con precios de junio 2002 (US$0,99/kg canal) solo el Nelore sobreaño ganó (+US$16,74/cabeza; Brangus −3,04, el resto −35 a −67); con precios promedio 1997–2002 (US$1,27/kg) todos fueron positivos (+6 a +95). El ingreso supuso 56% de rendimiento en canal.",
+     "simple": "Novillos pesados (~390 kg) 52–62 días en corral hicieron canal a US$0,79–0,82/kg; terneros livianos (~250 kg) 5½ meses costaron US$1,11–1,12/kg. El alimento fue 80–84% del costo. Con precio bajo de la carne solo ganó el grupo corto y pesado.",
+     "analogy": "Como un taxi que cobra por viaje, no por hora: entre más corta la estadía, menos margen se come el alimento.",
+     "chart": {
+      "title": "Costo variable de corral por kg de canal (US$)",
+      "labels": [
+       "Nelore sobreaño (52 d)",
+       "Brangus (62 d)",
+       "½Canchim¼Sim¼Nel (166 d)",
+       "½ Simmental (114 d)",
+       "½ Valdostana (152 d)",
+       "Nelore destetado (168 d)"
+      ]
+     },
+     "apply": {
+      "finca": "Si algún día encierras novillos en Aposentillo en verano: solo animales pesados (~380–400 kg) por ~60 días, nunca terneros livianos por meses.",
+      "dairy": "",
+      "broker": "El margen del corral vive del diferencial compra–venta: en La Chontaleña (17 dic) el novillo de repasto 200–300 kg se pagó C$100–127/kg vs el gordo 351+ kg C$81–90/kg (The Buyer) — con diferencial negativo, engordar animales livianos pierde plata.",
+      "msc": "Referencia de estructura de costos: alimento 80–84% del costo variable, concentrado ~60%."
+     },
+     "links": [
+      "Misma dirección que Dias 2016 (corral Nelore, MS): periodo corto de alto grano, margen R$200–256/cabeza dependiente del precio de compra.",
+      "Jirón 2015 (Nicaragua): la melaza-urea redujo a la mitad el costo de alimento por kg ganado — la palanca es el alimento, que es 80%+ del costo."
+     ],
+     "quiz": [
+      {
+       "q": "¿Qué parte del costo variable del corral fue alimento?",
+       "options": [
+        "Cerca de 30%",
+        "80–84%",
+        "50%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Costo por kg de canal, Nelore sobreaño pesado (52 d) vs terneros destetados (168 d)?",
+       "options": [
+        "US$0,79 vs 1,12",
+        "US$1,12 vs 0,79",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Hoy en Nicaragua el novillo de repasto vale más por kg que el gordo. ¿Qué significa para un corral?",
+       "options": [
+        "Siempre paga",
+        "Cada kg agregado debe cubrir el precio perdido por kg — casi siempre pérdida con animales livianos",
+        "El precio no importa"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Encerrar solo novillos pesados (~390 kg) por ~50–60 días en vez de terneros livianos por 150–170 días",
+      "result": "Costo variable US$0,79–0,82 vs 1,11–1,12 por kg de canal (−27–29%); único grupo rentable con precio bajo (+US$16,74/cabeza)",
+      "cost": "Alimento = 80–84% del costo variable; ración US$107–132/t (precios 2000–02)",
+      "confidence": "media — C, 149 animales, un ensayo de Embrapa, grupos desiguales (12–39), peso de entrada y edad confundidos con la genética; ingreso con 56% de rendimiento supuesto"
+     },
+     "nicaragua": {
+      "why": "Un terminado corto en verano de novillos pesados con alimento local barato (melaza, ensilaje de sorgo) en Aposentillo podría funcionar, pero hoy en Nicaragua pagan menos por kg el gordo que el de repasto, así que haz el cálculo por lote con los precios de The Buyer. La Cruz es demasiado húmeda para un corral de tierra."
+     },
+     "caveat": "The Skeptic: precios de 2000–2002 y costos en US$; los grupos difieren a la vez en peso de entrada, edad y tamaño, así que no se puede separar genética de días en corral; el margen pasa de pérdida a ganancia solo por el precio.",
+     "trial": "Primero en papel: próximo lote de 10 novillos pesados — precio de compra, 60 d × costo de alimento/día, GDP esperada ~1,2 kg/d, precio de venta (Bolsagro/La Chontaleña). Arranca solo si el margen sigue positivo con un precio de venta 10% más bajo."
+    },
+    {
+     "finding": "Factorial 2×2, 107 vacas Angus y Hereford×Angus de parición de otoño en pradera nativa, 2 años, 2 grupos de potrero por tratamiento. Creep (pellet 20% PC, a voluntad, enero a mediados de abril) consumo 1,6–2,0 kg/ternero/día (3,6–4,3 lb). Peso al destete en julio (Cuadro 1): 316 vs 282 kg con suplemento bajo a la vaca y 318 vs 291 kg con alto, +28–34 kg (P<0,05). Creep por kg extra: 4,7–5,2 a abril, 6,8–7,1 al destete, porque los terneros con creep ganaron 7% menos en el pasto de verano (conservaron 79% de la ventaja). El creep no cambió peso ni condición de la vaca. Economía (Cuadro 2; creep US$160/t, ternero US$0,55/lb): creep US$28–33/ternero; neto vs sin creep +US$2,91 con suplemento bajo a la vaca y ~+US$5,61 con alto (derivado: −9,21 vs −14,82, ambos contra el testigo bajo/sin creep). Sin equipo ni mano de obra. El texto dice '32% de mejora en conversión', que no cuadra con el cuadro.",
+     "simple": "El creep (1,6–2 kg/ternero/día por ~3½ meses) agregó 28–34 kg al destete, pero cada kg extra costó ~7 kg de alimento. En Oklahoma apenas pagó (+US$3 a +US$6 por ternero, sin contar comedero ni mano de obra). Con maíz nicaragüense a ~C$23/kg perdería plata.",
+     "analogy": "Como pagar 95 centavos para recuperar un dólar — antes de contar el comedero y la mano de obra.",
+     "chart": {
+      "title": "Peso al destete con vs sin creep (kg)",
+      "labels": [
+       "Sin creep – vaca supl. bajo",
+       "Creep – vaca supl. bajo",
+       "Sin creep – vaca supl. alto",
+       "Creep – vaca supl. alto"
+      ]
+     },
+     "apply": {
+      "finca": "No le des creep a toda la ternerada. A lo sumo, a los terneros de primerizas o vacas flacas en el verano de Aposentillo, y solo cuando 1 kg de ternero valga ≥7 kg de alimento.",
+      "dairy": "",
+      "broker": "Regla rápida: el creep paga cuando precio del ternero por kg ÷ precio del alimento por kg > ~7. Hoy ≈ C$100–127/kg ternero ÷ ~C$23/kg maíz al por mayor (BAGSA C$1.041/qq, The Buyer) ≈ 4–5,5 → no (estimación).",
+      "msc": "Ganancia compensatoria: ~21% de la ventaja del creep se perdió en el pasto de verano."
+     },
+     "links": [
+      "Coincide con Slanac 2007 (Chaco): poca proteína a vaquillas en crecimiento quedó cerca del empate a ~US$2,1 por kg extra — alimentar ganado joven rara vez deja mucha plata.",
+      "Otra palanca distinta a Nogueira 2016 (destete precoz): aquel pagó con +15 pts de preñez en las vacas; aquí el creep no ayudó a la condición de la vaca."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto peso extra al destete dio el creep en Oklahoma?",
+       "options": [
+        "+5 kg",
+        "+28–34 kg",
+        "+100 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Kg de creep por kg extra de ternero al destete?",
+       "options": [
+        "Cerca de 2",
+        "6,8–7,1",
+        "15"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Ternero a C$110/kg, creep de maíz a C$23/kg, 7 kg de alimento por kg extra. ¿Paga el creep?",
+       "options": [
+        "Sí, mucha ganancia",
+        "No: cada kg extra cuesta ~C$161 y se vende a C$110",
+        "No se puede saber"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Pellet de creep 20% PC a voluntad, ~1,6–2,0 kg/ternero/día por ~100 días",
+      "result": "+28–34 kg al destete (+10–12%); 6,8–7,1 kg de alimento por kg extra; condición de la vaca igual",
+      "cost": "US$28–33/ternero (2002); neto ~+US$3 a +US$6/ternero sin equipo ni mano de obra; en Nicaragua ~C$161 de alimento por kg extra que vale C$100–127 (estimación)",
+      "confidence": "media — C, 107 vacas, 2 años, 2 potreros/tratamiento; Angus en pradera de invierno; reporte de investigación, sin revisión por pares"
+     },
+     "nicaragua": {
+      "why": "Los terneros de Aposentillo y La Cruz son cruces cebú de madres con menos leche, lo que puede subir la respuesta al creep, pero con los precios de alimento de aquí cada kg extra cuesta más de lo que se vende. Hay mejor plata en la nutrición de la vaca, el destete precoz de vacas flacas y la proteína barata (Leucaena, bloque de urea)."
+     },
+     "caveat": "The Skeptic: Angus templado en pradera dormida de invierno con precios de EE. UU. 2002; terneros de vacas cebú con poca leche podrían responder mejor (~4–5 kg de alimento por kg), lo que podría voltear la cuenta con un creep casero barato.",
+     "trial": "Solo si te tienta: 10 terneros de primerizas con un creep casero barato (sorgo + Leucaena/soya) vs 10 sin, 90 días de verano; pesa el alimento cada día; para si toma >6 kg de alimento por kg extra."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Venezuela (doble propósito) — suplementar vacas en ordeño a pasto: kg de leche y costo por litro extra (ES)",
+     "why": "El trópico bajo de Venezuela/Colombia es la región menos cubierta y el sistema más parecido a La Cruz.",
+     "found": "Candidatos encontrados (sin abrir): Zootecnia Tropical (ve.scielo) 27(3) art02 y 29(4) art05.",
+     "next": "Anotar kg de leche/vaca/día con vs sin suplemento, kg de suplemento, costo por litro extra, fracción racial."
+    },
+    {
+     "topic": "Silvopastoril — ganancia de novillos Nelore bajo árboles vs Brachiaria abierta, Brasil (PT)",
+     "why": "Árboles de sombra en Aposentillo: ¿el pasto perdido bajo la copa cuesta más que lo ganado contra el calor?",
+     "found": "Candidatos encontrados (sin abrir): Embrapa Alice 1080284 (novillos Nelore en sistemas silvopastoriles) y Embrapa BOP 42 (diez años de investigación silvopastoril).",
+     "next": "Anotar GDP, kg PV/ha, densidad de árboles y % de sombra, masa de pasto bajo árboles vs abierto."
+    },
+    {
+     "topic": "Texas — control de monte (mezquite): pasto, carga y retorno vs costo por hectárea (EN)",
+     "why": "Charral en Aposentillo: Texas tiene décadas de números sobre cuánto paga el control de monte y cuánto dura.",
+     "found": "Candidatos encontrados (sin abrir): core.ac.uk 18488716 y Texas A&M 'Weed and Brush Management in Texas'.",
+     "next": "Anotar kg de pasto/ha o carga antes vs después, $/ha del tratamiento, años de efecto, retorno."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, o creep feeding somou 28–34 kg por bezerro à desmama em Oklahoma, mas cada kg extra comeu ~7 kg de pélete — lá mal pagou (+US$3 a +US$6 por bezerro, sem contar cocho e mão de obra). Com o milho no atacado a ~C$23/kg e o bezerro a C$100–127/kg aqui, cada kg extra custaria ~C$161: não use no rebanho. E mais: uma vaca doente de tristeza parasitária perdeu 1,1 kg de leite por dia, e bezerros com menos de 6 meses criam imunidade quase de graça.",
+   "papers": [
+    {
+     "finding": "Levantamento transversal em 12 fazendas (~1.023 bovinos, sobretudo Holandês e algum zebu×crioulo) no vale do Cauca (>1.000 m, ~1.000 mm). Anticorpos: Anaplasma marginale 58,7% (faixa por fazenda 13–98%), Babesia bigemina 56,9%, B. bovis (então 'B. argentina') 38,7%. Portadores no esfregaço por idade (Quadro 4): Anaplasma 2,4% aos 0–6 meses, 35,2% aos 6–12 meses, 27,4% com 1–2 anos, 7,0% nas adultas; hematócrito mais baixo com 1–2 anos (24% vs 31% nos bezerros). Registros de uma fazenda leiteira 1970–75 (56 vacas em lactação): 42 casos clínicos, 8 mortes, 11 abortos; vacas doentes deram 13,9 vs 16,3 lb/dia (6,3 vs 7,4 kg, −15%, P<0,01), primíparas 10,4 vs 14,3 lb (4,7 vs 6,5 kg, −27%) e tiveram 139 vs 63 dias secas. Fazendas com controle rígido de carrapato tinham menos anticorpos mas MAIS casos clínicos. Sem custos (digitalização de 1978; alguns valores difíceis de ler).",
+     "simple": "Uma vaca doente de anaplasmose deu ~1,1 kg a menos de leite por dia (6,3 vs 7,4 kg; primíparas −1,8 kg). Bezerros com menos de 6 meses quase nunca a portavam; o risco foi maior dos 6 aos 24 meses. Controle exagerado do carrapato deixou vacas sem imunidade — e mais doentes.",
+     "analogy": "Como catapora: pegou criança, fica imune; pegou adulto, derruba.",
+     "chart": {
+      "title": "Leite por dia, vacas sadias vs com anaplasmose clínica (kg)",
+      "labels": [
+       "1ª lactação – sadia",
+       "1ª lactação – doente",
+       "Todas – sadia",
+       "Todas – doente"
+      ]
+     },
+     "apply": {
+      "finca": "Em La Cruz deixe os bezerros com menos de 6 meses terem contato com algum carrapato (banhe por contagem, não por calendário) para criarem imunidade; vigie o gado de 6–24 meses e qualquer animal vindo de Aposentillo ou comprado de áreas secas — são esses que adoecem.",
+      "dairy": "Cada caso clínico numa vaca em lactação ≈ −1,1 kg/dia pelo resto da lactação; a ~US$0,40/L são mais de ~US$100 por caso antes de tratamento, aborto ou morte (estimativa).",
+      "broker": "",
+      "msc": "Evidência de campo clássica de 'estabilidade enzoótica': sorologia + estratos de idade + registros de fazenda."
+     },
+     "links": [
+      "Bate com Castañeda 2021 (limiar de carrapato): tratar por contagem, não por calendário — o excesso de controle quebra a imunidade do rebanho.",
+      "Soma a Muchenje 2007 (África do Sul): banho por calendário não é automaticamente melhor; imunidade e genética adaptada importam."
+     ],
+     "quiz": [
+      {
+       "q": "Leite por dia, vacas com anaplasmose clínica vs sadias (todas as lactações)?",
+       "options": [
+        "6,3 vs 7,4 kg",
+        "3 vs 10 kg",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Em que idade havia mais portadores de Anaplasma?",
+       "options": [
+        "0–6 meses",
+        "6–12 meses (35%)",
+        "Vacas adultas"
+       ],
+       "a": 1
+      },
+      {
+       "q": "R compra 20 novilhas de uma área seca sem carrapato para La Cruz. O que fazer?",
+       "options": [
+        "Nada, são adultas",
+        "Plano com o veterinário primeiro: exame de sangue ou vacina, vigilância e oxitetraciclina à mão",
+        "Banhá-las toda semana para sempre"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Deixar bezerros <6 meses criarem imunidade ao carrapato; proteger animais sem imunidade (vacina/premunição ou vigilância)",
+      "result": "Evitar −1,1 kg de leite/vaca/dia (−15%) por caso clínico; numa fazenda 8 mortes e 11 abortos em 56 vacas em 6 anos",
+      "cost": "Oxitetraciclina 10 mg/kg × 5 dias ≈ US$5–15 por caso (estimativa); custo de vacina não informado",
+      "confidence": "baixa — D, observacional de 1978, Holandês a >1.000 m, dados de leite de uma só fazenda, OCR"
+     },
+     "nicaragua": {
+      "why": "Em La Cruz (úmida, muito carrapato) é onde isso importa: cruzados Brahman nascidos lá costumam estar estáveis; o risco são animais leiteiros ou comprados e o gado jovem de 6–24 meses. Aposentillo tem menos carrapato, então o que é criado lá pode chegar a La Cruz sem imunidade."
+     },
+     "caveat": "The Skeptic: leiteria Holandesa dos anos 70 a >1.000 m; a perda de leite compara vacas que adoeceram com as que não, e elas podem diferir em outras coisas; sem dados de peso nem custos.",
+     "trial": "Colha sangue de 10 animais jovens em La Cruz e 10 em Aposentillo para sorologia de Anaplasma/Babesia (~US$10–20/amostra, estimativa); se os de Aposentillo derem negativo, vacine ou vigie de perto antes de levá-los para La Cruz."
+    },
+    {
+     "finding": "149 machos inteiros de 9 grupos genéticos terminados em confinamento da Embrapa (Campo Grande MS, jul–dez 2000) com 50:50 silagem de milho:concentrado até cobertura de gordura visual; GMD 1,32–1,70 kg/d. A alimentação foi 80,2–83,9% do custo operacional variável (só o concentrado 58,9–64,6%). Custo variável por kg de carcaça (Tabela 5): Nelore sobreano (entrou com 394 kg, 52 d) US$0,79, Brangus (391 kg, 62 d) 0,82, vs Nelore desmamado (258 kg, 168 d) 1,12 e ½ Valdostana (306 kg, 152 d) 1,11. Com preços de junho 2002 (US$0,99/kg carcaça) só o Nelore sobreano lucrou (+US$16,74/cabeça; Brangus −3,04, os demais −35 a −67); com preços médios 1997–2002 (US$1,27/kg) todos foram positivos (+6 a +95). A receita supôs 56% de rendimento de carcaça.",
+     "simple": "Novilhos pesados (~390 kg) 52–62 dias no cocho fizeram carcaça a US$0,79–0,82/kg; bezerros leves (~250 kg) 5½ meses custaram US$1,11–1,12/kg. A comida foi 80–84% do custo. Com boi barato, só o grupo curto e pesado lucrou.",
+     "analogy": "Como táxi pago por corrida, não por hora: quanto mais curta a estadia, menos a ração come a margem.",
+     "chart": {
+      "title": "Custo variável do confinamento por kg de carcaça (US$)",
+      "labels": [
+       "Nelore sobreano (52 d)",
+       "Brangus (62 d)",
+       "½Canchim¼Sim¼Nel (166 d)",
+       "½ Simental (114 d)",
+       "½ Valdostana (152 d)",
+       "Nelore desmamado (168 d)"
+      ]
+     },
+     "apply": {
+      "finca": "Se um dia R confinar novilhos em Aposentillo na seca: só animais pesados (~380–400 kg) por ~60 dias, nunca bezerros leves por meses.",
+      "dairy": "",
+      "broker": "A margem do confinamento vive do diferencial compra–venda: em La Chontaleña (17 dez) o garrote 200–300 kg saiu a C$100–127/kg vs o boi gordo 351+ kg a C$81–90/kg (The Buyer) — com diferencial negativo, engordar animal leve dá prejuízo.",
+      "msc": "Referência de estrutura de custos: alimentação 80–84% do custo variável, concentrado ~60%."
+     },
+     "links": [
+      "Mesma direção que Dias 2016 (confinamento Nelore, MS): período curto de alto grão, margem R$200–256/cabeça dependente do preço de compra.",
+      "Jirón 2015 (Nicarágua): melaço-ureia reduziu à metade o custo de ração por kg ganho — a alavanca é a ração, que é 80%+ do custo."
+     ],
+     "quiz": [
+      {
+       "q": "Que parte do custo variável do confinamento foi alimentação?",
+       "options": [
+        "Cerca de 30%",
+        "80–84%",
+        "50%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Custo por kg de carcaça, Nelore sobreano pesado (52 d) vs bezerros desmamados (168 d)?",
+       "options": [
+        "US$0,79 vs 1,12",
+        "US$1,12 vs 0,79",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Hoje na Nicarágua o garrote vale mais por kg que o boi gordo. O que isso significa para um confinamento?",
+       "options": [
+        "Sempre compensa",
+        "Cada kg adicionado precisa cobrir o preço perdido por kg — quase sempre prejuízo com animal leve",
+        "O preço não importa"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Confinar só novilhos pesados (~390 kg) por ~50–60 dias em vez de bezerros leves por 150–170 dias",
+      "result": "Custo variável US$0,79–0,82 vs 1,11–1,12 por kg de carcaça (−27–29%); único grupo lucrativo com preço baixo (+US$16,74/cabeça)",
+      "cost": "Alimentação = 80–84% do custo variável; ração US$107–132/t (preços 2000–02)",
+      "confidence": "média — C, 149 animais, um ensaio da Embrapa, grupos desiguais (12–39), peso de entrada e idade confundidos com a genética; receita com 56% de rendimento suposto"
+     },
+     "nicaragua": {
+      "why": "Uma terminação curta na seca de novilhos pesados com ração local barata (melaço, silagem de sorgo) em Aposentillo pode funcionar, mas hoje na Nicarágua pagam menos por kg o boi gordo que o garrote, então faça a conta por lote com os preços do The Buyer. La Cruz é úmida demais para confinamento de chão batido."
+     },
+     "caveat": "The Skeptic: preços de 2000–2002 e custos em US$; os grupos diferem ao mesmo tempo em peso de entrada, idade e tamanho, então não dá para separar genética de dias de cocho; a margem vira de prejuízo a lucro só pelo preço.",
+     "trial": "Primeiro no papel: próximo lote de 10 novilhos pesados — preço de compra, 60 d × custo de ração/dia, GMD esperado ~1,2 kg/d, preço de venda (Bolsagro/La Chontaleña). Só comece se a margem continuar positiva com preço de venda 10% menor."
+    },
+    {
+     "finding": "Fatorial 2×2, 107 vacas Angus e Hereford×Angus de parição de outono em pastagem nativa, 2 anos, 2 grupos de pasto por tratamento. Creep (pélete 20% PB, à vontade, janeiro a meados de abril) consumo 1,6–2,0 kg/bezerro/dia (3,6–4,3 lb). Peso à desmama em julho (Tabela 1): 316 vs 282 kg com suplemento baixo à vaca e 318 vs 291 kg com alto, +28–34 kg (P<0,05). Creep por kg extra: 4,7–5,2 até abril, 6,8–7,1 até a desmama, porque os bezerros com creep ganharam 7% menos no pasto de verão (mantiveram 79% da vantagem). O creep não mudou peso nem escore da vaca. Economia (Tabela 2; creep US$160/t, bezerro US$0,55/lb): creep US$28–33/bezerro; líquido vs sem creep +US$2,91 com suplemento baixo à vaca e ~+US$5,61 com alto (derivado: −9,21 vs −14,82, ambos contra o controle baixo/sem creep). Sem equipamento nem mão de obra. O texto fala em '32% de melhora na conversão', que não bate com a tabela.",
+     "simple": "O creep (1,6–2 kg/bezerro/dia por ~3½ meses) somou 28–34 kg à desmama, mas cada kg extra custou ~7 kg de ração. Em Oklahoma mal pagou (+US$3 a +US$6 por bezerro, sem contar cocho e mão de obra). Com milho nicaraguense a ~C$23/kg daria prejuízo.",
+     "analogy": "Como pagar 95 centavos para receber um dólar — antes de contar o cocho e a mão de obra.",
+     "chart": {
+      "title": "Peso à desmama com vs sem creep (kg)",
+      "labels": [
+       "Sem creep – vaca supl. baixo",
+       "Creep – vaca supl. baixo",
+       "Sem creep – vaca supl. alto",
+       "Creep – vaca supl. alto"
+      ]
+     },
+     "apply": {
+      "finca": "Não dê creep para toda a bezerrada. No máximo, para bezerros de primíparas ou vacas magras na seca de Aposentillo, e só quando 1 kg de bezerro valer ≥7 kg de ração.",
+      "dairy": "",
+      "broker": "Regra rápida: o creep paga quando preço do bezerro por kg ÷ preço da ração por kg > ~7. Hoje ≈ C$100–127/kg bezerro ÷ ~C$23/kg milho no atacado (BAGSA C$1.041/qq, The Buyer) ≈ 4–5,5 → não (estimativa).",
+      "msc": "Ganho compensatório: ~21% da vantagem do creep se perdeu no pasto de verão."
+     },
+     "links": [
+      "Bate com Slanac 2007 (Chaco): pouca proteína para novilhas em crescimento ficou perto do empate a ~US$2,1 por kg extra — alimentar gado jovem raramente dá muito dinheiro.",
+      "Alavanca diferente de Nogueira 2016 (desmama precoce): aquela pagou com +15 pts de prenhez nas vacas; aqui o creep não ajudou o escore da vaca."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto peso extra à desmama o creep deu em Oklahoma?",
+       "options": [
+        "+5 kg",
+        "+28–34 kg",
+        "+100 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Kg de creep por kg extra de bezerro à desmama?",
+       "options": [
+        "Cerca de 2",
+        "6,8–7,1",
+        "15"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Bezerro a C$110/kg, creep de milho a C$23/kg, 7 kg de ração por kg extra. O creep paga?",
+       "options": [
+        "Sim, muito lucro",
+        "Não: cada kg extra custa ~C$161 e vende a C$110",
+        "Não dá para saber"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Pélete de creep 20% PB à vontade, ~1,6–2,0 kg/bezerro/dia por ~100 dias",
+      "result": "+28–34 kg à desmama (+10–12%); 6,8–7,1 kg de ração por kg extra; escore da vaca igual",
+      "cost": "US$28–33/bezerro (2002); líquido ~+US$3 a +US$6/bezerro sem equipamento nem mão de obra; na Nicarágua ~C$161 de ração por kg extra que vale C$100–127 (estimativa)",
+      "confidence": "média — C, 107 vacas, 2 anos, 2 pastos/tratamento; Angus em pastagem de inverno; relatório de pesquisa, sem revisão por pares"
+     },
+     "nicaragua": {
+      "why": "Os bezerros de Aposentillo e La Cruz são cruzados zebu de mães com menos leite, o que pode aumentar a resposta ao creep, mas com os preços de ração daqui cada kg extra custa mais do que vende. Há mais dinheiro na nutrição da vaca, na desmama precoce de vacas magras e em proteína barata (Leucena, bloco de ureia)."
+     },
+     "caveat": "The Skeptic: Angus de clima temperado em pastagem dormente de inverno com preços dos EUA de 2002; bezerros de vacas zebu com pouco leite podem responder melhor (~4–5 kg de ração por kg), o que viraria a conta com um creep caseiro barato.",
+     "trial": "Só se tentar: 10 bezerros de primíparas com creep caseiro barato (sorgo + Leucena/soja) vs 10 sem, 90 dias de seca; pese a ração todo dia; pare se precisar de >6 kg de ração por kg extra."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Venezuela (dupla aptidão) — suplementar vacas em lactação a pasto: kg de leite e custo por litro extra (ES)",
+     "why": "As terras baixas de Venezuela/Colômbia são a região menos coberta e o sistema mais parecido com La Cruz.",
+     "found": "Candidatos encontrados (não abertos): Zootecnia Tropical (ve.scielo) 27(3) art02 e 29(4) art05.",
+     "next": "Anotar kg de leite/vaca/dia com vs sem suplemento, kg de suplemento, custo por litro extra, grau de sangue."
+    },
+    {
+     "topic": "Silvipastoril — ganho de novilhos Nelore sob árvores vs braquiária a pleno sol, Brasil (PT)",
+     "why": "Árvores de sombra em Aposentillo: o capim perdido sob a copa custa mais do que o ganho contra o calor?",
+     "found": "Candidatos encontrados (não abertos): Embrapa Alice 1080284 (novilhos Nelore em sistemas silvipastoris) e Embrapa BOP 42 (dez anos de pesquisa silvipastoril).",
+     "next": "Anotar GMD, kg PV/ha, densidade de árvores e % de sombra, massa de forragem sob árvores vs sol pleno."
+    },
+    {
+     "topic": "Texas — controle de arbustos (algaroba/mesquite): capim, lotação e retorno vs custo por hectare (EN)",
+     "why": "Juquira/charral em Aposentillo: o Texas tem décadas de números sobre quanto o controle de arbustos paga e quanto dura.",
+     "found": "Candidatos encontrados (não abertos): core.ac.uk 18488716 e Texas A&M 'Weed and Brush Management in Texas'.",
+     "next": "Anotar kg de forragem/ha ou lotação antes vs depois, $/ha do tratamento, anos de efeito, retorno."
+    }
+   ]
+  }
+ }
+}
