@@ -429,3 +429,4 @@ Object.assign(I18N_EXACT, {
 'Máx. días hábiles':['Max trading days','Máx. dias úteis'],'RSI mínimo':['Min RSI','RSI mínimo'],'No compra si ya está sobrevendida':["Won't buy if already oversold",'Não compra se já estiver sobrevendida'],
 'Exigir mercado débil':['Require weak market','Exigir mercado fraco'],'SPY bajo su EMA50 o la acción 5% más débil':['SPY below its EMA50 or the stock 5% weaker','SPY abaixo da EMA50 ou a ação 5% mais fraca'],
 });
+Object.assign(I18N_EXACT, {'Repetir':['Rerun','Repetir']});

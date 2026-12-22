@@ -347,6 +347,10 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .ck-res.up .ck-v,.ck-res.up .ck-d{color:#22c55e}.ck-res.dn .ck-v,.ck-res.dn .ck-d{color:#ef4444}.ck-res.mid .ck-v,.ck-res.mid .ck-d{color:#eab308}.ck-res.stale{opacity:.55}
 .ck-t{width:100%;font-size:12px;border-collapse:collapse;margin:4px 0}.ck-t th{font-size:10px;color:var(--mut);font-weight:600}.ck-t td,.ck-t th{padding:2px 3px;text-align:right}.ck-t td:first-child,.ck-t th:first-child{text-align:left;color:var(--mut)}
 .ck-t td.up{color:#22c55e;font-weight:800}.ck-t td.dn{color:#ef4444;font-weight:800}.ck-res.zero .ck-v{color:var(--mut)}
+.rr-date{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:12px;color:var(--mut)}.rr-date input{flex:1;min-width:0;background:var(--card,#15151c);color:inherit;border:1px solid var(--line);border-radius:8px;padding:6px}
+.rr-tiles .dk-tile{background:var(--card,#15151c);border-color:var(--line)}.rr-tiles .dk-tile b{color:inherit}
+.rr-d{display:grid;grid-template-columns:40px 1fr 82px 62px;gap:6px;align-items:center;font-size:12px;margin:5px 0}.rr-d span:nth-child(3){text-align:right}
+.rr-real{height:4px!important;margin-top:3px;opacity:.7}
 .ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
 .ck-btns{display:grid;grid-template-columns:44px auto 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
 #ckAuto.on{outline:2px solid #22c55e}
@@ -997,7 +1001,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-21-9';
+  const APP_VER = '2026-12-21-10';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5176,6 +5180,7 @@ Object.assign(I18N_EXACT, {
 'Máx. días hábiles':['Max trading days','Máx. dias úteis'],'RSI mínimo':['Min RSI','RSI mínimo'],'No compra si ya está sobrevendida':["Won't buy if already oversold",'Não compra se já estiver sobrevendida'],
 'Exigir mercado débil':['Require weak market','Exigir mercado fraco'],'SPY bajo su EMA50 o la acción 5% más débil':['SPY below its EMA50 or the stock 5% weaker','SPY abaixo da EMA50 ou a ação 5% mais fraca'],
 });
+Object.assign(I18N_EXACT, {'Repetir':['Rerun','Repetir']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -6154,6 +6159,73 @@ function bindSet2(box){
   if ($('tbOptApply')) $('tbOptApply').onclick = applyOpt;
   const J = S && S.settings && S.settings.test_job; if (J && J.status === 'running') pollTest();
 }
+
+/* ===== ⏪ Rerun: what would my settings have done on these days? ===== */
+let RRP = (() => { try { return JSON.parse(localStorage.getItem('tb.rrp') || '{"days":1}'); } catch(e) { return {days: 1}; } })();
+let RRUSE = false, RRPOLL = null;
+async function startRerun(){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  const body = Object.assign({}, RRP); if (RRUSE && SETS) body.changes = quickObj();
+  try { const r = await fetch(base + '/rerun?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+    const j = await r.json(); if (!j.ok) { alert('❌ ' + (j.errors || [j.error]).join('\n')); return; }
+    S.rerun = {id: j.id, status: 'running', pct: 0}; render(); pollRerun(); } catch(e) { alert(e.message); }
+}
+function pollRerun(){
+  clearTimeout(RRPOLL);
+  RRPOLL = setTimeout(async () => {
+    const c = cfg();
+    try { const r = await fetch(c.url + (c.url.includes('?') ? '&' : '?') + 'token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json(); if (S) S.rerun = j.rerun; } catch(e) {}
+    if (tab === 'rr') render();
+    if (S && S.rerun && S.rerun.status === 'running') pollRerun();
+  }, 1500);
+}
+function tabRerun(){
+  const J = S.rerun, nd = SETS ? Object.keys(quickObj()).length : 0;
+  const per = [[{days: 1}, T3('Hoy', 'Today', 'Hoje')], [{days: 2}, T3('Últimos 2 días', 'Last 2 days', 'Últimos 2 dias')], [{days: 5}, T3('Última semana', 'Last week', 'Última semana')], [{days: 20}, T3('Último mes', 'Last month', 'Último mês')]];
+  const isP = p => JSON.stringify(p) === JSON.stringify(RRP);
+  let h = `<div class="tb-card" data-notr><h3>⏪ ${T3('Repetir con mis ajustes', 'Rerun with my settings', 'Repetir com meus ajustes')}</h3>
+    <div class="tb-mu">${T3('¿Qué hubiera pasado esos días con estos ajustes? El bot vuelve a vivir cada vela de 5 min, con modelos entrenados solo con los días ANTERIORES.', 'What would have happened on those days with these settings? The bot relives every 5-min bar, with models trained only on the days BEFORE.', 'O que teria acontecido nesses dias com esses ajustes? O bot revive cada vela de 5 min, com modelos treinados só com os dias ANTERIORES.')}</div>
+    <div class="seg" style="margin-top:8px;flex-wrap:wrap">${per.map(([p, l]) => `<button data-rrp='${JSON.stringify(p)}' class="${isP(p) ? 'on' : ''}">${l}</button>`).join('')}</div>
+    <div class="rr-date"><span>${T3('O una fecha', 'Or a date', 'Ou uma data')}:</span><input type="date" id="rrD1" value="${esc(RRP.date || '')}"><span>→</span><input type="date" id="rrD2" value="${esc(RRP.date_end || '')}"></div>
+    <div class="seg" style="margin-top:8px"><button id="rrA" class="${!RRUSE ? 'on' : ''}">${T3('Ajustes aplicados', 'Applied settings', 'Ajustes aplicados')}</button>
+      <button id="rrB" class="${RRUSE ? 'on' : ''}" ${nd ? '' : 'disabled'}>${T3('Con mis cambios sin aplicar', 'With my unapplied changes', 'Com minhas mudanças não aplicadas')} (${nd})</button></div>
+    <button class="tb-yes" id="rrGo" style="width:100%;margin-top:10px;padding:12px;border:none;border-radius:10px;font-weight:800" ${J && J.status === 'running' ? 'disabled' : ''}>▶ ${T3('Repetir', 'Rerun', 'Repetir')}</button>`;
+  if (J && J.status === 'running') h += `<div class="ck-run" style="margin-top:8px"><div class="ck-pct">${J.pct || 0}%</div><div class="ck-bar"><i style="width:${J.pct || 0}%"></i></div><small>${{data: T3('bajando velas de hoy', "fetching today's bars", 'baixando velas de hoje'), models: T3('entrenando modelos con los días anteriores', 'training models on prior days', 'treinando modelos com os dias anteriores'), simulate: T3('repitiendo cada vela', 'replaying every bar', 'repetindo cada vela'), summary: '…'}[J.step] || '…'}</small></div>`;
+  if (J && J.status === 'error') h += `<div class="tb-alert" style="margin-top:8px">${esc(J.error)}</div>`;
+  h += '</div>';
+  const R = J && J.status === 'done' && J.result;
+  if (R) {
+    const tile = (l, v, c = '') => `<div class="dk-tile"><small>${l}</small><b class="${c}">${v}</b></div>`;
+    const ch = Object.entries(J.changes || {});
+    h += `<div class="tb-card" data-notr><h3>📊 ${esc(R.from)}${R.to !== R.from ? ' → ' + esc(R.to) : ''} <small class="tb-mu">(${R.n_days} ${T3('días', 'days', 'dias')})</small></h3>
+      ${ch.length ? `<div class="tb-mu">${T3('Con cambios', 'With changes', 'Com mudanças')}: ${ch.map(([k, v]) => `${esc(k.split('.')[1])}=${esc(fmtSet(v))}`).join(' · ')}</div>` : `<div class="tb-mu">${T3('Con los ajustes aplicados', 'With the applied settings', 'Com os ajustes aplicados')}</div>`}
+      <div class="dk-tiles rr-tiles" style="margin-top:8px">${tile(T3('Total', 'Total', 'Total'), usd(R.net_pnl), cls(R.net_pnl))}${tile(T3('Prom./día', 'Avg/day', 'Média/dia'), usd(R.avg_day), cls(R.avg_day))}
+        ${tile(T3('Trades · acierto', 'Trades · win', 'Trades · acerto'), `${R.trades} · ${num(R.win_rate_pct, 0)}%`)}${tile(T3('Bot real', 'Real bot', 'Bot real'), usd(R.real_net), cls(R.real_net))}
+        ${tile(T3('Costos', 'Costs', 'Custos'), usd(R.costs))}${tile('QQQ', pct(R.bench_pct), cls(R.bench_pct))}</div>`;
+    const mx = Math.max(1, ...R.days.map(d => Math.max(Math.abs(d.pnl), Math.abs(d.real_pnl || 0))));
+    h += `<div class="tb-sub">${T3('Por día: simulado vs bot real', 'By day: simulated vs real bot', 'Por dia: simulado vs bot real')}</div>` + R.days.map(d =>
+      `<div class="rr-d"><span>${esc(d.date.slice(5))}</span><div><div class="tb-mbar"><i class="${d.pnl >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(d.pnl) / mx)}%;${d.pnl >= 0 ? 'left:50%' : 'right:50%'}"></i></div>
+       <div class="tb-mbar rr-real"><i class="${d.real_pnl >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(d.real_pnl || 0) / mx)}%;${d.real_pnl >= 0 ? 'left:50%' : 'right:50%'}"></i></div></div>
+       <span class="${cls(d.pnl)}">${usd(d.pnl)}<br><small class="tb-mu">${T3('real', 'real', 'real')} ${usd(d.real_pnl)}</small></span><span class="tb-mu">${d.trades} tr<br>QQQ ${pct(d.bench_pct, 1)}</span></div>`).join('');
+    h += `<div class="tb-mu" style="margin-top:4px">▬ ${T3('barra gruesa = simulado · barra fina = lo que hizo el bot real', 'thick bar = simulated · thin bar = what the real bot did', 'barra grossa = simulado · barra fina = o que o bot real fez')}</div></div>`;
+    const BS = Object.entries(R.by_sym || {});
+    if (BS.length) h += `<div class="tb-card" data-notr><h3>🎯 ${T3('Por ticker', 'By ticker', 'Por ticker')}</h3><div class="dk-chips">${BS.map(([k, v]) => `<span style="background:${v.pnl >= 0 ? '#12301d' : '#2a1215'};color:${v.pnl >= 0 ? '#86efac' : '#fca5a5'}">${esc(k)} ${usd(v.pnl)} · ${v.n}</span>`).join('')}</div>
+      ${Object.keys(R.blocked || {}).length ? `<div class="tb-mu" style="margin-top:6px">${T3('Bloqueadas', 'Blocked', 'Bloqueadas')}: ${Object.entries(R.blocked).map(([k, n]) => `${esc(k)} ${n}`).join(' · ')}</div>` : ''}</div>`;
+    if ((R.trade_list || []).length) h += `<details class="tb-card" data-notr><summary><b>📜 ${T3('Trades', 'Trades', 'Trades')} (${R.trade_list.length})</b></summary>${R.trade_list.slice().reverse().map(t =>
+      `<div class="tb-li"><small class="tb-mu">${esc(t.in)}→${esc(t.out)}</small> <b>${esc(t.sym)}</b> ${t.side === 'long' ? '▲' : '▼'}${t.qty} · ${num(t.entry)}→${num(t.exit)} · <b class="${cls(t.pnl)}">${usd(t.pnl)}</b> <small class="tb-mu">${esc(t.why)}</small></div>`).join('')}</details>`;
+  }
+  return h;
+}
+function bindRerun(box){
+  box.querySelectorAll('[data-rrp]').forEach(b => b.onclick = () => { RRP = JSON.parse(b.dataset.rrp); try { localStorage.setItem('tb.rrp', JSON.stringify(RRP)); } catch(e) {} render(); });
+  const dset = () => { const a = $('rrD1').value, b = $('rrD2').value; if (a) { RRP = {date: a}; if (b && b >= a) RRP.date_end = b; try { localStorage.setItem('tb.rrp', JSON.stringify(RRP)); } catch(e) {} render(); } };
+  if ($('rrD1')) $('rrD1').onchange = dset; if ($('rrD2')) $('rrD2').onchange = dset;
+  if ($('rrA')) $('rrA').onclick = () => { RRUSE = false; render(); };
+  if ($('rrB')) $('rrB').onclick = () => { RRUSE = true; render(); };
+  if ($('rrGo')) $('rrGo').onclick = startRerun;
+  if (!SETS && !SETERR) loadSettings();
+  if (S.rerun && S.rerun.status === 'running') pollRerun();
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -6169,7 +6241,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
+  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -6180,13 +6252,14 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + (S ? '' : setup());
   box.innerHTML = h;
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; try { localStorage.setItem('tb.tab', tab); } catch(e) {} window.scrollTo(0, 0); render(); });
   if (tab === 'set' && SETS) bindSet2(box);
+  if (tab === 'rr' && S) bindRerun(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
   if ($('tbPutsBT')) $('tbPutsBT').onclick = runPutsBT;
   if ($('tbPutsTog')) $('tbPutsTog').onclick = () => togglePuts(!(S.puts && S.puts.params && S.puts.params.enabled));
