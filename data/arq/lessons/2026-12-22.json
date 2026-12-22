@@ -1,0 +1,619 @@
+{
+ "id": "2026-12-22",
+ "date": "2026-12-22",
+ "week": 4,
+ "theme": "Roofs & ventilation",
+ "title": "Let the roof breathe at the top: 1/300 vent area, low in and high out — and no hole the hurricane can open",
+ "hook": "Hey Ricardo, the space under a zinc roof is a small oven, and physics will empty it for free if you give the hot air a door: a screened eave gap in and a ridge vent out, sized at 1/300 of the ceiling (≈0.10 m² + 0.10 m² net for a 60 m² house), flushes it ~6 times an hour, ~15 if you go 2–3× bigger (own math). The catch: the ridge is where hurricanes pull hardest, so at La Cruz it's a baffled, screwed-down ridge — and no gable vents.",
+ "hotspots": [
+  "high-vents",
+  "roofing",
+  "cross-vent"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "Hot air leaves through the top only if you give it a door — and the math says the roof space is where it works",
+   "text": "The stack formula (WBDG): Q = 0.65 × A × √(2·g·h·ΔT / T). A = area of each opening (inlet = outlet), h = height from low opening to high opening, ΔT = how much hotter the inside air is, T in kelvin.\n\nRun it for R's houses (own math):\n• Rooms, h 3 m, inside only 1 °C hotter than outside (normal in humid heat, estimate): 0.29 m³/s per m² of opening. At 3 °C: 0.50.\n• Roof space under zinc, h 1.0 m, air 10 °C hotter than outside (estimate for a sunny afternoon): 0.51 m³/s per m². At h 1.5 m: 0.63.\n\nSo the stack effect is weak in your rooms (WBDG: stack ventilation needs inside warmer than outside, and natural ventilation does not dry humid air; Architropics: in the tropics cross-ventilation stays the main tool). But in the roof space, where the zinc makes a small oven, it works every sunny day. A 60 m² worker house with 0.10 m² net low + 0.10 m² net high flushes ~185 m³/h — about 6 air changes per hour of a ~30 m³ roof space (60 m² × ~0.5 m average height, own math). With 0.25 m² each: ~15.\n\nVELUX field numbers for whole houses (Berlin example): single-sided airing 1.5–2.5 air changes/h, cross 2.5–5.5, stack 4.5–6.0, stack + cross 5.0–6.5.",
+   "sources": [
+    {
+     "t": "WBDG (NIBS) — Natural Ventilation: stack formula Q = Cd·A·√(2gh(Ti−To)/Ti), Cd 0.65",
+     "u": "https://legacy.wbdg.org/node/3365"
+    },
+    {
+     "t": "Architropics — Stack-effect strategies for tropical homes",
+     "u": "https://architropics.com/stack-effect-strategies-for-tropical-homes/"
+    },
+    {
+     "t": "VELUX DEIC Basic Book — Natural ventilation with roof windows (air changes by strategy)",
+     "u": "https://www.velux.com/deic/ventilation/natural-ventilation-with-roof-windows"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Size it, don't guess it: 1/300 of the ceiling, half low, half high — then double it for the screen",
+   "text": "US codes ask for 1:300 total net vent area when it is balanced low + high, and 1:150 when there are no high vents (via the Building America Solution Center). The Australian NCC (via AEDO) asks 7,000 mm² per metre of eave and 5,000 mm² per metre up high. For a 60 m² worker house both land in the same place (own math):\n\n• 60 m² ÷ 300 = 0.20 m² net → 0.10 m² low + 0.10 m² high.\n• Low: 2 eaves × 10 m = 20 m → only 5 mm of clear gap per metre. High: 2 sides of a 10 m ridge → 5 mm each side.\n• Insect mesh blocks part of the hole, so make each opening about twice the net (estimate): a ~1–2 cm screened gap along every eave and each side of the ridge.\n\nThose are minimums written for moisture, not heat. For heat, aim 2–3× (estimate; 0.25 m² each, ~15 roof-space air changes per hour, own math) — but bigger also lets in more rain, so on the Caribbean side stay at the minimum and let the foil do the cooling.\n\nCost per 60 m² house: ~9 m² of fibreglass or stainless mesh + battens + a day of crew time ≈ C$1,500–3,000 (estimate; no Nicaraguan mesh price found yet; legal construction minimum ≈ C$533/day).",
+   "roi": {
+    "cost": "≈ C$1,500–3,000 per 60 m² house (estimate)",
+    "result": "Roof space flushed ~6 times an hour at the minimum, ~15 at 2.5× (own math) instead of trapping hot, wet air (own math); dryer purlins and foil",
+    "avoid": "Stale roof-space air at 10 °C+ over outside, night drip and mould on the ceiling",
+    "standout": 2,
+    "verdict": "Always do it — Pacific with the larger openings, Caribbean at the minimum"
+   },
+   "sources": [
+    {
+     "t": "Building America Solution Center (PNNL) — Disaster-resistant roof venting (1:300 / 1:150, TAS 100(A), no gable vents)",
+     "u": "https://basc.pnnl.gov/resource-guides/disaster-resistant-roof-venting"
+    },
+    {
+     "t": "AEDO Construction — Metal roof condensation in the Philippines (NCC vent areas 7,000 / 5,000 mm² per m)",
+     "u": "https://aedoconstruction.com/blog/metal-roof-condensation-philippines/"
+    },
+    {
+     "t": "WBDG (NIBS) — Natural Ventilation: stack formula Q = Cd·A·√(2gh(Ti−To)/Ti), Cd 0.65",
+     "u": "https://legacy.wbdg.org/node/3365"
+    },
+    {
+     "t": "Builder cost table (zinc sheet C$380–520, minimum wage) — builder/COSTS.md",
+     "u": "https://github.com/raragoncordeiro/r-network/blob/main/builder/COSTS.md"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "The high vent is the weakest spot of a hurricane roof — build it so it can't open a hole",
+   "text": "What the tests and post-storm surveys say:\n• FEMA (Florida, conclusion FL-16): failed ridge vents 'contributed to significant water infiltration at many sites' — losing one opens a long slot in the deck (UNF report).\n• Upper vents can be sucked off the downwind side; then the roof space pressurizes and the roof can go (Building America Solution Center).\n• FIU Wall of Wind (2009, 125 mph at the fans, rain 9 and 19 in/h): on the gable roof the ridge and soffit vents let in no water; on the hip roof a small amount came through the ridge with wind at 90°; gooseneck vents leaked most when facing the wind.\n• IBHS FORTIFIED (via BASC): no gable-end vents in new homes in hurricane zones; vents certified to Florida TAS 100(A) for wind-driven rain; soffits fastened every 12 in (30 cm).\n\nSmart build: a raised ridge cap with baffles and drip lips, screwed through the crest to the top purlins on the same schedule as the sheets (every crest, ≤25 cm — lesson 2026-12-18), plus a two-stage eave intake (narrow slot → small chamber where rain drops → second baffle). Hose-test a 1 m mock-up before roofing 10 houses. Extra cost ≈ C$3,000–6,000 per house over a plain ridge (estimate).",
+   "roi": {
+    "cost": "≈ C$3,000–6,000 extra per house (estimate)",
+    "result": "Hot air leaves at the top without a weak slot at the highest-suction line",
+    "avoid": "Ridge vent torn off → water through the whole ridge → wet ceilings, rot, or roof loss",
+    "standout": 3,
+    "verdict": "Caribbean: required (or skip the high vent). Pacific: worth it"
+   },
+   "sources": [
+    {
+     "t": "Akan (UNF) for the Florida Building Commission — Factors leading to ridge vent failure (cites FEMA FL-16)",
+     "u": "https://www.floridabuilding.org/fbc/commission/FBC_0622/HRAC/An_Investigation_of_the_Factors_Leading_to_Ridge_Vent_Failure_and_Passible_Mitigation_Solutions-Cigdem_Akan_UNF.pdf"
+    },
+    {
+     "t": "Building America Solution Center (PNNL) — Disaster-resistant roof venting (1:300 / 1:150, TAS 100(A), no gable vents)",
+     "u": "https://basc.pnnl.gov/resource-guides/disaster-resistant-roof-venting"
+    },
+    {
+     "t": "FIU International Hurricane Research Center (2009) — Roof and wall vents under simulated hurricane winds (Wall of Wind)",
+     "u": "https://ihrc.fiu.edu/wp-content/uploads/2012/05/HLMP_Year09_Section2_Roof_WallVents_RCMP08-09.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Three vents that look smart and aren't",
+   "text": "1) Gable vents on a ridge-vented roof: they short-circuit the eave-to-ridge flow (air enters at the gable and leaves at the ridge, the eaves stop working) and let in wind-driven rain (BASC). At La Cruz: none. At Aposentillo: only with shutters you can close.\n2) Whirlybird turbines as the fix: in a Sydney lab test the simple open stub moved air best; turbines were 'practical' only because they carry mesh and a rain cap (Revel & Huynh 2004). One test, not a verdict — but a C$-costly spinning head is not better than a well-made fixed vent, and in a storm any vent you can't close is a hole. Gooseneck vents: cover before storms (FIU).\n3) Expecting vents to stop the night drip: BlueScope says ventilation alone will not completely stop condensation under metal — that's the foil's job (lesson 2026-12-21). And without a ceiling there is no 'roof space': venting then only helps if openings are high in the rooms (louvres at the top of the walls).",
+   "sources": [
+    {
+     "t": "Building America Solution Center (PNNL) — Disaster-resistant roof venting (1:300 / 1:150, TAS 100(A), no gable vents)",
+     "u": "https://basc.pnnl.gov/resource-guides/disaster-resistant-roof-venting"
+    },
+    {
+     "t": "Revel & Huynh (UTS, 15th AFMC 2004) — Characterising roof ventilators",
+     "u": "https://opus.lib.uts.edu.au/bitstream/10453/7244/1/2004001142.pdf"
+    },
+    {
+     "t": "FIU International Hurricane Research Center (2009) — Roof and wall vents under simulated hurricane winds (Wall of Wind)",
+     "u": "https://ihrc.fiu.edu/wp-content/uploads/2012/05/HLMP_Year09_Section2_Roof_WallVents_RCMP08-09.pdf"
+    },
+    {
+     "t": "BlueScope — How to prevent condensation problems under metal roofing",
+     "u": "https://www.bluescopesteel.com.au/howto/prevent-condensation-problems"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "What warm places already do up high",
+   "text": "• Barbados chattel houses: louvred vents at the top of the gable ends 'allowed warm air to rise and escape', plus fixed louvred shutters and floors raised on limestone blocks (Architropics).\n• Queensland: old corrugated-iron roofs were vented with fleches, roof ventilators and gable and eave vents to release trapped heat — the state's passive-cooling guide still recommends a roof ventilator (Queensland Government).\n• Brazil — the lanternim (raised ridge with side openings): Mazon et al. size it at ~25% of the bay width, one per 10 m bay, and the inlet about twice the outlet area, which raises flow ~25% over equal openings. Their simulated sheds (7 m eaves) needed outlet openings 0.8–1.4 m high. Scale it down for a house: a 20–30 cm raised ridge (estimate).",
+   "sources": [
+    {
+     "t": "Architropics — Vernacular lessons from the Barbados chattel house",
+     "u": "https://architropics.com/vernacular-architecture-lessons-from-the-chattel-house/"
+    },
+    {
+     "t": "Queensland Government — Passive cooling in Queensland (fleches, ventilators, gable and eave vents)",
+     "u": "https://qld.gov.au/__data/assets/pdf_file/0031/66676/tn-passive-cooling.pdf"
+    },
+    {
+     "t": "Mazon, Silva & Souza (2006) — Ventilação natural em galpões: o uso de lanternins nas coberturas, REM 59(2)",
+     "u": "https://www.redalyc.org/pdf/564/56416733007.pdf"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Screened 1–2 cm gap along every eave + a crew-made raised ridge cap with mesh, sized to 1/300 net (≈0.10 m² low + 0.10 m² high per 60 m² house). Pacific houses only until a mock-up passes a hose test. ≈C$1,500–3,000 (estimate).",
+  "smart": "Two-stage screened eave intake + baffled raised ridge with drip lips screwed on the sheet schedule, openings 2–3× the minimum on the Pacific side (estimate); gable louvres only with closable shutters (Pacific). ≈C$4,500–9,000 per house (estimate).",
+  "premium": "Ridge vent tested for wind-driven rain (Florida TAS 100(A) / Miami-Dade approval) or a small lanternim with storm shutters, plus high louvres or jalousie clerestory in the beach-house living room so the rooms also stack-vent; foil under the purlins (lesson 2026-12-21). Price on import (estimate: several times the smart tier)."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Hot, sunny afternoons make the roof space a strong chimney: use the bigger openings (2–3× minimum, estimate), screened eaves + baffled raised ridge. Salt air: fibreglass or stainless mesh, never plain steel mesh. Gable louvres allowed if they have shutters for storms."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Rain and hurricanes rule: no gable vents, eave intake two-stage, high vent only as a tested/baffled ridge or one you can close before a storm — or no high vent and soffit-only at 1:150 with foil doing the cooling. Keep openings at the code minimum to limit rain entry; check mesh for mould and wasps each dry spell."
+  }
+ },
+ "safety": "Work on the ridge is work at height: harness tied to a ridge anchor, ladders tied off, nobody on wet zinc. Never cut the ridge beam or purlins to make a vent slot without an engineer — cut only the sheet and add blocking. Hurricanes: the ridge is the highest-suction line; a vent cap must be screwed to the purlins on the same schedule as the sheets, and anything that can't be closed (gooseneck, turbine, gable louvre) gets a cover before a storm. Earthquakes: keep any raised ridge or lanternim light (zinc + light frame) and strap it to the rafters; no heavy masonry or concrete up high.",
+ "steps": [
+  "Decide the system: with a ceiling → ventilate the roof space; without a ceiling → high louvres at the top of the walls.",
+  "Size it: ceiling m² ÷ 300 = net vent area; half at the eaves, half at the ridge; multiply by ~2 for the mesh (estimate).",
+  "Eaves: leave a continuous 1–2 cm gap between wall top and sheet on both long sides; cover with mesh on a batten; at La Cruz add a second baffle to make a rain chamber.",
+  "Ridge: leave a slot of the same total area below a raised cap; add baffles and drip lips so wind from any side creates suction, not a rain jet.",
+  "Fix the cap through the crest into the top purlins at every crest (≤25 cm), with washer screws, like the sheet edges.",
+  "Mock-up: build 1 m of ridge on the ground, hose it from all sides for 10 minutes, look for water underneath before roofing the houses.",
+  "Never add gable vents to a ridge-vented roof; at La Cruz none at all.",
+  "Every dry season: clean mesh, check screws and washers, look for wasp nests and rust."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Low in, high out: the roof space as a chimney</text><polygon points=\"40,120 180,45 320,120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"168\" y=\"36\" width=\"24\" height=\"7\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><line x1=\"70\" y1=\"120\" x2=\"70\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"290\" y1=\"120\" x2=\"290\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"70\" y1=\"125\" x2=\"290\" y2=\"125\" stroke=\"#ecebe4\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"60\" y1=\"190\" x2=\"300\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><path d=\"M30,135 Q60,128 75,118\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><path d=\"M330,135 Q300,128 285,118\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><path d=\"M110,112 Q150,85 172,52\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M250,112 Q210,85 188,52\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M180,38 L180,22\" stroke=\"#d9774a\" stroke-width=\"2.5\"/><polygon points=\"175,24 180,14 185,24\" fill=\"#d9774a\"/><line x1=\"335\" y1=\"45\" x2=\"335\" y2=\"120\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"300\" y=\"80\" fill=\"#ecebe4\" font-size=\"9\">h</text><text x=\"196\" y=\"30\" fill=\"#d9774a\" font-size=\"9\">hot air out (baffled ridge)</text><text x=\"8\" y=\"150\" fill=\"#6fbf73\" font-size=\"9\">in (screened)</text><text x=\"250\" y=\"150\" fill=\"#6fbf73\" font-size=\"9\">in (screened)</text><text x=\"95\" y=\"140\" fill=\"#ecebe4\" font-size=\"9\">ceiling (foil under purlins)</text><text x=\"10\" y=\"205\" fill=\"#ecebe4\" font-size=\"9\">Net area = ceiling ÷ 300: half low, half high; ×2 for mesh</text><text x=\"10\" y=\"217\" fill=\"#d9774a\" font-size=\"9\">Q = 0.65·A·√(2gh·ΔT/T) · no gable vents at La Cruz</text></svg>",
+ "videos": [
+  {
+   "t": "Construir tejados ventilados (Bricocrack)",
+   "u": "https://www.youtube.com/watch?v=YubZL8ujBV0"
+  },
+  {
+   "t": "Lanternim — Sistema de Ventilação Natural (Grupo MB)",
+   "u": "https://www.youtube.com/watch?v=qAshzM6y6zo"
+  },
+  {
+   "t": "Como fazer telhado com ventilação e iluminação natural? Telha galvanizada + vidro",
+   "u": "https://www.youtube.com/watch?v=rGosk7vqJ3Y"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Building America Solution Center (PNNL) — Disaster-resistant roof venting (1:300 / 1:150, TAS 100(A), no gable vents)",
+   "u": "https://basc.pnnl.gov/resource-guides/disaster-resistant-roof-venting"
+  },
+  {
+   "t": "FIU International Hurricane Research Center (2009) — Roof and wall vents under simulated hurricane winds (Wall of Wind)",
+   "u": "https://ihrc.fiu.edu/wp-content/uploads/2012/05/HLMP_Year09_Section2_Roof_WallVents_RCMP08-09.pdf"
+  },
+  {
+   "t": "WBDG (NIBS) — Natural Ventilation: stack formula Q = Cd·A·√(2gh(Ti−To)/Ti), Cd 0.65",
+   "u": "https://legacy.wbdg.org/node/3365"
+  }
+ ],
+ "crew_es": [
+  "Mide el área del cielo y divide entre 300: eso es el hueco libre que necesitas.",
+  "La mitad abajo (aleros) y la mitad arriba (cumbrera). Con malla, haz el hueco el doble.",
+  "En los aleros deja una ranura de 1–2 cm todo a lo largo y tápala con malla.",
+  "En la cumbrera haz la ranura bajo una cumbrera levantada con deflectores y gotero.",
+  "Atornilla la cumbrera en cada cresta, a no más de 25 cm, con arandela.",
+  "No cortes vigas ni clavadores para la ranura: solo la lámina.",
+  "Antes de techar, prueba 1 metro en el suelo con manguera 10 minutos.",
+  "Nada de rejillas en los hastiales en La Cruz. Antes de huracán, tapa lo que no cierre."
+ ],
+ "materials": [
+  {
+   "name": "Fibreglass insect mesh",
+   "cost": "No Nicaraguan price found; ~C$1,000–2,000 for ~9 m² per house (estimate)",
+   "life": "Several years under a roof edge; UV and wasps shorten it (estimate)",
+   "use": "Eave and ridge openings — does not rust in salt air"
+  },
+  {
+   "name": "Stainless (304/316) insect mesh",
+   "cost": "Several times fibreglass (estimate)",
+   "life": "Longest in salt air if 316 (estimate)",
+   "use": "Beach house at Aposentillo, openings people can't reach easily"
+  },
+  {
+   "name": "Raised ridge cap (zinc, bent by the crew or a sheet-metal shop)",
+   "cost": "≈ C$3,000–6,000 extra per house with baffles and framing (estimate)",
+   "life": "Same as the roof sheet if same coating",
+   "use": "High vent on every house; tested product preferred at La Cruz"
+  },
+  {
+   "name": "Wind turbine ventilator (whirlybird)",
+   "cost": "Not priced locally",
+   "life": "Bearings wear; a weak point in storms (estimate)",
+   "use": "Optional on the Pacific side; cap before storms; not a substitute for a ridge vent"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_caymanian_home_east_end.jpg?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_caymanian_home_east_end.jpg",
+   "author": "Lhb1239",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A traditional Caymanian home, East End, Grand Cayman (file 'Traditional caymanian home east end.jpg'): a Caribbean hurricane-coast house. Look at where its roof could breathe — eaves and ridge, not big holes in the gable."
+  },
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/184/18406.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/238/23877.jpg.htm",
+   "author": "Figaro",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "caption": "First Government House, Brisbane, Queensland (file 'First-Queenslande-Government-House-2.jpg'). Queensland builders released the heat under corrugated iron with fleches, roof ventilators and gable and eave vents."
+  },
+  {
+   "src": "https://live.staticflickr.com/8172/29123200595_d7ab6f64f7_b.jpg",
+   "page": "https://www.flickr.com/photos/sasha-india/29123200595/",
+   "author": "Sasha India",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A roof on Ometepe, Nicaragua ('El Jardín de la Vida' project). Check local roofs: is there any way for the hot air under the sheet to get out at the top?"
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3246/324614.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3246/324613.jpg.htm",
+   "author": "Dedon Johashen",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "Thatched-roof houses in Guyana: thatch breathes through its whole surface. A zinc roof is airtight, so you must build the breathing back in — at the eaves and the ridge."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "León, Nicaragua, on the hot Pacific side like Aposentillo: under every sun-baked roof there is a pocket of hot air. A high vent lets it go before it sinks into the rooms."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Construir tejados ventilados (Bricocrack)",
+   "u": "https://www.youtube.com/watch?v=YubZL8ujBV0"
+  },
+  {
+   "t": "Lanternim — Sistema de Ventilação Natural (Grupo MB)",
+   "u": "https://www.youtube.com/watch?v=qAshzM6y6zo"
+  },
+  {
+   "t": "Como fazer telhado com ventilação e iluminação natural? Telha galvanizada + vidro",
+   "u": "https://www.youtube.com/watch?v=rGosk7vqJ3Y"
+  },
+  {
+   "t": "¿Cómo funciona el extractor eólico?",
+   "u": "https://www.youtube.com/watch?v=UIS9NEZZMg4"
+  },
+  {
+   "t": "Stack Effect Demonstration",
+   "u": "https://www.youtube.com/watch?v=T3VWxbgoXoE"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Techos y ventilación",
+   "title": "Deja respirar el techo por arriba: 1/300 de área de ventilación, entra abajo y sale arriba — y ningún hueco que el huracán pueda abrir",
+   "hook": "Ricardo, el espacio bajo un techo de zinc es un horno pequeño, y la física lo vacía gratis si le das una puerta al aire caliente: una ranura con malla en el alero para entrar y una ventila en la cumbrera para salir, del tamaño de 1/300 del cielo (≈0.10 m² + 0.10 m² libres en una casa de 60 m²), lo renueva unas 6 veces por hora, ~15 si lo haces 2–3× más grande (cálculo nuestro). El detalle: la cumbrera es donde el huracán jala más fuerte, así que en La Cruz va una cumbrera con deflectores, bien atornillada — y nada de rejillas en los hastiales.",
+   "segments": [
+    {
+     "title": "El aire caliente sale por arriba solo si le das una puerta — y las cuentas dicen que donde funciona es en el entretecho",
+     "text": "La fórmula del efecto chimenea (WBDG): Q = 0.65 × A × √(2·g·h·ΔT / T). A = área de cada abertura (entrada = salida), h = altura entre la abertura de abajo y la de arriba, ΔT = cuánto más caliente está el aire adentro, T en kelvin.\n\nPara las casas de R (cálculo nuestro):\n• Cuartos, h 3 m, adentro solo 1 °C más caliente que afuera (normal en calor húmedo, estimado): 0.29 m³/s por m² de abertura. Con 3 °C: 0.50.\n• Entretecho bajo zinc, h 1.0 m, aire 10 °C más caliente que afuera (estimado para una tarde de sol): 0.51 m³/s por m². Con h 1.5 m: 0.63.\n\nO sea, el efecto chimenea es débil en los cuartos (WBDG: necesita el interior más caliente que el exterior, y la ventilación natural no seca el aire húmedo; Architropics: en el trópico la ventilación cruzada sigue siendo la herramienta principal). Pero en el entretecho, donde el zinc arma un hornito, funciona cada día de sol. Una casa de trabajador de 60 m² con 0.10 m² libres abajo + 0.10 m² arriba mueve ~185 m³/h — unas 6 renovaciones por hora de un entretecho de ~30 m³ (60 m² × ~0.5 m de altura promedio, cálculo nuestro). Con 0.25 m² cada una: ~15.\n\nDatos de campo de VELUX para casas enteras (ejemplo de Berlín): ventilar por un solo lado 1.5–2.5 renovaciones/h, cruzada 2.5–5.5, chimenea 4.5–6.0, chimenea + cruzada 5.0–6.5."
+    },
+    {
+     "title": "Mídelo, no lo adivines: 1/300 del cielo, mitad abajo, mitad arriba — y el doble por la malla",
+     "text": "Los códigos de EE. UU. piden 1:300 de área libre total cuando está balanceada abajo + arriba, y 1:150 cuando no hay ventilas altas (según el Building America Solution Center). El NCC australiano (vía AEDO) pide 7,000 mm² por metro de alero y 5,000 mm² por metro arriba. Para una casa de trabajador de 60 m² los dos dan lo mismo (cálculo nuestro):\n\n• 60 m² ÷ 300 = 0.20 m² libres → 0.10 m² abajo + 0.10 m² arriba.\n• Abajo: 2 aleros × 10 m = 20 m → apenas 5 mm de ranura libre por metro. Arriba: 2 lados de una cumbrera de 10 m → 5 mm por lado.\n• La malla tapa parte del hueco, así que haz cada abertura como el doble del área libre (estimado): una ranura de ~1–2 cm con malla a lo largo de cada alero y de cada lado de la cumbrera.\n\nEsos son mínimos pensados para la humedad, no para el calor. Para el calor, apunta a 2–3× (estimado; 0.25 m² cada una, ~15 renovaciones por hora del entretecho, cálculo nuestro) — pero más grande también deja entrar más lluvia, así que en el Caribe quédate en el mínimo y deja que el foil haga el enfriamiento.\n\nCosto por casa de 60 m²: ~9 m² de malla de fibra de vidrio o inoxidable + reglas + un día de cuadrilla ≈ C$1,500–3,000 (estimado; aún no hallamos precio de malla en Nicaragua; el mínimo legal de construcción ≈ C$533/día).",
+     "roi": {
+      "cost": "≈ C$1,500–3,000 por casa de 60 m² (estimado)",
+      "result": "Entretecho renovado ~6 veces por hora con el mínimo, ~15 con 2.5× (cálculo nuestro) en vez de atrapar aire caliente y húmedo (cálculo nuestro); clavadores y foil más secos",
+      "avoid": "Aire estancado en el entretecho 10 °C+ sobre afuera, goteo nocturno y moho en el cielo",
+      "verdict": "Hazlo siempre — en el Pacífico con aberturas más grandes, en el Caribe en el mínimo"
+     }
+    },
+    {
+     "title": "La ventila alta es el punto más débil de un techo en huracán — constrúyela para que no abra un hueco",
+     "text": "Lo que dicen las pruebas y las inspecciones después de tormentas:\n• FEMA (Florida, conclusión FL-16): las ventilas de cumbrera que fallaron 'contribuyeron a mucha entrada de agua en muchos sitios' — perder una abre una ranura larga en el techo (informe UNF).\n• Las ventilas altas pueden ser succionadas del lado de sotavento; entonces el entretecho se presuriza y el techo se puede ir (Building America Solution Center).\n• Muro de Viento de FIU (2009, 125 mph en los ventiladores, lluvia de 9 y 19 pulg/h): en el techo a dos aguas, las ventilas de cumbrera y de alero no dejaron pasar agua; en el techo a cuatro aguas entró un poco por la cumbrera con viento a 90°; las ventilas tipo cuello de ganso fueron las que más filtraron mirando al viento.\n• IBHS FORTIFIED (vía BASC): nada de ventilas en hastiales en casas nuevas en zona de huracanes; ventilas certificadas Florida TAS 100(A) contra lluvia con viento; aleros fijados cada 12 pulg (30 cm).\n\nConstrucción inteligente: una cumbrera levantada con deflectores y goteros, atornillada en la cresta a los clavadores de arriba con el mismo patrón que las láminas (cada cresta, ≤25 cm — lección 2026-12-18), más una entrada de alero en dos etapas (ranura angosta → cámara pequeña donde cae la lluvia → segundo deflector). Prueba con manguera una maqueta de 1 m antes de techar 10 casas. Costo extra ≈ C$3,000–6,000 por casa sobre una cumbrera normal (estimado).",
+     "roi": {
+      "cost": "≈ C$3,000–6,000 extra por casa (estimado)",
+      "result": "El aire caliente sale por arriba sin una ranura débil en la línea de más succión",
+      "avoid": "Ventila arrancada → agua por toda la cumbrera → cielos mojados, pudrición o pérdida del techo",
+      "verdict": "Caribe: obligatorio (o sin ventila alta). Pacífico: vale la pena"
+     }
+    },
+    {
+     "title": "Tres ventilas que parecen buena idea y no lo son",
+     "text": "1) Rejillas en los hastiales con ventila de cumbrera: hacen cortocircuito al flujo alero→cumbrera (el aire entra por el hastial y sale por la cumbrera, los aleros dejan de trabajar) y dejan entrar lluvia con viento (BASC). En La Cruz: ninguna. En Aposentillo: solo con postigos que se puedan cerrar.\n2) Turbinas eólicas (extractores) como solución: en una prueba de laboratorio en Sídney el tubo abierto simple movió más aire; las turbinas eran 'prácticas' solo porque llevan malla y gorro contra lluvia (Revel & Huynh 2004). Es una sola prueba, no un veredicto — pero una cabeza giratoria que cuesta no le gana a una ventila fija bien hecha, y en tormenta cualquier ventila que no se puede cerrar es un hueco. Ventilas de cuello de ganso: tápalas antes de tormentas (FIU).\n3) Esperar que las ventilas paren el goteo nocturno: BlueScope dice que la ventilación sola no elimina del todo la condensación bajo el metal — eso le toca al foil (lección 2026-12-21). Y sin cielo no hay 'entretecho': ahí ventilar solo ayuda si las aberturas están arriba en los cuartos (celosías en lo alto de las paredes)."
+    },
+    {
+     "title": "Lo que los lugares calientes ya hacen arriba",
+     "text": "• Casas 'chattel' de Barbados: celosías arriba en los hastiales que 'dejaban subir y salir el aire caliente', más postigos fijos de celosía y pisos levantados sobre bloques de piedra caliza (Architropics).\n• Queensland: los techos viejos de lámina se ventilaban con flechas, ventiladores de techo y ventilas en hastiales y aleros para soltar el calor atrapado — la guía de enfriamiento pasivo del estado todavía recomienda un ventilador de techo (Gobierno de Queensland).\n• Brasil — el lanternim (cumbrera levantada con aberturas a los lados): Mazon y colegas lo dimensionan en ~25% del ancho del módulo, uno por cada módulo de 10 m, y la entrada como el doble del área de salida, lo que sube el flujo ~25% frente a aberturas iguales. Sus galpones simulados (aleros a 7 m) necesitaron aberturas de salida de 0.8–1.4 m de alto. A escala de casa: una cumbrera levantada 20–30 cm (estimado)."
+    }
+   ],
+   "tiers": {
+    "cheap": "Ranura de 1–2 cm con malla en cada alero + cumbrera levantada hecha por la cuadrilla con malla, a 1/300 libre (≈0.10 m² abajo + 0.10 m² arriba por casa de 60 m²). Solo en casas del Pacífico hasta que una maqueta pase la prueba de manguera. ≈C$1,500–3,000 (estimado).",
+    "smart": "Entrada de alero con malla en dos etapas + cumbrera levantada con deflectores y goteros atornillada con el patrón de las láminas, aberturas 2–3× el mínimo en el Pacífico (estimado); celosías en hastiales solo con postigos que cierren (Pacífico). ≈C$4,500–9,000 por casa (estimado).",
+    "premium": "Ventila de cumbrera probada contra lluvia con viento (Florida TAS 100(A) / aprobación Miami-Dade) o un lanternim pequeño con postigos para tormenta, más celosías altas o claraboya de celosías en la sala de la casa de playa para que los cuartos también ventilen por chimenea; foil bajo los clavadores (lección 2026-12-21). Precio de importación (estimado: varias veces el nivel inteligente)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Las tardes calientes y de sol hacen del entretecho una chimenea fuerte: usa las aberturas grandes (2–3× el mínimo, estimado), aleros con malla + cumbrera levantada con deflectores. Aire salado: malla de fibra de vidrio o inoxidable, nunca malla de acero simple. Celosías en hastiales sí, si tienen postigos para tormentas."
+    },
+    "caribbean": {
+     "why": "Mandan la lluvia y los huracanes: nada de ventilas en hastiales, entrada de alero en dos etapas, ventila alta solo como cumbrera probada/con deflectores o una que puedas cerrar antes de la tormenta — o sin ventila alta y solo aleros a 1:150, con el foil haciendo el enfriamiento. Deja las aberturas en el mínimo del código para limitar la lluvia; revisa la malla por moho y avispas en cada temporada seca."
+    }
+   },
+   "safety": "Trabajar en la cumbrera es trabajo en altura: arnés amarrado a un anclaje en la cumbrera, escaleras amarradas, nadie sobre zinc mojado. Nunca cortes la viga de cumbrera ni los clavadores para hacer la ranura sin un ingeniero — corta solo la lámina y agrega tacos. Huracanes: la cumbrera es la línea de más succión; la tapa de la ventila se atornilla a los clavadores con el mismo patrón que las láminas, y lo que no se puede cerrar (cuello de ganso, turbina, celosía de hastial) se tapa antes de la tormenta. Terremotos: cualquier cumbrera levantada o lanternim debe ser liviano (zinc + estructura liviana) y amarrado con flejes a las vigas; nada de mampostería ni concreto arriba.",
+   "steps": [
+    "Decide el sistema: con cielo → ventila el entretecho; sin cielo → celosías altas en lo alto de las paredes.",
+    "Dimensiona: m² de cielo ÷ 300 = área libre de ventilación; mitad en aleros, mitad en cumbrera; multiplica por ~2 por la malla (estimado).",
+    "Aleros: deja una ranura continua de 1–2 cm entre la pared y la lámina en los dos lados largos; tápala con malla sobre una regla; en La Cruz agrega un segundo deflector para hacer una cámara de lluvia.",
+    "Cumbrera: deja una ranura del mismo área total bajo una cumbrera levantada; agrega deflectores y goteros para que el viento de cualquier lado haga succión, no un chorro de lluvia.",
+    "Fija la tapa por la cresta a los clavadores de arriba en cada cresta (≤25 cm), con tornillos con arandela, igual que los bordes de las láminas.",
+    "Maqueta: arma 1 m de cumbrera en el suelo, échale manguera desde todos los lados 10 minutos y busca agua por debajo antes de techar las casas.",
+    "Nunca agregues ventilas en hastiales a un techo con ventila de cumbrera; en La Cruz, ninguna.",
+    "Cada temporada seca: limpia la malla, revisa tornillos y arandelas, busca nidos de avispa y óxido."
+   ],
+   "materials": [
+    {
+     "name": "Malla mosquitera de fibra de vidrio",
+     "cost": "Sin precio en Nicaragua; ~C$1,000–2,000 por ~9 m² por casa (estimado)",
+     "life": "Varios años bajo el borde del techo; el sol y las avispas la acortan (estimado)",
+     "use": "Aberturas de alero y cumbrera — no se oxida con el aire salado"
+    },
+    {
+     "name": "Malla inoxidable (304/316)",
+     "cost": "Varias veces la de fibra de vidrio (estimado)",
+     "life": "La que más dura en aire salado si es 316 (estimado)",
+     "use": "Casa de playa en Aposentillo, aberturas difíciles de alcanzar"
+    },
+    {
+     "name": "Cumbrera levantada (zinc doblado por la cuadrilla o un taller de lámina)",
+     "cost": "≈ C$3,000–6,000 extra por casa con deflectores y estructura (estimado)",
+     "life": "Igual que la lámina del techo si tiene el mismo recubrimiento",
+     "use": "Ventila alta en cada casa; en La Cruz mejor un producto probado"
+    },
+    {
+     "name": "Extractor eólico (turbina)",
+     "cost": "Sin precio local",
+     "life": "Los rodamientos se gastan; punto débil en tormentas (estimado)",
+     "use": "Opcional en el Pacífico; tápalo antes de tormentas; no reemplaza la ventila de cumbrera"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Una casa tradicional de Islas Caimán, East End, Gran Caimán (archivo 'Traditional caymanian home east end.jpg'): una casa de costa con huracanes. Fíjate por dónde podría respirar su techo — aleros y cumbrera, no huecos grandes en el hastial."
+    },
+    {
+     "caption": "Primera Casa de Gobierno, Brisbane, Queensland (archivo 'First-Queenslande-Government-House-2.jpg'). En Queensland soltaban el calor bajo la lámina con flechas, ventiladores de techo y ventilas en hastiales y aleros."
+    },
+    {
+     "caption": "Un techo en Ometepe, Nicaragua (proyecto 'El Jardín de la Vida'). Mira los techos de aquí: ¿tiene el aire caliente bajo la lámina algún lugar por donde salir arriba?"
+    },
+    {
+     "caption": "Casas con techo de paja en Guyana: la paja respira por toda su superficie. El zinc es hermético, así que hay que devolverle la respiración — en los aleros y la cumbrera."
+    },
+    {
+     "caption": "León, Nicaragua, en el Pacífico caliente como Aposentillo: bajo cada techo asoleado hay una bolsa de aire caliente. Una ventila alta la deja salir antes de que baje a los cuartos."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Construir tejados ventilados (Bricocrack)"
+    },
+    {
+     "t": "Lanternim — Sistema de ventilación natural (Grupo MB) (en portugués)"
+    },
+    {
+     "t": "Cómo hacer un techo con ventilación e iluminación natural: lámina galvanizada + vidrio (en portugués)"
+    },
+    {
+     "t": "¿Cómo funciona el extractor eólico?"
+    },
+    {
+     "t": "Demostración del efecto chimenea (en inglés)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Entra abajo, sale arriba: el entretecho como chimenea</text><polygon points=\"40,120 180,45 320,120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"168\" y=\"36\" width=\"24\" height=\"7\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><line x1=\"70\" y1=\"120\" x2=\"70\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"290\" y1=\"120\" x2=\"290\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"70\" y1=\"125\" x2=\"290\" y2=\"125\" stroke=\"#ecebe4\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"60\" y1=\"190\" x2=\"300\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><path d=\"M30,135 Q60,128 75,118\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><path d=\"M330,135 Q300,128 285,118\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><path d=\"M110,112 Q150,85 172,52\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M250,112 Q210,85 188,52\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M180,38 L180,22\" stroke=\"#d9774a\" stroke-width=\"2.5\"/><polygon points=\"175,24 180,14 185,24\" fill=\"#d9774a\"/><line x1=\"335\" y1=\"45\" x2=\"335\" y2=\"120\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"300\" y=\"80\" fill=\"#ecebe4\" font-size=\"9\">h</text><text x=\"196\" y=\"30\" fill=\"#d9774a\" font-size=\"9\">sale aire caliente</text><text x=\"8\" y=\"150\" fill=\"#6fbf73\" font-size=\"9\">entra (malla)</text><text x=\"250\" y=\"150\" fill=\"#6fbf73\" font-size=\"9\">entra (malla)</text><text x=\"95\" y=\"140\" fill=\"#ecebe4\" font-size=\"9\">cielo (foil bajo clavadores)</text><text x=\"10\" y=\"205\" fill=\"#ecebe4\" font-size=\"9\">Área libre = cielo ÷ 300: ½ abajo, ½ arriba; ×2 por malla</text><text x=\"10\" y=\"217\" fill=\"#d9774a\" font-size=\"9\">Q = 0.65·A·√(2gh·ΔT/T) · sin rejillas en hastiales en La Cruz</text></svg>"
+  },
+  "pt": {
+   "theme": "Telhados e ventilação",
+   "title": "Deixe o telhado respirar por cima: 1/300 de área de ventilação, entra embaixo e sai em cima — e nenhum buraco que o furacão possa abrir",
+   "hook": "Ricardo, o espaço sob um telhado de zinco é um pequeno forno, e a física o esvazia de graça se você der uma porta ao ar quente: uma fresta com tela no beiral para entrar e uma ventilação na cumeeira para sair, do tamanho de 1/300 do forro (≈0,10 m² + 0,10 m² livres numa casa de 60 m²), renova o ar umas 6 vezes por hora, ~15 se fizer 2–3× maior (conta nossa). O porém: a cumeeira é onde o furacão puxa mais forte, então em La Cruz vai uma cumeeira com defletores, bem parafusada — e nada de venezianas nas empenas.",
+   "segments": [
+    {
+     "title": "O ar quente só sai por cima se você der uma porta — e as contas dizem que é no sótão que funciona",
+     "text": "A fórmula do efeito chaminé (WBDG): Q = 0,65 × A × √(2·g·h·ΔT / T). A = área de cada abertura (entrada = saída), h = altura entre a abertura de baixo e a de cima, ΔT = quanto o ar de dentro está mais quente, T em kelvin.\n\nPara as casas do R (conta nossa):\n• Quartos, h 3 m, dentro só 1 °C mais quente que fora (normal no calor úmido, estimativa): 0,29 m³/s por m² de abertura. Com 3 °C: 0,50.\n• Sótão sob zinco, h 1,0 m, ar 10 °C mais quente que fora (estimativa para uma tarde de sol): 0,51 m³/s por m². Com h 1,5 m: 0,63.\n\nOu seja, o efeito chaminé é fraco nos quartos (WBDG: precisa do interior mais quente que o exterior, e a ventilação natural não seca o ar úmido; Architropics: nos trópicos a ventilação cruzada continua sendo a ferramenta principal). Mas no sótão, onde o zinco faz um forninho, funciona todo dia de sol. Uma casa de trabalhador de 60 m² com 0,10 m² livres embaixo + 0,10 m² em cima move ~185 m³/h — umas 6 renovações por hora de um sótão de ~30 m³ (60 m² × ~0,5 m de altura média, conta nossa). Com 0,25 m² cada: ~15.\n\nDados de campo da VELUX para casas inteiras (exemplo de Berlim): ventilação de um lado só 1,5–2,5 renovações/h, cruzada 2,5–5,5, chaminé 4,5–6,0, chaminé + cruzada 5,0–6,5."
+    },
+    {
+     "title": "Meça, não chute: 1/300 do forro, metade embaixo, metade em cima — e o dobro pela tela",
+     "text": "Os códigos dos EUA pedem 1:300 de área livre total quando está equilibrada embaixo + em cima, e 1:150 quando não há ventilação alta (segundo o Building America Solution Center). O NCC australiano (via AEDO) pede 7.000 mm² por metro de beiral e 5.000 mm² por metro em cima. Para uma casa de trabalhador de 60 m² os dois dão o mesmo (conta nossa):\n\n• 60 m² ÷ 300 = 0,20 m² livres → 0,10 m² embaixo + 0,10 m² em cima.\n• Embaixo: 2 beirais × 10 m = 20 m → só 5 mm de fresta livre por metro. Em cima: 2 lados de uma cumeeira de 10 m → 5 mm por lado.\n• A tela tapa parte do buraco, então faça cada abertura com cerca do dobro da área livre (estimativa): uma fresta de ~1–2 cm com tela ao longo de cada beiral e de cada lado da cumeeira.\n\nEsses são mínimos pensados para a umidade, não para o calor. Para o calor, mire 2–3× (estimativa; 0,25 m² cada, ~15 renovações por hora do sótão, conta nossa) — mas maior também deixa entrar mais chuva, então no Caribe fique no mínimo e deixe a manta fazer o resfriamento.\n\nCusto por casa de 60 m²: ~9 m² de tela de fibra de vidro ou inox + sarrafos + um dia de equipe ≈ C$1.500–3.000 (estimativa; ainda não achamos preço de tela na Nicarágua; o mínimo legal da construção ≈ C$533/dia).",
+     "roi": {
+      "cost": "≈ C$1.500–3.000 por casa de 60 m² (estimativa)",
+      "result": "Sótão renovado ~6 vezes por hora no mínimo, ~15 com 2,5× (conta nossa) em vez de prender ar quente e úmido (conta nossa); terças e manta mais secas",
+      "avoid": "Ar parado no sótão 10 °C+ acima de fora, goteira noturna e mofo no forro",
+      "verdict": "Faça sempre — no Pacífico com aberturas maiores, no Caribe no mínimo"
+     }
+    },
+    {
+     "title": "A ventilação alta é o ponto mais fraco de um telhado no furacão — construa para não abrir um buraco",
+     "text": "O que dizem os testes e as vistorias depois de tempestades:\n• FEMA (Flórida, conclusão FL-16): ventilações de cumeeira que falharam 'contribuíram para muita entrada de água em muitos locais' — perder uma abre uma fenda longa no telhado (relatório UNF).\n• Ventilações altas podem ser sugadas do lado de sotavento; aí o sótão pressuriza e o telhado pode ir embora (Building America Solution Center).\n• Muro de Vento da FIU (2009, 125 mph nos ventiladores, chuva de 9 e 19 pol/h): no telhado de duas águas, as ventilações de cumeeira e de beiral não deixaram passar água; no de quatro águas entrou um pouco pela cumeeira com vento a 90°; as ventilações tipo pescoço de ganso foram as que mais vazaram de frente para o vento.\n• IBHS FORTIFIED (via BASC): nada de ventilação na empena em casas novas em zona de furacão; ventilações certificadas Florida TAS 100(A) contra chuva com vento; forros de beiral fixados a cada 12 pol (30 cm).\n\nConstrução inteligente: uma cumeeira elevada com defletores e pingadeiras, parafusada na crista às terças de cima com o mesmo padrão das telhas (cada crista, ≤25 cm — lição 2026-12-18), mais uma entrada de beiral em dois estágios (fresta estreita → pequena câmara onde a chuva cai → segundo defletor). Teste com mangueira uma maquete de 1 m antes de cobrir 10 casas. Custo extra ≈ C$3.000–6.000 por casa sobre uma cumeeira comum (estimativa).",
+     "roi": {
+      "cost": "≈ C$3.000–6.000 extra por casa (estimativa)",
+      "result": "O ar quente sai por cima sem uma fenda fraca na linha de maior sucção",
+      "avoid": "Ventilação arrancada → água pela cumeeira toda → forros molhados, podridão ou perda do telhado",
+      "verdict": "Caribe: obrigatório (ou sem ventilação alta). Pacífico: vale a pena"
+     }
+    },
+    {
+     "title": "Três ventilações que parecem boa ideia e não são",
+     "text": "1) Venezianas na empena com ventilação de cumeeira: fazem curto-circuito no fluxo beiral→cumeeira (o ar entra pela empena e sai pela cumeeira, os beirais param de trabalhar) e deixam entrar chuva com vento (BASC). Em La Cruz: nenhuma. Em Aposentillo: só com folhas que fechem.\n2) Exaustores eólicos (turbinas) como solução: num teste de laboratório em Sydney o tubo aberto simples moveu mais ar; as turbinas eram 'práticas' só porque têm tela e chapéu contra chuva (Revel & Huynh 2004). É um teste só, não um veredito — mas uma cabeça giratória que custa não ganha de uma ventilação fixa bem feita, e na tempestade qualquer ventilação que não fecha é um buraco. Pescoço de ganso: tampe antes de tempestades (FIU).\n3) Esperar que as ventilações acabem com a goteira noturna: a BlueScope diz que a ventilação sozinha não elimina totalmente a condensação sob o metal — isso é trabalho da manta (lição 2026-12-21). E sem forro não existe 'sótão': aí ventilar só ajuda se as aberturas estiverem no alto dos cômodos (venezianas no topo das paredes)."
+    },
+    {
+     "title": "O que os lugares quentes já fazem lá em cima",
+     "text": "• Casas 'chattel' de Barbados: venezianas no alto das empenas que 'deixavam o ar quente subir e sair', mais folhas fixas de veneziana e pisos elevados sobre blocos de calcário (Architropics).\n• Queensland: os telhados antigos de chapa eram ventilados com flechas, ventiladores de telhado e aberturas nas empenas e beirais para soltar o calor preso — o guia de resfriamento passivo do estado ainda recomenda um ventilador de telhado (Governo de Queensland).\n• Brasil — o lanternim (cumeeira elevada com aberturas laterais): Mazon e colegas o dimensionam em ~25% da largura do módulo, um a cada módulo de 10 m, e a entrada com cerca do dobro da área de saída, o que aumenta o fluxo ~25% frente a aberturas iguais. Seus galpões simulados (pé-direito 7 m) precisaram de aberturas de saída de 0,8–1,4 m de altura. Em escala de casa: uma cumeeira elevada 20–30 cm (estimativa)."
+    }
+   ],
+   "tiers": {
+    "cheap": "Fresta de 1–2 cm com tela em cada beiral + cumeeira elevada feita pela equipe com tela, a 1/300 livre (≈0,10 m² embaixo + 0,10 m² em cima por casa de 60 m²). Só nas casas do Pacífico até uma maquete passar no teste da mangueira. ≈C$1.500–3.000 (estimativa).",
+    "smart": "Entrada de beiral com tela em dois estágios + cumeeira elevada com defletores e pingadeiras parafusada no padrão das telhas, aberturas 2–3× o mínimo no Pacífico (estimativa); venezianas na empena só com folhas que fechem (Pacífico). ≈C$4.500–9.000 por casa (estimativa).",
+    "premium": "Ventilação de cumeeira testada contra chuva com vento (Florida TAS 100(A) / aprovação Miami-Dade) ou um pequeno lanternim com folhas para tempestade, mais venezianas altas ou clerestório de vidro basculante na sala da casa de praia para que os cômodos também ventilem por chaminé; manta sob as terças (lição 2026-12-21). Preço de importação (estimativa: várias vezes o nível inteligente)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "As tardes quentes e de sol fazem do sótão uma chaminé forte: use as aberturas grandes (2–3× o mínimo, estimativa), beirais com tela + cumeeira elevada com defletores. Ar salgado: tela de fibra de vidro ou inox, nunca tela de aço comum. Venezianas na empena sim, se tiverem folhas para tempestades."
+    },
+    "caribbean": {
+     "why": "Mandam a chuva e os furacões: nada de ventilação na empena, entrada de beiral em dois estágios, ventilação alta só como cumeeira testada/com defletores ou uma que você possa fechar antes da tempestade — ou sem ventilação alta e só beirais a 1:150, com a manta fazendo o resfriamento. Deixe as aberturas no mínimo do código para limitar a chuva; revise a tela por mofo e vespas a cada estação seca."
+    }
+   },
+   "safety": "Trabalhar na cumeeira é trabalho em altura: cinto preso a uma ancoragem na cumeeira, escadas amarradas, ninguém sobre zinco molhado. Nunca corte a viga da cumeeira nem as terças para fazer a fenda sem um engenheiro — corte só a telha e coloque calços. Furacões: a cumeeira é a linha de maior sucção; a tampa da ventilação é parafusada às terças no mesmo padrão das telhas, e o que não fecha (pescoço de ganso, turbina, veneziana de empena) é tampado antes da tempestade. Terremotos: qualquer cumeeira elevada ou lanternim deve ser leve (zinco + estrutura leve) e amarrado com fitas às vigas; nada de alvenaria ou concreto lá em cima.",
+   "steps": [
+    "Decida o sistema: com forro → ventile o sótão; sem forro → venezianas altas no topo das paredes.",
+    "Dimensione: m² de forro ÷ 300 = área livre de ventilação; metade nos beirais, metade na cumeeira; multiplique por ~2 pela tela (estimativa).",
+    "Beirais: deixe uma fresta contínua de 1–2 cm entre a parede e a telha nos dois lados compridos; cubra com tela sobre um sarrafo; em La Cruz coloque um segundo defletor para formar uma câmara de chuva.",
+    "Cumeeira: deixe uma fenda com a mesma área total sob uma cumeeira elevada; coloque defletores e pingadeiras para que o vento de qualquer lado faça sucção, não um jato de chuva.",
+    "Fixe a tampa pela crista nas terças de cima em cada crista (≤25 cm), com parafusos com arruela, como as bordas das telhas.",
+    "Maquete: monte 1 m de cumeeira no chão, jogue mangueira de todos os lados por 10 minutos e procure água por baixo antes de cobrir as casas.",
+    "Nunca coloque ventilação na empena num telhado com ventilação de cumeeira; em La Cruz, nenhuma.",
+    "Toda estação seca: limpe a tela, revise parafusos e arruelas, procure ninhos de vespa e ferrugem."
+   ],
+   "materials": [
+    {
+     "name": "Tela mosquiteira de fibra de vidro",
+     "cost": "Sem preço na Nicarágua; ~C$1.000–2.000 por ~9 m² por casa (estimativa)",
+     "life": "Vários anos sob a borda do telhado; sol e vespas encurtam (estimativa)",
+     "use": "Aberturas de beiral e cumeeira — não enferruja no ar salgado"
+    },
+    {
+     "name": "Tela inox (304/316)",
+     "cost": "Várias vezes a de fibra de vidro (estimativa)",
+     "life": "A que mais dura no ar salgado se for 316 (estimativa)",
+     "use": "Casa de praia em Aposentillo, aberturas difíceis de alcançar"
+    },
+    {
+     "name": "Cumeeira elevada (zinco dobrado pela equipe ou por uma funilaria)",
+     "cost": "≈ C$3.000–6.000 extra por casa com defletores e estrutura (estimativa)",
+     "life": "Igual à telha se tiver o mesmo revestimento",
+     "use": "Ventilação alta em cada casa; em La Cruz melhor um produto testado"
+    },
+    {
+     "name": "Exaustor eólico (turbina)",
+     "cost": "Sem preço local",
+     "life": "Os rolamentos gastam; ponto fraco em tempestades (estimativa)",
+     "use": "Opcional no Pacífico; tampe antes de tempestades; não substitui a ventilação de cumeeira"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Uma casa tradicional das Ilhas Cayman, East End, Grand Cayman (arquivo 'Traditional caymanian home east end.jpg'): uma casa de costa com furacões. Veja por onde o telhado poderia respirar — beirais e cumeeira, não buracos grandes na empena."
+    },
+    {
+     "caption": "Primeira Casa do Governo, Brisbane, Queensland (arquivo 'First-Queenslande-Government-House-2.jpg'). Em Queensland soltavam o calor sob a chapa com flechas, ventiladores de telhado e aberturas nas empenas e beirais."
+    },
+    {
+     "caption": "Um telhado em Ometepe, Nicarágua (projeto 'El Jardín de la Vida'). Olhe os telhados locais: o ar quente sob a telha tem algum lugar por onde sair lá em cima?"
+    },
+    {
+     "caption": "Casas com telhado de palha na Guiana: a palha respira por toda a superfície. O zinco é hermético, então é preciso devolver a respiração — nos beirais e na cumeeira."
+    },
+    {
+     "caption": "León, Nicarágua, no Pacífico quente como Aposentillo: sob cada telhado ao sol há um bolsão de ar quente. Uma ventilação alta o deixa sair antes que desça aos quartos."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Construir telhados ventilados (Bricocrack) (em espanhol)"
+    },
+    {
+     "t": "Lanternim — Sistema de Ventilação Natural (Grupo MB)"
+    },
+    {
+     "t": "Como fazer telhado com ventilação e iluminação natural? Telha galvanizada + vidro"
+    },
+    {
+     "t": "Como funciona o exaustor eólico? (em espanhol)"
+    },
+    {
+     "t": "Demonstração do efeito chaminé (em inglês)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Entra embaixo, sai em cima: o sótão como chaminé</text><polygon points=\"40,120 180,45 320,120\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><rect x=\"168\" y=\"36\" width=\"24\" height=\"7\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><line x1=\"70\" y1=\"120\" x2=\"70\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"290\" y1=\"120\" x2=\"290\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"70\" y1=\"125\" x2=\"290\" y2=\"125\" stroke=\"#ecebe4\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"60\" y1=\"190\" x2=\"300\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"2\"/><path d=\"M30,135 Q60,128 75,118\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><path d=\"M330,135 Q300,128 285,118\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><path d=\"M110,112 Q150,85 172,52\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M250,112 Q210,85 188,52\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M180,38 L180,22\" stroke=\"#d9774a\" stroke-width=\"2.5\"/><polygon points=\"175,24 180,14 185,24\" fill=\"#d9774a\"/><line x1=\"335\" y1=\"45\" x2=\"335\" y2=\"120\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"300\" y=\"80\" fill=\"#ecebe4\" font-size=\"9\">h</text><text x=\"196\" y=\"30\" fill=\"#d9774a\" font-size=\"9\">sai ar quente</text><text x=\"8\" y=\"150\" fill=\"#6fbf73\" font-size=\"9\">entra (tela)</text><text x=\"250\" y=\"150\" fill=\"#6fbf73\" font-size=\"9\">entra (tela)</text><text x=\"95\" y=\"140\" fill=\"#ecebe4\" font-size=\"9\">forro (manta sob as terças)</text><text x=\"10\" y=\"205\" fill=\"#ecebe4\" font-size=\"9\">Área livre = forro ÷ 300: ½ embaixo, ½ em cima; ×2 pela tela</text><text x=\"10\" y=\"217\" fill=\"#d9774a\" font-size=\"9\">Q = 0,65·A·√(2gh·ΔT/T) · sem venezianas na empena em La Cruz</text></svg>"
+  }
+ },
+ "sources": [
+  {
+   "t": "WBDG (NIBS) — Natural Ventilation: stack formula Q = Cd·A·√(2gh(Ti−To)/Ti), Cd 0.65",
+   "u": "https://legacy.wbdg.org/node/3365"
+  },
+  {
+   "t": "Building America Solution Center (PNNL) — Disaster-resistant roof venting (1:300 / 1:150, TAS 100(A), no gable vents)",
+   "u": "https://basc.pnnl.gov/resource-guides/disaster-resistant-roof-venting"
+  },
+  {
+   "t": "FIU International Hurricane Research Center (2009) — Roof and wall vents under simulated hurricane winds (Wall of Wind)",
+   "u": "https://ihrc.fiu.edu/wp-content/uploads/2012/05/HLMP_Year09_Section2_Roof_WallVents_RCMP08-09.pdf"
+  },
+  {
+   "t": "Akan (UNF) for the Florida Building Commission — Factors leading to ridge vent failure (cites FEMA FL-16)",
+   "u": "https://www.floridabuilding.org/fbc/commission/FBC_0622/HRAC/An_Investigation_of_the_Factors_Leading_to_Ridge_Vent_Failure_and_Passible_Mitigation_Solutions-Cigdem_Akan_UNF.pdf"
+  },
+  {
+   "t": "AEDO Construction — Metal roof condensation in the Philippines (NCC vent areas 7,000 / 5,000 mm² per m)",
+   "u": "https://aedoconstruction.com/blog/metal-roof-condensation-philippines/"
+  },
+  {
+   "t": "Revel & Huynh (UTS, 15th AFMC 2004) — Characterising roof ventilators",
+   "u": "https://opus.lib.uts.edu.au/bitstream/10453/7244/1/2004001142.pdf"
+  },
+  {
+   "t": "Mazon, Silva & Souza (2006) — Ventilação natural em galpões: o uso de lanternins nas coberturas, REM 59(2)",
+   "u": "https://www.redalyc.org/pdf/564/56416733007.pdf"
+  },
+  {
+   "t": "VELUX DEIC Basic Book — Natural ventilation with roof windows (air changes by strategy)",
+   "u": "https://www.velux.com/deic/ventilation/natural-ventilation-with-roof-windows"
+  },
+  {
+   "t": "Queensland Government — Passive cooling in Queensland (fleches, ventilators, gable and eave vents)",
+   "u": "https://qld.gov.au/__data/assets/pdf_file/0031/66676/tn-passive-cooling.pdf"
+  },
+  {
+   "t": "Architropics — Vernacular lessons from the Barbados chattel house",
+   "u": "https://architropics.com/vernacular-architecture-lessons-from-the-chattel-house/"
+  },
+  {
+   "t": "Architropics — Stack-effect strategies for tropical homes",
+   "u": "https://architropics.com/stack-effect-strategies-for-tropical-homes/"
+  },
+  {
+   "t": "BlueScope — How to prevent condensation problems under metal roofing",
+   "u": "https://www.bluescopesteel.com.au/howto/prevent-condensation-problems"
+  },
+  {
+   "t": "Builder cost table (zinc sheet C$380–520, minimum wage) — builder/COSTS.md",
+   "u": "https://github.com/raragoncordeiro/r-network/blob/main/builder/COSTS.md"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Gutters for Caribbean downpours",
+   "why": "Next Week-4 lesson (gutters)",
+   "found": "Caribbean lowlands 2,500–6,500 mm/yr (countrystudies). Still need design intensity (mm/h, 5–10-yr storm) for Bluefields/La Cruz and gutter + downpipe size per m² of roof; galvanized vs PVC in salt air.",
+   "links": [
+    "http://countrystudies.us/nicaragua/21.htm"
+   ]
+  },
+  {
+   "topic": "Nicaraguan price of insect mesh and a vented ridge",
+   "why": "Today's vent costs are estimates",
+   "found": "No SINSA/Nicaraguan page found for malla mosquitera or extractor eólico this run; only Colombia/Peru/Chile retail references. Next: search 'cedazo' (Nicaraguan word) + SINSA / Ferretería Lugo.",
+   "links": [
+    "https://www.homecenter.com.co/homecenter-co/product/632921/malla-para-mosquitero-de-aluminio-brillante-adfors/632921/"
+   ]
+  },
+  {
+   "topic": "Measured roof-space ΔT under zinc in the humid tropics",
+   "why": "Today's 10 °C roof-space ΔT is an estimate; it drives the vent-flow math",
+   "found": "Unread leads: UTHM (Malaysia) roof ventilation study, IIETA roof papers, Kyushu Univ. roof-space measurements.",
+   "links": [
+    "https://penerbit.uthm.edu.my/periodicals/index.php/rtcebe/article/download/5894/4658/83634",
+    "https://www.iieta.org/download/file/fid/203995"
+   ]
+  }
+ ],
+ "inspected": true
+}

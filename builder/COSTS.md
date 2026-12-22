@@ -81,3 +81,5 @@ Found 2026-12-17: block, rebar, sand, gravel, zinc and tile prices (above). Stil
 Still to find (2026-12-18): roofing self-drilling screws with washer (per 100), hurricane straps, C-purlins; SINSA zinc category renders by JavaScript (221 products, filter range C$354–2,416) so per-gauge prices were not readable. Ternium sheet thicknesses by 'calibre' (for buying by mm): 26 = 0.38–0.46, 28 = 0.31, '28mm' (cal. 30) = 0.23, '28mm Com' (cal. 33) = 0.18, 24 = 0.53–0.56 mm (Ternium Nicaragua catalog).
 
 Still to find (2026-12-19): any post base or hurricane strap sold in Nicaragua; local welder price for a U-strap + hot-dip galvanizing; ½ in galvanized bolts; ready-mix or concrete per m³ near Chinandega.
+
+Still to find (2026-12-22): insect mesh ('cedazo', fibreglass vs stainless) per m², wind turbine ventilator (extractor eólico), bent raised ridge cap per metre — searched SINSA/Nicaragua, none found; only Colombia/Peru/Chile retail references. Vent costs in lesson 2026-12-22 are estimates.
