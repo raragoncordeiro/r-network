@@ -369,6 +369,8 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .sw-bots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}.sw-bots button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:10px;padding:9px 4px;font-weight:700;font-size:12.5px}
 .sw-bots button small{display:block;font-size:10px;color:var(--mut);font-weight:600}.sw-bots button.on{border-color:#22c55e;background:color-mix(in srgb,#22c55e 15%,transparent)}.sw-bots button.on small{color:#22c55e}
 .sw-pos{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cf-t td{font-size:12px;padding:3px 4px}.cf-t td:nth-child(2){text-align:right}.cf-t tr.cf-ch td{background:color-mix(in srgb,#f97316 10%,transparent)}
+.cf-b{display:grid;grid-template-columns:1fr 48px;gap:6px;margin-top:6px}.cf-b button{border:none;border-radius:9px;padding:8px;font-weight:700}
 .rn-day{border-top:1px solid var(--line);padding:8px 0}.rn-dn{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;margin:4px 0}
 .rn-f{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.7;background:var(--card,#15151c);border:1px solid var(--line);border-radius:10px;padding:8px;margin-bottom:6px}
 .ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
@@ -1021,7 +1023,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-23-1';
+  const APP_VER = '2026-12-23-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5215,6 +5217,7 @@ Object.assign(I18N_EXACT, {'Bot swing activado':['Swing bot on','Bot swing ativa
 '📉↗ Retroceso (RSI-2)':['📉↗ Pullback (RSI-2)','📉↗ Recuo (RSI-2)'],'RSI-2 para entrar (menor que)':['RSI-2 to enter (below)','RSI-2 para entrar (abaixo de)'],'Retroceso: máx. días':['Pullback: max days','Recuo: máx. dias'],
 'Retroceso: stop (%)':['Pullback: stop (%)','Recuo: stop (%)'],'🚀 Ruptura de máximos':['🚀 Breakout','🚀 Rompimento'],'Ruptura: máximo de N días':['Breakout: N-day high','Rompimento: máxima de N dias'],
 'Ruptura: stop móvil (× ATR)':['Breakout: trailing stop (× ATR)','Rompimento: stop móvel (× ATR)'],'Ruptura: máx. días':['Breakout: max days','Rompimento: máx. dias'],'🏁 Momentum semanal':['🏁 Weekly momentum','🏁 Momentum semanal'],'Momentum: top N':['Momentum: top N','Momentum: top N']});
+Object.assign(I18N_EXACT, {'Configs':['Configs','Configs']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -5677,9 +5680,9 @@ let SETS = null, SETERR = null, DIRTY = {};
 async function loadSettings(){
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
   try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
-    if (!r.ok) throw new Error(j.error || r.status); SETS = j.settings; SETERR = null; }
+    if (!r.ok) throw new Error(j.error || r.status); SETS = j.settings; PROFS = j.profiles || []; SETERR = null; }
   catch(e) { SETERR = e.message; }
-  if (tab === 'set') render();
+  if (tab === 'set' || tab === 'cfg') render();
 }
 const T3 = (es, en, pt) => ({es, en, pt})[LG()] || es;
 const HELP3 = {'12 = 1 hora': ['12 = 1 hora', '12 = 1 hour', '12 = 1 hora'], '48 = 4 horas': ['48 = 4 horas', '48 = 4 hours', '48 = 4 horas']};
@@ -6583,6 +6586,60 @@ function bindSwing(box){
   if ($('swApplyBest')) $('swApplyBest').onclick = () => swingSet(S.swing.backtest.result.search.best_changes, T3('¿Aplicar los ajustes de la mejor combinación?', 'Apply the best combination\'s settings?', 'Aplicar os ajustes da melhor combinação?'));
   const B = S.swing && S.swing.backtest; if (B && B.status === 'running') { clearTimeout(window.swP); window.swP = setTimeout(load, 8000); }
 }
+
+/* ===== 📋 My configurations: everything in one place + saved profiles ===== */
+let PROFS = [];
+function setLabel(k){ for (const [, items] of SETG) for (const [kk, lab] of items) if (kk === k) return TR(lab); return k; }
+function groupOf(k){ for (const [g, items] of SETG) for (const [kk] of items) if (kk === k) return g; return ''; }
+function profDiff(vals){ const d = []; Object.entries(vals || {}).forEach(([k, v]) => { if (SETS[k] && JSON.stringify(SETS[k].value) !== JSON.stringify(v)) d.push([k, SETS[k].value, v]); }); return d; }
+async function profPost(body){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  const r = await fetch(base + '/profiles?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+  return r.json();
+}
+async function saveProf(){
+  const n = prompt(T3('Nombre para esta configuración:', 'Name for this configuration:', 'Nome para esta configuração:'), ''); if (n === null) return;
+  try { const j = await profPost({name: n}); if (!j.ok) alert('❌'); SETS = null; render(); loadSettings(); } catch(e) { alert(e.message); }
+}
+async function delProf(name){ if (!confirm(T3('¿Borrar ', 'Delete ', 'Apagar ') + name + '?')) return; try { await profPost({action: 'delete', name}); SETS = null; loadSettings(); } catch(e) { alert(e.message); } }
+async function applyProf(i){
+  const P = PROFS[i], d = profDiff(P.values); if (!d.length) { alert(T3('Ya es tu configuración actual.', 'Already your current settings.', 'Já é sua configuração atual.')); return; }
+  if (!confirm(T3('¿Aplicar "', 'Apply "', 'Aplicar "') + P.name + '"? (' + d.length + T3(' cambios)', ' changes)', ' mudanças)'))) return;
+  const ch = {}; d.forEach(([k, , v]) => ch[k] = v);
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes: ch})});
+    const j = await r.json(); alert(j.ok ? '✅ ' + T3('Aplicado (tu configuración anterior quedó guardada como "Auto").', 'Applied (your previous settings were saved as "Auto").', 'Aplicado (a anterior ficou salva como "Auto").') : '❌ ' + (j.errors || []).join('\n'));
+    SETS = null; loadSettings(); load(); } catch(e) { alert(e.message); }
+}
+function tabConfigs(){
+  if (SETERR) return `<div class="tb-alert">${esc(SETERR)}</div>`;
+  if (!SETS) { loadSettings(); return '<div class="tb-mu" style="padding:30px;text-align:center">…</div>'; }
+  const keys = Object.keys(SETS), changed = keys.filter(k => k in ORIG && JSON.stringify(SETS[k].value) !== JSON.stringify(ORIG[k]));
+  let h = `<div class="tb-card" data-notr><h3>📋 ${T3('Mis configuraciones', 'My configurations', 'Minhas configurações')}</h3>
+    <div class="tb-mu">${T3('Todo lo que tiene el bot ahora, lo que cambiaste vs. los originales, y tus configuraciones guardadas para volver a ellas con un toque.', 'Everything the bot has now, what you changed vs. the originals, and your saved configurations to go back to with one tap.', 'Tudo o que o bot tem agora, o que você mudou vs. os originais, e suas configurações salvas.')}</div>
+    <button class="tb-yes rn-ap" id="profSave" style="margin-top:8px">💾 ${T3('Guardar la actual con un nombre', 'Save current with a name', 'Salvar a atual com um nome')}</button></div>`;
+  const U = PROFS.filter(p => !p.auto), A = PROFS.filter(p => p.auto);
+  const pcard = (p) => { const i = PROFS.indexOf(p), d = profDiff(p.values);
+    return `<details class="tb-tr"><summary>${p.auto ? '🕘' : '⭐'} <b>${esc(p.name)}</b> <small class="tb-mu">${esc((p.ts || '').slice(5, 16).replace('T', ' '))}</small>
+      <span class="tb-r">${d.length ? `<span class="tb-moon">${d.length} ${T3('dif.', 'diff.', 'dif.')}</span>` : `<span class="tb-mu">= ${T3('actual', 'current', 'atual')}</span>`}</span></summary>
+      ${d.length ? `<table class="tb-t cf-t"><tr><th></th><th>${T3('Ahora', 'Now', 'Agora')}</th><th>${esc(p.name.slice(0, 14))}</th></tr>${d.map(([k, a, b]) => `<tr><td>${esc(setLabel(k))}</td><td>${esc(fmtSet(a))}</td><td><b>${esc(fmtSet(b))}</b></td></tr>`).join('')}</table>` : ''}
+      <div class="cf-b"><button class="tb-yes" data-pap="${i}" ${d.length ? '' : 'disabled'}>✅ ${T3('Aplicar', 'Apply', 'Aplicar')}</button><button class="tb-no" data-pdel="${esc(p.name)}">🗑</button></div></details>`; };
+  h += `<div class="tb-card" data-notr><h3>⭐ ${T3('Guardadas', 'Saved', 'Salvas')} (${U.length})</h3>${U.length ? U.map(pcard).join('') : `<div class="tb-mu">${T3('Ninguna todavía. Toca 💾 para guardar la actual.', 'None yet. Tap 💾 to save the current one.', 'Nenhuma ainda.')}</div>`}</div>`;
+  if (A.length) h += `<details class="tb-card" data-notr><summary><b>🕘 ${T3('Automáticas (antes de cada cambio)', 'Automatic (before each change)', 'Automáticas (antes de cada mudança)')} (${A.length})</b></summary>${A.map(pcard).join('')}</details>`;
+  // full current config
+  const groups = {};
+  keys.forEach(k => { const g = groupOf(k) || 'Otros'; (groups[g] = groups[g] || []).push(k); });
+  h += `<div class="tb-card" data-notr><h3>⚙️ ${T3('Configuración actual completa', 'Full current configuration', 'Configuração atual completa')} <small class="tb-mu">· ${changed.length} ${T3('cambiados vs. originales', 'changed vs. originals', 'mudados vs. originais')}</small></h3>
+    ${Object.entries(groups).map(([g, ks]) => { const c = GCHIP[g] || ['•', g, g, g];
+      return `<div class="tb-sub">${c[0]} ${esc(T3(c[1], c[2], c[3]))}</div><table class="tb-t cf-t">${ks.map(k => { const ch = k in ORIG && JSON.stringify(SETS[k].value) !== JSON.stringify(ORIG[k]);
+        return `<tr class="${ch ? 'cf-ch' : ''}"><td>${esc(setLabel(k))}</td><td><b>${esc(fmtSet(SETS[k].value))}</b></td><td class="tb-mu">${ch ? T3('orig.', 'orig.', 'orig.') + ' ' + esc(fmtSet(ORIG[k])) : ''}</td></tr>`; }).join('')}</table>`; }).join('')}</div>`;
+  return h;
+}
+function bindConfigs(box){
+  if ($('profSave')) $('profSave').onclick = saveProf;
+  box.querySelectorAll('[data-pap]').forEach(b => b.onclick = ev => { ev.preventDefault(); applyProf(+b.dataset.pap); });
+  box.querySelectorAll('[data-pdel]').forEach(b => b.onclick = ev => { ev.preventDefault(); delProf(b.dataset.pdel); });
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -6598,7 +6655,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['swing', '🌊', 'Swing'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
+  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['swing', '🌊', 'Swing'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -6609,7 +6666,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
@@ -6619,6 +6676,7 @@ function render(){
   if (tab === 'set' && SETS) bindSet2(box);
   if (tab === 'rr' && S) bindRerun(box);
   if (tab === 'fin') bindFin(box);
+  if (tab === 'cfg' && SETS) bindConfigs(box);
   if (tab === 'swing' && S) bindSwing(box);
   if (tab === 'run' && S) bindRunner(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
