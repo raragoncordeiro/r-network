@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-23",
+ "hello": "⚠️ The Robot is still on 2.0.1 for the 14th night: 577 exits today (519 houses = the cap, not sales) and only 3 of 99 new ads with a photo — load 2.0.2 on the Mac (extension/r-robot.zip → chrome://extensions → Load unpacked). The rest of the team delivered on time. Hey R, here's what I have for you today: a molasses + urea + tree-leaf drink gave +0.7 L per cow on dry stubble, but it only pays if your local mix costs under ~C$10 per cow per day — and a plain 6% P mineral may give much of that for less, so price both before February; size worker-house gutters for a 200 mm/h downpour (~2 L/s per roof side) and leave no flat spot for mosquitoes; and The Broker found zero deals today — the Legacy/Angela group (incl. the Santa Teresa finca pick) is removed, not sold.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Dry-season milk: molasses-urea drink +0.7 L/cow, pays only under ~C$10/cow/day",
+   "text": "Venezuela, same cow type as Aposentillo (Brown Swiss × Brahman, once-a-day milking): 1.5 kg/day of molasses 70% + acacia leaves 15% + urea-phosphate 6% on dry sorghum stubble → 6.4 vs 5.7 L/cow/day (+12%, P=0.001). Cost ≈US$0.37/cow/day (2006) ≈US$0.53 per extra litre vs milk ≈US$0.40/L → at milk alone it pays only if the local mix costs < ~US$0.28 ≈ C$10/cow/day (fx 36.62, my conversion). The Skeptic: controls got no mineral, so a 6% P mineral alone may give much of the gain. The Buyer has no Nicaraguan price for molasses, feed urea or 6% P mineral (all on its call list) → I asked it to put them first tomorrow; trial Feb–Apr: mineral only vs mineral + mix vs nothing, 8 cows each.",
+   "go": "scholar",
+   "ref": "https://ve.scielo.org/pdf/zt/v27n3/art02.pdf"
+  },
+  {
+   "agent": "builder",
+   "title": "Gutters for a 200 mm/h cloudburst: ≥6,000 mm², downpipe in the middle, 1% fall",
+   "text": "A Nicaraguan 10-year storm hits ~190–210 mm/h for 5 minutes (Managua/Rivas IDF) → ~2 L/s per side of a worker-house roof (The Builder's math). Gutter ≥6,000 mm², downpipe in the middle with 1% fall both ways, front lip 10 mm below the fascia so overflow goes out, never a flat spot: in Guadeloupe 17–37% of gutters bred dengue mosquitoes. Same day, The Scholar: young eucalyptus rows (~238 trees/ha) cut gain per hectare 41% and cattle bark-damaged 91% of trees — for shade keep scattered or natural trees, and clearing brush paid only when the whole job cost < ~US$48/ha (Texas, 1980s model).",
+   "go": "arq",
+   "ref": "2026-12-23"
+  },
+  {
+   "agent": "broker",
+   "title": "Zero deals today; Santa Teresa finca pick removed, not sold",
+   "text": "99 new ads (62 reposts at the same price, 3 with photo), 0 passed Filete. Carretera Sur $162.5k is a 421.88 m² lot in the $120–175k tier; Paradise Bay 3 bd + 3 apartments $485k fails the rent test (0.35–0.47%/month, estimate). Legacy Soluciones + Angela Gutiérrez: 0 of 98 ads for a 3rd night, incl. the Santa Teresa finca pick — its RE/MAX copy is still listed at $260k. Price cut worth a look later: Esquipulas 3,144 m² lot $220k → $180k ($57/m², fair). House index $230k median, flat.",
+   "go": "broker",
+   "ref": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/finca-en-venta-catarina-masaya/33413019"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today: gutters for 200 mm/h storms, overflow outward, no mosquito puddles. KB +9 lines.",
+   "kb_lines": 261
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time 7:10: 99 new ads, 0 deals, 4 price changes, 3 prep items (Luxor SD houses, Catarina 9.55 mz $250k, Paradise Bay rents). Photo host still 403.",
+   "kb_lines": 173
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time 7:40: 3 papers across supplements, silvopasture and brush control (ES/PT/EN).",
+   "kb_lines": 289
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last data Mon Dec 21 (2 days old, on schedule); next run Thu Dec 24 8:22. Molasses, feed urea, 6% P mineral, milk price still unpriced.",
+   "kb_lines": 43
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last data Tue Dec 22 (117 candidates, 9 new); next run Fri Dec 25 8:47.",
+   "kb_lines": 70
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol 9:13: all agents ok, no [RUN] needed; no open issues.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran 4:43 AM, reader ok, but still v2.0.1 (14th night): houses capped ≈4,499, 519 fake house exits, 3/99 new ads with photo. Mac-side: load 2.0.2.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Thu Dec 24: Builder, Broker, Scholar as usual; The Buyer runs 8:22 (molasses/urea/mineral call list first; holiday may mean no new auction). The Scout runs Fri Dec 25 (Christmas).",
+ "tr": {
+  "es": {
+   "hello": "⚠️ El Robot sigue en 2.0.1 por 14.ª noche: 577 salidas hoy (519 casas = el tope, no ventas) y solo 3 de 99 anuncios nuevos con foto — carga la 2.0.2 en la Mac (extension/r-robot.zip → chrome://extensions → Cargar descomprimida). El resto del equipo entregó a tiempo. Hey R, esto es lo que tengo para ti hoy: una mezcla de melaza + urea + hojas dio +0,7 L por vaca en rastrojo seco, pero solo paga si tu mezcla local cuesta menos de ~C$10 por vaca al día — y un mineral con 6% de fósforo solo podría dar buena parte de eso más barato, así que cotiza ambos antes de febrero; dimensiona los canales de las casas de trabajadores para un aguacero de 200 mm/h (~2 L/s por lado de techo) sin un solo charco para zancudos; y The Broker no encontró gangas hoy — el grupo Legacy/Angela (incluida la finca de Santa Teresa que elegimos) está retirado, no vendido.",
+   "top": [
+    {
+     "title": "Leche en verano: melaza-urea +0,7 L/vaca, solo paga bajo ~C$10/vaca/día",
+     "text": "Venezuela, mismo tipo de vaca que Aposentillo (Pardo Suizo × Brahman, un ordeño con ternero): 1,5 kg/día de melaza 70% + hojas de cují 15% + urea-fosfato 6% en rastrojo de sorgo → 6,4 vs 5,7 L/vaca/día (+12%, P=0,001). Costo ≈US$0,37/vaca/día (2006) ≈US$0,53 por litro extra vs leche ≈US$0,40/L → solo con la leche paga si la mezcla local cuesta < ~US$0,28 ≈ C$10/vaca/día (tasa 36,62, mi conversión). The Skeptic: el testigo no recibió mineral, así que un mineral 6% P solo podría dar buena parte de la ganancia. The Buyer no tiene precio nica de melaza, urea grado alimenticio ni mineral 6% P (están en su lista de llamadas) → le pedí ponerlos primero mañana; prueba feb–abr: solo mineral vs mineral + mezcla vs nada, 8 vacas cada grupo."
+    },
+    {
+     "title": "Canales para aguacero de 200 mm/h: ≥6.000 mm², bajante al centro, 1% de caída",
+     "text": "Una tormenta de 10 años en Nicaragua pega ~190–210 mm/h por 5 minutos (curvas IDF Managua/Rivas) → ~2 L/s por lado de techo de casa de trabajador (cálculo de The Builder). Canal ≥6.000 mm², bajante al centro con 1% de caída hacia ambos lados, labio frontal 10 mm bajo la fascia para que el rebalse salga hacia afuera, nunca un tramo plano: en Guadalupe 17–37% de los canales criaban zancudos del dengue. Mismo día, The Scholar: hileras jóvenes de eucalipto (~238 árboles/ha) bajaron 41% la ganancia por hectárea y el ganado descortezó 91% de los árboles — para sombra deja árboles dispersos o regeneración natural; y limpiar charral solo pagó si todo el trabajo costaba < ~US$48/ha (Texas, modelo de los 80)."
+    },
+    {
+     "title": "Cero gangas hoy; la finca de Santa Teresa fue retirada, no vendida",
+     "text": "99 anuncios nuevos (62 reposteos al mismo precio, 3 con foto), 0 pasaron Filete. Carretera Sur $162,5k es un lote de 421,88 m² dentro del rango de $120–175k; Paradise Bay 3 hab + 3 apartamentos $485k no pasa la prueba de renta (0,35–0,47%/mes, estimado). Legacy Soluciones + Angela Gutiérrez: 0 de 98 anuncios por 3.ª noche, incluida la finca de Santa Teresa — su copia en RE/MAX sigue a $260k. Rebaja para ver luego: lote de 3.144 m² en Esquipulas $220k → $180k ($57/m², justo). Índice de casas: mediana $230k, plano."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección hoy: canales para tormentas de 200 mm/h, rebalse hacia afuera, sin charcos para zancudos. Cuaderno +9 líneas."
+    },
+    {
+     "note": "A tiempo 7:10: 99 anuncios nuevos, 0 gangas, 4 cambios de precio, 3 temas de preparación (casas Luxor SD, Catarina 9,55 mz $250k, rentas Paradise Bay). El servidor de fotos sigue en 403."
+    },
+    {
+     "note": "A tiempo 7:40: 3 papers de suplementos, silvopastoreo y control de charral (ES/PT/EN)."
+    },
+    {
+     "note": "Últimos datos lun 21 dic (2 días, dentro de su horario); próxima corrida jue 24 dic 8:22. Melaza, urea alimenticia, mineral 6% P y precio de leche siguen sin precio."
+    },
+    {
+     "note": "Últimos datos mar 22 dic (117 candidatos, 9 nuevos); próxima corrida vie 25 dic 8:47."
+    },
+    {
+     "note": "Ronda 9:13: todos ok, no hizo falta [RUN]; sin issues abiertos."
+    },
+    {
+     "note": "Corrió 4:43 AM, lector ok, pero sigue en v2.0.1 (14.ª noche): casas topadas ≈4.499, 519 salidas falsas de casas, 3/99 anuncios nuevos con foto. Es en la Mac: carga la 2.0.2."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Jue 24 dic: The Builder, The Broker y The Scholar como siempre; The Buyer corre 8:22 (primero la lista de llamadas de melaza/urea/mineral; por el feriado quizá no haya subasta nueva). The Scout corre vie 25 dic (Navidad)."
+  },
+  "pt": {
+   "hello": "⚠️ O Robot continua na 2.0.1 pela 14.ª noite: 577 saídas hoje (519 casas = o teto, não vendas) e só 3 de 99 anúncios novos com foto — carregue a 2.0.2 no Mac (extension/r-robot.zip → chrome://extensions → Carregar sem compactação). O resto da equipe entregou no horário. Hey R, aqui está o que tenho para você hoje: uma mistura de melaço + ureia + folhas deu +0,7 L por vaca em restolho seco, mas só paga se a sua mistura local custar menos de ~C$10 por vaca por dia — e um mineral com 6% de fósforo sozinho pode dar boa parte disso mais barato, então cote os dois antes de fevereiro; dimensione as calhas das casas dos trabalhadores para uma chuva de 200 mm/h (~2 L/s por lado do telhado) sem nenhuma poça para mosquitos; e The Broker não achou oportunidades hoje — o grupo Legacy/Angela (incluindo a finca de Santa Teresa escolhida) foi retirado, não vendido.",
+   "top": [
+    {
+     "title": "Leite na seca: melaço-ureia +0,7 L/vaca, só paga abaixo de ~C$10/vaca/dia",
+     "text": "Venezuela, mesmo tipo de vaca de Aposentillo (Pardo Suíço × Brahman, uma ordenha com bezerro): 1,5 kg/dia de melaço 70% + folhas de acácia 15% + ureia-fosfato 6% em restolho de sorgo → 6,4 vs 5,7 L/vaca/dia (+12%, P=0,001). Custo ≈US$0,37/vaca/dia (2006) ≈US$0,53 por litro extra vs leite ≈US$0,40/L → só com o leite paga se a mistura local custar < ~US$0,28 ≈ C$10/vaca/dia (câmbio 36,62, minha conversão). The Skeptic: o controle não recebeu mineral, então um mineral 6% P sozinho pode dar boa parte do ganho. The Buyer não tem preço nicaraguense de melaço, ureia de grau alimentar nem mineral 6% P (estão na lista de ligações) → pedi para priorizá-los amanhã; teste fev–abr: só mineral vs mineral + mistura vs nada, 8 vacas por grupo."
+    },
+    {
+     "title": "Calhas para chuva de 200 mm/h: ≥6.000 mm², descida no meio, 1% de caimento",
+     "text": "Uma tempestade de 10 anos na Nicarágua chega a ~190–210 mm/h por 5 minutos (curvas IDF Manágua/Rivas) → ~2 L/s por lado do telhado de casa de trabalhador (cálculo do The Builder). Calha ≥6.000 mm², descida no meio com 1% de caimento para os dois lados, borda frontal 10 mm abaixo da testeira para o transbordo sair para fora, nunca um trecho plano: em Guadalupe 17–37% das calhas criavam mosquitos da dengue. No mesmo dia, The Scholar: renques jovens de eucalipto (~238 árvores/ha) cortaram 41% do ganho por hectare e o gado descascou 91% das árvores — para sombra mantenha árvores dispersas ou regeneração natural; e limpar o mato só pagou se o serviço todo custasse < ~US$48/ha (Texas, modelo dos anos 80)."
+    },
+    {
+     "title": "Zero oportunidades hoje; a finca de Santa Teresa foi retirada, não vendida",
+     "text": "99 anúncios novos (62 repostagens pelo mesmo preço, 3 com foto), 0 passaram no Filete. Carretera Sur $162,5k é um lote de 421,88 m² dentro da faixa de $120–175k; Paradise Bay 3 quartos + 3 apartamentos $485k reprova no teste de aluguel (0,35–0,47%/mês, estimativa). Legacy Soluciones + Angela Gutiérrez: 0 de 98 anúncios pela 3.ª noite, incluindo a finca de Santa Teresa — a cópia na RE/MAX segue a $260k. Redução para ver depois: lote de 3.144 m² em Esquipulas $220k → $180k ($57/m², justo). Índice de casas: mediana $230k, estável."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição hoje: calhas para chuvas de 200 mm/h, transbordo para fora, sem poças para mosquitos. Caderno +9 linhas."
+    },
+    {
+     "note": "No horário 7:10: 99 anúncios novos, 0 oportunidades, 4 mudanças de preço, 3 temas de preparação (casas Luxor SD, Catarina 9,55 mz $250k, aluguéis Paradise Bay). Servidor de fotos ainda 403."
+    },
+    {
+     "note": "No horário 7:40: 3 papers de suplementação, silvipastoril e controle de mato (ES/PT/EN)."
+    },
+    {
+     "note": "Últimos dados seg 21 dez (2 dias, dentro do horário); próxima execução qui 24 dez 8:22. Melaço, ureia alimentar, mineral 6% P e preço do leite seguem sem preço."
+    },
+    {
+     "note": "Últimos dados ter 22 dez (117 candidatos, 9 novos); próxima execução sex 25 dez 8:47."
+    },
+    {
+     "note": "Ronda 9:13: todos ok, nenhum [RUN] necessário; sem issues abertos."
+    },
+    {
+     "note": "Rodou 4:43 AM, leitor ok, mas ainda v2.0.1 (14.ª noite): casas no teto ≈4.499, 519 saídas falsas de casas, 3/99 anúncios novos com foto. É no Mac: carregue a 2.0.2."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Qui 24 dez: The Builder, The Broker e The Scholar como sempre; The Buyer roda 8:22 (primeiro a lista de ligações de melaço/ureia/mineral; pelo feriado talvez não haja leilão novo). The Scout roda sex 25 dez (Natal)."
+  }
+ }
+}
