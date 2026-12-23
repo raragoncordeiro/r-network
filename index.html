@@ -365,6 +365,7 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .rn-log{max-height:170px;margin-top:8px;background:#070b14;border:1px solid #1c2740;border-radius:10px;padding:6px 8px;color:#cbd5e1;font-family:ui-monospace,Menlo,monospace}
 .rn-chs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}.rn-ch{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:2px 6px}
 .rn-ap{width:100%;border:none;border-radius:10px;padding:9px;font-weight:700;margin-top:4px}
+.rn-fr{display:grid;grid-template-columns:46px 1fr 70px 56px;gap:6px;align-items:center;font-size:12px;margin:5px 0}.rn-fr b{text-align:right}
 .rn-day{border-top:1px solid var(--line);padding:8px 0}.rn-dn{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;margin:4px 0}
 .rn-f{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.7;background:var(--card,#15151c);border:1px solid var(--line);border-radius:10px;padding:8px;margin-bottom:6px}
 .ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
@@ -1017,7 +1018,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-22-4';
+  const APP_VER = '2026-12-22-5';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6369,7 +6370,7 @@ function preset50(){
 }
 
 /* ===== 🏃 Runner: 1-hour / overnight search over ~30 settings ===== */
-let RUNT = null, RUNP = null;
+let RUNT = null, RUNP = null, RMIN = (() => { try { return +(localStorage.getItem('tb.rmin') || 0); } catch(e) { return 0; } })();
 const RLAB = {'universe.mode': ['Universo', 'Universe', 'Universo'], 'ema_fast': ['EMA rápida', 'Fast EMA', 'EMA rápida'], 'ema_slow': ['EMA lenta', 'Slow EMA', 'EMA lenta'],
   'min_trend_strength': ['Fuerza mín. tendencia', 'Min trend strength', 'Força mín. tendência'], 'trend_z_max': ['Estiramiento máx. (z)', 'Max stretch (z)', 'Esticamento máx.'],
   'fade_z': ['Rebote desde (z)', 'Bounce from (z)', 'Repique desde (z)'], 'fade_max_half_life': ['Vida media máx.', 'Max half-life', 'Meia-vida máx.'],
@@ -6392,7 +6393,7 @@ async function runnerPost(body){
 async function startRunner(h){
   if (!confirm(h >= 3 ? T3('🌙 Corredor de toda la noche: ~6 horas probando combinaciones. Mejor empezarlo después del cierre (4:10 PM) para no frenar al bot. ¿Empezar?', '🌙 Overnight runner: ~6 hours testing combinations. Best started after the close (4:10 PM) so it doesn\'t slow the bot. Start?', '🌙 Corredor da noite: ~6 horas testando combinações. Melhor começar após o fechamento. Começar?')
     : T3('⏱ Corredor de 1 hora. Si el mercado está abierto, va a frenar un poco al bot (el servidor tiene 1 CPU). ¿Empezar?', '⏱ 1-hour runner. If the market is open it will slow the bot a little (1-CPU server). Start?', '⏱ Corredor de 1 hora. Se o mercado estiver aberto, vai frear um pouco o bot. Começar?'))) return;
-  try { const j = await runnerPost({hours: h}); if (!j.ok) { alert('❌ ' + (j.errors || []).join('\n')); return; } S.runner = {status: 'running', hours: h, started: new Date().toISOString(), pct: 0, tested: 0}; render(); pollRunner(); } catch(e) { alert(e.message); }
+  try { const j = await runnerPost({hours: h, min_tpd: RMIN}); if (!j.ok) { alert('❌ ' + (j.errors || []).join('\n')); return; } S.runner = {status: 'running', hours: h, started: new Date().toISOString(), pct: 0, tested: 0}; render(); pollRunner(); } catch(e) { alert(e.message); }
 }
 async function stopRunner(){ if (!confirm(T3('¿Detener? Se guarda lo encontrado hasta ahora.', 'Stop? What it found so far is kept.', 'Parar? O que achou até agora é salvo.'))) return; try { await runnerPost({action: 'stop'}); } catch(e) {} }
 function pollRunner(){
@@ -6426,6 +6427,8 @@ function tabRunner(){
   let h = `<div class="tb-card" data-notr><h3>🏃 ${T3('Corredor de combinaciones', 'Combination runner', 'Corredor de combinações')}</h3>
     <div class="tb-mu">${T3('Prueba cientos o miles de combinaciones de ~30 ajustes (riesgo, 🔵/🔴, z, Kelly, cerebro, horarios, salidas…) en los últimos ~6 meses, encuentra las mejores, arma una fórmula y te dice qué usar en días malos, normales y buenos.', 'Tests hundreds or thousands of combinations of ~30 settings (risk, 🔵/🔴, z, Kelly, brain, hours, exits…) on the last ~6 months, finds the best, builds a formula and tells you what to use on bad, normal and good days.', 'Testa centenas ou milhares de combinações de ~30 ajustes nos últimos ~6 meses, acha as melhores, monta uma fórmula e diz o que usar em dias ruins, normais e bons.')}</div>`;
   const running = J && J.status === 'running';
+  if (!running) h += `<div class="sl" style="margin-top:8px"><div class="sl-h"><b>🎯 ${T3('Mínimo de trades por día', 'Minimum trades per day', 'Mínimo de trades por dia')}</b><output id="rminO">${RMIN}</output></div>
+    <input type="range" id="rmin" min="0" max="100" step="5" value="${RMIN}" style="--f:${RMIN}%"><div class="sl-e"><span>${T3('0 = solo busca la máxima ganancia', '0 = just maximize profit', '0 = só maximizar lucro')}</span><span>${T3('solo acepta combinaciones con al menos esto', 'only accepts combinations with at least this', 'só aceita combinações com pelo menos isto')}</span></div></div>`;
   if (!running) h += `<div class="rn-go"><button class="tb-no" data-runh="1">⏱ ${T3('1 hora', '1 hour', '1 hora')}</button><button class="tb-yes" data-runh="6">🌙 ${T3('Toda la noche (6 h)', 'Overnight (6 h)', 'A noite toda (6 h)')}</button></div>`;
   else {
     const st = new Date(J.started).getTime(), en = J.ends ? new Date(J.ends).getTime() : st + J.hours * 3600e3;
@@ -6454,6 +6457,13 @@ function tabRunner(){
         <tr><td><b>✅</b></td><td class="tb-up"><b>${usd(R.recommended.search)}</b></td><td class="tb-up"><b>${usd(R.recommended.hold)}</b></td><td>${num(R.recommended.trades_day, 0)}</td><td>${num(R.recommended.sharpe, 1)}</td></tr></table>
         <div class="rn-chs">${chList(R.recommended.changes)}</div><button class="tb-yes rn-ap" data-runap="rec">✅ ${T3('Aplicar recomendada', 'Apply recommended', 'Aplicar recomendada')}</button>`; }
     else h += `<div class="tb-rd-all no">${T3('Ninguna combinación ganó a tu actual en búsqueda Y validación. Las de arriba pueden ser suerte: no apliques sin verlas en ⏪ Repetir.', 'No combination beat your current on both search AND validation. The top ones may be luck: don\'t apply without checking them in ⏪ Rerun.', 'Nenhuma combinação ganhou do seu atual na busca E na validação.')}</div>`;
+    if (R.min_tpd) h += `<div class="tb-mu" style="margin:6px 0">🎯 ${T3('Mínimo pedido', 'Minimum asked', 'Mínimo pedido')}: <b>${R.min_tpd} trades/${T3('día', 'day', 'dia')}</b> · ${R.n_meeting_min} ${T3('combinaciones lo cumplen', 'combinations meet it', 'combinações cumprem')}</div>`;
+    if ((R.frontier || []).length) { const mx = Math.max(1, ...R.frontier.map(f => Math.max(Math.abs(f.search), Math.abs(f.hold))));
+      h += `<div class="tb-sub">📊 ${T3('Ganancia vs. trades por día (lo mejor de cada franja)', 'Profit vs. trades per day (best in each band)', 'Lucro vs. trades por dia (o melhor de cada faixa)')}</div>` + R.frontier.map(f =>
+        `<div class="rn-fr"><span>${esc(f.band)}</span><div><div class="tb-mbar"><i class="${f.search >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(f.search) / mx)}%;${f.search >= 0 ? 'left:50%' : 'right:50%'}"></i></div>
+         <div class="tb-mbar rr-real"><i class="${f.hold >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(f.hold) / mx)}%;${f.hold >= 0 ? 'left:50%' : 'right:50%'}"></i></div></div>
+         <b class="${cls(f.hold)}">${usd(f.hold)}</b><small class="tb-mu">${usd(f.avg_trade_net, 2)}/tr</small></div>`).join('') +
+        `<div class="tb-mu">${T3('Barra gruesa = búsqueda · fina = validación · $/tr = ganancia neta promedio por trade. Si baja a ~$0 cuando suben los trades, los costos se comen la ventaja.', 'Thick bar = search · thin = validation · $/tr = average net profit per trade. If it drops to ~$0 as trades rise, costs eat the edge.', 'Barra grossa = busca · fina = validação · $/tr = lucro líquido médio por trade.')}</div>`; }
     h += `<div class="tb-sub">🏆 Top 10</div>${R.top.map((t, i) => { RUNAPPLY['t' + i] = t.changes;
       return `<details class="tb-tr"><summary><b>#${i + 1}</b> ${t.universe === 'blue' ? '🔵' : '🔵🔴'} <span class="${cls(t.search)}">${usd(t.search)}</span> · <span class="tb-mu">${T3('valid.', 'valid.', 'valid.')}</span> <span class="${cls(t.hold)}">${usd(t.hold)}</span> · ${num(t.trades_day, 0)} tr/${T3('d', 'd', 'd')}</summary>
         <div class="tb-mu">Sharpe ${num(t.sharpe, 1)} · ${T3('caída', 'drawdown', 'queda')} ${num(t.dd, 1)}% · ${T3('costos', 'costs', 'custos')} ${usd(t.costs)}</div><div class="rn-chs">${chList(t.changes)}</div>
@@ -6481,6 +6491,7 @@ function tabRunner(){
 }
 function bindRunner(box){
   box.querySelectorAll('[data-runh]').forEach(b => b.onclick = () => startRunner(+b.dataset.runh));
+  if ($('rmin')) { $('rmin').oninput = () => { RMIN = +$('rmin').value; $('rminO').textContent = RMIN; $('rmin').style.setProperty('--f', RMIN + '%'); try { localStorage.setItem('tb.rmin', RMIN); } catch(e) {} }; }
   if ($('runStop')) $('runStop').onclick = stopRunner;
   box.querySelectorAll('[data-runap]').forEach(b => b.onclick = ev => { ev.preventDefault(); applyRun(RUNAPPLY[b.dataset.runap], b.textContent.replace('✅', '').trim()); });
   if (S.runner && S.runner.status === 'running') { pollRunner(); tickRunner(); }
