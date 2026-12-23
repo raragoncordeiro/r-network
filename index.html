@@ -359,6 +359,14 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .rr-tiles .dk-tile em{display:block;font-style:normal;font-size:10px;color:var(--mut);margin-top:2px}
 .fin-t td,.fin-t th{font-size:11.5px;padding:4px 3px;white-space:nowrap}.fin-tax{display:flex;gap:10px;margin:6px 0}.fin-tax label{flex:1;font-size:12px;color:var(--mut)}
 .fin-tax input{width:100%;margin-top:3px;background:var(--card,#15151c);color:inherit;border:1px solid var(--line);border-radius:8px;padding:7px}
+.rn-go{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.rn-go button{border:none;border-radius:12px;padding:16px 8px;font-size:15px;font-weight:800}
+.rn-clock{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:10px 0 4px;text-align:center}.rn-clock div{background:#070b14;border:1px solid #1c2740;border-radius:10px;padding:8px 4px}
+.rn-clock small{display:block;font-size:10px;color:#64748b;letter-spacing:.08em}.rn-clock b{font-family:ui-monospace,Menlo,monospace;font-size:20px;color:#7dd3fc}
+.rn-log{max-height:170px;margin-top:8px;background:#070b14;border:1px solid #1c2740;border-radius:10px;padding:6px 8px;color:#cbd5e1;font-family:ui-monospace,Menlo,monospace}
+.rn-chs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}.rn-ch{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:2px 6px}
+.rn-ap{width:100%;border:none;border-radius:10px;padding:9px;font-weight:700;margin-top:4px}
+.rn-day{border-top:1px solid var(--line);padding:8px 0}.rn-dn{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;margin:4px 0}
+.rn-f{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.7;background:var(--card,#15151c);border:1px solid var(--line);border-radius:10px;padding:8px;margin-bottom:6px}
 .ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
 .ck-btns{display:grid;grid-template-columns:40px auto auto 1fr 1fr;gap:6px;margin-top:8px}.ck-btns button{border:none;border-radius:10px;padding:10px 6px;font-weight:700;font-size:13px}.ck-btns button:disabled{opacity:.4}
 #ckAuto.on{outline:2px solid #22c55e}
@@ -1009,7 +1017,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-22-3';
+  const APP_VER = '2026-12-22-4';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6359,6 +6367,124 @@ function preset50(){
   Object.entries(PRESET50).forEach(([k, v]) => { if (SETS[k]) { if (JSON.stringify(SETS[k].value) === JSON.stringify(v)) delete DIRTY[k]; else DIRTY[k] = v; } });
   render(); scheduleTest();
 }
+
+/* ===== 🏃 Runner: 1-hour / overnight search over ~30 settings ===== */
+let RUNT = null, RUNP = null;
+const RLAB = {'universe.mode': ['Universo', 'Universe', 'Universo'], 'ema_fast': ['EMA rápida', 'Fast EMA', 'EMA rápida'], 'ema_slow': ['EMA lenta', 'Slow EMA', 'EMA lenta'],
+  'min_trend_strength': ['Fuerza mín. tendencia', 'Min trend strength', 'Força mín. tendência'], 'trend_z_max': ['Estiramiento máx. (z)', 'Max stretch (z)', 'Esticamento máx.'],
+  'fade_z': ['Rebote desde (z)', 'Bounce from (z)', 'Repique desde (z)'], 'fade_max_half_life': ['Vida media máx.', 'Max half-life', 'Meia-vida máx.'],
+  'stop_atr': ['Stop (×ATR)', 'Stop (×ATR)', 'Stop (×ATR)'], 'target_atr': ['Objetivo (×ATR)', 'Target (×ATR)', 'Alvo (×ATR)'], 'cooldown_bars': ['Espera re-entrada', 'Re-entry wait', 'Espera reentrada'],
+  'garch_shock_mult': ['Volatilidad máx.', 'Max volatility', 'Volatilidade máx.'], 'min_p_calm': ['P(calma) mín.', 'Min P(calm)', 'P(calma) mín.'], 'stress_size_mult': ['Tamaño en estrés', 'Stress size', 'Tamanho em estresse'],
+  'entry_start': ['Primera entrada', 'First entry', 'Primeira entrada'], 'entry_min_after_open': ['Minutos tras apertura', 'Minutes after open', 'Minutos após abertura'],
+  'entry_cutoff_min': ['Sin entradas antes del cierre', 'No entries before close', 'Sem entradas antes do fechamento'], 'hold_overnight': ['Mantener de noche', 'Hold overnight', 'Manter à noite'],
+  'max_hold_days': ['Máx. días', 'Max days', 'Máx. dias'], 'max_position_pct': ['Máx. por posición', 'Max per position', 'Máx. por posição'], 'max_gross_pct': ['Exposición máx.', 'Max exposure', 'Exposição máx.'],
+  'max_short_usd': ['Tope de cortos', 'Short cap', 'Teto de vendidos'], 'max_correlated_pct': ['Máx. correlacionado', 'Max correlated', 'Máx. correlacionado'], 'max_book_es_pct': ['ES máx.', 'Max ES', 'ES máx.'],
+  'daily_loss_limit_pct': ['Pérdida diaria máx.', 'Max daily loss', 'Perda diária máx.'], 'allow_shorts': ['Cortos', 'Shorts', 'Vendidos'], 'brain.enabled': ['Cerebro', 'Brain', 'Cérebro'],
+  'brain.mode': ['Modo cerebro', 'Brain mode', 'Modo cérebro'], 'brain.min_ev': ['EV mín.', 'Min EV', 'EV mín.'], 'brain.target_accept': ['% aceptadas', '% accepted', '% aceitas'],
+  'brain.kelly': ['Kelly', 'Kelly', 'Kelly'], 'brain.kelly_frac': ['Fracción Kelly', 'Kelly fraction', 'Fração Kelly'], 'universe': ['Universo', 'Universe', 'Universo']};
+function rlab(k){ const b = k.replace(/^(strategy|schedule|risk)\./, ''), m = b.split('=')[0]; const L = RLAB[k] || RLAB[b] || RLAB[m]; return (L ? T3(...L) : b) + (b.includes('=') ? ' = ' + b.split('=')[1] : ''); }
+function hms(sec){ sec = Math.max(0, Math.round(sec)); const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), x = sec % 60; return `${h}:${String(m).padStart(2, '0')}:${String(x).padStart(2, '0')}`; }
+async function runnerPost(body){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  const r = await fetch(base + '/runner?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+  return r.json();
+}
+async function startRunner(h){
+  if (!confirm(h >= 3 ? T3('🌙 Corredor de toda la noche: ~6 horas probando combinaciones. Mejor empezarlo después del cierre (4:10 PM) para no frenar al bot. ¿Empezar?', '🌙 Overnight runner: ~6 hours testing combinations. Best started after the close (4:10 PM) so it doesn\'t slow the bot. Start?', '🌙 Corredor da noite: ~6 horas testando combinações. Melhor começar após o fechamento. Começar?')
+    : T3('⏱ Corredor de 1 hora. Si el mercado está abierto, va a frenar un poco al bot (el servidor tiene 1 CPU). ¿Empezar?', '⏱ 1-hour runner. If the market is open it will slow the bot a little (1-CPU server). Start?', '⏱ Corredor de 1 hora. Se o mercado estiver aberto, vai frear um pouco o bot. Começar?'))) return;
+  try { const j = await runnerPost({hours: h}); if (!j.ok) { alert('❌ ' + (j.errors || []).join('\n')); return; } S.runner = {status: 'running', hours: h, started: new Date().toISOString(), pct: 0, tested: 0}; render(); pollRunner(); } catch(e) { alert(e.message); }
+}
+async function stopRunner(){ if (!confirm(T3('¿Detener? Se guarda lo encontrado hasta ahora.', 'Stop? What it found so far is kept.', 'Parar? O que achou até agora é salvo.'))) return; try { await runnerPost({action: 'stop'}); } catch(e) {} }
+function pollRunner(){
+  clearTimeout(RUNP);
+  RUNP = setTimeout(async () => {
+    try { const j = await jobGet('runner'); if (S && j) S.runner = j; } catch(e) {}
+    if (tab === 'run') render();
+    if (S && S.runner && S.runner.status === 'running') pollRunner();
+  }, 5000);
+}
+function tickRunner(){
+  clearInterval(RUNT);
+  RUNT = setInterval(() => {
+    const J = S && S.runner; if (tab !== 'run' || !J || J.status !== 'running') { clearInterval(RUNT); RUNT = null; return; }
+    const st = new Date(J.started).getTime(), en = J.ends ? new Date(J.ends).getTime() : st + J.hours * 3600e3, nw = Date.now();
+    const a = $('runEl'), b = $('runLeft'); if (a) a.textContent = hms((nw - st) / 1000); if (b) b.textContent = hms((en - nw) / 1000);
+  }, 1000);
+}
+async function applyRun(changes, label){
+  if (!changes || !Object.keys(changes).length) { alert(T3('Es igual a tu configuración actual.', 'Same as your current settings.', 'Igual à sua configuração atual.')); return; }
+  if (!confirm(T3('¿Aplicar ', 'Apply ', 'Aplicar ') + label + '? (' + Object.keys(changes).length + T3(' cambios)', ' changes)', ' mudanças)'))) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes})});
+    const j = await r.json(); alert(j.ok ? '✅ ' + T3('Aplicado. Los cambios de universo empiezan en la próxima apertura.', 'Applied. Universe changes start at the next open.', 'Aplicado. Mudanças de universo começam na próxima abertura.') : '❌ ' + (j.errors || []).join('\n'));
+    SETS = null; load(); } catch(e) { alert(e.message); }
+}
+let RUNAPPLY = {};
+function chList(ch){ const e = Object.entries(ch || {}); return e.length ? e.map(([k, v]) => `<span class="rn-ch">${esc(rlab(k))}: <b>${esc(fmtSet(v))}</b></span>`).join('') : `<span class="tb-mu">${T3('= tu configuración actual', '= your current settings', '= sua configuração atual')}</span>`; }
+function tabRunner(){
+  const J = S.runner;
+  let h = `<div class="tb-card" data-notr><h3>🏃 ${T3('Corredor de combinaciones', 'Combination runner', 'Corredor de combinações')}</h3>
+    <div class="tb-mu">${T3('Prueba cientos o miles de combinaciones de ~30 ajustes (riesgo, 🔵/🔴, z, Kelly, cerebro, horarios, salidas…) en los últimos ~6 meses, encuentra las mejores, arma una fórmula y te dice qué usar en días malos, normales y buenos.', 'Tests hundreds or thousands of combinations of ~30 settings (risk, 🔵/🔴, z, Kelly, brain, hours, exits…) on the last ~6 months, finds the best, builds a formula and tells you what to use on bad, normal and good days.', 'Testa centenas ou milhares de combinações de ~30 ajustes nos últimos ~6 meses, acha as melhores, monta uma fórmula e diz o que usar em dias ruins, normais e bons.')}</div>`;
+  const running = J && J.status === 'running';
+  if (!running) h += `<div class="rn-go"><button class="tb-no" data-runh="1">⏱ ${T3('1 hora', '1 hour', '1 hora')}</button><button class="tb-yes" data-runh="6">🌙 ${T3('Toda la noche (6 h)', 'Overnight (6 h)', 'A noite toda (6 h)')}</button></div>`;
+  else {
+    const st = new Date(J.started).getTime(), en = J.ends ? new Date(J.ends).getTime() : st + J.hours * 3600e3;
+    const B = J.best, Z = J.base;
+    h += `<div class="rn-clock"><div><small>${T3('CORRIENDO', 'RUNNING', 'RODANDO')}</small><b id="runEl">${hms((Date.now() - st) / 1000)}</b></div><div><small>${T3('FALTA', 'LEFT', 'FALTA')}</small><b id="runLeft">${hms((en - Date.now()) / 1000)}</b></div>
+      <div><small>${T3('TERMINA', 'ENDS', 'TERMINA')}</small><b>${new Date(en).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'})}</b></div></div>
+      <div class="ck-run"><div class="ck-pct">${J.pct || 0}%</div><div class="ck-bar"><i style="width:${J.pct || 0}%"></i></div>
+      <small>${J.step === 'models' ? T3('preparando modelos…', 'preparing models…', 'preparando modelos…') : `${(J.tested || 0).toLocaleString()} ${T3('combinaciones probadas', 'combinations tested', 'combinações testadas')}${J.rate_per_min ? ` · ${J.rate_per_min}/min` : ''}`}</small></div>`;
+    if (B && Z) h += `<table class="tb-t" style="margin-top:6px"><tr><th></th><th>${T3('Búsqueda', 'Search', 'Busca')}</th><th>${T3('Validación', 'Validation', 'Validação')}</th><th>tr/${T3('día', 'day', 'dia')}</th></tr>
+      <tr><td>${T3('Tu actual', 'Your current', 'Seu atual')}</td><td>${usd(Z.search)}</td><td>${usd(Z.hold)}</td><td>${num(Z.trades_day, 0)}</td></tr>
+      <tr><td>🏆 ${T3('Mejor hasta ahora', 'Best so far', 'Melhor até agora')}</td><td class="${cls(B.search - Z.search)}"><b>${usd(B.search)}</b></td><td class="${cls(B.hold - Z.hold)}">${usd(B.hold)}</td><td>${num(B.trades_day, 0)}</td></tr></table>`;
+    h += `<div class="dk-term rn-log">${(J.log || []).slice().reverse().map(l => `<div class="dk-ln">${esc(l)}</div>`).join('')}</div>
+      <button class="tb-no" id="runStop" style="width:100%;margin-top:8px;padding:10px;border:none;border-radius:10px;font-weight:700">⏹ ${T3('Detener y guardar', 'Stop and save', 'Parar e salvar')}</button>`;
+  }
+  if (J && J.status === 'error') h += `<div class="tb-alert" style="margin-top:8px">${esc(J.error)}</div>`;
+  h += '</div>';
+  const R = J && J.status === 'done' && J.result;
+  if (R && R.base) {
+    RUNAPPLY = {};
+    const base = R.base;
+    h += `<div class="tb-card" data-notr><h3>🏁 ${T3('Resultado', 'Result', 'Resultado')} · ${(J.tested || 0).toLocaleString()} ${T3('combinaciones', 'combinations', 'combinações')} · ${hms(J.elapsed_s || 0)}${J.stopped ? ' · ⏹' : ''}</h3>`;
+    if (R.recommended) { RUNAPPLY.rec = R.recommended.changes;
+      h += `<div class="tb-rd-all ok">✅ ${T3('Recomendada: gana a tu actual en búsqueda Y en los', 'Recommended: beats your current on search AND on the', 'Recomendada: ganha do seu atual na busca E nos')} ${R.n_hold_days} ${T3('días de validación', 'validation days', 'dias de validação')}</div>
+        <table class="tb-t"><tr><th></th><th>${T3('Búsqueda', 'Search', 'Busca')}</th><th>${T3('Validación', 'Validation', 'Validação')}</th><th>tr/${T3('día', 'day', 'dia')}</th><th>Sharpe</th></tr>
+        <tr><td>${T3('Actual', 'Current', 'Atual')}</td><td>${usd(base.search)}</td><td>${usd(base.hold)}</td><td>${num(base.trades_day, 0)}</td><td>${num(base.sharpe, 1)}</td></tr>
+        <tr><td><b>✅</b></td><td class="tb-up"><b>${usd(R.recommended.search)}</b></td><td class="tb-up"><b>${usd(R.recommended.hold)}</b></td><td>${num(R.recommended.trades_day, 0)}</td><td>${num(R.recommended.sharpe, 1)}</td></tr></table>
+        <div class="rn-chs">${chList(R.recommended.changes)}</div><button class="tb-yes rn-ap" data-runap="rec">✅ ${T3('Aplicar recomendada', 'Apply recommended', 'Aplicar recomendada')}</button>`; }
+    else h += `<div class="tb-rd-all no">${T3('Ninguna combinación ganó a tu actual en búsqueda Y validación. Las de arriba pueden ser suerte: no apliques sin verlas en ⏪ Repetir.', 'No combination beat your current on both search AND validation. The top ones may be luck: don\'t apply without checking them in ⏪ Rerun.', 'Nenhuma combinação ganhou do seu atual na busca E na validação.')}</div>`;
+    h += `<div class="tb-sub">🏆 Top 10</div>${R.top.map((t, i) => { RUNAPPLY['t' + i] = t.changes;
+      return `<details class="tb-tr"><summary><b>#${i + 1}</b> ${t.universe === 'blue' ? '🔵' : '🔵🔴'} <span class="${cls(t.search)}">${usd(t.search)}</span> · <span class="tb-mu">${T3('valid.', 'valid.', 'valid.')}</span> <span class="${cls(t.hold)}">${usd(t.hold)}</span> · ${num(t.trades_day, 0)} tr/${T3('d', 'd', 'd')}</summary>
+        <div class="tb-mu">Sharpe ${num(t.sharpe, 1)} · ${T3('caída', 'drawdown', 'queda')} ${num(t.dd, 1)}% · ${T3('costos', 'costs', 'custos')} ${usd(t.costs)}</div><div class="rn-chs">${chList(t.changes)}</div>
+        <button class="tb-no rn-ap" data-runap="t${i}">✅ ${T3('Aplicar', 'Apply', 'Aplicar')} #${i + 1}</button></details>`; }).join('')}</div>`;
+    const DT = R.day_types || {}, DI = R.day_info || {};
+    if (Object.keys(DT).length) {
+      const lab = {bad: ['📉', T3('Día malo', 'Bad day', 'Dia ruim'), T3('QQQ ≤', 'QQQ ≤', 'QQQ ≤') + ' ' + num(DI.bad_max_pct, 2) + '%'], normal: ['😐', T3('Día normal', 'Normal day', 'Dia normal'), ''], good: ['📈', T3('Día bueno', 'Good day', 'Dia bom'), T3('QQQ ≥', 'QQQ ≥', 'QQQ ≥') + ' ' + num(DI.good_min_pct, 2) + '%']};
+      h += `<div class="tb-card" data-notr><h3>🌦️ ${T3('Mejor configuración por tipo de día', 'Best settings by type of day', 'Melhor configuração por tipo de dia')}</h3>${['bad', 'normal', 'good'].map(k => { const d = DT[k]; RUNAPPLY['d' + k] = d.best.changes;
+        return `<div class="rn-day"><div class="rn-dh"><b>${lab[k][0]} ${lab[k][1]}</b> <small class="tb-mu">${lab[k][2]} · ${d.n_days} ${T3('días', 'days', 'dias')}</small></div>
+          <div class="rn-dn"><span>${T3('Tu actual', 'Your current', 'Seu atual')}: <b class="${cls(d.current_search)}">${usd(d.current_search)}/${T3('día', 'day', 'dia')}</b></span><span>${T3('Mejor', 'Best', 'Melhor')}: <b class="${cls(d.avg_search)}">${usd(d.avg_search)}/${T3('día', 'day', 'dia')}</b></span>
+          <span class="tb-mu">${T3('validación', 'validation', 'validação')}: ${usd(d.current_hold)} → ${usd(d.avg_hold)}</span></div>
+          <details><summary class="tb-mu">${T3('ver ajustes', 'see settings', 'ver ajustes')}</summary><div class="rn-chs">${chList(d.best.changes)}</div><button class="tb-no rn-ap" data-runap="d${k}">✅ ${T3('Aplicar', 'Apply', 'Aplicar')} ${lab[k][1]}</button></details></div>`; }).join('')}
+        <div class="tb-mu" style="margin-top:6px">⏰ ${T3('Señal temprana: la 1ª hora de QQQ (9:30→10:30) acierta el tipo de día el', 'Early signal: QQQ\'s first hour (9:30→10:30) predicts the type of day', 'Sinal antecipado: a 1ª hora do QQQ acerta o tipo de dia em')} <b>${num(DI.first_hour_accuracy_pct, 0)}%</b> ${T3('de las veces', 'of the time', 'das vezes')} (≤ ${num(DI.first_hour_bad_max_pct, 2)}% → 📉 · ≥ ${num(DI.first_hour_good_min_pct, 2)}% → 📈). ${DI.first_hour_accuracy_pct >= 55 ? T3('Sirve como pista para cambiar de configuración a las 10:30.', 'Useful as a hint to switch settings at 10:30.', 'Serve como pista para trocar às 10:30.') : T3('Es poco más que azar (33%): no conviene cambiar de configuración durante el día.', 'Barely better than chance (33%): switching settings mid-day isn\'t worth it.', 'Pouco melhor que o acaso.')}</div></div>`;
+    }
+    const F = R.formula;
+    if (F) { const mx = Math.max(1, ...F.importance.map(x => x[1]));
+      h += `<div class="tb-card" data-notr><h3>🧮 ${T3('Fórmula de la ganancia', 'Profit formula', 'Fórmula do lucro')}</h3>
+        <div class="rn-f">${T3('Ganancia', 'Profit', 'Lucro')} ≈ ${usd(F.intercept)} ${F.terms.slice(0, 8).map(([n, v]) => `<span class="${v >= 0 ? 'tb-up' : 'tb-dn'}">${v >= 0 ? '+' : '−'} ${Math.abs(Math.round(v)).toLocaleString()}·${esc(rlab(n.replace('²', '')))}${n.endsWith('²') ? '²' : ''}</span>`).join(' ')}</div>
+        <div class="tb-mu">x = ${T3('cada ajuste estandarizado (0 = promedio de lo probado, 1 = una desviación). Términos ² = tiene un punto óptimo en el medio.', 'each setting standardized (0 = average tested, 1 = one standard deviation). ² terms = it has a sweet spot in the middle.', 'cada ajuste padronizado. Termos ² = tem um ponto ótimo no meio.')}</div>
+        <div class="tb-mu">R² ${T3('en combinaciones que no vio', 'on combinations it didn\'t see', 'em combinações que não viu')}: <b>${num(F.r2_cv, 2)}</b> ${F.r2_cv >= 0.5 ? T3('(la fórmula explica bien)', '(the formula explains well)', '(explica bem)') : F.r2_cv >= 0.2 ? T3('(explica en parte)', '(explains partly)', '(explica em parte)') : T3('(explica poco: el resultado es muy ruidoso)', '(explains little: results are noisy)', '(explica pouco)')}</div>
+        <div class="tb-sub">${T3('Qué ajustes pesan más', 'Which settings matter most', 'Quais ajustes pesam mais')}</div>${F.importance.map(([n, v]) => `<div class="fin-w"><span>${esc(rlab(n))}</span><div class="tb-mbar"><i class="up" style="left:0;width:${Math.round(100 * v / mx)}%"></i></div><b>${Math.round(v).toLocaleString()}</b></div>`).join('')}</div>`; }
+  }
+  h += `<div class="tb-mu" data-notr style="padding:0 4px">${T3('Honesto: probar miles de combinaciones siempre encuentra alguna que "ganó" por suerte. Por eso cada una se mide también en días de validación que la búsqueda no usó; confía en esa columna.', 'Honest: testing thousands of combinations always finds some that "won" by luck. That\'s why each is also measured on validation days the search never used; trust that column.', 'Honesto: testar milhares de combinações sempre acha alguma que "ganhou" por sorte. Confie na coluna de validação.')}</div>`;
+  return h;
+}
+function bindRunner(box){
+  box.querySelectorAll('[data-runh]').forEach(b => b.onclick = () => startRunner(+b.dataset.runh));
+  if ($('runStop')) $('runStop').onclick = stopRunner;
+  box.querySelectorAll('[data-runap]').forEach(b => b.onclick = ev => { ev.preventDefault(); applyRun(RUNAPPLY[b.dataset.runap], b.textContent.replace('✅', '').trim()); });
+  if (S.runner && S.runner.status === 'running') { pollRunner(); tickRunner(); }
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -6374,7 +6500,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
+  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -6385,7 +6511,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
@@ -6395,6 +6521,7 @@ function render(){
   if (tab === 'set' && SETS) bindSet2(box);
   if (tab === 'rr' && S) bindRerun(box);
   if (tab === 'fin') bindFin(box);
+  if (tab === 'run' && S) bindRunner(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
   box.querySelectorAll('[data-sell]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({sym: el.dataset.sell}, el.dataset.sell); });
   box.querySelectorAll('[data-sellall]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({all: true}, T3('TODAS las posiciones', 'ALL positions', 'TODAS as posições')); });
