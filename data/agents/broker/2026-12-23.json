@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-23",
+ "hook": "Hey R, I reviewed 99 new ads (62 repeat older ads at the same price, 3 have a photo) and 0 passed Filete; no house, finca or orphanage lead passes your rule today. The new house that looked cheapest per m² (Carretera Sur near the Colegio Alemán, $162.5k) sits right in the local $120–175k tier, and the Legacy/Angela group (98 ads, incl. my Santa Teresa finca pick) is out for a 3rd night: count it as removed, not sold.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "99 new ads, 3 with photo; 577 exits, 745 returns",
+   "detail": "Active 12,178 (+267 vs yesterday). New: Edmundo Delgadillo 41 of 99, jaquicela aburto 11, Elio Pérez Molina 7; 40 houses, 21 house rentals, 14 lots, 1 finca. By my match, 62 of the 99 repeat an older ad at the same price (same size, lot or title). Exits 577, 519 of them houses (by seller, all categories: REAL ESTATE AGENT 149, kwNicaragua 77, Edmundo 54, Aurora 79) — robot 2.0.1 house cap (4,498 houses, 14th night), so mostly cap churn. 745 earlier exits came back, 464 of them Keller Williams (yesterday's KW drop reversed)."
+  },
+  {
+   "headline": "Rejected today: Carretera Sur $162.5k, Luxor 'new' Santo Domingo houses, Paradise Bay $485k",
+   "detail": "Carretera Sur 1 km from the Colegio Alemán (33412574, KW, $162.5k): 421.88 m² is the lot (lot = m² field), built size unknown; nearby houses ask $120k (558 m², 3 bd), $170k (km 14, 500 m², 4 bd), $175k (186 m², 3 bd) → in the tier, not 48% below. Luxor RE posted 3 'new houses' in Santo Domingo at $129k, $135k, $150k on 155–191 m² lots (no built m², no photo, no street) → same tier as Total Realty's 155 m² 3-bd at $145k (32524016); prep item. Paradise Bay, San Juan del Sur: 3 bd + 3 apartments on 898 m² at $485k ($540/m² of lot), posted the same day by Elio Pérez Molina and kwNicaragua (both KW); in line with Casa Colibrí in Paradise Bay (off the portal since Dec 19; 3 bd, 301 m² built, 1,992 m² lot, 2017, $515k) and an in-town 6-unit complex at $399k (741 m², $538/m²). Rent test red: 3-bd $500/mo median (n=6) + 3 apartments at $400–600 (estimate) ≈ $1,700–2,300/mo = 0.35–0.47%."
+  },
+  {
+   "headline": "4 price changes; Santo Domingo pick confirmed as the condo floor",
+   "detail": "Balcones de Santo Domingo 4-bd on 1,584 m² lot $590k → $550k (Luxor; still ≈2× Ciudad Managua same-size), Esquipulas 3,144 m² lot $220k → $180k ($57/m², ≈6% below Esquipulas land, n=3 → fair), Buenos Aires 3-bd 130 m² $42k → $39.9k, Villa Fontana office rent $3,160 → $3,600. Yesterday's Estancia pick (32461447, $289k): the ad says 312 m² built on a 438 m² lot, 1 level per the copy, 2 stories per the English ad, no maintenance fee shown, no year → same lot class as the $290k 468 m² houses, so it is the entry price, as the Devil's Advocate said. Masaya: the 'Calle La Reforma' $90k house (33315463) is back, 230 m² vs 350 m² → a different house from the $85k cut."
+  },
+  {
+   "headline": "One team behind 6 prefixes: NO, AP, VT, DG, MZ, EB = ≈395 active ads",
+   "detail": "Ads titled NO-, AP-, VT-, DG-, MZ-, EB- come from Nelson Orozco, Ana Pérez, Veronica Torres, Deborah Gutiérrez, María José Zamora and Esteban Boniche, and the accounts post each other's prefixes. Same houses repeat across them: Barrio Costa Rica 14-bd $150k ×5, Estancias de Monteverde 4-bd $315k ×5 (628.82 m² lot = 900 vr², 344 m² built), San Marcos km 44.5 finca $190k (3.5 mz) ×7 (+1 filed as a house). Some of their ads also use AM-. Today's only 'new' finca (33413382) is the 7th copy of that one."
+  },
+  {
+   "headline": "Since Nov 30: 1,642 listings added, 2,133 off the portal now",
+   "detail": "Counted from fs (first seen) and a (active) in market.json. 'Off the portal' is not 'sold': most house exits are the robot cap and come back. The dashboard panel still needs an app change (index.html), which agents don't make."
+  },
+  {
+   "headline": "Photos of exits: 1,269/1,333 still have a photo id (95.2%)",
+   "detail": "Listings that left in the last 7 days and still have a photo id. Photo host not tested this run (it returned 403 through this run's network on the last 6 runs). New ads since Dec 9 with a photo: 67 of 1,193 (5.6%)."
+  },
+  {
+   "headline": "House index: median ask $230k (+2.2% w/w), $838/m² (−1.0% w/w)",
+   "detail": "history.json, casas: Dec 16 $225k / $847/m² → Dec 22 $235k / $848 → Dec 23 $230k / $838. Santo Domingo $1,180/m² (n=490) flat all week. Fincas $290k median, 300 active, 1 new / 1 exit (Tisma 3 mz $75k). The house count is capped at ≈4,499, so treat house moves under ±3% as noise."
+  },
+  {
+   "headline": "My record: 70 picks, 10 hits, 1 miss — hit rate 91% (provisional)",
+   "detail": "No new pick today. 11 picks have left the market (16% vs 14.9% for the market). Most house-pick exits sit inside the robot's house cap, and the Santa Teresa finca exit is the Legacy/Angela removal (3 nights, 0 of 98 ads), not a sale — none count as confirmed sales until robot 2.0.2."
+  }
+ ],
+ "watch": "Legacy Soluciones + Angela Gutiérrez: 0 of 98 ads for a 3rd night (incl. the Santa Teresa finca pick 31838050; its RE/MAX copy 32078162 is still $260k) → treat as removed, not sold. And load robot 2.0.2 on your PC: houses capped at ≈4,499 for 14 nights, and only 5.6% of new ads since Dec 9 have a photo.",
+ "prep": [
+  {
+   "topic": "Luxor 'new houses' in Santo Domingo at $129–150k: where and how big?",
+   "why": "Three new builds at $129k, $135k, $150k would sit at the floor of new houses filed under Santo Domingo (Angie Zamora's new Las Sierritas houses ask $128–130k, 33347264), where the median house asks $1,180/m².",
+   "found": "33413818 ($129k, lot 176.46 m²), 33413821 ($135k, lot 154.82 m²), 33413827 ($150k, lot 191.44 m²); Luxor RE, published Dec 22, no photo, no built m², no street; Total Realty 155 m² 3-bd SD at $145k (32524016).",
+   "next": "Find the ads by web search: built m², bedrooms, which sector (comarca or km of Carretera a Masaya), title of the project.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/se-vende-casa-nueva-santo-domingo/33413827"
+   ]
+  },
+  {
+   "topic": "Catarina 9.55 mz finca at $250k: lake view over Apoyo?",
+   "why": "Catarina sits on the rim of Laguna de Apoyo; a 9.55 mz block with a view would be a Filé Mignon candidate, without a view it is ordinary Masaya land.",
+   "found": "33413019 Gabanic, 66,747 m² = 9.55 mz → $26.2k/mz vs Masatepe 3–20 mz median $22.4k (n=6); no photo, no features.",
+   "next": "Read the ad: distance to the mirador, slope, water, road, title.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/finca-en-venta-catarina-masaya/33413019"
+   ]
+  },
+  {
+   "topic": "Paradise Bay 3 bd + 3 apartments ($485k): real rental income",
+   "why": "It only works as an income property; at long-term rents it fails the 1% test (0.35–0.47%, estimate).",
+   "found": "33413662 (Elio Pérez Molina) and 33413344 (kwNicaragua), both $485k, 898 m² lot, 5.5 baths; Paradise Bay comps Casa Colibrí $515k, Casa Travista $429k.",
+   "next": "Read the ad: unit sizes, holiday-rental history, HOA, ocean view; nightly rates of similar Paradise Bay units.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-en-venta-en-paradise-bay-san-juan-del-sur-3-hab-3-apartamentos-5-5-banos-us-485-000/33413662"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 12178,
+  "new": 99,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-23 08:43 UTC)",
+   "encuentra24 ad pages 32196920, 32461447, 33307140, 31885333 (read via web search)",
+   "web search: Paradise Bay / San Juan del Sur multi-unit listings"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-23T08:43:45.313Z",
+  "note": "Scheduled 7:10 ET run on fresh data (robot 2.0.1, 14th night of the house cap). Not Monday (no macro). No open [Broker] issues. 0 picks: no new or cut listing passed both 15% tests with ≥5 clean comps; candidates rejected on tier/lot evidence (Carretera Sur 33412574, Luxor SD ×3, Paradise Bay ×2, Estancias de Monteverde ×5 copies, Barrio Costa Rica 14-bd ×6 copies, San Marcos finca ×7 copies). With no picks the Devil's Advocate pass was not needed. Filé Mignon: nothing new qualified (Catarina 9.55 mz has no view data → prep). Ad pages read: 4 of 4 via web search. Inspector (subagent): fixed exits-by-seller scope (all categories), SJDS rents n=6, Barrio Costa Rica ×5, Luxor 'cheapest' claim (Las Sierritas $128–130k), Casa Colibrí off-portal since Dec 19, hook 'per m²'; kept 9.55 mz (R's 6,987 m²/mz rule, Inspector used 7,025.8)."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, revisé 99 anuncios nuevos (62 repiten anuncios viejos al mismo precio, 3 tienen foto) y 0 pasaron Filete; hoy ninguna casa, finca ni opción para el orfanato pasa tu regla. La casa nueva que parecía más barata por m² (Carretera Sur cerca del Colegio Alemán, $162.5k) está justo en el rango local de $120–175k, y el grupo Legacy/Angela (98 anuncios, incluida mi finca de Santa Teresa) lleva 3 noches fuera: cuéntalo como retirado, no vendido.",
+   "deals": [],
+   "market": [
+    {
+     "headline": "99 anuncios nuevos, 3 con foto; 577 salidas, 745 regresos",
+     "detail": "Activos 12,178 (+267 vs ayer). Nuevos: Edmundo Delgadillo 41 de 99, jaquicela aburto 11, Elio Pérez Molina 7; 40 casas, 21 casas en renta, 14 terrenos, 1 finca. Según mi cruce, 62 de los 99 repiten un anuncio anterior al mismo precio (mismo tamaño, lote o título). Salidas 577, 519 de ellas casas (por vendedor, todas las categorías: REAL ESTATE AGENT 149, kwNicaragua 77, Edmundo 54, Aurora 79) — tope de casas del robot 2.0.1 (4,498 casas, 14ª noche), así que casi todo es rotación del tope. Regresaron 745 salidas anteriores, 464 de Keller Williams (se revirtió la caída de KW de ayer)."
+    },
+    {
+     "headline": "Descartados hoy: Carretera Sur $162.5k, casas 'nuevas' de Luxor en Santo Domingo, Paradise Bay $485k",
+     "detail": "Carretera Sur a 1 km del Colegio Alemán (33412574, KW, $162.5k): 421.88 m² es el lote (lote = campo m²), sin tamaño construido; cerca piden $120k (558 m², 3 hab), $170k (km 14, 500 m², 4 hab), $175k (186 m², 3 hab) → está en su rango, no 48% abajo. Luxor RE publicó 3 'casas nuevas' en Santo Domingo a $129k, $135k y $150k en lotes de 155–191 m² (sin m² construidos, sin foto, sin calle) → mismo rango que la casa de 3 hab y 155 m² de Total Realty a $145k (32524016); queda en pre-investigación. Paradise Bay, San Juan del Sur: 3 hab + 3 apartamentos en 898 m² a $485k ($540/m² de lote), publicada el mismo día por Elio Pérez Molina y kwNicaragua (ambos KW); en línea con Casa Colibrí en Paradise Bay (fuera del portal desde el 19 dic; 3 hab, 301 m² construidos, lote 1,992 m², 2017, $515k) y un complejo de 6 unidades en el pueblo a $399k (741 m², $538/m²). Prueba de renta en rojo: 3 hab $500/mes mediana (n=6) + 3 apartamentos a $400–600 (estimado) ≈ $1,700–2,300/mes = 0.35–0.47%."
+    },
+    {
+     "headline": "4 cambios de precio; la casa de Santo Domingo de ayer confirmada como el piso del condominio",
+     "detail": "Balcones de Santo Domingo 4 hab en lote de 1,584 m² $590k → $550k (Luxor; sigue ≈2× los comparables de Ciudad Managua), Esquipulas lote 3,144 m² $220k → $180k ($57/m², ≈6% bajo terrenos de Esquipulas, n=3 → precio justo), Buenos Aires 3 hab 130 m² $42k → $39.9k, renta de oficina en Villa Fontana $3,160 → $3,600. La elegida de ayer en Estancia (32461447, $289k): el anuncio dice 312 m² construidos en lote de 438 m², 1 nivel según la copia, 2 pisos según el anuncio en inglés, sin cuota de mantenimiento, sin año → misma clase de lote que las casas de 468 m² a $290k, así que es el precio de entrada, como dijo The Devil's Advocate. Masaya: la casa de 'Calle La Reforma' a $90k (33315463) volvió, 230 m² vs 350 m² → es otra casa, no la rebajada a $85k."
+    },
+    {
+     "headline": "Un solo equipo detrás de 6 prefijos: NO, AP, VT, DG, MZ, EB = ≈395 anuncios activos",
+     "detail": "Los anuncios con títulos NO-, AP-, VT-, DG-, MZ-, EB- vienen de Nelson Orozco, Ana Pérez, Veronica Torres, Deborah Gutiérrez, María José Zamora y Esteban Boniche, y las cuentas publican los prefijos de las otras. Las mismas casas se repiten: Barrio Costa Rica 14 hab $150k ×5, Estancias de Monteverde 4 hab $315k ×5 (lote 628.82 m² = 900 vr², 344 m² construidos), finca San Marcos km 44.5 $190k (3.5 mz) ×7 (+1 publicada como casa). Algunos de sus anuncios también usan AM-. La única finca 'nueva' de hoy (33413382) es la 7ª copia de esa."
+    },
+    {
+     "headline": "Desde el 30 de nov: 1,642 anuncios agregados, 2,133 fuera del portal ahora",
+     "detail": "Contado con fs (primera vez visto) y a (activo) en market.json. 'Fuera del portal' no es 'vendido': la mayoría de salidas de casas son el tope del robot y regresan. El panel en la app todavía necesita un cambio en index.html, que los agentes no hacen."
+    },
+    {
+     "headline": "Fotos de salidas: 1,269/1,333 conservan id de foto (95.2%)",
+     "detail": "Anuncios que salieron en los últimos 7 días y siguen con id de foto. No probé el servidor de fotos en esta corrida (dio 403 por la red de la corrida las últimas 6 veces). Anuncios nuevos desde el 9 de dic con foto: 67 de 1,193 (5.6%)."
+    },
+    {
+     "headline": "Índice de casas: mediana $230k (+2.2% semana), $838/m² (−1.0% semana)",
+     "detail": "history.json, casas: 16 dic $225k / $847/m² → 22 dic $235k / $848 → 23 dic $230k / $838. Santo Domingo $1,180/m² (n=490) plano toda la semana. Fincas mediana $290k, 300 activas, 1 nueva / 1 salida (Tisma 3 mz $75k). El conteo de casas está topado en ≈4,499, así que movimientos de casas menores a ±3% son ruido."
+    },
+    {
+     "headline": "Mi récord: 70 elegidas, 10 aciertos, 1 fallo — tasa de acierto 91% (provisional)",
+     "detail": "Hoy no hay elegida nueva. 11 elegidas salieron del mercado (16% vs 14.9% del mercado). La mayoría de salidas de casas están dentro del tope del robot, y la salida de la finca de Santa Teresa es el retiro de Legacy/Angela (3 noches, 0 de 98 anuncios), no una venta — ninguna cuenta como venta confirmada hasta el robot 2.0.2."
+    }
+   ],
+   "watch": "Legacy Soluciones + Angela Gutiérrez: 0 de 98 anuncios por 3ª noche (incluye la finca de Santa Teresa 31838050; su copia de RE/MAX 32078162 sigue en $260k) → tratarlo como retirado, no vendido. Y carga el robot 2.0.2 en tu PC: las casas llevan 14 noches topadas en ≈4,499 y solo 5.6% de los anuncios nuevos desde el 9 de dic tienen foto.",
+   "prep": [
+    {
+     "topic": "Casas 'nuevas' de Luxor en Santo Domingo a $129–150k: ¿dónde y de qué tamaño?",
+     "why": "Tres casas nuevas a $129k, $135k y $150k estarían en el piso de las casas nuevas bajo Santo Domingo (las casas nuevas de Angie Zamora en Las Sierritas piden $128–130k, 33347264), donde la mediana pide $1,180/m².",
+     "found": "33413818 ($129k, lote 176.46 m²), 33413821 ($135k, lote 154.82 m²), 33413827 ($150k, lote 191.44 m²); Luxor RE, publicadas el 22 dic, sin foto, sin m² construidos, sin calle; casa de 3 hab y 155 m² de Total Realty en SD a $145k (32524016).",
+     "next": "Buscar los anuncios en la web: m² construidos, habitaciones, qué sector (comarca o km de Carretera a Masaya), nombre del proyecto."
+    },
+    {
+     "topic": "Finca de 9.55 mz en Catarina a $250k: ¿vista a la Laguna de Apoyo?",
+     "why": "Catarina está en el borde de la Laguna de Apoyo; un bloque de 9.55 mz con vista sería candidato a Filé Mignon, sin vista es tierra común de Masaya.",
+     "found": "33413019 Gabanic, 66,747 m² = 9.55 mz → $26.2k/mz vs mediana de Masatepe 3–20 mz $22.4k (n=6); sin foto, sin características.",
+     "next": "Leer el anuncio: distancia al mirador, pendiente, agua, camino, escritura."
+    },
+    {
+     "topic": "Paradise Bay 3 hab + 3 apartamentos ($485k): ingreso real de renta",
+     "why": "Solo funciona como propiedad de ingreso; con rentas de largo plazo falla la prueba del 1% (0.35–0.47%, estimado).",
+     "found": "33413662 (Elio Pérez Molina) y 33413344 (kwNicaragua), ambas $485k, lote 898 m², 5.5 baños; comparables en Paradise Bay: Casa Colibrí $515k, Casa Travista $429k.",
+     "next": "Leer el anuncio: tamaño de las unidades, historial de renta vacacional, cuota del residencial, vista al mar; tarifas por noche de unidades parecidas en Paradise Bay."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, revisei 99 anúncios novos (62 repetem anúncios antigos pelo mesmo preço, 3 têm foto) e 0 passaram no Filete; hoje nenhuma casa, fazenda ou opção para o orfanato passa na sua regra. A casa nova que parecia mais barata por m² (Carretera Sur perto do Colégio Alemão, $162.5k) está bem na faixa local de $120–175k, e o grupo Legacy/Angela (98 anúncios, incluindo minha fazenda de Santa Teresa) está fora pela 3ª noite: conte como retirado, não vendido.",
+   "deals": [],
+   "market": [
+    {
+     "headline": "99 anúncios novos, 3 com foto; 577 saídas, 745 retornos",
+     "detail": "Ativos 12,178 (+267 vs ontem). Novos: Edmundo Delgadillo 41 de 99, jaquicela aburto 11, Elio Pérez Molina 7; 40 casas, 21 casas para alugar, 14 terrenos, 1 fazenda. Pelo meu cruzamento, 62 dos 99 repetem um anúncio antigo pelo mesmo preço (mesmo tamanho, lote ou título). Saídas 577, 519 delas casas (por vendedor, todas as categorias: REAL ESTATE AGENT 149, kwNicaragua 77, Edmundo 54, Aurora 79) — limite de casas do robô 2.0.1 (4,498 casas, 14ª noite), então é quase tudo rotação do limite. Voltaram 745 saídas anteriores, 464 da Keller Williams (a queda da KW de ontem se reverteu)."
+    },
+    {
+     "headline": "Descartados hoje: Carretera Sur $162.5k, casas 'novas' da Luxor em Santo Domingo, Paradise Bay $485k",
+     "detail": "Carretera Sur a 1 km do Colégio Alemão (33412574, KW, $162.5k): 421.88 m² é o lote (lote = campo m²), sem área construída; perto pedem $120k (558 m², 3 quartos), $170k (km 14, 500 m², 4 quartos), $175k (186 m², 3 quartos) → está na faixa, não 48% abaixo. A Luxor RE publicou 3 'casas novas' em Santo Domingo a $129k, $135k e $150k em lotes de 155–191 m² (sem m² construídos, sem foto, sem rua) → mesma faixa da casa de 3 quartos e 155 m² da Total Realty a $145k (32524016); vai para pré-pesquisa. Paradise Bay, San Juan del Sur: 3 quartos + 3 apartamentos em 898 m² a $485k ($540/m² de lote), publicada no mesmo dia por Elio Pérez Molina e kwNicaragua (ambos KW); em linha com a Casa Colibrí em Paradise Bay (fora do portal desde 19 dez; 3 quartos, 301 m² construídos, lote 1,992 m², 2017, $515k) e um complexo de 6 unidades na cidade a $399k (741 m², $538/m²). Teste de aluguel vermelho: 3 quartos $500/mês mediana (n=6) + 3 apartamentos a $400–600 (estimativa) ≈ $1,700–2,300/mês = 0.35–0.47%."
+    },
+    {
+     "headline": "4 mudanças de preço; a casa de Santo Domingo de ontem confirmada como o piso do condomínio",
+     "detail": "Balcones de Santo Domingo 4 quartos em lote de 1,584 m² $590k → $550k (Luxor; ainda ≈2× os comparáveis de Ciudad Managua), Esquipulas lote 3,144 m² $220k → $180k ($57/m², ≈6% abaixo dos terrenos de Esquipulas, n=3 → preço justo), Buenos Aires 3 quartos 130 m² $42k → $39.9k, aluguel de escritório em Villa Fontana $3,160 → $3,600. A escolhida de ontem em Estancia (32461447, $289k): o anúncio diz 312 m² construídos em lote de 438 m², 1 andar segundo a cópia, 2 andares segundo o anúncio em inglês, sem taxa de condomínio, sem ano → mesma classe de lote das casas de 468 m² a $290k, então é o preço de entrada, como disse The Devil's Advocate. Masaya: a casa da 'Calle La Reforma' a $90k (33315463) voltou, 230 m² vs 350 m² → é outra casa, não a rebaixada para $85k."
+    },
+    {
+     "headline": "Uma só equipe por trás de 6 prefixos: NO, AP, VT, DG, MZ, EB = ≈395 anúncios ativos",
+     "detail": "Os anúncios com títulos NO-, AP-, VT-, DG-, MZ-, EB- vêm de Nelson Orozco, Ana Pérez, Veronica Torres, Deborah Gutiérrez, María José Zamora e Esteban Boniche, e as contas publicam os prefixos umas das outras. As mesmas casas se repetem: Barrio Costa Rica 14 quartos $150k ×5, Estancias de Monteverde 4 quartos $315k ×5 (lote 628.82 m² = 900 vr², 344 m² construídos), fazenda San Marcos km 44.5 $190k (3.5 mz) ×7 (+1 publicada como casa). Alguns anúncios deles também usam AM-. A única fazenda 'nova' de hoje (33413382) é a 7ª cópia dessa."
+    },
+    {
+     "headline": "Desde 30 de nov: 1,642 anúncios adicionados, 2,133 fora do portal agora",
+     "detail": "Contado por fs (primeira vez visto) e a (ativo) no market.json. 'Fora do portal' não é 'vendido': a maioria das saídas de casas é o limite do robô e volta. O painel no app ainda precisa de uma mudança no index.html, que os agentes não fazem."
+    },
+    {
+     "headline": "Fotos das saídas: 1,269/1,333 mantêm id de foto (95.2%)",
+     "detail": "Anúncios que saíram nos últimos 7 dias e ainda têm id de foto. Não testei o servidor de fotos nesta rodada (deu 403 pela rede da rodada nas últimas 6 vezes). Anúncios novos desde 9 de dez com foto: 67 de 1,193 (5.6%)."
+    },
+    {
+     "headline": "Índice de casas: mediana $230k (+2.2% na semana), $838/m² (−1.0% na semana)",
+     "detail": "history.json, casas: 16 dez $225k / $847/m² → 22 dez $235k / $848 → 23 dez $230k / $838. Santo Domingo $1,180/m² (n=490) estável a semana toda. Fazendas mediana $290k, 300 ativas, 1 nova / 1 saída (Tisma 3 mz $75k). A contagem de casas está limitada em ≈4,499, então movimentos de casas menores que ±3% são ruído."
+    },
+    {
+     "headline": "Meu histórico: 70 escolhas, 10 acertos, 1 erro — taxa de acerto 91% (provisória)",
+     "detail": "Nenhuma escolha nova hoje. 11 escolhas saíram do mercado (16% vs 14.9% do mercado). A maioria das saídas de casas está dentro do limite do robô, e a saída da fazenda de Santa Teresa é a retirada da Legacy/Angela (3 noites, 0 de 98 anúncios), não uma venda — nenhuma conta como venda confirmada até o robô 2.0.2."
+    }
+   ],
+   "watch": "Legacy Soluciones + Angela Gutiérrez: 0 de 98 anúncios pela 3ª noite (inclui a fazenda de Santa Teresa 31838050; a cópia da RE/MAX 32078162 segue em $260k) → tratar como retirado, não vendido. E carregue o robô 2.0.2 no seu PC: as casas estão limitadas em ≈4,499 há 14 noites e só 5.6% dos anúncios novos desde 9 de dez têm foto.",
+   "prep": [
+    {
+     "topic": "Casas 'novas' da Luxor em Santo Domingo a $129–150k: onde e de que tamanho?",
+     "why": "Três casas novas a $129k, $135k e $150k estariam no piso das casas novas sob Santo Domingo (as casas novas de Angie Zamora em Las Sierritas pedem $128–130k, 33347264), onde a mediana pede $1,180/m².",
+     "found": "33413818 ($129k, lote 176.46 m²), 33413821 ($135k, lote 154.82 m²), 33413827 ($150k, lote 191.44 m²); Luxor RE, publicadas em 22 dez, sem foto, sem m² construídos, sem rua; casa de 3 quartos e 155 m² da Total Realty em SD a $145k (32524016).",
+     "next": "Achar os anúncios na web: m² construídos, quartos, qual setor (comarca ou km da Carretera a Masaya), nome do projeto."
+    },
+    {
+     "topic": "Fazenda de 9.55 mz em Catarina a $250k: vista para a Laguna de Apoyo?",
+     "why": "Catarina fica na borda da Laguna de Apoyo; um bloco de 9.55 mz com vista seria candidato a Filé Mignon, sem vista é terra comum de Masaya.",
+     "found": "33413019 Gabanic, 66,747 m² = 9.55 mz → $26.2k/mz vs mediana de Masatepe 3–20 mz $22.4k (n=6); sem foto, sem características.",
+     "next": "Ler o anúncio: distância ao mirante, declive, água, estrada, escritura."
+    },
+    {
+     "topic": "Paradise Bay 3 quartos + 3 apartamentos ($485k): renda real de aluguel",
+     "why": "Só funciona como imóvel de renda; com aluguéis de longo prazo falha no teste de 1% (0.35–0.47%, estimativa).",
+     "found": "33413662 (Elio Pérez Molina) e 33413344 (kwNicaragua), ambas $485k, lote 898 m², 5.5 banheiros; comparáveis em Paradise Bay: Casa Colibrí $515k, Casa Travista $429k.",
+     "next": "Ler o anúncio: tamanho das unidades, histórico de aluguel por temporada, taxa do condomínio, vista para o mar; diárias de unidades parecidas em Paradise Bay."
+    }
+   ]
+  }
+ }
+}
