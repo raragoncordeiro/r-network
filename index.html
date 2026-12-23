@@ -371,6 +371,7 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .sw-pos{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .cf-t td{font-size:12px;padding:3px 4px}.cf-t td:nth-child(2){text-align:right}.cf-t tr.cf-ch td{background:color-mix(in srgb,#f97316 10%,transparent)}
 .cf-b{display:grid;grid-template-columns:1fr 48px;gap:6px;margin-top:6px}.cf-b button{border:none;border-radius:9px;padding:8px;font-weight:700}
+.jr-d{display:inline-block;min-width:40px;color:var(--mut);font-size:12px}
 .rn-day{border-top:1px solid var(--line);padding:8px 0}.rn-dn{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;margin:4px 0}
 .rn-f{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.7;background:var(--card,#15151c);border:1px solid var(--line);border-radius:10px;padding:8px;margin-bottom:6px}
 .ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
@@ -1023,7 +1024,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-23-2';
+  const APP_VER = '2026-12-23-3';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5218,6 +5219,7 @@ Object.assign(I18N_EXACT, {'Bot swing activado':['Swing bot on','Bot swing ativa
 'Retroceso: stop (%)':['Pullback: stop (%)','Recuo: stop (%)'],'🚀 Ruptura de máximos':['🚀 Breakout','🚀 Rompimento'],'Ruptura: máximo de N días':['Breakout: N-day high','Rompimento: máxima de N dias'],
 'Ruptura: stop móvil (× ATR)':['Breakout: trailing stop (× ATR)','Rompimento: stop móvel (× ATR)'],'Ruptura: máx. días':['Breakout: max days','Rompimento: máx. dias'],'🏁 Momentum semanal':['🏁 Weekly momentum','🏁 Momentum semanal'],'Momentum: top N':['Momentum: top N','Momentum: top N']});
 Object.assign(I18N_EXACT, {'Configs':['Configs','Configs']});
+Object.assign(I18N_EXACT, {'Diario':['Journal','Diário']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -5682,7 +5684,7 @@ async function loadSettings(){
   try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
     if (!r.ok) throw new Error(j.error || r.status); SETS = j.settings; PROFS = j.profiles || []; SETERR = null; }
   catch(e) { SETERR = e.message; }
-  if (tab === 'set' || tab === 'cfg') render();
+  if (tab === 'set' || tab === 'cfg' || tab === 'jr') render();
 }
 const T3 = (es, en, pt) => ({es, en, pt})[LG()] || es;
 const HELP3 = {'12 = 1 hora': ['12 = 1 hora', '12 = 1 hour', '12 = 1 hora'], '48 = 4 horas': ['48 = 4 horas', '48 = 4 hours', '48 = 4 horas']};
@@ -6640,6 +6642,64 @@ function bindConfigs(box){
   box.querySelectorAll('[data-pap]').forEach(b => b.onclick = ev => { ev.preventDefault(); applyProf(+b.dataset.pap); });
   box.querySelectorAll('[data-pdel]').forEach(b => b.onclick = ev => { ev.preventDefault(); delProf(b.dataset.pdel); });
 }
+
+/* ===== 📅 Journal: day by day vs QQQ, and copy that day's settings ===== */
+let JR = null, JRERR = null;
+async function loadJr(){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/journal?days=400&token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.status); JR = j; JRERR = null; } catch(e) { JRERR = e.message; }
+  if (tab === 'jr') render();
+}
+async function copyDay(i){
+  const d = JR.days[i], ch = d.settings_diff_vs_now || {};
+  if (!Object.keys(ch).length) { alert(T3('Ese día tenías los mismos ajustes que hoy.', 'That day you had the same settings as today.', 'Nesse dia você tinha os mesmos ajustes de hoje.')); return; }
+  if (!confirm(T3('¿Copiar los ajustes del ', 'Copy the settings of ', 'Copiar os ajustes de ') + d.date + '? (' + Object.keys(ch).length + T3(' cambios; lo actual queda guardado en 📋 Configs)', ' changes; current ones are saved in 📋 Configs)', ' mudanças)'))) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes: ch})});
+    const j = await r.json(); alert(j.ok ? '✅ ' + T3('Copiado. Las nuevas operaciones lo usan desde el próximo ciclo.', 'Copied. New trades use it from the next cycle.', 'Copiado. Novas operações usam a partir do próximo ciclo.') : '❌ ' + (j.errors || []).join('\n'));
+    SETS = null; JR = null; load(); } catch(e) { alert(e.message); }
+}
+async function saveDay(i){
+  const d = JR.days[i];
+  try { const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+    const r = await fetch(base + '/profiles?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({name: T3('Ajustes del ', 'Settings of ', 'Ajustes de ') + d.date, values: d.settings_diff_vs_now || {}})});
+    const j = await r.json(); alert(j.ok ? '💾 ' + T3('Guardado en 📋 Configs.', 'Saved in 📋 Configs.', 'Salvo em 📋 Configs.') : '❌'); SETS = null; } catch(e) { alert(e.message); }
+}
+function tabJournal(){
+  if (!JR && !JRERR) { loadJr(); return '<div class="tb-mu" style="padding:30px;text-align:center">…</div>'; }
+  if (JRERR && !JR) return `<div class="tb-alert" data-notr>${esc(JRERR)} — ${T3('Actualiza el servidor (rbot-intraday v19).', 'Update the server (rbot-intraday v19).', 'Atualize o servidor (rbot-intraday v19).')}</div>`;
+  const D = JR.days || [];
+  if (!D.length) return `<div class="tb-card" data-notr>${T3('Todavía no hay días con datos.', 'No days with data yet.', 'Ainda não há dias com dados.')}</div>`;
+  const me = x => x.mtm != null ? x.mtm : x.net;
+  const last = D[D.length - 1], beat = D.filter(x => x.qqq_usd != null && me(x) > x.qqq_usd).length, nq = D.filter(x => x.qqq_usd != null).length;
+  let h = `<div class="tb-card" data-notr><h3>📅 ${T3('Diario: yo vs QQQ', 'Journal: me vs QQQ', 'Diário: eu vs QQQ')}</h3>
+    <div class="rr-tiles dk-tiles"><div class="dk-tile"><small>${T3('Yo (acumulado)', 'Me (total)', 'Eu (acumulado)')}</small><b class="${cls(last.cum_me)}">${usd(last.cum_me)}</b><em>${D.length} ${T3('días', 'days', 'dias')}</em></div>
+      <div class="dk-tile"><small>QQQ ${T3('mismo capital', 'same capital', 'mesmo capital')}</small><b class="${cls(last.cum_qqq)}">${usd(last.cum_qqq)}</b><em>${T3('comprar y mantener', 'buy & hold', 'comprar e manter')}</em></div>
+      <div class="dk-tile"><small>${T3('Días que le gané', 'Days I beat it', 'Dias que ganhei')}</small><b>${beat}/${nq}</b><em>${nq ? Math.round(100 * beat / nq) : 0}%</em></div></div>`;
+  if (D.length > 1) { const ys = D.flatMap(x => [x.cum_me, x.cum_qqq]), lo = Math.min(0, ...ys), hi = Math.max(0, ...ys), X = i => 4 + i * 352 / (D.length - 1), Y = v => 6 + (hi - v) / ((hi - lo) || 1) * 110;
+    h += `<svg viewBox="0 0 360 122" style="width:100%;margin-top:8px"><line x1="0" x2="360" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>
+      <polyline points="${D.map((x, i) => `${X(i)},${Y(x.cum_qqq)}`).join(' ')}" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="3 2"/>
+      <polyline points="${D.map((x, i) => `${X(i)},${Y(x.cum_me)}`).join(' ')}" fill="none" stroke="#22c55e" stroke-width="2"/></svg><div class="tb-mu">— ${T3('yo', 'me', 'eu')} · - - QQQ</div>`; }
+  h += `</div><div class="tb-card" data-notr><h3>🗓️ ${T3('Día por día', 'Day by day', 'Dia a dia')}</h3>`;
+  h += D.map((x, i) => [x, i]).reverse().map(([x, i]) => { const m = me(x), q = x.qqq_usd, w = q == null ? null : m > q, nd = Object.keys(x.settings_diff_vs_now || {}).length;
+    return `<details class="tb-tr"><summary><span class="jr-d">${esc(x.date.slice(5))}</span> <b class="${cls(m)}">${usd(m)}</b> <span class="tb-mu">vs QQQ</span> <span class="${cls(q)}">${q == null ? '—' : usd(q)}</span>
+      <span class="tb-r">${w == null ? '' : w ? '✅' : '❌'}${nd ? ' <span class="tb-moon">⚙️ ' + nd + '</span>' : ''}</span></summary>
+      <div class="tb-mu">${x.trades} trades · ${x.wins} ${T3('ganadores', 'winners', 'vencedores')} · ${T3('costos', 'costs', 'custos')} ${usd(x.costs)} · QQQ ${pct(x.bench_pct, 2)} · ${T3('cerrado', 'closed', 'fechado')} ${usd(x.net)}</div>
+      ${x.by_bot ? `<div class="rn-chs">${Object.entries(x.by_bot).map(([k, v]) => `<span class="rn-ch">${k === 'intraday' ? '⚡' : k === 'puts' ? '🔻' : '🌊'} ${esc(k.replace('swing_', ''))}: <b class="${cls(v.net)}">${usd(v.net)}</b></span>`).join('')}</div>` : ''}
+      <div class="tb-sub">⚙️ ${T3('Ajustes de ese día', 'Settings that day', 'Ajustes desse dia')}</div>
+      ${nd ? `<table class="tb-t cf-t"><tr><th></th><th>${esc(x.date.slice(5))}</th><th>${T3('Hoy', 'Today', 'Hoje')}</th></tr>${Object.entries(x.settings_diff_vs_now).map(([k, v]) => `<tr><td>${esc(setLabel(k))}</td><td><b>${esc(fmtSet(v))}</b></td><td>${SETS && SETS[k] ? esc(fmtSet(SETS[k].value)) : ''}</td></tr>`).join('')}</table>`
+        : `<div class="tb-mu">${T3('= iguales a los de hoy', '= same as today', '= iguais aos de hoje')}</div>`}
+      ${(x.changes_that_day || []).length ? `<div class="tb-mu">${T3('Cambiaste ese día', 'Changed that day', 'Mudou nesse dia')}: ${x.changes_that_day.map(c => `${esc(c.ts)} ${esc(c.key.split('.')[1])} ${esc(c.old)}→${esc(c.new)}`).join(' · ')}</div>` : ''}
+      <div class="cf-b" style="grid-template-columns:1fr 1fr"><button class="tb-yes" data-jcopy="${i}" ${nd ? '' : 'disabled'}>📋 ${T3('Copiar ajustes', 'Copy settings', 'Copiar ajustes')}</button><button class="tb-no" data-jsave="${i}">💾 ${T3('Guardar en Configs', 'Save to Configs', 'Salvar em Configs')}</button></div></details>`; }).join('');
+  h += `<div class="tb-mu" style="margin-top:6px">${T3('Resultado del día = cambio del capital (incluye posiciones abiertas). QQQ = lo que habría hecho el mismo capital en QQQ. Los ajustes de cada día se reconstruyen del historial de cambios (los de antes de la v4 no existen).', 'Day result = change in equity (includes open positions). QQQ = what the same capital would have made in QQQ. Each day’s settings are rebuilt from the change history.', 'Resultado do dia = variação do capital. QQQ = o que o mesmo capital teria feito no QQQ.')}</div></div>`;
+  return h;
+}
+function bindJournal(box){
+  box.querySelectorAll('[data-jcopy]').forEach(b => b.onclick = ev => { ev.preventDefault(); copyDay(+b.dataset.jcopy); });
+  box.querySelectorAll('[data-jsave]').forEach(b => b.onclick = ev => { ev.preventDefault(); saveDay(+b.dataset.jsave); });
+  if (!SETS && !SETERR) loadSettings();
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -6655,7 +6715,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['swing', '🌊', 'Swing'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
+  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['swing', '🌊', 'Swing'], ['jr', '📅', 'Diario'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -6666,7 +6726,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'jr' ? tabJournal() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
@@ -6676,6 +6736,7 @@ function render(){
   if (tab === 'set' && SETS) bindSet2(box);
   if (tab === 'rr' && S) bindRerun(box);
   if (tab === 'fin') bindFin(box);
+  if (tab === 'jr' && JR) bindJournal(box);
   if (tab === 'cfg' && SETS) bindConfigs(box);
   if (tab === 'swing' && S) bindSwing(box);
   if (tab === 'run' && S) bindRunner(box);
