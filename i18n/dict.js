@@ -446,3 +446,5 @@ Object.assign(I18N_EXACT, {'Bot swing activado':['Swing bot on','Bot swing ativa
 'Ruptura: stop móvil (× ATR)':['Breakout: trailing stop (× ATR)','Rompimento: stop móvel (× ATR)'],'Ruptura: máx. días':['Breakout: max days','Rompimento: máx. dias'],'🏁 Momentum semanal':['🏁 Weekly momentum','🏁 Momentum semanal'],'Momentum: top N':['Momentum: top N','Momentum: top N']});
 Object.assign(I18N_EXACT, {'Configs':['Configs','Configs']});
 Object.assign(I18N_EXACT, {'Diario':['Journal','Diário']});
+
+Object.assign(I18N_EXACT, {'R∞ Sanidad':['R∞ Herd Health','R∞ Sanidade'],'Sanidad':['Herd Health','Sanidade'],'Vacunas, desparasitar y crecimiento · calendario del año':['Vaccines, deworming and growth · year calendar','Vacinas, vermífugo e crescimento · calendário do ano']});
