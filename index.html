@@ -366,6 +366,9 @@ b.low,.g-t.low{color:#22c55e;fill:#22c55e}b.mid,.g-t.mid{color:#eab308;fill:#eab
 .rn-chs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}.rn-ch{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:2px 6px}
 .rn-ap{width:100%;border:none;border-radius:10px;padding:9px;font-weight:700;margin-top:4px}
 .rn-fr{display:grid;grid-template-columns:46px 1fr 70px 56px;gap:6px;align-items:center;font-size:12px;margin:5px 0}.rn-fr b{text-align:right}
+.sw-bots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}.sw-bots button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:10px;padding:9px 4px;font-weight:700;font-size:12.5px}
+.sw-bots button small{display:block;font-size:10px;color:var(--mut);font-weight:600}.sw-bots button.on{border-color:#22c55e;background:color-mix(in srgb,#22c55e 15%,transparent)}.sw-bots button.on small{color:#22c55e}
+.sw-pos{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .rn-day{border-top:1px solid var(--line);padding:8px 0}.rn-dn{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;margin:4px 0}
 .rn-f{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.7;background:var(--card,#15151c);border:1px solid var(--line);border-radius:10px;padding:8px;margin-bottom:6px}
 .ck-warn{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ef4444 18%,transparent);color:#fca5a5;font-size:12.5px;font-weight:600}
@@ -1018,7 +1021,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-22-5';
+  const APP_VER = '2026-12-23-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5207,6 +5210,11 @@ Object.assign(I18N_EXACT, {
 Object.assign(I18N_EXACT, {'Mantener de un día a otro':['Hold overnight','Manter de um dia para outro'],'Apagado = vende todo antes del cierre':['Off = sells everything before the close','Desligado = vende tudo antes do fechamento'],
 'Máx. días manteniendo':['Max days holding','Máx. dias mantendo'],'Días hábiles; luego vende al cierre':['Trading days; then sells at the close','Dias úteis; depois vende no fechamento'],'Ninguna.':['None.','Nenhuma.']});
 Object.assign(I18N_EXACT, {'Finanzas':['Financials','Finanças']});
+Object.assign(I18N_EXACT, {'Bot swing activado':['Swing bot on','Bot swing ativado'],'Mantiene acciones 2+ días':['Holds stocks 2+ days','Mantém ações 2+ dias'],'Capital para swing (%)':['Capital for swing (%)','Capital para swing (%)'],
+'Máx. posiciones swing':['Max swing positions','Máx. posições swing'],'Tamaño por posición (% del capital swing)':['Size per position (% of swing capital)','Tamanho por posição (% do capital swing)'],
+'📉↗ Retroceso (RSI-2)':['📉↗ Pullback (RSI-2)','📉↗ Recuo (RSI-2)'],'RSI-2 para entrar (menor que)':['RSI-2 to enter (below)','RSI-2 para entrar (abaixo de)'],'Retroceso: máx. días':['Pullback: max days','Recuo: máx. dias'],
+'Retroceso: stop (%)':['Pullback: stop (%)','Recuo: stop (%)'],'🚀 Ruptura de máximos':['🚀 Breakout','🚀 Rompimento'],'Ruptura: máximo de N días':['Breakout: N-day high','Rompimento: máxima de N dias'],
+'Ruptura: stop móvil (× ATR)':['Breakout: trailing stop (× ATR)','Rompimento: stop móvel (× ATR)'],'Ruptura: máx. días':['Breakout: max days','Rompimento: máx. dias'],'🏁 Momentum semanal':['🏁 Weekly momentum','🏁 Momentum semanal'],'Momentum: top N':['Momentum: top N','Momentum: top N']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -5380,7 +5388,7 @@ function tabHoy(){
     ${kpi('Acierto hoy', st.win_rate_pct == null ? '—' : st.win_rate_pct + '%')}${kpi('Caída máx. hoy', S.today.day_max_drawdown_pct == null ? '—' : num(S.today.day_max_drawdown_pct) + '%')}</div>`;
   h = nightBanner() + h;
   h += `<div class="tb-card"><h3>📌 Posiciones abiertas (${P.length})${P.length > 1 ? `<button class="tb-sell all" data-sellall="1" data-notr>🖐 ${T3('Vender todo', 'Sell all', 'Vender tudo')}</button>` : ''}</h3>${P.length ? P.map(p => `<details class="tb-tr"><summary><span class="tb-tag ${p.side}">${sideTxt(p.side)}</span> <b>${esc(p.sym)}</b> ${p.qty} @ ${num(p.entry_price)}
-      ${p.days_held >= 1 ? `<span class="tb-moon" data-notr>🌙 ${p.days_held}${T3(' día', ' day', ' dia')}${p.days_held > 1 ? 's' : ''}</span>` : ''}
+      ${p.bot === 'swing' ? `<span class="tb-moon" data-notr>🌊</span>` : ''}${p.days_held >= 1 ? `<span class="tb-moon" data-notr>🌙 ${p.days_held}${T3(' día', ' day', ' dia')}${p.days_held > 1 ? 's' : ''}</span>` : ''}
       <span class="tb-r ${cls(p.unrealized)}">${usd(p.unrealized, 2)}</span></summary><div class="tb-why"><b>Por qué:</b> ${esc(SIG[p.signal] || p.signal)} — ${esc(why(p.why))}<br>
       <b>Stop</b> ${num(p.stop)}${p.target ? ' · <b>objetivo</b> ' + num(p.target) : ''} · precio ${num(p.price)}<br><b>Funciones:</b> ${esc(p.functions || '')}<br>
       <small class="tb-mu" data-notr>${T3('Abierta', 'Opened', 'Aberta')} ${esc((p.entry_ts || '').slice(5, 16).replace('T', ' '))}</small></div>
@@ -5609,6 +5617,10 @@ const SETG = [
     ['risk.max_short_usd', 'Tope total de cortos ($)', ''], ['risk.max_correlated_pct', 'Máx. correlacionado (%)', ''], ['risk.max_book_es_pct', 'ES máx. del libro (%)', ''],
     ['risk.daily_loss_limit_pct', 'Pérdida diaria máx. (%)', ''], ['risk.allow_shorts', 'Permitir cortos', '']]],
   ['Tickers', [['tickers.symbols', '🔵 Blue chips', 'Separados por coma'], ['strategy.exclude', 'Excluir tickers', 'Separados por coma']]],
+  ['🌊 Swing', [['swing.enabled', 'Bot swing activado', 'Mantiene acciones 2+ días'], ['swing.capital_pct', 'Capital para swing (%)', ''], ['swing.max_positions', 'Máx. posiciones swing', ''],
+    ['swing.position_pct', 'Tamaño por posición (% del capital swing)', ''], ['swing.pullback', '📉↗ Retroceso (RSI-2)', ''], ['swing.pb_rsi_entry', 'RSI-2 para entrar (menor que)', ''],
+    ['swing.pb_max_hold', 'Retroceso: máx. días', ''], ['swing.pb_stop_pct', 'Retroceso: stop (%)', ''], ['swing.breakout', '🚀 Ruptura de máximos', ''], ['swing.bo_n_high', 'Ruptura: máximo de N días', ''],
+    ['swing.bo_trail_atr', 'Ruptura: stop móvil (× ATR)', ''], ['swing.bo_max_hold', 'Ruptura: máx. días', ''], ['swing.momentum', '🏁 Momentum semanal', ''], ['swing.mo_top_n', 'Momentum: top N', '']]],
   ['🧠 Cerebro', [['brain.enabled', 'Cerebro activado', 'Regresión logística + valor esperado después de costos'], ['brain.mode', 'Cómo decide', ''],
     ['brain.min_ev', 'EV mínimo (ATR)', 'Ganancia esperada mínima después de costos'], ['brain.target_accept', 'Señales aceptadas (objetivo)', 'Umbral adaptativo: % de señales que deja pasar'],
     ['brain.eta', 'Velocidad del umbral', ''], ['brain.kelly', 'Tamaño por Kelly', 'f = k·μ/σ²'], ['brain.kelly_frac', 'Fracción de Kelly', '0.5 = medio Kelly']]],
@@ -6018,7 +6030,7 @@ function tabDesk(){
 /* ===== ⚙️ Settings v2: compact cockpit — sliders, live risk score, auto quick-test with % ===== */
 const GCHIP = {'Señal de tendencia': ['📈', 'Tendencia', 'Trend', 'Tendência'], 'Señal de rebote': ['↩️', 'Rebote', 'Bounce', 'Repique'], 'Salidas': ['🚪', 'Salidas', 'Exits', 'Saídas'],
   'Filtros': ['🕘', 'Filtros', 'Filters', 'Filtros'], 'Riesgo': ['🛡️', 'Riesgo', 'Risk', 'Risco'], 'Tickers': ['🔵', 'Tickers', 'Tickers', 'Tickers'],
-  '🧠 Cerebro': ['🧠', 'Cerebro', 'Brain', 'Cérebro'],   '🔻 Puts': ['🔻', 'Puts', 'Puts', 'Puts'], '🌐 Universo (🔴 Nasdaq-100 + Russell 2000)': ['🌐', 'Universo', 'Universe', 'Universo']};
+  '🌊 Swing': ['🌊', 'Swing', 'Swing', 'Swing'],   '🧠 Cerebro': ['🧠', 'Cerebro', 'Brain', 'Cérebro'],   '🔻 Puts': ['🔻', 'Puts', 'Puts', 'Puts'], '🌐 Universo (🔴 Nasdaq-100 + Russell 2000)': ['🌐', 'Universo', 'Universe', 'Universo']};
 let SGRP = (() => { try { return localStorage.getItem('tb.sgrp') || 'Señal de tendencia'; } catch(e) { return 'Señal de tendencia'; } })();
 let AUTOT = (() => { try { return localStorage.getItem('tb.autot') !== '0'; } catch(e) { return true; } })();
 let TTIMER = null, TPOLL = null, LASTTEST = '';
@@ -6030,6 +6042,8 @@ const ORIG = {'strategy.ema_fast': 12, 'strategy.ema_slow': 48, 'strategy.trend_
   'risk.risk_per_trade_pct': 0.25, 'risk.max_position_pct': 10.0, 'risk.max_gross_pct': 60.0, 'risk.max_short_usd': 5000.0, 'risk.max_correlated_pct': 25.0,
   'risk.max_book_es_pct': 1.5, 'risk.daily_loss_limit_pct': 1.0, 'risk.allow_shorts': true,
   'schedule.hold_overnight': false, 'schedule.max_hold_days': 5,
+  'swing.enabled': false, 'swing.capital_pct': 50.0, 'swing.max_positions': 20, 'swing.position_pct': 5.0, 'swing.pullback': true, 'swing.breakout': true, 'swing.momentum': false,
+  'swing.pb_rsi_entry': 10.0, 'swing.pb_max_hold': 10, 'swing.pb_stop_pct': 8.0, 'swing.bo_n_high': 50, 'swing.bo_trail_atr': 3.0, 'swing.bo_max_hold': 60, 'swing.mo_top_n': 10,
   'brain.enabled': false, 'brain.mode': 'filter', 'brain.min_ev': 0.0, 'brain.target_accept': 0.25, 'brain.eta': 0.02, 'brain.kelly': true, 'brain.kelly_frac': 0.5,
   'puts.enabled': false, 'puts.risk_pct': 0.5, 'puts.max_positions': 5, 'puts.max_total_pct': 3.0, 'puts.target_delta': 0.4, 'puts.dte_min': 21, 'puts.dte_max': 45,
   'puts.stop_pct': 50.0, 'puts.target_pct': 100.0, 'puts.exit_dte': 7, 'puts.max_hold_days': 15, 'puts.rsi_min': 30.0, 'puts.market_filter': true,
@@ -6340,6 +6354,12 @@ function tabFin(){
   h += `<div class="tb-sub">${T3('De bruto a lo que te queda', 'From gross to what you keep', 'Do bruto ao que fica')}</div>${bar(T3('Bruto', 'Gross', 'Bruto'), gross, gross >= 0 ? 'up' : 'dn')}${bar('− ' + T3('Costos', 'Costs', 'Custos'), -costs, 'dn')}${bar('− ' + T3('Impuestos', 'Taxes', 'Impostos'), -tax, 'dn')}${bar('= ' + T3('Te queda', 'You keep', 'Fica'), after, after >= 0 ? 'up' : 'dn')}`;
   if (n) h += `<div class="tb-mu" style="margin-top:6px">${T3('Cada trade ganó en promedio', 'Each trade made on average', 'Cada trade ganhou em média')} <b>${usd(gross / n, 2)}</b> ${T3('antes de costos y costó', 'before costs and cost', 'antes de custos e custou')} <b>${usd(costs / n, 2)}</b>. ${gross / n > costs / n ? T3('La ventaja cubre los costos.', 'The edge covers the costs.', 'A vantagem cobre os custos.') : T3('Los costos se comen la ventaja: más trades = más pérdida.', 'Costs eat the edge: more trades = more loss.', 'Os custos comem a vantagem: mais trades = mais perda.')}</div>`;
   h += `</div>`;
+  const BB = {};
+  D.forEach(d => Object.entries(d.by_bot || {}).forEach(([k, v]) => { const x = BB[k] = BB[k] || {n: 0, net: 0, costs: 0, gross: 0}; x.n += v.n; x.net += v.net; x.costs += v.costs; x.gross += v.gross; }));
+  if (Object.keys(BB).length) { const nm = k => k === 'intraday' ? '⚡ ' + T3('Intradía', 'Intraday', 'Intraday') : k === 'puts' ? '🔻 Puts' : '🌊 ' + swName(k.replace('swing_', ''));
+    h += `<div class="tb-card" data-notr><h3>🤖 ${T3('Por bot', 'By bot', 'Por bot')}</h3><table class="tb-t"><tr><th></th><th>#</th><th>${T3('Bruto', 'Gross', 'Bruto')}</th><th>${T3('Costos', 'Costs', 'Custos')}</th><th>${T3('Neto', 'Net', 'Líq.')}</th><th>${T3('Queda', 'Keep', 'Fica')}</th></tr>${Object.entries(BB).sort((a, b) => b[1].net - a[1].net).map(([k, v]) =>
+      `<tr><td>${nm(k)}</td><td>${v.n}</td><td class="${cls(v.gross)}">${usd(v.gross)}</td><td class="tb-dn">${usd(-v.costs)}</td><td class="${cls(v.net)}">${usd(v.net)}</td><td class="${cls(v.net - Math.max(v.net, 0) * rate)}"><b>${usd(v.net - Math.max(v.net, 0) * rate)}</b></td></tr>`).join('')}</table>
+      <div class="tb-mu">${T3('Apaga el bot que pierde dinero; dale más capital al que gana.', 'Turn off the bot that loses money; give more capital to the one that wins.', 'Desligue o bot que perde; dê mais capital ao que ganha.')}</div></div>`; }
   // per day
   if (D.length) h += `<div class="tb-card" data-notr><h3>📅 ${T3('Por día', 'By day', 'Por dia')}</h3><div style="overflow-x:auto"><table class="tb-t fin-t"><tr><th>${T3('Día', 'Day', 'Dia')}</th><th>#</th><th>${T3('Bruto', 'Gross', 'Bruto')}</th><th>${T3('Costos', 'Costs', 'Custos')}</th><th>${T3('Neto', 'Net', 'Líq.')}</th><th>${T3('Imp.', 'Tax', 'Imp.')}</th><th>${T3('Queda', 'Keep', 'Fica')}</th><th>QQQ</th><th></th></tr>
     ${D.slice().reverse().map(d => { const g = d.gross + d.puts_net + d.puts_costs, c = d.costs + d.puts_costs, nt = d.net + d.puts_net, tx = Math.max(nt, 0) * rate, k = nt - tx, q = d.bench_pct != null && d.equity ? d.equity * d.bench_pct / 100 : null;
@@ -6496,6 +6516,73 @@ function bindRunner(box){
   box.querySelectorAll('[data-runap]').forEach(b => b.onclick = ev => { ev.preventDefault(); applyRun(RUNAPPLY[b.dataset.runap], b.textContent.replace('✅', '').trim()); });
   if (S.runner && S.runner.status === 'running') { pollRunner(); tickRunner(); }
 }
+
+/* ===== 🌊 Swing bot ===== */
+function swName(k){ const n = {pullback: ['📉↗', T3('Retroceso', 'Pullback', 'Recuo')], breakout: ['🚀', T3('Ruptura', 'Breakout', 'Rompimento')], momentum: ['🏁', 'Momentum']}[k] || ['•', k]; return n[0] + ' ' + n[1]; }
+async function runSwingBT(){
+  if (!confirm(T3('¿Correr el backtest swing de ~10 años? La primera vez baja velas diarias de ~100 acciones (5–15 min).', 'Run the ~10-year swing backtest? The first time it downloads daily bars for ~100 stocks (5–15 min).', 'Rodar o backtest swing de ~10 anos? Na primeira vez baixa velas diárias de ~100 ações (5–15 min).'))) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/swingbt?token=' + encodeURIComponent(c.token), {method: 'POST'}); const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); load(); } catch(e) { alert(e.message); }
+}
+async function swingSet(changes, msg){
+  if (msg && !confirm(msg)) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes})});
+    const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); SETS = null; load(); } catch(e) { alert(e.message); }
+}
+function tabSwing(){
+  const W = S.swing || {};
+  if (W.error || !W.params) return `<div class="tb-alert" data-notr>${esc(W.error || '')} ${T3('Actualiza el servidor (rbot-intraday v17) para usar el bot swing.', 'Update the server (rbot-intraday v17) to use the swing bot.', 'Atualize o servidor (rbot-intraday v17) para usar o bot swing.')}</div>`;
+  const P = W.params, on = P.enabled, B = W.backtest || {}, R = B.result;
+  let h = `<div class="tb-card" data-notr><h3>🌊 ${T3('Bot swing (2+ días)', 'Swing bot (2+ days)', 'Bot swing (2+ dias)')}</h3>
+    <div class="tb-mu">${T3('Mantiene acciones de 2 días a semanas con velas diarias. Decide una vez al día ~12 min antes del cierre. Cada movimiento es ~10× más grande que en 5 min, así que los costos pesan mucho menos.', 'Holds stocks from 2 days to weeks on daily bars. Decides once a day ~12 min before the close. Each move is ~10× bigger than on 5 min, so costs weigh much less.', 'Mantém ações de 2 dias a semanas com velas diárias. Decide uma vez por dia ~12 min antes do fechamento.')}</div>
+    <div class="tb-rd-all ${on ? 'ok' : 'no'}">${on ? '🟢 ' + T3('Activado', 'On', 'Ativado') : '⚪ ' + T3('Apagado', 'Off', 'Desligado')} · ${num(P.capital_pct, 0)}% ${T3('del capital', 'of capital', 'do capital')} · ${T3('máx.', 'max', 'máx.')} ${P.max_positions} ${T3('posiciones', 'positions', 'posições')} · ${num(P.position_pct, 0)}% ${T3('c/u', 'each', 'cada')}</div>
+    <div class="sw-bots">${['pullback', 'breakout', 'momentum'].map(k => `<button data-swbot="${k}" class="${P[k] ? 'on' : ''}">${swName(k)}<small>${P[k] ? 'ON' : 'OFF'}</small></button>`).join('')}</div>
+    <button class="${on ? 'tb-no' : 'tb-yes'}" id="swTog" style="width:100%;padding:11px;border-radius:10px;border:none;font-weight:700;margin-top:8px">${on ? T3('Apagar bot swing', 'Turn swing bot off', 'Desligar bot swing') : T3('Activar bot swing', 'Turn swing bot on', 'Ativar bot swing')}</button>
+    ${!on && !(R) ? `<div class="tb-mu" style="margin-top:6px">${T3('Recomendado: corre primero el backtest de 10 años.', 'Recommended: run the 10-year backtest first.', 'Recomendado: rode primeiro o backtest de 10 anos.')}</div>` : ''}
+    <div class="tb-mu" style="margin-top:6px">${T3('Ajustes finos en ⚙️ Ajustes → 🌊 Swing.', 'Fine settings in ⚙️ Settings → 🌊 Swing.', 'Ajustes finos em ⚙️ Ajustes → 🌊 Swing.')}</div></div>`;
+  const O = W.open || [];
+  h += `<div class="tb-card" data-notr><h3>📂 ${T3('Posiciones swing', 'Swing positions', 'Posições swing')} (${O.length})</h3>${O.length ? O.map(r => `<div class="tb-li sw-pos"><div><b>${esc(r.sym)}</b> ${swName(r.strategy)} <span class="tb-moon">🌙 ${r.days_held}d</span><br>
+      <small class="tb-mu">${r.qty} @ ${num(r.entry_price)} · stop ${num(r.stop)} · ${T3('ahora', 'now', 'agora')} ${r.price != null ? num(r.price) : '—'}</small></div>
+      <div style="text-align:right"><b class="${cls(r.unrealized)}">${usd(r.unrealized)}</b><br>${r.selling ? `<small class="tb-mu">⏳</small>` : `<button class="tb-sell sm" data-sell="${esc(r.sym)}">🖐 ${T3('Vender', 'Sell', 'Vender')}</button>`}</div></div>`).join('') : `<div class="tb-mu">${T3('Ninguna.', 'None.', 'Nenhuma.')}</div>`}
+    ${W.last ? `<div class="tb-mu" style="margin-top:6px">${T3('Última decisión', 'Last decision', 'Última decisão')}: ${esc((W.last.ts || '').slice(5, 16).replace('T', ' '))} · ${W.last.with_data}/${W.last.universe} ${T3('acciones revisadas', 'stocks checked', 'ações revisadas')} · ${(W.last.entries || []).length} ${T3('compras', 'buys', 'compras')} · ${(W.last.exits || []).length} ${T3('ventas', 'sells', 'vendas')}</div>` : ''}</div>`;
+  h += `<div class="tb-card" data-notr><h3>🧪 ${T3('Backtest ~10 años', '~10-year backtest', 'Backtest ~10 anos')}</h3>`;
+  if (B.status === 'running') h += `<div class="ck-run"><div class="ck-pct">${B.pct || 0}%</div><div class="ck-bar"><i style="width:${B.pct || 0}%"></i></div><small>${esc(B.step || '')}…</small></div>`;
+  if (B.status === 'error') h += `<div class="tb-alert">${esc(B.error)}</div>`;
+  if (R && R.all) { const A = R.all, beat = A.cagr_pct > (A.bench_cagr_pct || 0);
+    const tile = (l, v, c = '', sub = '') => `<div class="dk-tile"><small>${l}</small><b class="${c}">${v}</b>${sub ? `<em>${sub}</em>` : ''}</div>`;
+    h += `<div class="tb-rd-all ${beat && A.sharpe_annual >= (A.bench_sharpe || 0) ? 'ok' : 'no'}">${beat ? (A.sharpe_annual >= (A.bench_sharpe || 0) ? '✅ ' + T3('Le gana a QQQ en retorno y en riesgo', 'Beats QQQ on return and risk', 'Ganha do QQQ em retorno e risco') : '🟡 ' + T3('Más retorno que QQQ pero con más riesgo', 'More return than QQQ but more risk', 'Mais retorno que QQQ mas mais risco')) : '❌ ' + T3('No le gana a QQQ', 'Does not beat QQQ', 'Não ganha do QQQ')}</div>
+      <div class="tb-mu">${esc(A.from)} → ${esc(A.to)} · ${R.universe} ${T3('acciones', 'stocks', 'ações')} · ${T3('como si todo el capital fuera al swing', 'as if all capital went to swing', 'como se todo o capital fosse ao swing')}</div>
+      <div class="rr-tiles dk-tiles" style="margin-top:6px">${tile(T3('Retorno anual', 'Annual return', 'Retorno anual'), pct(A.cagr_pct, 1), cls(A.cagr_pct), 'QQQ ' + pct(A.bench_cagr_pct, 1))}
+        ${tile('Sharpe', num(A.sharpe_annual), '', 'QQQ ' + num(A.bench_sharpe))}${tile(T3('Caída máx.', 'Max drawdown', 'Queda máx.'), num(A.max_drawdown_pct, 1) + '%', '', 'QQQ ' + num(A.bench_max_drawdown_pct, 1) + '%')}
+        ${tile('Trades', A.trades.toLocaleString(), '', `${num(A.trades_per_day, 1)}/${T3('día', 'day', 'dia')} · ${num(A.avg_days, 0)}d ${T3('prom.', 'avg', 'méd.')}`)}${tile(T3('Acierto', 'Win rate', 'Acerto'), num(A.win_rate_pct, 0) + '%', '', usd(A.avg_trade) + '/tr')}
+        ${tile(T3('Posiciones', 'Positions', 'Posições'), num(A.avg_positions, 0), '', T3('promedio a la vez', 'avg at once', 'média ao mesmo tempo'))}</div>`;
+    if ((R.curve || []).length > 2) { const C = R.curve, ys = C.flatMap(c => [c[1], c[2]]), lo = Math.min(...ys), hi = Math.max(...ys), X = i => 4 + i * 352 / (C.length - 1), Y = v => 6 + (Math.log(hi) - Math.log(v)) / ((Math.log(hi) - Math.log(lo)) || 1) * 120;
+      h += `<svg viewBox="0 0 360 132" style="width:100%;margin-top:8px"><polyline points="${C.map((c, i) => `${X(i)},${Y(c[2])}`).join(' ')}" fill="none" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 2"/>
+        <polyline points="${C.map((c, i) => `${X(i)},${Y(c[1])}`).join(' ')}" fill="none" stroke="#22c55e" stroke-width="1.8"/></svg><div class="tb-mu">— 🌊 swing · - - QQQ (${T3('escala log', 'log scale', 'escala log')})</div>`; }
+    const BS = R.by_strategy || {};
+    h += `<div class="tb-sub">🤖 ${T3('Por bot', 'By bot', 'Por bot')}</div>${Object.entries(BS).map(([k, v]) => `<div class="tb-li"><b>${swName(k)}</b> · ${v.trades} tr · ${num(v.win_rate_pct, 0)}% · ${usd(v.avg_trade)}/tr · ${num(v.avg_days, 0)}d · <b class="${cls(v.net)}">${usd(v.net)}</b></div>`).join('')}`;
+    h += `<div class="tb-sub">📅 ${T3('Por año', 'By year', 'Por ano')}</div><table class="tb-t"><tr><th></th><th>🌊</th><th>QQQ</th><th>tr</th></tr>${(R.by_year || []).map(y => `<tr><td>${y.year}</td><td class="${cls(y.pct)}">${pct(y.pct, 1)}</td><td class="${cls(y.bench_pct)}">${pct(y.bench_pct, 1)}</td><td>${y.trades}</td></tr>`).join('')}</table>`;
+    const Q = R.search;
+    if (Q && Q.base_test) h += `<div class="tb-sub">🔎 ${T3('Búsqueda honesta', 'Honest search', 'Busca honesta')} (${T3('elige con 2015–2021, prueba con', 'picks on 2015–2021, tests on', 'escolhe com 2015–2021, testa com')} ${esc(Q.split.slice(0, 4))}→)</div>
+      <table class="tb-t"><tr><th></th><th>2015–21</th><th>${esc(Q.split.slice(0, 4))}→</th></tr><tr><td>${T3('Actual', 'Current', 'Atual')}</td><td>${pct(Q.base_train.cagr_pct, 1)}</td><td>${pct(Q.base_test.cagr_pct, 1)}</td></tr>
+      <tr><td>${T3('Mejor', 'Best', 'Melhor')}</td><td>${pct(Q.best_train.cagr_pct, 1)}</td><td class="${cls(Q.best_test.cagr_pct - Q.base_test.cagr_pct)}"><b>${pct(Q.best_test.cagr_pct, 1)}</b></td></tr></table>
+      ${Object.keys(Q.best_changes || {}).length ? `<div class="rn-chs">${Object.entries(Q.best_changes).map(([k, v]) => `<span class="rn-ch">${esc(k.split('.')[1])}: <b>${esc(v)}</b></span>`).join('')}</div>
+      <button class="${Q.recommended ? 'tb-yes' : 'tb-no'} rn-ap" id="swApplyBest">${Q.recommended ? '✅ ' : ''}${T3('Aplicar mejor', 'Apply best', 'Aplicar melhor')}${Q.recommended ? '' : ' (' + T3('no ganó en la prueba', 'did not win the test', 'não ganhou no teste') + ')'}</button>` : `<div class="tb-mu">${T3('Tu configuración ya es la mejor de las probadas.', 'Your settings are already the best tested.', 'Sua configuração já é a melhor testada.')}</div>`}`;
+    h += `<div class="tb-mu" style="margin-top:6px">${T3('Ojo: usa la lista de acciones de HOY (sesgo de supervivencia: las que quebraron no están), así que la realidad suele ser algo peor.', 'Note: uses TODAY\'s stock list (survivorship bias: the ones that failed are missing), so reality is usually somewhat worse.', 'Atenção: usa a lista de ações de HOJE (viés de sobrevivência).')}</div>`; }
+  else if (B.status !== 'running') h += `<div class="tb-mu">${T3('Todavía no se ha corrido.', 'Not run yet.', 'Ainda não rodou.')}</div>`;
+  h += `<button class="tb-no" id="swBT" style="width:100%;margin-top:8px;padding:11px;border-radius:10px;border:none;font-weight:700" ${B.status === 'running' ? 'disabled' : ''}>🧪 ${T3('Correr backtest de 10 años', 'Run 10-year backtest', 'Rodar backtest de 10 anos')}</button></div>`;
+  const C = W.closed || [];
+  if (C.length) h += `<details class="tb-card" data-notr><summary><b>🕘 ${T3('Historial swing', 'Swing history', 'Histórico swing')} (${C.length})</b></summary>${C.map(r => `<div class="tb-li"><small class="tb-mu">${esc((r.exit_ts || '').slice(5, 10))}</small> <b>${esc(r.sym)}</b> ${swName(r.strategy)} · ${num(r.entry_price)}→${num(r.exit_price)} · <b class="${cls(r.net_pnl)}">${usd(r.net_pnl)}</b> <small class="tb-mu">${esc(r.exit_reason)}</small></div>`).join('')}</details>`;
+  return h;
+}
+function bindSwing(box){
+  if ($('swTog')) $('swTog').onclick = () => { const on = !(S.swing.params.enabled); swingSet({'swing.enabled': on}, on ? T3('¿Activar el bot swing? Va a comprar acciones (paper) para mantenerlas días.', 'Turn the swing bot on? It will buy stocks (paper) to hold for days.', 'Ativar o bot swing?') : null); };
+  box.querySelectorAll('[data-swbot]').forEach(b => b.onclick = () => { const k = b.dataset.swbot; swingSet({['swing.' + k]: !S.swing.params[k]}); });
+  if ($('swBT')) $('swBT').onclick = runSwingBT;
+  if ($('swApplyBest')) $('swApplyBest').onclick = () => swingSet(S.swing.backtest.result.search.best_changes, T3('¿Aplicar los ajustes de la mejor combinación?', 'Apply the best combination\'s settings?', 'Aplicar os ajustes da melhor combinação?'));
+  const B = S.swing && S.swing.backtest; if (B && B.status === 'running') { clearTimeout(window.swP); window.swP = setTimeout(load, 8000); }
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -6511,7 +6598,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
+  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['swing', '🌊', 'Swing'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -6522,7 +6609,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
@@ -6532,6 +6619,7 @@ function render(){
   if (tab === 'set' && SETS) bindSet2(box);
   if (tab === 'rr' && S) bindRerun(box);
   if (tab === 'fin') bindFin(box);
+  if (tab === 'swing' && S) bindSwing(box);
   if (tab === 'run' && S) bindRunner(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
   box.querySelectorAll('[data-sell]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({sym: el.dataset.sell}, el.dataset.sell); });

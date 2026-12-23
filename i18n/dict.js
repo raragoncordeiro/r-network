@@ -439,3 +439,8 @@ Object.assign(I18N_EXACT, {
 Object.assign(I18N_EXACT, {'Mantener de un día a otro':['Hold overnight','Manter de um dia para outro'],'Apagado = vende todo antes del cierre':['Off = sells everything before the close','Desligado = vende tudo antes do fechamento'],
 'Máx. días manteniendo':['Max days holding','Máx. dias mantendo'],'Días hábiles; luego vende al cierre':['Trading days; then sells at the close','Dias úteis; depois vende no fechamento'],'Ninguna.':['None.','Nenhuma.']});
 Object.assign(I18N_EXACT, {'Finanzas':['Financials','Finanças']});
+Object.assign(I18N_EXACT, {'Bot swing activado':['Swing bot on','Bot swing ativado'],'Mantiene acciones 2+ días':['Holds stocks 2+ days','Mantém ações 2+ dias'],'Capital para swing (%)':['Capital for swing (%)','Capital para swing (%)'],
+'Máx. posiciones swing':['Max swing positions','Máx. posições swing'],'Tamaño por posición (% del capital swing)':['Size per position (% of swing capital)','Tamanho por posição (% do capital swing)'],
+'📉↗ Retroceso (RSI-2)':['📉↗ Pullback (RSI-2)','📉↗ Recuo (RSI-2)'],'RSI-2 para entrar (menor que)':['RSI-2 to enter (below)','RSI-2 para entrar (abaixo de)'],'Retroceso: máx. días':['Pullback: max days','Recuo: máx. dias'],
+'Retroceso: stop (%)':['Pullback: stop (%)','Recuo: stop (%)'],'🚀 Ruptura de máximos':['🚀 Breakout','🚀 Rompimento'],'Ruptura: máximo de N días':['Breakout: N-day high','Rompimento: máxima de N dias'],
+'Ruptura: stop móvil (× ATR)':['Breakout: trailing stop (× ATR)','Rompimento: stop móvel (× ATR)'],'Ruptura: máx. días':['Breakout: max days','Rompimento: máx. dias'],'🏁 Momentum semanal':['🏁 Weekly momentum','🏁 Momentum semanal'],'Momentum: top N':['Momentum: top N','Momentum: top N']});
