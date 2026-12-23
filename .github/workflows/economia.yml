@@ -1,0 +1,26 @@
+name: Economía - 3 gráficos del día
+on:
+  schedule:
+    - cron: '23 10 * * *'
+    - cron: '53 13 * * *'   # second try; does nothing if the day is already done
+  workflow_dispatch:
+  push:
+    paths: ['econ/collect.py', '.github/workflows/economia.yml']
+permissions:
+  contents: write
+concurrency: economia
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q openpyxl
+      - run: python3 econ/collect.py
+      - name: save
+        run: |
+          git add data/econ
+          git diff --cached --quiet && exit 0
+          git config user.name "R-Economia"; git config user.email "noreply@github.com"
+          git commit -qm "Economía: 3 gráficos del día"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done; exit 1
