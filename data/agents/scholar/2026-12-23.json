@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-23",
+ "hook": "Hey R, 1.5 kg a day of molasses + tree leaves + urea-phosphate gave +0.7 L milk per cow (6.4 vs 5.7 L) on dry stubble in Venezuela — but at ~US$0.53 per extra litre (2006 cost) it only pays here if you make the mix locally for under ~US$0.28 a day. Also: young eucalyptus rows cut gain per hectare 41%, and spraying brush only paid 8% when it cost under ~US$48/ha.",
+ "papers": [
+  {
+   "title": "Respuesta productiva de vacas doble propósito pastoreando soca de sorgo (Sorghum bicolor) y suplementadas con dieta líquida a base de cují (Acacia macracantha) y ureafosfato",
+   "authors": "Espinoza F, Díaz Y, Hidalgo V, Folache L, Palma J",
+   "year": 2009,
+   "journal": "Zootecnia Tropical 27(3):233–238",
+   "lang": "es",
+   "url": "https://ve.scielo.org/pdf/zt/v27n3/art02.pdf",
+   "open_access": true,
+   "region": "Venezuela – Guárico llanos (235 m, dry season)",
+   "climate": "tropical",
+   "topic": "supplementation (liquid molasses–urea–tree-leaf supplement for milking cows)",
+   "finding": "32 multiparous Brown Swiss × Brahman dual-purpose cows (~423 kg, 3.1–3.5 months in milk), 16 per treatment, grazed the same 80 ha of sorghum stubble (0.40 AU/ha) for 60 d (+15 d adaptation) in the 2006 dry season, hand-milked once a day with restricted suckling, no mineral given. T2 also got 1.5 kg/day (as fed) of a liquid mix: molasses 70%, cují (Acacia macracantha) leaves 15%, urea-phosphate 6%, water 9% (14.2% CP, 1.18% P). Milk 6.4 vs 5.7 L/cow/day (+0.7 L, +12%, P=0.001, Cuadro 2); weight gain 991 vs 659 g/day (P=0.14, not significant). Economics (Cuadro 3, 60 d, 2006 prices US$0.86/L milk, US$2.09/kg live weight): supplement US$22.28/cow; income after supplement US$432.23 vs 376.76 per cow (+US$55.5, +~15%; 'more than 20%' in the authors' gross-income wording). Cost per extra litre not reported; derived ≈US$0.53 (22.28 ÷ 42 L).",
+   "simple": "1.5 kg a day of molasses + tree leaves + urea-phosphate gave +0.7 L milk per cow (6.4 vs 5.7 L) on dry sorghum stubble. Supplement cost ~US$0.37/cow/day; net +US$55 per cow in 60 days — but half the profit came from cow weight, which wasn't significant.",
+   "analogy": "Like adding a cheap protein drink to a straw diet: the straw is there, the cow just can't use it without the nitrogen and phosphorus.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk per cow per day, stubble only vs stubble + 1.5 kg liquid supplement (L)",
+    "labels": [
+     "Stubble only",
+     "Stubble + supplement"
+    ],
+    "values": [
+     5.7,
+     6.4
+    ],
+    "unit": "L/cow/day",
+    "highlight": 1,
+    "note": "Espinoza et al. 2009, Cuadro 2 (P=0.001)"
+   },
+   "apply": {
+    "finca": "Aposentillo dry season: test a local version — molasses + chopped Leucaena/madero negro leaves + urea + a P source, 1.5 kg/cow/day after milking, only for milking cows on dry stubble or standing hay.",
+    "dairy": "At ~US$0.40/L farm-gate milk, +0.7 L = US$0.28/day vs ~US$0.37/day supplement (2006 cost) → it only pays if the local mix costs < ~US$0.28/day or if cow condition/re-breeding counts (estimate).",
+    "broker": "",
+    "msc": "Clean 2-treatment design but both groups shared one paddock; t-test on cows as replicates."
+   },
+   "links": [
+    "Agrees with Teixeira 2018 (Minas Gerais): the first small dose of supplement gives the most milk per kg; beyond that returns fall.",
+    "Fits Foster 2018 / Mulliniks 2012: on dry grass a cheap N + P source does most of the job of expensive supplement."
+   ],
+   "quiz": [
+    {
+     "q": "Extra milk per cow from 1.5 kg/day of the liquid supplement?",
+     "options": [
+      "+0.7 L/day (6.4 vs 5.7)",
+      "+3 L/day",
+      "No change"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Supplement cost per extra litre (derived from the paper)?",
+     "options": [
+      "~US$0.05",
+      "~US$0.53",
+      "~US$2.00"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Milk sells at ~US$0.40/L in Nicaragua. When does this supplement pay?",
+     "options": [
+      "Always",
+      "Only if the local mix costs < ~US$0.28/cow/day or cow condition matters",
+      "Never"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "1.5 kg/cow/day liquid molasses (70%) + tree leaves (15%) + urea-phosphate (6%) on dry stubble, 60 d",
+    "result": "+0.7 L milk/cow/day (+12%); +332 g/day cow gain (NS); +US$55.5 net/cow in 60 d at 2006 Venezuelan prices",
+    "cost": "US$22.28/cow per 60 d (~US$0.37/day); ≈US$0.53 per extra litre (derived)",
+    "confidence": "medium — controlled, 16 cows/group, P=0.001 for milk; but one season, one shared paddock, controls got no mineral"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Same cow type (Brown Swiss × Brahman, once-a-day milking with calf) and same dry-season problem as Aposentillo. At today's milk price the milk alone does not cover the 2006 cost → make it with local molasses + Leucaena and price it first. Not for La Cruz (green grass, rain dilutes molasses)."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: controls got no mineral at all, so part of the +0.7 L may be just phosphorus (P 1.18% in the mix vs 0.07% in stubble) — a P mineral alone might give much of the gain far cheaper. And the profit leans on +332 g/day of cow gain that was not significant.",
+   "transfer": "medium",
+   "trial": "Aposentillo, Feb–Apr: 3 groups of 8 milking cows on the same dry pasture — mineral only / mineral + 1.5 kg local molasses-urea-leaf mix / nothing extra; daily litres + cost per kg of mix; 30 d then swap."
+  },
+  {
+   "title": "Desempenho e impacto dos bovinos nas árvores de eucaliptos durante fase silvipastoril de um sistema agrossilvipastoril",
+   "authors": "Carneiro LS, Pontes LS, Lima G, Paula ACA, Rodrigues D, Mendes LC, Porfirio-da-Silva V",
+   "year": 2023,
+   "journal": "XII Congreso Internacional Sistemas Silvopastoriles (proceedings), pp. 91–102",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1157618/1/12-CISS-2023-Porfirio-da-Silva-p91.pdf",
+   "open_access": true,
+   "region": "Brazil – South (Ponta Grossa, Paraná, Cfb)",
+   "climate": "temperate",
+   "topic": "silvopastoral (young eucalyptus rows vs no trees: cattle gain per hectare)",
+   "finding": "2 × 2 factorial, 3 blocks: crop-livestock without trees (ILP) vs with Eucalyptus grandis planted Nov 2019 at 3 × 14 m (≈238 trees/ha, ~2.5 years old) × 50 or 150 kg N/ha, on winter oat + ryegrass, put-and-take grazing at 20 cm, Purunã heifers 190 kg, 139 d from 14 June 2022 (Table 2). Without vs with trees: ADG 0.798 vs 0.641 kg/day (−20%, P=0.001); gain 641.5 vs 377.9 kg LW/ha (−41%, P<0.0001); stocking 1,141.5 vs 867.5 kg LW/ha (P=0.003); annual forage 7,972 vs 6,478 kg DM/ha (P=0.086, not significant). The extra N did not offset tree competition. Cattle stripped bark: 91.1% of trees had high-intensity damage (class d3), hurting sawn-wood value. No economics. Context: a Cerrado abstract (Teles et al. 2017, Ribas do Rio Pardo MS, BRS Piatã, Nelore steers, 178–441 trees/ha) found no difference in ADG (507 g/day) or gain per ha (111 kg/ha) across systems in one dry season.",
+   "simple": "Young eucalyptus rows (≈238 trees/ha) cut heifer gain 20% (0.64 vs 0.80 kg/day) and gain per hectare 41% (378 vs 642 kg). More nitrogen didn't fix it — and the heifers ruined 9 of 10 trees by eating the bark.",
+   "analogy": "Like planting a second crop in your best field: the trees take light and space from the grass, so the cattle pay the rent until the timber is sold.",
+   "chart": {
+    "type": "bars",
+    "title": "Live-weight gain per hectare in 139 days, without vs with eucalyptus (kg/ha)",
+    "labels": [
+     "No trees (ILP)",
+     "Eucalyptus 238/ha (ILPF)"
+    ],
+    "values": [
+     641.5,
+     377.9
+    ],
+    "unit": "kg LW/ha",
+    "highlight": 1,
+    "note": "Carneiro et al. 2023, Table 2 (P<0.0001)"
+   },
+   "apply": {
+    "finca": "For shade, keep scattered or natural-regeneration trees (Betancourt 2005) — don't plant dense timber rows in your best grazing; if you plant, fence young trees off cattle for 3+ years.",
+    "dairy": "",
+    "broker": "A pasture with young timber rows carries fewer cattle for years — value it on grazing lost + future timber, not as 'improved pasture'.",
+    "msc": "Designed factorial with blocks; the ILP control is a crop-livestock pasture, not open Brachiaria."
+   },
+   "links": [
+    "Clashes with Betancourt 2005 (Matiguás): 22–30% scattered tree cover gave +0.91 L milk — scattered shade helps cows; dense planted rows cost grass.",
+    "Context Teles 2017 (Cerrado, 178–441 trees/ha): no gain loss in one dry season — the loss depends on tree density, age and climate."
+   ],
+   "quiz": [
+    {
+     "q": "Gain per hectare with young eucalyptus vs without trees?",
+     "options": [
+      "378 vs 642 kg/ha (−41%)",
+      "Same",
+      "+20% with trees"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the heifers do to the trees?",
+     "options": [
+      "Nothing",
+      "Stripped bark — 91% badly damaged",
+      "Ate only fallen leaves"
+     ],
+     "a": 1
+    },
+    {
+     "q": "R wants shade at Aposentillo. Best first step?",
+     "options": [
+      "Plant 238 eucalyptus/ha across the best paddock",
+      "Keep/encourage scattered trees and protect young ones from cattle",
+      "Cut all trees"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Eucalyptus rows ≈238 trees/ha (3 × 14 m), 2.5 years old, in a grazed winter pasture",
+    "result": "ADG −20% (0.641 vs 0.798 kg/day); gain/ha −41% (378 vs 642 kg LW/ha in 139 d); 91% of trees bark-damaged",
+    "cost": "≈264 kg LW/ha lost per season (derived) ≈ US$400+/ha at ~US$1.6/kg live weight (estimate); timber value reduced by bark damage",
+    "confidence": "medium — blocked factorial with P-values, but one winter season, subtropical oat/ryegrass, congress paper"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Transfer is limited: subtropical winter forage under young eucalyptus is not Brachiaria in Chinandega. The lesson that transfers: planted timber rows cost grass for years and cattle damage young trees. For Aposentillo heat use scattered/natural trees; at La Cruz (wet, cloudy) shade costs even more grass — keep tree cover low."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: the control was a crop-livestock pasture with winter oats/ryegrass at 25°S — tall eucalyptus shading a cool-season grass in a cloudy winter is a worst case; in Chinandega's March sun, shade could help the animal more than it hurts the grass (Teles 2017 found no loss).",
+   "transfer": "low",
+   "trial": "Before planting rows: clip 10 quadrats under scattered trees vs open at Aposentillo in the rains and in March; if grass under trees is <70% of open, keep cover ≤25%."
+  },
+  {
+   "title": "Management of South Texas Mixed Brush with Herbicides (Bulletin B-1623)",
+   "authors": "Scifres CJ, Koerth BH, Crane RA, Flinn RC, Hamilton WT, Welch TG, Ueckert DN, Hanselka CW, White LD",
+   "year": 1989,
+   "journal": "Texas Agricultural Experiment Station Bulletin 1623, 72 pp.",
+   "lang": "en",
+   "url": "https://oaktrust.library.tamu.edu/bitstream/1969.1/149936/73/Bull1623a.pdf",
+   "open_access": true,
+   "region": "Texas – South Texas Rio Grande Plains",
+   "climate": "semi-arid",
+   "topic": "rangeland & bush control (herbicide brush control economics)",
+   "finding": "Field trials 1980–87 at 12 South Texas ranches on honey mesquite-mixed brush (huisache, blackbrush, pricklypear …) plus an economic case study (Ch. VII). Scenario 3: 364 ha cow-calf pasture, 218 ha aerially sprayed with picloram + triclopyr 1:1 at 1.1 kg/ha (US$64.25/ha herbicide + application) and cool-season burns in years 5, 9, 13. Carrying capacity on treated land 10.12 → 6.88 ha/AU in years 2–4 (≈+47% cows per area), year 1 7.69, then 6.88–7.69 ha/AU through year 14; untreated stays 10.12 (Tables 7.4–7.5). Calves US$1.764/kg, 15-year horizon. Result: IRR 4.03% at US$64.25/ha; NPV at 8% = −US$3,523 after 15 years; 8% IRR needs a treatment cost of ~US$48/ha or less; IRR turns negative above ~US$89–93/ha (Table 7.7). Without follow-up burns the break-even falls further (8% not reached above ~US$44/ha). Year of print inferred from code 2M-6-89 (1989).",
+   "simple": "Spraying brush gave ~47% more cows per hectare, but on poor range (10 ha per cow) it only returned 4% a year at US$64/ha. It paid 8% only if the whole job cost under ~US$48/ha — and it needed follow-up burns every 4 years.",
+   "analogy": "Like renovating a cheap rental: even a big percentage improvement on a low rent doesn't repay an expensive remodel.",
+   "chart": {
+    "type": "bars",
+    "title": "Return on brush spraying (IRR %) by treatment cost per hectare",
+    "labels": [
+     "US$39.5/ha",
+     "US$44.5/ha",
+     "US$64.25/ha (actual)"
+    ],
+    "values": [
+     10.91,
+     9.16,
+     4.03
+    ],
+    "unit": "% IRR",
+    "highlight": 2,
+    "note": "Scifres et al. 1989, Table 7.7 / text, Scenario 3"
+   },
+   "apply": {
+    "finca": "Before clearing charral, cost it per hectare (labour + herbicide + follow-up) and compare with the extra cattle the cleared land will carry; plan follow-up every few years or the money is lost.",
+    "dairy": "",
+    "broker": "Brush-covered land is not 'cheap pasture': price it with the clearing cost (~US$50–100+/ha) and the follow-up already deducted.",
+    "msc": "Classic range-economics case: IRR/NPV with sensitivity to treatment cost, using measured stocking responses."
+   },
+   "links": [
+    "Agrees with NamTip #14 and Zimmermann 2009 (Namibia): clearing gives +33–85% grass/carrying capacity, but the gain fades and follow-up decides profit.",
+    "Fits Young 2018 (South Texas): on low-rainfall range the cheapest lever is matching stock to grass, not big investments."
+   ],
+   "quiz": [
+    {
+     "q": "Return on spraying brush at the actual cost of US$64.25/ha?",
+     "options": [
+      "4% a year",
+      "25% a year",
+      "Negative"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Maximum treatment cost to earn 8%?",
+     "options": [
+      "~US$48/ha",
+      "~US$150/ha",
+      "Any cost"
+     ],
+     "a": 0
+    },
+    {
+     "q": "R's charral at Aposentillo: clearing costs US$120/ha. What first?",
+     "options": [
+      "Clear it all now",
+      "Price extra grazing per ha vs US$120 + follow-up; test 2–5 ha",
+      "Never clear"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Aerial picloram + triclopyr on mixed brush + prescribed burns at years 5, 9, 13",
+    "result": "Carrying capacity 10.12 → 6.88 ha/AU (+47%) on treated land; IRR 4.03%; NPV −US$3,523 at 8% over 15 years",
+    "cost": "US$64.25/ha (herbicide + application, 1980s); break-even for 8% ≈ US$48/ha",
+    "confidence": "low-medium — measured stocking responses but economics is a model (E) with 1980s prices"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Same logic applies to charral at Aposentillo: the payoff scales with how many extra animals a hectare can carry. Aposentillo carries far more than 10 ha/AU, so clearing can pay at higher cost per hectare (estimate) — but only with follow-up. La Cruz regrowth is faster → budget follow-up every 1–2 years."
+   },
+   "evidence": "E",
+   "caveat": "The Skeptic: 1980s Texas prices, a 15-year horizon and a hypothetical pasture — Nicaragua's hand labour, fast tropical regrowth and much higher grass per hectare change every number; only the method (cost/ha vs extra AU/ha + follow-up) transfers.",
+   "transfer": "medium",
+   "trial": "Clear 2 ha of charral (machete + stump treatment) vs 2 ha left; log man-days and herbicide; count grazing days per ha for 2 years; clearing pays if extra grazing days × value > cost + follow-up."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "South Africa (4) — Bonsmara/adapted heifers: age at first calving and lifetime calves/kg weaned (EN)",
+   "why": "Calving heifers at ~24 vs ~36 months is one of the biggest herd-size levers for R; South Africa is among our least-covered regions.",
+   "found": "Candidates found by search (not opened): SAJAS on AJOL (139227, 138396) and a CUT thesis on Bonsmara.",
+   "next": "Keep age at first calving, calves per cow lifetime, kg weaned per cow, survival/culling by group.",
+   "sources": [
+    {
+     "t": "SAJAS AJOL 139227 (candidate)",
+     "u": "https://ajol.info/index.php/sajas/article/view/139227/128925"
+    },
+    {
+     "t": "CUT thesis Bonsmara (candidate)",
+     "u": "https://cutscholar.cut.ac.za/bitstreams/4730f237-050d-453b-afb6-64226a8288e9/download"
+    }
+   ]
+  },
+  {
+   "topic": "Argentina (4) — dairy: somatic cell count and money lost per litre in tambos (ES)",
+   "why": "R's dairy plant will pay by quality: how much milk and money does high SCC cost per cow in a pasture-based system?",
+   "found": "Candidates found by search (not opened): FAVE Ciencias Veterinarias UNL 1413 and Redalyc 501752375003.",
+   "next": "Keep SCC classes, kg milk lost/cow/day, % of farms by class, price penalty per litre, cost of control.",
+   "sources": [
+    {
+     "t": "FAVE UNL 1413 (candidate)",
+     "u": "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/FAVEveterinaria/article/download/1413/2261/3741"
+    },
+    {
+     "t": "Redalyc 501752375003 (candidate)",
+     "u": "https://www.redalyc.org/journal/5017/501752375003/501752375003.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Montana (2) — protein supplement for cows on dormant winter range: cow weight, BCS and cost (EN)",
+   "why": "Same problem as Aposentillo's dry season (low-protein standing grass); Montana is under-covered and R wants cost per cow.",
+   "found": "Candidates found by search (not opened): MSU ScholarWorks bitstream d222e620 and core.ac.uk 18411587.",
+   "next": "Keep g/day supplement, cow weight/BCS change with vs without, pregnancy, $/cow/winter.",
+   "sources": [
+    {
+     "t": "MSU ScholarWorks d222e620 (candidate)",
+     "u": "https://scholarworks.montana.edu/bitstreams/d222e620-0ae9-4749-ad3a-b790a7352851/download"
+    },
+    {
+     "t": "core.ac.uk 18411587 (candidate)",
+     "u": "https://core.ac.uk/download/18411587.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, 1,5 kg al día de melaza + hojas de árbol + ureafosfato dieron +0,7 L de leche por vaca (6,4 vs 5,7 L) en soca seca en Venezuela — pero a ~US$0,53 por litro extra (costo 2006) solo paga aquí si haces la mezcla local por menos de ~US$0,28 al día. Además: hileras jóvenes de eucalipto bajaron 41% la ganancia por hectárea, y asperjar el monte solo pagó 8% cuando costaba menos de ~US$48/ha.",
+   "papers": [
+    {
+     "finding": "32 vacas doble propósito Pardo Suizo × Brahman multíparas (~423 kg, 3,1–3,5 meses de lactancia), 16 por tratamiento, pastorearon la misma soca de sorgo de 80 ha (0,40 UA/ha) durante 60 d (+15 de adaptación) en la seca de 2006, ordeño manual una vez al día con amamantamiento restringido, sin mineral. T2 recibió además 1,5 kg/día (base fresca) de una dieta líquida: melaza 70%, hojas de cují (Acacia macracantha) 15%, ureafosfato 6%, agua 9% (14,2% PC, 1,18% P). Leche 6,4 vs 5,7 L/vaca/día (+0,7 L, +12%, P=0,001, Cuadro 2); ganancia de peso 991 vs 659 g/día (P=0,14, no significativa). Economía (Cuadro 3, 60 d, precios 2006 US$0,86/L leche, US$2,09/kg en pie): suplemento US$22,28/vaca; ingreso después del suplemento US$432,23 vs 376,76 por vaca (+US$55,5, ~+15%; 'más del 20%' en el ingreso bruto según los autores). Costo por litro extra no reportado; derivado ≈US$0,53 (22,28 ÷ 42 L).",
+     "simple": "1,5 kg al día de melaza + hojas de árbol + ureafosfato dieron +0,7 L de leche por vaca (6,4 vs 5,7 L) en soca seca de sorgo. El suplemento costó ~US$0,37/vaca/día; neto +US$55 por vaca en 60 días — pero la mitad de la ganancia vino del peso de la vaca, que no fue significativo.",
+     "analogy": "Como agregarle una bebida barata de proteína a una dieta de paja: la paja está, pero la vaca no la aprovecha sin el nitrógeno y el fósforo.",
+     "chart": {
+      "title": "Leche por vaca por día, solo soca vs soca + 1,5 kg de suplemento líquido (L)",
+      "labels": [
+       "Solo soca",
+       "Soca + suplemento"
+      ]
+     },
+     "apply": {
+      "finca": "Seca en Aposentillo: prueba una versión local — melaza + hojas picadas de Leucaena/madero negro + urea + una fuente de P, 1,5 kg/vaca/día después del ordeño, solo para vacas en ordeño sobre soca seca o pasto seco en pie.",
+      "dairy": "Con la leche a ~US$0,40/L en finca, +0,7 L = US$0,28/día vs ~US$0,37/día de suplemento (costo 2006) → solo paga si la mezcla local cuesta < ~US$0,28/día o si cuenta la condición/la preñez de la vaca (estimación).",
+      "broker": "",
+      "msc": "Diseño limpio de 2 tratamientos, pero ambos grupos compartieron un solo potrero; prueba t con vacas como repeticiones."
+     },
+     "links": [
+      "Coincide con Teixeira 2018 (Minas Gerais): la primera dosis pequeña de suplemento da más leche por kg; después rinde menos.",
+      "Encaja con Foster 2018 / Mulliniks 2012: en pasto seco, una fuente barata de N + P hace casi todo el trabajo del suplemento caro."
+     ],
+     "quiz": [
+      {
+       "q": "¿Leche extra por vaca con 1,5 kg/día del suplemento líquido?",
+       "options": [
+        "+0,7 L/día (6,4 vs 5,7)",
+        "+3 L/día",
+        "Sin cambio"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Costo del suplemento por litro extra (derivado del paper)?",
+       "options": [
+        "~US$0,05",
+        "~US$0,53",
+        "~US$2,00"
+       ],
+       "a": 1
+      },
+      {
+       "q": "La leche se vende a ~US$0,40/L en Nicaragua. ¿Cuándo paga este suplemento?",
+       "options": [
+        "Siempre",
+        "Solo si la mezcla local cuesta < ~US$0,28/vaca/día o importa la condición de la vaca",
+        "Nunca"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "1,5 kg/vaca/día de melaza líquida (70%) + hojas de árbol (15%) + ureafosfato (6%) sobre soca seca, 60 d",
+      "result": "+0,7 L leche/vaca/día (+12%); +332 g/día de ganancia de la vaca (NS); +US$55,5 neto/vaca en 60 d a precios venezolanos de 2006",
+      "cost": "US$22,28/vaca por 60 d (~US$0,37/día); ≈US$0,53 por litro extra (derivado)",
+      "confidence": "media — controlado, 16 vacas/grupo, P=0,001 en leche; pero una sola temporada, un potrero compartido, el testigo no recibió mineral"
+     },
+     "nicaragua": {
+      "why": "Mismo tipo de vaca (Pardo × Brahman, un ordeño con ternero) y mismo problema de seca que Aposentillo. Al precio actual de la leche, la leche sola no cubre el costo de 2006 → hazla con melaza local + Leucaena y ponle precio primero. No para La Cruz (pasto verde, la lluvia diluye la melaza)."
+     },
+     "caveat": "The Skeptic: el testigo no recibió nada de mineral, así que parte de los +0,7 L puede ser solo fósforo (1,18% P en la mezcla vs 0,07% en la soca) — un mineral con P solo podría dar buena parte de la ganancia mucho más barato. Y la ganancia económica se apoya en +332 g/día de peso que no fue significativo.",
+     "trial": "Aposentillo, feb–abr: 3 grupos de 8 vacas en ordeño en el mismo potrero seco — solo mineral / mineral + 1,5 kg de mezcla local melaza-urea-hojas / nada extra; litros diarios + costo por kg de mezcla; 30 d y luego rotar."
+    },
+    {
+     "finding": "Factorial 2 × 2 con 3 bloques: integración cultivo-ganadería sin árboles (ILP) vs con Eucalyptus grandis plantado en nov 2019 a 3 × 14 m (≈238 árboles/ha, ~2,5 años) × 50 o 150 kg N/ha, sobre avena + raigrás de invierno, pastoreo con carga variable a 20 cm, novillas Purunã de 190 kg, 139 d desde el 14 de junio de 2022 (Tabla 2). Sin vs con árboles: GMD 0,798 vs 0,641 kg/día (−20%, P=0,001); ganancia 641,5 vs 377,9 kg PV/ha (−41%, P<0,0001); carga 1.141,5 vs 867,5 kg PV/ha (P=0,003); forraje anual 7.972 vs 6.478 kg MS/ha (P=0,086, no significativo). El N extra no compensó la competencia de los árboles. El ganado descortezó: 91,1% de los árboles con daño de alta intensidad (clase d3), lo que baja el valor para aserrío. Sin economía. Contexto: un resumen del Cerrado (Teles et al. 2017, Ribas do Rio Pardo MS, BRS Piatã, novillos Nelore, 178–441 árboles/ha) no encontró diferencia en GMD (507 g/día) ni en ganancia por ha (111 kg/ha) entre sistemas en una seca.",
+     "simple": "Hileras jóvenes de eucalipto (≈238 árboles/ha) bajaron 20% la ganancia de las novillas (0,64 vs 0,80 kg/día) y 41% la ganancia por hectárea (378 vs 642 kg). Más nitrógeno no lo arregló — y las novillas arruinaron 9 de cada 10 árboles comiéndose la corteza.",
+     "analogy": "Como sembrar un segundo cultivo en tu mejor potrero: los árboles le quitan luz y espacio al pasto, y el ganado paga el alquiler hasta que vendes la madera.",
+     "chart": {
+      "title": "Ganancia de peso por hectárea en 139 días, sin vs con eucalipto (kg/ha)",
+      "labels": [
+       "Sin árboles (ILP)",
+       "Eucalipto 238/ha (ILPF)"
+      ]
+     },
+     "apply": {
+      "finca": "Para sombra, quédate con árboles dispersos o de regeneración natural (Betancourt 2005) — no siembres hileras densas de madera en tu mejor potrero; si siembras, cerca los árboles jóvenes del ganado por 3+ años.",
+      "dairy": "",
+      "broker": "Un potrero con hileras jóvenes de madera carga menos ganado por años — valóralo por el pastoreo perdido + la madera futura, no como 'pasto mejorado'.",
+      "msc": "Factorial diseñado con bloques; el testigo ILP es un pasto de integración con cultivo, no Brachiaria abierta."
+     },
+     "links": [
+      "Choca con Betancourt 2005 (Matiguás): 22–30% de cobertura de árboles dispersos dio +0,91 L de leche — la sombra dispersa ayuda a la vaca; las hileras densas sembradas le quitan pasto.",
+      "Contexto Teles 2017 (Cerrado, 178–441 árboles/ha): sin pérdida de ganancia en una seca — la pérdida depende de la densidad, la edad de los árboles y el clima."
+     ],
+     "quiz": [
+      {
+       "q": "¿Ganancia por hectárea con eucalipto joven vs sin árboles?",
+       "options": [
+        "378 vs 642 kg/ha (−41%)",
+        "Igual",
+        "+20% con árboles"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué les hicieron las novillas a los árboles?",
+       "options": [
+        "Nada",
+        "Les comieron la corteza — 91% muy dañados",
+        "Solo comieron hojas caídas"
+       ],
+       "a": 1
+      },
+      {
+       "q": "R quiere sombra en Aposentillo. ¿Mejor primer paso?",
+       "options": [
+        "Sembrar 238 eucaliptos/ha en todo el mejor potrero",
+        "Mantener/fomentar árboles dispersos y proteger los jóvenes del ganado",
+        "Cortar todos los árboles"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Hileras de eucalipto ≈238 árboles/ha (3 × 14 m), 2,5 años, en un pasto de invierno pastoreado",
+      "result": "GMD −20% (0,641 vs 0,798 kg/día); ganancia/ha −41% (378 vs 642 kg PV/ha en 139 d); 91% de los árboles descortezados",
+      "cost": "≈264 kg PV/ha perdidos por temporada (derivado) ≈ US$400+/ha a ~US$1,6/kg en pie (estimación); valor de la madera reducido por el daño",
+      "confidence": "media — factorial en bloques con valores P, pero una sola temporada de invierno, avena/raigrás subtropical, trabajo de congreso"
+     },
+     "nicaragua": {
+      "why": "La transferencia es limitada: forraje de invierno subtropical bajo eucalipto joven no es Brachiaria en Chinandega. Lo que sí transfiere: las hileras de madera sembradas cuestan pasto por años y el ganado daña los árboles jóvenes. Para el calor de Aposentillo usa árboles dispersos/naturales; en La Cruz (húmedo, nublado) la sombra cuesta aún más pasto — mantén poca cobertura."
+     },
+     "caveat": "The Skeptic: el testigo era un pasto de integración con avena/raigrás a 25°S — eucalipto alto sombreando un pasto de clima frío en un invierno nublado es el peor caso; con el sol de marzo en Chinandega la sombra podría ayudar al animal más de lo que perjudica al pasto (Teles 2017 no encontró pérdida).",
+     "trial": "Antes de sembrar hileras: corta 10 cuadros bajo árboles dispersos vs a pleno sol en Aposentillo en lluvias y en marzo; si el pasto bajo árboles es <70% del abierto, mantén la cobertura ≤25%."
+    },
+    {
+     "finding": "Ensayos de campo 1980–87 en 12 ranchos del sur de Texas sobre monte mixto de mezquite (huisache, blackbrush, nopal …) más un caso económico (Cap. VII). Escenario 3: potrero vaca-ternero de 364 ha, 218 ha asperjadas por avión con picloram + triclopyr 1:1 a 1,1 kg/ha (US$64,25/ha herbicida + aplicación) y quemas de temporada fresca en los años 5, 9 y 13. Capacidad de carga en lo tratado 10,12 → 6,88 ha/UA en los años 2–4 (≈+47% vacas por área), año 1 7,69, luego 6,88–7,69 ha/UA hasta el año 14; lo no tratado se queda en 10,12 (Cuadros 7.4–7.5). Terneros a US$1,764/kg, horizonte de 15 años. Resultado: TIR 4,03% a US$64,25/ha; VPN al 8% = −US$3.523 a 15 años; para una TIR de 8% el tratamiento debe costar ~US$48/ha o menos; la TIR se vuelve negativa por encima de ~US$89–93/ha (Cuadro 7.7). Sin las quemas de seguimiento el punto de equilibrio baja más (no llega al 8% por encima de ~US$44/ha). Año inferido del código de impresión 2M-6-89 (1989).",
+     "simple": "Asperjar el monte dio ~47% más vacas por hectárea, pero en un agostadero pobre (10 ha por vaca) solo rindió 4% al año a US$64/ha. Pagó 8% solo si todo el trabajo costaba menos de ~US$48/ha — y necesitó quemas de seguimiento cada 4 años.",
+     "analogy": "Como remodelar una casa de alquiler barata: aunque mejore mucho en porcentaje, un alquiler bajo no paga una remodelación cara.",
+     "chart": {
+      "title": "Retorno de asperjar el monte (TIR %) según costo por hectárea",
+      "labels": [
+       "US$39,5/ha",
+       "US$44,5/ha",
+       "US$64,25/ha (real)"
+      ]
+     },
+     "apply": {
+      "finca": "Antes de limpiar charral, calcula el costo por hectárea (mano de obra + herbicida + seguimiento) y compáralo con el ganado extra que cargará esa tierra; planifica el repaso cada pocos años o se pierde la plata.",
+      "dairy": "",
+      "broker": "Tierra enmontada no es 'pasto barato': ponle precio descontando ya la limpieza (~US$50–100+/ha) y el seguimiento.",
+      "msc": "Caso clásico de economía de pastizales: TIR/VPN con sensibilidad al costo del tratamiento, usando respuestas de carga medidas."
+     },
+     "links": [
+      "Coincide con NamTip #14 y Zimmermann 2009 (Namibia): limpiar da +33–85% de pasto/capacidad de carga, pero el efecto se pierde y el seguimiento decide la ganancia.",
+      "Encaja con Young 2018 (sur de Texas): en agostaderos de poca lluvia la palanca más barata es ajustar la carga al pasto, no grandes inversiones."
+     ],
+     "quiz": [
+      {
+       "q": "¿Retorno de asperjar el monte al costo real de US$64,25/ha?",
+       "options": [
+        "4% al año",
+        "25% al año",
+        "Negativo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Costo máximo del tratamiento para ganar 8%?",
+       "options": [
+        "~US$48/ha",
+        "~US$150/ha",
+        "Cualquier costo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Charral de R en Aposentillo: limpiar cuesta US$120/ha. ¿Qué primero?",
+       "options": [
+        "Limpiarlo todo ya",
+        "Calcular el pastoreo extra por ha vs US$120 + seguimiento; probar 2–5 ha",
+        "Nunca limpiar"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Picloram + triclopyr por avión sobre monte mixto + quemas prescritas en los años 5, 9 y 13",
+      "result": "Capacidad de carga 10,12 → 6,88 ha/UA (+47%) en lo tratado; TIR 4,03%; VPN −US$3.523 al 8% en 15 años",
+      "cost": "US$64,25/ha (herbicida + aplicación, años 80); equilibrio para 8% ≈ US$48/ha",
+      "confidence": "baja-media — respuestas de carga medidas, pero la economía es un modelo (E) con precios de los 80"
+     },
+     "nicaragua": {
+      "why": "La misma lógica sirve para el charral de Aposentillo: la ganancia crece con cuántos animales extra carga cada hectárea. Aposentillo carga mucho más que 10 ha/UA, así que limpiar puede pagar a un costo por hectárea más alto (estimación) — pero solo con seguimiento. En La Cruz el rebrote es más rápido → presupuesta un repaso cada 1–2 años."
+     },
+     "caveat": "The Skeptic: precios de Texas de los 80, horizonte de 15 años y un potrero hipotético — la mano de obra manual de Nicaragua, el rebrote tropical rápido y mucho más pasto por hectárea cambian todos los números; solo transfiere el método (costo/ha vs UA extra/ha + seguimiento).",
+     "trial": "Limpia 2 ha de charral (machete + tratamiento de tocones) vs 2 ha sin tocar; anota jornales y herbicida; cuenta días de pastoreo por ha durante 2 años; limpiar paga si días extra × valor > costo + seguimiento."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Sudáfrica (4) — novillas Bonsmara/adaptadas: edad al primer parto y terneros/kg destetados en la vida (EN)",
+     "why": "Parir novillas a ~24 vs ~36 meses es una de las palancas más grandes de tamaño de hato para R; Sudáfrica está entre las regiones menos cubiertas.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): SAJAS en AJOL (139227, 138396) y una tesis de CUT sobre Bonsmara.",
+     "next": "Guardar edad al primer parto, terneros por vaca en la vida, kg destetados por vaca, supervivencia/descarte por grupo."
+    },
+    {
+     "topic": "Argentina (4) — lechería: células somáticas y plata perdida por litro en tambos (ES)",
+     "why": "La planta láctea de R pagará por calidad: ¿cuánta leche y plata cuesta un RCS alto por vaca en un sistema a pasto?",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): FAVE Ciencias Veterinarias UNL 1413 y Redalyc 501752375003.",
+     "next": "Guardar clases de RCS, kg de leche perdidos/vaca/día, % de tambos por clase, castigo de precio por litro, costo del control."
+    },
+    {
+     "topic": "Montana (2) — suplemento proteico para vacas en pastizal seco de invierno: peso, condición y costo (EN)",
+     "why": "Mismo problema que la seca de Aposentillo (pasto en pie bajo en proteína); Montana está poco cubierto y R quiere costo por vaca.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): MSU ScholarWorks bitstream d222e620 y core.ac.uk 18411587.",
+     "next": "Guardar g/día de suplemento, cambio de peso/condición con vs sin, preñez, $/vaca/invierno."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, 1,5 kg por dia de melaço + folhas de árvore + ureia-fosfato deram +0,7 L de leite por vaca (6,4 vs 5,7 L) em soca seca na Venezuela — mas a ~US$0,53 por litro extra (custo 2006) só paga aqui se você fizer a mistura local por menos de ~US$0,28 ao dia. E mais: renques jovens de eucalipto cortaram 41% do ganho por hectare, e pulverizar o mato só rendeu 8% quando custava menos de ~US$48/ha.",
+   "papers": [
+    {
+     "finding": "32 vacas de duplo propósito Pardo-Suíço × Brahman multíparas (~423 kg, 3,1–3,5 meses de lactação), 16 por tratamento, pastejaram a mesma soca de sorgo de 80 ha (0,40 UA/ha) por 60 d (+15 de adaptação) na seca de 2006, ordenha manual uma vez ao dia com mamada restrita, sem mineral. O T2 recebeu ainda 1,5 kg/dia (matéria natural) de uma dieta líquida: melaço 70%, folhas de cují (Acacia macracantha) 15%, ureia-fosfato 6%, água 9% (14,2% PB, 1,18% P). Leite 6,4 vs 5,7 L/vaca/dia (+0,7 L, +12%, P=0,001, Quadro 2); ganho de peso 991 vs 659 g/dia (P=0,14, não significativo). Economia (Quadro 3, 60 d, preços de 2006 US$0,86/L leite, US$2,09/kg vivo): suplemento US$22,28/vaca; receita após o suplemento US$432,23 vs 376,76 por vaca (+US$55,5, ~+15%; 'mais de 20%' na receita bruta segundo os autores). Custo por litro extra não informado; derivado ≈US$0,53 (22,28 ÷ 42 L).",
+     "simple": "1,5 kg por dia de melaço + folhas de árvore + ureia-fosfato deram +0,7 L de leite por vaca (6,4 vs 5,7 L) em soca seca de sorgo. O suplemento custou ~US$0,37/vaca/dia; líquido +US$55 por vaca em 60 dias — mas metade do lucro veio do peso da vaca, que não foi significativo.",
+     "analogy": "Como juntar uma bebida barata de proteína a uma dieta de palha: a palha está lá, mas a vaca não aproveita sem o nitrogênio e o fósforo.",
+     "chart": {
+      "title": "Leite por vaca por dia, só soca vs soca + 1,5 kg de suplemento líquido (L)",
+      "labels": [
+       "Só soca",
+       "Soca + suplemento"
+      ]
+     },
+     "apply": {
+      "finca": "Seca em Aposentillo: teste uma versão local — melaço + folhas picadas de leucena/madero negro + ureia + uma fonte de P, 1,5 kg/vaca/dia após a ordenha, só para vacas em lactação em soca seca ou pasto seco em pé.",
+      "dairy": "Com o leite a ~US$0,40/L na fazenda, +0,7 L = US$0,28/dia vs ~US$0,37/dia de suplemento (custo 2006) → só paga se a mistura local custar < ~US$0,28/dia ou se contar a condição/prenhez da vaca (estimativa).",
+      "broker": "",
+      "msc": "Desenho limpo de 2 tratamentos, mas os dois grupos dividiram um só piquete; teste t com vacas como repetições."
+     },
+     "links": [
+      "Concorda com Teixeira 2018 (Minas Gerais): a primeira dose pequena de suplemento dá mais leite por kg; depois rende menos.",
+      "Combina com Foster 2018 / Mulliniks 2012: em pasto seco, uma fonte barata de N + P faz quase todo o trabalho do suplemento caro."
+     ],
+     "quiz": [
+      {
+       "q": "Leite extra por vaca com 1,5 kg/dia do suplemento líquido?",
+       "options": [
+        "+0,7 L/dia (6,4 vs 5,7)",
+        "+3 L/dia",
+        "Sem mudança"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Custo do suplemento por litro extra (derivado do artigo)?",
+       "options": [
+        "~US$0,05",
+        "~US$0,53",
+        "~US$2,00"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O leite vale ~US$0,40/L na Nicarágua. Quando este suplemento paga?",
+       "options": [
+        "Sempre",
+        "Só se a mistura local custar < ~US$0,28/vaca/dia ou se a condição da vaca importar",
+        "Nunca"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "1,5 kg/vaca/dia de melaço líquido (70%) + folhas de árvore (15%) + ureia-fosfato (6%) em soca seca, 60 d",
+      "result": "+0,7 L leite/vaca/dia (+12%); +332 g/dia de ganho da vaca (NS); +US$55,5 líquido/vaca em 60 d a preços venezuelanos de 2006",
+      "cost": "US$22,28/vaca por 60 d (~US$0,37/dia); ≈US$0,53 por litro extra (derivado)",
+      "confidence": "média — controlado, 16 vacas/grupo, P=0,001 no leite; mas uma só estação, um piquete compartilhado, o controle não recebeu mineral"
+     },
+     "nicaragua": {
+      "why": "Mesmo tipo de vaca (Pardo × Brahman, uma ordenha com bezerro) e mesmo problema de seca de Aposentillo. Ao preço atual do leite, o leite sozinho não cobre o custo de 2006 → faça com melaço local + leucena e calcule o preço antes. Não para La Cruz (pasto verde, a chuva dilui o melaço)."
+     },
+     "caveat": "The Skeptic: o controle não recebeu nenhum mineral, então parte dos +0,7 L pode ser só fósforo (1,18% P na mistura vs 0,07% na soca) — um mineral com P sozinho poderia dar boa parte do ganho muito mais barato. E o lucro se apoia em +332 g/dia de peso que não foi significativo.",
+     "trial": "Aposentillo, fev–abr: 3 grupos de 8 vacas em lactação no mesmo pasto seco — só mineral / mineral + 1,5 kg de mistura local melaço-ureia-folhas / nada extra; litros diários + custo por kg de mistura; 30 d e depois trocar."
+    },
+    {
+     "finding": "Fatorial 2 × 2 com 3 blocos: integração lavoura-pecuária sem árvores (ILP) vs com Eucalyptus grandis plantado em nov 2019 a 3 × 14 m (≈238 árvores/ha, ~2,5 anos) × 50 ou 150 kg N/ha, em aveia + azevém de inverno, lotação contínua com carga variável a 20 cm, novilhas Purunã de 190 kg, 139 d a partir de 14 de junho de 2022 (Tabela 2). Sem vs com árvores: GMD 0,798 vs 0,641 kg/dia (−20%, P=0,001); ganho 641,5 vs 377,9 kg PV/ha (−41%, P<0,0001); carga 1.141,5 vs 867,5 kg PV/ha (P=0,003); forragem anual 7.972 vs 6.478 kg MS/ha (P=0,086, não significativo). O N extra não compensou a competição das árvores. O gado descascou: 91,1% das árvores com dano de alta intensidade (classe d3), reduzindo o valor para serraria. Sem economia. Contexto: um resumo do Cerrado (Teles et al. 2017, Ribas do Rio Pardo MS, BRS Piatã, novilhos Nelore, 178–441 árvores/ha) não achou diferença no GMD (507 g/dia) nem no ganho por ha (111 kg/ha) entre sistemas em uma seca.",
+     "simple": "Renques jovens de eucalipto (≈238 árvores/ha) cortaram 20% do ganho das novilhas (0,64 vs 0,80 kg/dia) e 41% do ganho por hectare (378 vs 642 kg). Mais nitrogênio não resolveu — e as novilhas estragaram 9 de cada 10 árvores comendo a casca.",
+     "analogy": "Como plantar uma segunda cultura no seu melhor pasto: as árvores tiram luz e espaço do capim, e o gado paga o aluguel até você vender a madeira.",
+     "chart": {
+      "title": "Ganho de peso por hectare em 139 dias, sem vs com eucalipto (kg/ha)",
+      "labels": [
+       "Sem árvores (ILP)",
+       "Eucalipto 238/ha (ILPF)"
+      ]
+     },
+     "apply": {
+      "finca": "Para sombra, fique com árvores dispersas ou de regeneração natural (Betancourt 2005) — não plante renques densos de madeira no melhor pasto; se plantar, cerque as árvores jovens do gado por 3+ anos.",
+      "dairy": "",
+      "broker": "Um pasto com renques jovens de madeira carrega menos gado por anos — avalie pelo pastejo perdido + a madeira futura, não como 'pasto melhorado'.",
+      "msc": "Fatorial delineado com blocos; o controle ILP é um pasto de integração com lavoura, não Brachiaria aberta."
+     },
+     "links": [
+      "Choca com Betancourt 2005 (Matiguás): 22–30% de cobertura de árvores dispersas deu +0,91 L de leite — a sombra dispersa ajuda a vaca; renques densos plantados tiram capim.",
+      "Contexto Teles 2017 (Cerrado, 178–441 árvores/ha): sem perda de ganho em uma seca — a perda depende da densidade, da idade das árvores e do clima."
+     ],
+     "quiz": [
+      {
+       "q": "Ganho por hectare com eucalipto jovem vs sem árvores?",
+       "options": [
+        "378 vs 642 kg/ha (−41%)",
+        "Igual",
+        "+20% com árvores"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que as novilhas fizeram com as árvores?",
+       "options": [
+        "Nada",
+        "Comeram a casca — 91% muito danificadas",
+        "Só comeram folhas caídas"
+       ],
+       "a": 1
+      },
+      {
+       "q": "R quer sombra em Aposentillo. Melhor primeiro passo?",
+       "options": [
+        "Plantar 238 eucaliptos/ha em todo o melhor pasto",
+        "Manter/estimular árvores dispersas e proteger as jovens do gado",
+        "Cortar todas as árvores"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Renques de eucalipto ≈238 árvores/ha (3 × 14 m), 2,5 anos, em pasto de inverno pastejado",
+      "result": "GMD −20% (0,641 vs 0,798 kg/dia); ganho/ha −41% (378 vs 642 kg PV/ha em 139 d); 91% das árvores descascadas",
+      "cost": "≈264 kg PV/ha perdidos por estação (derivado) ≈ US$400+/ha a ~US$1,6/kg vivo (estimativa); valor da madeira reduzido pelo dano",
+      "confidence": "média — fatorial em blocos com valores P, mas uma só estação de inverno, aveia/azevém subtropical, trabalho de congresso"
+     },
+     "nicaragua": {
+      "why": "A transferência é limitada: forragem de inverno subtropical sob eucalipto jovem não é Brachiaria em Chinandega. O que transfere: renques de madeira plantados custam capim por anos e o gado danifica árvores jovens. Para o calor de Aposentillo use árvores dispersas/naturais; em La Cruz (úmido, nublado) a sombra custa ainda mais capim — mantenha pouca cobertura."
+     },
+     "caveat": "The Skeptic: o controle era um pasto de integração com aveia/azevém a 25°S — eucalipto alto sombreando capim de clima frio num inverno nublado é o pior caso; com o sol de março em Chinandega a sombra pode ajudar o animal mais do que prejudica o capim (Teles 2017 não achou perda).",
+     "trial": "Antes de plantar renques: corte 10 quadros sob árvores dispersas vs a pleno sol em Aposentillo nas chuvas e em março; se o capim sob as árvores for <70% do aberto, mantenha a cobertura ≤25%."
+    },
+    {
+     "finding": "Ensaios de campo 1980–87 em 12 fazendas do sul do Texas em mato misto de algaroba (huisache, blackbrush, palma …) mais um caso econômico (Cap. VII). Cenário 3: pasto cria de 364 ha, 218 ha pulverizados por avião com picloram + triclopyr 1:1 a 1,1 kg/ha (US$64,25/ha herbicida + aplicação) e queimas de estação fria nos anos 5, 9 e 13. Capacidade de suporte na área tratada 10,12 → 6,88 ha/UA nos anos 2–4 (≈+47% vacas por área), ano 1 7,69, depois 6,88–7,69 ha/UA até o ano 14; a não tratada fica em 10,12 (Tabelas 7.4–7.5). Bezerros a US$1,764/kg, horizonte de 15 anos. Resultado: TIR 4,03% a US$64,25/ha; VPL a 8% = −US$3.523 em 15 anos; para TIR de 8% o tratamento deve custar ~US$48/ha ou menos; a TIR fica negativa acima de ~US$89–93/ha (Tabela 7.7). Sem as queimas de manutenção o ponto de equilíbrio cai mais (8% não é atingido acima de ~US$44/ha). Ano inferido do código de impressão 2M-6-89 (1989).",
+     "simple": "Pulverizar o mato deu ~47% mais vacas por hectare, mas num pasto nativo pobre (10 ha por vaca) rendeu só 4% ao ano a US$64/ha. Pagou 8% só se o serviço todo custasse menos de ~US$48/ha — e precisou de queimas de manutenção a cada 4 anos.",
+     "analogy": "Como reformar uma casa de aluguel barata: mesmo melhorando muito em porcentagem, um aluguel baixo não paga uma reforma cara.",
+     "chart": {
+      "title": "Retorno da pulverização do mato (TIR %) por custo por hectare",
+      "labels": [
+       "US$39,5/ha",
+       "US$44,5/ha",
+       "US$64,25/ha (real)"
+      ]
+     },
+     "apply": {
+      "finca": "Antes de limpar o charral, calcule o custo por hectare (mão de obra + herbicida + manutenção) e compare com o gado extra que a área vai suportar; planeje o repasse a cada poucos anos ou o dinheiro se perde.",
+      "dairy": "",
+      "broker": "Terra no mato não é 'pasto barato': precifique já descontando a limpeza (~US$50–100+/ha) e a manutenção.",
+      "msc": "Caso clássico de economia de pastagens nativas: TIR/VPL com sensibilidade ao custo do tratamento, usando respostas de lotação medidas."
+     },
+     "links": [
+      "Concorda com NamTip #14 e Zimmermann 2009 (Namíbia): limpar dá +33–85% de capim/capacidade de suporte, mas o efeito some e a manutenção decide o lucro.",
+      "Combina com Young 2018 (sul do Texas): em pasto nativo de pouca chuva a alavanca mais barata é ajustar a lotação ao capim, não grandes investimentos."
+     ],
+     "quiz": [
+      {
+       "q": "Retorno da pulverização do mato ao custo real de US$64,25/ha?",
+       "options": [
+        "4% ao ano",
+        "25% ao ano",
+        "Negativo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Custo máximo do tratamento para render 8%?",
+       "options": [
+        "~US$48/ha",
+        "~US$150/ha",
+        "Qualquer custo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Charral de R em Aposentillo: limpar custa US$120/ha. O que primeiro?",
+       "options": [
+        "Limpar tudo já",
+        "Calcular o pastejo extra por ha vs US$120 + manutenção; testar 2–5 ha",
+        "Nunca limpar"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Picloram + triclopyr por avião em mato misto + queimas prescritas nos anos 5, 9 e 13",
+      "result": "Capacidade de suporte 10,12 → 6,88 ha/UA (+47%) na área tratada; TIR 4,03%; VPL −US$3.523 a 8% em 15 anos",
+      "cost": "US$64,25/ha (herbicida + aplicação, anos 80); equilíbrio para 8% ≈ US$48/ha",
+      "confidence": "baixa-média — respostas de lotação medidas, mas a economia é um modelo (E) com preços dos anos 80"
+     },
+     "nicaragua": {
+      "why": "A mesma lógica vale para o charral de Aposentillo: o retorno cresce com quantos animais extras cada hectare suporta. Aposentillo suporta muito mais que 10 ha/UA, então limpar pode pagar a um custo por hectare maior (estimativa) — mas só com manutenção. Em La Cruz a rebrota é mais rápida → orce um repasse a cada 1–2 anos."
+     },
+     "caveat": "The Skeptic: preços do Texas dos anos 80, horizonte de 15 anos e um pasto hipotético — a mão de obra manual da Nicarágua, a rebrota tropical rápida e muito mais capim por hectare mudam todos os números; só o método (custo/ha vs UA extra/ha + manutenção) transfere.",
+     "trial": "Limpe 2 ha de charral (facão + tratamento de tocos) vs 2 ha sem mexer; anote diárias e herbicida; conte dias de pastejo por ha por 2 anos; limpar paga se dias extras × valor > custo + manutenção."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "África do Sul (4) — novilhas Bonsmara/adaptadas: idade ao primeiro parto e bezerros/kg desmamados na vida (EN)",
+     "why": "Parir novilhas aos ~24 vs ~36 meses é uma das maiores alavancas de tamanho de rebanho para R; a África do Sul está entre as regiões menos cobertas.",
+     "found": "Candidatos achados por busca (não abertos): SAJAS no AJOL (139227, 138396) e uma tese da CUT sobre Bonsmara.",
+     "next": "Guardar idade ao primeiro parto, bezerros por vaca na vida, kg desmamados por vaca, sobrevivência/descarte por grupo."
+    },
+    {
+     "topic": "Argentina (4) — leite: células somáticas e dinheiro perdido por litro nos tambos (ES)",
+     "why": "A indústria de laticínios de R vai pagar por qualidade: quanto leite e dinheiro custa uma CCS alta por vaca num sistema a pasto?",
+     "found": "Candidatos achados por busca (não abertos): FAVE Ciencias Veterinarias UNL 1413 e Redalyc 501752375003.",
+     "next": "Guardar classes de CCS, kg de leite perdidos/vaca/dia, % de tambos por classe, desconto de preço por litro, custo do controle."
+    },
+    {
+     "topic": "Montana (2) — suplemento proteico para vacas em pasto nativo seco de inverno: peso, escore e custo (EN)",
+     "why": "Mesmo problema da seca de Aposentillo (capim em pé pobre em proteína); Montana está pouco coberto e R quer custo por vaca.",
+     "found": "Candidatos achados por busca (não abertos): MSU ScholarWorks bitstream d222e620 e core.ac.uk 18411587.",
+     "next": "Guardar g/dia de suplemento, mudança de peso/escore com vs sem, prenhez, $/vaca/inverno."
+    }
+   ]
+  }
+ }
+}
