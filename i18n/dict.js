@@ -448,3 +448,5 @@ Object.assign(I18N_EXACT, {'Configs':['Configs','Configs']});
 Object.assign(I18N_EXACT, {'Diario':['Journal','Diário']});
 
 Object.assign(I18N_EXACT, {'R∞ Sanidad':['R∞ Herd Health','R∞ Sanidade'],'Sanidad':['Herd Health','Sanidade'],'Vacunas, desparasitar y crecimiento · calendario del año':['Vaccines, deworming and growth · year calendar','Vacinas, vermífugo e crescimento · calendário do ano']});
+
+Object.assign(I18N_EXACT, {'R∞ Economía':['R∞ Economy','R∞ Economia'],'Economía':['Economy','Economia'],'3 gráficos nuevos cada día · mundo, finca, países':['3 new charts every day · world, farm, countries','3 gráficos novos por dia · mundo, fazenda, países']});

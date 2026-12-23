@@ -17,6 +17,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q openpyxl
       - run: python3 econ/collect.py
+        env:
+          FORCE: ${{ github.event_name != 'schedule' && '1' || '' }}
       - name: save
         run: |
           git add data/econ

@@ -58,7 +58,7 @@ def bls():
     A(ids[2], 'usjobs', 'M', ['Empleos nuevos en EE.UU. por mes', 'New US jobs per month', 'Novos empregos nos EUA por mês'], 'k', [[b[0], b[1] - a[1]] for a, b in zip(p, p[1:]) if nx(a[0], b[0])][-24:], why=['El dato que más mueve las bolsas cada mes.', 'The number that moves stocks most each month.', 'O dado que mais mexe com as bolsas no mês.'], kind='bars', dec=0)
     A(ids[3], 'usbeefret', 'F', ['Carne molida en el súper de EE.UU.', 'Ground beef in US stores', 'Carne moída no mercado dos EUA'], ' US$/lb', S[ids[3]][-60:], why=['Mira cuánto paga el cliente final por la carne.', 'See what the final customer pays for beef.', 'Veja quanto o cliente final paga pela carne.'])
     A(ids[4], 'usmilkret', 'F', ['Leche en el súper de EE.UU. (galón)', 'Milk in US stores (gallon)', 'Leite no mercado dos EUA (galão)'], ' US$', S[ids[4]][-60:], why=['Un galón son 3.8 litros: compáralo con lo que te pagan por litro.', 'A gallon is 3.8 liters: compare with what you are paid per liter.', 'Um galão são 3,8 litros: compare com o que te pagam por litro.'])
-    A(ids[6], 'usfood', 'F', ['Inflación de la comida en EE.UU.', 'US grocery inflation', 'Inflação dos alimentos nos EUA'], '%', yoy(S[ids[6]])[-48:], why=['Si sube, el que vende comida cobra más.', 'When it rises, whoever sells food earns more.', 'Quando sobe, quem vende comida cobra mais.'], dec=1)
+    A(ids[6], 'usfood', 'F', ['Inflación de la comida en EE.UU.', 'US grocery inflation', 'Inflação dos alimentos nos EUA'], '%', yoy(S[ids[6]])[-48:], why=['Si sube, el que vende comida cobra más.', 'When it rises, whoever sells food charges more.', 'Quando sobe, quem vende comida cobra mais.'], dec=1)
 def pink():
     import openpyxl
     h = get('https://www.worldbank.org/en/research/commodity-markets').decode('utf-8', 'ignore'); m = re.search(r'https://thedocs\.worldbank\.org/[^"\']+CMO-Historical-Data-Monthly\.xlsx', h)
@@ -82,14 +82,14 @@ def pink():
     b = dict(be); A('beefcorn', 'F', F('Kilos de maíz que compra 1 kg de carne', 'Kg of corn that 1 kg of beef buys', 'Kg de milho que 1 kg de carne compra'), ' kg', [[d, b[d] / (v / 1000)] for d, v in co if d in b], why=F('Más alto = mejor momento para engordar con grano.', 'Higher = better time to finish cattle on grain.', 'Mais alto = melhor hora para engordar com grão.'), dec=1)
     A('urea', 'F', F('Urea', 'Urea', 'Ureia'), ' US$/t', ser('Urea'), why=F('Abono del pasto y proteína barata del verano.', 'Pasture fertilizer and cheap dry-season protein.', 'Adubo do pasto e proteína barata da seca.'), dec=0)
     A('dap', 'F', F('Fertilizante DAP', 'DAP fertilizer', 'Fertilizante DAP'), ' US$/t', ser('DAP'), why=F('El fósforo para sembrar pasto nuevo.', 'The phosphorus for planting new pasture.', 'O fósforo para plantar pasto novo.'), dec=0)
-    A('cocoa', 'F', F('Cacao', 'Cocoa', 'Cacau'), ' US$/kg', ser('Cocoa'), why=F('El precio mundial de lo que darían tus 10 manzanas.', 'The world price of what your 10 manzanas would yield.', 'O preço mundial do que dariam suas 10 manzanas.'))
+    A('cocoa', 'F', F('Cacao', 'Cocoa', 'Cacau'), ' US$/kg', ser('Cocoa'), why=F('El techo de lo que te pueden pagar por tu cacao.', 'The ceiling for what you can be paid for your cocoa.', 'O teto do que podem pagar pelo seu cacau.'))
     A('coffee', 'F', F('Café arábica', 'Arabica coffee', 'Café arábica'), ' US$/kg', ser('Coffee, Arabica'), why=F('Una de las mayores exportaciones de Nicaragua.', 'One of Nicaragua\'s largest exports.', 'Uma das maiores exportações da Nicarágua.'))
     A('sugar', 'F', F('Azúcar', 'Sugar', 'Açúcar'), ' US$/kg', ser('Sugar, world'), why=F('Cuando sube, la melaza suele encarecerse.', 'When it rises, molasses often gets dearer.', 'Quando sobe, o melaço costuma encarecer.'), dec=3)
     A('peanut', 'F', F('Maní', 'Peanuts', 'Amendoim'), ' US$/t', ser('Groundnuts'), why=F('Si está caro, vende el maní y compra maíz para el ganado.', 'If it is dear, sell the peanuts and buy corn for the cattle.', 'Se está caro, venda o amendoim e compre milho.'), dec=0)
     A('oil', 'M', F('Petróleo Brent', 'Brent crude oil', 'Petróleo Brent'), ' US$/bbl', ser('Crude oil, Brent'), why=F('Mueve el diésel de la finca y el combustible de los barcos.', 'It moves farm diesel and ship fuel.', 'Mexe no diesel da fazenda e no combustível dos navios.'), dec=1)
     A('gold', 'M', F('Oro', 'Gold', 'Ouro'), ' US$/oz', ser('Gold'), why=F('El refugio cuando hay miedo; exportación #1 de Nicaragua.', 'The refuge in times of fear; Nicaragua\'s #1 export.', 'O refúgio quando há medo; exportação nº 1 da Nicarágua.'), dec=0)
     A('copper', 'M', F('Cobre', 'Copper', 'Cobre'), ' US$/t', ser('Copper'), why=F('Sube cuando el mundo construye.', 'It rises when the world is building.', 'Sobe quando o mundo constrói.'), dec=0)
-    A('fert', 'F', F('Trigo', 'Wheat', 'Trigo'), ' US$/t', ser('Wheat, US HRW'), why=F('Su salvado compite con el maíz en la mezcla.', 'Its bran competes with corn in the mix.', 'O farelo compete com o milho na mistura.'), dec=0)
+    A('wheat', 'F', F('Trigo', 'Wheat', 'Trigo'), ' US$/t', ser('Wheat, US HRW'), why=F('Su salvado compite con el maíz en la mezcla.', 'Its bran competes with corn in the mix.', 'O farelo compete com o milho na mistura.'), dec=0)
 CC = {'NIC': ['Nicaragua'] * 3, 'CRI': ['Costa Rica'] * 3, 'HND': ['Honduras'] * 3, 'GTM': ['Guatemala'] * 3, 'SLV': ['El Salvador'] * 3, 'PAN': ['Panamá', 'Panama', 'Panamá'], 'MEX': ['México', 'Mexico', 'México'], 'COL': ['Colombia', 'Colombia', 'Colômbia'], 'BRA': ['Brasil', 'Brazil', 'Brasil'], 'ARG': ['Argentina'] * 3, 'USA': ['EE.UU.', 'United States', 'EUA']}
 def wb():
     I = [('NY.GDP.MKTP.KD.ZG', 'gdpg', ['Crecimiento de la economía', 'Economic growth', 'Crescimento da economia'], '%', 1, ['Quién crece más rápido en la región.', 'Who is growing fastest in the region.', 'Quem cresce mais rápido na região.']),
@@ -116,7 +116,7 @@ def wb():
 def facts(c):
     p = c['pts']
     if c['kind'] == 'rank': return {}
-    v, pv = p[-1][1], p[-2][1]; o = {'v': v, 'd': p[-1][0], 'prev': pv}
+    v, pv = p[-1][1], p[-2][1]; o = {'v': v, 'd': p[-1][0], 'prev': pv, 'pd': p[-2][0]}
     tgt = (str(int(o['d'][:4]) - 1) + o['d'][4:])[:len(o['d'])]; q = [x for x in p if x[0] <= tgt]
     if q: o['y'] = q[-1][1]
     for key, better in (('hi', lambda a: a >= v), ('lo', lambda a: a <= v)):

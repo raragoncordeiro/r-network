@@ -53,6 +53,6 @@ window.i18nRun = run; window.i18nTr = tr;
 function syncSel(){ document.querySelectorAll('#langSel button').forEach(b => b.classList.toggle('on', b.dataset.l === lang())); }
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('#langSel button'); if (!b) return;
   setTimeout(() => { try { localStorage.setItem('arq.lang', JSON.stringify(b.dataset.l)); } catch(x) {} syncSel(); document.documentElement.lang = b.dataset.l;
-    const bd = document.body.classList; if (bd.contains('goals') && window.goalsRender) window.goalsRender(); if (bd.contains('feed') && window.feedRender) window.feedRender(); if (bd.contains('vac') && window.vacRender) window.vacRender(); run(document.body); }, 0); }, true);
+    const bd = document.body.classList; if (bd.contains('goals') && window.goalsRender) window.goalsRender(); if (bd.contains('feed') && window.feedRender) window.feedRender(); if (bd.contains('vac') && window.vacRender) window.vacRender(); if (bd.contains('econ') && window.econRender) window.econRender(); run(document.body); }, 0); }, true);
 document.documentElement.lang = lang(); syncSel(); run(document.body);
 })();

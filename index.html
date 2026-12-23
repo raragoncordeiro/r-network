@@ -237,6 +237,18 @@ body:not(.vac) #vacApp{display:none!important}
 #vSh input[type=checkbox]{flex:none;width:22px;height:22px;accent-color:var(--acc);margin:0}
 .v-j{display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--line);padding:10px 0;margin-top:8px;font-size:14px}#vacApp .bad,#vSh .bad{color:var(--late)}
 /*VAC-CSS-END*/
+/*ECON-CSS-START — econ/ui.css*/
+body.econ #netNav,body.econ .view,body.econ #saveTag,body.econ #upd{display:none!important}
+body:not(.econ) #econApp{display:none!important}
+#econApp{padding:0 12px 40px}
+.e-dy{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px}.e-dy button{flex:none;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:8px 13px;font-size:13px}.e-dy .on{background:var(--acc);color:var(--bg);font-weight:700}
+.e-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;font-size:14px}.e-c em{font-style:normal;font-size:11px;color:var(--mut)}.e-c h3{font-size:14px;margin:4px 0 2px;color:var(--txt)}.e-c h2{font-size:19px;line-height:1.25;margin:0 0 4px;color:var(--txt)}.e-c small{color:var(--mut);font-size:12px}.e-c small a{color:var(--mut)}.e-c p{font-size:13.5px;line-height:1.45;margin:8px 0}
+.e-pl{position:relative;margin-top:8px;padding-top:26px;touch-action:pan-y;outline:none}.e-pl svg{display:block;width:100%;height:auto;overflow:visible}.e-pl text{fill:var(--mut);font-size:10px}.e-pl .gr{stroke:var(--line);stroke-width:1}.e-pl .ze{stroke:var(--mut);stroke-width:1}.e-pl .li{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.e-pl .ar{fill:var(--acc);opacity:.1}.e-pl .do{fill:var(--acc);stroke:var(--card);stroke-width:2}.e-pl .ba{fill:var(--acc);opacity:.45}.e-pl .hot{opacity:1}.e-pl .cr{stroke:var(--mut);stroke-width:1}
+.e-tip{position:absolute;top:0;display:none;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:3px 8px;font-size:12px;white-space:nowrap;pointer-events:none}
+.e-rk{margin-top:10px}.e-rk div{display:grid;grid-template-columns:88px 1fr auto;gap:8px;align-items:center;font-size:12.5px;padding:3px 0;color:var(--txt)}.e-rk b{font-weight:600;min-width:46px;text-align:right}.e-rk u{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--mut);opacity:.5}.e-rk .me u{background:var(--acc);opacity:1}.e-rk .me span,.e-rk .me b{font-weight:800}.e-rk u.ng{background:none;outline:1px dashed var(--mut);outline-offset:-1px}
+.e-c details{margin-bottom:6px;font-size:12px}.e-c summary{color:var(--mut);cursor:pointer;padding:4px 0}.e-c table{width:100%;border-collapse:collapse}.e-c td{border-top:1px solid var(--line);padding:4px 0}.e-c td:last-child{text-align:right}
+.e-ln{display:grid;gap:8px;margin-top:8px}.e-ln a{border:1px solid var(--line);border-radius:10px;padding:11px;color:var(--txt);text-decoration:none}.e-re{margin-left:10px;background:none;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:6px 10px}
+/*ECON-CSS-END*/
 /* ===== FORMULADOR (concentrados / núcleo) ===== */
 body.feed #netNav,body.feed .view,body.feed #saveTag,body.feed #upd{display:none!important}
 body:not(.feed) #feedApp{display:none!important}
@@ -845,6 +857,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <div id="tbotApp"></div>
 <div id="oxApp"></div>
 <div id="vacApp" data-notr></div>
+<div id="econApp" data-notr></div>
 <div id="vSheet" data-notr><div id="vSh"></div></div>
 <div id="goalsApp"></div>
 <div id="gSheet"><div class="g-sh" id="gSh"></div></div>
@@ -852,6 +865,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
   <h2>R∞ WAR ROOM</h2>
   <button class="item" data-sec="feed">🧪 <span>Formulador<small>Exigencia BR-CORTE → mezcla mineral · costo</small></span></button>
   <button class="item" data-sec="vac">💉 <span>Sanidad<small>Vacunas, desparasitar y crecimiento · calendario del año</small></span></button>
+  <button class="item" data-sec="econ">📊 <span>Economía<small>3 gráficos nuevos cada día · mundo, finca, países</small></span></button>
   <button class="item" data-sec="oxen">🐂 <span>Empresas Buey<small>Empresas y CEOs del Año del Buey · todas las bolsas</small></span></button>
   <button class="item" data-sec="tbot">📈 <span>Trading Bot<small>R-Bot intradía · paper · posiciones, P&amp;L, backtest</small></span></button>
   <button class="item" data-sec="buy">🛒 <span>Precios<small>The Buyer · subastas, mataderos, mercados, insumos</small></span></button>
@@ -1062,7 +1076,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-23-6';
+  const APP_VER = '2026-12-23-7';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -3745,11 +3759,12 @@ function setSection(sec){
   document.body.classList.toggle('tbot', sec === 'tbot');
   document.body.classList.toggle('oxen', sec === 'oxen');
   document.body.classList.toggle('vac', sec === 'vac');
+  document.body.classList.toggle('econ', sec === 'econ');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : sec === 'tbot' ? 'R∞ Trading Bot' : sec === 'vac' ? 'R∞ Sanidad' : sec === 'oxen' ? 'R∞ Empresas Buey' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : sec === 'tbot' ? 'R∞ Trading Bot' : sec === 'econ' ? 'R∞ Economía' : sec === 'vac' ? 'R∞ Sanidad' : sec === 'oxen' ? 'R∞ Empresas Buey' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (sec === 'tbot') { if (window.tbotRender) window.tbotRender(); } else if (sec === 'oxen') { if (window.oxRender) window.oxRender(); } else if (sec === 'vac') { if (window.vacRender) window.vacRender(); } else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (sec === 'tbot') { if (window.tbotRender) window.tbotRender(); } else if (sec === 'oxen') { if (window.oxRender) window.oxRender(); } else if (sec === 'vac') { if (window.vacRender) window.vacRender(); } else if (sec === 'econ') { if (window.econRender) window.econRender(); } else if (typeof window.render === 'function') window.render();
 }
 window.setSection = setSection;
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
@@ -3758,7 +3773,7 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' || v === 'tbot' || v === 'oxen' || v === 'vac' ? v : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' || v === 'tbot' || v === 'oxen' || v === 'vac' || v === 'econ' ? v : 'net'; } catch(e) { return 'net'; } })());
 })();
 </script>
 <script>
@@ -5060,6 +5075,63 @@ if (document.body.classList.contains('vac')) render();
 /*VAC-END*/
 </script>
 <script>
+/*ECON-START — generated by econ/build.py from econ/ui.js */
+/* ===== ECONOMÍA — 3 gráficos del día (datos oficiales; los escoge econ/collect.py en GitHub Actions) ===== */
+(function(){
+const $ = id => document.getElementById(id), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LG = () => { try { const l = JSON.parse(localStorage.getItem('arq.lang')); return ['es','en','pt'].includes(l) ? l : 'es'; } catch(e) { return 'es'; } };
+const T = (es, en, pt) => ({es, en, pt})[LG()], X = a => a[{es:0, en:1, pt:2}[LG()]], LOC = () => ({es:'es', en:'en-US', pt:'pt-BR'})[LG()];
+let DB = null, err = false, day = null;
+const nf = (v, c) => { const s = Math.abs(v).toLocaleString('en-US', {minimumFractionDigits:c.dec, maximumFractionDigits:c.dec}); return (v < 0 ? '−' : '') + (c.unit === '%' || c.unit === 'k' ? s + c.unit : s); };
+const val = (v, c) => nf(v, c) + (c.unit === '%' || c.unit === 'k' ? '' : c.unit);
+const dl = (d, long) => { if (d.length === 4) return d; const p = d.split('-').map(Number), x = new Date(p[0], p[1] - 1, p[2] || 1, 12); return x.toLocaleDateString(LOC(), d.length === 7 ? {month:'short', year:'numeric'} : long ? {day:'numeric', month:'short', year:'numeric'} : {day:'numeric', month:'short'}); };
+const TAG = {M:['🌍', 'Mundo y mercados', 'World & markets', 'Mundo e mercados'], F:['🐂', 'Para tu finca', 'For your farm', 'Para sua fazenda'], C:['🌎', 'Países comparados', 'Countries compared', 'Países comparados']};
+function head(c){
+  if (c.kind === 'rank') { const a = c.pts[0], i = c.pts.findIndex(p => p[0] === 'NIC'), n = X(c.labels[a[0]]); return i > 0 ? T(`${n} va primero; Nicaragua es #${i + 1} de ${c.pts.length}`, `${n} leads; Nicaragua is #${i + 1} of ${c.pts.length}`, `${n} lidera; Nicarágua é nº ${i + 1} de ${c.pts.length}`) : T(`${n} va primero de ${c.pts.length}`, `${n} leads ${c.pts.length} countries`, `${n} lidera entre ${c.pts.length}`); }
+  const f = c.f, up = f.v > f.prev, eq = nf(f.v, c) === nf(f.prev, c), ext = k => f[k] === 'all' ? (k === 'hi' ? T('lo más alto del gráfico', 'highest on this chart', 'o mais alto do gráfico') : T('lo más bajo del gráfico', 'lowest on this chart', 'o mais baixo do gráfico')) : (k === 'hi' ? T('lo más alto desde ', 'highest since ', 'o mais alto desde ') : T('lo más bajo desde ', 'lowest since ', 'o mais baixo desde ')) + dl(f[k], 1);
+  return (eq ? T('Sin cambio en ', 'Unchanged at ', 'Estável em ') : up ? T('Sube a ', 'Rises to ', 'Sobe para ') : T('Baja a ', 'Falls to ', 'Cai para ')) + val(f.v, c) + (f.hi && (up || !f.lo) ? ', ' + ext('hi') : f.lo ? ', ' + ext('lo') : '');
+}
+function subs(c){ if (c.kind === 'rank') return c.years.length > 1 ? T(`último dato de cada país (${c.years[0]}–${c.years.slice(-1)})`, `latest figure per country (${c.years[0]}–${c.years.slice(-1)})`, `último dado de cada país (${c.years[0]}–${c.years.slice(-1)})`) : c.years[0];
+  const f = c.f, pct = c.unit === '%' || c.unit === ' pp' || c.unit === 'k' || f.y <= 0, d = b => { const x = pct ? f.v - b : (f.v / b - 1) * 100; return (x > 0 ? '▲ ' : x < 0 ? '▼ ' : '') + (pct && c.unit === 'k' ? nf(Math.abs(x), c) : Math.abs(x).toFixed(pct ? 2 : 1) + (pct ? ' pp' : '%')); };
+  return [dl(f.d, 1), d(f.prev) + ' ' + 'vs ' + dl(f.pd || c.pts[c.pts.length - 2][0]), f.y != null ? d(f.y) + ' ' + T('en 1 año', 'in 1 year', 'em 1 ano') : ''].filter(Boolean).join(' · '); }
+function ticks(a, b, n){ const s0 = (b - a) / n, m = 10 ** Math.floor(Math.log10(s0)), s = [1, 2, 2.5, 5, 10].map(k => k * m).find(k => k >= s0) || m * 10, o = []; for (let v = Math.ceil(a / s - 1e-9) * s; v <= b + s * 1e-6; v += s) o.push(Math.abs(v) < s / 1e6 ? 0 : v); return [o, s]; }
+const W = 340, H = 190, L = 4, R = 46, TP = 12, B = 20;
+function svg(c, i){
+  const P = c.pts, bars = c.kind === 'bars'; let lo = Math.min(...P.map(p => p[1])), hi = Math.max(...P.map(p => p[1])); if (bars || c.zero) { lo = Math.min(0, lo); hi = Math.max(0, hi); }
+  const pad = (hi - lo || Math.abs(hi) || 1) * .08; if (!bars || lo < 0) lo -= pad; hi += pad;
+  const [tk, st] = ticks(lo, hi, 4), dc = Math.max(0, Math.min(4, -Math.floor(Math.log10(st) + 1e-9) + (/^2.5/.test((st / 10 ** Math.floor(Math.log10(st))).toFixed(1)) ? 1 : 0))), iw = W - L - R, x = k => bars ? L + iw * (k + .5) / P.length : L + iw * k / (P.length - 1), y = v => TP + (H - TP - B) * (1 - (v - lo) / (hi - lo));
+  let g = tk.map(t => `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" class="${t === 0 && lo < 0 ? 'ze' : 'gr'}"/><text x="${W - R + 6}" y="${y(t) + 3.5}">${t.toLocaleString('en-US', {minimumFractionDigits:dc, maximumFractionDigits:dc})}</text>`).join('');
+  [0, Math.floor((P.length - 1) / 2), P.length - 1].forEach((k, j) => g += `<text x="${x(k)}" y="${H - 5}" text-anchor="${['start', 'middle', 'end'][j]}">${dl(P[k][0])}</text>`);
+  if (bars) { const w = Math.min(24, iw / P.length - 2); P.forEach((p, k) => { const a = y(Math.max(0, p[1])), h = Math.max(1, Math.abs(y(p[1]) - y(0))), r = Math.min(3, h, w / 2), X0 = x(k) - w / 2; g += `<path class="ba${k === P.length - 1 ? ' hot' : ''}" d="${p[1] >= 0 ? `M${X0},${a + h}V${a + r}q0,-${r} ${r},-${r}h${w - 2 * r}q${r},0 ${r},${r}V${a + h}Z` : `M${X0},${a}V${a + h - r}q0,${r} ${r},${r}h${w - 2 * r}q${r},0 ${r},-${r}V${a}Z`}"/>`; }); }
+  else { let d = ''; P.forEach((p, k) => d += (k ? (c.kind === 'step' ? `H${x(k).toFixed(1)}V` : `L${x(k).toFixed(1)},`) : `M${x(k).toFixed(1)},`) + y(p[1]).toFixed(1)); const e = P.length - 1; g += (c.zero ? '' : `<path class="ar" d="${d}V${H - B}H${x(0)}Z"/>`) + `<path class="li" d="${d}"/><circle class="do" cx="${x(e)}" cy="${y(P[e][1])}" r="4.5"/>`; }
+  return `<div class="e-pl" data-i="${i}" tabindex="0" role="img" aria-label="${esc(X(c.name) + '. ' + head(c))}"><svg viewBox="0 0 ${W} ${H}">${g}<g class="hv" style="display:none"><line class="cr" y1="${TP}" y2="${H - B}"/><circle class="do" r="4.5"/></g></svg><div class="e-tip"></div></div>`;
+}
+function rank(c){ const m = Math.max(...c.pts.map(p => Math.abs(p[1]))), neg = c.pts.some(p => p[1] < 0); return `<div class="e-rk">${c.pts.map(p => `<div class="${p[0] === 'NIC' ? 'me' : ''}"><span>${esc(X(c.labels[p[0]]))}</span><i><u style="width:${Math.max(1, Math.abs(p[1]) / m * 100)}%" class="${neg && p[1] < 0 ? 'ng' : ''}"></u></i><b>${val(p[1], c)}</b></div>`).join('')}</div>`; }
+function table(c){ return `<details><summary>${T('Ver los números', 'See the numbers', 'Ver os números')}</summary><table>${(c.kind === 'rank' ? c.pts.map(p => [X(c.labels[p[0]]) + ' · ' + c.yr[p[0]], p[1]]) : c.pts.slice(-24).reverse().map(p => [dl(p[0], 1), p[1]])).map(r => `<tr><td>${esc(r[0])}</td><td>${val(r[1], c)}</td></tr>`).join('')}</table></details>`; }
+async function load(){ err = false; const q = '?t=' + Math.floor(Date.now() / 3e5);
+  for (const u of ['https://raw.githubusercontent.com/raragoncordeiro/r-network/main/data/econ/days.json' + q, 'data/econ/days.json' + q]) try { const r = await fetch(u); if (r.ok) { const j = await r.json(); if (j.days && j.days.length && (!DB || j.updated >= DB.updated)) DB = j; if (DB) return; } } catch(e) {}
+  if (!DB) err = true; }
+async function render(){
+  const box = $('econApp'); if (!box) return; if (!DB) { box.innerHTML = `<div class="e-c">${T('Cargando…', 'Loading…', 'Carregando…')}</div>`; await load(); }
+  const links = `<div class="e-c"><h3>${T('Lo que publica Trading Economics', 'What Trading Economics is posting', 'O que o Trading Economics publica')}</h3><div class="e-ln"><a href="https://x.com/tEconomics" target="_blank" rel="noopener">𝕏 ${T('Sus gráficos en X', 'Their charts on X', 'Gráficos no X')}</a><a href="https://tradingeconomics.com/stream" target="_blank" rel="noopener">📰 ${T('Sus noticias', 'Their news', 'Notícias')}</a><a href="https://tradingeconomics.com/calendar" target="_blank" rel="noopener">🗓️ ${T('Su calendario', 'Their calendar', 'Calendário')}</a></div></div>`;
+  if (!DB) { box.innerHTML = `<div class="e-c">${T('No pude cargar los gráficos. Revisa tu internet.', 'Could not load the charts. Check your internet.', 'Não consegui carregar os gráficos. Verifique a internet.')}<button class="e-re">⟳</button></div>` + links; box.querySelector('.e-re').onclick = render; return; }
+  const D = DB.days.find(d => d.date === day) || DB.days[0], old = Math.round((new Date().setHours(12, 0, 0, 0) - new Date(DB.days[0].date + 'T12:00')) / 864e5);
+  box.innerHTML = `<div class="e-dy">${DB.days.map(d => `<button data-d="${d.date}" class="${d === D ? 'on' : ''}">${dl(d.date)}</button>`).join('')}</div>` + (old > 1 ? `<div class="e-c">⚠ ${T(`El robot no publica desde hace ${old} días.`, `The robot has not posted for ${old} days.`, `O robô não publica há ${old} dias.`)}</div>` : '') +
+    D.charts.map((c, i) => `<div class="e-c"><em>${TAG[c.slot][0]} ${T(...TAG[c.slot].slice(1))}</em><h3>${esc(X(c.name))}</h3><h2>${esc(head(c))}</h2><small>${esc(subs(c))}</small>${c.kind === 'rank' ? rank(c) : svg(c, i)}<p>💡 ${esc(X(c.why))}</p>${table(c)}<small>${T('Fuente', 'Source', 'Fonte')}: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.src)}</a></small></div>`).join('') + links;
+  box.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { const s = b.parentNode.scrollLeft; day = b.dataset.d; render().then(() => box.querySelector('.e-dy').scrollLeft = s); });
+  box.querySelectorAll('.e-pl').forEach(el => { const c = D.charts[+el.dataset.i], P = c.pts, bars = c.kind === 'bars', hv = el.querySelector('.hv'), tip = el.querySelector('.e-tip'), li = el.querySelector('.li'); let cur = P.length - 1;
+    const show = k => { cur = k = Math.max(0, Math.min(P.length - 1, k)); const iw = W - L - R, x = bars ? L + iw * (k + .5) / P.length : L + iw * k / (P.length - 1); hv.style.display = ''; hv.children[0].setAttribute('x1', x); hv.children[0].setAttribute('x2', x);
+      const dot = hv.children[1]; if (bars) dot.style.display = 'none'; else { const q = (() => { let a = 0, b = li.getTotalLength(); for (let i = 0; i < 24; i++) { const m = (a + b) / 2; li.getPointAtLength(m).x < x - .01 ? a = m : b = m; } return li.getPointAtLength(b); })(); dot.setAttribute('cx', x); dot.setAttribute('cy', q.y); }
+      tip.innerHTML = `<b>${val(P[k][1], c)}</b> ${dl(P[k][0], 1)}`; tip.style.display = 'block'; const w = el.clientWidth, px = x / W * w; tip.style.left = Math.max(0, Math.min(w - tip.offsetWidth, px - tip.offsetWidth / 2)) + 'px'; };
+    const at = e => { const r = el.getBoundingClientRect(), u = ((e.clientX - r.left) / r.width * W - L) / (W - L - R); show(bars ? Math.floor(u * P.length) : Math.round(u * (P.length - 1))); }, off = () => { hv.style.display = 'none'; tip.style.display = 'none'; };
+    el.onpointermove = el.onpointerdown = at; el.onpointerleave = off; el.onblur = off; el.onkeydown = e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(cur + (e.key === 'ArrowLeft' ? -1 : 1)); } }; });
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('econ')) load().then(render); });
+window.econRender = render; if (document.body.classList.contains('econ')) render();
+})();
+/*ECON-END*/
+</script>
+<script>
 /*I18N-START — generated by i18n/build.py; edit i18n/dict.js and i18n/run.js */
 /* R∞ i18n — Spanish UI text → [English, Portuguese]. Exact matches first; PHRASES fill composed strings (numbers, barrios). */
 const I18N_EXACT = {
@@ -5512,6 +5584,8 @@ Object.assign(I18N_EXACT, {'Diario':['Journal','Diário']});
 
 Object.assign(I18N_EXACT, {'R∞ Sanidad':['R∞ Herd Health','R∞ Sanidade'],'Sanidad':['Herd Health','Sanidade'],'Vacunas, desparasitar y crecimiento · calendario del año':['Vaccines, deworming and growth · year calendar','Vacinas, vermífugo e crescimento · calendário do ano']});
 
+Object.assign(I18N_EXACT, {'R∞ Economía':['R∞ Economy','R∞ Economia'],'Economía':['Economy','Economia'],'3 gráficos nuevos cada día · mundo, finca, países':['3 new charts every day · world, farm, countries','3 gráficos novos por dia · mundo, fazenda, países']});
+
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
 (function(){
@@ -5567,7 +5641,7 @@ window.i18nRun = run; window.i18nTr = tr;
 function syncSel(){ document.querySelectorAll('#langSel button').forEach(b => b.classList.toggle('on', b.dataset.l === lang())); }
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('#langSel button'); if (!b) return;
   setTimeout(() => { try { localStorage.setItem('arq.lang', JSON.stringify(b.dataset.l)); } catch(x) {} syncSel(); document.documentElement.lang = b.dataset.l;
-    const bd = document.body.classList; if (bd.contains('goals') && window.goalsRender) window.goalsRender(); if (bd.contains('feed') && window.feedRender) window.feedRender(); if (bd.contains('vac') && window.vacRender) window.vacRender(); run(document.body); }, 0); }, true);
+    const bd = document.body.classList; if (bd.contains('goals') && window.goalsRender) window.goalsRender(); if (bd.contains('feed') && window.feedRender) window.feedRender(); if (bd.contains('vac') && window.vacRender) window.vacRender(); if (bd.contains('econ') && window.econRender) window.econRender(); run(document.body); }, 0); }, true);
 document.documentElement.lang = lang(); syncSel(); run(document.body);
 })();
 
