@@ -1,0 +1,632 @@
+{
+ "id": "2026-12-23",
+ "date": "2026-12-23",
+ "week": 4,
+ "theme": "Roofs & ventilation",
+ "title": "Gutters sized for a 200 mm/h downpour: outlet in the middle, 1% fall, overflow to the outside — and not one puddle for mosquitoes",
+ "hook": "Hey Ricardo, a Nicaraguan cloudburst hits ~190–210 mm/h for 5 minutes (10-year storm, Managua and Rivas IDF), so one side of a worker-house roof throws ~2 litres per second at its gutter (own math). Size the gutter for that (≥6,000 mm², our pick between the code's 5,200 and 6,300 mm² profiles), put the downpipe in the middle with a 1% fall both ways, set the front lip 10 mm below the fascia so overflow goes out, not in — and never leave a flat spot: in Guadeloupe 17–37% of gutters were breeding dengue mosquitoes.",
+ "hotspots": [
+  "gutters",
+  "rain-tank",
+  "roofing"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "Your design storm has a number: ~200 mm/h, not 'it rains a lot'",
+   "text": "Annual rain (2,500–6,500 mm on the Caribbean lowlands) tells you how much water you can catch. A gutter fails on the worst 5 minutes, so it needs the intensity:\n\n• Nicaragua's first published IDF curves (Blanco Chávez 2024, UNA): 5-minute, 10-year storm = 208.6 mm/h at Managua airport, 189.8 at Rivas, 212.9 at Juigalpa; 60-minute = 75.6 mm/h at Managua.\n• No IDF curve was found for Bluefields or La Cruz. Tropical Darwin (Australia) uses 233 mm/h (5% chance a year) and 274 mm/h (1%) for 5 minutes (NCC 2022). Working figure for La Cruz: ~250 mm/h (estimate).\n• Flow = intensity × roof area ÷ 3,600. One side of a 6 × 8 m worker house with 60 cm eaves (Pacific; on the hurricane coast keep house eaves ≤45 cm and get shade from a separate veranda roof — lesson 2026-12-19) is ~33 m² of roof plan → 209 × 33 ÷ 3,600 ≈ 1.9 L/s; at 250 mm/h ≈ 2.3 L/s (own math).\n• Rules of thumb disagree by 2×: Grafman's '1 cm² of gutter per m² of roof' gives 3,300 mm² for that side; the Australian table for 200 mm/h and 30–50 m² per downpipe asks for 5,200–6,500 mm² (NCC types C '115 mm D gutter' or A 'medium rectangular'). The harvesting rule is for catching water, the code rule is for keeping it off your walls → use the code.\n• The NCC designs eaves gutters for a 5%-a-year storm and makes the overflow handle a 1% storm without water entering the building.",
+   "sources": [
+    {
+     "t": "Blanco Chávez (2024), Curvas IDF de seis estaciones de Nicaragua, La Calera (UNA)",
+     "u": "https://portal.amelica.org/ameli/journal/306/3065042007/html/"
+    },
+    {
+     "t": "NCC 2022 Housing Provisions Part 7.4 — Gutters and downpipes (Australia)",
+     "u": "https://ncc.abcb.gov.au/editions/ncc-2022/adopted/housing-provisions/7-roof-and-wall-cladding/part-74-gutters-and-downpipes"
+    },
+    {
+     "t": "Grafman, To Catch the Rain — 4.3 Gutter and downspout sizing",
+     "u": "https://eng.libretexts.org/Bookshelves/Environmental_Engineering_(Sustainability_and_Conservation)/Book%3A_To_Catch_the_Rain_(Grafman)/04%3A_Calculations/4.03%3A_Gutter_and_Downspout_Sizing"
+    },
+    {
+     "t": "Country Studies — Nicaragua: climate",
+     "u": "http://countrystudies.us/nicaragua/21.htm"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Layout is free: downpipe in the middle, 1% fall each way, front lip 10 mm low, hangers every 40 cm",
+   "text": "Four decisions that cost almost nothing and decide whether the gutter works for 20 years:\n\n1. Outlet in the middle. The NCC allows at most 12 m of gutter per downpipe. A centre outlet on a 9.2 m eave makes two 4.6 m runs, each carrying half the flow (~1 L/s at 209 mm/h, own math).\n2. Fall 1% (10 mm per metre) all the way. TP49 (IRC handbook): ½–1% slopes, and doubling capacity needs 4× the slope; it says layouts with flat sections should not be used where dengue or malaria are present. Wavin recommends 2% for its PVC gutter; BRANZ calls 1:500 the minimum. 1% over 4.6 m = 46 mm drop — inside TP49's 60 mm limit for the gap under a house's roof edge if the high end sits tight under the sheet (≤14 mm gap) (own math). A single end outlet at 1% would drop 92 mm and the water would shoot over the gutter.\n3. Front lip at least 10 mm below the top of the fascia (NCC). When leaves block it in a cloudburst, the water spills out the front, not behind the gutter onto the fascia, rafter tails and wall.\n4. Hangers every 40 cm or less (Wavin's maximum for its PVC gutter; TP49 shows spacer blocks every 60 cm). A sagging gutter is a pond. Set the gutter centre ~20 mm outside the sheet edge on corrugated roofs so the water doesn't shoot past it (TP49).\n\nCheck it with a hose at handover: no water left standing after 10 minutes.",
+   "roi": {
+    "cost": "≈ C$0 extra (layout); extra hangers ≈ C$300–500 per house (estimate)",
+    "result": "Half the flow per run, no standing water, overflow lands outside the wall line",
+    "avoid": "Rotten fascia and rafter tails, wet walls, a mosquito pond under the bedroom eave",
+    "standout": 3,
+    "verdict": "Always do it"
+   },
+   "sources": [
+    {
+     "t": "NCC 2022 Housing Provisions Part 7.4 — Gutters and downpipes (Australia)",
+     "u": "https://ncc.abcb.gov.au/editions/ncc-2022/adopted/housing-provisions/7-roof-and-wall-cladding/part-74-gutters-and-downpipes"
+    },
+    {
+     "t": "Thomas & Martinson (2007), Roofwater Harvesting: A Handbook for Practitioners, IRC TP49 (ch. 8 guttering)",
+     "u": "https://assets.publishing.service.gov.uk/media/57a08bdbed915d622c000f47/TP49Roofwater_07.pdf"
+    },
+    {
+     "t": "Amanco Wavin — Canales lluvia, guía de instalación (2024)",
+     "u": "https://mediahub.wavin.com/m/40c71fe76547c881/original/Gui-a-de-Instalacio-n-Canales-lluvia.pdf"
+    },
+    {
+     "t": "BRANZ — Designing gutters to cope with high rainfall",
+     "u": "https://www.branz.co.nz/design-build/articles/designing-gutters-to-cope-with-high-rainfall"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Turn the gutter into a water supply: first-flush + a 2,500 L tank",
+   "text": "On the Pacific side the dry season is long. A gutter that feeds a tank pays for itself:\n\n• 1 mm of rain = 1 litre per m² of roof (BID Tegucigalpa manual). Galvanized sheet sheds ~90% (GWP Central America, C = 0.90).\n• 66 m² worker-house roof × 0.9 → ~59 L per mm. A 2,500 L tank fills with ~42 mm of rain — two good storms (own math).\n• A family of 5 at 20–30 L per person per day (GWP) uses 100–150 L/day → a full tank is 17–25 days of drinking, cooking and washing water (own math).\n• Divert the first flush. Level/BRANZ: 0.2 L/m² for a clean roof, 0.5 L/m² for heavy pollution; Grafman: 0.41 L/m² and 'contamination is halved for each mm flushed'; the Tegucigalpa manual uses 1 L/m². For a dusty Pacific roof after the dry season, use 0.5–1 L/m² → 33–66 L per house (own math).\n• Honduran prices (BID manual, 2017): 4\" PVC gutter US$5.04/m, 3\" downpipe US$3.75/m, first-flush interceptor US$26, 2,500 L tank US$115. Nicaraguan prices not found yet.",
+   "roi": {
+    "cost": "≈ US$141 (interceptor + 2,500 L tank, Honduras 2017 prices) ≈ C$5,200 (estimate at C$36.62/US$)",
+    "result": "~2,500 L per two storms; 17–25 days of a worker family's water per fill (own math)",
+    "avoid": "Hauling or buying water in the dry season; runoff digging trenches at the wall foot",
+    "standout": 3,
+    "verdict": "Do it on every Pacific house; Caribbean for washing water"
+   },
+   "sources": [
+    {
+     "t": "BID (2017), Manual de construcción de cosecha de aguas lluvia en barrios populares de Tegucigalpa",
+     "u": "https://publications.iadb.org/publications/spanish/document/Manual_de_construcci%C3%B3n_de_cosecha_de_aguas_lluvia_en_barrios_populares_de_Tegucigalpa_es.pdf"
+    },
+    {
+     "t": "GWP Centroamérica (2017), Recomendaciones para sistemas de captación de agua de lluvia (SCALL)",
+     "u": "https://www.gwp.org/globalassets/global/gwp-cam_files/recomendaciones-scall.pdf"
+    },
+    {
+     "t": "Level (BRANZ) — Harvesting rainwater for human consumption",
+     "u": "https://www.level.org.nz/water/water-supply/mains-or-rainwater/harvesting-rainwater/"
+    },
+    {
+     "t": "Grafman, To Catch the Rain — 4.4 First-flush sizing",
+     "u": "https://eng.libretexts.org/Bookshelves/Environmental_Engineering_(Sustainability_and_Conservation)/Book%3A_To_Catch_the_Rain_(Grafman)/04%3A_Calculations/4.04%3A_First-Flush_Sizing"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "The flat, sagging, clogged gutter is a dengue factory",
+   "text": "Guadeloupe (French West Indies), 123 houses: 17.2% to 37.5% of roof gutters held Aedes aegypti, from humid to dry locations; the authors call gutters 'the most important' breeding sites in some places, and in the dry area most houses had no other breeding site (J. Trop. Med. 2012). TP49 lists sagging as the gutter failure that offers 'permanent water pools for mosquitoes', and gutter failure as the commonest cause of failure in rainwater systems.\n\nThe Skeptic's point: nobody cleans them. Leaf mesh can clog in one wet season at La Cruz and PVC sags in strong sun if the hangers are far apart (estimate). Fix: hangers at 40 cm, a hose test at handover, a named person and a monthly clean-out + first-flush dump on the house checklist — and where no one will own that job, leave the gutter off and use a gravel drip trench instead.",
+   "sources": [
+    {
+     "t": "Increasing role of roof gutters as Aedes aegypti breeding sites in Guadeloupe (J. Trop. Med. 2012) — abstract",
+     "u": "https://doaj.org/article/aa7226759f89490087b9ad79c92bcc68"
+    },
+    {
+     "t": "Thomas & Martinson (2007), Roofwater Harvesting: A Handbook for Practitioners, IRC TP49 (ch. 8 guttering)",
+     "u": "https://assets.publishing.service.gov.uk/media/57a08bdbed915d622c000f47/TP49Roofwater_07.pdf"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "How the poor tropics gutter a roof: split pipe, bent sheet, bamboo",
+   "text": "TP49 (IRC, practitioners' handbook) sizes tropical gutters for 2 mm per minute (120 mm/h): about 10% of tropical rain falls faster than that, but over a year the overspill is only 2–3% of runoff. That's a harvesting rule, not a 'protect the wall' rule. Its table: 66 m² of roof → 100 mm wide gutter, 40 mm downpipe.\n\nCheap gutters it describes: a 50 mm PVC pipe sawn lengthwise (too floppy if the wall is only 1 mm), zinc roof sheet cut and bent into a U (sharp edges, rust, leaky joins), half-bamboo, even banana stems for short runs. The half-round is cheapest and easiest to clean; the V-shape wastes material and clogs. The Tegucigalpa manual (BID) uses a 4\" PVC trapezoid on hooks of 1/4\" rod 'one every metre' (we use 40 cm, see above) and a 3\" PVC downpipe — closer to what a Nicaraguan crew will build.",
+   "sources": [
+    {
+     "t": "Thomas & Martinson (2007), Roofwater Harvesting: A Handbook for Practitioners, IRC TP49 (ch. 8 guttering)",
+     "u": "https://assets.publishing.service.gov.uk/media/57a08bdbed915d622c000f47/TP49Roofwater_07.pdf"
+    },
+    {
+     "t": "BID (2017), Manual de construcción de cosecha de aguas lluvia en barrios populares de Tegucigalpa",
+     "u": "https://publications.iadb.org/publications/spanish/document/Manual_de_construcci%C3%B3n_de_cosecha_de_aguas_lluvia_en_barrios_populares_de_Tegucigalpa_es.pdf"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Bent zinc U or split 4\" PVC pipe on wire hooks, end outlet, no tank — or no gutter at all and a 40 cm gravel drip trench along the eave. Under ~US$3/m (estimate). Fine for sheds; risky for mosquitoes if it sags.",
+  "smart": "Factory 4\" PVC trapezoid (check its area on the data sheet) or a 125 mm D-profile Galvalume gutter (6,300 mm², NCC type D) — aim ≥6,000 mm² (own pick), hangers ≤40 cm screwed to the rafter tails, centre outlet, 1% fall each way, front lip 10 mm below the fascia, 75 mm (3\") downpipe, leaf mesh, first-flush + 2,500 L tank. ≈US$5/m gutter + US$141 tank kit (Honduras 2017 prices).",
+  "premium": "Sheet-metal-shop 150 mm D-profile (9,000 mm²) or large rectangular (7,900 mm²) gutter in Galvalume or aluminium, stainless 316 fixings, rainheads with visible overflow, 90–100 mm downpipes, 5,000 L+ tanks on the ground or a low braced plinth (a raised stand needs an engineer: ~5 t in a seismic zone). Price not found (estimate 2–3× smart)."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Size for ~210 mm/h (Managua/Rivas IDF), smart tier, and connect every roof to a tank — the dry season makes the gutter an investment, not a cost. Salt air: UV-stabilized PVC or the same metal as the roof (Galvalume/zinc) with stainless or coated screws; no copper, no mixed metals. Dump the first flush hard after the dusty dry season (1 L/m²)."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Size up for ~250 mm/h (estimate): ≥7,900 mm² rectangular or 150 mm D-profile, 90–100 mm downpipes, outlet every ≤6 m of run. Through-bolt or strap hangers into rafter tails, keep eaves short (OAS: 8 in open) and make long runs removable before a hurricane warning — a torn gutter takes the fascia with it and flies. With 2,500–6,500 mm/yr, tanks fill fast: use them for washing; mosquito control (slope, mesh, cleaning) matters even more in year-round rain."
+  }
+ },
+ "safety": "Gutter work is ladder work: two people, ladder at 1 in 4, never stand on the gutter or the fascia. Hurricane coast: a gutter is a sail and a missile — strap or bolt it to the framing and take removable runs down before a warning; never fix it only to a thin fascia board. Do not drink tank water untreated (boil or chlorinate), and do not collect drinking water from roofs with lead flashings or treated timber (Level/BRANZ). Every gutter and tank must drain or be sealed: standing water breeds Aedes (dengue, Zika, chikungunya). A full tank is heavy (2,500 L ≈ 2.5 t): keep it on the ground or a low, braced plinth — a raised tank stand in a seismic zone needs an engineer.",
+ "steps": [
+  "Measure each roof side in plan (length × eave-to-ridge run). Flow L/s = mm/h × m² ÷ 3,600 — use 210 mm/h Pacific, 250 Caribbean (estimate).",
+  "Pick the gutter: ≥6,000 mm² Pacific (own pick: 125 mm D-profile 6,300 mm², or a 4\" trapezoid whose data sheet shows ≥6,000), ≥7,900 mm² Caribbean; 75 mm downpipe (90–100 mm Caribbean).",
+  "Place the outlet in the middle of each eave (max 12 m of gutter per downpipe; aim ≤6 m per run).",
+  "Snap a chalk line from a level line, not from the roof edge: 10 mm drop per metre toward the outlet.",
+  "Fix hangers every ≤40 cm into rafter tails, front lip ≥10 mm below the top of the fascia, gutter centre ~20 mm out from the sheet edge.",
+  "Leave expansion room in PVC: 31 mm gap at a joint every 6 m (Wavin); seal all joints and cut edges.",
+  "Downpipe brackets every ≤1.5 m; discharge to the first-flush + tank, or onto a splash block ≥1 m from the wall.",
+  "Hose test: no water standing after 10 minutes. Put the monthly clean-out on the house checklist."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Gutter that drains, overflows outward and breeds nothing</text><text x=\"10\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">1 · Eave section</text><line x1=\"20\" y1=\"60\" x2=\"120\" y2=\"95\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"86\" x2=\"96\" y2=\"150\" stroke=\"#ecebe4\" stroke-width=\"5\"/><path d=\"M104,96 L104,122 Q104,132 116,132 L128,132 Q136,132 136,124 L136,106\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2.5\"/><line x1=\"99\" y1=\"100\" x2=\"104\" y2=\"100\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"92\" y1=\"88\" x2=\"150\" y2=\"88\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3,2\"/><line x1=\"136\" y1=\"106\" x2=\"150\" y2=\"106\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3,2\"/><text x=\"152\" y=\"92\" fill=\"#ecebe4\" font-size=\"8\">top of fascia</text><text x=\"152\" y=\"104\" fill=\"#d9774a\" font-size=\"8\">front bead ≥10 mm lower</text><path d=\"M138,108 Q150,115 152,128\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><text x=\"152\" y=\"138\" fill=\"#d9774a\" font-size=\"8\">overflow spills OUT</text><text x=\"10\" y=\"160\" fill=\"#ecebe4\" font-size=\"8\">Hangers ≤40 cm, screwed to rafter tails</text><text x=\"10\" y=\"172\" fill=\"#ecebe4\" font-size=\"8\">Gutter centre ~20 mm out from sheet edge</text><text x=\"200\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">2 · 9.2 m eave, centre outlet</text><line x1=\"205\" y1=\"60\" x2=\"275\" y2=\"80\" stroke=\"#6fbf73\" stroke-width=\"3\"/><line x1=\"275\" y1=\"80\" x2=\"345\" y2=\"60\" stroke=\"#6fbf73\" stroke-width=\"3\"/><line x1=\"205\" y1=\"55\" x2=\"345\" y2=\"55\" stroke=\"#ecebe4\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><rect x=\"269\" y=\"80\" width=\"12\" height=\"60\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><text x=\"207\" y=\"50\" fill=\"#ecebe4\" font-size=\"8\">4.6 m @ 1% ← → 4.6 m @ 1%</text><text x=\"286\" y=\"100\" fill=\"#ecebe4\" font-size=\"8\">−46 mm</text><text x=\"286\" y=\"112\" fill=\"#ecebe4\" font-size=\"8\">75 mm</text><text x=\"200\" y=\"158\" fill=\"#ecebe4\" font-size=\"8\">Size ≥6,000 mm² (Pacific, own pick)</text><text x=\"200\" y=\"170\" fill=\"#ecebe4\" font-size=\"8\">≥7,900 mm² / 150 mm D (Caribbean)</text><line x1=\"10\" y1=\"185\" x2=\"350\" y2=\"185\" stroke=\"#ecebe4\" stroke-width=\"0.5\"/><text x=\"10\" y=\"200\" fill=\"#6fbf73\" font-size=\"8.5\">No flat spot = no standing water = no Aedes larvae.</text><text x=\"10\" y=\"213\" fill=\"#6fbf73\" font-size=\"8.5\">First 0.5–1 L per m² of roof goes to waste before the tank.</text></svg>",
+ "videos": [
+  {
+   "t": "Instalación de canales y bajantes Pavco Wavin (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=ha0Q-B2A0lA"
+  },
+  {
+   "t": "12 Steps of Rain Harvesting — Step 5: Divert the first flush",
+   "u": "https://www.youtube.com/watch?v=VRhp7mxqzeo"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Thomas & Martinson (2007), Roofwater Harvesting: A Handbook for Practitioners, IRC TP49 (ch. 8 guttering)",
+   "u": "https://assets.publishing.service.gov.uk/media/57a08bdbed915d622c000f47/TP49Roofwater_07.pdf"
+  },
+  {
+   "t": "NCC 2022 Housing Provisions Part 7.4 — Gutters and downpipes (Australia)",
+   "u": "https://ncc.abcb.gov.au/editions/ncc-2022/adopted/housing-provisions/7-roof-and-wall-cladding/part-74-gutters-and-downpipes"
+  },
+  {
+   "t": "BID (2017), Manual de construcción de cosecha de aguas lluvia en barrios populares de Tegucigalpa",
+   "u": "https://publications.iadb.org/publications/spanish/document/Manual_de_construcci%C3%B3n_de_cosecha_de_aguas_lluvia_en_barrios_populares_de_Tegucigalpa_es.pdf"
+  }
+ ],
+ "crew_es": [
+  "Mide cada lado del techo. Calcula: mm/h × m² ÷ 3,600 = litros por segundo.",
+  "Bajante en el centro del alero, nunca más de 6 m de canal hacia cada bajante.",
+  "Marca la línea con nivel, no con el borde del zinc: 1 cm de caída por cada metro.",
+  "Ganchos cada 40 cm, atornillados al cabio, no solo a la fascia.",
+  "El labio de enfrente del canal 1 cm más bajo que la fascia: si rebalsa, que caiga afuera.",
+  "Junta de dilatación de 3 cm cada 6 m en PVC; sella uniones.",
+  "Prueba con manguera: a los 10 minutos no debe quedar agua en el canal.",
+  "Cada mes: limpia hojas y vacía el desviador de primeras aguas."
+ ],
+ "materials": [
+  {
+   "name": "PVC rain gutter, 4\" trapezoid",
+   "cost": "US$5.04/m (Honduras 2017, BID manual); Nicaraguan price not found",
+   "life": "Long if UV-stabilized and hung every 40 cm; cheap PVC goes brittle in sun (estimate)",
+   "use": "Worker houses, Pacific — no rust in salt air"
+  },
+  {
+   "name": "Galvalume / zinc formed gutter, 125–150 mm",
+   "cost": "Not found; sheet-metal shop job (estimate 1.5–2× PVC)",
+   "life": "Same metal as the roof = no galvanic corrosion; cut edges rust if unsealed (estimate)",
+   "use": "Beach house, Caribbean big sizes"
+  },
+  {
+   "name": "PVC downpipe 3\" (75 mm)",
+   "cost": "US$3.75/m (Honduras 2017, BID manual)",
+   "life": "Decades in shade; paint it if in full sun (estimate)",
+   "use": "One per eave, centre outlet"
+  },
+  {
+   "name": "First-flush interceptor",
+   "cost": "US$26 (Honduras 2017, BID manual); a capped 4\" pipe standpipe is cheaper (estimate)",
+   "life": "As long as the pipe; the drain valve clogs if not cleaned (estimate)",
+   "use": "Before every tank: 0.5–1 L per m² of roof"
+  },
+  {
+   "name": "Plastic water tank 2,500 L",
+   "cost": "US$115 (Honduras 2017, BID manual)",
+   "life": "UV-stabilized tanks last many years in shade (estimate)",
+   "use": "Pacific dry-season supply; lid tight against mosquitoes"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Farmer,_Nicaragua.jpg?width=900",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184956.jpg.htm",
+   "author": "Neil Palmer (CIAT)",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "A Nicaraguan farmer hosting a pilot project that stores rainwater to irrigate food crops through the intense dry season (file 'Farmer, Nicaragua.jpg'): every m² of roof is a litre per mm of rain you can keep."
+  },
+  {
+   "src": "https://live.staticflickr.com/8172/29123200595_d7ab6f64f7_b.jpg",
+   "page": "https://www.flickr.com/photos/sasha-india/29123200595/",
+   "author": "Sasha India",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A roof on Ometepe, Nicaragua ('El Jardín de la Vida' project). Look at the roof edge: where does the water go in a cloudburst — into a gutter, or onto the foot of the wall?"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_caymanian_home_east_end.jpg?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_caymanian_home_east_end.jpg",
+   "author": "Lhb1239",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A traditional Caymanian home, East End, Grand Cayman: on a hurricane coast the eaves stay short and anything hung on the edge must be tied to the frame, or it leaves with the wind."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "León, Nicaragua, on the Pacific side like Aposentillo: a sea of roofs. Each one could fill a 2,500 L tank with about 40 mm of rain (own math for a 66 m² roof)."
+  },
+  {
+   "src": "https://live.staticflickr.com/5722/23209487072_51a3c91439_b.jpg",
+   "page": "https://www.flickr.com/photos/usdagov/23209487072",
+   "author": "Lance Cheung / U.S. Department of Agriculture",
+   "license": "Public domain (US Government work)",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "caption": "Greenhouses in Watsonville, California, with a rainwater-harvesting pond built with USDA support: the same idea at farm scale — catch water off the roof, store it, use it in the dry months."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Instalación de canales y bajantes Pavco Wavin",
+   "u": "https://www.youtube.com/watch?v=ha0Q-B2A0lA"
+  },
+  {
+   "t": "Instala canales PVC paso a paso",
+   "u": "https://www.youtube.com/watch?v=IS_OsOLFEOY"
+  },
+  {
+   "t": "Instalación de canaleta galvanizada 1 de 2",
+   "u": "https://www.youtube.com/watch?v=fg6FDMAQn_c"
+  },
+  {
+   "t": "Como instalar calha de beiral na telha de fibrocimento",
+   "u": "https://www.youtube.com/watch?v=N_bCcaqsXFI"
+  },
+  {
+   "t": "12 Steps of Rain Harvesting — Step 5: Divert the First Flush of Rainwater",
+   "u": "https://www.youtube.com/watch?v=VRhp7mxqzeo"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Blanco Chávez (2024), Curvas IDF de seis estaciones de Nicaragua, La Calera (UNA)",
+   "u": "https://portal.amelica.org/ameli/journal/306/3065042007/html/"
+  },
+  {
+   "t": "NCC 2022 Housing Provisions Part 7.4 — Gutters and downpipes (Australia)",
+   "u": "https://ncc.abcb.gov.au/editions/ncc-2022/adopted/housing-provisions/7-roof-and-wall-cladding/part-74-gutters-and-downpipes"
+  },
+  {
+   "t": "BRANZ — Designing gutters to cope with high rainfall",
+   "u": "https://www.branz.co.nz/design-build/articles/designing-gutters-to-cope-with-high-rainfall"
+  },
+  {
+   "t": "BRANZ — Sizing gutters and downpipes (worked example)",
+   "u": "https://www.branz.co.nz/design-build/articles/sizing-gutters-and-downpipes"
+  },
+  {
+   "t": "Grafman, To Catch the Rain — 4.3 Gutter and downspout sizing",
+   "u": "https://eng.libretexts.org/Bookshelves/Environmental_Engineering_(Sustainability_and_Conservation)/Book%3A_To_Catch_the_Rain_(Grafman)/04%3A_Calculations/4.03%3A_Gutter_and_Downspout_Sizing"
+  },
+  {
+   "t": "Grafman, To Catch the Rain — 4.4 First-flush sizing",
+   "u": "https://eng.libretexts.org/Bookshelves/Environmental_Engineering_(Sustainability_and_Conservation)/Book%3A_To_Catch_the_Rain_(Grafman)/04%3A_Calculations/4.04%3A_First-Flush_Sizing"
+  },
+  {
+   "t": "Thomas & Martinson (2007), Roofwater Harvesting: A Handbook for Practitioners, IRC TP49 (ch. 8 guttering)",
+   "u": "https://assets.publishing.service.gov.uk/media/57a08bdbed915d622c000f47/TP49Roofwater_07.pdf"
+  },
+  {
+   "t": "BID (2017), Manual de construcción de cosecha de aguas lluvia en barrios populares de Tegucigalpa",
+   "u": "https://publications.iadb.org/publications/spanish/document/Manual_de_construcci%C3%B3n_de_cosecha_de_aguas_lluvia_en_barrios_populares_de_Tegucigalpa_es.pdf"
+  },
+  {
+   "t": "GWP Centroamérica (2017), Recomendaciones para sistemas de captación de agua de lluvia (SCALL)",
+   "u": "https://www.gwp.org/globalassets/global/gwp-cam_files/recomendaciones-scall.pdf"
+  },
+  {
+   "t": "Level (BRANZ) — Harvesting rainwater for human consumption",
+   "u": "https://www.level.org.nz/water/water-supply/mains-or-rainwater/harvesting-rainwater/"
+  },
+  {
+   "t": "Amanco Wavin — Canales lluvia, guía de instalación (2024)",
+   "u": "https://mediahub.wavin.com/m/40c71fe76547c881/original/Gui-a-de-Instalacio-n-Canales-lluvia.pdf"
+  },
+  {
+   "t": "Increasing role of roof gutters as Aedes aegypti breeding sites in Guadeloupe (J. Trop. Med. 2012) — abstract",
+   "u": "https://doaj.org/article/aa7226759f89490087b9ad79c92bcc68"
+  },
+  {
+   "t": "Country Studies — Nicaragua: climate",
+   "u": "http://countrystudies.us/nicaragua/21.htm"
+  },
+  {
+   "t": "OAS CDMP — Basic Minimum Standards for Retrofitting (Caribbean)",
+   "u": "https://www.oas.org/CDMP/document/minstds/minstds.htm"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Techos y ventilación",
+   "title": "Canales para un aguacero de 200 mm/h: bajante al centro, 1% de caída, rebalse hacia afuera — y ni un charco para zancudos",
+   "hook": "Ricardo, un aguacero nicaragüense pega ~190–210 mm/h durante 5 minutos (tormenta de 10 años, curvas IDF de Managua y Rivas), así que un lado del techo de una casa de trabajador le tira ~2 litros por segundo a su canal (cálculo nuestro). Dimensiona el canal para eso (≥6,000 mm², nuestra elección entre los perfiles de 5,200 y 6,300 mm² del código), pon la bajante al centro con 1% de caída hacia ella, deja el labio de enfrente 10 mm más bajo que la fascia para que rebalse hacia afuera y no hacia adentro — y nunca dejes un tramo plano: en Guadalupe el 17–37% de los canales criaban el zancudo del dengue.",
+   "segments": [
+    {
+     "title": "Tu tormenta de diseño tiene número: ~200 mm/h, no 'llueve mucho'",
+     "text": "La lluvia anual (2,500–6,500 mm en las llanuras del Caribe) te dice cuánta agua puedes juntar. Un canal falla en los peores 5 minutos, así que necesita la intensidad:\n\n• Las primeras curvas IDF publicadas de Nicaragua (Blanco Chávez 2024, UNA): tormenta de 5 minutos y 10 años = 208.6 mm/h en el aeropuerto de Managua, 189.8 en Rivas, 212.9 en Juigalpa; de 60 minutos = 75.6 mm/h en Managua.\n• No encontramos curva IDF para Bluefields ni La Cruz. Darwin (Australia, tropical) usa 233 mm/h (5% de probabilidad al año) y 274 mm/h (1%) para 5 minutos (NCC 2022). Cifra de trabajo para La Cruz: ~250 mm/h (estimado).\n• Caudal = intensidad × área de techo ÷ 3,600. Un lado de una casa de trabajador de 6 × 8 m con aleros de 60 cm (Pacífico; en la costa de huracanes deja los aleros de la casa en ≤45 cm y da sombra con un techo de corredor separado — lección 2026-12-19) son ~33 m² de techo en planta → 209 × 33 ÷ 3,600 ≈ 1.9 L/s; a 250 mm/h ≈ 2.3 L/s (cálculo nuestro).\n• Las reglas prácticas difieren 2×: la de Grafman '1 cm² de canal por m² de techo' da 3,300 mm² para ese lado; la tabla australiana para 200 mm/h y 30–50 m² por bajante pide 5,200–6,500 mm² (tipos NCC C 'canal D de 115 mm' o A 'rectangular mediano'). La regla de cosecha es para juntar agua, la del código es para que no llegue a tus paredes → usa la del código.\n• El NCC diseña los canales de alero para una tormenta del 5% al año y exige que el rebalse aguante una del 1% sin que entre agua al edificio."
+    },
+    {
+     "title": "El trazado es gratis: bajante al centro, 1% de caída a cada lado, labio 10 mm más bajo, ganchos cada 40 cm",
+     "text": "Cuatro decisiones que casi no cuestan y deciden si el canal funciona 20 años:\n\n1. Bajante al centro. El NCC permite máximo 12 m de canal por bajante. Una bajante central en un alero de 9.2 m deja dos tramos de 4.6 m, cada uno con la mitad del caudal (~1 L/s a 209 mm/h, cálculo nuestro).\n2. Caída de 1% (10 mm por metro) en todo el tramo. TP49 (manual del IRC): pendientes de ½–1%, y para duplicar la capacidad hay que cuadruplicar la pendiente; dice que los trazados con tramos planos no se deben usar donde hay dengue o malaria. Wavin recomienda 2% para su canal de PVC; BRANZ pone 1:500 como mínimo. 1% en 4.6 m = 46 mm de caída — dentro del límite de 60 mm de TP49 para la separación bajo el borde del techo de una casa si el extremo alto queda pegado bajo la lámina (≤14 mm) (cálculo nuestro). Con una sola bajante en la punta al 1% caería 92 mm y el agua saltaría por encima del canal.\n3. Labio de enfrente al menos 10 mm más bajo que el borde de la fascia (NCC). Cuando las hojas lo tapan en un aguacero, el agua rebalsa por delante y no por detrás hacia la fascia, los cabios y la pared.\n4. Ganchos cada 40 cm o menos (máximo de Wavin para su canal de PVC; TP49 muestra tacos cada 60 cm). Un canal pandeado es una pila. En techos de zinc ondulado pon el centro del canal ~20 mm afuera del borde de la lámina para que el agua no salte por encima (TP49).\n\nRevísalo con manguera al entregar: ni gota de agua estancada a los 10 minutos.",
+     "roi": {
+      "cost": "≈ C$0 extra (trazado); ganchos de más ≈ C$300–500 por casa (estimado)",
+      "result": "La mitad del caudal por tramo, sin agua estancada, el rebalse cae afuera de la pared",
+      "avoid": "Fascia y cabios podridos, paredes mojadas, una pila de zancudos bajo el alero del cuarto",
+      "verdict": "Hazlo siempre"
+     }
+    },
+    {
+     "title": "Convierte el canal en agua: desviador de primeras aguas + tanque de 2,500 L",
+     "text": "En el Pacífico el verano es largo. Un canal que llena un tanque se paga solo:\n\n• 1 mm de lluvia = 1 litro por m² de techo (manual BID Tegucigalpa). La lámina galvanizada escurre ~90% (GWP Centroamérica, C = 0.90).\n• Techo de 66 m² de casa de trabajador × 0.9 → ~59 L por mm. Un tanque de 2,500 L se llena con ~42 mm de lluvia — dos buenos aguaceros (cálculo nuestro).\n• Una familia de 5 a 20–30 L por persona al día (GWP) usa 100–150 L/día → un tanque lleno son 17–25 días de agua para tomar, cocinar y lavar (cálculo nuestro).\n• Bota las primeras aguas. Level/BRANZ: 0.2 L/m² con techo limpio, 0.5 L/m² con mucha suciedad; Grafman: 0.41 L/m² y 'la contaminación se reduce a la mitad por cada mm botado'; el manual de Tegucigalpa usa 1 L/m². Para un techo polvoso del Pacífico después del verano usa 0.5–1 L/m² → 33–66 L por casa (cálculo nuestro).\n• Precios de Honduras (manual BID, 2017): canal PVC 4\" US$5.04/m, bajante 3\" US$3.75/m, interceptor de primeras aguas US$26, tanque de 2,500 L US$115. Aún no encontramos precios de Nicaragua.",
+     "roi": {
+      "cost": "≈ US$141 (interceptor + tanque de 2,500 L, precios Honduras 2017) ≈ C$5,200 (estimado a C$36.62/US$)",
+      "result": "~2,500 L cada dos aguaceros; 17–25 días de agua de una familia por llenada (cálculo nuestro)",
+      "avoid": "Acarrear o comprar agua en verano; el chorro del techo cavando zanjas al pie de la pared",
+      "verdict": "Hazlo en cada casa del Pacífico; en el Caribe para agua de lavar"
+     }
+    },
+    {
+     "title": "El canal plano, pandeado y tapado es una fábrica de dengue",
+     "text": "Guadalupe (Antillas francesas), 123 casas: entre el 17.2% y el 37.5% de los canales tenían Aedes aegypti, de zonas húmedas a secas; los autores llaman a los canales 'los criaderos más importantes' en algunos lugares, y en la zona seca la mayoría de las casas no tenía otro criadero (J. Trop. Med. 2012). TP49 dice que el canal pandeado ofrece 'pozas permanentes para zancudos', y que la falla del canal es la causa más común de falla de los sistemas de agua de lluvia.\n\nEl punto de The Skeptic: nadie los limpia. La malla para hojas se puede tapar en un invierno en La Cruz y el PVC se pandea con el sol fuerte si los ganchos están lejos (estimado). Solución: ganchos a 40 cm, prueba con manguera al entregar, una persona responsable y limpieza mensual + vaciado del desviador en la lista de la casa — y donde nadie se haga cargo, no pongas canal y usa una zanja de grava bajo el alero."
+    },
+    {
+     "title": "Cómo ponen canal los trópicos pobres: tubo partido, lámina doblada, bambú",
+     "text": "TP49 (IRC, manual para técnicos) dimensiona canales tropicales para 2 mm por minuto (120 mm/h): cerca del 10% de la lluvia tropical cae más rápido que eso, pero en un año el rebalse es solo 2–3% de la escorrentía. Es una regla de cosecha, no de 'proteger la pared'. Su tabla: 66 m² de techo → canal de 100 mm de ancho, bajante de 40 mm.\n\nCanales baratos que describe: tubo PVC de 50 mm cortado a lo largo (muy flojo si la pared es de solo 1 mm), lámina de zinc cortada y doblada en U (filos, óxido, uniones que gotean), media caña de bambú, hasta tallos de banano en tramos cortos. La media caña es la más barata y fácil de limpiar; la V gasta material y se tapa. El manual de Tegucigalpa (BID) usa canal PVC trapezoidal de 4\" en ganchos de varilla de 1/4\" 'uno cada metro' (nosotros usamos 40 cm, ver arriba) y bajante PVC de 3\" — más cerca de lo que construirá una cuadrilla nicaragüense."
+    }
+   ],
+   "tiers": {
+    "cheap": "U de zinc doblada o tubo PVC de 4\" partido en ganchos de alambre, bajante en la punta, sin tanque — o nada de canal y una zanja de grava de 40 cm bajo el alero. Menos de ~US$3/m (estimado). Sirve para bodegas; riesgo de zancudos si se pandea.",
+    "smart": "Canal PVC trapezoidal de fábrica de 4\" (revisa su área en la ficha técnica) o canal Galvalume de perfil D de 125 mm (6,300 mm², tipo D del NCC) — busca ≥6,000 mm² (elección nuestra), ganchos cada ≤40 cm atornillados a los cabios, bajante al centro, 1% de caída a cada lado, labio 10 mm más bajo que la fascia, bajante de 75 mm (3\"), malla para hojas, desviador de primeras aguas + tanque de 2,500 L. ≈US$5/m de canal + US$141 el kit de tanque (precios Honduras 2017).",
+    "premium": "Canal de taller perfil D de 150 mm (9,000 mm²) o rectangular grande (7,900 mm²) en Galvalume o aluminio, tornillería inoxidable 316, cajas colectoras con rebalse visible, bajantes de 90–100 mm, tanques de 5,000 L+ en el suelo o sobre un pedestal bajo y arriostrado (una torre necesita ingeniero: ~5 t en zona sísmica). Sin precio encontrado (estimado 2–3× el smart)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Dimensiona para ~210 mm/h (IDF Managua/Rivas), nivel smart, y conecta cada techo a un tanque — el verano convierte el canal en inversión, no en gasto. Aire salado: PVC con protección UV o el mismo metal del techo (Galvalume/zinc) con tornillos inoxidables o recubiertos; nada de cobre ni metales mezclados. Bota bien las primeras aguas después del verano polvoso (1 L/m²)."
+    },
+    "caribbean": {
+     "why": "Sube el tamaño para ~250 mm/h (estimado): canal rectangular ≥7,900 mm² o perfil D de 150 mm, bajantes de 90–100 mm, una bajante cada ≤6 m de tramo. Ganchos con perno pasante o fleje al cabio, aleros cortos (OAS: 8 pulgadas abiertos) y tramos largos desmontables antes de una alerta de huracán — un canal arrancado se lleva la fascia y sale volando. Con 2,500–6,500 mm/año los tanques se llenan rápido: úsalos para lavar; el control de zancudos (pendiente, malla, limpieza) importa aún más con lluvia todo el año."
+    }
+   },
+   "safety": "Poner canales es trabajo en escalera: dos personas, escalera a 1 por 4, nunca pararse en el canal ni en la fascia. Costa de huracanes: el canal es vela y proyectil — amárralo o empernálo a la estructura y baja los tramos desmontables antes de una alerta; nunca lo fijes solo a una fascia delgada. No tomes agua del tanque sin tratar (hervir o clorar), y no juntes agua para tomar de techos con tapajuntas de plomo o madera tratada (Level/BRANZ). Todo canal y tanque debe drenar o estar sellado: el agua estancada cría Aedes (dengue, zika, chikungunya). Un tanque lleno pesa (2,500 L ≈ 2.5 t): ponlo en el suelo o en un pedestal bajo y arriostrado — una torre de tanque en zona sísmica necesita ingeniero.",
+   "steps": [
+    "Mide cada lado del techo en planta (largo × distancia alero-cumbrera). Caudal L/s = mm/h × m² ÷ 3,600 — usa 210 mm/h en el Pacífico, 250 en el Caribe (estimado).",
+    "Escoge el canal: ≥6,000 mm² en el Pacífico (elección nuestra: perfil D de 125 mm 6,300 mm², o trapezoidal de 4\" cuya ficha muestre ≥6,000), ≥7,900 mm² en el Caribe; bajante de 75 mm (90–100 mm en el Caribe).",
+    "Pon la bajante al centro de cada alero (máximo 12 m de canal por bajante; busca ≤6 m por tramo).",
+    "Marca la línea con tiza desde una línea a nivel, no desde el borde del techo: 10 mm de caída por metro hacia la bajante.",
+    "Fija ganchos cada ≤40 cm a los cabios, labio de enfrente ≥10 mm más bajo que el borde de la fascia, centro del canal ~20 mm afuera del borde de la lámina.",
+    "Deja dilatación en el PVC: 31 mm de separación en una unión cada 6 m (Wavin); sella uniones y cortes.",
+    "Abrazaderas de bajante cada ≤1.5 m; descarga al desviador + tanque, o sobre un bloque de salpicadura a ≥1 m de la pared.",
+    "Prueba con manguera: nada de agua estancada a los 10 minutos. Pon la limpieza mensual en la lista de la casa."
+   ],
+   "materials": [
+    {
+     "name": "Canal pluvial PVC trapezoidal de 4\"",
+     "cost": "US$5.04/m (Honduras 2017, manual BID); sin precio en Nicaragua",
+     "life": "Larga si tiene protección UV y ganchos cada 40 cm; el PVC barato se pone quebradizo al sol (estimado)",
+     "use": "Casas de trabajadores, Pacífico — no se oxida con aire salado"
+    },
+    {
+     "name": "Canal formado de Galvalume / zinc, 125–150 mm",
+     "cost": "Sin precio; trabajo de taller de hojalatería (estimado 1.5–2× PVC)",
+     "life": "Mismo metal que el techo = sin corrosión galvánica; los cortes se oxidan si no se sellan (estimado)",
+     "use": "Casa de playa, tamaños grandes en el Caribe"
+    },
+    {
+     "name": "Bajante PVC de 3\" (75 mm)",
+     "cost": "US$3.75/m (Honduras 2017, manual BID)",
+     "life": "Décadas a la sombra; píntala si queda a pleno sol (estimado)",
+     "use": "Una por alero, al centro"
+    },
+    {
+     "name": "Interceptor de primeras aguas",
+     "cost": "US$26 (Honduras 2017, manual BID); un tubo de 4\" tapado es más barato (estimado)",
+     "life": "Lo que dure el tubo; la válvula de purga se tapa si no se limpia (estimado)",
+     "use": "Antes de cada tanque: 0.5–1 L por m² de techo"
+    },
+    {
+     "name": "Tanque plástico de 2,500 L",
+     "cost": "US$115 (Honduras 2017, manual BID)",
+     "life": "Los tanques con protección UV duran muchos años a la sombra (estimado)",
+     "use": "Agua de verano en el Pacífico; tapa bien cerrada contra zancudos"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Un agricultor nicaragüense con un proyecto piloto que guarda agua de lluvia para regar cultivos durante el verano fuerte (archivo 'Farmer, Nicaragua.jpg'): cada m² de techo es un litro por cada mm de lluvia que puedes guardar."
+    },
+    {
+     "caption": "Un techo en Ometepe, Nicaragua (proyecto 'El Jardín de la Vida'). Mira el borde del techo: ¿a dónde va el agua en un aguacero — a un canal o al pie de la pared?"
+    },
+    {
+     "caption": "Una casa tradicional caimanesa, East End, Gran Caimán: en una costa de huracanes los aleros se quedan cortos y todo lo que cuelga del borde debe ir amarrado a la estructura, o se va con el viento."
+    },
+    {
+     "caption": "León, Nicaragua, en el Pacífico como Aposentillo: un mar de techos. Cada uno podría llenar un tanque de 2,500 L con unos 40 mm de lluvia (cálculo nuestro para un techo de 66 m²)."
+    },
+    {
+     "caption": "Invernaderos en Watsonville, California, con una laguna de cosecha de agua de lluvia hecha con apoyo del USDA: la misma idea a escala de finca — juntar el agua del techo, guardarla y usarla en los meses secos."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Instalación de canales y bajantes Pavco Wavin"
+    },
+    {
+     "t": "Instala canales PVC paso a paso"
+    },
+    {
+     "t": "Instalación de canaleta galvanizada 1 de 2"
+    },
+    {
+     "t": "Cómo instalar canal de alero en techo de fibrocemento (en portugués)"
+    },
+    {
+     "t": "12 pasos de la cosecha de lluvia — Paso 5: desviar las primeras aguas (en inglés)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Canal que drena, rebalsa hacia afuera y no cría zancudos</text><text x=\"10\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">1 · Corte del alero</text><line x1=\"20\" y1=\"60\" x2=\"120\" y2=\"95\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"86\" x2=\"96\" y2=\"150\" stroke=\"#ecebe4\" stroke-width=\"5\"/><path d=\"M104,96 L104,122 Q104,132 116,132 L128,132 Q136,132 136,124 L136,106\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2.5\"/><line x1=\"99\" y1=\"100\" x2=\"104\" y2=\"100\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"92\" y1=\"88\" x2=\"150\" y2=\"88\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3,2\"/><line x1=\"136\" y1=\"106\" x2=\"150\" y2=\"106\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3,2\"/><text x=\"152\" y=\"92\" fill=\"#ecebe4\" font-size=\"8\">borde de la fascia</text><text x=\"152\" y=\"104\" fill=\"#d9774a\" font-size=\"8\">labio ≥10 mm más bajo</text><path d=\"M138,108 Q150,115 152,128\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><text x=\"152\" y=\"138\" fill=\"#d9774a\" font-size=\"8\">el rebalse cae AFUERA</text><text x=\"10\" y=\"160\" fill=\"#ecebe4\" font-size=\"8\">Ganchos cada ≤40 cm, atornillados a los cabios</text><text x=\"10\" y=\"172\" fill=\"#ecebe4\" font-size=\"8\">Centro del canal ~20 mm afuera del zinc</text><text x=\"200\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">2 · Alero 9.2 m, bajante al centro</text><line x1=\"205\" y1=\"60\" x2=\"275\" y2=\"80\" stroke=\"#6fbf73\" stroke-width=\"3\"/><line x1=\"275\" y1=\"80\" x2=\"345\" y2=\"60\" stroke=\"#6fbf73\" stroke-width=\"3\"/><line x1=\"205\" y1=\"55\" x2=\"345\" y2=\"55\" stroke=\"#ecebe4\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><rect x=\"269\" y=\"80\" width=\"12\" height=\"60\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><text x=\"207\" y=\"50\" fill=\"#ecebe4\" font-size=\"8\">4.6 m al 1% ← → 4.6 m al 1%</text><text x=\"286\" y=\"100\" fill=\"#ecebe4\" font-size=\"8\">−46 mm</text><text x=\"286\" y=\"112\" fill=\"#ecebe4\" font-size=\"8\">75 mm</text><text x=\"200\" y=\"158\" fill=\"#ecebe4\" font-size=\"8\">Tamaño ≥6,000 mm² (Pacífico, nuestro)</text><text x=\"200\" y=\"170\" fill=\"#ecebe4\" font-size=\"8\">≥7,900 mm² / perfil D 150 mm (Caribe)</text><line x1=\"10\" y1=\"185\" x2=\"350\" y2=\"185\" stroke=\"#ecebe4\" stroke-width=\"0.5\"/><text x=\"10\" y=\"200\" fill=\"#6fbf73\" font-size=\"8.5\">Sin tramo plano = sin agua estancada = sin larvas de Aedes.</text><text x=\"10\" y=\"213\" fill=\"#6fbf73\" font-size=\"8.5\">Los primeros 0.5–1 L por m² de techo se botan antes del tanque.</text></svg>"
+  },
+  "pt": {
+   "theme": "Telhados e ventilação",
+   "title": "Calhas para um temporal de 200 mm/h: condutor no meio, 1% de caimento, transbordo para fora — e nenhuma poça para mosquito",
+   "hook": "Ricardo, um temporal nicaraguense bate ~190–210 mm/h por 5 minutos (chuva de 10 anos, curvas IDF de Manágua e Rivas), então um lado do telhado de uma casa de trabalhador joga ~2 litros por segundo na calha (conta nossa). Dimensione a calha para isso (≥6.000 mm², nossa escolha entre os perfis de 5.200 e 6.300 mm² do código), coloque o condutor no meio com 1% de caimento até ele, deixe a borda frontal 10 mm abaixo da testeira para transbordar para fora e não para dentro — e nunca deixe trecho plano: em Guadalupe 17–37% das calhas criavam o mosquito da dengue.",
+   "segments": [
+    {
+     "title": "Sua chuva de projeto tem número: ~200 mm/h, não 'chove muito'",
+     "text": "A chuva anual (2.500–6.500 mm nas planícies do Caribe) diz quanta água você pode captar. A calha falha nos piores 5 minutos, então precisa da intensidade:\n\n• As primeiras curvas IDF publicadas da Nicarágua (Blanco Chávez 2024, UNA): chuva de 5 minutos e 10 anos = 208,6 mm/h no aeroporto de Manágua, 189,8 em Rivas, 212,9 em Juigalpa; de 60 minutos = 75,6 mm/h em Manágua.\n• Não achamos curva IDF para Bluefields nem La Cruz. Darwin (Austrália, tropical) usa 233 mm/h (5% de chance por ano) e 274 mm/h (1%) para 5 minutos (NCC 2022). Número de trabalho para La Cruz: ~250 mm/h (estimativa).\n• Vazão = intensidade × área de telhado ÷ 3.600. Um lado de uma casa de trabalhador de 6 × 8 m com beirais de 60 cm (Pacífico; na costa de furacões mantenha os beirais da casa ≤45 cm e faça sombra com um telhado de varanda separado — lição 2026-12-19) tem ~33 m² de telhado em planta → 209 × 33 ÷ 3.600 ≈ 1,9 L/s; a 250 mm/h ≈ 2,3 L/s (conta nossa).\n• As regras práticas diferem 2×: a de Grafman '1 cm² de calha por m² de telhado' dá 3.300 mm² para esse lado; a tabela australiana para 200 mm/h e 30–50 m² por condutor pede 5.200–6.500 mm² (tipos NCC C 'calha D de 115 mm' ou A 'retangular média'). A regra de captação é para juntar água, a do código é para manter a água longe das paredes → use a do código.\n• O NCC dimensiona calhas de beiral para uma chuva de 5% ao ano e exige que o transbordo aguente uma de 1% sem entrar água no prédio."
+    },
+    {
+     "title": "O traçado é de graça: condutor no meio, 1% de caimento para cada lado, borda 10 mm mais baixa, suportes a cada 40 cm",
+     "text": "Quatro decisões que quase não custam e decidem se a calha funciona por 20 anos:\n\n1. Condutor no meio. O NCC permite no máximo 12 m de calha por condutor. Um condutor central num beiral de 9,2 m faz dois trechos de 4,6 m, cada um com metade da vazão (~1 L/s a 209 mm/h, conta nossa).\n2. Caimento de 1% (10 mm por metro) em todo o trecho. TP49 (manual do IRC): caimentos de ½–1%, e dobrar a capacidade exige 4× o caimento; diz que traçados com trechos planos não devem ser usados onde há dengue ou malária. A Wavin recomenda 2% para sua calha de PVC; a BRANZ coloca 1:500 como mínimo. 1% em 4,6 m = 46 mm de desnível — dentro do limite de 60 mm do TP49 para a folga sob a borda do telhado de uma casa se a ponta alta ficar justa sob a telha (≤14 mm) (conta nossa). Com um só condutor na ponta a 1% o desnível seria 92 mm e a água pularia por cima da calha.\n3. Borda frontal pelo menos 10 mm abaixo do topo da testeira (NCC). Quando as folhas entopem num temporal, a água transborda pela frente, não por trás para a testeira, os caibros e a parede.\n4. Suportes a cada 40 cm ou menos (máximo da Wavin para sua calha de PVC; o TP49 mostra tacos a cada 60 cm). Calha empenada é poça. Em telha ondulada, coloque o centro da calha ~20 mm para fora da borda da telha para a água não pular por cima (TP49).\n\nTeste com mangueira na entrega: nada de água parada depois de 10 minutos.",
+     "roi": {
+      "cost": "≈ C$0 a mais (traçado); suportes extras ≈ C$300–500 por casa (estimativa)",
+      "result": "Metade da vazão por trecho, sem água parada, transbordo cai fora da linha da parede",
+      "avoid": "Testeira e caibros podres, paredes molhadas, uma poça de mosquito sob o beiral do quarto",
+      "verdict": "Faça sempre"
+     }
+    },
+    {
+     "title": "Transforme a calha em água: descarte das primeiras águas + caixa de 2.500 L",
+     "text": "No Pacífico a seca é longa. Uma calha que enche uma caixa se paga sozinha:\n\n• 1 mm de chuva = 1 litro por m² de telhado (manual BID Tegucigalpa). Chapa galvanizada escoa ~90% (GWP América Central, C = 0,90).\n• Telhado de 66 m² de casa de trabalhador × 0,9 → ~59 L por mm. Uma caixa de 2.500 L enche com ~42 mm de chuva — dois bons temporais (conta nossa).\n• Uma família de 5 a 20–30 L por pessoa por dia (GWP) usa 100–150 L/dia → uma caixa cheia são 17–25 dias de água para beber, cozinhar e lavar (conta nossa).\n• Descarte as primeiras águas. Level/BRANZ: 0,2 L/m² com telhado limpo, 0,5 L/m² com muita sujeira; Grafman: 0,41 L/m² e 'a contaminação cai pela metade a cada mm descartado'; o manual de Tegucigalpa usa 1 L/m². Para um telhado empoeirado do Pacífico depois da seca use 0,5–1 L/m² → 33–66 L por casa (conta nossa).\n• Preços de Honduras (manual BID, 2017): calha PVC 4\" US$5,04/m, condutor 3\" US$3,75/m, separador de primeiras águas US$26, caixa de 2.500 L US$115. Ainda não achamos preços da Nicarágua.",
+     "roi": {
+      "cost": "≈ US$141 (separador + caixa de 2.500 L, preços Honduras 2017) ≈ C$5.200 (estimativa a C$36,62/US$)",
+      "result": "~2.500 L a cada dois temporais; 17–25 dias de água de uma família por enchimento (conta nossa)",
+      "avoid": "Carregar ou comprar água na seca; o jorro do telhado cavando valas no pé da parede",
+      "verdict": "Faça em toda casa do Pacífico; no Caribe para água de lavar"
+     }
+    },
+    {
+     "title": "A calha plana, empenada e entupida é uma fábrica de dengue",
+     "text": "Guadalupe (Antilhas francesas), 123 casas: entre 17,2% e 37,5% das calhas tinham Aedes aegypti, de áreas úmidas a secas; os autores chamam as calhas de 'os criadouros mais importantes' em alguns lugares, e na área seca a maioria das casas não tinha outro criadouro (J. Trop. Med. 2012). O TP49 diz que a calha empenada oferece 'poças permanentes para mosquitos', e que a falha da calha é a causa mais comum de falha dos sistemas de água de chuva.\n\nO ponto do The Skeptic: ninguém limpa. A tela de folhas pode entupir numa estação chuvosa em La Cruz e o PVC empena no sol forte se os suportes estiverem longe (estimativa). Solução: suportes a 40 cm, teste com mangueira na entrega, uma pessoa responsável e limpeza mensal + esvaziar o separador na lista da casa — e onde ninguém assumir isso, não ponha calha e use uma vala de brita sob o beiral."
+    },
+    {
+     "title": "Como os trópicos pobres fazem calha: cano partido, chapa dobrada, bambu",
+     "text": "O TP49 (IRC, manual para técnicos) dimensiona calhas tropicais para 2 mm por minuto (120 mm/h): cerca de 10% da chuva tropical cai mais rápido que isso, mas num ano o transbordo é só 2–3% do escoamento. É uma regra de captação, não de 'proteger a parede'. Sua tabela: 66 m² de telhado → calha de 100 mm de largura, condutor de 40 mm.\n\nCalhas baratas que descreve: cano PVC de 50 mm serrado ao comprido (mole demais se a parede tiver só 1 mm), telha de zinco cortada e dobrada em U (cantos cortantes, ferrugem, emendas que vazam), meio bambu, até talos de bananeira em trechos curtos. A meia-cana é a mais barata e fácil de limpar; o V gasta material e entope. O manual de Tegucigalpa (BID) usa calha PVC trapezoidal de 4\" em ganchos de vergalhão de 1/4\" 'um a cada metro' (nós usamos 40 cm, veja acima) e condutor PVC de 3\" — mais perto do que uma equipe nicaraguense vai construir."
+    }
+   ],
+   "tiers": {
+    "cheap": "U de zinco dobrada ou cano PVC de 4\" partido em ganchos de arame, condutor na ponta, sem caixa — ou nenhuma calha e uma vala de brita de 40 cm sob o beiral. Menos de ~US$3/m (estimativa). Serve para depósitos; risco de mosquito se empenar.",
+    "smart": "Calha PVC trapezoidal de fábrica de 4\" (confira a área na ficha técnica) ou calha Galvalume perfil D de 125 mm (6.300 mm², tipo D do NCC) — mire ≥6.000 mm² (escolha nossa), suportes a cada ≤40 cm parafusados nos caibros, condutor no meio, 1% de caimento para cada lado, borda 10 mm abaixo da testeira, condutor de 75 mm (3\"), tela de folhas, separador de primeiras águas + caixa de 2.500 L. ≈US$5/m de calha + US$141 o kit de caixa (preços Honduras 2017).",
+    "premium": "Calha de funilaria perfil D de 150 mm (9.000 mm²) ou retangular grande (7.900 mm²) em Galvalume ou alumínio, fixações inox 316, bocais coletores com transbordo visível, condutores de 90–100 mm, caixas de 5.000 L+ no chão ou num pedestal baixo e travado (uma torre precisa de engenheiro: ~5 t em zona sísmica). Preço não encontrado (estimativa 2–3× o smart)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Dimensione para ~210 mm/h (IDF Manágua/Rivas), nível smart, e ligue cada telhado a uma caixa — a seca transforma a calha em investimento, não custo. Maresia: PVC com proteção UV ou o mesmo metal do telhado (Galvalume/zinco) com parafusos inox ou revestidos; nada de cobre nem metais misturados. Descarte bem as primeiras águas depois da seca empoeirada (1 L/m²)."
+    },
+    "caribbean": {
+     "why": "Aumente para ~250 mm/h (estimativa): calha retangular ≥7.900 mm² ou perfil D de 150 mm, condutores de 90–100 mm, um condutor a cada ≤6 m de trecho. Suportes com parafuso passante ou fita metálica no caibro, beirais curtos (OAS: 8 polegadas abertos) e trechos longos desmontáveis antes de um alerta de furacão — uma calha arrancada leva a testeira junto e sai voando. Com 2.500–6.500 mm/ano as caixas enchem rápido: use para lavar; o controle de mosquito (caimento, tela, limpeza) importa ainda mais com chuva o ano todo."
+    }
+   },
+   "safety": "Colocar calha é trabalho de escada: duas pessoas, escada na proporção 1 para 4, nunca pisar na calha nem na testeira. Costa de furacões: a calha é vela e projétil — amarre ou parafuse na estrutura e retire os trechos desmontáveis antes de um alerta; nunca fixe só numa testeira fina. Não beba água da caixa sem tratar (ferver ou clorar), e não capte água de beber de telhados com rufos de chumbo ou madeira tratada (Level/BRANZ). Toda calha e caixa deve escoar ou estar vedada: água parada cria Aedes (dengue, zika, chikungunya). Uma caixa cheia pesa (2.500 L ≈ 2,5 t): deixe no chão ou num pedestal baixo e travado — uma torre de caixa em zona sísmica precisa de engenheiro.",
+   "steps": [
+    "Meça cada lado do telhado em planta (comprimento × distância beiral-cumeeira). Vazão L/s = mm/h × m² ÷ 3.600 — use 210 mm/h no Pacífico, 250 no Caribe (estimativa).",
+    "Escolha a calha: ≥6.000 mm² no Pacífico (escolha nossa: perfil D de 125 mm 6.300 mm², ou trapezoidal de 4\" cuja ficha mostre ≥6.000), ≥7.900 mm² no Caribe; condutor de 75 mm (90–100 mm no Caribe).",
+    "Coloque o condutor no meio de cada beiral (máximo 12 m de calha por condutor; mire ≤6 m por trecho).",
+    "Marque a linha com giz a partir de uma linha de nível, não da borda do telhado: 10 mm de caimento por metro até o condutor.",
+    "Fixe suportes a cada ≤40 cm nos caibros, borda frontal ≥10 mm abaixo do topo da testeira, centro da calha ~20 mm para fora da borda da telha.",
+    "Deixe dilatação no PVC: folga de 31 mm numa emenda a cada 6 m (Wavin); vede emendas e cortes.",
+    "Abraçadeiras do condutor a cada ≤1,5 m; descarga no separador + caixa, ou num bloco de respingo a ≥1 m da parede.",
+    "Teste com mangueira: nada de água parada depois de 10 minutos. Coloque a limpeza mensal na lista da casa."
+   ],
+   "materials": [
+    {
+     "name": "Calha pluvial PVC trapezoidal de 4\"",
+     "cost": "US$5,04/m (Honduras 2017, manual BID); sem preço na Nicarágua",
+     "life": "Longa se tiver proteção UV e suportes a cada 40 cm; PVC barato fica quebradiço ao sol (estimativa)",
+     "use": "Casas de trabalhadores, Pacífico — não enferruja na maresia"
+    },
+    {
+     "name": "Calha conformada de Galvalume / zinco, 125–150 mm",
+     "cost": "Sem preço; serviço de funilaria (estimativa 1,5–2× PVC)",
+     "life": "Mesmo metal do telhado = sem corrosão galvânica; cortes enferrujam se não vedados (estimativa)",
+     "use": "Casa de praia, tamanhos grandes no Caribe"
+    },
+    {
+     "name": "Condutor PVC de 3\" (75 mm)",
+     "cost": "US$3,75/m (Honduras 2017, manual BID)",
+     "life": "Décadas na sombra; pinte se ficar no sol pleno (estimativa)",
+     "use": "Um por beiral, no meio"
+    },
+    {
+     "name": "Separador de primeiras águas",
+     "cost": "US$26 (Honduras 2017, manual BID); um cano de 4\" tampado é mais barato (estimativa)",
+     "life": "O quanto durar o cano; a válvula de dreno entope se não limpar (estimativa)",
+     "use": "Antes de toda caixa: 0,5–1 L por m² de telhado"
+    },
+    {
+     "name": "Caixa d'água plástica de 2.500 L",
+     "cost": "US$115 (Honduras 2017, manual BID)",
+     "life": "Caixas com proteção UV duram muitos anos na sombra (estimativa)",
+     "use": "Água da seca no Pacífico; tampa bem fechada contra mosquito"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Um agricultor nicaraguense com um projeto piloto que guarda água de chuva para irrigar lavouras durante a seca forte (arquivo 'Farmer, Nicaragua.jpg'): cada m² de telhado é um litro por mm de chuva que você pode guardar."
+    },
+    {
+     "caption": "Um telhado em Ometepe, Nicarágua (projeto 'El Jardín de la Vida'). Olhe a borda do telhado: para onde vai a água num temporal — para uma calha ou para o pé da parede?"
+    },
+    {
+     "caption": "Uma casa tradicional caimanesa, East End, Grande Caimã: numa costa de furacões os beirais ficam curtos e tudo que pende da borda deve estar amarrado à estrutura, ou vai embora com o vento."
+    },
+    {
+     "caption": "León, Nicarágua, no Pacífico como Aposentillo: um mar de telhados. Cada um poderia encher uma caixa de 2.500 L com uns 40 mm de chuva (conta nossa para um telhado de 66 m²)."
+    },
+    {
+     "caption": "Estufas em Watsonville, Califórnia, com uma lagoa de captação de água de chuva feita com apoio do USDA: a mesma ideia em escala de fazenda — captar a água do telhado, guardar e usar nos meses secos."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Instalação de calhas e condutores Pavco Wavin (em espanhol)"
+    },
+    {
+     "t": "Instale calhas de PVC passo a passo (em espanhol)"
+    },
+    {
+     "t": "Instalação de calha galvanizada 1 de 2 (em espanhol)"
+    },
+    {
+     "t": "Como instalar calha de beiral na telha de fibrocimento"
+    },
+    {
+     "t": "12 passos da captação de chuva — Passo 5: descartar as primeiras águas (em inglês)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Calha que escoa, transborda para fora e não cria mosquito</text><text x=\"10\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">1 · Corte do beiral</text><line x1=\"20\" y1=\"60\" x2=\"120\" y2=\"95\" stroke=\"#ecebe4\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"86\" x2=\"96\" y2=\"150\" stroke=\"#ecebe4\" stroke-width=\"5\"/><path d=\"M104,96 L104,122 Q104,132 116,132 L128,132 Q136,132 136,124 L136,106\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2.5\"/><line x1=\"99\" y1=\"100\" x2=\"104\" y2=\"100\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"92\" y1=\"88\" x2=\"150\" y2=\"88\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3,2\"/><line x1=\"136\" y1=\"106\" x2=\"150\" y2=\"106\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"3,2\"/><text x=\"152\" y=\"92\" fill=\"#ecebe4\" font-size=\"8\">topo da testeira</text><text x=\"152\" y=\"104\" fill=\"#d9774a\" font-size=\"8\">borda ≥10 mm mais baixa</text><path d=\"M138,108 Q150,115 152,128\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\"/><text x=\"152\" y=\"138\" fill=\"#d9774a\" font-size=\"8\">o transbordo cai PARA FORA</text><text x=\"10\" y=\"160\" fill=\"#ecebe4\" font-size=\"8\">Suportes a cada ≤40 cm, parafusados nos caibros</text><text x=\"10\" y=\"172\" fill=\"#ecebe4\" font-size=\"8\">Centro da calha ~20 mm além da telha</text><text x=\"200\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">2 · Beiral 9,2 m, condutor no meio</text><line x1=\"205\" y1=\"60\" x2=\"275\" y2=\"80\" stroke=\"#6fbf73\" stroke-width=\"3\"/><line x1=\"275\" y1=\"80\" x2=\"345\" y2=\"60\" stroke=\"#6fbf73\" stroke-width=\"3\"/><line x1=\"205\" y1=\"55\" x2=\"345\" y2=\"55\" stroke=\"#ecebe4\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><rect x=\"269\" y=\"80\" width=\"12\" height=\"60\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><text x=\"207\" y=\"50\" fill=\"#ecebe4\" font-size=\"8\">4,6 m a 1% ← → 4,6 m a 1%</text><text x=\"286\" y=\"100\" fill=\"#ecebe4\" font-size=\"8\">−46 mm</text><text x=\"286\" y=\"112\" fill=\"#ecebe4\" font-size=\"8\">75 mm</text><text x=\"200\" y=\"158\" fill=\"#ecebe4\" font-size=\"8\">Seção ≥6.000 mm² (Pacífico, nossa)</text><text x=\"200\" y=\"170\" fill=\"#ecebe4\" font-size=\"8\">≥7.900 mm² / perfil D 150 mm (Caribe)</text><line x1=\"10\" y1=\"185\" x2=\"350\" y2=\"185\" stroke=\"#ecebe4\" stroke-width=\"0.5\"/><text x=\"10\" y=\"200\" fill=\"#6fbf73\" font-size=\"8.5\">Sem trecho plano = sem água parada = sem larvas de Aedes.</text><text x=\"10\" y=\"213\" fill=\"#6fbf73\" font-size=\"8.5\">Os primeiros 0,5–1 L por m² de telhado vão fora antes da caixa.</text></svg>"
+  }
+ },
+ "prep": [
+  {
+   "topic": "IDF curve for the Caribbean coast (Bluefields / Puerto Cabezas)",
+   "why": "Today's 250 mm/h for La Cruz is an estimate (Darwin analog)",
+   "found": "Blanco Chávez 2024 covers only Managua, Masaya, Campos Azules, Rivas, Juigalpa, Jinotega (5-min T10 190–213 mm/h). Next: INETER / UNI theses with Bluefields IDF, or a regression from 24-h maxima (the paper gives one).",
+   "links": [
+    "https://portal.amelica.org/ameli/journal/306/3065042007/html/"
+   ]
+  },
+  {
+   "topic": "Nicaraguan price of PVC gutter, downpipe and 2,500 L tank",
+   "why": "Today's prices are Honduran 2017 (BID manual)",
+   "found": "No SINSA/Nicaraguan page found this run for 'canal pluvial PVC'. Next: search 'canal de lluvia' + Durman / Amanco Nicaragua, Rotoplas Nicaragua tanque 2500 L.",
+   "links": [
+    "https://publications.iadb.org/publications/spanish/document/Manual_de_construcci%C3%B3n_de_cosecha_de_aguas_lluvia_en_barrios_populares_de_Tegucigalpa_es.pdf"
+   ]
+  },
+  {
+   "topic": "Week-4 weekly (roofs & ventilation)",
+   "why": "Friday report 2026-12-25 merges pitch, overhangs, insulation, vents, gutters",
+   "found": "Quiz numbers ready: pitch 25–30°, eaves ≤45–50 cm house roof, porch uplift 220 kg/m² @130 mph, foil −5 °C, vents 1/300, gutters ≥6,000 mm² + 1% + 10 mm lip, 17–37% gutters with Aedes.",
+   "links": [
+    "https://doaj.org/article/aa7226759f89490087b9ad79c92bcc68"
+   ]
+  }
+ ],
+ "inspected": true
+}

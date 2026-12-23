@@ -83,3 +83,5 @@ Still to find (2026-12-18): roofing self-drilling screws with washer (per 100), 
 Still to find (2026-12-19): any post base or hurricane strap sold in Nicaragua; local welder price for a U-strap + hot-dip galvanizing; ½ in galvanized bolts; ready-mix or concrete per m³ near Chinandega.
 
 Still to find (2026-12-22): insect mesh ('cedazo', fibreglass vs stainless) per m², wind turbine ventilator (extractor eólico), bent raised ridge cap per metre — searched SINSA/Nicaragua, none found; only Colombia/Peru/Chile retail references. Vent costs in lesson 2026-12-22 are estimates.
+
+Found 2026-12-23 (Honduras, BID Tegucigalpa manual 2017 — reference only until Nicaraguan prices are found): 4" PVC trapezoid rain gutter US$5.04/m; 3" PVC downpipe US$3.75/m; first-flush interceptor (3") US$26; Rotoplas-type 2,500 L tank US$115; barrel with lid US$16.80. [publications.iadb.org Manual_de_construcci%C3%B3n_de_cosecha_de_aguas_lluvia…Tegucigalpa] Still to find: Nicaraguan canal pluvial PVC, bajante, tanque 2,500 L prices.
