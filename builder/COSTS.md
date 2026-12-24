@@ -85,3 +85,11 @@ Still to find (2026-12-19): any post base or hurricane strap sold in Nicaragua; 
 Still to find (2026-12-22): insect mesh ('cedazo', fibreglass vs stainless) per m², wind turbine ventilator (extractor eólico), bent raised ridge cap per metre — searched SINSA/Nicaragua, none found; only Colombia/Peru/Chile retail references. Vent costs in lesson 2026-12-22 are estimates.
 
 Found 2026-12-23 (Honduras, BID Tegucigalpa manual 2017 — reference only until Nicaraguan prices are found): 4" PVC trapezoid rain gutter US$5.04/m; 3" PVC downpipe US$3.75/m; first-flush interceptor (3") US$26; Rotoplas-type 2,500 L tank US$115; barrel with lid US$16.80. [publications.iadb.org Manual_de_construcci%C3%B3n_de_cosecha_de_aguas_lluvia…Tegucigalpa] Still to find: Nicaraguan canal pluvial PVC, bajante, tanque 2,500 L prices.
+
+| Item | Unit | Price | Source | Date |
+|---|---|---|---|---|
+| MCR (micro-concrete) tile production unit, EcoSur | 1 unit (5 boxes, 286 kg) | US$4,745 + shipping/customs; up to 350 tiles/day; 12.5 tiles/m², 2.30 kg each | ecosur.org | 2026-12-24 |
+| Clay colonial tile 28×46 cm, Chile retail (reference only) | 1 tile, 3.5 kg | CLP 1,790 | easy.cl | 2026-12-24 |
+| Stainless/copper tile fixing (derived) | per tile | ≈ C$4–8 (estimate) | own estimate, lesson 2026-12-24 | 2026-12-24 |
+
+Still to find (2026-12-24): teja de barro per unit in Nicaragua (tejares), Ternium Teja Española per sheet/m², MCR tile per unit if made locally; La Prensa IPMC articles give only % changes.

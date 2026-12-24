@@ -1,0 +1,634 @@
+{
+ "id": "2026-12-24",
+ "date": "2026-12-24",
+ "week": 4,
+ "theme": "Roofs & ventilation",
+ "title": "Clay tile in quake and hurricane country: 100 kg/m² over your bed — go light, fix every tile, and keep teja off the Caribbean roofs",
+ "hook": "Hey Ricardo, an old mud-set clay-tile roof weighs about 100 kg per m² (~6 tonnes on a 60 m² house) against ~4 kg for a steel tile-look sheet. In Guatemala 1976 (~23,000 dead), USGS says falling adobe walls, roof tiles and beams caused most of the casualties at Patzicía. If you want teja: light frame, a nail or wire on every tile, never a mortar bed — and on the Caribbean side, don't.",
+ "hotspots": [
+  "roofing",
+  "seismic",
+  "roof-frame"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "The weight is the danger: ~100 vs ~29 vs ~4 kg per m²",
+   "text": "Three numbers decide this lesson:\n\n• Traditional clay tile: the World Housing Encyclopedia report on Guatemalan adobe houses gives heavy mission tiling a self-weight of ~1 kN/m² — about 100 kg per m² — and calls it the largest gravity load in the house. The rafters 'rest directly on the adobe walls without any friction-locking connection': a heavy lid on loose walls, an 'inverted pendulum'.\n• Micro-concrete tile (MCR, EcoSur): 12.5 tiles per m² × 2.30 kg = ~29 kg/m² (own math from EcoSur's figures).\n• Steel tile-look sheet (Ternium Teja Española, Central America): 4.08 kg/m².\n\nIn an earthquake the sideways force on the roof grows with its mass. Same house, same shaking: the clay roof pushes on the walls ~24× harder than the steel one (100 ÷ 4.08, own math). On a 60 m² roof that is ~6,000 kg vs ~1,730 kg (MCR) vs ~245 kg (own math).\n\nThe record: the 4 Feb 1976 Guatemala quake killed ~23,000 people and destroyed or badly damaged ~¼ million homes (USGS). At Patzicía, USGS writes, 'collapse of the heavy adobe walls, roof tiles, and beams caused most of the casualties' — and it hit at night, when people were asleep under them. Managua 1972 killed about 19,320 (COSUDE/UNI guide).",
+   "sources": [
+    {
+     "t": "World Housing Encyclopedia Report 144 — Adobe block walls, Guatemala",
+     "u": "https://world-housing.net/wp-content/uploads/2024/09/record_144.pdf"
+    },
+    {
+     "t": "USGS Open-File Report 77-165 — Guatemala earthquake of 4 Feb 1976 (Plafker, slide set)",
+     "u": "https://pubs.usgs.gov/of/1977/0165/report.pdf"
+    },
+    {
+     "t": "EcoSur — Price of the MicroConcrete Roof tile production unit",
+     "u": "https://ecosur.org/english/index.php/all-articles/64-general-information/tips/469-price-of-the-microconcret-roof-tile-production-unit"
+    },
+    {
+     "t": "Ternium — Teja Española, hoja técnica de producto (Central America, 2011)",
+     "u": "https://amcen.ternium.com/media/puunhvle/ternium-teja-espanola-ca.pdf"
+    },
+    {
+     "t": "COSUDE / UNI — Guía 1: Buenas prácticas para la construcción de una vivienda segura (Nicaragua, 2017)",
+     "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Fix every tile mechanically — never a mortar bed, never a mortar ridge",
+   "text": "If any teja goes on any roof (house, corredor, kiosk), these rules cost little and stop tiles from sliding in a quake or flying in a storm:\n\n1. One corrosion-resistant nail or wire per tile, minimum, at the perimeter (IRC rule quoted by PNNL BASC: 11-gauge nail with 5/16 in head, or wire ≥0.083 in ≈ 2.1 mm; 'perimeter' = 3 courses and ≥90 cm from eaves, ridges, hips and rakes). Above 130 mph design wind, follow the maker — often 2 per tile (JLC: installers often used 1 where tables said 2). Our rule for R: every tile, everywhere (estimate-based judgement).\n2. No mortar bed. After Hurricane Andrew (1992) so many mortar-set roofs failed that the industry changed methods; FEMA found mortar-set tiles 'much more susceptible to damage', and the Florida FRSA/TRI manual now says mortar-set tile and mortar-set hip and ridge 'are not permitted' (BASC). Mortar is also extra weight.\n3. Ridge and hip tiles screwed ≥25 mm (1 in) into a ridge board, plus adhesive or clips at the laps (FEMA, JLC). Mortar-set ridges 'turn into deadly projectiles' (JLC).\n4. Clip every tile in the first row at the eave (FEMA, where design wind ≥110 mph) — it's the row most likely to pop off.\n5. Within ~900 m (3,000 ft) of the sea: stainless or copper fixings, not plain steel (FEMA). Beach lots like Aposentillo's fall inside that — measure your distance.\n\nTest: after fixing, try to lift any tile by hand at the eave. If it moves, it's not done.",
+   "roi": {
+    "cost": "≈ C$4–8 per tile in stainless/copper wire or nails + ~1 extra hour per 10 m² (estimate); ~C$6,000–12,000 for a 60 m² tile roof at ~25 clay tiles/m² (estimate)",
+    "result": "Tiles stay put in moderate quakes and storms; no mortar weight; a tile roof that can be re-laid without breaking everything",
+    "avoid": "Eave and ridge tiles falling on people at the door, flying tiles breaking windows and the next roof, re-roofing after every big shake",
+    "standout": 2,
+    "verdict": "Always do it — or don't use tile"
+   },
+   "sources": [
+    {
+     "t": "PNNL Building America Solution Center — Clay or concrete tile roofs",
+     "u": "https://basc.pnnl.gov/resource-guides/clay-or-concrete-tile-roofs"
+    },
+    {
+     "t": "FEMA Hurricane Recovery Advisory No. 3 — Tile roofing for hurricane-prone areas (2004)",
+     "u": "https://www.fema.gov/sites/default/files/2020-08/fema488_appx_d_ras.txt"
+    },
+    {
+     "t": "JLC — Tile roofs for hurricane zones",
+     "u": "https://www.jlconline.com/how-to/roofing/tile-roofs-for-hurricane-zones_o"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "If you really want teja on a house: the frame, beam and deck come first",
+   "text": "Tile is a covering. It's only as safe as everything under it. If R wants real clay tile on the Pacific beach house, budget for:\n\n• An engineer-checked frame sized for the dead load (BASC: tiles are ~3× heavier than asphalt roofing, 'roof framing and sheathing must be structurally adequate').\n• A continuous bond beam on the walls (COSUDE/UNI guide: viga corona 0.15 × 0.20 m) with pins or straps cast in at every rafter or purlin — the EERI El Salvador manual welds the C-purlins to pins left in the top beam. JSCE found 'inappropriate connection between walls and roof' and 'lack of beams on top of the walls' among the main failures in the 2001 El Salvador quakes.\n• Reinforced or confined masonry walls, not plain block or adobe.\n• A solid deck with a membrane under the tiles (BASC: once tiles go, 'the underlayment, flashing, and sheathing' are the only protection against rain). In Aposentillo's salt air use a screwed zinc/Galvalume sheet as the deck (our pick) rather than plywood.\n• Pitch: EERI recommends 30% (30 cm per m) for MCR; Ternium's steel tile needs ≥25%, 30% recommended; BASC's minimum for clay is 2.5:12 (~21%) with double underlay up to 4:12.\n\nThis is not a cheap upgrade: it's a structural decision made before the walls go up.",
+   "roi": {
+    "cost": "Frame + deck + membrane + stainless fixings: maybe +30–60% over a screwed zinc roof (estimate — no Nicaraguan quote found)",
+    "result": "A tile roof that carries its weight into a tied-together house; a dry deck if tiles break",
+    "avoid": "The Guatemala 1976 failure: heavy lid on loose walls; leaks after the first storm breaks tiles",
+    "standout": 3,
+    "verdict": "Only on the Pacific house, only with an engineer"
+   },
+   "sources": [
+    {
+     "t": "PNNL Building America Solution Center — Clay or concrete tile roofs",
+     "u": "https://basc.pnnl.gov/resource-guides/clay-or-concrete-tile-roofs"
+    },
+    {
+     "t": "COSUDE / UNI — Guía 1: Buenas prácticas para la construcción de una vivienda segura (Nicaragua, 2017)",
+     "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+    },
+    {
+     "t": "EERI — Manual popular de construcción con adobe (El Salvador)",
+     "u": "https://mitigation.eeri.org/wp-content/uploads/Manual_Popular_Adobe.pdf"
+    },
+    {
+     "t": "JSCE — 2001 El Salvador earthquakes report, ch. 3",
+     "u": "https://www.jsce.or.jp/report/11/01/Normal_resolution/Chap3_01.pdf"
+    },
+    {
+     "t": "Ternium — Teja Española, hoja técnica de producto (Central America, 2011)",
+     "u": "https://amcen.ternium.com/media/puunhvle/ternium-teja-espanola-ca.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "The Skeptic: roofs don't fail at the tile — and debris breaks tiles anyway",
+   "text": "Our Skeptic's strongest point: in Felix-type winds roofs come off because the whole frame lifts — rafters only nailed to the beam, purlins toe-nailed, big gables and long eaves catching wind. And in Guatemala the walls failed first. Tile vs zinc is the LAST link. Check the chain from top to bottom: covering → purlin → rafter → strap/pin → bond beam → reinforced wall → footing (diagram). One weak link and the best tile is irrelevant.\n\nSecond: FEMA says tile roofs are 'very vulnerable to breakage from wind-borne debris… even when well attached', the broken pieces can 'penetrate shutters and glazing', and there are no debris-impact test standards for tile. That's why the Caribbean verdict is Skip.\n\nThird (salt and rot): plain galvanized steel straps and nails rust out within metres of the beach, and untreated pine ridge boards get eaten by termites — then the screwed ridge holds nothing. Stainless or copper fixings at Aposentillo; heartwood or treated timber, or galvanized steel purlins.\n\nAnd for the worker houses: on-site MCR at La Cruz means ~9,000 tiles for 10 roofs (~70 m² each × 12.5/m²; ~a month at 350/day, own math), cement hauled in, curing in rain, and brittle tiles in hurricane debris. Pilot one roof on the Pacific side first.",
+   "sources": [
+    {
+     "t": "FEMA Hurricane Recovery Advisory No. 3 — Tile roofing for hurricane-prone areas (2004)",
+     "u": "https://www.fema.gov/sites/default/files/2020-08/fema488_appx_d_ras.txt"
+    },
+    {
+     "t": "USGS Open-File Report 77-165 — Guatemala earthquake of 4 Feb 1976 (Plafker, slide set)",
+     "u": "https://pubs.usgs.gov/of/1977/0165/report.pdf"
+    },
+    {
+     "t": "EcoSur — MicroConcrete roofing tiles (product page)",
+     "u": "https://ecosur.org/english/index.php/products/microconcrete-roof-tiles"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "El Salvador's 'techo livianito' and Latin America's micro-concrete tile",
+   "text": "The EERI popular adobe manual for El Salvador says it plainly: 'no es recomendable emplear… teja de barro porque resultan muy pesadas'. Its Clave 9, 'Techo livianito', uses micro-concrete Roman tile on C-purlins welded to pins in the top bond beam, at 30% pitch.\n\nMCR (teja de microconcreto) is a Latin American technology spread by EcoSur: about 25 million m² roofed by 2001, ~3 million m² per year from ~650 producers in 14 countries (EcoSur). A production unit costs US$4,745 plus shipping and makes up to 350 tiles per day; 12.5 tiles cover 1 m² (EcoSur). It looks like teja at ~29 kg/m² instead of ~100.\n\nFlorida changed too: after Andrew, so many mortar-set roofs failed that the tile industry developed other methods (foam adhesive, mechanical fixing — JLC); FEMA does not recommend tile on critical buildings (Category III–IV) in hurricane zones.",
+   "sources": [
+    {
+     "t": "EERI — Manual popular de construcción con adobe (El Salvador)",
+     "u": "https://mitigation.eeri.org/wp-content/uploads/Manual_Popular_Adobe.pdf"
+    },
+    {
+     "t": "EcoSur — How good are Micro Concrete Roofing Tiles?",
+     "u": "https://www.english.ecosur.org/index.php/ecomaterials/microconcrete-roof-tiles/37-how-good-are-micro-concrete-roofing-tiles"
+    },
+    {
+     "t": "EcoSur — Price of the MicroConcrete Roof tile production unit",
+     "u": "https://ecosur.org/english/index.php/all-articles/64-general-information/tips/469-price-of-the-microconcret-roof-tile-production-unit"
+    },
+    {
+     "t": "EcoSur — MicroConcrete roofing tiles (product page)",
+     "u": "https://ecosur.org/english/index.php/products/microconcrete-roof-tiles"
+    },
+    {
+     "t": "JLC — Tile roofs for hurricane zones",
+     "u": "https://www.jlconline.com/how-to/roofing/tile-roofs-for-hurricane-zones_o"
+    },
+    {
+     "t": "FEMA Hurricane Recovery Advisory No. 3 — Tile roofing for hurricane-prone areas (2004)",
+     "u": "https://www.fema.gov/sites/default/files/2020-08/fema488_appx_d_ras.txt"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Screwed sheet roof that looks good: ≥0.40 mm zinc (our working rule, estimate) or a prepainted steel tile-look sheet (Ternium Teja Española, 4.08 kg/m², pitch ≥25%, supports ≤90 cm), screws on the crest, foil under the purlins (Week-4 lessons). Reference: 12-ft zinc sheet C$380–520 (lovendoaqui.com reference ranges); steel-tile price not found.",
+  "smart": "Micro-concrete tile (~29 kg/m²) on galvanized steel C-purlins welded to pins in a 15×20 cm bond beam, 30% pitch, every tile wired — Pacific worker houses or corredor, after one pilot roof. Production unit US$4,745 + shipping (EcoSur).",
+  "premium": "Real clay teja (later R's own) on an engineer-designed frame and confined walls, screwed sheet deck + membrane, stainless/copper fixing on every tile, ridge screwed ≥25 mm, eave row clipped. Pacific beach house only; cost not quoted (estimate +30–60% over sheet)."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Adapt",
+   "why": "Quakes make weight the enemy: no mortar-bed teja on the house. Clay tile only on an engineered frame with a bond beam, sheet deck under it, stainless or copper fixings (FEMA: within ~900 m of the sea — beach lots like Aposentillo's). MCR or steel tile-look sheet give the look at ~29 or ~4 kg/m²."
+  },
+  "caribbean": {
+   "verdict": "Skip",
+   "why": "Hurricanes (Felix 2007 made landfall as a Cat 5, NHC) turn tiles into debris that breaks even well-fixed tiles (FEMA), and the wet makes decks and battens rot. Use the screwed zinc roof from the 18 Dec lesson with foil under the purlins. Use R's clay for floors and walls, not roofs."
+  }
+ },
+ "safety": "A heavy roof is a seismic load: never put clay tile on a mortar or mud bed, and never put it on unreinforced block or adobe walls. Any tile roof on a house needs an engineer to check the frame, the bond beam and the anchors at every rafter. On the Caribbean side tiles become hurricane missiles even when fixed (FEMA): don't use them on houses there. Roof work: harness or a tied ladder, walk only on battens/purlins, never on tiles, and keep people out from under the eave while tiles are lifted.",
+ "steps": [
+  "Decide per building: Caribbean → screwed sheet; Pacific house → engineer-checked tile or MCR; Pacific worker houses → sheet or MCR after one pilot roof.",
+  "Weigh 10 of the tiles you plan to use and count how many cover 1 m²; multiply → kg/m². Give that number to the engineer before the frame is sized.",
+  "Build reinforced or confined walls with a continuous bond beam (15×20 cm) and cast in a pin or strap at every rafter or purlin.",
+  "Fix the frame to the pins (weld steel C-purlins; bolt or strap timber), then lay a screwed sheet or solid deck with a membrane — that is your real rain roof.",
+  "Fix battens to the deck/purlins at the tile's gauge; set pitch at ≥30% (EERI/Ternium recommendation).",
+  "Lay tiles from the eave up: clip the first row, then one stainless/copper nail or wire per tile (two in the outer three courses if the maker's table says so). No mortar.",
+  "Screw a ridge board and fix ridge/hip tiles with screws ≥25 mm into it, plus adhesive or clips at the laps.",
+  "Handover test: try to lift tiles by hand at eaves, rakes and ridge; any that move get re-fixed. Re-check after every strong quake."
+ ],
+ "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Clay tile on a quake + hurricane coast: weight and load path</text><text x=\"10\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">1 · Roof weight, kg per m² (sources below)</text><line x1=\"12\" y1=\"190\" x2=\"170\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"20\" y=\"50\" width=\"38\" height=\"140\" fill=\"#d9774a\"/><rect x=\"74\" y=\"149.7\" width=\"38\" height=\"40.3\" fill=\"#ecebe4\" opacity=\"0.8\"/><rect x=\"128\" y=\"184.3\" width=\"38\" height=\"5.7\" fill=\"#6fbf73\"/><text x=\"22\" y=\"45\" fill=\"#ecebe4\" font-size=\"9\">~100</text><text x=\"80\" y=\"144\" fill=\"#ecebe4\" font-size=\"9\">~29</text><text x=\"140\" y=\"179\" fill=\"#ecebe4\" font-size=\"9\">4</text><text x=\"16\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">clay+bed</text><text x=\"78\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">MCR tile</text><text x=\"124\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">steel tile</text><text x=\"12\" y=\"214\" fill=\"#ecebe4\" font-size=\"7.5\" opacity=\"0.8\">60 m² roof: ~6,000 / ~1,730 / ~245 kg</text><text x=\"190\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">2 · Every link fixed, top to bottom</text><polygon points=\"190,92 265,52 340,92\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"200\" y1=\"92\" x2=\"200\" y2=\"180\" stroke=\"#ecebe4\" stroke-width=\"4\"/><line x1=\"330\" y1=\"92\" x2=\"330\" y2=\"180\" stroke=\"#ecebe4\" stroke-width=\"4\"/><rect x=\"194\" y=\"88\" width=\"142\" height=\"8\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><line x1=\"186\" y1=\"182\" x2=\"344\" y2=\"182\" stroke=\"#ecebe4\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"75\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"298\" cy=\"75\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"265\" cy=\"54\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"200\" cy=\"92\" r=\"3\" fill=\"#d9774a\"/><circle cx=\"330\" cy=\"92\" r=\"3\" fill=\"#d9774a\"/><text x=\"270\" y=\"50\" fill=\"#ecebe4\" font-size=\"8\">ridge: screws ≥25 mm</text><text x=\"206\" y=\"68\" fill=\"#ecebe4\" font-size=\"8\">1 nail/wire per tile</text><text x=\"206\" y=\"108\" fill=\"#6fbf73\" font-size=\"8\">bond beam 15×20 cm</text><text x=\"206\" y=\"120\" fill=\"#d9774a\" font-size=\"8\">strap/pin every rafter</text><text x=\"206\" y=\"140\" fill=\"#ecebe4\" font-size=\"8\">reinforced / confined</text><text x=\"206\" y=\"152\" fill=\"#ecebe4\" font-size=\"8\">walls</text><text x=\"206\" y=\"196\" fill=\"#ecebe4\" font-size=\"8\">footing</text><text x=\"190\" y=\"212\" fill=\"#d9774a\" font-size=\"8\">Weakest link decides. Covering is last.</text></svg>",
+ "videos": [
+  {
+   "t": "Cómo colocar teja de barro — Parte 1",
+   "u": "https://www.youtube.com/watch?v=HNTP1hg_Haw"
+  },
+  {
+   "t": "EcoMateriales: Teja de MicroConcreto y Paneles de FerroCemento (EcoSur)",
+   "u": "https://www.youtube.com/watch?v=4QBwHSkKfSE"
+  },
+  {
+   "t": "Using DuPont Tile Bond adhesive to secure concrete and clay roof tiles",
+   "u": "https://www.youtube.com/watch?v=wPJviXzF404"
+  }
+ ],
+ "refs": [
+  {
+   "t": "PNNL Building America Solution Center — Clay or concrete tile roofs",
+   "u": "https://basc.pnnl.gov/resource-guides/clay-or-concrete-tile-roofs"
+  },
+  {
+   "t": "EERI — Manual popular de construcción con adobe (El Salvador)",
+   "u": "https://mitigation.eeri.org/wp-content/uploads/Manual_Popular_Adobe.pdf"
+  },
+  {
+   "t": "EcoSur — Price of the MicroConcrete Roof tile production unit",
+   "u": "https://ecosur.org/english/index.php/all-articles/64-general-information/tips/469-price-of-the-microconcret-roof-tile-production-unit"
+  }
+ ],
+ "crew_es": [
+  "Aquí no se pone teja sobre torta de barro ni de mezcla. Nunca.",
+  "Antes de techar: la viga corona lleva un pin o fleje en cada cabio o perlín.",
+  "Primero va el techo de lámina atornillada (o el forro con membrana). La teja va encima.",
+  "Cada teja lleva su clavo o alambre inoxidable o de cobre. La primera fila del alero lleva gancho.",
+  "La cumbrera se atornilla a una tabla: tornillo que entre por lo menos 2.5 cm.",
+  "Camina solo sobre reglas o perlines, nunca sobre la teja. Usa arnés o escalera amarrada.",
+  "Nadie debajo del alero mientras suben tejas.",
+  "Al final, prueba a levantar tejas con la mano en alero y cumbrera. Si se mueve, se vuelve a amarrar."
+ ],
+ "materials": [
+  {
+   "name": "Clay tile (teja de barro), traditional",
+   "cost": "No Nicaraguan price found; Chile retail CLP 1,790 per 28×46 cm tile, 3.5 kg each (Easy.cl, reference only)",
+   "life": "Fired clay can last generations; the fixings, battens and deck under it decide the roof's life",
+   "use": "Pacific house only, engineered frame, every tile fixed"
+  },
+  {
+   "name": "Micro-concrete tile (MCR / teja de microconcreto)",
+   "cost": "Make your own: unit US$4,745 + shipping, up to 350 tiles/day, 12.5 tiles/m² (EcoSur)",
+   "life": "Not stated by EcoSur; tested to ASTM/BS/DIN generic requirements (EcoSur)",
+   "use": "Pacific worker houses or corredor, after a pilot roof"
+  },
+  {
+   "name": "Steel tile-look sheet (Ternium Teja Española, Pintro)",
+   "cost": "Price not found in Nicaragua; 4.08 kg/m², supports ≤90 cm, pitch ≥25% (Ternium)",
+   "life": "Depends on coating and distance to sea; screws on salt coast need stainless (estimate)",
+   "use": "Look of tile at sheet weight, both sites"
+  },
+  {
+   "name": "Stainless or copper tile wire / nails",
+   "cost": "≈ C$4–8 per tile fixed (estimate)",
+   "life": "Outlasts plain steel by years in salt air (FEMA recommends stainless within ~900 m of sea)",
+   "use": "Every tile on any roof near the sea"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "León, Nicaragua, on the Pacific side like Aposentillo: a sea of clay-tile roofs. Beautiful, but on old houses many of those tiles just sit on the frame, sometimes on a mud or mortar bed — that's the weight and the loose pieces this lesson is about."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_de_Granada_en_Nicaragua.JPG?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Calles_de_Granada_en_Nicaragua.JPG",
+   "author": "ElmerGuevara",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A street in Granada, Nicaragua: tile eaves right over the sidewalk. In a quake the eave row is the first to slide off — on your houses, fix every tile there and never hang loose tiles over a door or a path."
+  },
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/303/30332.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/256/25611.jpg.htm",
+   "author": "United States Geological Survey",
+   "license": "Public domain (US Government work)",
+   "license_url": "https://www.usgs.gov/information-policy-and-instructions/copyrights-and-credits",
+   "caption": "Tegucigalpa, Honduras, after Hurricane Mitch (1998). In storms like this, a loose tile or sheet becomes a flying object that breaks the next roof — on the Caribbean side choose a covering that stays on as one screwed piece."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324987.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324986.jpg.htm",
+   "author": "Iain Mill",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Damaged homes in the Bahamas after Hurricane Wilma (2005). FEMA's lesson from tile roofs in hurricanes: even well-fixed tiles break when debris hits them, and then only the layer underneath keeps the rain out."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Cómo colocar teja de barro — Parte 1",
+   "u": "https://www.youtube.com/watch?v=HNTP1hg_Haw"
+  },
+  {
+   "t": "Aprende a construir tu techo con TEJA DE BARRO",
+   "u": "https://www.youtube.com/watch?v=8IHAZ_jW7uA"
+  },
+  {
+   "t": "EcoMateriales: Teja de MicroConcreto y Paneles de FerroCemento (EcoSur)",
+   "u": "https://www.youtube.com/watch?v=4QBwHSkKfSE"
+  },
+  {
+   "t": "Using DuPont Tile Bond adhesive to secure concrete and clay roof tiles",
+   "u": "https://www.youtube.com/watch?v=wPJviXzF404"
+  },
+  {
+   "t": "Como fazer TELHA cerâmica",
+   "u": "https://www.youtube.com/watch?v=yi8_lWWJU98"
+  }
+ ],
+ "sources": [
+  {
+   "t": "USGS Open-File Report 77-165 — Guatemala earthquake of 4 Feb 1976 (Plafker, slide set)",
+   "u": "https://pubs.usgs.gov/of/1977/0165/report.pdf"
+  },
+  {
+   "t": "World Housing Encyclopedia Report 144 — Adobe block walls, Guatemala",
+   "u": "https://world-housing.net/wp-content/uploads/2024/09/record_144.pdf"
+  },
+  {
+   "t": "Ternium — Teja Española, hoja técnica de producto (Central America, 2011)",
+   "u": "https://amcen.ternium.com/media/puunhvle/ternium-teja-espanola-ca.pdf"
+  },
+  {
+   "t": "EcoSur — Price of the MicroConcrete Roof tile production unit",
+   "u": "https://ecosur.org/english/index.php/all-articles/64-general-information/tips/469-price-of-the-microconcret-roof-tile-production-unit"
+  },
+  {
+   "t": "EcoSur — MicroConcrete roofing tiles (product page)",
+   "u": "https://ecosur.org/english/index.php/products/microconcrete-roof-tiles"
+  },
+  {
+   "t": "EcoSur — How good are Micro Concrete Roofing Tiles?",
+   "u": "https://www.english.ecosur.org/index.php/ecomaterials/microconcrete-roof-tiles/37-how-good-are-micro-concrete-roofing-tiles"
+  },
+  {
+   "t": "EERI — Manual popular de construcción con adobe (El Salvador)",
+   "u": "https://mitigation.eeri.org/wp-content/uploads/Manual_Popular_Adobe.pdf"
+  },
+  {
+   "t": "PNNL Building America Solution Center — Clay or concrete tile roofs",
+   "u": "https://basc.pnnl.gov/resource-guides/clay-or-concrete-tile-roofs"
+  },
+  {
+   "t": "FEMA Hurricane Recovery Advisory No. 3 — Tile roofing for hurricane-prone areas (2004)",
+   "u": "https://www.fema.gov/sites/default/files/2020-08/fema488_appx_d_ras.txt"
+  },
+  {
+   "t": "JLC — Tile roofs for hurricane zones",
+   "u": "https://www.jlconline.com/how-to/roofing/tile-roofs-for-hurricane-zones_o"
+  },
+  {
+   "t": "COSUDE / UNI — Guía 1: Buenas prácticas para la construcción de una vivienda segura (Nicaragua, 2017)",
+   "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+  },
+  {
+   "t": "JSCE — 2001 El Salvador earthquakes report, ch. 3",
+   "u": "https://www.jsce.or.jp/report/11/01/Normal_resolution/Chap3_01.pdf"
+  },
+  {
+   "t": "NHC Tropical Cyclone Report — Hurricane Felix (AL062007)",
+   "u": "https://www.nhc.noaa.gov/data/tcr/AL062007_Felix.pdf"
+  },
+  {
+   "t": "Lo Vendo Aquí — Precios de materiales de construcción en Nicaragua 2026 (reference ranges)",
+   "u": "https://www.lovendoaqui.com/blog/precios-materiales-construccion-nicaragua-2026"
+  },
+  {
+   "t": "Easy.cl — Teja de arcilla colonial Caribe 28×46 cm (weight per tile)",
+   "u": "https://www.easy.cl/teja-de-arcilla-colonial-caribe-28x46-cm-1416550/p"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Week-4 weekly (roofs & ventilation) — 2026-12-25",
+   "why": "Friday report merges pitch, overhangs, insulation, vents, gutters and today's tile lesson",
+   "found": "Quiz numbers: pitch 25–30°, house eaves ≤45–50 cm, porch uplift 220 kg/m² @130 mph, foil −5 °C, vents 1/300, gutters ≥6,000 mm² + 1% fall, clay roof ~100 kg/m² vs MCR ~29 vs steel tile 4.08, mortar-set tiles banned in Florida.",
+   "links": [
+    "https://world-housing.net/wp-content/uploads/2024/09/record_144.pdf",
+    "https://basc.pnnl.gov/resource-guides/clay-or-concrete-tile-roofs"
+   ]
+  },
+  {
+   "topic": "Nicaraguan price of teja de barro and of steel tile-look sheet",
+   "why": "Today's tile prices are Chilean references; no Nicaraguan quote",
+   "found": "La Prensa IPMC articles (2025-07, 2026-07) give only % changes (roofing +7.10% in 12 months). Next: tejares of La Paz Centro / Sébaco, SINSA 'teja española', Ternium distributor list.",
+   "links": [
+    "https://www.laprensani.com/2026/07/15/economia/3738747-la-arena-y-los-bloques-suben-de-precios-en-nicaragua-en-careciendo-el-costo-de-construccion"
+   ]
+  },
+  {
+   "topic": "Who makes micro-concrete tile in Nicaragua today, and wind test data for MCR",
+   "why": "Smart tier depends on a local producer or a pilot unit",
+   "found": "EcoSur gives unit price (US$4,745) and output (350/day) but no wind or seismic test numbers. Next: EcoSur contacts, Engineering for Change MCR page, UN-Habitat concrete notes.",
+   "links": [
+    "https://www.engineeringforchange.org/solutions/product/micro-concrete-roofing-tiles/",
+    "https://unhabitat.org/sites/default/files/download-manager-files/ConcreteNotes.pdf"
+   ]
+  }
+ ],
+ "inspected": true,
+ "tr": {
+  "es": {
+   "theme": "Techos y ventilación",
+   "title": "Teja de barro en tierra de sismos y huracanes: 100 kg/m² sobre tu cama — techo liviano, cada teja amarrada y nada de teja en los techos del Caribe",
+   "hook": "Ricardo, un techo viejo de teja de barro sobre torta pesa unos 100 kg por m² (~6 toneladas en una casa de 60 m²) contra ~4 kg de una lámina de acero tipo teja. En Guatemala 1976 (~23,000 muertos), el USGS dice que en Patzicía la caída de paredes de adobe, tejas y vigas causó la mayoría de las víctimas. Si quieres teja: estructura liviana, un clavo o alambre en cada teja, nunca sobre mezcla — y en el Caribe, no.",
+   "segments": [
+    {
+     "title": "El peligro es el peso: ~100 vs ~29 vs ~4 kg por m²",
+     "text": "Tres números deciden esta lección:\n\n• Teja de barro tradicional: el informe de la World Housing Encyclopedia sobre casas de adobe en Guatemala da a la teja pesada un peso propio de ~1 kN/m² — unos 100 kg por m² — y dice que es la mayor carga de gravedad de la casa. Los cabios 'descansan directamente sobre las paredes de adobe sin ninguna unión': una tapa pesada sobre paredes sueltas, un 'péndulo invertido'.\n• Teja de microconcreto (MCR, EcoSur): 12.5 tejas por m² × 2.30 kg = ~29 kg/m² (cálculo propio con datos de EcoSur).\n• Lámina de acero tipo teja (Ternium Teja Española, Centroamérica): 4.08 kg/m².\n\nEn un terremoto, la fuerza lateral sobre el techo crece con su masa. Misma casa, mismo sismo: el techo de barro empuja las paredes ~24 veces más fuerte que el de acero (100 ÷ 4.08, cálculo propio). En un techo de 60 m² son ~6,000 kg vs ~1,730 kg (MCR) vs ~245 kg (cálculo propio).\n\nEl registro: el terremoto de Guatemala del 4 de febrero de 1976 mató a ~23,000 personas y destruyó o dañó gravemente ~¼ de millón de viviendas (USGS). En Patzicía, escribe el USGS, 'el colapso de las pesadas paredes de adobe, las tejas y las vigas causó la mayoría de las víctimas' — y fue de noche, con la gente dormida debajo. Managua 1972 dejó cerca de 19,320 muertos (guía COSUDE/UNI)."
+    },
+    {
+     "title": "Amarra cada teja mecánicamente — nunca sobre mezcla, nunca cumbrera de mezcla",
+     "text": "Si va teja en cualquier techo (casa, corredor, kiosco), estas reglas cuestan poco y evitan que las tejas se deslicen en un sismo o vuelen en una tormenta:\n\n1. Mínimo un clavo o alambre resistente a la corrosión por teja en el perímetro (regla IRC citada por PNNL BASC: clavo calibre 11 con cabeza de 5/16\", o alambre ≥0.083\" ≈ 2.1 mm; 'perímetro' = 3 hileras y ≥90 cm desde aleros, cumbreras, limatesas y bordes). Con viento de diseño mayor a 130 mph, sigue al fabricante — a menudo 2 por teja (JLC: los instaladores a menudo ponían 1 donde la tabla pedía 2). Nuestra regla para ti: cada teja, en todo el techo (criterio propio).\n2. Nada de torta de mezcla. Después del huracán Andrew (1992) fallaron tantos techos con teja pegada con mezcla que la industria cambió de método; FEMA halló que la teja con mezcla es 'mucho más susceptible al daño', y el manual FRSA/TRI de Florida dice hoy que teja y cumbrera con mezcla 'no se permiten' (BASC). La mezcla además es peso extra.\n3. Tejas de cumbrera y limatesa atornilladas ≥25 mm (1\") en una tabla de cumbrera, más adhesivo o ganchos en los traslapes (FEMA, JLC). Las cumbreras de mezcla 'se vuelven proyectiles mortales' (JLC).\n4. Gancho en cada teja de la primera fila del alero (FEMA, con viento de diseño ≥110 mph) — es la fila que más se suelta.\n5. A menos de ~900 m (3,000 pies) del mar: amarres de acero inoxidable o cobre, no acero común (FEMA). Los lotes de playa como Aposentillo caen dentro — mide tu distancia.\n\nPrueba: ya amarradas, intenta levantar a mano cualquier teja del alero. Si se mueve, no está terminado.",
+     "roi": {
+      "cost": "≈ C$4–8 por teja en alambre o clavo inoxidable/cobre + ~1 hora extra por cada 10 m² (estimado); ~C$6,000–12,000 en un techo de teja de 60 m² con ~25 tejas de barro/m² (estimado)",
+      "result": "Las tejas se quedan en su lugar en sismos y tormentas moderados; sin peso de mezcla; un techo que se puede volver a acomodar sin quebrar todo",
+      "avoid": "Tejas del alero y la cumbrera cayendo sobre la gente en la puerta, tejas volando que rompen ventanas y el techo vecino, retechar después de cada temblor fuerte",
+      "verdict": "Siempre — o no uses teja"
+     }
+    },
+    {
+     "title": "Si de verdad quieres teja en una casa: primero la estructura, la viga y el forro",
+     "text": "La teja es solo la cubierta. Es tan segura como todo lo que tiene debajo. Si quieres teja de barro de verdad en la casa de playa del Pacífico, presupuesta:\n\n• Una estructura revisada por ingeniero para la carga muerta (BASC: la teja pesa ~3 veces más que el techo asfáltico; 'la estructura y el forro deben ser estructuralmente adecuados').\n• Una viga corona continua (guía COSUDE/UNI: 0.15 × 0.20 m) con pines o flejes colados en cada cabio o perlín — el manual EERI de El Salvador suelda los perlines C a pines dejados en la solera de coronamiento. JSCE encontró 'mala unión entre paredes y techo' y 'falta de vigas arriba de las paredes' entre las fallas principales de los terremotos de 2001 en El Salvador.\n• Paredes de mampostería reforzada o confinada, no bloque simple ni adobe.\n• Un forro sólido con membrana debajo de la teja (BASC: cuando las tejas se van, 'la membrana, los botaguas y el forro' son la única protección contra la lluvia). Con el salitre de Aposentillo usa como forro una lámina de zinc/Galvalume atornillada (nuestra elección) en vez de plywood.\n• Pendiente: EERI recomienda 30% (30 cm por metro) para microconcreto; la teja de acero de Ternium pide ≥25%, recomendado 30%; el mínimo de BASC para barro es 2.5:12 (~21%) con doble membrana hasta 4:12.\n\nNo es una mejora barata: es una decisión estructural que se toma antes de levantar las paredes.",
+     "roi": {
+      "cost": "Estructura + forro + membrana + amarres inoxidables: quizás +30–60% sobre un techo de zinc atornillado (estimado — no encontramos cotización en Nicaragua)",
+      "result": "Un techo de teja que baja su peso a una casa amarrada; forro seco si se quiebran tejas",
+      "avoid": "La falla de Guatemala 1976: tapa pesada sobre paredes sueltas; goteras después de la primera tormenta que quiebra tejas",
+      "verdict": "Solo en la casa del Pacífico, solo con ingeniero"
+     }
+    },
+    {
+     "title": "The Skeptic: los techos no fallan en la teja — y los escombros quiebran la teja igual",
+     "text": "El punto más fuerte de nuestro Skeptic: con vientos tipo Félix los techos se van porque se levanta toda la estructura — cabios solo clavados a la viga, perlines clavados de lado, hastiales grandes y aleros largos que agarran viento. Y en Guatemala fallaron primero las paredes. Teja vs zinc es el ÚLTIMO eslabón. Revisa la cadena de arriba a abajo: cubierta → perlín → cabio → fleje/pin → viga corona → pared reforzada → cimiento (diagrama). Con un eslabón débil, la mejor teja no sirve.\n\nSegundo: FEMA dice que los techos de teja son 'muy vulnerables a quebrarse por escombros que vuela el viento… aun bien amarrados', que los pedazos pueden 'atravesar contraventanas y vidrios', y que no existen normas de prueba de impacto para teja. Por eso el veredicto en el Caribe es No.\n\nTercero (salitre y pudrición): flejes y clavos de acero galvanizado común se oxidan a metros de la playa, y una tabla de cumbrera de pino sin tratar se la come el comején — y entonces la cumbrera atornillada no sostiene nada. Amarres inoxidables o de cobre en Aposentillo; madera de corazón o tratada, o perlines de acero galvanizado.\n\nY para las casas de trabajadores: hacer microconcreto en La Cruz significa ~9,000 tejas para 10 techos (~70 m² cada uno × 12.5/m²; ~un mes a 350 por día, cálculo propio), cemento acarreado, curado bajo lluvia y tejas frágiles ante escombros de huracán. Haz primero un techo piloto en el Pacífico."
+    },
+    {
+     "title": "El 'techo livianito' de El Salvador y la teja de microconcreto de Latinoamérica",
+     "text": "El manual popular de adobe de EERI para El Salvador lo dice claro: 'no es recomendable emplear… teja de barro porque resultan muy pesadas'. Su Clave 9, 'Techo livianito', usa teja de microconcreto tipo romana sobre perlines C soldados a pines de la solera de coronamiento, con 30% de pendiente.\n\nLa teja de microconcreto (MCR) es una tecnología latinoamericana difundida por EcoSur: unos 25 millones de m² techados para 2001, ~3 millones de m² por año de ~650 productores en 14 países (EcoSur). Una unidad de producción cuesta US$4,745 más envío y hace hasta 350 tejas por día; 12.5 tejas cubren 1 m² (EcoSur). Parece teja con ~29 kg/m² en vez de ~100.\n\nFlorida también cambió: después de Andrew, fallaron tantos techos con mezcla que la industria desarrolló otros métodos (adhesivo de espuma, fijación mecánica — JLC); FEMA no recomienda teja en edificios críticos (categoría III–IV) en zonas de huracán."
+    }
+   ],
+   "tiers": {
+    "cheap": "Techo de lámina atornillada que se ve bien: zinc ≥0.40 mm (nuestra regla, estimado) o lámina de acero prepintada tipo teja (Ternium Teja Española, 4.08 kg/m², pendiente ≥25%, apoyos ≤90 cm), tornillos en la cresta, foil debajo de los perlines (lecciones de la Semana 4). Referencia: lámina de zinc de 12 pies C$380–520 (rangos de lovendoaqui.com); precio de la teja de acero no encontrado.",
+    "smart": "Teja de microconcreto (~29 kg/m²) sobre perlines C galvanizados soldados a pines de una viga corona de 15×20 cm, 30% de pendiente, cada teja con alambre — casas de trabajadores del Pacífico o corredor, después de un techo piloto. Unidad de producción US$4,745 + envío (EcoSur).",
+    "premium": "Teja de barro de verdad (después, la tuya) sobre estructura diseñada por ingeniero y paredes confinadas, forro de lámina atornillada + membrana, amarre inoxidable/cobre en cada teja, cumbrera atornillada ≥25 mm, fila del alero con gancho. Solo la casa de playa del Pacífico; costo no cotizado (estimado +30–60% sobre lámina)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Los sismos hacen del peso el enemigo: nada de teja sobre torta en la casa. Teja de barro solo sobre estructura de ingeniero con viga corona, forro de lámina debajo y amarres inoxidables o de cobre (FEMA: a menos de ~900 m del mar — lotes de playa como Aposentillo). El microconcreto o la lámina tipo teja dan el look con ~29 o ~4 kg/m²."
+    },
+    "caribbean": {
+     "why": "Los huracanes (Félix 2007 tocó tierra como categoría 5, NHC) vuelven la teja escombro que quiebra hasta las tejas bien amarradas (FEMA), y la humedad pudre forros y reglas. Usa el techo de zinc atornillado de la lección del 18 de diciembre con foil debajo de los perlines. Usa tu barro para pisos y paredes, no para techos."
+    }
+   },
+   "safety": "Un techo pesado es una carga sísmica: nunca pongas teja de barro sobre torta de mezcla o de lodo, y nunca sobre paredes de bloque sin refuerzo o de adobe. Cualquier techo de teja en una casa necesita que un ingeniero revise la estructura, la viga corona y los anclajes en cada cabio. En el Caribe la teja se vuelve proyectil en un huracán aun amarrada (FEMA): no la uses en casas allá. Trabajo en techo: arnés o escalera amarrada, camina solo sobre reglas/perlines, nunca sobre tejas, y nadie debajo del alero mientras suben tejas.",
+   "steps": [
+    "Decide por edificio: Caribe → lámina atornillada; casa del Pacífico → teja revisada por ingeniero o microconcreto; casas de trabajadores del Pacífico → lámina o microconcreto después de un techo piloto.",
+    "Pesa 10 de las tejas que vas a usar y cuenta cuántas cubren 1 m²; multiplica → kg/m². Dale ese número al ingeniero antes de diseñar la estructura.",
+    "Levanta paredes reforzadas o confinadas con viga corona continua (15×20 cm) y deja colado un pin o fleje en cada cabio o perlín.",
+    "Fija la estructura a los pines (suelda los perlines C; atornilla o fleja la madera), luego pon lámina atornillada o forro sólido con membrana — ese es tu techo de lluvia de verdad.",
+    "Fija las reglas al forro/perlines a la medida de la teja; pendiente ≥30% (recomendación EERI/Ternium).",
+    "Coloca tejas desde el alero hacia arriba: gancho en la primera fila, luego un clavo o alambre inoxidable/cobre por teja (dos en las tres hileras exteriores si la tabla del fabricante lo pide). Sin mezcla.",
+    "Atornilla una tabla de cumbrera y fija las tejas de cumbrera/limatesa con tornillos de ≥25 mm, más adhesivo o ganchos en los traslapes.",
+    "Prueba de entrega: intenta levantar tejas a mano en aleros, bordes y cumbrera; las que se muevan se vuelven a amarrar. Revisa de nuevo después de cada sismo fuerte."
+   ],
+   "materials": [
+    {
+     "name": "Teja de barro tradicional",
+     "cost": "Sin precio en Nicaragua; en Chile CLP 1,790 por teja de 28×46 cm, 3.5 kg cada una (Easy.cl, solo referencia)",
+     "life": "El barro cocido puede durar generaciones; los amarres, reglas y forro deciden la vida del techo",
+     "use": "Solo casa del Pacífico, estructura de ingeniero, cada teja amarrada"
+    },
+    {
+     "name": "Teja de microconcreto (MCR)",
+     "cost": "Hazla tú: unidad US$4,745 + envío, hasta 350 tejas/día, 12.5 tejas/m² (EcoSur)",
+     "life": "EcoSur no la indica; probada según requisitos generales ASTM/BS/DIN (EcoSur)",
+     "use": "Casas de trabajadores del Pacífico o corredor, después de un piloto"
+    },
+    {
+     "name": "Lámina de acero tipo teja (Ternium Teja Española, Pintro)",
+     "cost": "Precio no encontrado en Nicaragua; 4.08 kg/m², apoyos ≤90 cm, pendiente ≥25% (Ternium)",
+     "life": "Depende del recubrimiento y la distancia al mar; en la costa los tornillos deben ser inoxidables (estimado)",
+     "use": "El look de teja con peso de lámina, ambos sitios"
+    },
+    {
+     "name": "Alambre o clavo inoxidable o de cobre para teja",
+     "cost": "≈ C$4–8 por teja amarrada (estimado)",
+     "life": "Dura años más que el acero común en salitre (FEMA recomienda inoxidable a menos de ~900 m del mar)",
+     "use": "Cada teja en cualquier techo cerca del mar"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "León, Nicaragua, en el Pacífico como Aposentillo: un mar de techos de teja. Bonito, pero en casas viejas muchas tejas solo descansan sobre la estructura, a veces sobre torta de lodo o mezcla — ese es el peso y las piezas sueltas de esta lección."
+    },
+    {
+     "caption": "Una calle de Granada, Nicaragua: aleros de teja justo sobre la acera. En un sismo la fila del alero es la primera en caer — en tus casas amarra cada teja ahí y nunca dejes tejas sueltas sobre una puerta o un paso."
+    },
+    {
+     "caption": "Tegucigalpa, Honduras, después del huracán Mitch (1998). En tormentas así, una teja o lámina suelta se vuelve un objeto volador que rompe el techo de al lado — en el Caribe escoge una cubierta que se quede como una sola pieza atornillada."
+    },
+    {
+     "caption": "Casas dañadas en Bahamas después del huracán Wilma (2005). La lección de FEMA con techos de teja en huracanes: aun bien amarradas, las tejas se quiebran cuando les pegan escombros, y entonces solo la capa de abajo detiene la lluvia."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Cómo colocar teja de barro — Parte 1 (mira el traslape; cambia la mezcla por un clavo o alambre en cada teja)"
+    },
+    {
+     "t": "Aprende a construir tu techo con TEJA DE BARRO"
+    },
+    {
+     "t": "EcoMateriales: Teja de MicroConcreto y Paneles de FerroCemento (EcoSur)"
+    },
+    {
+     "t": "Cómo fijar tejas de concreto y barro con adhesivo DuPont Tile Bond (en inglés)"
+    },
+    {
+     "t": "Cómo hacer TEJA cerámica (en portugués)"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Teja en costa de sismos y huracanes: peso y camino de cargas</text><text x=\"10\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">1 · Peso del techo, kg por m² (fuentes abajo)</text><line x1=\"12\" y1=\"190\" x2=\"170\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"20\" y=\"50\" width=\"38\" height=\"140\" fill=\"#d9774a\"/><rect x=\"74\" y=\"149.7\" width=\"38\" height=\"40.3\" fill=\"#ecebe4\" opacity=\"0.8\"/><rect x=\"128\" y=\"184.3\" width=\"38\" height=\"5.7\" fill=\"#6fbf73\"/><text x=\"22\" y=\"45\" fill=\"#ecebe4\" font-size=\"9\">~100</text><text x=\"80\" y=\"144\" fill=\"#ecebe4\" font-size=\"9\">~29</text><text x=\"140\" y=\"179\" fill=\"#ecebe4\" font-size=\"9\">4</text><text x=\"16\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">barro+torta</text><text x=\"78\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">microconcr.</text><text x=\"124\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">teja acero</text><text x=\"12\" y=\"214\" fill=\"#ecebe4\" font-size=\"7.5\" opacity=\"0.8\">Techo de 60 m²: ~6,000 / ~1,730 / ~245 kg</text><text x=\"190\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">2 · Cada unión amarrada, de arriba a abajo</text><polygon points=\"190,92 265,52 340,92\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"200\" y1=\"92\" x2=\"200\" y2=\"180\" stroke=\"#ecebe4\" stroke-width=\"4\"/><line x1=\"330\" y1=\"92\" x2=\"330\" y2=\"180\" stroke=\"#ecebe4\" stroke-width=\"4\"/><rect x=\"194\" y=\"88\" width=\"142\" height=\"8\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><line x1=\"186\" y1=\"182\" x2=\"344\" y2=\"182\" stroke=\"#ecebe4\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"75\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"298\" cy=\"75\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"265\" cy=\"54\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"200\" cy=\"92\" r=\"3\" fill=\"#d9774a\"/><circle cx=\"330\" cy=\"92\" r=\"3\" fill=\"#d9774a\"/><text x=\"270\" y=\"50\" fill=\"#ecebe4\" font-size=\"8\">cumbrera: tornillo ≥25 mm</text><text x=\"206\" y=\"68\" fill=\"#ecebe4\" font-size=\"8\">1 clavo/alambre por teja</text><text x=\"206\" y=\"108\" fill=\"#6fbf73\" font-size=\"8\">viga corona 15×20 cm</text><text x=\"206\" y=\"120\" fill=\"#d9774a\" font-size=\"8\">anclaje en cada cabio</text><text x=\"206\" y=\"140\" fill=\"#ecebe4\" font-size=\"8\">paredes confinadas</text><text x=\"206\" y=\"152\" fill=\"#ecebe4\" font-size=\"8\">o reforzadas</text><text x=\"206\" y=\"196\" fill=\"#ecebe4\" font-size=\"8\">cimiento</text><text x=\"190\" y=\"212\" fill=\"#d9774a\" font-size=\"8\">Manda el eslabón débil. La teja es lo último.</text></svg>"
+  },
+  "pt": {
+   "theme": "Telhados e ventilação",
+   "title": "Telha de barro em terra de sismos e furacões: 100 kg/m² sobre a sua cama — telhado leve, cada telha presa e nada de telha nos telhados do Caribe",
+   "hook": "Ricardo, um telhado antigo de telha de barro assentada em barro pesa uns 100 kg por m² (~6 toneladas numa casa de 60 m²) contra ~4 kg de uma chapa de aço tipo telha. Na Guatemala em 1976 (~23.000 mortos), o USGS diz que em Patzicía a queda de paredes de adobe, telhas e vigas causou a maioria das vítimas. Se você quer telha: estrutura leve, um prego ou arame em cada telha, nunca argamassa — e no Caribe, não.",
+   "segments": [
+    {
+     "title": "O perigo é o peso: ~100 vs ~29 vs ~4 kg por m²",
+     "text": "Três números decidem esta lição:\n\n• Telha de barro tradicional: o relatório da World Housing Encyclopedia sobre casas de adobe na Guatemala dá à telha pesada um peso próprio de ~1 kN/m² — cerca de 100 kg por m² — e diz que é a maior carga de gravidade da casa. Os caibros 'apoiam-se diretamente nas paredes de adobe sem nenhuma ligação': uma tampa pesada sobre paredes soltas, um 'pêndulo invertido'.\n• Telha de microconcreto (MCR, EcoSur): 12,5 telhas por m² × 2,30 kg = ~29 kg/m² (cálculo próprio com dados da EcoSur).\n• Chapa de aço tipo telha (Ternium Teja Española, América Central): 4,08 kg/m².\n\nNum terremoto, a força lateral sobre o telhado cresce com a massa. Mesma casa, mesmo tremor: o telhado de barro empurra as paredes ~24 vezes mais que o de aço (100 ÷ 4,08, cálculo próprio). Num telhado de 60 m² são ~6.000 kg vs ~1.730 kg (MCR) vs ~245 kg (cálculo próprio).\n\nO registro: o terremoto da Guatemala de 4 de fevereiro de 1976 matou ~23.000 pessoas e destruiu ou danificou gravemente ~¼ de milhão de casas (USGS). Em Patzicía, escreve o USGS, 'o colapso das pesadas paredes de adobe, das telhas e das vigas causou a maioria das vítimas' — e foi à noite, com as pessoas dormindo embaixo. Manágua 1972 deixou cerca de 19.320 mortos (guia COSUDE/UNI)."
+    },
+    {
+     "title": "Prenda cada telha mecanicamente — nunca sobre argamassa, nunca cumeeira de argamassa",
+     "text": "Se for usar telha em qualquer telhado (casa, varanda, quiosque), estas regras custam pouco e evitam que as telhas escorreguem num sismo ou voem numa tempestade:\n\n1. No mínimo um prego ou arame resistente à corrosão por telha no perímetro (regra IRC citada pelo PNNL BASC: prego bitola 11 com cabeça de 5/16\", ou arame ≥0,083\" ≈ 2,1 mm; 'perímetro' = 3 fiadas e ≥90 cm de beirais, cumeeiras, espigões e oitões). Com vento de projeto acima de 130 mph, siga o fabricante — muitas vezes 2 por telha (JLC: instaladores muitas vezes punham 1 onde a tabela pedia 2). Nossa regra para você: todas as telhas, no telhado inteiro (critério próprio).\n2. Nada de leito de argamassa. Depois do furacão Andrew (1992) falharam tantos telhados com telha argamassada que a indústria mudou de método; a FEMA viu que telha argamassada é 'muito mais suscetível a danos', e o manual FRSA/TRI da Flórida diz hoje que telha e cumeeira argamassadas 'não são permitidas' (BASC). A argamassa ainda é peso extra.\n3. Telhas de cumeeira e espigão aparafusadas ≥25 mm (1\") numa tábua de cumeeira, mais adesivo ou grampos nas sobreposições (FEMA, JLC). Cumeeiras argamassadas 'viram projéteis mortais' (JLC).\n4. Grampo em cada telha da primeira fiada do beiral (FEMA, com vento de projeto ≥110 mph) — é a fiada que mais se solta.\n5. A menos de ~900 m (3.000 pés) do mar: fixações de inox ou cobre, não aço comum (FEMA). Lotes de praia como Aposentillo ficam dentro — meça sua distância.\n\nTeste: depois de fixar, tente levantar com a mão qualquer telha do beiral. Se mexer, não está pronto.",
+     "roi": {
+      "cost": "≈ C$4–8 por telha em arame ou prego de inox/cobre + ~1 hora extra a cada 10 m² (estimativa); ~C$6.000–12.000 num telhado de telha de 60 m² com ~25 telhas de barro/m² (estimativa)",
+      "result": "As telhas ficam no lugar em sismos e tempestades moderados; sem peso de argamassa; um telhado que pode ser refeito sem quebrar tudo",
+      "avoid": "Telhas do beiral e da cumeeira caindo sobre as pessoas na porta, telhas voando que quebram janelas e o telhado vizinho, refazer o telhado depois de cada tremor forte",
+      "verdict": "Sempre — ou não use telha"
+     }
+    },
+    {
+     "title": "Se você quer mesmo telha numa casa: primeiro a estrutura, a cinta e o forro",
+     "text": "A telha é só a cobertura. Ela é tão segura quanto tudo o que está embaixo. Se você quer telha de barro de verdade na casa de praia do Pacífico, orce:\n\n• Uma estrutura verificada por engenheiro para a carga permanente (BASC: a telha pesa ~3× mais que a telha asfáltica; 'estrutura e forro devem ser estruturalmente adequados').\n• Uma cinta de amarração contínua (guia COSUDE/UNI: 0,15 × 0,20 m) com pinos ou fitas concretados em cada caibro ou terça — o manual EERI de El Salvador solda as terças C a pinos deixados na cinta superior. A JSCE encontrou 'ligação inadequada entre paredes e telhado' e 'falta de vigas no topo das paredes' entre as falhas principais dos terremotos de 2001 em El Salvador.\n• Paredes de alvenaria armada ou confinada, não bloco simples nem adobe.\n• Um forro sólido com manta embaixo das telhas (BASC: quando as telhas se vão, 'a manta, os rufos e o forro' são a única proteção contra a chuva). Com a maresia de Aposentillo use como forro uma chapa de zinco/Galvalume aparafusada (nossa escolha) em vez de compensado.\n• Inclinação: EERI recomenda 30% (30 cm por metro) para microconcreto; a telha de aço da Ternium pede ≥25%, recomendado 30%; o mínimo do BASC para barro é 2,5:12 (~21%) com manta dupla até 4:12.\n\nNão é um upgrade barato: é uma decisão estrutural tomada antes de subir as paredes.",
+     "roi": {
+      "cost": "Estrutura + forro + manta + fixações de inox: talvez +30–60% sobre um telhado de zinco aparafusado (estimativa — nenhum orçamento na Nicarágua encontrado)",
+      "result": "Um telhado de telha que leva seu peso a uma casa amarrada; forro seco se telhas quebrarem",
+      "avoid": "A falha da Guatemala 1976: tampa pesada sobre paredes soltas; goteiras depois da primeira tempestade que quebra telhas",
+      "verdict": "Só na casa do Pacífico, só com engenheiro"
+     }
+    },
+    {
+     "title": "The Skeptic: telhados não falham na telha — e os destroços quebram a telha do mesmo jeito",
+     "text": "O ponto mais forte do nosso Skeptic: com ventos tipo Félix os telhados saem porque a estrutura inteira levanta — caibros só pregados na viga, terças pregadas de lado, oitões grandes e beirais longos pegando vento. E na Guatemala as paredes falharam primeiro. Telha vs zinco é o ÚLTIMO elo. Confira a corrente de cima a baixo: cobertura → terça → caibro → fita/pino → cinta → parede armada → fundação (diagrama). Com um elo fraco, a melhor telha não adianta.\n\nSegundo: a FEMA diz que telhados de telha são 'muito vulneráveis à quebra por destroços levados pelo vento… mesmo bem fixados', que os pedaços podem 'atravessar persianas e vidros', e que não há normas de teste de impacto para telha. Por isso o veredito no Caribe é Não.\n\nTerceiro (maresia e podridão): fitas e pregos de aço galvanizado comum enferrujam a metros da praia, e uma tábua de cumeeira de pinho sem tratamento é comida pelo cupim — aí a cumeeira aparafusada não segura nada. Fixações de inox ou cobre em Aposentillo; madeira de cerne ou tratada, ou terças de aço galvanizado.\n\nE para as casas dos trabalhadores: fazer microconcreto em La Cruz significa ~9.000 telhas para 10 telhados (~70 m² cada × 12,5/m²; ~um mês a 350 por dia, cálculo próprio), cimento transportado, cura debaixo de chuva e telhas frágeis diante de destroços de furacão. Faça primeiro um telhado piloto no Pacífico."
+    },
+    {
+     "title": "O 'techo livianito' de El Salvador e a telha de microconcreto da América Latina",
+     "text": "O manual popular de adobe da EERI para El Salvador diz claramente: 'não é recomendável usar… telha de barro porque são muito pesadas'. Sua Chave 9, 'Techo livianito' (telhado levinho), usa telha de microconcreto tipo romana sobre terças C soldadas a pinos da cinta superior, com 30% de inclinação.\n\nA telha de microconcreto (MCR) é uma tecnologia latino-americana difundida pela EcoSur: cerca de 25 milhões de m² cobertos até 2001, ~3 milhões de m² por ano de ~650 produtores em 14 países (EcoSur). Uma unidade de produção custa US$4.745 mais frete e faz até 350 telhas por dia; 12,5 telhas cobrem 1 m² (EcoSur). Parece telha com ~29 kg/m² em vez de ~100.\n\nA Flórida também mudou: depois do Andrew, falharam tantos telhados argamassados que a indústria desenvolveu outros métodos (adesivo de espuma, fixação mecânica — JLC); a FEMA não recomenda telha em edifícios críticos (categoria III–IV) em zonas de furacão."
+    }
+   ],
+   "tiers": {
+    "cheap": "Telhado de chapa aparafusada que fica bonito: zinco ≥0,40 mm (nossa regra, estimativa) ou chapa de aço pré-pintada tipo telha (Ternium Teja Española, 4,08 kg/m², inclinação ≥25%, apoios ≤90 cm), parafusos na crista, foil embaixo das terças (lições da Semana 4). Referência: chapa de zinco de 12 pés C$380–520 (faixas de lovendoaqui.com); preço da telha de aço não encontrado.",
+    "smart": "Telha de microconcreto (~29 kg/m²) sobre terças C galvanizadas soldadas a pinos de uma cinta de 15×20 cm, 30% de inclinação, cada telha com arame — casas dos trabalhadores do Pacífico ou varanda, depois de um telhado piloto. Unidade de produção US$4.745 + frete (EcoSur).",
+    "premium": "Telha de barro de verdade (depois, a sua) sobre estrutura projetada por engenheiro e paredes confinadas, forro de chapa aparafusada + manta, fixação de inox/cobre em cada telha, cumeeira aparafusada ≥25 mm, fiada do beiral com grampo. Só a casa de praia do Pacífico; custo não orçado (estimativa +30–60% sobre chapa)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Os sismos fazem do peso o inimigo: nada de telha argamassada na casa. Telha de barro só sobre estrutura de engenheiro com cinta, forro de chapa embaixo e fixações de inox ou cobre (FEMA: a menos de ~900 m do mar — lotes de praia como Aposentillo). Microconcreto ou chapa tipo telha dão o visual com ~29 ou ~4 kg/m²."
+    },
+    "caribbean": {
+     "why": "Furacões (Félix 2007 tocou terra como categoria 5, NHC) transformam telha em destroço que quebra até telhas bem presas (FEMA), e a umidade apodrece forros e ripas. Use o telhado de zinco aparafusado da lição de 18 de dezembro com foil embaixo das terças. Use seu barro para pisos e paredes, não para telhados."
+    }
+   },
+   "safety": "Um telhado pesado é uma carga sísmica: nunca coloque telha de barro sobre leito de argamassa ou de barro, e nunca sobre paredes de bloco sem armadura ou de adobe. Qualquer telhado de telha numa casa precisa que um engenheiro verifique a estrutura, a cinta e as ancoragens em cada caibro. No Caribe a telha vira projétil num furacão mesmo presa (FEMA): não use em casas lá. Trabalho no telhado: cinto de segurança ou escada amarrada, pise só nas ripas/terças, nunca nas telhas, e ninguém embaixo do beiral enquanto sobem telhas.",
+   "steps": [
+    "Decida por edifício: Caribe → chapa aparafusada; casa do Pacífico → telha verificada por engenheiro ou microconcreto; casas dos trabalhadores do Pacífico → chapa ou microconcreto depois de um telhado piloto.",
+    "Pese 10 das telhas que vai usar e conte quantas cobrem 1 m²; multiplique → kg/m². Dê esse número ao engenheiro antes de dimensionar a estrutura.",
+    "Levante paredes armadas ou confinadas com cinta contínua (15×20 cm) e deixe concretado um pino ou fita em cada caibro ou terça.",
+    "Fixe a estrutura nos pinos (solde as terças C; aparafuse ou cinte a madeira), depois coloque chapa aparafusada ou forro sólido com manta — esse é o seu telhado de chuva de verdade.",
+    "Fixe as ripas no forro/terças na galga da telha; inclinação ≥30% (recomendação EERI/Ternium).",
+    "Assente as telhas do beiral para cima: grampo na primeira fiada, depois um prego ou arame de inox/cobre por telha (dois nas três fiadas externas se a tabela do fabricante pedir). Sem argamassa.",
+    "Aparafuse uma tábua de cumeeira e fixe as telhas de cumeeira/espigão com parafusos de ≥25 mm, mais adesivo ou grampos nas sobreposições.",
+    "Teste de entrega: tente levantar telhas com a mão nos beirais, bordas e cumeeira; as que mexerem são fixadas de novo. Verifique outra vez depois de cada sismo forte."
+   ],
+   "materials": [
+    {
+     "name": "Telha de barro tradicional",
+     "cost": "Sem preço na Nicarágua; no Chile CLP 1.790 por telha de 28×46 cm, 3,5 kg cada (Easy.cl, só referência)",
+     "life": "Barro cozido pode durar gerações; fixações, ripas e forro decidem a vida do telhado",
+     "use": "Só casa do Pacífico, estrutura de engenheiro, cada telha presa"
+    },
+    {
+     "name": "Telha de microconcreto (MCR)",
+     "cost": "Faça a sua: unidade US$4.745 + frete, até 350 telhas/dia, 12,5 telhas/m² (EcoSur)",
+     "life": "A EcoSur não informa; testada segundo requisitos gerais ASTM/BS/DIN (EcoSur)",
+     "use": "Casas dos trabalhadores do Pacífico ou varanda, depois de um piloto"
+    },
+    {
+     "name": "Chapa de aço tipo telha (Ternium Teja Española, Pintro)",
+     "cost": "Preço não encontrado na Nicarágua; 4,08 kg/m², apoios ≤90 cm, inclinação ≥25% (Ternium)",
+     "life": "Depende do revestimento e da distância ao mar; na costa os parafusos devem ser de inox (estimativa)",
+     "use": "Visual de telha com peso de chapa, nos dois locais"
+    },
+    {
+     "name": "Arame ou prego de inox ou cobre para telha",
+     "cost": "≈ C$4–8 por telha fixada (estimativa)",
+     "life": "Dura anos a mais que aço comum na maresia (a FEMA recomenda inox a menos de ~900 m do mar)",
+     "use": "Cada telha em qualquer telhado perto do mar"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "León, Nicarágua, no Pacífico como Aposentillo: um mar de telhados de telha. Bonito, mas em casas antigas muitas telhas só se apoiam na estrutura, às vezes sobre leito de barro ou argamassa — esse é o peso e as peças soltas desta lição."
+    },
+    {
+     "caption": "Uma rua de Granada, Nicarágua: beirais de telha bem sobre a calçada. Num sismo a fiada do beiral é a primeira a cair — nas suas casas prenda cada telha ali e nunca deixe telhas soltas sobre uma porta ou passagem."
+    },
+    {
+     "caption": "Tegucigalpa, Honduras, depois do furacão Mitch (1998). Em tempestades assim, uma telha ou chapa solta vira um objeto voador que quebra o telhado vizinho — no Caribe escolha uma cobertura que fique como uma peça única aparafusada."
+    },
+    {
+     "caption": "Casas danificadas nas Bahamas depois do furacão Wilma (2005). A lição da FEMA sobre telhados de telha em furacões: mesmo bem presas, as telhas quebram quando destroços as atingem, e aí só a camada de baixo segura a chuva."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Como colocar telha de barro — Parte 1 (em espanhol; veja a sobreposição, troque a argamassa por prego ou arame em cada telha)"
+    },
+    {
+     "t": "Aprenda a construir seu telhado com TELHA DE BARRO (em espanhol)"
+    },
+    {
+     "t": "EcoMateriais: Telha de Microconcreto e Painéis de Ferrocimento (EcoSur, em espanhol)"
+    },
+    {
+     "t": "Fixando telhas de concreto e cerâmica com adesivo DuPont Tile Bond (em inglês)"
+    },
+    {
+     "t": "Como fazer TELHA cerâmica"
+    }
+   ],
+   "diagram": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"10\" y=\"15\" fill=\"#ecebe4\" font-size=\"10.5\" font-weight=\"bold\">Telha em costa de sismos e furacões: peso e caminho de cargas</text><text x=\"10\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">1 · Peso do telhado, kg por m² (fontes abaixo)</text><line x1=\"12\" y1=\"190\" x2=\"170\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1\"/><rect x=\"20\" y=\"50\" width=\"38\" height=\"140\" fill=\"#d9774a\"/><rect x=\"74\" y=\"149.7\" width=\"38\" height=\"40.3\" fill=\"#ecebe4\" opacity=\"0.8\"/><rect x=\"128\" y=\"184.3\" width=\"38\" height=\"5.7\" fill=\"#6fbf73\"/><text x=\"22\" y=\"45\" fill=\"#ecebe4\" font-size=\"9\">~100</text><text x=\"80\" y=\"144\" fill=\"#ecebe4\" font-size=\"9\">~29</text><text x=\"140\" y=\"179\" fill=\"#ecebe4\" font-size=\"9\">4</text><text x=\"16\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">barro+leito</text><text x=\"78\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">microconcr.</text><text x=\"124\" y=\"202\" fill=\"#ecebe4\" font-size=\"8\">telha aço</text><text x=\"12\" y=\"214\" fill=\"#ecebe4\" font-size=\"7.5\" opacity=\"0.8\">Telhado de 60 m²: ~6.000 / ~1.730 / ~245 kg</text><text x=\"190\" y=\"32\" fill=\"#d9774a\" font-size=\"9\">2 · Cada ligação presa, de cima a baixo</text><polygon points=\"190,92 265,52 340,92\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"2\"/><line x1=\"200\" y1=\"92\" x2=\"200\" y2=\"180\" stroke=\"#ecebe4\" stroke-width=\"4\"/><line x1=\"330\" y1=\"92\" x2=\"330\" y2=\"180\" stroke=\"#ecebe4\" stroke-width=\"4\"/><rect x=\"194\" y=\"88\" width=\"142\" height=\"8\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"2\"/><line x1=\"186\" y1=\"182\" x2=\"344\" y2=\"182\" stroke=\"#ecebe4\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"75\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"298\" cy=\"75\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"265\" cy=\"54\" r=\"3\" fill=\"#6fbf73\"/><circle cx=\"200\" cy=\"92\" r=\"3\" fill=\"#d9774a\"/><circle cx=\"330\" cy=\"92\" r=\"3\" fill=\"#d9774a\"/><text x=\"270\" y=\"50\" fill=\"#ecebe4\" font-size=\"8\">cumeeira: parafuso ≥25 mm</text><text x=\"206\" y=\"68\" fill=\"#ecebe4\" font-size=\"8\">1 prego/arame por telha</text><text x=\"206\" y=\"108\" fill=\"#6fbf73\" font-size=\"8\">cinta 15×20 cm</text><text x=\"206\" y=\"120\" fill=\"#d9774a\" font-size=\"8\">fita/pino em cada caibro</text><text x=\"206\" y=\"140\" fill=\"#ecebe4\" font-size=\"8\">paredes confinadas</text><text x=\"206\" y=\"152\" fill=\"#ecebe4\" font-size=\"8\">ou armadas</text><text x=\"206\" y=\"196\" fill=\"#ecebe4\" font-size=\"8\">fundação</text><text x=\"190\" y=\"212\" fill=\"#d9774a\" font-size=\"8\">Manda o elo fraco. A telha é o último.</text></svg>"
+  }
+ }
+}
