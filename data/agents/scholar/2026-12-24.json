@@ -1,0 +1,745 @@
+{
+ "date": "2026-12-24",
+ "hook": "Hey R, invisible mastitis cost 48 Córdoba dairies a median US$1.04 per cow per day — 16% of their milk income (24% in the small ones) — while they spent only US$0.06 a day preventing it; 6 of 10 didn't even dip teats. Also: heifers fed well through their first dry season calved 63% on time vs 34% for the poorly fed ones, and 1.8 kg/day of supplement saved cows 23 kg in a cold winter but didn't add a kilo to the calves.",
+ "papers": [
+  {
+   "title": "Supplementary winter feeding and reproduction of beef heifers on Dohne sourveld",
+   "authors": "Erasmus JA, Barnard HH",
+   "year": 1985,
+   "journal": "South African Journal of Animal Science 15(4) (short communication)",
+   "lang": "en",
+   "url": "https://ajol.info/index.php/sajas/article/view/139227/128925",
+   "open_access": true,
+   "region": "South Africa – Eastern Cape (Dohne sourveld, Stutterheim)",
+   "climate": "temperate",
+   "topic": "reproduction (heifer development: winter feeding level → first-season calving)",
+   "finding": "Shorthorn and Bonsmara-type weaner heifers, two cohorts (1972: n=19 per group; 1973: n=14 per group), were fed at a high, medium or low level through their first winter on sourveld and mated at ~15 months to calve at ~2 years; minimum mating mass 275 kg (1972) and 300 kg (1973). 1973 heifers went from 201→280 kg (high), 199→257 (medium) and 202→215 kg (low) between 6 June and 29 October (Table 1). Heifers calved in the first season, as % of all heifers (Table 2): 1972 63/53/53%, 1973 64/57/14%, mean 63.5/55/33.5%; the main loss in the low group was heifers too light to be mated (mated of total, mean 89.5/83/47%). In calving seasons 2–5 the groups were similar (75.2/74.4/82.9%, Table 3), so poor feeding mainly cost the first calf. No costs reported.",
+   "simple": "Heifers fed well through their first dry winter calved on time 63.5% vs 33.5% for poorly fed ones (2-year average). Most poorly fed heifers never reached the 275–300 kg needed to be bred. Later they caught up — but the first calf was lost.",
+   "analogy": "Like a truck that misses the first harvest because it wasn't ready: it hauls fine later, but that first load never comes back.",
+   "chart": {
+    "type": "bars",
+    "title": "Heifers that calved in their first season, by winter feeding level (% of all heifers)",
+    "labels": [
+     "High feeding",
+     "Medium feeding",
+     "Low feeding"
+    ],
+    "values": [
+     63.5,
+     55,
+     33.5
+    ],
+    "unit": "% calved",
+    "highlight": 0,
+    "note": "Erasmus & Barnard 1985, Table 2 (mean of 1972 and 1973 cohorts)"
+   },
+   "apply": {
+    "finca": "Aposentillo: weigh the heifers at the start of the dry season; any heifer that won't reach breeding weight (~300+ kg for zebu crosses, estimate) gets the forage bank / silage first — that is where the extra calf comes from.",
+    "dairy": "Replacement heifers for the milking herd: calving at ~2 instead of ~3 years means a year less of feeding a non-producing animal.",
+    "broker": "",
+    "msc": "Small groups (14–19), two cohorts with big year effect; no economics."
+   },
+   "links": [
+    "Agrees with Moriel 2020 (Florida Brangus) and the Braford heifers note: cycling heifers were ~50 kg heavier — weight at breeding decides.",
+    "Context Diamond 2024 (Bonsmara, Northern Cape, abstract): production lick heifers 426 vs 362 kg and 91.67% calved in the first season."
+   ],
+   "quiz": [
+    {
+     "q": "First-season calving: well-fed vs poorly fed heifers?",
+     "options": [
+      "63.5% vs 33.5%",
+      "Same",
+      "90% vs 80%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Main reason the low-fed heifers failed?",
+     "options": [
+      "Bulls",
+      "Too light to be bred (below 275–300 kg)",
+      "Disease"
+     ],
+     "a": 1
+    },
+    {
+     "q": "+30 calves per 100 heifers at ~US$590 a weaner (estimate) ≈ how much per heifer?",
+     "options": [
+      "~US$18",
+      "~US$177",
+      "~US$1,000"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "High vs low feeding of weaner heifers through their first winter (≈+65 kg live weight in 145 d)",
+    "result": "First-season calving 63.5% vs 33.5% (+30 calves per 100 heifers); later calving % similar",
+    "cost": "Not reported. Estimate for Nicaragua: +30 calves × ~US$590/weaner ≈ US$177 per heifer; buying that +65 kg with concentrate (~6–9 kg feed per kg gain at ~C$23/kg) would cost ~US$250–370 → pays with forage bank/silage, not bought concentrate (estimate)",
+    "confidence": "low–medium — controlled, but 14–19 heifers per group, 2 cohorts, results swung between years (low group 53% vs 14%)"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "The Aposentillo dry season is this 'winter'. Zebu crosses reach puberty later and heavier than these Shorthorn/Bonsmara heifers, so the weight target is higher and calving at 24 months is harder — aim for 27–30 months with a weight gate. La Cruz has no dry winter; the issue there is parasites and mineral, not feed."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: temperate-type heifers bred at 15 months on sourveld; Brahman crosses cycle later and heavier, so the same feeding may give far lower first-season calving on R's farms. Small groups and a big year swing — trust the direction (underfed heifers calve late), not the exact %.",
+   "transfer": "medium",
+   "trial": "Aposentillo, next dry season: split heifers 18–24 months in 2 groups by weight; give the lighter group silage/forage bank; weigh monthly; record % pregnant at palpation after the breeding season."
+  },
+  {
+   "title": "Pérdidas productivas y económicas diarias ocasionadas por la mastitis y erogaciones derivadas de su control en establecimientos lecheros de Córdoba, Argentina",
+   "authors": "Vissio C, Agüero DA, Raspanti CG, Odierno LM, Larriestra AJ",
+   "year": 2015,
+   "journal": "Archivos de Medicina Veterinaria 47(1):7–14",
+   "lang": "es",
+   "url": "https://www.redalyc.org/pdf/1730/173041601002.pdf",
+   "open_access": true,
+   "region": "Argentina – Córdoba (Villa María dairy basin)",
+   "climate": "temperate",
+   "topic": "dairy milk quality & mastitis (cost of subclinical vs clinical mastitis and of control)",
+   "finding": "Cross-sectional study of 48 randomly drawn Holstein dairies with 100–250 cows (one visit each, March–September 2007): composite SCC on 1,955 cows, questionnaire and milking-routine check. Subclinical loss was modelled from SCC with the Dürr et al. 2008 equation (97.4% of cows above its threshold); milk valued at US$0.35/L. Medians: subclinical loss 2.8 L/cow/day; clinical 0.12 L/cow/day (clinical prevalence 1.0%). Cost per cow per day (Cuadro 2): subclinical US$0.986, clinical US$0.041, control and prevention US$0.059 (dry-cow therapy 0.047, clinical treatment 0.006, post-dip 0.000); total US$1.041 (IQR 0.830–1.203), 88.8% of it subclinical; 16.2% of gross income. By size (Cuadro 3): <1,675 L/day farms US$1.187/cow/day = 24.3% of income vs 14.7% in >2,825 L/day farms. About 60% of farms did no post-milking teat disinfection. Price penalties for high tank SCC were not included.",
+   "simple": "Hidden (subclinical) mastitis cost a median US$0.99 per cow per day — 89% of all mastitis cost and 16% of milk income — while farms spent just US$0.06/cow/day on prevention. Small dairies lost 24%. 6 in 10 didn't dip teats after milking.",
+   "analogy": "Like a leaking water tank you can't see: the puddle (clinical cases) is small, the real loss is the slow drip through the wall.",
+   "chart": {
+    "type": "bars",
+    "title": "Mastitis cost per cow per day, Córdoba dairies (US$, medians)",
+    "labels": [
+     "Subclinical loss",
+     "Clinical cases",
+     "Spent on control"
+    ],
+    "values": [
+     0.986,
+     0.041,
+     0.059
+    ],
+    "unit": "US$/cow/day",
+    "highlight": 0,
+    "note": "Vissio et al. 2015, Cuadro 2"
+   },
+   "apply": {
+    "finca": "Buy a CMT paddle (California Mastitis Test) and test every milking cow monthly; post-dip teats after milking — cheap and most Córdoba farms skipped it.",
+    "dairy": "For the plant: pay a bonus/penalty by SCC from day one; SCC is where the hidden litres and cheese yield go (Coelho 2021 cheese yardstick used 480k SCC milk).",
+    "broker": "",
+    "msc": "Loss is modelled from one SCC sample per cow, not measured — magnitude likely overstated."
+   },
+   "links": [
+    "Context Viretto 2025 (INTA Rafaela, 20 vs 20 Holstein, robot milking): each clinical event cost ~US$116 (treatment 54, discarded milk 23, lost milk 39) — but clinical was only ~5% of the total here.",
+    "Ties to Herrera & Mendoza 2011 (Nicaragua): quality pays per litre at the collection centre — same logic for SCC."
+   ],
+   "quiz": [
+    {
+     "q": "Median cost of subclinical mastitis per cow per day?",
+     "options": [
+      "~US$0.99",
+      "~US$0.04",
+      "~US$5"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Share of mastitis cost that is subclinical (invisible)?",
+     "options": [
+      "~10%",
+      "~50%",
+      "~89%"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Cheapest first step for R's milking cows and the plant?",
+     "options": [
+      "Antibiotics to all cows",
+      "Monthly CMT + post-dip + SCC-based milk payment",
+      "Ignore it"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Mastitis control actually spent: US$0.059/cow/day (dry-cow therapy, treatment; most farms no post-dip)",
+    "result": "Subclinical loss 2.8 L/cow/day (modelled); total mastitis cost US$1.04/cow/day = 16.2% of gross income (24.3% on small farms)",
+    "cost": "≈US$380 per milking cow per year (derived 1.041×365, 2007 field data, milk US$0.35/L); prevention spend ~US$22/cow/year",
+    "confidence": "low–medium — 48 random farms, 1,955 cows, but cross-sectional single SCC sample; litres lost come from a model, not measurement"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Both farms milk by hand once a day with calf — the calf hides some mastitis but subclinical cases still cut litres and the plant's cheese yield. In low-yield crossbred cows the litres lost will be smaller than 2.8 L (estimate), but CMT + teat dip cost little. Most important for the dairy plant: buy milk by quality (SCC) from the start."
+   },
+   "evidence": "D",
+   "caveat": "The Skeptic: almost 90% of the cost is a model applied to one SCC sample, with a threshold (~7,400 cells/mL) that flags 97% of cows — healthy cows under 100–200k likely get charged a loss. And it is Argentine Holsteins at 2007/2012 prices, not once-a-day zebu crosses with calf; the study did not test whether dipping or CMT pays.",
+   "transfer": "medium",
+   "trial": "Both farms: CMT every milking cow once a month for 3 months (paddle + reagent, a few dollars); record + / ++ / +++ quarters; start post-dip in half the cows; compare % positive quarters and litres at month 3."
+  },
+  {
+   "title": "The forage intake of supplemented cows grazing winter foothill rangelands of Montana",
+   "authors": "Turner ME",
+   "year": 1985,
+   "journal": "MSc thesis (Range Science), Montana State University",
+   "lang": "en",
+   "url": "https://scholarworks.montana.edu/bitstreams/d222e620-0ae9-4749-ad3a-b790a7352851/download",
+   "open_access": true,
+   "region": "Montana – foothill winter range (Red Bluff ranch, west of Bozeman)",
+   "climate": "cold",
+   "topic": "supplementation (pre-calving protein/energy supplement on dormant winter range)",
+   "finding": "60 two- and three-year-old Hereford × Angus cows grazed dormant foothill range over two winters (1981/82 avg −4 °C; 1982/83 avg +2 °C). 54 cows were split into three supplement groups of 18 (0.9 kg/day 15% CP barley-based; 0.9 kg/day 30% CP soybean-meal; 1.8 kg/day 15% CP barley-based) and 6 were unsupplemented controls; weight changes cover the feeding period 15 Dec–15 Mar. Body weight change (Table 7), 1981/82: −50.6 / −33.0 / −8.8 kg vs control −32.3; 1982/83: +4.5 / +11.5 / +15.9 vs +5.9 kg. BCS change 1982/83 (Table 8): 1.8 kg group +0.6 vs control −0.7. Forage intake (excluding supplement) did not differ between treatments or vs controls. Calves 1982/83 (Table 9): 205-d adjusted weight 220.2 / 219.5 / 216.0 vs 215.8 kg, not significant; calving interval not significantly different (e.g. 380 d vs 398 d control). All groups got 1.8 kg/day after calving until breeding. No costs. The thesis's OCR significance letters are partly illegible.",
+   "simple": "1.8 kg/day of a 15% protein supplement for 90 days held cows at −9 kg vs −32 kg in a cold winter (+0.6 vs −0.7 body condition in a mild one) — but calves weaned the same (216 vs 216 kg) and calving interval didn't change.",
+   "analogy": "Like putting more fuel in the tank before a hill: the truck arrives fuller, but the load it delivers that trip is the same.",
+   "chart": {
+    "type": "bars",
+    "title": "Cow weight change over 90 winter days, cold winter 1981/82 (kg)",
+    "labels": [
+     "0.9 kg 15% CP",
+     "0.9 kg 30% CP",
+     "1.8 kg 15% CP",
+     "No supplement"
+    ],
+    "values": [
+     -50.6,
+     -33.0,
+     -8.8,
+     -32.3
+    ],
+    "unit": "kg/cow",
+    "highlight": 2,
+    "note": "Turner 1985, Table 7"
+   },
+   "apply": {
+    "finca": "Aposentillo dry season: don't supplement every cow 'just because' — target thin cows and first-calvers (BCS < 5), where saved condition can turn into rebreeding; check calves and pregnancy, not just cow weight.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Only 6 controls vs 18 per treatment; temperate cows; condition saved but no calf/reproduction payoff shown."
+   },
+   "links": [
+    "Agrees with Foster 2018 / Mulliniks 2012: on dry grass, more or pricier supplement kept cows heavier but did not raise pregnancy or weaning weight — the cheap option was as good.",
+    "Context Wyffels 2020 (Havre, Montana): with a self-fed salt-limited pellet targeted at 0.91 kg/day, thin cows ate 2.03 and fat cows 1.14 kg/day — budget 1.3–2.2× the target."
+   ],
+   "quiz": [
+    {
+     "q": "Cold winter weight change: 1.8 kg/day supplement vs no supplement?",
+     "options": [
+      "−8.8 vs −32.3 kg",
+      "+20 vs −5 kg",
+      "Same"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Did calves wean heavier from supplemented cows?",
+     "options": [
+      "Yes, +30 kg",
+      "No — 216.0 vs 215.8 kg",
+      "Yes, +10 kg"
+     ],
+     "a": 1
+    },
+    {
+     "q": "1.8 kg × 90 d ≈ 162 kg at ~C$23/kg (estimate). Best use in Aposentillo?",
+     "options": [
+      "Every cow every year",
+      "Only thin cows and first-calvers",
+      "Never feed anything"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "1.8 kg/day 15% CP barley-based supplement, 15 Dec–15 Mar (~162 kg/cow), pre-calving, dormant range",
+    "result": "Cow weight change −8.8 vs −32.3 kg (cold winter), +15.9 vs +5.9 kg (mild); BCS +0.6 vs −0.7; calf 205-d weight 216.0 vs 215.8 kg (NS); calving interval NS",
+    "cost": "Not reported. Estimate for Nicaragua: ~162 kg × C$23/kg ≈ C$3,700 (~US$100) per cow per dry season, with no calf-weight return in this study",
+    "confidence": "low — thesis, 18 cows per treatment but only 6 controls, 2 winters with opposite patterns, OCR-damaged significance letters"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Same problem as the Aposentillo dry season (low-protein standing grass), but temperate cows in cold; in the tropics protein often lifts forage intake more than here. Use it only for thin cows/first-calvers and measure pregnancy. Not relevant for La Cruz (green all year)."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: 6 controls vs 18 per group, one site, the response flipped between years, and all cows were fed after calving — that may have erased any calf or rebreeding effect. It shows supplement can protect condition in some years, not that it pays.",
+   "transfer": "low",
+   "trial": "Aposentillo, Feb–Apr: score all cows; give 1–1.5 kg/day protein supplement only to BCS < 5 cows (half of them, the other half as control); record pregnancy at palpation and calf weaning weight."
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Cold-climate intensification (3) — windbreaks/shelter for feedlot cattle in winter: ADG and feed per kg gain (Alberta, EN)",
+   "why": "Least-covered region; the lesson that transfers is 'weather stress costs feed' — the same logic as shade in Aposentillo.",
+   "found": "Candidates found by search (not opened): Alberta Agriculture 'Reducing Winter Cold Stress Increases Feedlot Production Efficiency' and Wilson, Flesch & McGinn 2018 (windbreak study).",
+   "next": "Keep ADG and feed:gain sheltered vs exposed, temperature/wind, cost of the windbreak per head.",
+   "sources": [
+    {
+     "t": "Alberta Agriculture beef3982 (candidate)",
+     "u": "https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/beef3982"
+    },
+    {
+     "t": "Wilson, Flesch & McGinn 2018 (candidate)",
+     "u": "https://www.eas.ualberta.ca/jdwilson/WilsonFleschMcGinn_AFM2018.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Water (Mexico, ES) — drinking-water quality and weight gain in dry-tropic cattle: salts, trough cleaning",
+   "why": "Water is one of the least-covered topics and Aposentillo depends on wells/ponds in the dry season.",
+   "found": "Candidates found by search (not opened): UABC repository thesis and a UAS master's thesis (Ureña Zatarain, Sinaloa).",
+   "next": "Keep TDS/salts or contamination level, L/animal/day, ADG or milk with clean vs dirty water, cost of treatment/cleaning.",
+   "sources": [
+    {
+     "t": "UABC repository (candidate)",
+     "u": "https://repositorioinstitucional.uabc.mx/bitstreams/68643722-59a0-4083-9c9f-f520bd1fdaf1/download"
+    },
+    {
+     "t": "UAS thesis Ureña Zatarain (candidate)",
+     "u": "https://cca.uas.edu.mx/images/posgrado/Tesis/COHORTE%202020-2022/TESIS%20MCA-URE%C3%91A%20ZATARAIN%20MAR%C3%8DA%20FERNANDA.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Drought management (Brazil semi-arid, PT) — dry-season feed reserve (silage/hay) for cattle: gain and cost per head",
+   "why": "Drought management is among the thinnest topics; the Nordeste dry season is the closest match to Aposentillo.",
+   "found": "Candidates found by search (not opened): Revista Científica de Produção Animal (UFPB) 45860 and an Embrapa chapter on feed alternatives for the semi-arid.",
+   "next": "Keep t DM stored per head, ADG or milk with vs without reserve, cost per t and per head per dry season.",
+   "sources": [
+    {
+     "t": "UFPB RCPA 45860 (candidate)",
+     "u": "https://periodicos.ufpb.br/index.php/rcpa/article/download/45860/27881/120870"
+    },
+    {
+     "t": "Embrapa CAPITULO6 Tadeu (candidate)",
+     "u": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/861978/1/CAPITULO6TADEUfinal.pdf"
+    }
+   ]
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, la mastitis invisible le costó a 48 tambos de Córdoba una mediana de US$1,04 por vaca por día — 16% del ingreso por leche (24% en los chicos) — mientras gastaban solo US$0,06 al día en prevenirla; 6 de cada 10 ni sellaban pezones. Además: las novillas bien comidas en su primera seca parieron a tiempo 63% vs 34% de las mal comidas, y 1,8 kg/día de suplemento le ahorró 23 kg a la vaca en un invierno frío pero no le sumó ni un kilo al ternero.",
+   "papers": [
+    {
+     "finding": "Novillas destetadas tipo Shorthorn y Bonsmara, dos cohortes (1972: n=19 por grupo; 1973: n=14 por grupo), alimentadas a nivel alto, medio o bajo durante su primer invierno en sourveld y servidas a ~15 meses para parir a ~2 años; peso mínimo de servicio 275 kg (1972) y 300 kg (1973). Las de 1973 pasaron de 201→280 kg (alto), 199→257 (medio) y 202→215 kg (bajo) entre el 6 de junio y el 29 de octubre (Tabla 1). Novillas paridas en la primera temporada, % del total (Tabla 2): 1972 63/53/53%, 1973 64/57/14%, promedio 63,5/55/33,5%; la pérdida principal en el grupo bajo fueron novillas demasiado livianas para servir (servidas del total, promedio 89,5/83/47%). En las pariciones 2–5 los grupos fueron parecidos (75,2/74,4/82,9%, Tabla 3): la mala alimentación costó sobre todo el primer ternero. Sin costos.",
+     "simple": "Las novillas bien comidas en su primer invierno seco parieron a tiempo 63,5% vs 33,5% de las mal comidas (promedio de 2 años). La mayoría de las mal comidas nunca llegó a los 275–300 kg para servirlas. Después se emparejaron — pero el primer ternero se perdió.",
+     "analogy": "Como un camión que pierde la primera cosecha porque no estaba listo: después carga bien, pero ese primer viaje no vuelve.",
+     "chart": {
+      "title": "Novillas paridas en su primera temporada, según nivel de alimentación invernal (% del total)",
+      "labels": [
+       "Alimentación alta",
+       "Alimentación media",
+       "Alimentación baja"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: pesa las novillas al entrar la seca; la que no vaya a llegar al peso de servicio (~300+ kg en cruces cebú, estimación) recibe primero el banco forrajero / ensilaje — de ahí sale el ternero extra.",
+      "dairy": "Reemplazos del hato de ordeño: parir a ~2 años en vez de ~3 es un año menos alimentando un animal que no produce.",
+      "broker": "",
+      "msc": "Grupos chicos (14–19), dos cohortes con gran efecto año; sin economía."
+     },
+     "links": [
+      "Coincide con Moriel 2020 (Brangus, Florida) y la nota de novillas Braford: las que ciclaban pesaban ~50 kg más — el peso al servicio decide.",
+      "Contexto Diamond 2024 (Bonsmara, Cabo Norte, resumen): novillas con lamedero de producción 426 vs 362 kg y 91,67% paridas en la primera temporada."
+     ],
+     "quiz": [
+      {
+       "q": "Parición en la primera temporada: ¿novillas bien comidas vs mal comidas?",
+       "options": [
+        "63,5% vs 33,5%",
+        "Igual",
+        "90% vs 80%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Razón principal de la falla en las mal comidas?",
+       "options": [
+        "Los toros",
+        "Demasiado livianas para servirlas (bajo 275–300 kg)",
+        "Enfermedad"
+       ],
+       "a": 1
+      },
+      {
+       "q": "+30 terneros por 100 novillas a ~US$590 el destetado (estimación) ≈ ¿cuánto por novilla?",
+       "options": [
+        "~US$18",
+        "~US$177",
+        "~US$1.000"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Alimentación alta vs baja de novillas destetadas en su primer invierno (≈+65 kg de peso vivo en 145 d)",
+      "result": "Parición en primera temporada 63,5% vs 33,5% (+30 terneros por 100 novillas); pariciones posteriores parecidas",
+      "cost": "No reportado. Estimación para Nicaragua: +30 terneros × ~US$590 el destetado ≈ US$177 por novilla; comprar esos +65 kg con concentrado (~6–9 kg de alimento por kg de ganancia a ~C$23/kg) costaría ~US$250–370 → paga con banco forrajero/ensilaje, no con concentrado comprado (estimación)",
+      "confidence": "baja–media — controlado, pero 14–19 novillas por grupo, 2 cohortes, resultados muy distintos entre años (grupo bajo 53% vs 14%)"
+     },
+     "nicaragua": {
+      "why": "La seca de Aposentillo es este 'invierno'. Los cruces cebú llegan a la pubertad más tarde y más pesados que estas novillas Shorthorn/Bonsmara, así que la meta de peso es más alta y parir a 24 meses es más difícil — apunta a 27–30 meses con una puerta de peso. La Cruz no tiene seca; ahí el tema son parásitos y minerales, no comida."
+     },
+     "caveat": "The Skeptic: novillas de tipo templado servidas a 15 meses en sourveld; los cruces Brahman ciclan más tarde y más pesados, así que la misma alimentación puede dar mucha menos parición en las fincas de R. Grupos chicos y gran variación entre años — confía en la dirección (novilla mal comida pare tarde), no en el % exacto.",
+     "trial": "Aposentillo, próxima seca: divide las novillas de 18–24 meses en 2 grupos por peso; dale ensilaje/banco forrajero al grupo liviano; pesa cada mes; anota % preñadas al palpar después de la monta."
+    },
+    {
+     "finding": "Estudio transversal de 48 tambos Holando elegidos al azar con 100–250 vacas (una visita cada uno, marzo–septiembre 2007): RCS compuesto en 1.955 vacas, encuesta y revisión de la rutina de ordeño. La pérdida subclínica se modeló desde el RCS con la ecuación de Dürr et al. 2008 (97,4% de las vacas sobre su umbral); leche valorada a US$0,35/L. Medianas: pérdida subclínica 2,8 L/vaca/día; clínica 0,12 L/vaca/día (prevalencia clínica 1,0%). Costo por vaca por día (Cuadro 2): subclínica US$0,986, clínica US$0,041, control y prevención US$0,059 (secado 0,047, tratamiento clínico 0,006, sellado 0,000); total US$1,041 (RIC 0,830–1,203), 88,8% subclínico; 16,2% del ingreso bruto. Por tamaño (Cuadro 3): tambos <1.675 L/día US$1,187/vaca/día = 24,3% del ingreso vs 14,7% en >2.825 L/día. Cerca del 60% no sellaba pezones post-ordeño. No incluye penalidades por RCS alto en tanque.",
+     "simple": "La mastitis oculta (subclínica) costó una mediana de US$0,99 por vaca por día — 89% de todo el costo de mastitis y 16% del ingreso por leche — mientras los tambos gastaban solo US$0,06/vaca/día en prevenirla. Los tambos chicos perdían 24%. 6 de cada 10 no sellaban pezones.",
+     "analogy": "Como una pila de agua que gotea por dentro: el charco (los casos clínicos) es chico; la pérdida real es el goteo lento por la pared.",
+     "chart": {
+      "title": "Costo de mastitis por vaca por día, tambos de Córdoba (US$, medianas)",
+      "labels": [
+       "Pérdida subclínica",
+       "Casos clínicos",
+       "Gasto en control"
+      ]
+     },
+     "apply": {
+      "finca": "Compra una paleta CMT (California Mastitis Test) y prueba cada vaca en ordeño una vez al mes; sella pezones después del ordeño — barato, y la mayoría de los tambos de Córdoba no lo hacía.",
+      "dairy": "Para la planta: paga premio/castigo por células somáticas desde el primer día; ahí se van los litros ocultos y el rendimiento quesero (el patrón de Coelho 2021 usó leche con 480 mil células).",
+      "broker": "",
+      "msc": "La pérdida se modela con una sola muestra de RCS por vaca, no se mide — probablemente sobreestimada."
+     },
+     "links": [
+      "Contexto Viretto 2025 (INTA Rafaela, 20 vs 20 Holando, ordeño robótico): cada caso clínico costó ~US$116 (tratamiento 54, leche descartada 23, leche perdida 39) — pero lo clínico fue solo ~5% del total aquí.",
+      "Se conecta con Herrera & Mendoza 2011 (Nicaragua): la calidad se paga por litro en el centro de acopio — misma lógica para las células."
+     ],
+     "quiz": [
+      {
+       "q": "¿Costo mediano de la mastitis subclínica por vaca por día?",
+       "options": [
+        "~US$0,99",
+        "~US$0,04",
+        "~US$5"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué parte del costo de mastitis es subclínica (invisible)?",
+       "options": [
+        "~10%",
+        "~50%",
+        "~89%"
+       ],
+       "a": 2
+      },
+      {
+       "q": "¿Primer paso más barato para las vacas de R y la planta?",
+       "options": [
+        "Antibiótico a todas",
+        "CMT mensual + sellado + pago de leche por células",
+        "Ignorarlo"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Control de mastitis realmente gastado: US$0,059/vaca/día (secado, tratamiento; la mayoría sin sellado)",
+      "result": "Pérdida subclínica 2,8 L/vaca/día (modelada); costo total US$1,04/vaca/día = 16,2% del ingreso bruto (24,3% en tambos chicos)",
+      "cost": "≈US$380 por vaca en ordeño al año (derivado 1,041×365, datos de 2007, leche US$0,35/L); gasto en prevención ~US$22/vaca/año",
+      "confidence": "baja–media — 48 tambos al azar, 1.955 vacas, pero transversal con una sola muestra de RCS; los litros perdidos salen de un modelo, no de medición"
+     },
+     "nicaragua": {
+      "why": "Las dos fincas ordeñan a mano una vez al día con ternero — el ternero esconde algo de mastitis, pero la subclínica igual baja litros y el rendimiento quesero de la planta. En vacas cruzadas de bajo rendimiento los litros perdidos serán menos de 2,8 L (estimación), pero CMT + sellado cuestan poco. Lo más importante para la planta: comprar leche por calidad (células) desde el inicio."
+     },
+     "caveat": "The Skeptic: casi el 90% del costo es un modelo aplicado a una sola muestra de RCS, con un umbral (~7.400 células/mL) que marca al 97% de las vacas — vacas sanas bajo 100–200 mil probablemente cargan una pérdida. Y son Holando argentinas a precios 2007/2012, no cruces cebú ordeñadas una vez con ternero; el estudio no probó si el sellado o el CMT pagan.",
+     "trial": "Las dos fincas: CMT a cada vaca en ordeño una vez al mes durante 3 meses (paleta + reactivo, pocos dólares); anota cuartos + / ++ / +++; empieza a sellar en la mitad de las vacas; compara % de cuartos positivos y litros al mes 3."
+    },
+    {
+     "finding": "60 vacas Hereford × Angus de 2 y 3 años pastorearon pasto de pie latente en las faldas de Montana durante dos inviernos (1981/82 promedio −4 °C; 1982/83 +2 °C). 54 vacas en tres grupos de suplemento de 18 (0,9 kg/día 15% PC a base de cebada; 0,9 kg/día 30% PC a base de harina de soya; 1,8 kg/día 15% PC a base de cebada) y 6 controles sin suplemento; los cambios de peso cubren el periodo 15 dic–15 mar. Cambio de peso (Tabla 7), 1981/82: −50,6 / −33,0 / −8,8 kg vs control −32,3; 1982/83: +4,5 / +11,5 / +15,9 vs +5,9 kg. Cambio de condición corporal 1982/83 (Tabla 8): grupo 1,8 kg +0,6 vs control −0,7. El consumo de forraje (sin contar el suplemento) no cambió entre tratamientos ni vs controles. Terneros 1982/83 (Tabla 9): peso ajustado a 205 d 220,2 / 219,5 / 216,0 vs 215,8 kg, no significativo; intervalo entre partos sin diferencia significativa (p. ej. 380 vs 398 d control). Todos los grupos recibieron 1,8 kg/día tras el parto hasta la monta. Sin costos. Las letras de significancia están en parte ilegibles por el OCR.",
+     "simple": "1,8 kg/día de suplemento al 15% de proteína por 90 días dejó a las vacas en −9 kg vs −32 kg en un invierno frío (+0,6 vs −0,7 de condición en uno suave) — pero los terneros destetaron igual (216 vs 216 kg) y el intervalo entre partos no cambió.",
+     "analogy": "Como echarle más combustible al tanque antes de una cuesta: el camión llega más lleno, pero la carga que entrega en ese viaje es la misma.",
+     "chart": {
+      "title": "Cambio de peso de la vaca en 90 días de invierno, invierno frío 1981/82 (kg)",
+      "labels": [
+       "0,9 kg 15% PC",
+       "0,9 kg 30% PC",
+       "1,8 kg 15% PC",
+       "Sin suplemento"
+      ]
+     },
+     "apply": {
+      "finca": "Seca en Aposentillo: no suplementes a todas las vacas 'por si acaso' — enfócate en vacas flacas y primerizas (CC < 5), donde la condición salvada puede volverse preñez; mide terneros y preñez, no solo el peso de la vaca.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Solo 6 controles vs 18 por tratamiento; vacas de clima templado; se salvó condición pero no se vio retorno en ternero ni reproducción."
+     },
+     "links": [
+      "Coincide con Foster 2018 / Mulliniks 2012: en pasto seco, más suplemento o uno más caro mantuvo a las vacas más pesadas pero no subió preñez ni peso al destete — la opción barata fue igual de buena.",
+      "Contexto Wyffels 2020 (Havre, Montana): con un pellet a libre acceso limitado con sal, meta 0,91 kg/día, las vacas flacas comieron 2,03 y las gordas 1,14 kg/día — presupuesta 1,3–2,2× la meta."
+     ],
+     "quiz": [
+      {
+       "q": "Invierno frío, cambio de peso: ¿1,8 kg/día de suplemento vs sin suplemento?",
+       "options": [
+        "−8,8 vs −32,3 kg",
+        "+20 vs −5 kg",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Destetaron más pesados los terneros de vacas suplementadas?",
+       "options": [
+        "Sí, +30 kg",
+        "No — 216,0 vs 215,8 kg",
+        "Sí, +10 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "1,8 kg × 90 d ≈ 162 kg a ~C$23/kg (estimación). ¿Mejor uso en Aposentillo?",
+       "options": [
+        "Todas las vacas todos los años",
+        "Solo vacas flacas y primerizas",
+        "Nunca dar nada"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "1,8 kg/día de suplemento 15% PC a base de cebada, 15 dic–15 mar (~162 kg/vaca), antes del parto, pasto latente",
+      "result": "Cambio de peso de la vaca −8,8 vs −32,3 kg (invierno frío), +15,9 vs +5,9 kg (suave); CC +0,6 vs −0,7; peso del ternero a 205 d 216,0 vs 215,8 kg (NS); intervalo entre partos NS",
+      "cost": "No reportado. Estimación para Nicaragua: ~162 kg × C$23/kg ≈ C$3.700 (~US$100) por vaca por seca, sin retorno en peso del ternero en este estudio",
+      "confidence": "baja — tesis, 18 vacas por tratamiento pero solo 6 controles, 2 inviernos con patrones opuestos, letras de significancia dañadas por OCR"
+     },
+     "nicaragua": {
+      "why": "Mismo problema que la seca de Aposentillo (pasto de pie bajo en proteína), pero vacas templadas en frío; en el trópico la proteína suele subir más el consumo de forraje que aquí. Úsalo solo en vacas flacas/primerizas y mide preñez. No aplica a La Cruz (verde todo el año)."
+     },
+     "caveat": "The Skeptic: 6 controles vs 18 por grupo, un solo sitio, la respuesta se invirtió entre años, y todas las vacas comieron suplemento tras el parto — eso pudo borrar cualquier efecto en ternero o preñez. Muestra que el suplemento puede proteger la condición algunos años, no que pague.",
+     "trial": "Aposentillo, feb–abr: califica la condición de todas las vacas; da 1–1,5 kg/día de suplemento proteico solo a las de CC < 5 (la mitad de ellas, la otra mitad como control); anota preñez al palpar y peso del ternero al destete."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Intensificación en clima frío (3) — cortavientos/abrigo para ganado de engorde en invierno: GDP y alimento por kg ganado (Alberta, EN)",
+     "why": "Región menos cubierta; la lección que viaja es 'el estrés del clima cuesta comida' — la misma lógica que la sombra en Aposentillo.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): Alberta Agriculture 'Reducing Winter Cold Stress…' y Wilson, Flesch & McGinn 2018 (cortavientos).",
+     "next": "Guardar GDP y conversión con vs sin abrigo, temperatura/viento, costo del cortavientos por cabeza."
+    },
+    {
+     "topic": "Agua (México, ES) — calidad del agua de bebida y ganancia de peso en trópico seco: sales, limpieza de bebederos",
+     "why": "El agua es de los temas menos cubiertos y Aposentillo depende de pozos/lagunas en la seca.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): tesis del repositorio UABC y tesis de maestría UAS (Ureña Zatarain, Sinaloa).",
+     "next": "Guardar STD/sales o contaminación, L/animal/día, GDP o leche con agua limpia vs sucia, costo de tratar/limpiar."
+    },
+    {
+     "topic": "Manejo de sequía (semiárido de Brasil, PT) — reserva de alimento para la seca (ensilaje/heno): ganancia y costo por cabeza",
+     "why": "Manejo de sequía es de los temas más flacos; la seca del Nordeste es lo más parecido a Aposentillo.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): Revista Científica de Produção Animal (UFPB) 45860 y un capítulo de Embrapa sobre alternativas alimentarias para el semiárido.",
+     "next": "Guardar t MS guardadas por cabeza, GDP o leche con vs sin reserva, costo por t y por cabeza por seca."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, a mastite invisível custou a 48 leiterias de Córdoba uma mediana de US$1,04 por vaca por dia — 16% da receita do leite (24% nas pequenas) — enquanto gastavam só US$0,06 por dia para preveni-la; 6 em cada 10 nem faziam pós-dipping. E mais: novilhas bem alimentadas na primeira seca pariram no prazo 63% vs 34% das mal alimentadas, e 1,8 kg/dia de suplemento poupou 23 kg da vaca num inverno frio mas não somou um quilo ao bezerro.",
+   "papers": [
+    {
+     "finding": "Novilhas desmamadas tipo Shorthorn e Bonsmara, duas coortes (1972: n=19 por grupo; 1973: n=14 por grupo), alimentadas em nível alto, médio ou baixo no primeiro inverno em sourveld e cobertas a ~15 meses para parir a ~2 anos; peso mínimo de cobertura 275 kg (1972) e 300 kg (1973). As de 1973 foram de 201→280 kg (alto), 199→257 (médio) e 202→215 kg (baixo) entre 6 de junho e 29 de outubro (Tabela 1). Novilhas paridas na primeira estação, % do total (Tabela 2): 1972 63/53/53%, 1973 64/57/14%, média 63,5/55/33,5%; a perda principal no grupo baixo foram novilhas leves demais para cobrir (cobertas do total, média 89,5/83/47%). Nas parições 2–5 os grupos foram parecidos (75,2/74,4/82,9%, Tabela 3): a má alimentação custou sobretudo o primeiro bezerro. Sem custos.",
+     "simple": "Novilhas bem alimentadas no primeiro inverno seco pariram no prazo 63,5% vs 33,5% das mal alimentadas (média de 2 anos). A maioria das mal alimentadas nunca chegou aos 275–300 kg para cobrir. Depois empataram — mas o primeiro bezerro se perdeu.",
+     "analogy": "Como um caminhão que perde a primeira safra porque não estava pronto: depois carrega bem, mas aquela primeira viagem não volta.",
+     "chart": {
+      "title": "Novilhas paridas na primeira estação, por nível de alimentação no inverno (% do total)",
+      "labels": [
+       "Alimentação alta",
+       "Alimentação média",
+       "Alimentação baixa"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: pese as novilhas na entrada da seca; a que não vai chegar ao peso de cobertura (~300+ kg em cruzas zebu, estimativa) recebe primeiro o banco de forragem / silagem — é daí que vem o bezerro extra.",
+      "dairy": "Reposição do rebanho leiteiro: parir com ~2 anos em vez de ~3 é um ano a menos alimentando um animal que não produz.",
+      "broker": "",
+      "msc": "Grupos pequenos (14–19), duas coortes com grande efeito ano; sem economia."
+     },
+     "links": [
+      "Concorda com Moriel 2020 (Brangus, Flórida) e a nota das novilhas Braford: as que ciclavam pesavam ~50 kg a mais — o peso na cobertura decide.",
+      "Contexto Diamond 2024 (Bonsmara, Cabo Norte, resumo): novilhas com sal de produção 426 vs 362 kg e 91,67% paridas na primeira estação."
+     ],
+     "quiz": [
+      {
+       "q": "Parição na primeira estação: novilhas bem vs mal alimentadas?",
+       "options": [
+        "63,5% vs 33,5%",
+        "Igual",
+        "90% vs 80%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Principal motivo da falha nas mal alimentadas?",
+       "options": [
+        "Os touros",
+        "Leves demais para cobrir (abaixo de 275–300 kg)",
+        "Doença"
+       ],
+       "a": 1
+      },
+      {
+       "q": "+30 bezerros por 100 novilhas a ~US$590 o desmamado (estimativa) ≈ quanto por novilha?",
+       "options": [
+        "~US$18",
+        "~US$177",
+        "~US$1.000"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Alimentação alta vs baixa de novilhas desmamadas no primeiro inverno (≈+65 kg de peso vivo em 145 d)",
+      "result": "Parição na primeira estação 63,5% vs 33,5% (+30 bezerros por 100 novilhas); parições seguintes parecidas",
+      "cost": "Não reportado. Estimativa para a Nicarágua: +30 bezerros × ~US$590 o desmamado ≈ US$177 por novilha; comprar esses +65 kg com concentrado (~6–9 kg de ração por kg de ganho a ~C$23/kg) custaria ~US$250–370 → paga com banco de forragem/silagem, não com concentrado comprado (estimativa)",
+      "confidence": "baixa–média — controlado, mas 14–19 novilhas por grupo, 2 coortes, resultados muito diferentes entre anos (grupo baixo 53% vs 14%)"
+     },
+     "nicaragua": {
+      "why": "A seca de Aposentillo é este 'inverno'. Cruzas zebu chegam à puberdade mais tarde e mais pesadas que estas novilhas Shorthorn/Bonsmara, então a meta de peso é maior e parir aos 24 meses é mais difícil — mire 27–30 meses com uma porteira de peso. La Cruz não tem seca; lá o tema é parasitas e minerais, não comida."
+     },
+     "caveat": "The Skeptic: novilhas de tipo temperado cobertas aos 15 meses em sourveld; cruzas Brahman ciclam mais tarde e mais pesadas, então a mesma alimentação pode dar muito menos parição nas fazendas de R. Grupos pequenos e grande variação entre anos — confie na direção (novilha mal alimentada pare tarde), não no % exato.",
+     "trial": "Aposentillo, próxima seca: divida as novilhas de 18–24 meses em 2 grupos por peso; dê silagem/banco de forragem ao grupo leve; pese todo mês; anote % prenhes no toque após a estação de monta."
+    },
+    {
+     "finding": "Estudo transversal de 48 fazendas leiteiras Holandês sorteadas com 100–250 vacas (uma visita cada, março–setembro 2007): CCS composta em 1.955 vacas, questionário e checagem da rotina de ordenha. A perda subclínica foi modelada a partir da CCS com a equação de Dürr et al. 2008 (97,4% das vacas acima do limiar); leite a US$0,35/L. Medianas: perda subclínica 2,8 L/vaca/dia; clínica 0,12 L/vaca/dia (prevalência clínica 1,0%). Custo por vaca por dia (Cuadro 2): subclínica US$0,986, clínica US$0,041, controle e prevenção US$0,059 (secagem 0,047, tratamento clínico 0,006, pós-dipping 0,000); total US$1,041 (IIQ 0,830–1,203), 88,8% subclínico; 16,2% da receita bruta. Por tamanho (Cuadro 3): fazendas <1.675 L/dia US$1,187/vaca/dia = 24,3% da receita vs 14,7% nas >2.825 L/dia. Cerca de 60% não faziam desinfecção pós-ordenha. Penalidades por CCS alta no tanque não incluídas.",
+     "simple": "A mastite oculta (subclínica) custou uma mediana de US$0,99 por vaca por dia — 89% de todo o custo de mastite e 16% da receita do leite — enquanto as fazendas gastavam só US$0,06/vaca/dia em prevenção. As pequenas perdiam 24%. 6 em 10 não faziam pós-dipping.",
+     "analogy": "Como uma caixa d'água vazando por dentro: a poça (os casos clínicos) é pequena; a perda real é o gotejar lento pela parede.",
+     "chart": {
+      "title": "Custo de mastite por vaca por dia, leiterias de Córdoba (US$, medianas)",
+      "labels": [
+       "Perda subclínica",
+       "Casos clínicos",
+       "Gasto com controle"
+      ]
+     },
+     "apply": {
+      "finca": "Compre uma raquete CMT (California Mastitis Test) e teste toda vaca em lactação uma vez por mês; faça pós-dipping — barato, e a maioria das fazendas de Córdoba não fazia.",
+      "dairy": "Para o laticínio: pague bônus/desconto por CCS desde o primeiro dia; é ali que somem os litros ocultos e o rendimento de queijo (o padrão de Coelho 2021 usou leite com 480 mil células).",
+      "broker": "",
+      "msc": "A perda é modelada com uma só amostra de CCS por vaca, não medida — provavelmente superestimada."
+     },
+     "links": [
+      "Contexto Viretto 2025 (INTA Rafaela, 20 vs 20 Holandesas, ordenha robótica): cada caso clínico custou ~US$116 (tratamento 54, leite descartado 23, leite perdido 39) — mas o clínico foi só ~5% do total aqui.",
+      "Liga com Herrera & Mendoza 2011 (Nicarágua): qualidade é paga por litro no posto de coleta — mesma lógica para CCS."
+     ],
+     "quiz": [
+      {
+       "q": "Custo mediano da mastite subclínica por vaca por dia?",
+       "options": [
+        "~US$0,99",
+        "~US$0,04",
+        "~US$5"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Que parte do custo de mastite é subclínica (invisível)?",
+       "options": [
+        "~10%",
+        "~50%",
+        "~89%"
+       ],
+       "a": 2
+      },
+      {
+       "q": "Primeiro passo mais barato para as vacas de R e o laticínio?",
+       "options": [
+        "Antibiótico para todas",
+        "CMT mensal + pós-dipping + pagamento do leite por CCS",
+        "Ignorar"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Controle de mastite realmente gasto: US$0,059/vaca/dia (secagem, tratamento; maioria sem pós-dipping)",
+      "result": "Perda subclínica 2,8 L/vaca/dia (modelada); custo total US$1,04/vaca/dia = 16,2% da receita bruta (24,3% nas pequenas)",
+      "cost": "≈US$380 por vaca em lactação por ano (derivado 1,041×365, dados de 2007, leite US$0,35/L); gasto em prevenção ~US$22/vaca/ano",
+      "confidence": "baixa–média — 48 fazendas sorteadas, 1.955 vacas, mas transversal com uma só amostra de CCS; litros perdidos vêm de modelo, não de medição"
+     },
+     "nicaragua": {
+      "why": "As duas fazendas ordenham à mão uma vez por dia com bezerro — o bezerro esconde parte da mastite, mas a subclínica ainda corta litros e o rendimento de queijo do laticínio. Em vacas mestiças de baixa produção os litros perdidos serão menos de 2,8 L (estimativa), mas CMT + pós-dipping custam pouco. O mais importante para o laticínio: comprar leite por qualidade (CCS) desde o início."
+     },
+     "caveat": "The Skeptic: quase 90% do custo é um modelo aplicado a uma só amostra de CCS, com um limiar (~7.400 células/mL) que marca 97% das vacas — vacas sadias abaixo de 100–200 mil provavelmente recebem uma perda. E são Holandesas argentinas a preços de 2007/2012, não mestiças zebu ordenhadas uma vez com bezerro; o estudo não testou se o pós-dipping ou o CMT pagam.",
+     "trial": "As duas fazendas: CMT em toda vaca em lactação uma vez por mês por 3 meses (raquete + reagente, poucos dólares); anote quartos + / ++ / +++; comece pós-dipping em metade das vacas; compare % de quartos positivos e litros no mês 3."
+    },
+    {
+     "finding": "60 vacas Hereford × Angus de 2 e 3 anos pastejaram campo nativo dormente no sopé das montanhas de Montana por dois invernos (1981/82 média −4 °C; 1982/83 +2 °C). 54 vacas em três grupos de suplemento de 18 (0,9 kg/dia 15% PB à base de cevada; 0,9 kg/dia 30% PB à base de farelo de soja; 1,8 kg/dia 15% PB à base de cevada) e 6 controles sem suplemento; as variações de peso cobrem 15 dez–15 mar. Variação de peso (Tabela 7), 1981/82: −50,6 / −33,0 / −8,8 kg vs controle −32,3; 1982/83: +4,5 / +11,5 / +15,9 vs +5,9 kg. Variação de ECC 1982/83 (Tabela 8): grupo 1,8 kg +0,6 vs controle −0,7. O consumo de forragem (sem o suplemento) não mudou entre tratamentos nem vs controles. Bezerros 1982/83 (Tabela 9): peso ajustado aos 205 d 220,2 / 219,5 / 216,0 vs 215,8 kg, não significativo; intervalo de partos sem diferença significativa (ex. 380 vs 398 d controle). Todos os grupos receberam 1,8 kg/dia após o parto até a monta. Sem custos. As letras de significância estão parcialmente ilegíveis pelo OCR.",
+     "simple": "1,8 kg/dia de suplemento com 15% de proteína por 90 dias deixou as vacas em −9 kg vs −32 kg num inverno frio (+0,6 vs −0,7 de escore num ameno) — mas os bezerros desmamaram iguais (216 vs 216 kg) e o intervalo de partos não mudou.",
+     "analogy": "Como pôr mais combustível no tanque antes de uma subida: o caminhão chega mais cheio, mas a carga entregue nessa viagem é a mesma.",
+     "chart": {
+      "title": "Variação de peso da vaca em 90 dias de inverno, inverno frio 1981/82 (kg)",
+      "labels": [
+       "0,9 kg 15% PB",
+       "0,9 kg 30% PB",
+       "1,8 kg 15% PB",
+       "Sem suplemento"
+      ]
+     },
+     "apply": {
+      "finca": "Seca em Aposentillo: não suplemente todas as vacas 'por garantia' — foque em vacas magras e primíparas (ECC < 5), onde o escore salvo pode virar prenhez; meça bezerros e prenhez, não só o peso da vaca.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Só 6 controles vs 18 por tratamento; vacas de clima temperado; salvou escore mas não mostrou retorno em bezerro nem reprodução."
+     },
+     "links": [
+      "Concorda com Foster 2018 / Mulliniks 2012: em pasto seco, mais suplemento ou um mais caro manteve as vacas mais pesadas mas não subiu prenhez nem peso à desmama — a opção barata foi igual.",
+      "Contexto Wyffels 2020 (Havre, Montana): com pellet à vontade limitado por sal, meta 0,91 kg/dia, vacas magras comeram 2,03 e gordas 1,14 kg/dia — orce 1,3–2,2× a meta."
+     ],
+     "quiz": [
+      {
+       "q": "Inverno frio, variação de peso: 1,8 kg/dia de suplemento vs sem suplemento?",
+       "options": [
+        "−8,8 vs −32,3 kg",
+        "+20 vs −5 kg",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Os bezerros das vacas suplementadas desmamaram mais pesados?",
+       "options": [
+        "Sim, +30 kg",
+        "Não — 216,0 vs 215,8 kg",
+        "Sim, +10 kg"
+       ],
+       "a": 1
+      },
+      {
+       "q": "1,8 kg × 90 d ≈ 162 kg a ~C$23/kg (estimativa). Melhor uso em Aposentillo?",
+       "options": [
+        "Todas as vacas todo ano",
+        "Só vacas magras e primíparas",
+        "Nunca dar nada"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "1,8 kg/dia de suplemento 15% PB à base de cevada, 15 dez–15 mar (~162 kg/vaca), pré-parto, campo dormente",
+      "result": "Variação de peso da vaca −8,8 vs −32,3 kg (inverno frio), +15,9 vs +5,9 kg (ameno); ECC +0,6 vs −0,7; peso do bezerro aos 205 d 216,0 vs 215,8 kg (NS); intervalo de partos NS",
+      "cost": "Não reportado. Estimativa para a Nicarágua: ~162 kg × C$23/kg ≈ C$3.700 (~US$100) por vaca por seca, sem retorno em peso do bezerro neste estudo",
+      "confidence": "baixa — dissertação, 18 vacas por tratamento mas só 6 controles, 2 invernos com padrões opostos, letras de significância danificadas pelo OCR"
+     },
+     "nicaragua": {
+      "why": "Mesmo problema da seca de Aposentillo (pasto em pé pobre em proteína), mas vacas temperadas no frio; no trópico a proteína costuma subir mais o consumo de forragem do que aqui. Use só em vacas magras/primíparas e meça prenhez. Não se aplica a La Cruz (verde o ano todo)."
+     },
+     "caveat": "The Skeptic: 6 controles vs 18 por grupo, um só local, a resposta inverteu entre anos, e todas as vacas receberam suplemento após o parto — isso pode ter apagado qualquer efeito em bezerro ou prenhez. Mostra que o suplemento pode proteger o escore em alguns anos, não que pague.",
+     "trial": "Aposentillo, fev–abr: dê escore a todas as vacas; dê 1–1,5 kg/dia de suplemento proteico só às de ECC < 5 (metade delas, a outra metade como controle); anote prenhez no toque e peso do bezerro à desmama."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Intensificação em clima frio (3) — quebra-ventos/abrigo para gado de confinamento no inverno: GMD e ração por kg ganho (Alberta, EN)",
+     "why": "Região menos coberta; a lição que viaja é 'o estresse do clima custa comida' — a mesma lógica da sombra em Aposentillo.",
+     "found": "Candidatos encontrados por busca (não abertos): Alberta Agriculture 'Reducing Winter Cold Stress…' e Wilson, Flesch & McGinn 2018 (quebra-ventos).",
+     "next": "Guardar GMD e conversão com vs sem abrigo, temperatura/vento, custo do quebra-vento por cabeça."
+    },
+    {
+     "topic": "Água (México, ES) — qualidade da água de bebida e ganho de peso no trópico seco: sais, limpeza de bebedouros",
+     "why": "Água é um dos temas menos cobertos e Aposentillo depende de poços/lagoas na seca.",
+     "found": "Candidatos encontrados por busca (não abertos): tese do repositório UABC e dissertação de mestrado UAS (Ureña Zatarain, Sinaloa).",
+     "next": "Guardar STD/sais ou contaminação, L/animal/dia, GMD ou leite com água limpa vs suja, custo de tratar/limpar."
+    },
+    {
+     "topic": "Manejo da seca (semiárido do Brasil, PT) — reserva estratégica (silagem/feno): ganho e custo por cabeça",
+     "why": "Manejo da seca é um dos temas mais magros; a seca do Nordeste é o mais parecido com Aposentillo.",
+     "found": "Candidatos encontrados por busca (não abertos): Revista Científica de Produção Animal (UFPB) 45860 e um capítulo da Embrapa sobre alternativas alimentares para o semiárido.",
+     "next": "Guardar t MS estocadas por cabeça, GMD ou leite com vs sem reserva, custo por t e por cabeça por seca."
+    }
+   ]
+  }
+ }
+}
