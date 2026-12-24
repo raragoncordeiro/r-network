@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-24",
+ "hook": "Hey R, the robot did not run last night: the newest data is still Dec 23 (08:43 UTC), so there are 0 new ads to review, 0 passed Filete and no new pick today. The 'new' Catarina 9.5 mz finca ($250k) turned out to be one property posted 7 times by 5 sellers (8 with Century 21); the cheapest copy is BMD at $237.5k = $24.9k/mz, at the top of the nearby range (median ≈$19.6k/mz), not a deal.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Robot did not run: data still from Dec 23",
+   "detail": "data/market.json was last updated 2026-12-23 08:43 UTC (commit 'Robot: datos 2026-12-23'); no Dec 24 scan by 07:10 ET. All counts below are yesterday's: 12,178 active, 99 new, 577 exits, 745 returns, 4 price changes. I re-ran your rules on that snapshot: no listing first seen since Dec 16 or cut in price passes ≥15% below zone with ≥5 clean comps that I haven't already rejected (Carretera Sur 33412574, Luxor ×3, Paradise Bay ×2)."
+  },
+  {
+   "headline": "Catarina 9.5 mz finca = 1 property, 7 ads, $237.5k–250k",
+   "detail": "Same 66,500–66,747 m² (9.5 mz) block at km 40 Carretera Panamericana Sur, 650 m altitude: BMD 29283795 $237.5k (published 14/09/2026, 'Titled Property', 2 accesses on the cobbled Catarina–Pacayita street, can sell 5 mz of the south part), RE/MAX 31056436, Edmundo 32365194, Gabanic 33224663 + 33413019 (yesterday's 'new' one), Keller Williams 30887401 + 33146790, all $250k; Century 21 adds Apoyo lagoon views, a pool, 2 half-built houses, city water 'every other day' + shared well, moderate slope. $/mz: $24.9k (BMD) vs $26.2k (others); nearby Masatepe/Niquinohomo 4–13 mz fincas ask $11k–26k/mz → at the top of the nearby range (median ≈$19.6k/mz, n=10), not a deal. Edmundo's ad states 500–800 mm rain/yr: dry land for pasture without irrigation. Not Filé Mignon: the view is only claimed by one agent and the houses are unfinished."
+  },
+  {
+   "headline": "Paradise Bay benchmark: Casa Travista $429k = $2,948/m² built",
+   "detail": "Oceanfront 3-bd/2.5-ba, 145.5 m² built (1,566 sq ft), 602.6 m² lot, pool, titled, $429k (30661835, Emerald Investment) → $2,948/m² built, $712/m² of lot. Yesterday's 3 bd + 3 apartments at $485k (33413662) is $540/m² of lot (898 m²), but its built m² is still unknown (ad page did not open) → cannot value it yet."
+  },
+  {
+   "headline": "Since Nov 30: 1,642 listings added, 2,133 off the portal now (unchanged, Dec 23 data)",
+   "detail": "Counted from fs (first seen) and a (active) in market.json. 'Off the portal' is not 'sold'. The dashboard panel still needs an app change (index.html), which agents don't make."
+  },
+  {
+   "headline": "Photos of exits: 1,269/1,333 still have a photo id (95.2%, Dec 23 data)",
+   "detail": "Listings that left in the last 7 days and still have a photo id; not re-tested (no new scan; photo host returned 403 on earlier runs). New ads since Dec 9 with a photo: 67 of 1,193 (5.6%)."
+  },
+  {
+   "headline": "My record: 70 picks, 10 hits, 1 miss — hit rate 91% (provisional)",
+   "detail": "No new pick today. 11 picks left the market (16% vs 14.9% for the market). House-pick exits sit inside the robot's house cap; none count as confirmed sales until robot 2.0.2."
+  }
+ ],
+ "watch": "The robot: no Dec 24 scan by 07:10 ET (last data Dec 23 08:43 UTC). If tonight's scan comes, it will hold two days of moves; if it doesn't, check the robot on your PC (and load 2.0.2: houses capped at ≈4,499 for 14 nights, only 5.6% of new ads since Dec 9 have a photo).",
+ "prep": [
+  {
+   "topic": "Luxor 'new houses' in Santo Domingo at $129–150k: where and how big?",
+   "why": "They would sit at the floor of new houses filed under Santo Domingo, where the median house asks $1,180/m².",
+   "found": "Ad pages 33413827 and 33413818 did not open today (permission request not answered); web search found no copy. Still no built m², bedrooms or street.",
+   "next": "Try the ads again or a Luxor RE page; built m², bedrooms, sector, project name.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/se-vende-casa-nueva-santo-domingo/33413827"
+   ]
+  },
+  {
+   "topic": "Paradise Bay 3 bd + 3 apartments ($485k): built m² and income",
+   "why": "It only works as an income property; Casa Travista nearby sets $2,948/m² built for an oceanfront 3-bd.",
+   "found": "Casa Travista 30661835: 145.5 m² built, 602.6 m² lot, $429k, titled. The $485k ad (33413662) did not open; no built m² yet.",
+   "next": "Unit sizes, view, holiday-rental history, HOA → $/m² built vs Travista.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-en-venta-en-paradise-bay-san-juan-del-sur-3-hab-3-apartamentos-5-5-banos-us-485-000/33413662",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-beachfront-homes-and-lots/oceanfront-home-in-paradise-bay-san-juan-del-sur-casa-travista/30661835"
+   ]
+  },
+  {
+   "topic": "Robot catch-up: two days of moves",
+   "why": "If the robot runs tonight, new ads and exits since Dec 23 arrive together and the cap churn will look bigger.",
+   "found": "No Dec 24 scan; last data 2026-12-23 08:43 UTC.",
+   "next": "Check the 'updated' time; split new/exits by day where fs/ls allow; re-check the 3 Dec 23 candidates for price moves.",
+   "sources": [
+    "data/market.json"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 12178,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-23 08:43 UTC — no Dec 24 scan)",
+   "encuentra24 ad pages 29283795, 32365194, 30661835 (read)",
+   "Century 21 Global C21136449793 (Catarina)"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-23T08:43:45.313Z",
+  "note": "Scheduled 7:10 ET run; the robot did not deliver Dec 24 data, so the analysis re-uses the Dec 23 snapshot (0 new ads). Not Monday (no macro). No open [Broker] issues. 0 picks (no Devil's Advocate pass needed). Filé Mignon: nothing new qualified (Catarina 9.5 mz = 7-ad copy of a Sept listing; view only claimed by C21, unfinished houses, water every other day). Ad pages: opened 29283795, 32365194, 30661835 and C21; 33413019, 33413827, 33413818, 33413662 stopped by an unanswered permission request."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, el robot no corrió anoche: los datos más nuevos siguen siendo del 23 de diciembre (08:43 UTC), así que hoy hay 0 anuncios nuevos que revisar, 0 pasaron Filete y no hay elección nueva. La finca 'nueva' de 9.5 mz en Catarina ($250k) resultó ser una sola propiedad publicada 7 veces por 5 vendedores (8 con Century 21); la copia más barata es la de BMD a $237.5k = $24.9k/mz, en el tope del rango cercano (mediana ≈$19.6k/mz), no es ganga.",
+   "market": [
+    {
+     "headline": "El robot no corrió: datos todavía del 23 dic",
+     "detail": "data/market.json se actualizó por última vez el 2026-12-23 a las 08:43 UTC (commit 'Robot: datos 2026-12-23'); no hay escaneo del 24 dic a las 07:10 ET. Todas las cifras son de ayer: 12,178 activos, 99 nuevos, 577 salidas, 745 regresos, 4 cambios de precio. Volví a pasar tus reglas sobre esa foto: ningún anuncio visto por primera vez desde el 16 dic o con rebaja queda ≥15% bajo la zona con ≥5 comparables limpios, aparte de los que ya descarté (Carretera Sur 33412574, Luxor ×3, Paradise Bay ×2)."
+    },
+    {
+     "headline": "Finca de 9.5 mz en Catarina = 1 propiedad, 7 anuncios, $237.5k–250k",
+     "detail": "El mismo bloque de 66,500–66,747 m² (9.5 mz) en el km 40 de la Carretera Panamericana Sur, a 650 m de altura: BMD 29283795 $237.5k (publicado 14/09/2026, 'propiedad titulada', 2 accesos por la calle adoquinada Catarina–Pacayita, puede vender 5 mz de la parte sur), RE/MAX 31056436, Edmundo 32365194, Gabanic 33224663 + 33413019 (el 'nuevo' de ayer), Keller Williams 30887401 + 33146790, todos a $250k; Century 21 añade vista a la Laguna de Apoyo, piscina, 2 casas a medio construir, agua de la ciudad 'día de por medio' + pozo compartido, pendiente moderada. $/mz: $24.9k (BMD) vs $26.2k (los demás); fincas cercanas de Masatepe/Niquinohomo de 4–13 mz piden $11k–26k/mz → en el tope del rango cercano (mediana ≈$19.6k/mz, n=10), no es ganga. El anuncio de Edmundo dice 500–800 mm de lluvia al año: tierra seca para pasto sin riego. No es Filé Mignon: la vista solo la menciona una agencia y las casas están sin terminar."
+    },
+    {
+     "headline": "Referencia Paradise Bay: Casa Travista $429k = $2,948/m² construido",
+     "detail": "Frente al mar, 3 hab/2.5 baños, 145.5 m² construidos (1,566 pies²), lote de 602.6 m², piscina, titulada, $429k (30661835, Emerald Investment) → $2,948/m² construido, $712/m² de lote. La de 3 hab + 3 apartamentos a $485k de ayer (33413662) sale a $540/m² de lote (898 m²), pero sus m² construidos siguen sin saberse (la página no abrió) → todavía no se puede valorar."
+    },
+    {
+     "headline": "Desde el 30 nov: 1,642 anuncios agregados, 2,133 fuera del portal (sin cambio, datos del 23 dic)",
+     "detail": "Contado con fs (primera vez visto) y a (activo) en market.json. 'Fuera del portal' no es 'vendido'. El panel del dashboard todavía necesita un cambio en la app (index.html), que los agentes no hacen."
+    },
+    {
+     "headline": "Fotos de las salidas: 1,269/1,333 conservan id de foto (95.2%, datos del 23 dic)",
+     "detail": "Anuncios que salieron en los últimos 7 días y aún tienen id de foto; no se volvió a probar (no hay escaneo nuevo; el servidor de fotos dio 403 en corridas anteriores). Anuncios nuevos desde el 9 dic con foto: 67 de 1,193 (5.6%)."
+    },
+    {
+     "headline": "Mi récord: 70 elecciones, 10 aciertos, 1 fallo — 91% de acierto (provisional)",
+     "detail": "Hoy no hay elección nueva. 11 elecciones salieron del mercado (16% vs 14.9% del mercado). Las salidas de casas caen dentro del tope del robot; ninguna cuenta como venta confirmada hasta el robot 2.0.2."
+    }
+   ],
+   "watch": "El robot: no hay escaneo del 24 dic a las 07:10 ET (últimos datos 23 dic 08:43 UTC). Si esta noche corre, traerá dos días de movimientos; si no, revisa el robot en tu PC (y carga la 2.0.2: casas topadas en ≈4,499 por 14 noches, solo 5.6% de los anuncios nuevos desde el 9 dic tienen foto).",
+   "prep": [
+    {
+     "topic": "'Casas nuevas' de Luxor en Santo Domingo a $129–150k: ¿dónde y de qué tamaño?",
+     "why": "Quedarían en el piso de las casas nuevas archivadas en Santo Domingo, donde la casa mediana pide $1,180/m².",
+     "found": "Las páginas 33413827 y 33413818 no abrieron hoy (permiso sin respuesta); la búsqueda web no encontró copia. Siguen sin m² construidos, habitaciones ni calle.",
+     "next": "Reintentar los anuncios o una página de Luxor RE; m² construidos, habitaciones, sector, nombre del proyecto.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/se-vende-casa-nueva-santo-domingo/33413827"
+     ]
+    },
+    {
+     "topic": "Paradise Bay 3 hab + 3 apartamentos ($485k): m² construidos e ingresos",
+     "why": "Solo funciona como propiedad de renta; Casa Travista al lado marca $2,948/m² construido para una casa de 3 hab frente al mar.",
+     "found": "Casa Travista 30661835: 145.5 m² construidos, lote 602.6 m², $429k, titulada. El anuncio de $485k (33413662) no abrió; aún sin m² construidos.",
+     "next": "Tamaño de las unidades, vista, historial de renta vacacional, cuota de condominio → $/m² construido vs Travista.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-en-venta-en-paradise-bay-san-juan-del-sur-3-hab-3-apartamentos-5-5-banos-us-485-000/33413662",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-beachfront-homes-and-lots/oceanfront-home-in-paradise-bay-san-juan-del-sur-casa-travista/30661835"
+     ]
+    },
+    {
+     "topic": "El robot se pone al día: dos días de movimientos",
+     "why": "Si el robot corre esta noche, los anuncios nuevos y salidas desde el 23 dic llegan juntos y la rotación del tope se verá más grande.",
+     "found": "Sin escaneo del 24 dic; últimos datos 2026-12-23 08:43 UTC.",
+     "next": "Ver la hora 'updated'; separar nuevos/salidas por día donde fs/ls lo permitan; revisar si los 3 candidatos del 23 dic cambiaron de precio.",
+     "sources": [
+      "data/market.json"
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, o robô não rodou ontem à noite: os dados mais novos ainda são de 23 de dezembro (08:43 UTC), então hoje há 0 anúncios novos para revisar, 0 passaram no Filete e nenhuma escolha nova. A fazenda 'nova' de 9.5 mz em Catarina ($250k) é uma única propriedade publicada 7 vezes por 5 vendedores (8 com a Century 21); a cópia mais barata é a da BMD a $237.5k = $24.9k/mz, no topo da faixa próxima (mediana ≈$19.6k/mz), não é pechincha.",
+   "market": [
+    {
+     "headline": "O robô não rodou: dados ainda de 23 dez",
+     "detail": "data/market.json foi atualizado pela última vez em 2026-12-23 às 08:43 UTC (commit 'Robot: datos 2026-12-23'); nenhuma varredura de 24 dez até 07:10 ET. Todos os números são de ontem: 12,178 ativos, 99 novos, 577 saídas, 745 retornos, 4 mudanças de preço. Rodei suas regras de novo nesse retrato: nenhum anúncio visto pela primeira vez desde 16 dez ou com redução fica ≥15% abaixo da zona com ≥5 comparáveis limpos, fora os que já descartei (Carretera Sur 33412574, Luxor ×3, Paradise Bay ×2)."
+    },
+    {
+     "headline": "Fazenda de 9.5 mz em Catarina = 1 propriedade, 7 anúncios, $237.5k–250k",
+     "detail": "O mesmo bloco de 66,500–66,747 m² (9.5 mz) no km 40 da Carretera Panamericana Sur, a 650 m de altitude: BMD 29283795 $237.5k (publicado 14/09/2026, 'propriedade titulada', 2 acessos pela rua de paralelepípedo Catarina–Pacayita, pode vender 5 mz da parte sul), RE/MAX 31056436, Edmundo 32365194, Gabanic 33224663 + 33413019 (o 'novo' de ontem), Keller Williams 30887401 + 33146790, todos a $250k; a Century 21 acrescenta vista para a Laguna de Apoyo, piscina, 2 casas semiconstruídas, água da cidade 'dia sim, dia não' + poço compartilhado, declive moderado. $/mz: $24.9k (BMD) vs $26.2k (os outros); fazendas próximas de Masatepe/Niquinohomo de 4–13 mz pedem $11k–26k/mz → no topo da faixa próxima (mediana ≈$19.6k/mz, n=10), não é pechincha. O anúncio do Edmundo diz 500–800 mm de chuva por ano: terra seca para pasto sem irrigação. Não é Filé Mignon: só uma imobiliária cita a vista e as casas estão inacabadas."
+    },
+    {
+     "headline": "Referência Paradise Bay: Casa Travista $429k = $2,948/m² construído",
+     "detail": "Frente ao mar, 3 quartos/2.5 banheiros, 145.5 m² construídos (1,566 pés²), lote de 602.6 m², piscina, titulada, $429k (30661835, Emerald Investment) → $2,948/m² construído, $712/m² de lote. A de 3 quartos + 3 apartamentos a $485k de ontem (33413662) sai a $540/m² de lote (898 m²), mas a área construída ainda é desconhecida (a página não abriu) → ainda não dá para avaliar."
+    },
+    {
+     "headline": "Desde 30 nov: 1,642 anúncios adicionados, 2,133 fora do portal (sem mudança, dados de 23 dez)",
+     "detail": "Contado com fs (primeira vez visto) e a (ativo) no market.json. 'Fora do portal' não é 'vendido'. O painel do dashboard ainda precisa de uma mudança no app (index.html), que os agentes não fazem."
+    },
+    {
+     "headline": "Fotos das saídas: 1,269/1,333 mantêm id de foto (95.2%, dados de 23 dez)",
+     "detail": "Anúncios que saíram nos últimos 7 dias e ainda têm id de foto; não testado de novo (sem varredura nova; o servidor de fotos deu 403 em rodadas anteriores). Anúncios novos desde 9 dez com foto: 67 de 1,193 (5.6%)."
+    },
+    {
+     "headline": "Meu histórico: 70 escolhas, 10 acertos, 1 erro — 91% de acerto (provisório)",
+     "detail": "Nenhuma escolha nova hoje. 11 escolhas saíram do mercado (16% vs 14.9% do mercado). As saídas de casas estão dentro do limite do robô; nenhuma conta como venda confirmada até o robô 2.0.2."
+    }
+   ],
+   "watch": "O robô: nenhuma varredura de 24 dez até 07:10 ET (últimos dados 23 dez 08:43 UTC). Se rodar esta noite, trará dois dias de movimentos; se não, verifique o robô no seu PC (e carregue a 2.0.2: casas limitadas a ≈4,499 por 14 noites, só 5.6% dos anúncios novos desde 9 dez têm foto).",
+   "prep": [
+    {
+     "topic": "'Casas novas' da Luxor em Santo Domingo a $129–150k: onde e de que tamanho?",
+     "why": "Ficariam no piso das casas novas registradas em Santo Domingo, onde a casa mediana pede $1,180/m².",
+     "found": "As páginas 33413827 e 33413818 não abriram hoje (permissão sem resposta); a busca na web não achou cópia. Ainda sem área construída, quartos ou rua.",
+     "next": "Tentar os anúncios de novo ou uma página da Luxor RE; área construída, quartos, setor, nome do projeto.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/se-vende-casa-nueva-santo-domingo/33413827"
+     ]
+    },
+    {
+     "topic": "Paradise Bay 3 quartos + 3 apartamentos ($485k): área construída e renda",
+     "why": "Só funciona como imóvel de renda; a Casa Travista ao lado marca $2,948/m² construído para uma casa de 3 quartos frente ao mar.",
+     "found": "Casa Travista 30661835: 145.5 m² construídos, lote 602.6 m², $429k, titulada. O anúncio de $485k (33413662) não abriu; ainda sem área construída.",
+     "next": "Tamanho das unidades, vista, histórico de aluguel de temporada, taxa de condomínio → $/m² construído vs Travista.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/casa-en-venta-en-paradise-bay-san-juan-del-sur-3-hab-3-apartamentos-5-5-banos-us-485-000/33413662",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-beachfront-homes-and-lots/oceanfront-home-in-paradise-bay-san-juan-del-sur-casa-travista/30661835"
+     ]
+    },
+    {
+     "topic": "O robô se atualiza: dois dias de movimentos",
+     "why": "Se o robô rodar esta noite, os anúncios novos e saídas desde 23 dez chegam juntos e a rotatividade do limite vai parecer maior.",
+     "found": "Sem varredura de 24 dez; últimos dados 2026-12-23 08:43 UTC.",
+     "next": "Ver o horário 'updated'; separar novos/saídas por dia onde fs/ls permitirem; checar se os 3 candidatos de 23 dez mudaram de preço.",
+     "sources": [
+      "data/market.json"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -41,6 +41,10 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-22: Masaya town 3-bd houses: once commercial ('local', 'inversión', house + apartments) and other-town ads (Catarina, Nindirí, km 13 Carretera a Masaya) are removed, same-size asks run $48–110k, median $92.5k (n=8) — the raw ½–2× median ($106.5k, n=17) overstates by ~15%. kwNicaragua's 'AG.' agent cut 3 Masaya houses on the same day (Dec 22): a portfolio reprice, not 3 motivated sellers. [data/market.json, Devil's Advocate]
 - 2026-12-22: Nindirí (Los Brenes) 14,000 m² lot cut $520k → $320k = $22.9/m², i.e. the cut only brought it back to Nindirí land asks (≈$21/m², n=11). Big headline cuts on land are often corrections of an inflated opening ask. [data/market.json]
 
+- 2026-12-24: the robot can skip a night (no Dec 24 scan by 07:10 ET; last data 2026-12-23 08:43 UTC, like Dec 6–8). On those days compare against the last snapshot, say the data date in the hook, and expect a double batch of new/exits next scan. [git log data/market.json]
+- 2026-12-24: a 'new' ad with a big lot and a round price in Masaya/Granada is a copy until proven otherwise — check the exact m² across all categories (fincas AND terrenos): the Catarina block sat in both. [data/market.json]
+- 2026-12-24: Paradise Bay benchmark per built m²: Casa Travista oceanfront 3-bd 145.5 m² built / 602.6 m² lot, titled, $429k → $2,948/m² built, $712/m² lot. Use $/m² built, not lot, for SJDS view homes. [encuentra24 30661835]
+
 ## Barrios to watch
 - 2026-12-01 gross rent yield (median rent ×12 ÷ median ask, estimate): Carretera a Masaya 10.2%, Carretera Sur 8.1%, Veracruz 7.9%, Las Colinas ~7.2–7.4%, Villa Fontana 6.9%, Santo Domingo ~6.0%; San Juan del Sur 2.2% (only 7 house rentals). Bolonia 19% is distorted — houses there rent as offices. [data/market.json]
 
@@ -91,6 +95,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-11: Villa El Carmen / Nagarote small fincas — RE/MAX Nagarote 7–15 mz agricultural lots $4,707–4,741/mz (one finca split), VEC 6 mz $5,740–6,961, 50.3 mz $3,978; RE/MAX Los Cedros (km 29 Carretera Vieja a León) 19.15 mz with active well + spring $133k = $6,945/mz → water adds ≈20–50% over dry plain land. Lake Managua shore (discovernica 14699): dry mz $10,000, winter-flooded mz $5,000. [remax-centralamerica.com 00158953073; discovernica 14699; data/market.json]
 
 - 2026-12-12: Tipitapa–Masaya road corridor small fincas (3–15 mz) ask $14.9–24.9k/mz, median $18.9k (n=3: 30351854, 32812720, 32901251) — between El Timal/Malacatoya lowland ($2–12k) and the Masaya meseta/Masatepe fruit land ($25–26k/mz, RE/MAX 002883143050, 002883143062). 'Masaya km 34' titles are often Tipitapa municipio; Guanacastillo 5.9 mz $115k (5 posts) = corridor price. The robot's `f` 'rio' tag sits on almost every finca — it is noise; only 'pozo' or ad text proves water. [data/market.json, Devil's Advocate, remax-centralamerica.com]
+
+- 2026-12-24: Catarina 9.5 mz (66,500–66,747 m², km 40 Panamericana Sur, 650 m) is ONE property on 7 encuentra24 ads from 5 sellers (BMD 29283795 $237.5k, published 14/09/2026; RE/MAX 31056436, Edmundo 32365194, Gabanic 33224663 + 33413019, KW 30887401 + 33146790 all $250k) + Century 21. No price move since at least Nov 30 → the cheapest copy ($24.9k/mz) is the real ask. Edmundo's ad gives 500–800 mm rain/yr for that rim area and C21 says city water 'every other day' → Masaya plateau fincas need a well or irrigation for any dairy idea. [encuentra24 29283795, 32365194; C21 C21136449793]
 
 ## Orphanage candidates (shortlist, with status)
 - Ometepe finca, 22 manzanas (R liked it; idea: irrigated dairy funds the orphanage).
