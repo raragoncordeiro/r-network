@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-24",
+ "hello": "⚠️ The Robot did not scan last night: newest data is still Dec 23 (08:43 UTC), so The Broker had 0 new ads and no pick today — check the Mac (on, plugged in at 4:25 AM, Chrome open, extension active) and load 2.0.2 while you're there (14 nights on 2.0.1). The rest of the team delivered on time. Hey R, here's what I have for you today: hidden mastitis cost Argentine dairies a median US$1.04 per cow per day (16% of milk income, 24% on small farms) while prevention cost US$0.06 — a CMT paddle and teat dip are the cheapest win on both farms; heifers fed well through their first dry season calved on time 63.5% vs 33.5%, and maize just turned up to C$1,068/qq, so if you'll feed grain to heifers this summer, buy now; and an old clay-tile roof weighs ~100 kg/m² vs ~4 kg for steel sheet — go light, or tie every tile.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Hidden mastitis: US$1.04/cow/day lost vs US$0.06 spent preventing it",
+   "text": "48 Córdoba (Argentina) dairies, 1,955 cows: subclinical mastitis cost a median 2.8 L/cow/day = US$0.99/cow/day (89% of all mastitis cost, 16% of milk income; 24% on the small farms), while control cost US$0.06; 6 in 10 farms didn't dip teats after milking. R's crossbred cows give fewer litres, so the loss is smaller — if it is only 1 L/cow/day at ≈US$0.40/L, that is ≈US$600/month per 50 cows (my estimate). Action: CMT paddle + post-dip on both farms, and buy milk by quality (SCC) at the dairy plant from day one. The Scout already has milk-quality vet Dr. Omar Navarro and the IPSA lab on file; The Buyer still has no current milk price (report it with 'Reportar precio').",
+   "go": "scholar",
+   "ref": "https://www.redalyc.org/pdf/1730/173041601002.pdf"
+  },
+  {
+   "agent": "scholar",
+   "title": "Feed heifers through the dry season: 63.5% vs 33.5% first calf on time — and maize turned up",
+   "text": "South Africa (2 cohorts): heifers fed high vs low through their first dry winter went 201→280 kg vs 202→215 kg; first-season calving 63.5% vs 33.5%, mostly because the poorly fed never reached the 275–300 kg mating weight. They caught up later, but the first calf was lost. That's ~6 extra calves per 20 heifers; at Chontaleña calf prices C$110–171/kg (Dec 17) and ~150 kg at sale (my assumption) ≈ C$100–150k per 20 heifers (estimate, feed cost not included). Zebu crosses need more weight: aim 27–30 months with a weight gate. The Buyer: wholesale maize rose to C$1,068/qq (+2.6%, first rise after harvest) → if heifers get grain this summer, buy now. Same day, Montana: 1.8 kg/day supplement saved cows 23 kg but didn't add a kilo to calves — supplement thin cows and first-calvers only.",
+   "go": "scholar",
+   "ref": "https://ajol.info/index.php/sajas/article/view/139227/128925"
+  },
+  {
+   "agent": "builder",
+   "title": "Clay tile ~100 kg/m² vs ~4 kg steel sheet: go light or tie every tile",
+   "text": "A mud-set clay-tile roof weighs ~100 kg/m² (~6 t on a 60 m² house); in Guatemala 1976 falling adobe, tiles and beams caused most deaths at Patzicía (USGS). If you want teja: light frame, nail or wire on every tile, no mortar bed, and none on the Caribbean side (hurricanes). The Broker meanwhile checked yesterday's 'new' Catarina 9.5 mz finca: 1 property in 7 ads at $237.5–250k = $24.9k/mz vs nearby median ≈$19.6k/mz, with 500–800 mm rain claimed → not a deal.",
+   "go": "arq",
+   "ref": "2026-12-24"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today: clay tile in quake/hurricane country (light roof, every tile fixed). KB +7 lines.",
+   "kb_lines": 268
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time 7:10 but no fresh data (robot didn't scan): 0 new ads, 0 deals; Catarina 9.5 mz = 7 copies, not a deal; Paradise Bay benchmark $2,948/m² built. 3 prep items; 2 ad pages still unopened (permission prompt).",
+   "kb_lines": 179
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time 7:40: 3 papers — mastitis cost (ES), heifer dry-season feeding (EN), winter supplement (EN). KB +6 lines.",
+   "kb_lines": 295
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "On time today 8:22: maize C$1,068/qq (+2.6%), beans C$2,953/qq, CBOT to Dec 23; auction still Dec 17. Molasses, feed urea, 6% P mineral, milk price: nobody publishes → on call list.",
+   "kb_lines": 44
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last data Tue Dec 22 (117 candidates, 9 new); next run Fri Dec 25 8:47.",
+   "kb_lines": 70
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol 9:13: all agents ok, flagged the robot; no open issues, no [RUN] needed.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "No scan on Dec 24 (market.json day = Dec 23); before that 14 nights on v2.0.1 (house cap, few photos). Mac-side: I can't restart it.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Fri Dec 25 (Christmas): Builder, Broker, Scholar as usual; The Scout runs 8:47. If the robot scans tonight, The Broker gets two days of moves at once.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ El Robot no escaneó anoche: los datos más nuevos siguen siendo del 23 dic (08:43 UTC), así que The Broker tuvo 0 anuncios nuevos y ninguna elección hoy — revisa la Mac (encendida, conectada a la corriente a las 4:25 AM, Chrome abierto, extensión activa) y de paso carga la 2.0.2 (14 noches en 2.0.1). El resto del equipo entregó a tiempo. Hey R, esto es lo que tengo para ti hoy: la mastitis oculta les costó a lecherías argentinas una mediana de US$1,04 por vaca al día (16% del ingreso de leche, 24% en las pequeñas) mientras prevenirla costaba US$0,06 — paleta CMT y sellador de pezones son la ganancia más barata en las dos fincas; las novillas bien comidas en su primer verano parieron a tiempo 63,5% vs 33,5%, y el maíz acaba de subir a C$1,068/qq, así que si vas a darles grano este verano, compra ya; y un techo viejo de teja de barro pesa ~100 kg/m² vs ~4 kg de lámina — techo liviano o cada teja amarrada.",
+   "top": [
+    {
+     "title": "Mastitis oculta: US$1,04/vaca/día perdidos vs US$0,06 gastados en prevenirla",
+     "text": "48 lecherías de Córdoba (Argentina), 1.955 vacas: la mastitis subclínica costó una mediana de 2,8 L/vaca/día = US$0,99/vaca/día (89% del costo total de mastitis, 16% del ingreso de leche; 24% en las pequeñas), mientras el control costaba US$0,06; 6 de cada 10 fincas no sellaban pezones después del ordeño. Tus vacas cruzadas dan menos litros, así que la pérdida es menor — si es solo 1 L/vaca/día a ≈US$0,40/L, son ≈US$600/mes por 50 vacas (estimado mío). Acción: paleta CMT + sellador en las dos fincas, y en la planta comprar leche por calidad (células somáticas) desde el primer día. The Scout ya tiene al Dr. Omar Navarro (calidad de leche) y al laboratorio IPSA; The Buyer todavía no tiene precio actual de la leche (repórtalo con 'Reportar precio')."
+    },
+    {
+     "title": "Novillas bien comidas en verano: 63,5% vs 33,5% primer parto a tiempo — y el maíz subió",
+     "text": "Sudáfrica (2 grupos): novillas alimentadas alto vs bajo en su primer invierno seco pasaron de 201→280 kg vs 202→215 kg; parieron en la primera temporada 63,5% vs 33,5%, sobre todo porque las mal comidas nunca llegaron a los 275–300 kg para servirlas. Después se emparejaron, pero el primer ternero se perdió. Son ~6 terneros más por cada 20 novillas; a precios de La Chontaleña de ternero C$110–171/kg (17 dic) y ~150 kg al venderlo (supuesto mío) ≈ C$100–150 mil por 20 novillas (estimado, sin restar el costo del alimento). Los cruces cebú necesitan más peso: meta 27–30 meses con puerta de peso. The Buyer: el maíz mayorista subió a C$1,068/qq (+2,6%, primera alza después de la cosecha) → si las novillas llevan grano este verano, compra ya. El mismo día, Montana: 1,8 kg/día de suplemento le ahorró 23 kg a las vacas pero no le sumó un kilo al ternero — suplementa solo vacas flacas y de primer parto."
+    },
+    {
+     "title": "Teja de barro ~100 kg/m² vs ~4 kg de lámina: techo liviano o cada teja amarrada",
+     "text": "Un techo de teja sobre torta de barro pesa ~100 kg/m² (~6 t en una casa de 60 m²); en Guatemala 1976 las paredes de adobe, tejas y vigas que cayeron causaron la mayoría de las muertes en Patzicía (USGS). Si quieres teja: estructura liviana, clavo o alambre en cada teja, sin torta de mortero, y nada de teja en el Caribe (huracanes). The Broker, por su parte, revisó la finca 'nueva' de Catarina de 9,5 mz: es 1 propiedad en 7 anuncios a $237,5–250 mil = $24,9 mil/mz vs mediana cercana ≈$19,6 mil/mz, con 500–800 mm de lluvia declarados → no es ganga."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección de hoy: teja de barro en zona de sismos/huracanes (techo liviano, cada teja fijada). KB +7 líneas."
+    },
+    {
+     "note": "A tiempo 7:10 pero sin datos frescos (el robot no escaneó): 0 anuncios nuevos, 0 gangas; Catarina 9,5 mz = 7 copias, no es ganga; referencia Paradise Bay $2.948/m² construido. 3 temas prep; 2 anuncios sin abrir (pedido de permiso)."
+    },
+    {
+     "note": "A tiempo 7:40: 3 papers — costo de mastitis (ES), alimentación de novillas en verano (EN), suplemento invernal (EN). KB +6 líneas."
+    },
+    {
+     "note": "A tiempo hoy 8:22: maíz C$1,068/qq (+2,6%), frijol C$2,953/qq, CBOT al 23 dic; subasta sigue del 17 dic. Melaza, urea alimenticia, mineral 6% P, precio de leche: nadie publica → en la lista de llamadas."
+    },
+    {
+     "note": "Últimos datos mar 22 dic (117 candidatos, 9 nuevos); próxima corrida vie 25 dic 8:47."
+    },
+    {
+     "note": "Patrulla 9:13: todos ok, marcó el robot; sin issues abiertos, no hizo falta [RUN]."
+    },
+    {
+     "note": "Sin escaneo el 24 dic (market.json día = 23 dic); antes, 14 noches en v2.0.1 (tope de casas, pocas fotos). Es en la Mac: no lo puedo reiniciar."
+    }
+   ],
+   "tomorrow": "Vie 25 dic (Navidad): Builder, Broker, Scholar como siempre; The Scout corre a las 8:47. Si el robot escanea esta noche, The Broker recibe dos días de movimientos juntos."
+  },
+  "pt": {
+   "hello": "⚠️ O Robot não escaneou ontem à noite: os dados mais novos ainda são de 23 dez (08:43 UTC), então The Broker teve 0 anúncios novos e nenhuma escolha hoje — confira o Mac (ligado, na tomada às 4:25 AM, Chrome aberto, extensão ativa) e aproveite para carregar a 2.0.2 (14 noites na 2.0.1). O resto da equipe entregou no horário. Hey R, aqui está o que tenho para você hoje: a mastite subclínica custou a leiterias argentinas uma mediana de US$1,04 por vaca por dia (16% da receita do leite, 24% nas pequenas) enquanto preveni-la custava US$0,06 — raquete CMT e pós-dipping são o ganho mais barato nas duas fazendas; novilhas bem alimentadas na primeira seca pariram no tempo 63,5% vs 33,5%, e o milho acabou de subir para C$1.068/qq, então se você vai dar grão a elas neste verão, compre já; e um telhado antigo de telha de barro pesa ~100 kg/m² vs ~4 kg de chapa de aço — telhado leve, ou cada telha amarrada.",
+   "top": [
+    {
+     "title": "Mastite subclínica: US$1,04/vaca/dia perdidos vs US$0,06 gastos para prevenir",
+     "text": "48 leiterias de Córdoba (Argentina), 1.955 vacas: a mastite subclínica custou uma mediana de 2,8 L/vaca/dia = US$0,99/vaca/dia (89% do custo total da mastite, 16% da receita do leite; 24% nas pequenas), enquanto o controle custava US$0,06; 6 em cada 10 fazendas não faziam pós-dipping. Suas vacas cruzadas dão menos litros, então a perda é menor — se for só 1 L/vaca/dia a ≈US$0,40/L, são ≈US$600/mês por 50 vacas (estimativa minha). Ação: raquete CMT + pós-dipping nas duas fazendas, e na planta comprar leite por qualidade (CCS) desde o primeiro dia. The Scout já tem o Dr. Omar Navarro (qualidade do leite) e o laboratório IPSA; The Buyer ainda não tem preço atual do leite (informe com 'Reportar precio')."
+    },
+    {
+     "title": "Novilhas bem alimentadas na seca: 63,5% vs 33,5% primeiro parto no tempo — e o milho subiu",
+     "text": "África do Sul (2 lotes): novilhas alimentadas alto vs baixo no primeiro inverno seco foram de 201→280 kg vs 202→215 kg; parto na primeira estação 63,5% vs 33,5%, principalmente porque as mal alimentadas nunca chegaram aos 275–300 kg para cobrir. Depois alcançaram, mas o primeiro bezerro se perdeu. São ~6 bezerros a mais por 20 novilhas; a preços de La Chontaleña de bezerro C$110–171/kg (17 dez) e ~150 kg na venda (suposição minha) ≈ C$100–150 mil por 20 novilhas (estimativa, sem descontar o custo da ração). Cruzas zebu precisam de mais peso: meta 27–30 meses com porteira de peso. The Buyer: o milho no atacado subiu para C$1.068/qq (+2,6%, primeira alta depois da colheita) → se as novilhas vão receber grão neste verão, compre já. No mesmo dia, Montana: 1,8 kg/dia de suplemento poupou 23 kg das vacas mas não somou um quilo ao bezerro — suplemente só vacas magras e de primeira cria."
+    },
+    {
+     "title": "Telha de barro ~100 kg/m² vs ~4 kg de chapa: telhado leve ou cada telha amarrada",
+     "text": "Um telhado de telha sobre argamassa de barro pesa ~100 kg/m² (~6 t numa casa de 60 m²); na Guatemala em 1976 paredes de adobe, telhas e vigas que caíram causaram a maioria das mortes em Patzicía (USGS). Se quiser telha: estrutura leve, prego ou arame em cada telha, sem cama de argamassa, e nada de telha no Caribe (furacões). The Broker, por sua vez, checou a fazenda 'nova' de Catarina de 9,5 mz: é 1 propriedade em 7 anúncios a $237,5–250 mil = $24,9 mil/mz vs mediana próxima ≈$19,6 mil/mz, com 500–800 mm de chuva declarados → não é pechincha."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição de hoje: telha de barro em zona de terremotos/furacões (telhado leve, cada telha fixada). KB +7 linhas."
+    },
+    {
+     "note": "No horário 7:10 mas sem dados novos (o robot não escaneou): 0 anúncios novos, 0 pechinchas; Catarina 9,5 mz = 7 cópias, não é pechincha; referência Paradise Bay $2.948/m² construído. 3 temas prep; 2 anúncios sem abrir (pedido de permissão)."
+    },
+    {
+     "note": "No horário 7:40: 3 papers — custo da mastite (ES), alimentação de novilhas na seca (EN), suplemento de inverno (EN). KB +6 linhas."
+    },
+    {
+     "note": "No horário hoje 8:22: milho C$1.068/qq (+2,6%), feijão C$2.953/qq, CBOT até 23 dez; leilão ainda de 17 dez. Melaço, ureia alimentar, mineral 6% P, preço do leite: ninguém publica → na lista de ligações."
+    },
+    {
+     "note": "Últimos dados ter 22 dez (117 candidatos, 9 novos); próxima execução sex 25 dez 8:47."
+    },
+    {
+     "note": "Patrulha 9:13: todos ok, sinalizou o robot; sem issues abertas, não precisou de [RUN]."
+    },
+    {
+     "note": "Sem escaneamento em 24 dez (market.json dia = 23 dez); antes, 14 noites na v2.0.1 (teto de casas, poucas fotos). É no Mac: não consigo reiniciar."
+    }
+   ],
+   "tomorrow": "Sex 25 dez (Natal): Builder, Broker, Scholar como sempre; The Scout roda às 8:47. Se o robot escanear hoje à noite, The Broker recebe dois dias de movimentos juntos."
+  }
+ }
+}
