@@ -365,6 +365,21 @@ body:not(.tbot) #tbotApp{display:none!important}
 .lv-chart{width:100%;display:block}.lv-pf{display:grid;grid-template-columns:1fr 1.15fr;gap:8px;align-items:center}.lv-pl small{font-size:8.5px;color:#94a3b8}.lv-eqv{display:block;font:800 22px system-ui;color:#16a34a}
 .lv-g{display:grid;grid-template-columns:1fr 1fr;gap:3px 8px;margin-top:5px}.lv-g small{display:block;font-size:7.5px;letter-spacing:.08em;color:#94a3b8}.lv-g b{font-size:11.5px}.lv-eq{width:100%;display:block}
 .lv-ai{width:100%;display:block}.lv-btns{display:flex;justify-content:flex-end;margin-top:2px}.lv-btns button{font:inherit;font-size:10.5px;background:#16a34a;color:#fff;border:0;border-radius:999px;padding:4px 11px;font-weight:700}
+.tb-top.tb2{position:relative;top:auto;z-index:1}
+.tb2{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 9px 6px;margin-bottom:8px}
+.tb2-bar{display:grid;grid-template-columns:36px 1fr auto auto;gap:8px;align-items:center}.tb2-logo{width:36px;height:36px;background:#0f172a;border-radius:10px}
+.tb2-nm b{display:block;font:800 15px system-ui}.tb2-nm span{font-size:10px;color:var(--mut)}.tb2-nm em{font-style:normal;color:#f59e0b;font-weight:700}.tb2-nm .tb-dot{margin-right:4px}
+.tb2-r{text-align:right}.tb2-r b{display:block;font:800 16px system-ui}.tb2-ag{font-size:9.5px;color:#16a34a}.tb2 .tb-gear{background:none;border:0;font-size:18px}
+.tb2-sub{font-size:9.5px;color:var(--mut);margin:2px 0 6px 44px}
+.tb2-tabs{display:flex;gap:4px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:5px 2px 4px;border-top:1px solid var(--line);scrollbar-width:none}.tb2-tabs::-webkit-scrollbar{display:none}
+.tb2-tabs button{flex:0 0 auto;display:flex;align-items:center;gap:4px;font:600 12px system-ui;background:transparent;border:0;color:var(--mut);border-radius:999px;padding:6px 11px;white-space:nowrap}
+.tb2-tabs button span{font-size:13px}.tb2-tabs button.on{background:#f97316;color:#fff;box-shadow:0 2px 6px rgba(249,115,22,.35)}
+.tb2-tk{display:flex;gap:6px;overflow-x:auto;padding:6px 0 2px;border-top:1px solid var(--line);scrollbar-width:none}.tb2-tk::-webkit-scrollbar{display:none}
+.tb2-tk button{flex:0 0 auto;display:flex;align-items:center;gap:5px;background:transparent;border:1px solid var(--line);border-radius:10px;padding:3px 7px;font:inherit;color:inherit}
+.tb2-tk button.on{border-color:#16a34a;background:rgba(34,197,94,.1)}.tb2-tk i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 9px system-ui;font-style:normal}
+.tb2-tk span{display:flex;flex-direction:column;text-align:left;line-height:1.05}.tb2-tk b{font-size:10px}.tb2-tk small{font-size:7.5px;font-weight:700;letter-spacing:.04em}.tb2-tk .up{color:#16a34a}.tb2-tk .dn{color:#e11d48}.tb2-tk svg{width:36px;height:14px}
+.tb2.lite{background:#fff;border-color:#e2ebe5;color:#0f172a;box-shadow:0 2px 10px rgba(15,23,42,.05)}.tb2.lite .tb2-nm span,.tb2.lite .tb2-sub{color:#64748b}.tb2.lite .tb2-tabs,.tb2.lite .tb2-tk{border-color:#edf2ef}
+.tb2.lite .tb2-tabs button{color:#475569}.tb2.lite .tb2-tabs button.on{color:#fff}.tb2.lite .tb2-tk button{border-color:#e2ebe5}.tb2.lite .tb2-tk button.on{border-color:#16a34a;background:#f0fdf4}
 .gk-sk{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}.gk-sk button{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:3px 10px}.gk-sk button.on{background:#22c55e;color:#04210f;border-color:#22c55e;font-weight:700}
 .gk{background:linear-gradient(180deg,#f4faf6,#eaf3ee);border:1px solid #d7e6dd;border-radius:18px;padding:10px;color:#0f172a;font-family:ui-monospace,Menlo,monospace}
 .gk .up{color:#16a34a!important}.gk .dn{color:#dc2626!important}.gk .tb-up{color:#16a34a!important}.gk .tb-dn{color:#dc2626!important}
@@ -1113,7 +1128,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-25-5';
+  const APP_VER = '2026-12-25-6';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6588,7 +6603,8 @@ let GK_FOLLOW = true, GK_RP = null;
 const LV_AG = [['SCOUT', '#38bdf8'], ['TREND', '#a78bfa'], ['BRAIN', '#6366f1'], ['RISK', '#22c55e'], ['SIZER', '#eab308'], ['ENTRY', '#f43f5e'], ['EXIT', '#8b5cf6'], ['PUTS', '#f97316'], ['SWING', '#14b8a6'], ['JOURNAL', '#3b82f6']];
 const LV_GRAD = `<defs><radialGradient id="gkoct" cx=".4" cy=".35"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#15803d"/></radialGradient>
   <radialGradient id="gkoctR" cx=".4" cy=".35"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></radialGradient>
-  <radialGradient id="lvball" cx=".35" cy=".3"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`;
+  <radialGradient id="lvball" cx=".32" cy=".26" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lvshade" cx=".45" cy=".4" r=".62"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs>`;
 function lvAgent(ev){
   if (!ev) return 0;
   if (ev.action === 'entry') return 5; if (ev.action === 'exit') return 6; if ((ev.action || '').startsWith('put')) return 7;
@@ -6600,17 +6616,18 @@ function lvEvent(D){
   return (D.log || []).find(x => ['entry', 'exit', 'rejected'].includes(x.action));
 }
 function lvBall(x, y, r, c, lab){
-  return `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#lvball)"/>
-    <circle cx="${x - r * .28}" cy="${y - r * .05}" r="${r * .13}" fill="#0f172a"/><circle cx="${x + r * .28}" cy="${y - r * .05}" r="${r * .13}" fill="#0f172a"/>${lab ? `<text x="${x}" y="${y + r + 8}" text-anchor="middle" font-size="6.5" fill="#64748b" letter-spacing=".05em">${lab}</text>` : ''}`;
+  return `<ellipse cx="${x}" cy="${y + r + 2}" rx="${r * .8}" ry="${r * .22}" fill="#0f172a" opacity=".12"/><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#lvshade)"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#lvball)"/>
+    <ellipse cx="${x - r * .32}" cy="${y - r * .02}" rx="${r * .2}" ry="${r * .26}" fill="#fff"/><ellipse cx="${x + r * .32}" cy="${y - r * .02}" rx="${r * .2}" ry="${r * .26}" fill="#fff"/>
+    <circle cx="${x - r * .28}" cy="${y + r * .04}" r="${r * .11}" fill="#0f172a"/><circle cx="${x + r * .36}" cy="${y + r * .04}" r="${r * .11}" fill="#0f172a"/>${lab ? `<text x="${x}" y="${y + r + 8}" text-anchor="middle" font-size="6.5" fill="#64748b" letter-spacing=".05em">${lab}</text>` : ''}`;
 }
 function lvChart(C, ev, bad){
-  const Wd = 360, Ht = 210, R = Wd - 92, n = (C && C.c || []).length;
+  const Wd = 360, Ht = 230, R = Wd - 92, n = (C && C.c || []).length;
   let g = `<svg viewBox="0 0 ${Wd} ${Ht}" class="lv-chart">${LV_GRAD}`;
   if (!n) return g + `<text x="${Wd / 2 - 40}" y="${Ht / 2}" font-size="10" fill="#94a3b8">${T3('sin velas todavía', 'no bars yet', 'sem velas ainda')}</text></svg>`;
   const ent = (C.marks || []).filter(m => m.k !== 'exit').slice(-1)[0];
   const all = [...C.h, ...C.l, ...C.ef, ...C.es, ...(ent ? [ent.p, ent.stop, ent.target] : [])].filter(v => v != null && isFinite(v));
   let lo = Math.min(...all), hi = Math.max(...all); if (hi - lo < 1e-6) { hi += 1; lo -= 1; } const pd = (hi - lo) * .06; lo -= pd; hi += pd;
-  const X = i => 6 + i * (R - 12) / Math.max(n - 1, 1), Y = v => 10 + (hi - v) / (hi - lo) * (Ht - 30), bw = Math.max(1.4, (R - 12) / n * .62);
+  const X = i => 6 + i * (R - 12) / Math.max(n - 1, 1), Y = v => 10 + (hi - v) / (hi - lo) * (Ht - (C.v ? 44 : 30)), bw = Math.max(1.4, (R - 12) / n * .62);
   const idx = t => { let k = 0; for (let i = 0; i < n; i++) if (C.ts[i] <= t) k = i; return k; };
   for (let k = 0; k <= 4; k++) { const v = lo + (hi - lo) * k / 4; g += `<line x1="0" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#edf2ef" stroke-width=".7"/><text x="${Wd - 3}" y="${Y(v) + 3}" text-anchor="end" font-size="7" fill="#94a3b8">${v.toFixed(2)}</text>`; }
   if (ent) { const yE = Y(ent.p);
@@ -6619,6 +6636,7 @@ function lvChart(C, ev, bad){
     if (ent.target) g += `<line x1="0" x2="${R}" y1="${Y(ent.target)}" y2="${Y(ent.target)}" stroke="#16a34a" stroke-dasharray="2 2" stroke-width=".8"/><text x="62" y="${Y(ent.target) - 3}" font-size="6.5" fill="#16a34a">TP ${ent.target.toFixed(2)}</text>`; }
   for (let i = 0; i < n; i++) { const up = C.c[i] >= C.o[i], c = up ? '#16a34a' : '#e11d48';
     g += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y(C.h[i])}" y2="${Y(C.l[i])}" stroke="${c}" stroke-width=".8"/><rect x="${X(i) - bw / 2}" y="${Y(Math.max(C.o[i], C.c[i]))}" width="${bw}" height="${Math.max(1, Math.abs(Y(C.o[i]) - Y(C.c[i])))}" fill="${c}"/>`; }
+  if (C.v && C.v.length === n) { const mv = Math.max(...C.v, 1); for (let i = 0; i < n; i++) { const hh = 22 * C.v[i] / mv; g += `<rect x="${X(i) - bw / 2}" y="${Ht - 4 - hh}" width="${bw}" height="${hh}" fill="${C.c[i] >= C.o[i] ? '#16a34a' : '#e11d48'}" opacity=".35"/>`; } }
   const line = a => a.map((v, i) => v == null ? '' : `${X(i)},${Y(v)}`).filter(Boolean).join(' ');
   g += `<polyline points="${line(C.ef)}" fill="none" stroke="#f59e0b" stroke-width="1.1"/><polyline points="${line(C.es)}" fill="none" stroke="#475569" stroke-width="1.1" opacity=".7"/>`;
   (C.marks || []).forEach(m => { const i = idx(m.t), x = X(i), y = Y(m.p), ex = m.k === 'exit', c = ex ? (m.pnl >= 0 ? '#16a34a' : '#e11d48') : m.k === 'short' ? '#f59e0b' : '#16a34a';
@@ -6651,7 +6669,7 @@ function lvEquity(D){
   const pts = ys.map((v, i) => `${X(i)},${Y(v)}`).join(' '), up = ys[ys.length - 1] >= 0;
   g += `<polygon points="${X(0)},${Y(lo)} ${pts} ${X(ys.length - 1)},${Y(lo)}" fill="${up ? '#22c55e' : '#e11d48'}" opacity=".1"/><polyline points="${pts}" fill="none" stroke="${up ? '#16a34a' : '#e11d48'}" stroke-width="1.6"/>`;
   ys.forEach((v, i) => { if (!i) return; const p = ex[i - 1].v.net_pnl, last = i === ys.length - 1;
-    g += `<circle cx="${X(i)}" cy="${Y(v)}" r="${last ? 4 : 2.6}" fill="#fff" stroke="${p >= 0 ? '#16a34a' : '#e11d48'}" stroke-width="1.4"/>${last ? `<circle cx="${X(i)}" cy="${Y(v)}" r="5" fill="none" stroke="${up ? '#16a34a' : '#e11d48'}"><animate attributeName="r" values="4;10;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    g += `${lvBall(X(i), Y(v), last ? 5 : 3.6, LV_AG[(i * 3) % LV_AG.length][1], '')}<circle cx="${X(i)}" cy="${Y(v)}" r="${last ? 5 : 3.6}" fill="none" stroke="${p >= 0 ? '#16a34a' : '#e11d48'}" stroke-width=".8"/>${last ? `<circle cx="${X(i)}" cy="${Y(v)}" r="5" fill="none" stroke="${up ? '#16a34a' : '#e11d48'}"><animate attributeName="r" values="4;10;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1.6s" repeatCount="indefinite"/></circle>
       <text x="${X(i) - 2}" y="${Y(v) - 7}" text-anchor="end" font-size="7.5" font-weight="700" fill="${up ? '#16a34a' : '#e11d48'}">${v >= 0 ? '+' : ''}$${v.toFixed(0)}</text>` : ''}`; });
   return g + '</svg>';
 }
@@ -6679,8 +6697,9 @@ function tabDeskLive(){
         <div><small>${T3('Revisados', 'Scanned', 'Revisados')}</small><b>${(F.scanned || 0).toLocaleString()}</b></div><div><small>Win</small><b>${num(D.win_rate_pct, 0)}%</b></div></div></div>
       <div class="lv-pr">${lvEquity(D)}</div></div>`;
   const evTxt = !ev ? '' : ev.action === 'entry' ? `ENTRY / ${esc(ev.sym)} ${T3('entró', 'entered', 'entrou')}` : ev.action === 'exit' ? `EXIT / ${esc(ev.sym)} ${pnl >= 0 ? '+' : ''}$${Number(pnl).toFixed(0)}` : `${LV_AG[ai][0]} / ${esc(ev.sym)} ${T3('bloqueado', 'blocked', 'bloqueado')}`;
-  h += `<div class="gk-card"><div class="gk-lab">AI DESK <span class="gk-r ${bad ? 'dn' : 'up'}">${evTxt}</span></div><svg viewBox="0 0 360 52" class="lv-ai">${LV_GRAD}
-      ${LV_AG.map(([k, c], i) => { const x = 18 + i * 36, on = i === ai && ev; return `<g opacity="${on ? 1 : .8}">${on ? `<animateTransform attributeName="transform" type="translate" values="0,0;0,-6;0,0" dur=".7s" repeatCount="indefinite"/><circle cx="${x}" cy="20" r="15" fill="${c}" opacity=".25"><animate attributeName="r" values="13;19;13" dur="1.2s" repeatCount="indefinite"/></circle>` : ''}${lvBall(x, 20, on ? 12 : 10, c, k)}</g>`; }).join('')}</svg>
+  h += `<div class="gk-card"><div class="gk-lab">AI DESK <span class="gk-r ${bad ? 'dn' : 'up'}">${evTxt}</span></div><svg viewBox="0 0 360 56" class="lv-ai">${LV_GRAD}
+      ${LV_AG.map(([k, c], i) => { const x = 18 + i * 36, on = i === ai && ev; return on ? `<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur=".7s" repeatCount="indefinite"/><circle cx="${x}" cy="22" r="16" fill="${c}" opacity=".22"><animate attributeName="r" values="14;20;14" dur="1.2s" repeatCount="indefinite"/></circle>${lvBall(x, 22, 13.5, c, '')}</g><text x="${x}" y="50" text-anchor="middle" font-size="6.8" font-weight="800" fill="${c}" letter-spacing=".05em">${k}</text>`
+        : `${lvBall(x, 22, 12, c, '')}<text x="${x}" y="50" text-anchor="middle" font-size="6.5" fill="#64748b" letter-spacing=".05em">${k}</text>`; }).join('')}</svg>
       <div class="lv-btns"><button data-lvreplay>${GK_RP ? '⏹ ' + T3('Parar replay', 'Stop replay', 'Parar replay') : '▶ ' + T3('Replay del día', 'Replay the day', 'Replay do dia')}</button></div></div>`;
   return h + '</div>';
 }
@@ -6692,6 +6711,16 @@ function lvReplay(){
   const step = () => { if (!GK_RP) return; const e = GK_RP.list[GK_RP.k]; GK_NEW = [e]; DSYM = e.sym; loadDesk(); };
   step();
   GK_RP.t = setInterval(() => { if (!GK_RP) return; GK_RP.k++; if (GK_RP.k >= GK_RP.list.length) { lvReplay(); return; } step(); }, 2600);
+}
+
+function lvTickers(D){
+  const W = (D.wheel || []).filter(w => w.open || w.n).sort((a, b) => (b.open ? 1 : 0) - (a.open ? 1 : 0) || Math.abs(b.pnl) - Math.abs(a.pnl)).slice(0, 10);
+  if (!W.length) return '';
+  const C = D.chart || {}, SP = D.sparks || {};
+  return `<div class="tb2-tk" data-notr>${W.map(w => { const a = SP[w.sym] || (C.sym === w.sym ? C.c : null), up = w.pnl >= 0;
+    let sp = '';
+    if (a && a.length > 2) { const lo = Math.min(...a), hi = Math.max(...a); sp = `<svg viewBox="0 0 36 14"><polyline points="${a.map((v, i) => `${i * 36 / (a.length - 1)},${1 + (hi - v) / ((hi - lo) || 1) * 12}`).join(' ')}" fill="none" stroke="${a[a.length - 1] >= a[0] ? '#16a34a' : '#e11d48'}" stroke-width="1.3"/></svg>`; }
+    return `<button data-dsym="${esc(w.sym)}" class="${C.sym === w.sym ? 'on' : ''}"><i style="background:${gkCol(w.sym)}">${esc(w.sym[0])}</i><span><b>${esc(w.sym)}</b><small class="${up ? 'up' : 'dn'}">${w.open ? (C.sym === w.sym ? 'TRACKING' : w.open.toUpperCase()) : (up ? '+' : '') + '$' + Math.round(w.pnl)}</small></span>${sp}</button>`; }).join('')}</div>`;
 }
 function tabDesk(){
   deskTimer();
@@ -7422,13 +7451,17 @@ function render(){
   let h = '';
   if (S) {
     const b = S.bot;
-    h += `<div class="tb-top"><div class="tb-st"><i class="tb-dot ${b.running ? 'on' : 'off'}"></i><b>${b.running ? 'Corriendo' : 'Detenido'}</b> <span class="tb-badge">PAPER</span>
-      <span class="tb-mu">· último ciclo ${hm(b.last_cycle)}${b.minutes_to_close != null && b.minutes_to_close > 0 ? ' · cierra en ' + Math.round(b.minutes_to_close) + ' min' : ''}</span>
-      <button class="tb-gear" id="tbGear">⚙️</button></div>
+    const lite = tab === 'desk' && DKSKIN !== 'dk', nAg = (typeof LV_AG !== 'undefined' ? LV_AG.length : 10);
+    const nowNY = new Date().toLocaleTimeString('en-US', {timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit'});
+    const tk = (DESK && tab === 'desk' && DKSKIN !== 'dk') ? lvTickers(DESK) : '';
+    h += `<div class="tb-top tb2 ${lite ? 'lite' : ''}"><div class="tb2-bar"><svg viewBox="0 0 60 60" class="tb2-logo">${typeof LV_GRAD !== 'undefined' ? LV_GRAD + gkHead(30, 31, true, false, false) : ''}</svg>
+        <div class="tb2-nm"><b>R∞ Bot</b><span><i class="tb-dot ${b.running ? 'on' : 'off'}"></i>${b.running ? T3('Corriendo', 'Running', 'Rodando') : T3('Detenido', 'Stopped', 'Parado')} · <em>PAPER</em></span></div>
+        <div class="tb2-r"><span class="tb2-ag">● ${nAg} ${T3('agentes', 'agents', 'agentes')} · auto</span><b>${nowNY}</b></div><button class="tb-gear" id="tbGear">⚙️</button></div>
+      <div class="tb2-sub">${T3('último ciclo', 'last cycle', 'último ciclo')} ${hm(b.last_cycle)}${b.minutes_to_close != null && b.minutes_to_close > 0 ? ' · ' + T3('cierra en ', 'closes in ', 'fecha em ') + Math.round(b.minutes_to_close) + ' min' : ''}</div>
       ${b.paused ? `<div class="tb-alert">⏸️ PAUSADO automáticamente: ${esc(b.paused.reason)}<br><small>Para reanudar: python3 -m rbot.intraday resume</small></div>` : ''}
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
-      <div class="tb-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><b>${t[1]}</b>${t[2]}</button>`).join('')}</div></div>`;
+      <div class="tb2-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><span>${t[1]}</span>${t[2]}</button>`).join('')}</div>${tk}</div>`;
     h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'jr' ? tabJournal() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
@@ -7436,6 +7469,7 @@ function render(){
   else if (err) h = `<div class="tb-alert">No pude leer el bot: ${esc(err)}</div>` + h + setup();
   box.innerHTML = h;
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; try { localStorage.setItem('tb.tab', tab); } catch(e) {} window.scrollTo(0, 0); render(); });
+  { const tt = box.querySelector('.tb2-tabs'), on = tt && tt.querySelector('.on'); if (on) tt.scrollLeft = on.offsetLeft - tt.clientWidth / 2 + on.clientWidth / 2; }
   if (tab === 'set' && SETS) bindSet2(box);
   if (tab === 'rr' && S) bindRerun(box);
   if (tab === 'fin') bindFin(box);
