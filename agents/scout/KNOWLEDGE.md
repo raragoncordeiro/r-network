@@ -37,6 +37,8 @@
 
 - **2026-12-22 (Tue run):** IATF cost data lives in UNA Camoapa theses (cenida tnl53*): Chontales/Matagalpa cases with $ per pregnant cow → advisors Willmord Jirón Aragón, Robell Masís, José Adán Robles, Julio O. López Flores, Víctor Arroyo. RIBUNI rural drinking-water MABE monographs (well → submersible pump → tank → network) are the best proxy for a ranch water-network designer: tutors Yader Molina Lagos (Telica, León), Ricardo Fajardo González (Diriomo), Henry Loasiga, José Ángel Baltodano Maldonado (Estelí, small tank — not added). UNA TECNOAGRO 2025 diploma PDFs (una.edu.ni/wp-content/uploads/2025/02-03) name irrigation facilitators (Isidro Salinas Marcenaro, Franklyn Zapata Quiñonez, Joel Angulo Rocha). Pasture irrigation cost: cañones Guinea Mombaza US$1,011.33/mz (UNA pasantía 2020, Masaya). Reel irrigation El Viejo US$1,784.76/ha (caña, UNI 2020). Engormix Chinandega profiles: only Alexander Benavidez Rodriguez claims vet + MSc; others are producers/students; contact paywalled. Camoapa agroveterinarias list (UNA thesis 2024, tne20d812) names 12 shops but no cattle services stated.
 
+- **2026-12-25 (Fri, Christmas):** Willmord Jirón Aragón: NO public phone/email anywhere (theses only show a blank 'Tel' template) — route is UNA Sede Camoapa. TE in the Pacific: UNA trabajo especial tenl10a696 (2 FAGANIC farms, Belén-Rivas + El Jicaral-León, TE since 2006 in León) — advisors Karla Ríos Reyes + Luis Alberto Balmaceda. Engormix 'servicios.htm' pages show a 'Personal details' block (home address, mobile, webmail) for some vets (Luz Adilia Luna, León) — never copy; store professional lines only. Silvio Jarquín Zapata (MV, Managua, ex-Bayer/regencia) found but not added (pharma/legal, not herd work). UNA IA/TE module 2025 (facilitator Luis Irías) — IA only, not added. Searches for agricola (galera/corral design), quimico (suero/efluentes) and agronomo (bebederos) returned crop-irrigation or non-Nicaraguan theses only.
+
 ## Privacy lessons (Inspector)
 - Source PDFs (La Calera, URACCAN, UAM) print authors' personal yahoo/gmail — never copy them; Engormix shows street addresses — never copy.
 - Don't upgrade titles ("Dr. MV", "doctorado") beyond what the page says; check partnership status (La Campesina's Rikolto alliance had ENDED).
@@ -49,6 +51,8 @@
 - Check that a 'new' thesis isn't another upload of one already cited (Omri/Tipitapa was).
 - Thesis costs printed with '$' only — write '$', not 'US$'. A whole-trial average cost is not a per-protocol cost. Don't use contact_url for a second source document; cite it in evidence.
 - Engormix contact tool is for paying clients only → contact_url empty.
+- Engormix servicios.htm can include personal address/phones/emails in 'Personal details' — never say 'no contact published'; say 'only personal data shown, not copied'.
+- WebFetch summaries of long PDFs contradict the verbatim text — trust only verbatim parts; label summary-only numbers 'aprox.'.
 
 ## What R likes (from ratings)
 (no ratings yet)

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-25",
  "candidates": [
   {
    "id": "nica-drilling",
@@ -1846,13 +1846,13 @@
    "org": "Asesor de tesis en UNA Sede Camoapa (empleador no indicado)",
    "where": "Boaco / Chontales",
    "fit": "Ha guiado dos ensayos de IATF en fincas lecheras de Chontales con costo por vaca preñada: justo lo que necesitas para decidir protocolo y si reusar implantes.",
-   "evidence": "Tesis UNA Camoapa 2014 (Finca Jalisco, Comalapa, Chontales): DIB vs Bay OvSynch en 36 vacas, concepción global 61.11% (https://cenida.una.edu.ni/Tesis/tnl53l864.pdf). Tesis UNA Camoapa 2023 (Finca La Esperanza, Santo Domingo, Chontales): implantes de progesterona nuevos 40% vs reusados 20% de preñez; $103.33 vs $174.15 por vaca preñada. También coasesor de la tesis de TE de Camoapa (2020). No publica contacto.",
+   "evidence": "Tesis UNA Camoapa 2014 (Finca Jalisco, Comalapa, Chontales): DIB vs Bay OvSynch en 36 vacas, concepción global 61.11% (https://cenida.una.edu.ni/Tesis/tnl53l864.pdf). Tesis UNA Camoapa 2023 (Finca La Esperanza, Santo Domingo, Chontales): implantes de progesterona nuevos 40% vs reusados 20% de preñez; $103.33 vs $174.15 por vaca preñada. También coasesor de la tesis de TE de Camoapa (2020). No publica contacto. Contacto buscado el 2026-12-25 (Chief): no hay teléfono ni correo profesional publicado; ruta = UNA Sede Regional Camoapa (Recinto Myriam Aragón Fernández). Coasesor también de la tesis de TE en finca Santa Isabel, Matamba, Camoapa (2020; 22 vacas preñadas por TE en el estudio; puerperio promedio 73.95 días): https://repositorio.una.edu.ni/4238/1/tnl53o77c.pdf",
    "score": 4,
    "source": "https://cenida.una.edu.ni/Tesis/tnl53m539e.pdf",
    "contact": "",
    "contact_url": "",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-25"
   },
   {
    "id": "victor-arroyo-benavidez",
@@ -1989,6 +1989,40 @@
    "contact_url": "",
    "first_seen": "2026-12-22",
    "last_checked": "2026-12-22"
+  },
+  {
+   "id": "luis-alberto-balmaceda-te",
+   "role": "embriones",
+   "type": "persona",
+   "name": "Luis Alberto Balmaceda",
+   "title": "Ing. M.Sc.",
+   "org": "Coasesor de trabajo de graduación, UNA, Facultad de Ciencia Animal (empleador no indicado)",
+   "where": "Rivas / León (El Jicaral)",
+   "fit": "Coasesoró la sistematización de transferencia de embriones (TE) en dos fincas de socios de FAGANIC, una en El Jicaral, León (la más cercana a Aposentillo con TE documentada). Útil para saber qué costó y qué falló en TE real en el Pacífico antes de contratar un programa.",
+   "evidence": "Trabajo de graduación UNA (junio 2022), fincas en Belén (Rivas) y El Jicaral (León), feb–jul 2021; asesores Dra. Karla Marina Ríos Reyes e Ing. Luis Alberto Balmaceda, M.Sc. La finca de León hace TE desde 2006. Preñez aprox. 60–65% embrión fresco, 40–45% congelado, ~40% FIV (aprox., según el documento). No publica contacto: búscalo vía UNA Facultad de Ciencia Animal.",
+   "score": 3,
+   "source": "https://cenida.una.edu.ni/Trabajoespecial/tenl10a696.pdf",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-25",
+   "last_checked": "2026-12-25"
+  },
+  {
+   "id": "luz-adilia-luna-mvz-leon",
+   "role": "veterinario",
+   "type": "persona",
+   "name": "Luz Adilia Luna",
+   "title": "Médica Veterinaria Zootecnista",
+   "org": "Perfil de servicios propio en Engormix (declara: UNAN-León, coordinación de Ciencias Agrarias y docencia, 2015)",
+   "where": "León",
+   "fit": "Veterinaria en León (cerca de Aposentillo) que ofrece asesoría, atención médica y laboratorio de parasitología: candidata para exámenes coprológicos (parásitos) del hato y asesoría sanitaria en el Pacífico.",
+   "evidence": "Perfil Engormix autodeclarado: servicios de investigación, docencia, asesoría, atención médica y laboratorio de parasitología; declara haber coordinado el proyecto CIGAC en El Sauce, León (1997–2009). Autodeclarado, sin fecha de actualización. No guardamos contacto: el perfil solo muestra datos personales (no de negocio); ruta = mensaje por Engormix o vía UNAN-León (Ciencias Agrarias y Veterinaria).",
+   "score": 3,
+   "source": "https://www.engormix.com/mbr-35481/servicios.htm",
+   "contact": "",
+   "contact_url": "",
+   "first_seen": "2026-12-25",
+   "last_checked": "2026-12-25"
   }
  ],
  "channels": [
@@ -2134,13 +2168,13 @@
   }
  ],
  "removed": [],
- "hook": "Hey R, encontré a quien ya midió el costo de la IATF en Chontales: el MV Willmord Jirón Aragón (implantes nuevos $103 por vaca preñada vs $174 reusados). Para tu red de agua sumé 2 ingenieros que diseñan pozo → bomba → tanque (uno con caso en Telica, León) y un asesor de riego con caso en El Viejo, Chinandega.",
+ "hook": "Hey R, busqué el contacto del MV Willmord Jirón (IATF Chontales): no publica teléfono ni correo, la vía es la UNA Sede Camoapa. Nuevos: una veterinaria en León con laboratorio de parasitología (Luz Adilia Luna) y el coasesor de la TE documentada en El Jicaral, León (fresco 60–65% de preñez vs congelado 40–45%).",
  "tr": {
   "pt": {
-   "hook": "Hey R, achei quem já mediu o custo da IATF em Chontales: o MV Willmord Jirón Aragón (implantes novos $103 por vaca prenha vs $174 reutilizados). Para sua rede de água somei 2 engenheiros que projetam poço → bomba → tanque (um com caso em Telica, León) e um assessor de irrigação com caso em El Viejo, Chinandega."
+   "hook": "Hey R, procurei o contato do MV Willmord Jirón (IATF Chontales): ele não publica telefone nem e-mail, o caminho é a UNA Sede Camoapa. Novos: uma veterinária em León com laboratório de parasitologia (Luz Adilia Luna) e o coorientador da TE documentada em El Jicaral, León (fresco 60–65% de prenhez vs congelado 40–45%)."
   },
   "en": {
-   "hook": "Hey R, I found someone who already measured the cost of TAI in Chontales: vet Willmord Jirón Aragón (new implants $103 per pregnant cow vs $174 reused). For your water network I added 2 engineers who design well → pump → tank (one with a case in Telica, León) and an irrigation advisor with a case in El Viejo, Chinandega."
+   "hook": "Hey R, I looked for vet Willmord Jirón's contact (TAI Chontales): he publishes no phone or email, the route is UNA's Camoapa campus. New: a vet in León with a parasitology lab (Luz Adilia Luna) and the co-advisor of the documented embryo transfer in El Jicaral, León (fresh 60–65% pregnancy vs frozen 40–45%)."
   }
  }
 }
