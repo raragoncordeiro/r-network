@@ -1106,7 +1106,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-25-3';
+  const APP_VER = '2026-12-25-4';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6470,7 +6470,7 @@ function gkOcto(cx, cy, pos, D){
     const sx = cx + dx / Ln * 26, sy = cy + dy / Ln * 26;
     const d = k => `M${sx},${sy} C${cx + dx * .35 + nx * w * k},${cy + dy * .35 + ny * w * k} ${cx + dx * .7 - nx * w * k},${cy + dy * .7 - ny * w * k} ${px},${py}`;
     const fresh = GK_NEW.includes(x), c = col(x), len = Math.round(Ln * 1.3), dur = (2.6 + i * .3).toFixed(1);
-    g += `<g class="gk-tent${fresh ? ' fresh' : ''}"><path d="${d(1)}" fill="none" stroke="${c}" stroke-width="${fresh ? 6 : 4.2}" stroke-linecap="round" opacity="${x.action === 'rejected' ? .45 : .9}" stroke-dasharray="${len}" stroke-dashoffset="${len}">
+    g += `<g class="gk-tent${fresh ? ' fresh' : ''}"><path d="${d(1)}" fill="none" stroke="${c}" stroke-width="${fresh ? 7.5 : 5.5}" stroke-linecap="round" opacity="${x.action === 'rejected' ? .45 : .9}" stroke-dasharray="${len}" stroke-dashoffset="${len}">
         <animate attributeName="stroke-dashoffset" from="${len}" to="0" dur="${fresh ? 1.4 : .9}s" begin="${(i * .12).toFixed(2)}s" fill="freeze"/>
         <animate attributeName="d" values="${d(1)};${d(-.6)};${d(1)}" dur="${dur}s" repeatCount="indefinite"/></path>
       <path d="${d(1)}" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 6" opacity=".85"><animate attributeName="d" values="${d(1)};${d(-.6)};${d(1)}" dur="${dur}s" repeatCount="indefinite"/></path>
@@ -6481,21 +6481,25 @@ function gkOcto(cx, cy, pos, D){
   for (let i = busy; i < 8; i++) { const a = -Math.PI / 2 + (i + .5) / 8 * 2 * Math.PI + .2, r0 = 24, r1 = 46;
     const sx = cx + r0 * Math.cos(a), sy = cy + r0 * Math.sin(a), ex = cx + r1 * Math.cos(a + .5), ey = cy + r1 * Math.sin(a + .5);
     const d = k => `M${sx},${sy} Q${cx + (r1 + 6) * Math.cos(a - .25 * k)},${cy + (r1 + 6) * Math.sin(a - .25 * k)} ${ex},${ey}`;
-    g += `<path d="${d(1)}" fill="none" stroke="#22c55e" stroke-width="4" stroke-linecap="round" opacity=".8"><animate attributeName="d" values="${d(1)};${d(-1)};${d(1)}" dur="${(2.2 + i * .25).toFixed(2)}s" repeatCount="indefinite"/></path>`; }
+    g += `<path d="${d(1)}" fill="none" stroke="#16a34a" stroke-width="5.5" stroke-linecap="round" opacity=".9"><animate attributeName="d" values="${d(1)};${d(-1)};${d(1)}" dur="${(2.2 + i * .25).toFixed(2)}s" repeatCount="indefinite"/></path>`; }
   // head
   const happy = (D.day_pnl || 0) >= 0, burst = GK_NEW.length > 0;
   g += `${burst ? `<circle cx="${cx}" cy="${cy}" r="30" fill="none" stroke="#22c55e" stroke-width="3"><animate attributeName="r" values="30;80" dur="1.2s" repeatCount="3"/><animate attributeName="opacity" values=".8;0" dur="1.2s" repeatCount="3"/></circle>` : ''}
     <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-2.5;0,0" dur="${busy ? 1.2 : 3}s" repeatCount="indefinite"/>
-    <path d="M${cx - 27},${cy + 4} C${cx - 31},${cy - 34} ${cx + 31},${cy - 34} ${cx + 27},${cy + 4} C${cx + 26},${cy + 22} ${cx + 14},${cy + 29} ${cx},${cy + 29} C${cx - 14},${cy + 29} ${cx - 26},${cy + 22} ${cx - 27},${cy + 4} Z" fill="url(#gkoct)" stroke="#14532d" stroke-width="2"/>
-    <path d="M${cx - 20},${cy + 14} C${cx - 12},${cy + 27} ${cx + 12},${cy + 27} ${cx + 20},${cy + 14} C${cx + 12},${cy + 22} ${cx - 12},${cy + 22} ${cx - 20},${cy + 14} Z" fill="#14532d" opacity=".28"/>
-    ${Array.from({length: 14}, (_, k) => `<circle cx="${cx - 14 + (k % 7) * 4.6 + (k > 6 ? 2.3 : 0)}" cy="${cy + 18 + (k > 6 ? 4 : 0)}" r=".7" fill="#052e16" opacity=".55"/>`).join('')}
-    <path d="M${cx - 15},${cy - 19} q5,-3 11,-1" fill="none" stroke="#bbf7d0" stroke-width="2" opacity=".35" stroke-linecap="round"/>
-    ${[-10, 10].map(o => `<path d="M${cx + o - 7},${cy - 1} Q${cx + o},${cy - 6} ${cx + o + 7},${cy - 1} Q${cx + o},${cy + 4} ${cx + o - 7},${cy - 1} Z" fill="#fff"><animate attributeName="opacity" values="1;1;.2;1" keyTimes="0;.93;.96;1" dur="5s" repeatCount="indefinite"/></path>
-      <circle cx="${cx + o + (busy ? 1.5 : 0)}" cy="${cy - 1}" r="${burst ? 3.2 : 2.6}" fill="#0f172a"/>`).join('')}
-    <path d="M${cx - 19},${cy - 9} L${cx - 3},${cy - 5}" stroke="#052e16" stroke-width="4.2" stroke-linecap="round"/>
-    <path d="M${cx + 19},${cy - 9} L${cx + 3},${cy - 5}" stroke="#052e16" stroke-width="4.2" stroke-linecap="round"/>
-    <path d="M${cx + 13},${cy - 18} l4,9" stroke="#14532d" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
-    <path d="M${cx - 8},${cy + 12} Q${cx + 1},${cy + (happy ? 15 : 10)} ${cx + 9},${cy + (happy ? 9 : 13)}" fill="none" stroke="#052e16" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M${cx - 30},${cy + 12} C${cx - 28},${cy + 24} ${cx - 10},${cy + 26} ${cx},${cy + 26} C${cx + 10},${cy + 26} ${cx + 28},${cy + 24} ${cx + 30},${cy + 12}" fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-dasharray="3 1.5"/>
+    <circle cx="${cx}" cy="${cy + 27}" r="3.2" fill="#fbbf24" stroke="#b45309" stroke-width=".8"/>
+    <path d="M${cx - 26},${cy - 2} C${cx - 30},${cy - 36} ${cx + 30},${cy - 36} ${cx + 26},${cy - 2} L${cx + 26},${cy + 6} C${cx + 26},${cy + 18} ${cx + 18},${cy + 24} ${cx + 4},${cy + 25} L${cx},${cy + 22} L${cx - 4},${cy + 25} C${cx - 18},${cy + 24} ${cx - 26},${cy + 18} ${cx - 26},${cy + 6} Z" fill="url(#gkoct)" stroke="#14532d" stroke-width="2"/>
+    <path d="M${cx - 24},${cy + 6} C${cx - 22},${cy + 20} ${cx - 10},${cy + 24} ${cx - 4},${cy + 24} L${cx},${cy + 21} L${cx + 4},${cy + 24} C${cx + 10},${cy + 24} ${cx + 22},${cy + 20} ${cx + 24},${cy + 6} C${cx + 16},${cy + 15} ${cx - 16},${cy + 15} ${cx - 24},${cy + 6} Z" fill="#052e16" opacity=".33"/>
+    <path d="M${cx - 21},${cy + 3} l4,7 M${cx + 21},${cy + 3} l-4,7" stroke="#14532d" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+    <path d="M${cx - 15},${cy - 23} q6,-4 13,-2" fill="none" stroke="#dcfce7" stroke-width="2.4" opacity=".45" stroke-linecap="round"/>
+    <path d="M${cx - 18},${cy - 12} L${cx - 3},${cy - 9} M${cx + 18},${cy - 12} L${cx + 3},${cy - 9}" stroke="#052e16" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M${cx - 25},${cy - 6} L${cx + 25},${cy - 6}" stroke="#0b0b0b" stroke-width="2.2"/>
+    <path d="M${cx - 23},${cy - 6} L${cx - 3},${cy - 6} L${cx - 4},${cy} C${cx - 5},${cy + 5} ${cx - 20},${cy + 5} ${cx - 22},${cy} Z" fill="#0b0b0b"/>
+    <path d="M${cx + 23},${cy - 6} L${cx + 3},${cy - 6} L${cx + 4},${cy} C${cx + 5},${cy + 5} ${cx + 20},${cy + 5} ${cx + 22},${cy} Z" fill="#0b0b0b"/>
+    <path d="M${cx - 19},${cy - 4} l6,0 M${cx + 7},${cy - 4} l6,0" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".75"/>
+    <path d="M${cx - 19},${cy - 4} l3,0 M${cx + 7},${cy - 4} l3,0" stroke="#fff" stroke-width="2" stroke-linecap="round"><animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.85;.9;1" dur="${burst ? 1.2 : 4}s" repeatCount="indefinite"/></path>
+    ${Array.from({length: 18}, (_, k) => `<circle cx="${cx - 16 + (k % 9) * 4 + (k > 8 ? 2 : 0)}" cy="${cy + 13 + (k > 8 ? 4 : 0) + Math.abs((k % 9) - 4) * -.6}" r=".7" fill="#052e16" opacity=".6"/>`).join('')}
+    <path d="M${cx - 7},${cy + 9} Q${cx + 2},${cy + (happy ? 12 : 9)} ${cx + 10},${cy + (happy ? 5 : 9)}" fill="none" stroke="#052e16" stroke-width="2.4" stroke-linecap="round"/>
     </g>`;
   return g;
 }
