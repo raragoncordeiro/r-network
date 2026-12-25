@@ -1,0 +1,660 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "week": 5,
+ "theme": "Lot layout & house form",
+ "title": "Turn the house before you pour: long axis east–west, short walls to the low sun — and wing walls to catch an east wind that runs along it",
+ "hook": "Hey Ricardo, at 12.6°N the sun sits south in the dry season and north from late April to mid-August, but it rises and sets within 24° of due east and west every day: in June an east or west wall gets ~3× the sun of a south wall (CIBSE). Turning the house costs C$0 and can never be done later. Catch: your trade wind blows from the east, along an east–west house — so you catch it with wing walls, not by twisting the plan.",
+ "hotspots": [
+  "orientation",
+  "lot-layout",
+  "shading"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "At 12.6°N the sun changes sides — and the east and west walls take the beating",
+   "text": "Aposentillo sits at about 12.6°N. That puts the sun in places a Northern builder doesn't expect:\n\n• Noon sun is SOUTH from late August to late April (21 Dec: 54° above the horizon) and NORTH of overhead from about 24 April to 18 August (21 June: 79° up, to the north). Own math from solar geometry.\n• Sunrise and sunset swing only ±24° around due east and due west all year (own math). So the east and west walls get hit every single morning and afternoon, with low sun that no eave stops.\n\nThe CIBSE clear-sky table for 10° latitude puts numbers on it (daily mean, beam + diffuse, own sums):\n• 21 June: east or west wall ~166 W/m², south wall ~54 → E/W walls get ~3× the south wall.\n• 4 December: south wall ~239, E/W ~146 → in the dry season the south wall gets ~1.6× an E/W wall.\n• Roof (horizontal): ~318 W/m² in June, ~263 in December — more than any wall, every month.\n• Peaks (beam + diffuse, own sums): east wall ~720–750 W/m² at 08:30, west wall the same at 15:30 — the west hit lands in the hot afternoon.\n\nTwo conclusions: (1) keep the walls facing east and west SHORT; (2) the roof is still the biggest heater — orientation comes after the Week-4 roof (foil, vents). One honest limit: in a big air-conditioned glass office in Jakarta, the best vs worst orientation moved the cooling load only ~4% (Kamaruddin 2021, own math from 7.47 vs 7.80). Orientation pays most in small houses with exposed walls, windows and no AC — exactly R's houses.",
+   "sources": [
+    {
+     "t": "CIBSE Guide A, Table 2.33(b) — clear-day irradiance on vertical and horizontal surfaces, latitude 10° (J K Page)",
+     "u": "https://www.cibse.org/media/jijhiijo/latitude-10.pdf"
+    },
+    {
+     "t": "YourHome (Australian Government) — Orientation",
+     "u": "https://www.yourhome.gov.au/passive-design/orientation"
+    },
+    {
+     "t": "Kamaruddin 2021 — Impact of building orientation on cooling loads, office tower, Jakarta (JSTVC 1(1))",
+     "u": "https://journal.itera.ac.id/index.php/jstvc/article/view/546"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Free: turn the house before you pour — long axis east–west, short ends east and west",
+   "text": "Orientation is the only cooling upgrade that costs zero córdobas and can never be added later.\n\n1. Long axis east–west, long walls facing north and south (UN-Habitat, hot-humid zone: 'long axis running east-west'; YourHome: minimise east- and west-facing openings, 'they receive the strongest sun'). Up to ~15° off is fine (MSF: a deviation of 'around 15°' can even reduce solar gain).\n2. Narrow plan: one room deep, so every room has openings on two sides (Architropics: 'at least two openings in each room… on two different sides'). Cross-ventilated rooms get 30–40% of the outdoor wind speed; rooms with openings in one wall only get 5–15% (MIL-HDBK-1011/2).\n3. The west end gets the 'dirty' rooms: bathroom, storage, laundry, water tank — a buffer between afternoon sun and the bedrooms.\n4. Windows mostly on north and south, shaded; small or louvred on east and west.\n5. Before you dig, stake it out: string lines, phone compass, ribbons on 3 m poles at 4 corners. Look at 9 am and 3 pm for a week. Repeat once in May–June when the sun has moved north.\n\nNote: phone compasses point to magnetic north; the difference here is small but check it with a sun shadow at noon (own advice).",
+   "sources": [
+    {
+     "t": "UN-Habitat — climate-responsive building design case studies for Kenya's climate zones",
+     "u": "https://unhabitat.org/sites/default/files/2020/06/gh057e.pdf"
+    },
+    {
+     "t": "YourHome (Australian Government) — Orientation",
+     "u": "https://www.yourhome.gov.au/passive-design/orientation"
+    },
+    {
+     "t": "MSF OCBA — Passive Design Guide v2 (2024)",
+     "u": "https://www.msf.org/sites/default/files/2025-02/Passive-Design-Guide_VERSION-02_MSF-OCBA_2024.pdf"
+    },
+    {
+     "t": "Architropics — 7 strategies for designing a house in the tropics",
+     "u": "https://architropics.com/designing-a-house-in-the-tropics/"
+    },
+    {
+     "t": "MIL-HDBK-1011/2 — Windows: inlets, outlets and indoor air speed",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060058.htm"
+    }
+   ],
+   "roi": {
+    "cost": "C$0 for the rotation; ~C$200 for string, poles and ribbon (estimate); 2 site visits",
+    "result": "E/W walls cut from the 2 long walls to the 2 short ones — in June they get ~3× the sun of a south wall (CIBSE)",
+    "avoid": "A house that bakes every afternoon forever: orientation can't be fixed after the slab",
+    "standout": 3,
+    "verdict": "Always do it"
+   }
+  },
+  {
+   "type": "invest",
+   "title": "The wind problem: your breeze comes from the east — along the house. Fix it with wing walls, not by turning the house",
+   "text": "Here is the catch nobody tells you. At Chinandega the wind blows from the EAST almost all year (WeatherSpark: east is most common ~12 months, 70% of the time in early January; Windfinder airport average: E, 5 kt). At Bluefields it is ENE, ~6 kt (Windfinder). An east–west house puts that breeze parallel to its long walls.\n\nWhat the US military ventilation handbook (MIL-HDBK-1011/2) says:\n• When sun and wind disagree, 'solar considerations usually take precedence.' Keep the E–W axis.\n• With windows in opposite walls, oblique wind gives 20–30% higher average indoor speed than wind straight on.\n• Wing walls (short walls or fins sticking out beside a window) raise indoor speed up to 15% at oblique winds of 40–60°, and up to 100% for rooms with windows in one wall only. Full-height wing walls on small buildings work for wind angles from 20° to 140°.\n• 'Projecting bathrooms, closets, entrances' can serve as the wing walls.\n• Honest limit: wing walls add little when the wind already blows at windows in opposite walls; they earn their keep when the wind runs along the wall — your case — and in rooms that can only open on one side.\n\nSo: keep the axis, then catch the east wind with things you'd build anyway — the projecting bathroom/storage block, a short block or timber fin on the downwind side of each windward window, the corredor's end wall. Turning the house 15–20° alone won't do it: the east wind would still hit the long wall at a grazing ~20° (The Skeptic, own geometry).\n\nCost: a 1.0–1.2 m block wing wall, 2.4 m tall, is ~2.6 m² ≈ 33 blocks of 6 in ≈ C$700–1,200 in block plus mortar and labour; ~C$2–4k per wall built (estimate from COSTS block prices). 3–4 wing walls per house ≈ C$6–16k (estimate).",
+   "sources": [
+    {
+     "t": "WeatherSpark — Average weather in Chinandega (wind section)",
+     "u": "https://de.weatherspark.com/y/13640/Durchschnittswetter-in-Chinandega-Nicaragua-das-ganze-Jahr-%C3%BCber"
+    },
+    {
+     "t": "Windfinder — Wind statistics, Chinandega Airport (2011–2026)",
+     "u": "https://www.windfinder.com/windstatistics/chinandega"
+    },
+    {
+     "t": "Windfinder — Wind statistics, Bluefields Airport (2009–2026)",
+     "u": "https://www.windfinder.com/windstatistics/bluefields"
+    },
+    {
+     "t": "MIL-HDBK-1011/2 (US DoD) — Natural ventilation: orientation and wind incidence",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060050.htm"
+    },
+    {
+     "t": "MIL-HDBK-1011/2 — Wingwalls",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060056.htm"
+    },
+    {
+     "t": "MIL-HDBK-1011/2 — Wingwalls: placement and size",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060057.htm"
+    },
+    {
+     "t": "MIL-HDBK-1011/2 — Windows: inlets, outlets and indoor air speed",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060058.htm"
+    }
+   ],
+   "roi": {
+    "cost": "~C$2–4k per block wing wall; C$6–16k per house (estimate); zero if the bathroom block is placed to do the job",
+    "result": "Up to +15% indoor air speed at oblique wind (little if wind already hits opposite-wall windows head-on); up to +100% in one-sided rooms (MIL-HDBK-1011/2)",
+    "avoid": "Still, dead air in bedrooms when the trade wind runs past the house",
+    "standout": 2,
+    "verdict": "Do it where the wind runs along the wall or a room opens on one side only"
+   }
+  },
+  {
+   "type": "mistake",
+   "title": "The beach-house mistake: a glass wall facing the sunset",
+   "text": "At Aposentillo the ocean is to the west-southwest — so the view, the sunset and the worst sun are all on the same side. The classic mistake: a living room with a big glass wall facing the sea.\n\nWhy it fails: at 15:30 the west wall gets the day's peak (~720–750 W/m² clear sky, beam + diffuse, CIBSE, own sums), and late sun at 15–30° altitude slides under any roof. A 2.5 m deep corredor whose roof edge is at 2.4 m shades only the top ~1.4 m of the wall at 30° sun and ~0.7 m at 15° (own math: depth × tan(altitude)).\n\nThe Skeptic's correction (strongest point of today): don't make the west side a blind wall either. On the beach, the cooling wind on hot afternoons may well be an onshore sea breeze from the SW/W — the inland Chinandega data don't show it (estimate; check with your ribbons at 2–4 pm). So the west/SW side gets:\n• a deep corredor (2.5–3 m) on its own roof (lesson 2026-12-19);\n• at the corredor's edge, removable louvres, lattice or a bamboo screen in the low-sun band, plus planting;\n• behind it, screened, adjustable louvres or shutters, not fixed glass. The view goes through the shade.",
+   "sources": [
+    {
+     "t": "CIBSE Guide A, Table 2.33(b) — clear-day irradiance on vertical and horizontal surfaces, latitude 10° (J K Page)",
+     "u": "https://www.cibse.org/media/jijhiijo/latitude-10.pdf"
+    },
+    {
+     "t": "YourHome (Australian Government) — Orientation",
+     "u": "https://www.yourhome.gov.au/passive-design/orientation"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "Who does it right: Kenya's coast and Queensland",
+   "text": "• Mombasa (Kenya, hot-humid, 4°S) — UN-Habitat's model house turns to 'take advantage of the South East and East prevailing winds', with 600 mm overhangs (Caribbean: eaves ≤45 cm + separate corredor roof instead), glazing no more than 20% of each elevation, permanently open ceiling vents and window sills at 600 mm so the breeze passes over people lying or sitting. Kisumu: rotated NE–SW 'to capture prevailing winds'.\n• Queensland (Australia, tropics) — verandas on several sides, lattice screens at the veranda edge for the low sun, house raised for air underneath. YourHome's tropical rules: south eaves too, 'avoid west-facing walls and windows if possible', 100% openable windows facing the breeze, and casement or louvre types for openable area.\n• Trees as the cheapest west wall: in a US simulation a tree shading the west wall saved about twice as much as the same tree on the east; measured vegetation lowered wall surface temperatures about 17 °C (McPherson & Rowntree 1993). Plant small trees (~4.5 m) about 2 m off, big ones (12 m+) 6 m or more (PNNL) — in hurricane country further (see safety).",
+   "sources": [
+    {
+     "t": "UN-Habitat — climate-responsive building design case studies for Kenya's climate zones",
+     "u": "https://unhabitat.org/sites/default/files/2020/06/gh057e.pdf"
+    },
+    {
+     "t": "YourHome (Australian Government) — Orientation",
+     "u": "https://www.yourhome.gov.au/passive-design/orientation"
+    },
+    {
+     "t": "McPherson & Rowntree 1993 — Energy conservation potential of urban tree planting (J. Arboriculture 19(6))",
+     "u": "https://www.fs.usda.gov/psw/publications/mcpherson/psw_1993_mcpherson002.pdf"
+    },
+    {
+     "t": "PNNL Building America Solution Center — Landscaping to reduce cooling load",
+     "u": "https://basc.pnnl.gov/resource-guides/landscaping-reduce-cooling-load"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Long axis E–W (±15°), one room deep, windows on N and S, bathroom/storage at the west end, a week of ribbon-and-compass observation, fast-growing shade trees west. ~C$0 extra plus trees (C$50–300 each, estimate).",
+  "smart": "All of Cheap + south corredor on its own roof, block wing walls where the wind runs along the wall (C$6–16k, estimate), louvred/screened west openings, lattice or bamboo screen at the west corredor edge.",
+  "premium": "L-shaped or courtyard plan (next lesson) wrapping a shaded patio, corredor on S and W, adjustable timber louvres on every wall, a baffled ridge vent per lesson 2026-12-22 (Pacific; Caribbean only engineered), mature trees moved in and staked — engineer-checked for seismic joints between wings."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Adapt",
+   "why": "Sun rules here: long dry season, clear skies, west sun in the hot afternoon. Keep the E–W axis and the west service block, but the beach plot may get an onshore SW/W afternoon breeze the inland data don't show — so the west side is a shaded, screened, louvred side, not a blind wall. Check with ribbons before deciding; salt-tolerant trees only."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Cloudier and humid all year, so the sun gap between walls is smaller (CIBSE is clear-sky) and moving air matters most. Priority order: cross-ventilation and wing walls → roof (foil, vents) → raised floor → orientation as tie-breaker. The ENE trade brings the driving rain: give windward openings hoods or the corredor, and put the outlet side downwind."
+  }
+ },
+ "safety": "Orientation tricks must not weaken the house. (1) A projecting bathroom or storage block turns a rectangle into an L or T, which twists in an earthquake: either keep it a separate box with a seismic joint (gap) to the main house, or have an engineer design the connection — RNC-07 applies (estimate of the risk; engineer decides). (2) The corredor roof is tied down on its own load path, rafter → post → footing (lesson 2026-12-19). (3) Lattice, bamboo screens and louvres are debris in a hurricane: make them removable or bolt them to the structure and take them down when a storm is forecast, especially at La Cruz (Caribbean). (4) Trees: PNNL's 2 m / 6 m distances are for normal winds; in hurricane country plant large trees at least their mature height away from the house (The Skeptic, estimate) and keep branches off the roof. Never block an escape path with a wing wall.",
+ "steps": [
+  "Get the site plan, mark true north (noon shadow of a vertical stick points due north from late August to late April at 12.6°N).",
+  "Stake the house rectangle with string: long axis east–west (±15°). Stand inside the strings at 9 am and 3 pm.",
+  "Put ribbons on 3 m poles at the four corners. Record wind direction at 9 am, 1 pm and 3–4 pm for 7 days. Repeat in May–June.",
+  "Plan one room deep. Every bedroom gets openings on two sides; windows mostly on north and south.",
+  "Place the bathroom/storage/laundry block at the west end and let it stick out on the windward side as a wing wall (seismic joint or engineer).",
+  "Where the wind runs along the wall, add a block or timber wing wall on the downwind side of each window on that wall, full height, ~1 m long (estimate).",
+  "South side: corredor on its own roof. West side: deep corredor + removable louvres/lattice at its edge + screened louvred openings.",
+  "Plant shade trees west and southwest: small ones ~2 m off, large ones at least their mature height away in hurricane zones."
+ ],
+ "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#ecebe4\">\n<rect width=\"360\" height=\"220\" fill=\"none\"/>\n<text x=\"180\" y=\"12\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">12.6°N: long axis E–W, catch the east wind with wing walls</text>\n<g stroke=\"#ecebe4\" fill=\"none\"><line x1=\"22\" y1=\"58\" x2=\"22\" y2=\"28\"/><polyline points=\"17,36 22,28 27,36\"/></g><text x=\"22\" y=\"24\" text-anchor=\"middle\">N</text>\n<path d=\"M95 52 Q180 30 265 52\" stroke=\"#d9774a\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"180\" y=\"32\" text-anchor=\"middle\" fill=\"#d9774a\">June sun: north (May–Aug)</text>\n<path d=\"M95 196 Q180 218 265 196\" stroke=\"#d9774a\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"180\" y=\"214\" text-anchor=\"middle\" fill=\"#d9774a\">December sun: south (Sep–Apr)</text>\n<rect x=\"120\" y=\"80\" width=\"140\" height=\"50\" stroke=\"#ecebe4\" fill=\"none\" stroke-width=\"2\"/>\n<text x=\"190\" y=\"100\" text-anchor=\"middle\">House: long axis E–W</text><text x=\"190\" y=\"112\" text-anchor=\"middle\" font-size=\"8\">one room deep, windows N + S</text>\n<rect x=\"88\" y=\"74\" width=\"32\" height=\"40\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.12\"/><text x=\"104\" y=\"90\" text-anchor=\"middle\" font-size=\"7\">bath/</text><text x=\"104\" y=\"99\" text-anchor=\"middle\" font-size=\"7\">storage</text>\n<rect x=\"120\" y=\"130\" width=\"140\" height=\"26\" stroke=\"#6fbf73\" fill=\"#6fbf73\" fill-opacity=\"0.15\" stroke-dasharray=\"3 2\"/><text x=\"190\" y=\"147\" text-anchor=\"middle\" fill=\"#6fbf73\">corredor (own roof)</text>\n<line x1=\"230\" y1=\"80\" x2=\"230\" y2=\"66\" stroke=\"#ecebe4\" stroke-width=\"3\"/><line x1=\"170\" y1=\"80\" x2=\"170\" y2=\"66\" stroke=\"#ecebe4\" stroke-width=\"3\"/><text x=\"200\" y=\"62\" text-anchor=\"middle\" font-size=\"8\">wing walls</text>\n<g stroke=\"#6fbf73\" fill=\"none\" stroke-width=\"2\"><line x1=\"345\" y1=\"70\" x2=\"290\" y2=\"70\"/><polyline points=\"297,65 290,70 297,75\"/><line x1=\"345\" y1=\"96\" x2=\"290\" y2=\"96\"/><polyline points=\"297,91 290,96 297,101\"/></g>\n<text x=\"318\" y=\"62\" text-anchor=\"middle\" fill=\"#6fbf73\">E wind</text>\n<circle cx=\"50\" cy=\"98\" r=\"11\" fill=\"#6fbf73\" fill-opacity=\"0.3\" stroke=\"#6fbf73\"/><circle cx=\"58\" cy=\"128\" r=\"9\" fill=\"#6fbf73\" fill-opacity=\"0.3\" stroke=\"#6fbf73\"/><text x=\"54\" y=\"152\" text-anchor=\"middle\" fill=\"#6fbf73\">trees W</text>\n<g stroke=\"#d9774a\" stroke-width=\"2\"><line x1=\"76\" y1=\"170\" x2=\"96\" y2=\"150\"/><line x1=\"66\" y1=\"176\" x2=\"86\" y2=\"156\"/></g><text x=\"40\" y=\"190\" fill=\"#d9774a\">low W sun: louvres</text>\n<g stroke=\"#d9774a\" stroke-width=\"2\"><line x1=\"300\" y1=\"170\" x2=\"280\" y2=\"150\"/></g><text x=\"292\" y=\"190\" text-anchor=\"middle\" fill=\"#d9774a\">low E sun</text>\n<text x=\"338\" y=\"140\" text-anchor=\"middle\" font-size=\"8\">E</text><text x=\"12\" y=\"140\" text-anchor=\"middle\" font-size=\"8\">W</text>\n</svg>",
+ "videos": [
+  {
+   "t": "¿Cuál es la mejor orientación para tu casa? (para ambos hemisferios)",
+   "u": "https://www.youtube.com/watch?v=hWinueXVa-Q"
+  },
+  {
+   "t": "Cómo debo orientar mi casa respecto al sol — orientación solar ideal y asoleamiento",
+   "u": "https://www.youtube.com/watch?v=Ma0ZGAHaYkw"
+  },
+  {
+   "t": "Use a orientação do sol e a direção dos ventos ao seu favor para construir",
+   "u": "https://www.youtube.com/watch?v=ozDzM5x1bXE"
+  }
+ ],
+ "refs": [
+  {
+   "t": "CIBSE Guide A, Table 2.33(b) — clear-day irradiance on vertical and horizontal surfaces, latitude 10° (J K Page)",
+   "u": "https://www.cibse.org/media/jijhiijo/latitude-10.pdf"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 — Windows: inlets, outlets and indoor air speed",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060058.htm"
+  },
+  {
+   "t": "UN-Habitat — climate-responsive building design case studies for Kenya's climate zones",
+   "u": "https://unhabitat.org/sites/default/files/2020/06/gh057e.pdf"
+  }
+ ],
+ "crew_es": [
+  "La casa va larga de este a oeste. Las paredes cortas miran al sol de la mañana y de la tarde.",
+  "Antes de excavar: hilos, estacas y cintas en varas de 3 m en las 4 esquinas. Anotar el viento 9 am, 1 pm y 3 pm durante 7 días.",
+  "El norte verdadero: a mediodía la sombra de una vara parada apunta al norte (de septiembre a abril).",
+  "Baño, bodega y lavandero van al lado oeste.",
+  "Cada cuarto con ventanas en dos lados. Ventanas grandes al norte y al sur, chiquitas o con persianas al este y oeste.",
+  "Donde el viento pasa de lado por la pared, junto a cada ventana una pared corta (aleta) de 1 m, del piso al techo.",
+  "Si el baño sale de la casa: junta sísmica o lo que diga el ingeniero. No pegarlo de cualquier manera.",
+  "Árboles al oeste. Los grandes, lejos de la casa: por lo menos su altura de grandes."
+ ],
+ "materials": [
+  {
+   "name": "String line, stakes, 3 m poles + ribbon, phone compass",
+   "cost": "~C$200 (estimate)",
+   "life": "One layout; reuse for every worker house",
+   "use": "Stake-out and one-week wind survey before digging"
+  },
+  {
+   "name": "6 in concrete block wing wall (~1.1 m × 2.4 m)",
+   "cost": "~33 blocks ≈ C$700–1,200 + mortar/labour → ~C$2–4k per wall (estimate; block C$21–36, COSTS.md)",
+   "life": "Life of the house",
+   "use": "Beside windward windows; tied into the ring beam/columns per engineer"
+  },
+  {
+   "name": "Timber or bamboo lattice / louvre screen",
+   "cost": "Not priced in Nicaragua yet (estimate needed)",
+   "life": "5–15 years depending on species and treatment (estimate)",
+   "use": "West corredor edge, low-sun band; removable before hurricanes"
+  },
+  {
+   "name": "Shade-tree seedlings (local, salt-tolerant on the coast)",
+   "cost": "C$50–300 each (estimate)",
+   "life": "Decades",
+   "use": "West and southwest of the house, at safe distance"
+  },
+  {
+   "name": "Zinc for a 25 m² south/west corredor roof",
+   "cost": "~10–12 sheets × C$380–520 ≈ C$4–6k sheets only (own math); C$25–50k with frame, posts, footings, connectors (estimate)",
+   "life": "20+ years screwed and coated (estimate)",
+   "use": "Shade for the walls the hurricane-short house eave can't cover"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/65535/49988774551_d233e77b5e_b.jpg",
+   "page": "https://www.flickr.com/photos/dalbera/49988774551",
+   "author": "Jean-Pierre Dalbéra",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Colonial houses in Granada, Nicaragua: the street grid, not the sun, set their orientation — so they turned inward to shaded courtyards and corridors. On open land you get to choose."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_de_Granada_en_Nicaragua.JPG?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Calles_de_Granada_en_Nicaragua.JPG",
+   "author": "ElmerGuevara",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A Granada street: continuous façades shade each other and the street, so few walls take the full east or west sun. A lone house in the countryside has no neighbour to shade it — orientation does that job."
+  },
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/184/18406.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/238/23877.jpg.htm",
+   "author": "Figaro",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "caption": "First Government House, Brisbane, Queensland: verandas wrap the walls so no wall sees the sun directly — the tropical answer for the sides you can't turn away."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_caymanian_home_east_end.jpg?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_caymanian_home_east_end.jpg",
+   "author": "Lhb1239",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A traditional Caymanian home (Grand Cayman): narrow, one room deep, shuttered openings on both long sides so the trade wind crosses every room."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "León, on the hot Pacific side like Aposentillo: from above you see roofs, not walls — the roof gets the most sun of any surface, so orientation comes after a good roof."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "¿Cuál es la mejor orientación para tu casa? (para ambos hemisferios)",
+   "u": "https://www.youtube.com/watch?v=hWinueXVa-Q"
+  },
+  {
+   "t": "Cómo debo orientar mi casa respecto al sol — orientación solar ideal y asoleamiento",
+   "u": "https://www.youtube.com/watch?v=Ma0ZGAHaYkw"
+  },
+  {
+   "t": "Use a orientação do sol e a direção dos ventos ao seu favor para construir",
+   "u": "https://www.youtube.com/watch?v=ozDzM5x1bXE"
+  },
+  {
+   "t": "Cómo refrescar tu casa sin aire acondicionado (ventilación cruzada)",
+   "u": "https://www.youtube.com/watch?v=tTkdv-jX248"
+  },
+  {
+   "t": "How to position a house on a lot to maximize natural ventilation in the Philippines — Part 1 of 3",
+   "u": "https://www.youtube.com/watch?v=wEvmykROkYY"
+  }
+ ],
+ "sources": [
+  {
+   "t": "CIBSE Guide A, Table 2.33(b) — clear-day irradiance on vertical and horizontal surfaces, latitude 10° (J K Page)",
+   "u": "https://www.cibse.org/media/jijhiijo/latitude-10.pdf"
+  },
+  {
+   "t": "YourHome (Australian Government) — Orientation",
+   "u": "https://www.yourhome.gov.au/passive-design/orientation"
+  },
+  {
+   "t": "MSF OCBA — Passive Design Guide v2 (2024)",
+   "u": "https://www.msf.org/sites/default/files/2025-02/Passive-Design-Guide_VERSION-02_MSF-OCBA_2024.pdf"
+  },
+  {
+   "t": "UN-Habitat — climate-responsive building design case studies for Kenya's climate zones",
+   "u": "https://unhabitat.org/sites/default/files/2020/06/gh057e.pdf"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 (US DoD) — Natural ventilation: orientation and wind incidence",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060050.htm"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 — Wingwalls",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060056.htm"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 — Wingwalls: placement and size",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060057.htm"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 — Windows: inlets, outlets and indoor air speed",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060058.htm"
+  },
+  {
+   "t": "WeatherSpark — Average weather in Chinandega (wind section)",
+   "u": "https://de.weatherspark.com/y/13640/Durchschnittswetter-in-Chinandega-Nicaragua-das-ganze-Jahr-%C3%BCber"
+  },
+  {
+   "t": "Windfinder — Wind statistics, Chinandega Airport (2011–2026)",
+   "u": "https://www.windfinder.com/windstatistics/chinandega"
+  },
+  {
+   "t": "Windfinder — Wind statistics, Bluefields Airport (2009–2026)",
+   "u": "https://www.windfinder.com/windstatistics/bluefields"
+  },
+  {
+   "t": "McPherson & Rowntree 1993 — Energy conservation potential of urban tree planting (J. Arboriculture 19(6))",
+   "u": "https://www.fs.usda.gov/psw/publications/mcpherson/psw_1993_mcpherson002.pdf"
+  },
+  {
+   "t": "PNNL Building America Solution Center — Landscaping to reduce cooling load",
+   "u": "https://basc.pnnl.gov/resource-guides/landscaping-reduce-cooling-load"
+  },
+  {
+   "t": "Architropics — 7 strategies for designing a house in the tropics",
+   "u": "https://architropics.com/designing-a-house-in-the-tropics/"
+  },
+  {
+   "t": "Kamaruddin 2021 — Impact of building orientation on cooling loads, office tower, Jakarta (JSTVC 1(1))",
+   "u": "https://journal.itera.ac.id/index.php/jstvc/article/view/546"
+  }
+ ],
+ "prep": [
+  {
+   "topic": "Week 5 — L-shaped & courtyard plans (next daily)",
+   "why": "Today's rule (one room deep, E–W) leads straight to L and courtyard plans that wrap shade and catch wind from two sides",
+   "found": "Leads, not yet read in depth: UN-Habitat Kenya case houses (courtyard/zone examples), MIL-HDBK-1011/2 sections on building groups and courtyards, Yourhome 'design for climate' tropical floor plans. Need: courtyard width-to-height ratio for shade and airflow, seismic joint rules for L-plans (RNC-07 / engineer).",
+   "links": [
+    "https://unhabitat.org/sites/default/files/2020/06/gh057e.pdf",
+    "https://www.yourhome.gov.au/passive-design/design-climate"
+   ]
+  },
+  {
+   "topic": "Sea breeze at Aposentillo",
+   "why": "Skeptic's strongest point: the beach plot may get an onshore SW/W afternoon breeze that inland Chinandega data don't show",
+   "found": "Windfinder Corinto has no statistics (only a pointer to Chinandega Airport, annual E 5 kt). Next: windy.app / Windfinder for a beach spot near Aposentillo (Jiquilillo, Playa Aposentillo surf spots), surf-forecast wind roses by hour.",
+   "links": [
+    "https://www.windfinder.com/windstatistics/corinto",
+    "https://www.windfinder.com/windstatistics/chinandega"
+   ]
+  },
+  {
+   "topic": "Nicaraguan price of timber louvres / persianas and of lattice (celosía)",
+   "why": "Smart tier relies on louvred west openings; no local price yet",
+   "found": "Not searched yet. Next: SINSA 'persiana de madera', 'celosía', carpinterías in Masaya; bamboo suppliers (Nicaragua bambú).",
+   "links": []
+  }
+ ],
+ "inspected": true,
+ "tr": {
+  "es": {
+   "theme": "Distribución del lote y forma de la casa",
+   "title": "Gira la casa antes de colar: eje largo este–oeste, paredes cortas al sol bajo — y aletas para atrapar un viento del este que corre a lo largo de ella",
+   "hook": "Hola Ricardo, a 12.6°N el sol está al sur en el verano y al norte de finales de abril a mediados de agosto, pero sale y se pone a menos de 24° del este y del oeste todos los días: en junio una pared este u oeste recibe ~3× el sol de una pared sur (CIBSE). Girar la casa cuesta C$0 y nunca se puede hacer después. La trampa: tu alisio sopla del este, a lo largo de una casa este–oeste — así que lo atrapas con aletas, no torciendo la planta.",
+   "segments": [
+    {
+     "title": "A 12.6°N el sol cambia de lado — y las paredes este y oeste se llevan el castigo",
+     "text": "Aposentillo está a unos 12.6°N. Eso pone el sol donde un constructor del norte no lo espera:\n\n• El sol de mediodía está al SUR de finales de agosto a finales de abril (21 dic: 54° sobre el horizonte) y al NORTE del cenit de más o menos el 24 de abril al 18 de agosto (21 jun: 79°, hacia el norte). Cálculo propio de geometría solar.\n• El sol sale y se pone siempre a ±24° del este y del oeste (cálculo propio). Las paredes este y oeste reciben sol todas las mañanas y tardes, con sol bajo que ningún alero detiene.\n\nLa tabla de cielo despejado de CIBSE para latitud 10° lo pone en números (media diaria, directa + difusa, sumas propias):\n• 21 de junio: pared este u oeste ~166 W/m², pared sur ~54 → las paredes E/O reciben ~3× la pared sur.\n• 4 de diciembre: pared sur ~239, E/O ~146 → en verano (estación seca) la pared sur recibe ~1.6× una pared E/O.\n• Techo (horizontal): ~318 W/m² en junio, ~263 en diciembre — más que cualquier pared, todos los meses.\n• Picos (directa + difusa, sumas propias): pared este ~720–750 W/m² a las 8:30, pared oeste igual a las 15:30 — el golpe del oeste cae en la tarde caliente.\n\nDos conclusiones: (1) que las paredes que miran al este y oeste sean CORTAS; (2) el techo sigue siendo el que más calienta — la orientación viene después del techo de la Semana 4 (foil, ventilas). Un límite honesto: en una torre de oficinas de vidrio con aire acondicionado en Yakarta, la mejor vs la peor orientación cambió la carga de enfriamiento solo ~4% (Kamaruddin 2021, cálculo propio de 7.47 vs 7.80). La orientación rinde más en casas pequeñas con paredes y ventanas expuestas y sin aire — justo las casas de R."
+    },
+    {
+     "title": "Gratis: gira la casa antes de colar — eje largo este–oeste, lados cortos al este y oeste",
+     "text": "La orientación es la única mejora de frescura que cuesta cero córdobas y que nunca se puede agregar después.\n\n1. Eje largo este–oeste, paredes largas mirando al norte y al sur (ONU-Hábitat, zona cálida húmeda: 'eje largo de este a oeste'; YourHome: reduce las aberturas al este y oeste, 'reciben el sol más fuerte'). Hasta ~15° de desvío está bien (MSF: un desvío de 'alrededor de 15°' puede hasta bajar la ganancia solar).\n2. Planta angosta: un cuarto de fondo, para que cada cuarto tenga aberturas en dos lados (Architropics: 'al menos dos aberturas en cada cuarto… en dos lados distintos'). Los cuartos con ventilación cruzada reciben 30–40% de la velocidad del viento de afuera; los que tienen aberturas en una sola pared, 5–15% (MIL-HDBK-1011/2).\n3. Al lado oeste van los cuartos de servicio: baño, bodega, lavandero, tanque — un colchón entre el sol de la tarde y los dormitorios.\n4. Ventanas sobre todo al norte y al sur, con sombra; pequeñas o con persianas al este y oeste.\n5. Antes de excavar, marca con estacas: hilos, brújula del teléfono, cintas en varas de 3 m en las 4 esquinas. Mira a las 9 am y a las 3 pm durante una semana. Repite una vez en mayo–junio, cuando el sol ya pasó al norte.\n\nOjo: la brújula del teléfono marca el norte magnético; aquí la diferencia es pequeña, pero compruébala con la sombra del mediodía (consejo propio).",
+     "roi": {
+      "cost": "C$0 por girar la casa; ~C$200 en hilo, varas y cinta (estimado); 2 visitas al sitio",
+      "result": "Las paredes E/O pasan de ser las 2 largas a las 2 cortas — en junio reciben ~3× el sol de una pared sur (CIBSE)",
+      "avoid": "Una casa que se cocina todas las tardes para siempre: la orientación no se corrige después de la losa",
+      "verdict": "Hazlo siempre"
+     }
+    },
+    {
+     "title": "El problema del viento: tu brisa viene del este — a lo largo de la casa. Arréglalo con aletas, no girando la casa",
+     "text": "Aquí está la trampa que nadie te cuenta. En Chinandega el viento sopla del ESTE casi todo el año (WeatherSpark: el este es lo más común ~12 meses, 70% del tiempo a inicios de enero; promedio del aeropuerto en Windfinder: E, 5 nudos). En Bluefields es ENE, ~6 nudos (Windfinder). Una casa este–oeste deja esa brisa paralela a sus paredes largas.\n\nLo que dice el manual de ventilación del ejército de EE. UU. (MIL-HDBK-1011/2):\n• Cuando el sol y el viento no coinciden, 'normalmente manda el sol'. Mantén el eje E–O.\n• Con ventanas en paredes opuestas, el viento oblicuo da 20–30% más velocidad promedio adentro que el viento de frente.\n• Las aletas (paredes cortas que salen al lado de una ventana) suben la velocidad interior hasta 15% con vientos oblicuos de 40–60°, y hasta 100% en cuartos con ventanas en una sola pared. Aletas de piso a alero en edificios pequeños funcionan con vientos de 20° a 140°.\n• 'Baños, closets o entradas que sobresalen' pueden servir de aletas.\n• Límite honesto: las aletas suman poco cuando el viento ya pega en ventanas de paredes opuestas; valen la pena cuando el viento corre a lo largo de la pared — tu caso — y en cuartos que solo pueden abrir de un lado.\n\nEntonces: mantén el eje y atrapa el viento del este con cosas que igual vas a construir — el bloque de baño/bodega que sobresale, una aleta corta de bloque o madera del lado de sotavento de cada ventana que recibe el viento, la pared del extremo del corredor. Girar la casa 15–20° solo no basta: el viento del este seguiría pegando en la pared larga casi de refilón, a ~20° (The Skeptic, geometría propia).\n\nCosto: una aleta de bloque de 1.0–1.2 m y 2.4 m de alto son ~2.6 m² ≈ 33 bloques de 6\" ≈ C$700–1,200 en bloque más mezcla y mano de obra; ~C$2–4 mil por aleta terminada (estimado con precios de COSTS). 3–4 aletas por casa ≈ C$6–16 mil (estimado).",
+     "roi": {
+      "cost": "~C$2–4 mil por aleta de bloque; C$6–16 mil por casa (estimado); cero si el bloque del baño se ubica para hacer ese trabajo",
+      "result": "Hasta +15% de velocidad del aire adentro con viento oblicuo (poco si el viento ya pega de frente en ventanas opuestas); hasta +100% en cuartos con ventanas en un solo lado (MIL-HDBK-1011/2)",
+      "avoid": "Aire muerto en los dormitorios mientras el alisio pasa de largo junto a la casa",
+      "verdict": "Hazlo donde el viento corre a lo largo de la pared o el cuarto abre de un solo lado"
+     }
+    },
+    {
+     "title": "El error de la casa de playa: una pared de vidrio mirando al atardecer",
+     "text": "En Aposentillo el mar está al oeste-suroeste — la vista, el atardecer y el peor sol están del mismo lado. El error clásico: una sala con una gran pared de vidrio mirando al mar.\n\nPor qué falla: a las 15:30 la pared oeste recibe el pico del día (~720–750 W/m² con cielo despejado, directa + difusa, CIBSE, sumas propias), y el sol de la tarde a 15–30° de altura se mete debajo de cualquier techo. Un corredor de 2.5 m de fondo con el borde del techo a 2.4 m solo da sombra a los ~1.4 m de arriba de la pared con sol a 30°, y a ~0.7 m con sol a 15° (cálculo propio: fondo × tan(altura)).\n\nLa corrección de The Skeptic (el punto más fuerte de hoy): tampoco hagas ciego el lado oeste. En la playa, el viento que refresca las tardes calientes puede ser una brisa marina del SO/O — los datos de Chinandega tierra adentro no la muestran (estimado; compruébalo con tus cintas de 2 a 4 pm). Así que el lado oeste/suroeste lleva:\n• un corredor profundo (2.5–3 m) con techo propio (lección 2026-12-19);\n• en el borde del corredor, persianas, celosía o pantalla de bambú desmontables en la franja del sol bajo, más plantas;\n• detrás, persianas o celosías con cedazo y regulables, no vidrio fijo. La vista pasa a través de la sombra."
+    },
+    {
+     "title": "Quién lo hace bien: la costa de Kenia y Queensland",
+     "text": "• Mombasa (Kenia, cálido húmedo, 4°S) — la casa modelo de ONU-Hábitat se orienta para 'aprovechar los vientos dominantes del sureste y del este', con aleros de 600 mm (en el Caribe: aleros ≤45 cm + corredor con techo propio), vidrio de no más del 20% de cada fachada, ventilas de cielo siempre abiertas y antepechos a 600 mm para que la brisa pase sobre la gente sentada o acostada. Kisumu: girada NE–SO 'para captar los vientos dominantes'.\n• Queensland (Australia, trópico) — corredores en varios lados, celosías en el borde del corredor contra el sol bajo, casa levantada para que pase aire por debajo. Las reglas tropicales de YourHome: aleros al sur también, 'evita paredes y ventanas al oeste si puedes', ventanas 100% abribles hacia la brisa, y de tipo abatible o persiana para tener área abierta.\n• Árboles como la pared oeste más barata: en una simulación en EE. UU., un árbol que da sombra a la pared oeste ahorró como el doble que el mismo árbol al este; la vegetación medida bajó la temperatura superficial de las paredes unos 17 °C (McPherson y Rowntree 1993). Árboles pequeños (~4.5 m) a unos 2 m, grandes (12 m o más) a 6 m o más (PNNL) — en zona de huracanes, más lejos (ver seguridad)."
+    }
+   ],
+   "tiers": {
+    "cheap": "Eje largo E–O (±15°), un cuarto de fondo, ventanas al N y S, baño/bodega al oeste, una semana de observación con cintas y brújula, árboles de crecimiento rápido al oeste. ~C$0 extra más árboles (C$50–300 cada uno, estimado).",
+    "smart": "Todo lo Barato + corredor al sur con techo propio, aletas de bloque donde el viento corre a lo largo de la pared (C$6–16 mil, estimado), aberturas al oeste con persianas y cedazo, celosía o pantalla de bambú en el borde del corredor oeste.",
+    "premium": "Planta en L o con patio (próxima lección) que envuelve un patio con sombra, corredor al S y O, persianas de madera regulables en todas las paredes, cumbrera ventilada con deflector según la lección 2026-12-22 (Pacífico; en el Caribe solo con ingeniero), árboles grandes trasplantados y arriostrados — revisado por ingeniero con juntas sísmicas entre alas."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Aquí manda el sol: verano largo, cielo despejado, sol del oeste en la tarde caliente. Mantén el eje E–O y el bloque de servicio al oeste, pero el lote de playa puede tener una brisa marina del SO/O en la tarde que los datos de tierra adentro no muestran — así que el lado oeste es un lado con sombra, cedazo y persianas, no una pared ciega. Compruébalo con cintas antes de decidir; solo árboles que aguanten la sal."
+    },
+    "caribbean": {
+     "why": "Más nublado y húmedo todo el año, así que la diferencia de sol entre paredes es menor (CIBSE es cielo despejado) y lo que más importa es mover el aire. Orden de prioridad: ventilación cruzada y aletas → techo (foil, ventilas) → piso levantado → orientación para desempatar. El alisio ENE trae la lluvia con viento: pon viseras o el corredor sobre las aberturas de barlovento, y la salida del aire a sotavento."
+    }
+   },
+   "safety": "Los trucos de orientación no deben debilitar la casa. (1) Un bloque de baño o bodega que sobresale vuelve el rectángulo una L o una T, que se tuerce en un sismo: o lo dejas como caja aparte con junta sísmica (separación) de la casa, o un ingeniero diseña la unión — aplica el RNC-07 (estimado del riesgo; decide el ingeniero). (2) El techo del corredor se amarra con su propio camino de cargas, viga → poste → zapata (lección 2026-12-19). (3) Celosías, pantallas de bambú y persianas son escombros en un huracán: hazlas desmontables o atorníllalas a la estructura y quítalas cuando anuncien tormenta, sobre todo en La Cruz (Caribe). (4) Árboles: las distancias de PNNL de 2 m / 6 m son para vientos normales; en zona de huracanes siembra los árboles grandes al menos a su altura adulta de la casa (The Skeptic, estimado) y que las ramas no toquen el techo. Nunca tapes una salida de escape con una aleta.",
+   "steps": [
+    "Consigue el plano del sitio y marca el norte verdadero (a 12.6°N, de finales de agosto a finales de abril la sombra de mediodía de una vara parada apunta al norte).",
+    "Marca el rectángulo de la casa con hilos: eje largo este–oeste (±15°). Párate dentro de los hilos a las 9 am y a las 3 pm.",
+    "Pon cintas en varas de 3 m en las cuatro esquinas. Anota la dirección del viento a las 9 am, 1 pm y 3–4 pm durante 7 días. Repite en mayo–junio.",
+    "Diseña un cuarto de fondo. Cada dormitorio con aberturas en dos lados; ventanas sobre todo al norte y al sur.",
+    "Pon el bloque de baño/bodega/lavandero al oeste y déjalo sobresalir del lado del viento como aleta (junta sísmica o ingeniero).",
+    "Donde el viento corre a lo largo de la pared, agrega una aleta de bloque o madera del lado de sotavento de cada ventana de esa pared, de piso a techo, ~1 m de largo (estimado).",
+    "Lado sur: corredor con techo propio. Lado oeste: corredor profundo + persianas/celosía desmontables en el borde + aberturas con cedazo y persianas.",
+    "Siembra árboles de sombra al oeste y suroeste: los pequeños a ~2 m, los grandes al menos a su altura adulta en zona de huracanes."
+   ],
+   "materials": [
+    {
+     "name": "Hilo, estacas, varas de 3 m + cinta, brújula del teléfono",
+     "cost": "~C$200 (estimado)",
+     "life": "Un trazado; se reutiliza en cada casa de trabajadores",
+     "use": "Trazado y una semana de observación del viento antes de excavar"
+    },
+    {
+     "name": "Aleta de bloque de 6\" (~1.1 m × 2.4 m)",
+     "cost": "~33 bloques ≈ C$700–1,200 + mezcla/mano de obra → ~C$2–4 mil por aleta (estimado; bloque C$21–36, COSTS.md)",
+     "life": "Lo que dure la casa",
+     "use": "Junto a ventanas de barlovento; amarrada a viga corona/columnas según ingeniero"
+    },
+    {
+     "name": "Celosía o persiana de madera o bambú",
+     "cost": "Sin precio en Nicaragua todavía (falta estimado)",
+     "life": "5–15 años según especie y tratamiento (estimado)",
+     "use": "Borde del corredor oeste, franja de sol bajo; desmontable antes de huracanes"
+    },
+    {
+     "name": "Plantas de árboles de sombra (locales, que aguanten la sal en la costa)",
+     "cost": "C$50–300 cada una (estimado)",
+     "life": "Décadas",
+     "use": "Al oeste y suroeste de la casa, a distancia segura"
+    },
+    {
+     "name": "Zinc para un corredor de 25 m² al sur/oeste",
+     "cost": "~10–12 láminas × C$380–520 ≈ C$4–6 mil solo láminas (cálculo propio); C$25–50 mil con estructura, postes, zapatas y conectores (estimado)",
+     "life": "20+ años atornillado y con recubrimiento (estimado)",
+     "use": "Sombra para las paredes que el alero corto (por huracán) no cubre"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Casas coloniales en Granada, Nicaragua: la cuadrícula de calles, no el sol, decidió su orientación — por eso se volcaron hacia patios y corredores con sombra. En terreno abierto tú puedes escoger."
+    },
+    {
+     "caption": "Una calle de Granada: las fachadas continuas se dan sombra entre sí y a la calle, así que pocas paredes reciben el sol completo del este u oeste. Una casa sola en el campo no tiene vecino que le dé sombra — esa tarea la hace la orientación."
+    },
+    {
+     "caption": "Primera Casa de Gobierno, Brisbane, Queensland: los corredores envuelven las paredes para que ninguna reciba sol directo — la respuesta tropical para los lados que no puedes girar."
+    },
+    {
+     "caption": "Una casa tradicional de las Islas Caimán: angosta, un cuarto de fondo, aberturas con contraventanas en los dos lados largos para que el alisio cruce cada cuarto."
+    },
+    {
+     "caption": "León, en el Pacífico caliente como Aposentillo: desde arriba ves techos, no paredes — el techo recibe más sol que cualquier superficie, así que la orientación viene después de un buen techo."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "¿Cuál es la mejor orientación para tu casa? (para ambos hemisferios)"
+    },
+    {
+     "t": "Cómo debo orientar mi casa respecto al sol — orientación solar ideal y asoleamiento"
+    },
+    {
+     "t": "Usa la orientación del sol y la dirección de los vientos a tu favor para construir (en portugués)"
+    },
+    {
+     "t": "Cómo refrescar tu casa sin aire acondicionado (ventilación cruzada)"
+    },
+    {
+     "t": "Cómo ubicar una casa en el lote para máxima ventilación natural en Filipinas — parte 1 de 3 (en inglés)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#ecebe4\">\n<rect width=\"360\" height=\"220\" fill=\"none\"/>\n<text x=\"180\" y=\"12\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">12.6°N: eje largo E–O, aletas atrapan el viento del este</text>\n<g stroke=\"#ecebe4\" fill=\"none\"><line x1=\"22\" y1=\"58\" x2=\"22\" y2=\"28\"/><polyline points=\"17,36 22,28 27,36\"/></g><text x=\"22\" y=\"24\" text-anchor=\"middle\">N</text>\n<path d=\"M95 52 Q180 30 265 52\" stroke=\"#d9774a\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"180\" y=\"32\" text-anchor=\"middle\" fill=\"#d9774a\">Sol de junio: norte (may–ago)</text>\n<path d=\"M95 196 Q180 218 265 196\" stroke=\"#d9774a\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"180\" y=\"214\" text-anchor=\"middle\" fill=\"#d9774a\">Sol de diciembre: sur (sep–abr)</text>\n<rect x=\"120\" y=\"80\" width=\"140\" height=\"50\" stroke=\"#ecebe4\" fill=\"none\" stroke-width=\"2\"/>\n<text x=\"190\" y=\"100\" text-anchor=\"middle\">Casa: eje largo E–O</text><text x=\"190\" y=\"112\" text-anchor=\"middle\" font-size=\"8\">un cuarto de fondo, ventanas N + S</text>\n<rect x=\"88\" y=\"74\" width=\"32\" height=\"40\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.12\"/><text x=\"104\" y=\"90\" text-anchor=\"middle\" font-size=\"7\">baño/</text><text x=\"104\" y=\"99\" text-anchor=\"middle\" font-size=\"7\">bodega</text>\n<rect x=\"120\" y=\"130\" width=\"140\" height=\"26\" stroke=\"#6fbf73\" fill=\"#6fbf73\" fill-opacity=\"0.15\" stroke-dasharray=\"3 2\"/><text x=\"190\" y=\"147\" text-anchor=\"middle\" fill=\"#6fbf73\">corredor (techo propio)</text>\n<line x1=\"230\" y1=\"80\" x2=\"230\" y2=\"66\" stroke=\"#ecebe4\" stroke-width=\"3\"/><line x1=\"170\" y1=\"80\" x2=\"170\" y2=\"66\" stroke=\"#ecebe4\" stroke-width=\"3\"/><text x=\"200\" y=\"62\" text-anchor=\"middle\" font-size=\"8\">aletas</text>\n<g stroke=\"#6fbf73\" fill=\"none\" stroke-width=\"2\"><line x1=\"345\" y1=\"70\" x2=\"290\" y2=\"70\"/><polyline points=\"297,65 290,70 297,75\"/><line x1=\"345\" y1=\"96\" x2=\"290\" y2=\"96\"/><polyline points=\"297,91 290,96 297,101\"/></g>\n<text x=\"318\" y=\"62\" text-anchor=\"middle\" fill=\"#6fbf73\">viento E</text>\n<circle cx=\"50\" cy=\"98\" r=\"11\" fill=\"#6fbf73\" fill-opacity=\"0.3\" stroke=\"#6fbf73\"/><circle cx=\"58\" cy=\"128\" r=\"9\" fill=\"#6fbf73\" fill-opacity=\"0.3\" stroke=\"#6fbf73\"/><text x=\"54\" y=\"152\" text-anchor=\"middle\" fill=\"#6fbf73\">árboles O</text>\n<g stroke=\"#d9774a\" stroke-width=\"2\"><line x1=\"76\" y1=\"170\" x2=\"96\" y2=\"150\"/><line x1=\"66\" y1=\"176\" x2=\"86\" y2=\"156\"/></g><text x=\"40\" y=\"190\" fill=\"#d9774a\">sol bajo O: persianas</text>\n<g stroke=\"#d9774a\" stroke-width=\"2\"><line x1=\"300\" y1=\"170\" x2=\"280\" y2=\"150\"/></g><text x=\"292\" y=\"190\" text-anchor=\"middle\" fill=\"#d9774a\">sol bajo E</text>\n<text x=\"338\" y=\"140\" text-anchor=\"middle\" font-size=\"8\">E</text><text x=\"12\" y=\"140\" text-anchor=\"middle\" font-size=\"8\">W</text>\n</svg>"
+  },
+  "pt": {
+   "theme": "Implantação no lote e forma da casa",
+   "title": "Gire a casa antes de concretar: eixo longo leste–oeste, paredes curtas para o sol baixo — e aletas para pegar um vento leste que corre ao longo dela",
+   "hook": "Oi Ricardo, a 12,6°N o sol fica ao sul na estação seca e ao norte do fim de abril a meados de agosto, mas nasce e se põe a menos de 24° do leste e do oeste todos os dias: em junho uma parede leste ou oeste recebe ~3× o sol de uma parede sul (CIBSE). Girar a casa custa C$0 e nunca pode ser feito depois. A armadilha: seu alísio sopra do leste, ao longo de uma casa leste–oeste — então você o pega com aletas, não torcendo a planta.",
+   "segments": [
+    {
+     "title": "A 12,6°N o sol muda de lado — e as paredes leste e oeste levam a pior",
+     "text": "Aposentillo fica a cerca de 12,6°N. Isso coloca o sol onde um construtor do norte não espera:\n\n• O sol do meio-dia fica ao SUL do fim de agosto ao fim de abril (21 dez: 54° acima do horizonte) e ao NORTE do zênite de mais ou menos 24 de abril a 18 de agosto (21 jun: 79°, para o norte). Cálculo próprio de geometria solar.\n• O sol nasce e se põe sempre a ±24° do leste e do oeste (cálculo próprio). As paredes leste e oeste pegam sol toda manhã e toda tarde, com sol baixo que nenhum beiral segura.\n\nA tabela de céu limpo da CIBSE para latitude 10° coloca isso em números (média diária, direta + difusa, somas próprias):\n• 21 de junho: parede leste ou oeste ~166 W/m², parede sul ~54 → as paredes L/O recebem ~3× a parede sul.\n• 4 de dezembro: parede sul ~239, L/O ~146 → na estação seca a parede sul recebe ~1,6× uma parede L/O.\n• Telhado (horizontal): ~318 W/m² em junho, ~263 em dezembro — mais que qualquer parede, todos os meses.\n• Picos (direta + difusa, somas próprias): parede leste ~720–750 W/m² às 8h30, parede oeste o mesmo às 15h30 — o golpe do oeste cai na tarde quente.\n\nDuas conclusões: (1) as paredes voltadas para leste e oeste devem ser CURTAS; (2) o telhado continua sendo o que mais esquenta — a orientação vem depois do telhado da Semana 4 (foil, ventilação). Um limite honesto: numa torre de escritórios de vidro com ar-condicionado em Jacarta, a melhor vs a pior orientação mudou a carga de resfriamento só ~4% (Kamaruddin 2021, cálculo próprio de 7,47 vs 7,80). A orientação rende mais em casas pequenas com paredes e janelas expostas e sem ar — exatamente as casas de R."
+    },
+    {
+     "title": "De graça: gire a casa antes de concretar — eixo longo leste–oeste, lados curtos para leste e oeste",
+     "text": "A orientação é a única melhoria de conforto que custa zero córdobas e que nunca pode ser acrescentada depois.\n\n1. Eixo longo leste–oeste, paredes longas voltadas para norte e sul (ONU-Habitat, zona quente e úmida: 'eixo longo de leste a oeste'; YourHome: reduza as aberturas a leste e oeste, 'recebem o sol mais forte'). Até ~15° de desvio está bem (MSF: um desvio de 'cerca de 15°' pode até reduzir o ganho solar).\n2. Planta estreita: um cômodo de fundo, para que cada cômodo tenha aberturas em dois lados (Architropics: 'pelo menos duas aberturas em cada cômodo… em dois lados diferentes'). Cômodos com ventilação cruzada recebem 30–40% da velocidade do vento de fora; os com aberturas numa só parede, 5–15% (MIL-HDBK-1011/2).\n3. No lado oeste ficam os cômodos de serviço: banheiro, depósito, lavanderia, caixa d'água — um colchão entre o sol da tarde e os quartos.\n4. Janelas sobretudo ao norte e ao sul, sombreadas; pequenas ou com venezianas a leste e oeste.\n5. Antes de cavar, marque com estacas: linhas, bússola do celular, fitas em varas de 3 m nos 4 cantos. Observe às 9h e às 15h durante uma semana. Repita uma vez em maio–junho, quando o sol já passou para o norte.\n\nAtenção: a bússola do celular marca o norte magnético; aqui a diferença é pequena, mas confira com a sombra do meio-dia (conselho próprio).",
+     "roi": {
+      "cost": "C$0 para girar a casa; ~C$200 em linha, varas e fita (estimativa); 2 visitas ao terreno",
+      "result": "As paredes L/O passam de ser as 2 longas para as 2 curtas — em junho recebem ~3× o sol de uma parede sul (CIBSE)",
+      "avoid": "Uma casa que assa toda tarde para sempre: a orientação não se corrige depois da laje",
+      "verdict": "Faça sempre"
+     }
+    },
+    {
+     "title": "O problema do vento: sua brisa vem do leste — ao longo da casa. Resolva com aletas, não girando a casa",
+     "text": "Aqui está a armadilha que ninguém conta. Em Chinandega o vento sopra do LESTE quase o ano todo (WeatherSpark: leste é o mais comum ~12 meses, 70% do tempo no início de janeiro; média do aeroporto no Windfinder: L, 5 nós). Em Bluefields é ENE, ~6 nós (Windfinder). Uma casa leste–oeste deixa essa brisa paralela às paredes longas.\n\nO que diz o manual de ventilação do exército dos EUA (MIL-HDBK-1011/2):\n• Quando sol e vento não coincidem, 'normalmente o sol tem prioridade'. Mantenha o eixo L–O.\n• Com janelas em paredes opostas, o vento oblíquo dá 20–30% mais velocidade média dentro do que o vento de frente.\n• Aletas (paredes curtas que saem ao lado de uma janela) aumentam a velocidade interna em até 15% com ventos oblíquos de 40–60°, e até 100% em cômodos com janelas numa só parede. Aletas do piso ao beiral em edifícios pequenos funcionam com ventos de 20° a 140°.\n• 'Banheiros, armários ou entradas que se projetam' podem servir de aletas.\n• Limite honesto: as aletas somam pouco quando o vento já bate em janelas de paredes opostas; valem a pena quando o vento corre ao longo da parede — o seu caso — e em cômodos que só podem abrir de um lado.\n\nEntão: mantenha o eixo e pegue o vento leste com coisas que você vai construir de qualquer jeito — o bloco de banheiro/depósito que se projeta, uma aleta curta de bloco ou madeira do lado de sotavento de cada janela que recebe o vento, a parede da ponta da varanda. Girar a casa 15–20° sozinho não basta: o vento leste ainda bateria na parede longa quase de raspão, a ~20° (The Skeptic, geometria própria).\n\nCusto: uma aleta de bloco de 1,0–1,2 m e 2,4 m de altura são ~2,6 m² ≈ 33 blocos de 6\" ≈ C$700–1.200 em bloco mais argamassa e mão de obra; ~C$2–4 mil por aleta pronta (estimativa com preços do COSTS). 3–4 aletas por casa ≈ C$6–16 mil (estimativa).",
+     "roi": {
+      "cost": "~C$2–4 mil por aleta de bloco; C$6–16 mil por casa (estimativa); zero se o bloco do banheiro for posicionado para fazer esse trabalho",
+      "result": "Até +15% de velocidade do ar dentro com vento oblíquo (pouco se o vento já bate de frente em janelas opostas); até +100% em cômodos com janelas de um só lado (MIL-HDBK-1011/2)",
+      "avoid": "Ar parado nos quartos enquanto o alísio passa reto ao lado da casa",
+      "verdict": "Faça onde o vento corre ao longo da parede ou o cômodo abre de um lado só"
+     }
+    },
+    {
+     "title": "O erro da casa de praia: uma parede de vidro voltada para o pôr do sol",
+     "text": "Em Aposentillo o mar fica a oeste-sudoeste — a vista, o pôr do sol e o pior sol estão do mesmo lado. O erro clássico: uma sala com uma grande parede de vidro voltada para o mar.\n\nPor que falha: às 15h30 a parede oeste recebe o pico do dia (~720–750 W/m² com céu limpo, direta + difusa, CIBSE, somas próprias), e o sol da tarde a 15–30° de altura entra por baixo de qualquer telhado. Uma varanda de 2,5 m de fundo com a borda do telhado a 2,4 m só sombreia os ~1,4 m de cima da parede com sol a 30°, e ~0,7 m com sol a 15° (cálculo próprio: fundo × tan(altura)).\n\nA correção do The Skeptic (o ponto mais forte de hoje): também não faça o lado oeste cego. Na praia, o vento que refresca as tardes quentes pode ser uma brisa marinha de SO/O — os dados de Chinandega, no interior, não a mostram (estimativa; confira com suas fitas das 14h às 16h). Então o lado oeste/sudoeste leva:\n• uma varanda funda (2,5–3 m) com telhado próprio (lição 2026-12-19);\n• na borda da varanda, venezianas, treliça ou tela de bambu removíveis na faixa do sol baixo, mais plantas;\n• atrás, venezianas ou janelas reguláveis com tela, não vidro fixo. A vista passa através da sombra."
+    },
+    {
+     "title": "Quem faz certo: o litoral do Quênia e Queensland",
+     "text": "• Mombaça (Quênia, quente e úmido, 4°S) — a casa-modelo da ONU-Habitat é orientada para 'aproveitar os ventos dominantes de sudeste e leste', com beirais de 600 mm (no Caribe: beirais ≤45 cm + varanda com telhado próprio), vidro de no máximo 20% de cada fachada, aberturas no forro sempre abertas e peitoris a 600 mm para a brisa passar sobre quem está sentado ou deitado. Kisumu: girada NE–SO 'para captar os ventos dominantes'.\n• Queensland (Austrália, trópico) — varandas em vários lados, treliças na borda da varanda contra o sol baixo, casa elevada para o ar passar por baixo. As regras tropicais do YourHome: beirais ao sul também, 'evite paredes e janelas a oeste se puder', janelas 100% abríveis voltadas para a brisa, e do tipo de abrir ou veneziana para ter área aberta.\n• Árvores como a parede oeste mais barata: numa simulação nos EUA, uma árvore sombreando a parede oeste economizou cerca do dobro da mesma árvore a leste; a vegetação medida baixou a temperatura superficial das paredes cerca de 17 °C (McPherson e Rowntree 1993). Árvores pequenas (~4,5 m) a uns 2 m, grandes (12 m ou mais) a 6 m ou mais (PNNL) — em zona de furacões, mais longe (ver segurança)."
+    }
+   ],
+   "tiers": {
+    "cheap": "Eixo longo L–O (±15°), um cômodo de fundo, janelas a N e S, banheiro/depósito a oeste, uma semana de observação com fitas e bússola, árvores de crescimento rápido a oeste. ~C$0 extra mais árvores (C$50–300 cada, estimativa).",
+    "smart": "Tudo do Barato + varanda ao sul com telhado próprio, aletas de bloco onde o vento corre ao longo da parede (C$6–16 mil, estimativa), aberturas a oeste com venezianas e tela, treliça ou tela de bambu na borda da varanda oeste.",
+    "premium": "Planta em L ou com pátio (próxima lição) envolvendo um pátio sombreado, varanda a S e O, venezianas de madeira reguláveis em todas as paredes, cumeeira ventilada com defletor conforme a lição 2026-12-22 (Pacífico; no Caribe só com engenheiro), árvores grandes transplantadas e escoradas — revisado por engenheiro com juntas sísmicas entre as alas."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Aqui manda o sol: estação seca longa, céu limpo, sol do oeste na tarde quente. Mantenha o eixo L–O e o bloco de serviço a oeste, mas o lote de praia pode ter uma brisa marinha de SO/O à tarde que os dados do interior não mostram — então o lado oeste é um lado sombreado, com tela e venezianas, não uma parede cega. Confira com fitas antes de decidir; só árvores que aguentem sal."
+    },
+    "caribbean": {
+     "why": "Mais nublado e úmido o ano todo, então a diferença de sol entre paredes é menor (CIBSE é céu limpo) e o que mais importa é mover o ar. Ordem de prioridade: ventilação cruzada e aletas → telhado (foil, ventilação) → piso elevado → orientação para desempatar. O alísio ENE traz a chuva com vento: coloque viseiras ou a varanda sobre as aberturas de barlavento, e a saída do ar a sotavento."
+    }
+   },
+   "safety": "Os truques de orientação não devem enfraquecer a casa. (1) Um bloco de banheiro ou depósito que se projeta transforma o retângulo em L ou T, que torce num sismo: ou deixe-o como caixa separada com junta sísmica (afastamento) da casa, ou um engenheiro projeta a ligação — vale o RNC-07 (estimativa do risco; o engenheiro decide). (2) O telhado da varanda é ancorado com seu próprio caminho de cargas, caibro → pilar → sapata (lição 2026-12-19). (3) Treliças, telas de bambu e venezianas viram destroços num furacão: faça-as removíveis ou parafuse-as à estrutura e retire-as quando anunciarem tempestade, sobretudo em La Cruz (Caribe). (4) Árvores: as distâncias do PNNL de 2 m / 6 m são para ventos normais; em zona de furacões plante as árvores grandes a pelo menos sua altura adulta da casa (The Skeptic, estimativa) e mantenha os galhos longe do telhado. Nunca bloqueie uma saída de emergência com uma aleta.",
+   "steps": [
+    "Pegue a planta do terreno e marque o norte verdadeiro (a 12,6°N, do fim de agosto ao fim de abril a sombra do meio-dia de uma vara em pé aponta para o norte).",
+    "Marque o retângulo da casa com linhas: eixo longo leste–oeste (±15°). Fique dentro das linhas às 9h e às 15h.",
+    "Coloque fitas em varas de 3 m nos quatro cantos. Anote a direção do vento às 9h, 13h e 15–16h durante 7 dias. Repita em maio–junho.",
+    "Projete com um cômodo de fundo. Cada quarto com aberturas em dois lados; janelas sobretudo ao norte e ao sul.",
+    "Coloque o bloco de banheiro/depósito/lavanderia a oeste e deixe-o projetar-se do lado do vento como aleta (junta sísmica ou engenheiro).",
+    "Onde o vento corre ao longo da parede, acrescente uma aleta de bloco ou madeira do lado de sotavento de cada janela dessa parede, do piso ao teto, ~1 m de comprimento (estimativa).",
+    "Lado sul: varanda com telhado próprio. Lado oeste: varanda funda + venezianas/treliça removíveis na borda + aberturas com tela e venezianas.",
+    "Plante árvores de sombra a oeste e sudoeste: as pequenas a ~2 m, as grandes a pelo menos sua altura adulta em zona de furacões."
+   ],
+   "materials": [
+    {
+     "name": "Linha, estacas, varas de 3 m + fita, bússola do celular",
+     "cost": "~C$200 (estimativa)",
+     "life": "Uma locação; reutiliza em cada casa de trabalhadores",
+     "use": "Locação e uma semana de observação do vento antes de cavar"
+    },
+    {
+     "name": "Aleta de bloco de 6\" (~1,1 m × 2,4 m)",
+     "cost": "~33 blocos ≈ C$700–1.200 + argamassa/mão de obra → ~C$2–4 mil por aleta (estimativa; bloco C$21–36, COSTS.md)",
+     "life": "A vida da casa",
+     "use": "Junto às janelas de barlavento; amarrada à cinta/pilares conforme o engenheiro"
+    },
+    {
+     "name": "Treliça ou veneziana de madeira ou bambu",
+     "cost": "Sem preço na Nicarágua ainda (falta estimativa)",
+     "life": "5–15 anos conforme espécie e tratamento (estimativa)",
+     "use": "Borda da varanda oeste, faixa de sol baixo; removível antes de furacões"
+    },
+    {
+     "name": "Mudas de árvores de sombra (locais, que aguentem sal no litoral)",
+     "cost": "C$50–300 cada (estimativa)",
+     "life": "Décadas",
+     "use": "A oeste e sudoeste da casa, a distância segura"
+    },
+    {
+     "name": "Zinco para uma varanda de 25 m² ao sul/oeste",
+     "cost": "~10–12 telhas × C$380–520 ≈ C$4–6 mil só as telhas (cálculo próprio); C$25–50 mil com estrutura, pilares, sapatas e conectores (estimativa)",
+     "life": "20+ anos parafusado e com revestimento (estimativa)",
+     "use": "Sombra para as paredes que o beiral curto (por furacão) não cobre"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Casas coloniais em Granada, Nicarágua: a malha de ruas, não o sol, decidiu a orientação — por isso se voltaram para pátios e corredores sombreados. Em terreno aberto você pode escolher."
+    },
+    {
+     "caption": "Uma rua de Granada: as fachadas contínuas fazem sombra umas nas outras e na rua, então poucas paredes recebem o sol pleno de leste ou oeste. Uma casa sozinha no campo não tem vizinho que a sombreie — esse trabalho é da orientação."
+    },
+    {
+     "caption": "Primeira Casa do Governo, Brisbane, Queensland: as varandas envolvem as paredes para que nenhuma receba sol direto — a resposta tropical para os lados que você não pode girar."
+    },
+    {
+     "caption": "Uma casa tradicional das Ilhas Cayman: estreita, um cômodo de fundo, aberturas com venezianas nos dois lados longos para o alísio atravessar cada cômodo."
+    },
+    {
+     "caption": "León, no Pacífico quente como Aposentillo: de cima você vê telhados, não paredes — o telhado recebe mais sol que qualquer superfície, então a orientação vem depois de um bom telhado."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Qual é a melhor orientação para a sua casa? (para os dois hemisférios) (em espanhol)"
+    },
+    {
+     "t": "Como orientar a casa em relação ao sol — orientação solar ideal (em espanhol)"
+    },
+    {
+     "t": "Use a orientação do sol e a direção dos ventos ao seu favor para construir"
+    },
+    {
+     "t": "Como refrescar a casa sem ar-condicionado — ventilação cruzada (em espanhol)"
+    },
+    {
+     "t": "Como posicionar uma casa no lote para máxima ventilação natural nas Filipinas — parte 1 de 3 (em inglês)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#ecebe4\">\n<rect width=\"360\" height=\"220\" fill=\"none\"/>\n<text x=\"180\" y=\"12\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">12,6°N: eixo longo L–O, aletas pegam o vento leste</text>\n<g stroke=\"#ecebe4\" fill=\"none\"><line x1=\"22\" y1=\"58\" x2=\"22\" y2=\"28\"/><polyline points=\"17,36 22,28 27,36\"/></g><text x=\"22\" y=\"24\" text-anchor=\"middle\">N</text>\n<path d=\"M95 52 Q180 30 265 52\" stroke=\"#d9774a\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"180\" y=\"32\" text-anchor=\"middle\" fill=\"#d9774a\">Sol de junho: norte (mai–ago)</text>\n<path d=\"M95 196 Q180 218 265 196\" stroke=\"#d9774a\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"180\" y=\"214\" text-anchor=\"middle\" fill=\"#d9774a\">Sol de dezembro: sul (set–abr)</text>\n<rect x=\"120\" y=\"80\" width=\"140\" height=\"50\" stroke=\"#ecebe4\" fill=\"none\" stroke-width=\"2\"/>\n<text x=\"190\" y=\"100\" text-anchor=\"middle\">Casa: eixo longo L–O</text><text x=\"190\" y=\"112\" text-anchor=\"middle\" font-size=\"8\">um cômodo de fundo, janelas N + S</text>\n<rect x=\"88\" y=\"74\" width=\"32\" height=\"40\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.12\"/><text x=\"104\" y=\"90\" text-anchor=\"middle\" font-size=\"7\">banho/</text><text x=\"104\" y=\"99\" text-anchor=\"middle\" font-size=\"7\">depósito</text>\n<rect x=\"120\" y=\"130\" width=\"140\" height=\"26\" stroke=\"#6fbf73\" fill=\"#6fbf73\" fill-opacity=\"0.15\" stroke-dasharray=\"3 2\"/><text x=\"190\" y=\"147\" text-anchor=\"middle\" fill=\"#6fbf73\">varanda (telhado próprio)</text>\n<line x1=\"230\" y1=\"80\" x2=\"230\" y2=\"66\" stroke=\"#ecebe4\" stroke-width=\"3\"/><line x1=\"170\" y1=\"80\" x2=\"170\" y2=\"66\" stroke=\"#ecebe4\" stroke-width=\"3\"/><text x=\"200\" y=\"62\" text-anchor=\"middle\" font-size=\"8\">aletas</text>\n<g stroke=\"#6fbf73\" fill=\"none\" stroke-width=\"2\"><line x1=\"345\" y1=\"70\" x2=\"290\" y2=\"70\"/><polyline points=\"297,65 290,70 297,75\"/><line x1=\"345\" y1=\"96\" x2=\"290\" y2=\"96\"/><polyline points=\"297,91 290,96 297,101\"/></g>\n<text x=\"318\" y=\"62\" text-anchor=\"middle\" fill=\"#6fbf73\">vento L</text>\n<circle cx=\"50\" cy=\"98\" r=\"11\" fill=\"#6fbf73\" fill-opacity=\"0.3\" stroke=\"#6fbf73\"/><circle cx=\"58\" cy=\"128\" r=\"9\" fill=\"#6fbf73\" fill-opacity=\"0.3\" stroke=\"#6fbf73\"/><text x=\"54\" y=\"152\" text-anchor=\"middle\" fill=\"#6fbf73\">árvores O</text>\n<g stroke=\"#d9774a\" stroke-width=\"2\"><line x1=\"76\" y1=\"170\" x2=\"96\" y2=\"150\"/><line x1=\"66\" y1=\"176\" x2=\"86\" y2=\"156\"/></g><text x=\"40\" y=\"190\" fill=\"#d9774a\">sol baixo O: venezianas</text>\n<g stroke=\"#d9774a\" stroke-width=\"2\"><line x1=\"300\" y1=\"170\" x2=\"280\" y2=\"150\"/></g><text x=\"292\" y=\"190\" text-anchor=\"middle\" fill=\"#d9774a\">sol baixo L</text>\n<text x=\"338\" y=\"140\" text-anchor=\"middle\" font-size=\"8\">E</text><text x=\"12\" y=\"140\" text-anchor=\"middle\" font-size=\"8\">W</text>\n</svg>"
+  }
+ }
+}

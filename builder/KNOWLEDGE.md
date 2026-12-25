@@ -110,6 +110,12 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 ## Earth, block & seismic
 
 ## Layout & house form
+- Sun geometry at the sites (own math, 2026-12-25): at 12.6°N the noon sun is south from ~18 Aug to ~24 Apr (21 Dec altitude 54°) and north of the zenith ~24 Apr–18 Aug (21 Jun 79° to the north); sunrise/sunset azimuth stays within ±24° of due E/W. Shade projection for an opening 1.5 m below the eave: ~1.1 m on the south at December noon, ~0.3 m on the north at June noon (1.5/tan α).
+- Clear-sky irradiance at 10° latitude (CIBSE Guide A Table 2.33(b), J K Page; daily mean W/m², beam+diffuse, own sums): 21 Jun E/W ~166, S ~54, NE/NW ~179, horizontal 318; 4 Dec S ~239, E/W ~146, horizontal 263; hourly beam peaks E ~548–565 at 08:30 (beam+diffuse ~720–750), W same at 15:30. → E/W walls ~3× the S wall in June; roof > any wall all year. Clear-sky only: cloudier Caribbean narrows the gaps. [cibse.org latitude-10.pdf]
+- Orientation rules, hot-humid: long axis E–W (UN-Habitat Kenya guide); minimise E/W openings, 'avoid west-facing walls and windows', south eaves too in the tropics, 100% openable windows to breezes (YourHome); ~15° deviation acceptable (MSF 2024). Orientation's effect is small in sealed AC glass towers (Jakarta office: 7.47 vs 7.80, ~4%, Kamaruddin 2021) — it pays in small, exposed, naturally ventilated houses (our judgement). [yourhome.gov.au; unhabitat.org gh057e; msf.org; journal.itera.ac.id]
+- Wind vs sun (MIL-HDBK-1011/2): 'solar considerations usually take precedence'; opposite-wall windows: oblique wind gives 20–30% higher mean indoor speed than perpendicular; adjacent-wall windows: perpendicular better by 10–20%; cross-ventilated rooms 30–40% of free wind, single-sided 5–15%; inlets set the airflow pattern, outlets matter little. Wing walls: little gain in opposite-wall cross-vent rooms unless wind is oblique; up to +15% at 40–60° oblique wind, up to +100% in single-sided rooms, full-height ones work for 20–140° incidence; projecting bathrooms/closets/entrances can act as wing walls. [ufgscriteria.tpub.com 3_440_060050/56/57/58]
+- Site winds: Chinandega prevailing E ~12 months (70% in early Jan), mean hourly speed 15.7 km/h Jan → 10.3 Oct, windy season 4 Dec–27 Mar (WeatherSpark, MERRA-2); Chinandega Airport annual E 5 kt (Windfinder 2011–2026); Bluefields annual ENE 6 kt (Windfinder 2009–2026). An E–W house has the trade wind along its long axis → catch it with wing walls / projecting service blocks. Beach sea breeze at Aposentillo unmeasured (Skeptic: may be SW/W in the afternoon). [weatherspark.com; windfinder.com]
+- Trees: a west-wall tree saved ~2× the energy of the same tree on the east (US simulation); vegetation lowered measured wall surface temperatures ~17 °C; landscape cooling savings 10–50% (McPherson & Rowntree 1993). Planting distance 7 ft for a 15-ft tree, ≥20 ft for 40-ft+ trees (PNNL); in hurricane zones we use ≥ mature height (Skeptic, estimate). [fs.usda.gov psw_1993_mcpherson002; basc.pnnl.gov]
 
 ## Finishes
 - Exterior finish service life (USDA FPL, Knaebe 2013): paint 7+ yrs, solid stain 3–7, semitransparent stain 3–8, clear varnish 1–2 yrs in full sun, water-repellent preservative 1–2, water repellent 6–12 months. UV absorbers may only double a clear finish's life; pigments greatly extend mildewcide life. Plain linseed oil excludes 0% of moisture (AH 647 table). [FPL FinishLine; UC ANR ch. 15]
@@ -173,6 +179,7 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 ## Regional techniques (by country)
 | Country / region | Technique | Why it works | Fit for Nicaragua |
 |---|---|---|---|
+| Kenya coast (UN-Habitat, Mombasa 4°S) | House turned to SE/E prevailing winds, 600 mm overhangs, glazing ≤20% of each elevation, permanently open ceiling vents, sills at 600 mm | Breeze crosses at body height; shade on walls and openings | Build — worker houses on both sites (with hurricane-short eaves + separate corredor roof on the Caribbean) |
 | Honduras / Guatemala (ROCAP/AID, 1980s) | Roofed air-drying pile on 35 cm piers, 60 cm grid, 13 cm vertical air channels | Ventilation from below and through the pile; zinc roof blocks sun and rain → less warp, stain and end splits | Build — the Pacific site; Caribbean only for pre-drying |
 | Puerto Rico (USDA / UPR Mayagüez) | Small solar kiln sized 1 ft² collector per 10 bf | Sun heat + fans dry beyond what humid air allows | Adapt — Pacific first; Caribbean needs more collector/fans |
 | Australia (tropical Qld) | Specify timber by durability class (AS 5604), heartwood only | Turns "good wood" into a number of years per exposure | Build — use the class table when choosing species per job |
@@ -207,6 +214,10 @@ Keep it organized by section. Merge duplicates, sharpen wording, and promote thi
 | El Salvador (EERI, post-2001) / Latin America (EcoSur MCR) | 'Techo livianito': micro-concrete tile (~29 kg/m²) on C-purlins welded to pins in the top bond beam, 30% pitch; ~650 MCR producers in 14 countries, ~25 M m² by 2001 | Tile look at ~⅓ the weight of mud-set clay; roof tied to a ring beam | Adapt — Pacific worker houses/corredor after a pilot roof; Skip on the Caribbean (debris) |
 
 ## Open questions to research next
+- Hourly wind direction at a beach spot near Aposentillo (sea breeze onset, direction, speed) — inland Chinandega data show only E.
+- Seismic rules (RNC-07) for L/T plans and projecting blocks: when is a seismic joint required, and how wide?
+- Courtyard width-to-height ratio that keeps a patio shaded yet ventilated at 12°N (next lesson).
+- Nicaraguan price of timber louvres/persianas, celosía and bamboo screens.
 - Which RNC-07 wind zone and design wind speed apply to Aposentillo and to inland La Cruz de Río Grande? Does RNC-07 update the 1983 table (40/70 kg/m²)?
 - Nicaraguan price of hurricane straps (flejes/conectores Simpson or local bent strap) and roofing self-drilling screws per 100.
 - Nicaraguan price of teja de barro (tejares La Paz Centro / Sébaco), of Ternium Teja Española sheet and of MCR tiles; is anyone producing MCR in Nicaragua now?
