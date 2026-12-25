@@ -1,0 +1,741 @@
+{
+ "date": "2026-12-25",
+ "hook": "Hey R, yearlings drinking clean well water from a trough gained 23% more than yearlings walking into the pond to drink (Alberta, 3–6 years) — fence the jagüey at Aposentillo and pipe the weaners first. Also: shade in a hot pen didn't add a kilo to zebu-cross bulls but cut feed per kg gained ~8%, and corn silage cost halved (R$238 → 117/t) just by doubling yield per hectare.",
+ "prep": [
+  {
+   "topic": "Namibia (4) — rangeland/livestock programme results: cattle weight, offtake or calving after improved grazing or water points (EN)",
+   "why": "Namibia still has only 4 papers; dry savanna with long dry season = closest match to Aposentillo among the rangeland regions.",
+   "found": "Candidates found by search (not opened): UNAM repository thesis 7743b50e and the MCC Namibia livestock final evaluation brief.",
+   "next": "Keep kg weaned or offtake %, calving %, grazing/water change, cost per head or per ha.",
+   "sources": [
+    {
+     "t": "UNAM repository 7743b50e (candidate)",
+     "u": "https://repository.unam.edu.na/server/api/core/bitstreams/7743b50e-274c-448e-a7fe-774a59de2395/content"
+    },
+    {
+     "t": "MCC Namibia livestock evaluation brief (candidate)",
+     "u": "https://mcc.gov/resources/doc/evalbrief-080420-nam-livestock"
+    }
+   ]
+  },
+  {
+   "topic": "Central America (ES) — dry-season milk from fodder banks or silage in dual-purpose cows, Costa Rica: litres and cost per litre",
+   "why": "Directly R's Pacific dry season and dairy plans; today's silage paper gave cost per tonne — next step is cost per litre.",
+   "found": "Candidates found by search (not opened): UNA Costa Rica repository f8ecced1 and core.ac.uk 132632528.",
+   "next": "Keep L/cow/day with vs without, kg DM fed, cost per extra litre, breed.",
+   "sources": [
+    {
+     "t": "UNA Costa Rica f8ecced1 (candidate)",
+     "u": "https://repositorio.una.ac.cr/bitstreams/f8ecced1-b308-4814-b28d-faa02dd56bd5/download"
+    },
+    {
+     "t": "core.ac.uk 132632528 (candidate)",
+     "u": "https://core.ac.uk/download/132632528.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Montana (3) — replacement heifer development: feed cost vs pregnancy rate of low- vs high-input rearing (EN)",
+   "why": "Montana is under-covered; follows yesterday's heifer finding (63.5 vs 33.5% calved) with the cost side.",
+   "found": "Candidates found by search (not opened): MSU ScholarWorks 'Replacement heifer development alternatives: food costs and expected reproductive performance' (item 4a8b99b1) and MSU bitstream 55036fac.",
+   "next": "Keep target weight % of mature, pregnancy %, feed cost per heifer and per pregnant heifer.",
+   "sources": [
+    {
+     "t": "MSU ScholarWorks 4a8b99b1 (candidate)",
+     "u": "https://scholarworks.montana.edu/items/4a8b99b1-dfb2-4adb-863f-544dd091dfa4/full"
+    },
+    {
+     "t": "MSU bitstream 55036fac (candidate)",
+     "u": "https://scholarworks.montana.edu/bitstreams/55036fac-c8ce-4292-8fe7-1cd612b99cfd/download"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Effects of water quality on cattle performance",
+   "authors": "Willms WD, Kenzie OR, McAllister TA, Colwell D, Veira D, Wilmshurst JF, Entz T, Olson ME",
+   "year": 2002,
+   "journal": "Journal of Range Management 55(5):452–460",
+   "lang": "en",
+   "url": "https://repository.arizona.edu/handle/10150/643683?show=full",
+   "open_access": false,
+   "region": "Cold-climate rangeland – Alberta & British Columbia (Canada)",
+   "climate": "cold",
+   "topic": "water (clean trough water vs direct pond access)",
+   "finding": "At 4 pond sites in Alberta and British Columbia, three paddocks around each pond (10 Hereford yearlings or cow-calf pairs each) got clean water in a trough (well, river or pond), pond water pumped to a trough, or direct pond access; repeated 3–6 years per site. Yearling heifers on clean water gained 23% more than those drinking straight from the pond (P=0.045) and 20% more than pond water pumped to a trough (P=0.076). Calves of cows on clean water gained 9% more than pond-direct (P<0.10); cow weight and backfat did not change. Cattle refused water with 0.005% fresh manure when clean water was offered, and clean-water cattle grazed more and rested less. Abstract only read (full text not reached): no water-quality numbers, ADG in kg or costs.",
+   "simple": "Yearlings drinking clean trough water gained 23% more than yearlings walking into the pond to drink; calves gained 9% more. Just pumping the same pond water into a trough helped little. Cattle refuse water with even a trace of manure.",
+   "analogy": "Like a crew that drinks from a muddy ditch: they don't stop working, they just drink less, eat less and do less.",
+   "chart": {
+    "type": "bars",
+    "title": "Extra weight gain with clean trough water vs direct pond access (%)",
+    "labels": [
+     "Yearling heifers",
+     "Calves (cows on clean water)",
+     "Cows (weight)"
+    ],
+    "values": [
+     23,
+     9,
+     0
+    ],
+    "unit": "% more gain",
+    "highlight": 0,
+    "note": "Willms et al. 2002, abstract (P=0.045; P<0.10; NS)"
+   },
+   "apply": {
+    "finca": "Aposentillo dry season: fence the jagüey and give clean well water in a trough to weaners and young stock first — they are where the 23% came from. La Cruz: lower priority, water is plentiful and less fouled.",
+    "dairy": "Dirty water = less intake = less milk: clean troughs near the milking shed are part of milk quality too.",
+    "broker": "A farm with a well + troughs is worth more than one with only ponds — ask for it when valuing land.",
+    "msc": "Abstract only; Hereford in cool rangeland; calf P<0.10."
+   },
+   "links": [
+    "Agrees with Bica 2021 (trough vs pond ~+0.10 kg/day) — now 2 papers say the same direction.",
+    "Fits the sulfate papers (Montana): water quality, not only quantity, decides gain."
+   ],
+   "quiz": [
+    {
+     "q": "Yearlings on clean trough water vs drinking straight from the pond?",
+     "options": [
+      "Same gain",
+      "+23% gain",
+      "+80% gain"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Did pumping pond water into a trough give the full benefit?",
+     "options": [
+      "Yes",
+      "No — clean water beat pumped pond water by 20%",
+      "It was worse than the pond"
+     ],
+     "a": 1
+    },
+    {
+     "q": "If weaners gain 0.45 kg/day on the pond (estimate), +23% over 150 dry days ≈ how many extra kg per head?",
+     "options": [
+      "~3 kg",
+      "~15 kg",
+      "~60 kg"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Clean water in a trough (well/river) instead of cattle walking into the pond",
+    "result": "+23% gain in yearlings (P=0.045), +9% in calves (P<0.10); cows no change",
+    "cost": "Not reported. Estimate for Nicaragua: fence the pond + solar pump + 2 troughs ≈ US$1,500–3,000 per water point (estimate); 50 weaners × ~15 kg extra × ~US$2.2/kg live (estimate) ≈ US$1,650 per dry season",
+    "confidence": "medium — replicated 3–6 years at 4 sites, but abstract only, P<0.10 for calves, Hereford in cool climate"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: ponds shrink and foul late in the dry season — the effect may be bigger there. Start with weaners/young stock on well water in troughs. La Cruz: less need."
+   },
+   "evidence": "B",
+   "caveat": "Hereford on cool Canadian rangeland, 10 head per paddock; calf result only P<0.10 and we read the abstract only. Zebu crosses may be less fussy — but hot, muddy dry-season ponds could make the effect bigger.",
+   "transfer": "medium",
+   "trial": "Aposentillo dry season: 2 groups of 15 weaners, one on fenced pond + well water in a trough, one drinking from the pond; weigh 0/60/120 d; cost the fence, pump and trough."
+  },
+  {
+   "title": "Efecto de sombra en el corral de engorda en la respuesta productiva de toretes en finalización de la época calurosa",
+   "authors": "Barajas Cruz R, Cervantes Pacheco BJ, Espino García MA, Flores Aguirre LR, Aguirre Ortega J, Martínez González S, García DE",
+   "year": 2010,
+   "journal": "Zootecnia Tropical 28(4):513–520",
+   "lang": "es",
+   "url": "https://ve.scielo.org/pdf/zt/v28n4/art08.pdf",
+   "open_access": true,
+   "region": "Mexico – Sinaloa (Culiacán, dry-hot Pacific coast)",
+   "climate": "semi-arid",
+   "topic": "heat stress & shade (pen shade for finishing bulls)",
+   "finding": "60 finishing bulls (~75% Bos indicus, 403 kg) in Culiacán, June–July 2004 (50 days, mean 29.6 °C, max mean 36.7 °C), 5 per pen, 6 pens per treatment, ad-lib finishing ration: earthen pens with no shade vs a central metal roof at 3.6 m giving 3 m² of shade per head (Table 2). ADG was the same (1.090 vs 1.108 kg/d, P=0.46), as were final weight (457.8 vs 458.8 kg) and carcass (281.4 vs 282.1 kg), but shaded bulls ate 6.3% less dry matter (8.93 vs 8.37 kg/d, P=0.07) and needed 7.9% less feed per kg gained (8.25 vs 7.59, P=0.10). Air at 14:00 was ~0.9 °C cooler under the roof. No costs reported.",
+   "simple": "Shaded zebu-cross bulls gained the same 1.1 kg/day as bulls in the sun, but ate 6% less feed doing it (8.4 vs 8.9 kg/day) — about 8% less feed per kg gained. Weak statistics (P=0.07–0.10), 50 days.",
+   "analogy": "Like a truck parked in the shade: same trip, but the engine burns less fuel just keeping cool.",
+   "chart": {
+    "type": "bars",
+    "title": "Feed per kg gained: sun vs 3 m² roof shade per bull (kg DM/kg)",
+    "labels": [
+     "No shade",
+     "Shade 3 m²/head"
+    ],
+    "values": [
+     8.25,
+     7.59
+    ],
+    "unit": "kg feed / kg gain",
+    "highlight": 1,
+    "note": "Barajas Cruz et al. 2010, Table 2 (P=0.10); ADG 1.090 vs 1.108 kg/d, P=0.46"
+   },
+   "apply": {
+    "finca": "Aposentillo: if you ever pen steers or bulls on bought feed in the hot months, put a roof (3 m²/head) over part of the pen before you buy the first ton — it pays in feed, not in kilos.",
+    "dairy": "For pure zebu bulls the gain didn't move; for Holstein/Brown Swiss crosses the payoff should be bigger (milk) — shade those first.",
+    "broker": "",
+    "msc": "6 pens/treatment, 50 days, P 0.07–0.10; no cost data."
+   },
+   "links": [
+    "Agrees with Nelore on pasture (no gain from shade in dry heat) — zebu keeps gaining in the sun; the saving shows up as feed, not kilos.",
+    "Clashes in size with Rodrigues 2010 dairy (+2.33 kg milk with fans + spray): shade pays most in milking cows, least in zebu beef."
+   ],
+   "quiz": [
+    {
+     "q": "Shade in the pen for ~75% zebu finishing bulls: ADG?",
+     "options": [
+      "+30%",
+      "Same (1.09 vs 1.11 kg/d)",
+      "−20%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where did the shade pay?",
+     "options": [
+      "Feed: ~6% less intake, ~8% less feed per kg",
+      "Carcass weight",
+      "Nowhere"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Saving 0.56 kg feed/day × 100 bulls × 60 days at US$0.30/kg (estimate) ≈?",
+     "options": [
+      "~US$100",
+      "~US$1,000",
+      "~US$10,000"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Metal roof shade, 3 m² per bull, in finishing pens in the hot season",
+    "result": "Same ADG (1.09–1.11 kg/d); −6.3% dry-matter intake (P=0.07); −7.9% feed per kg gain (P=0.10)",
+    "cost": "Not reported. Estimate: zinc roof on posts ≈ US$15–25/m² → US$45–75 per head place (estimate); saves ~0.56 kg feed/day ≈ US$0.17/head/day at US$0.30/kg (estimate) → pays back in ~4–7 batches of 60 days",
+    "confidence": "low-medium — randomized blocks, 6 pens/treatment, 50 days, feed effects only P=0.07–0.10"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo matches the Sinaloa heat; worth it only where animals eat bought feed (pen finishing, milking cows). Pasture zebu: trees, not roofs. La Cruz: less heat load, lower priority."
+   },
+   "evidence": "C",
+   "caveat": "Mostly Bos indicus on a full feedlot ration: gain didn't change, and the feed saving is borderline (P=0.07–0.10) with 6 pens over 50 days. On pasture the real question is grazing time and milk — not tested here.",
+   "transfer": "medium",
+   "trial": "Next penned batch at Aposentillo: half the pens with a 3 m²/head zinc roof; weigh feed offered/refused daily and animals at 0 and 60 d; feed per kg gain shaded vs sun."
+  },
+  {
+   "title": "Viabilidade econômica da silagem de milho irrigado no Norte de Minas Gerais",
+   "authors": "Alves NP, Souza TF, Rodrigues JF, Oliveira VAV, Veloso ALC",
+   "year": 2017,
+   "journal": "Cadernos de Ciências Agrárias 9(2):56–62",
+   "lang": "pt",
+   "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/2975/1806/10543",
+   "open_access": true,
+   "region": "Brazil – semi-arid (Januária, north Minas Gerais)",
+   "climate": "semi-arid",
+   "topic": "drought management (dry-season feed reserve: cost of silage by yield)",
+   "finding": "Farm accounts for 6 ha of irrigated corn silage at Fazenda Santa Inês, Januária (north Minas, semi-arid), four harvests June 2015–Sept 2016. As yield rose 26.7 → 40 → 50 → 61.7 t/ha (fresh), total cost per harvest rose only ~14% (R$38,121 → 43,447, Table 2) so cost per tonne fell R$238 → 172 → 141 → 117 (mean R$167, Table 3). Plugged into another farm's 90-day feedlot budget (2.34 t roughage + 0.54 t concentrate per head, Table 1; arroba R$150, Table 4), the R$238 silage made the feedlot lose R$11.30 per arroba, while the R$117 silage earned +R$31.11/@. Selling silage at R$250/t paid +4.9% to +113%; at R$150/t, −37% to +28%. Case study, no animals measured.",
+   "simple": "Same field, same work: at 27 t/ha corn silage cost R$238 a tonne; at 62 t/ha only R$117 — half. That swing alone turned a feedlot from losing R$11 to earning R$31 per arroba. Yield per hectare is the price of silage.",
+   "analogy": "Like a truck that costs the same to run full or half empty: the cost per sack is set by how full you load it.",
+   "chart": {
+    "type": "bars",
+    "title": "Corn silage cost per tonne by yield (R$/t, fresh)",
+    "labels": [
+     "26.7 t/ha",
+     "40 t/ha",
+     "50 t/ha",
+     "61.7 t/ha"
+    ],
+    "values": [
+     238.25,
+     172.47,
+     140.68,
+     117.42
+    ],
+    "unit": "R$/t",
+    "highlight": 3,
+    "note": "Alves et al. 2017, Table 3 (irrigated, Januária MG, 2015–16)"
+   },
+   "apply": {
+    "finca": "Aposentillo dry-season reserve: don't plant silage on poor ground — put the fertilizer and the best (or irrigable) plot into fewer hectares that yield 45+ t/ha. Count your own t/ha before deciding to make vs buy.",
+    "dairy": "For the milking cows, silage cost per tonne drives cost per litre — get the yield first, then the cows.",
+    "broker": "Land with water for irrigation in Chinandega carries a real premium: it doubles yield per ha and halves feed cost.",
+    "msc": "One farm, not replicated; 2015–16 Brazilian prices; irrigated."
+   },
+   "links": [
+    "Agrees with Jobim 2006 (elephant-grass silage −42% cost/kg DM vs corn): cheap tonnes decide the margin, not the crop name.",
+    "Fits Young 2018 (Texas): bought feed rarely pays in drought — make it cheap or cut demand."
+   ],
+   "quiz": [
+    {
+     "q": "Corn silage at 27 t/ha vs 62 t/ha: cost per tonne?",
+     "options": [
+      "About the same",
+      "R$238 vs R$117 (−51%)",
+      "Higher at high yield"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why does cost per tonne fall so fast with yield?",
+     "options": [
+      "Seed is cheaper",
+      "Most costs per ha are fixed: total cost rose only ~14% while yield rose 131%",
+      "Labour is free"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Decision: your plot gives 25 t/ha and neighbours sell silage cheap. Best move?",
+     "options": [
+      "Make more silage on more land",
+      "Buy, or raise yield (fertilizer/irrigation) on fewer ha before making your own",
+      "Stop feeding in the dry season"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Raise corn-silage yield from ~27 to ~62 t/ha (same farm, irrigated, better management)",
+    "result": "Cost per tonne R$238 → 117 (−51%); feedlot margin −R$11.30 → +R$31.11 per arroba",
+    "cost": "Total cost per harvest only +14% (R$38,121 → 43,447 for 6 ha). Nicaragua: cost per t not measured — estimate it from your own t/ha",
+    "confidence": "low as a cost number (one farm, 2015–16 reais), medium as the rule 'yield sets silage cost'"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Aposentillo: the rule transfers directly — make silage only on plots that yield well (irrigable or best soil), otherwise buy or use cheaper reserves. La Cruz: rain makes harvest hard; bag silage on small plots only."
+   },
+   "evidence": "D",
+   "caveat": "One farm's accounts, nothing replicated; yields above ~50 t/ha needed irrigation (wells in Aposentillo's dry season cost money) and the feedlot budget was another farm's at Brazilian arroba prices.",
+   "transfer": "high",
+   "trial": "Next silage crop at Aposentillo: weigh 10 sample plots of 10 m² at harvest → your real t/ha; total all costs (seed, fertilizer, machine hours, plastic) → your cost per tonne vs the price to buy."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, las novillas que tomaban agua limpia de pozo en bebedero ganaron 23% más que las que entraban a la laguna a beber (Alberta, 3–6 años) — cerca el jagüey de Aposentillo y pon bebedero primero a los destetes. Además: la sombra en un corral caliente no le sumó un kilo a toretes cruce cebú pero bajó ~8% el alimento por kg ganado, y el ensilaje de maíz bajó a la mitad (R$238 → 117/t) solo con duplicar el rendimiento por hectárea.",
+   "papers": [
+    {
+     "finding": "En 4 sitios con laguna en Alberta y Columbia Británica, tres potreros alrededor de cada laguna (10 novillas Hereford de un año o 10 pares vaca-ternero cada uno) recibieron agua limpia en bebedero (pozo, río o laguna), agua de la laguna bombeada a bebedero, o acceso directo a la laguna; repetido 3–6 años por sitio. Las novillas con agua limpia ganaron 23% más que las que tomaban directo de la laguna (P=0,045) y 20% más que con agua de laguna bombeada (P=0,076). Los terneros de vacas con agua limpia ganaron 9% más (P<0,10); el peso y la grasa de las vacas no cambiaron. El ganado rechazó agua con 0,005% de estiércol fresco cuando tenía agua limpia, y el de agua limpia pastoreó más y descansó menos. Solo se leyó el resumen: sin datos de calidad de agua, GDP en kg ni costos.",
+     "simple": "Las novillas que tomaban agua limpia en bebedero ganaron 23% más que las que entraban a la laguna a beber; los terneros, 9% más. Solo bombear la misma agua de laguna al bebedero ayudó poco. El ganado rechaza agua con apenas una pizca de estiércol.",
+     "analogy": "Como una cuadrilla que toma agua de una zanja sucia: no deja de trabajar, pero toma menos, come menos y rinde menos.",
+     "chart": {
+      "title": "Ganancia extra con agua limpia en bebedero vs acceso directo a la laguna (%)",
+      "labels": [
+       "Novillas de un año",
+       "Terneros (vacas con agua limpia)",
+       "Vacas (peso)"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo en la seca: cerca el jagüey y da agua limpia de pozo en bebedero primero a destetes y ganado joven — de ahí salió el 23%. La Cruz: menos prioridad, hay agua de sobra y menos sucia.",
+      "dairy": "Agua sucia = toman menos = menos leche: bebederos limpios cerca del ordeño también son calidad de leche.",
+      "broker": "Una finca con pozo + bebederos vale más que una solo con lagunas — pregúntalo al valorar tierra.",
+      "msc": "Solo resumen; Hereford en pastizal frío; terneros P<0,10."
+     },
+     "links": [
+      "Coincide con Bica 2021 (bebedero vs laguna ~+0,10 kg/día) — ya son 2 papers en la misma dirección.",
+      "Encaja con los papers de sulfato (Montana): la calidad del agua, no solo la cantidad, decide la ganancia."
+     ],
+     "quiz": [
+      {
+       "q": "Novillas con agua limpia en bebedero vs tomando directo de la laguna?",
+       "options": [
+        "Igual ganancia",
+        "+23% de ganancia",
+        "+80% de ganancia"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Bombear el agua de la laguna al bebedero dio todo el beneficio?",
+       "options": [
+        "Sí",
+        "No — el agua limpia superó a la de laguna bombeada en 20%",
+        "Fue peor que la laguna"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Si los destetes ganan 0,45 kg/día en la laguna (estimado), +23% en 150 días de seca ≈ ¿cuántos kg extra por cabeza?",
+       "options": [
+        "~3 kg",
+        "~15 kg",
+        "~60 kg"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Agua limpia en bebedero (pozo/río) en vez de que el ganado entre a la laguna",
+      "result": "+23% de ganancia en novillas (P=0,045), +9% en terneros (P<0,10); vacas sin cambio",
+      "cost": "No reportado. Estimado para Nicaragua: cercar la laguna + bomba solar + 2 bebederos ≈ US$1.500–3.000 por punto de agua (estimado); 50 destetes × ~15 kg extra × ~US$2,2/kg en pie (estimado) ≈ US$1.650 por seca",
+      "confidence": "media — repetido 3–6 años en 4 sitios, pero solo resumen, P<0,10 en terneros, Hereford en clima frío"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: las lagunas se achican y ensucian al final de la seca — el efecto puede ser mayor ahí. Empieza con destetes/ganado joven con agua de pozo en bebedero. La Cruz: menos necesidad."
+     },
+     "caveat": "Hereford en pastizal frío de Canadá, 10 cabezas por potrero; terneros solo P<0,10 y leímos solo el resumen. Los cruces cebú pueden ser menos exigentes — pero lagunas calientes y fangosas en la seca podrían agrandar el efecto.",
+     "trial": "Seca en Aposentillo: 2 grupos de 15 destetes, uno con laguna cercada + agua de pozo en bebedero, otro tomando de la laguna; pesar a 0/60/120 d; costear cerca, bomba y bebedero."
+    },
+    {
+     "finding": "60 toretes en finalización (~75% Bos indicus, 403 kg) en Culiacán, junio–julio 2004 (50 días, media 29,6 °C, máxima media 36,7 °C), 5 por corral, 6 corrales por tratamiento, ración de finalización a voluntad: corrales de tierra sin sombra vs techo metálico central a 3,6 m con 3 m² de sombra por cabeza (Cuadro 2). La GDP fue igual (1,090 vs 1,108 kg/d, P=0,46), igual el peso final (457,8 vs 458,8 kg) y la canal (281,4 vs 282,1 kg), pero los toretes con sombra comieron 6,3% menos materia seca (8,93 vs 8,37 kg/d, P=0,07) y necesitaron 7,9% menos alimento por kg ganado (8,25 vs 7,59, P=0,10). A las 14:00 el aire estaba ~0,9 °C más fresco bajo el techo. Sin costos.",
+     "simple": "Los toretes cruce cebú con sombra ganaron lo mismo, 1,1 kg/día, que los del sol, pero comieron 6% menos (8,4 vs 8,9 kg/día) — unos 8% menos alimento por kg ganado. Estadística débil (P=0,07–0,10), 50 días.",
+     "analogy": "Como un camión parqueado a la sombra: el mismo viaje, pero el motor quema menos combustible solo en enfriarse.",
+     "chart": {
+      "title": "Alimento por kg ganado: sol vs techo de 3 m² por torete (kg MS/kg)",
+      "labels": [
+       "Sin sombra",
+       "Sombra 3 m²/cabeza"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: si alguna vez encierras novillos o toretes con alimento comprado en los meses calientes, techa parte del corral (3 m²/cabeza) antes de comprar la primera tonelada — se paga en alimento, no en kilos.",
+      "dairy": "En toretes cebú puros la ganancia no se movió; en cruces Holstein/Pardo Suizo el beneficio debería ser mayor (leche) — dales sombra primero a esas.",
+      "broker": "",
+      "msc": "6 corrales/tratamiento, 50 días, P 0,07–0,10; sin datos de costo."
+     },
+     "links": [
+      "Coincide con Nelore en pastoreo (sin ganancia por sombra en calor seco) — el cebú sigue ganando al sol; el ahorro aparece en alimento, no en kilos.",
+      "Choca en tamaño con Rodrigues 2010 lechería (+2,33 kg leche con ventiladores + aspersión): la sombra paga más en vacas en ordeño, menos en cebú de carne."
+     ],
+     "quiz": [
+      {
+       "q": "Sombra en el corral para toretes ~75% cebú en finalización: ¿GDP?",
+       "options": [
+        "+30%",
+        "Igual (1,09 vs 1,11 kg/d)",
+        "−20%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Dónde pagó la sombra?",
+       "options": [
+        "Alimento: ~6% menos consumo, ~8% menos alimento por kg",
+        "Peso de canal",
+        "En ningún lado"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Ahorrar 0,56 kg de alimento/día × 100 toretes × 60 días a US$0,30/kg (estimado) ≈ ?",
+       "options": [
+        "~US$100",
+        "~US$1.000",
+        "~US$10.000"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Techo metálico, 3 m² por torete, en corrales de finalización en época caliente",
+      "result": "Igual GDP (1,09–1,11 kg/d); −6,3% consumo de materia seca (P=0,07); −7,9% alimento por kg ganado (P=0,10)",
+      "cost": "No reportado. Estimado: techo de zinc sobre postes ≈ US$15–25/m² → US$45–75 por plaza (estimado); ahorra ~0,56 kg alimento/día ≈ US$0,17/cabeza/día a US$0,30/kg (estimado) → se paga en ~4–7 lotes de 60 días",
+      "confidence": "baja-media — bloques al azar, 6 corrales/tratamiento, 50 días, efectos en alimento solo P=0,07–0,10"
+     },
+     "nicaragua": {
+      "why": "Aposentillo tiene el calor de Sinaloa; vale solo donde los animales comen alimento comprado (engorde en corral, vacas en ordeño). Cebú en potrero: árboles, no techos. La Cruz: menos carga de calor, menor prioridad."
+     },
+     "caveat": "Mayormente Bos indicus con ración de corral completa: la ganancia no cambió y el ahorro de alimento es límite (P=0,07–0,10) con 6 corrales en 50 días. En potrero la pregunta real es tiempo de pastoreo y leche — no se probó aquí.",
+     "trial": "Próximo lote encerrado en Aposentillo: la mitad de los corrales con techo de zinc de 3 m²/cabeza; pesar alimento ofrecido/rechazado a diario y animales a 0 y 60 d; alimento por kg ganado sombra vs sol."
+    },
+    {
+     "finding": "Cuentas de una finca con 6 ha de ensilaje de maíz bajo riego en Fazenda Santa Inês, Januária (norte de Minas, semiárido), cuatro cosechas de junio 2015 a septiembre 2016. Al subir el rendimiento 26,7 → 40 → 50 → 61,7 t/ha (verde), el costo total por cosecha subió solo ~14% (R$38.121 → 43.447, Tabla 2) y el costo por tonelada bajó R$238 → 172 → 141 → 117 (media R$167, Tabla 3). Metido en el presupuesto de engorde de 90 días de otra finca (2,34 t de voluminoso + 0,54 t de concentrado por cabeza, Tabla 1; arroba a R$150, Tabla 4), el ensilaje de R$238 hizo perder R$11,30 por arroba, y el de R$117 ganó +R$31,11/@. Vender ensilaje a R$250/t dio +4,9% a +113%; a R$150/t, −37% a +28%. Estudio de caso, sin animales medidos.",
+     "simple": "Mismo campo, mismo trabajo: a 27 t/ha el ensilaje de maíz costó R$238 la tonelada; a 62 t/ha solo R$117 — la mitad. Ese cambio solo pasó un engorde de perder R$11 a ganar R$31 por arroba. El rendimiento por hectárea es el precio del ensilaje.",
+     "analogy": "Como un camión que cuesta lo mismo moverlo lleno o medio vacío: el costo por saco lo decide cuánto cargas.",
+     "chart": {
+      "title": "Costo del ensilaje de maíz por tonelada según rendimiento (R$/t, verde)",
+      "labels": [
+       "26,7 t/ha",
+       "40 t/ha",
+       "50 t/ha",
+       "61,7 t/ha"
+      ]
+     },
+     "apply": {
+      "finca": "Reserva de seca en Aposentillo: no siembres ensilaje en tierra pobre — pon el abono y la mejor parcela (o la que se pueda regar) en menos hectáreas que rindan 45+ t/ha. Mide tus propias t/ha antes de decidir hacer vs comprar.",
+      "dairy": "Para las vacas en ordeño, el costo por tonelada de ensilaje manda el costo por litro — primero el rendimiento, después las vacas.",
+      "broker": "Tierra con agua para riego en Chinandega tiene un premio real: duplica el rendimiento por ha y baja a la mitad el costo del alimento.",
+      "msc": "Una finca, sin repetición; precios brasileños 2015–16; bajo riego."
+     },
+     "links": [
+      "Coincide con Jobim 2006 (ensilaje de pasto elefante −42% costo/kg MS vs maíz): las toneladas baratas deciden el margen, no el nombre del cultivo.",
+      "Encaja con Young 2018 (Texas): el alimento comprado rara vez paga en sequía — hazlo barato o baja la demanda."
+     ],
+     "quiz": [
+      {
+       "q": "Ensilaje de maíz a 27 t/ha vs 62 t/ha: ¿costo por tonelada?",
+       "options": [
+        "Casi igual",
+        "R$238 vs R$117 (−51%)",
+        "Más caro con alto rendimiento"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Por qué baja tan rápido el costo por tonelada con el rendimiento?",
+       "options": [
+        "La semilla es más barata",
+        "La mayoría de los costos por ha son fijos: el costo total subió solo ~14% mientras el rendimiento subió 131%",
+        "La mano de obra es gratis"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Decisión: tu parcela da 25 t/ha y los vecinos venden ensilaje barato. ¿Mejor jugada?",
+       "options": [
+        "Hacer más ensilaje en más tierra",
+        "Comprar, o subir rendimiento (abono/riego) en menos ha antes de hacer el tuyo",
+        "Dejar de dar comida en la seca"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Subir el rendimiento del ensilaje de maíz de ~27 a ~62 t/ha (misma finca, riego, mejor manejo)",
+      "result": "Costo por tonelada R$238 → 117 (−51%); margen del engorde −R$11,30 → +R$31,11 por arroba",
+      "cost": "Costo total por cosecha solo +14% (R$38.121 → 43.447 por 6 ha). Nicaragua: costo por t no medido — estímalo con tus propias t/ha",
+      "confidence": "baja como número de costo (una finca, reales de 2015–16), media como regla 'el rendimiento fija el costo del ensilaje'"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: la regla viaja directo — haz ensilaje solo en parcelas que rindan bien (con riego o mejor suelo); si no, compra o usa reservas más baratas. La Cruz: la lluvia complica la cosecha; ensilaje en bolsa en parcelas chicas nada más."
+     },
+     "caveat": "Cuentas de una sola finca, sin repetición; rendimientos arriba de ~50 t/ha necesitaron riego (los pozos en la seca de Aposentillo cuestan) y el presupuesto de engorde era de otra finca con precios brasileños de arroba.",
+     "trial": "Próxima siembra para ensilar en Aposentillo: pesa 10 parcelitas de 10 m² en la cosecha → tus t/ha reales; suma todos los costos (semilla, abono, horas de máquina, plástico) → tu costo por tonelada vs el precio de compra."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Namibia (4) — resultados de programas de pastizal/ganadería: peso, extracción o pariciones tras mejorar pastoreo o aguadas (EN)",
+     "why": "Namibia sigue con solo 4 papers; sabana seca con seca larga = lo más parecido a Aposentillo entre las regiones de pastizal.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): tesis del repositorio UNAM 7743b50e y el informe final de evaluación ganadera de MCC Namibia.",
+     "next": "Guardar kg destetados o % extracción, % pariciones, cambio de pastoreo/agua, costo por cabeza o por ha."
+    },
+    {
+     "topic": "Centroamérica (ES) — leche de seca con bancos forrajeros o ensilaje en vacas doble propósito, Costa Rica: litros y costo por litro",
+     "why": "Es justo la seca del Pacífico de R y sus planes de lechería; el paper de ensilaje de hoy dio costo por tonelada — lo siguiente es costo por litro.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): repositorio UNA Costa Rica f8ecced1 y core.ac.uk 132632528.",
+     "next": "Guardar L/vaca/día con vs sin, kg MS dados, costo por litro extra, raza."
+    },
+    {
+     "topic": "Montana (3) — desarrollo de novillas de reemplazo: costo de alimento vs preñez con crianza de bajo vs alto insumo (EN)",
+     "why": "Montana está poco cubierta; sigue al hallazgo de novillas de ayer (63,5 vs 33,5% paridas) con el lado del costo.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): MSU ScholarWorks 'Replacement heifer development alternatives…' (item 4a8b99b1) y bitstream MSU 55036fac.",
+     "next": "Guardar peso objetivo % del adulto, % preñez, costo de alimento por novilla y por novilla preñada."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, novilhas bebendo água limpa de poço no bebedouro ganharam 23% mais que as que entravam no açude para beber (Alberta, 3–6 anos) — cerque o açude de Aposentillo e ponha bebedouro primeiro para os desmamados. Além disso: sombra numa baia quente não somou um quilo em tourinhos cruzados zebu mas cortou ~8% da ração por kg ganho, e a silagem de milho caiu pela metade (R$238 → 117/t) só dobrando a produtividade por hectare.",
+   "papers": [
+    {
+     "finding": "Em 4 locais com açude em Alberta e Colúmbia Britânica, três piquetes ao redor de cada açude (10 novilhas Hereford de sobreano ou 10 pares vaca-bezerro cada) receberam água limpa em bebedouro (poço, rio ou açude), água do açude bombeada para bebedouro, ou acesso direto ao açude; repetido 3–6 anos por local. Novilhas com água limpa ganharam 23% mais que as que bebiam direto no açude (P=0,045) e 20% mais que com água do açude bombeada (P=0,076). Bezerros de vacas com água limpa ganharam 9% mais (P<0,10); peso e gordura das vacas não mudaram. O gado recusou água com 0,005% de esterco fresco quando tinha água limpa, e o de água limpa pastejou mais e descansou menos. Só o resumo foi lido: sem dados de qualidade da água, GMD em kg ou custos.",
+     "simple": "Novilhas bebendo água limpa no bebedouro ganharam 23% mais que as que entravam no açude para beber; bezerros, 9% mais. Só bombear a mesma água do açude ajudou pouco. O gado recusa água com um traço de esterco.",
+     "analogy": "Como uma turma que bebe água de uma vala suja: não para de trabalhar, mas bebe menos, come menos e rende menos.",
+     "chart": {
+      "title": "Ganho extra com água limpa no bebedouro vs acesso direto ao açude (%)",
+      "labels": [
+       "Novilhas de sobreano",
+       "Bezerros (vacas com água limpa)",
+       "Vacas (peso)"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo na seca: cerque o açude e dê água limpa de poço em bebedouro primeiro aos desmamados e gado jovem — daí veio o 23%. La Cruz: menos prioridade, água sobra e suja menos.",
+      "dairy": "Água suja = bebem menos = menos leite: bebedouros limpos perto da ordenha também são qualidade do leite.",
+      "broker": "Fazenda com poço + bebedouros vale mais que uma só com açudes — pergunte ao avaliar terra.",
+      "msc": "Só resumo; Hereford em pastagem fria; bezerros P<0,10."
+     },
+     "links": [
+      "Concorda com Bica 2021 (bebedouro vs açude ~+0,10 kg/dia) — já são 2 papers na mesma direção.",
+      "Combina com os papers de sulfato (Montana): qualidade da água, não só quantidade, decide o ganho."
+     ],
+     "quiz": [
+      {
+       "q": "Novilhas com água limpa no bebedouro vs bebendo direto no açude?",
+       "options": [
+        "Mesmo ganho",
+        "+23% de ganho",
+        "+80% de ganho"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Bombear a água do açude para o bebedouro deu todo o benefício?",
+       "options": [
+        "Sim",
+        "Não — a água limpa superou a do açude bombeada em 20%",
+        "Foi pior que o açude"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Se os desmamados ganham 0,45 kg/dia no açude (estimativa), +23% em 150 dias de seca ≈ quantos kg extra por cabeça?",
+       "options": [
+        "~3 kg",
+        "~15 kg",
+        "~60 kg"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Água limpa em bebedouro (poço/rio) em vez de o gado entrar no açude",
+      "result": "+23% de ganho em novilhas (P=0,045), +9% em bezerros (P<0,10); vacas sem mudança",
+      "cost": "Não informado. Estimativa para a Nicarágua: cercar o açude + bomba solar + 2 bebedouros ≈ US$1.500–3.000 por ponto de água (estimativa); 50 desmamados × ~15 kg extra × ~US$2,2/kg vivo (estimativa) ≈ US$1.650 por seca",
+      "confidence": "média — repetido 3–6 anos em 4 locais, mas só resumo, P<0,10 em bezerros, Hereford em clima frio"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: os açudes encolhem e sujam no fim da seca — o efeito pode ser maior lá. Comece com desmamados/gado jovem com água de poço em bebedouro. La Cruz: menos necessidade."
+     },
+     "caveat": "Hereford em pastagem fria do Canadá, 10 cabeças por piquete; bezerros só P<0,10 e lemos só o resumo. Cruzados zebu podem ser menos exigentes — mas açudes quentes e lamacentos na seca podem aumentar o efeito.",
+     "trial": "Seca em Aposentillo: 2 grupos de 15 desmamados, um com açude cercado + água de poço em bebedouro, outro bebendo no açude; pesar 0/60/120 d; custear cerca, bomba e bebedouro."
+    },
+    {
+     "finding": "60 tourinhos em terminação (~75% Bos indicus, 403 kg) em Culiacán, junho–julho 2004 (50 dias, média 29,6 °C, máxima média 36,7 °C), 5 por baia, 6 baias por tratamento, ração de terminação à vontade: baias de terra sem sombra vs telhado metálico central a 3,6 m com 3 m² de sombra por cabeça (Quadro 2). O GMD foi igual (1,090 vs 1,108 kg/d, P=0,46), assim como peso final (457,8 vs 458,8 kg) e carcaça (281,4 vs 282,1 kg), mas os sombreados comeram 6,3% menos matéria seca (8,93 vs 8,37 kg/d, P=0,07) e precisaram 7,9% menos alimento por kg ganho (8,25 vs 7,59, P=0,10). Às 14h o ar estava ~0,9 °C mais fresco sob o telhado. Sem custos.",
+     "simple": "Tourinhos cruzados zebu com sombra ganharam o mesmo 1,1 kg/dia que os do sol, mas comeram 6% menos (8,4 vs 8,9 kg/dia) — cerca de 8% menos alimento por kg ganho. Estatística fraca (P=0,07–0,10), 50 dias.",
+     "analogy": "Como um caminhão estacionado na sombra: mesma viagem, mas o motor queima menos combustível só para se resfriar.",
+     "chart": {
+      "title": "Alimento por kg ganho: sol vs telhado de 3 m² por tourinho (kg MS/kg)",
+      "labels": [
+       "Sem sombra",
+       "Sombra 3 m²/cabeça"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: se um dia confinar novilhos ou tourinhos com ração comprada nos meses quentes, cubra parte da baia (3 m²/cabeça) antes de comprar a primeira tonelada — paga em ração, não em quilos.",
+      "dairy": "Em tourinhos zebu o ganho não mudou; em cruzadas Holandês/Pardo-Suíço o retorno deve ser maior (leite) — sombreie essas primeiro.",
+      "broker": "",
+      "msc": "6 baias/tratamento, 50 dias, P 0,07–0,10; sem custos."
+     },
+     "links": [
+      "Concorda com Nelore a pasto (sem ganho com sombra no calor seco) — o zebu continua ganhando ao sol; a economia aparece na ração, não nos quilos.",
+      "Diverge no tamanho de Rodrigues 2010 leite (+2,33 kg leite com ventiladores + aspersão): sombra paga mais em vacas em lactação, menos em zebu de corte."
+     ],
+     "quiz": [
+      {
+       "q": "Sombra na baia para tourinhos ~75% zebu em terminação: GMD?",
+       "options": [
+        "+30%",
+        "Igual (1,09 vs 1,11 kg/d)",
+        "−20%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Onde a sombra pagou?",
+       "options": [
+        "Ração: ~6% menos consumo, ~8% menos ração por kg",
+        "Peso de carcaça",
+        "Em lugar nenhum"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Economizar 0,56 kg de ração/dia × 100 tourinhos × 60 dias a US$0,30/kg (estimativa) ≈ ?",
+       "options": [
+        "~US$100",
+        "~US$1.000",
+        "~US$10.000"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Telhado metálico, 3 m² por tourinho, em baias de terminação na época quente",
+      "result": "Mesmo GMD (1,09–1,11 kg/d); −6,3% consumo de matéria seca (P=0,07); −7,9% ração por kg ganho (P=0,10)",
+      "cost": "Não informado. Estimativa: telhado de zinco em postes ≈ US$15–25/m² → US$45–75 por vaga (estimativa); economiza ~0,56 kg ração/dia ≈ US$0,17/cabeça/dia a US$0,30/kg (estimativa) → paga em ~4–7 lotes de 60 dias",
+      "confidence": "baixa-média — blocos ao acaso, 6 baias/tratamento, 50 dias, efeitos na ração só P=0,07–0,10"
+     },
+     "nicaragua": {
+      "why": "Aposentillo tem o calor de Sinaloa; vale só onde os animais comem ração comprada (confinamento, vacas em lactação). Zebu a pasto: árvores, não telhados. La Cruz: menos calor, menor prioridade."
+     },
+     "caveat": "Majoritariamente Bos indicus com ração completa de confinamento: o ganho não mudou e a economia de ração é limítrofe (P=0,07–0,10) com 6 baias em 50 dias. A pasto a pergunta real é tempo de pastejo e leite — não testado aqui.",
+     "trial": "Próximo lote confinado em Aposentillo: metade das baias com telhado de zinco de 3 m²/cabeça; pesar ração oferecida/sobras diariamente e animais em 0 e 60 d; ração por kg ganho sombra vs sol."
+    },
+    {
+     "finding": "Contas de uma fazenda com 6 ha de silagem de milho irrigado na Fazenda Santa Inês, Januária (Norte de Minas, semiárido), quatro colheitas de junho 2015 a setembro 2016. Com a produtividade subindo 26,7 → 40 → 50 → 61,7 t/ha (matéria verde), o custo total por colheita subiu só ~14% (R$38.121 → 43.447, Tabela 2) e o custo por tonelada caiu R$238 → 172 → 141 → 117 (média R$167, Tabela 3). Aplicado ao orçamento de confinamento de 90 dias de outra fazenda (2,34 t de volumoso + 0,54 t de concentrado por cabeça, Tabela 1; arroba a R$150, Tabela 4), a silagem de R$238 deu prejuízo de R$11,30 por arroba, e a de R$117 deu +R$31,11/@. Vender silagem a R$250/t deu +4,9% a +113%; a R$150/t, −37% a +28%. Estudo de caso, sem animais medidos.",
+     "simple": "Mesmo campo, mesmo trabalho: a 27 t/ha a silagem de milho custou R$238 a tonelada; a 62 t/ha só R$117 — metade. Essa diferença sozinha virou um confinamento de −R$11 para +R$31 por arroba. Produtividade por hectare é o preço da silagem.",
+     "analogy": "Como um caminhão que custa o mesmo rodar cheio ou meio vazio: o custo por saco depende de quanto você carrega.",
+     "chart": {
+      "title": "Custo da silagem de milho por tonelada segundo a produtividade (R$/t, matéria verde)",
+      "labels": [
+       "26,7 t/ha",
+       "40 t/ha",
+       "50 t/ha",
+       "61,7 t/ha"
+      ]
+     },
+     "apply": {
+      "finca": "Reserva de seca em Aposentillo: não plante silagem em terra fraca — ponha o adubo e a melhor área (ou irrigável) em menos hectares que rendam 45+ t/ha. Meça suas próprias t/ha antes de decidir fazer vs comprar.",
+      "dairy": "Para as vacas em lactação, o custo por tonelada de silagem manda no custo por litro — primeiro a produtividade, depois as vacas.",
+      "broker": "Terra com água para irrigação em Chinandega tem prêmio real: dobra a produtividade por ha e corta pela metade o custo do volumoso.",
+      "msc": "Uma fazenda, sem repetição; preços brasileiros 2015–16; irrigado."
+     },
+     "links": [
+      "Concorda com Jobim 2006 (silagem de capim-elefante −42% custo/kg MS vs milho): toneladas baratas decidem a margem, não o nome da cultura.",
+      "Combina com Young 2018 (Texas): ração comprada raramente paga na seca — faça barato ou reduza a demanda."
+     ],
+     "quiz": [
+      {
+       "q": "Silagem de milho a 27 t/ha vs 62 t/ha: custo por tonelada?",
+       "options": [
+        "Quase igual",
+        "R$238 vs R$117 (−51%)",
+        "Mais cara com alta produtividade"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Por que o custo por tonelada cai tão rápido com a produtividade?",
+       "options": [
+        "A semente é mais barata",
+        "A maior parte dos custos por ha é fixa: o custo total subiu só ~14% enquanto a produtividade subiu 131%",
+        "A mão de obra é grátis"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Decisão: sua área dá 25 t/ha e os vizinhos vendem silagem barata. Melhor jogada?",
+       "options": [
+        "Fazer mais silagem em mais terra",
+        "Comprar, ou subir a produtividade (adubo/irrigação) em menos ha antes de fazer a sua",
+        "Parar de suplementar na seca"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Subir a produtividade da silagem de milho de ~27 para ~62 t/ha (mesma fazenda, irrigação, melhor manejo)",
+      "result": "Custo por tonelada R$238 → 117 (−51%); margem do confinamento −R$11,30 → +R$31,11 por arroba",
+      "cost": "Custo total por colheita só +14% (R$38.121 → 43.447 para 6 ha). Nicarágua: custo por t não medido — estime com suas t/ha",
+      "confidence": "baixa como número de custo (uma fazenda, reais de 2015–16), média como regra 'a produtividade fixa o custo da silagem'"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: a regra vale direto — faça silagem só em áreas que rendem bem (irrigáveis ou melhor solo); senão compre ou use reservas mais baratas. La Cruz: a chuva dificulta a colheita; silagem em bolsa em áreas pequenas apenas."
+     },
+     "caveat": "Contas de uma única fazenda, sem repetição; produtividades acima de ~50 t/ha precisaram de irrigação (poços na seca de Aposentillo custam) e o orçamento de confinamento era de outra fazenda com preços brasileiros de arroba.",
+     "trial": "Próxima lavoura para silagem em Aposentillo: pese 10 parcelas de 10 m² na colheita → suas t/ha reais; some todos os custos (semente, adubo, horas de máquina, lona) → seu custo por tonelada vs o preço de compra."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Namíbia (4) — resultados de programas de pastagem/pecuária: peso, desfrute ou parições após melhorar pastejo ou aguadas (EN)",
+     "why": "Namíbia segue com só 4 papers; savana seca com seca longa = o mais parecido com Aposentillo entre as regiões de pastagem.",
+     "found": "Candidatos encontrados por busca (não abertos): tese do repositório UNAM 7743b50e e o relatório final de avaliação pecuária da MCC Namíbia.",
+     "next": "Guardar kg desmamados ou % desfrute, % parição, mudança de pastejo/água, custo por cabeça ou por ha."
+    },
+    {
+     "topic": "América Central (ES) — leite na seca com bancos de forragem ou silagem em vacas dupla aptidão, Costa Rica: litros e custo por litro",
+     "why": "É exatamente a seca do Pacífico de R e seus planos de laticínio; o paper de silagem de hoje deu custo por tonelada — o próximo passo é custo por litro.",
+     "found": "Candidatos encontrados por busca (não abertos): repositório UNA Costa Rica f8ecced1 e core.ac.uk 132632528.",
+     "next": "Guardar L/vaca/dia com vs sem, kg MS fornecidos, custo por litro extra, raça."
+    },
+    {
+     "topic": "Montana (3) — recria de novilhas de reposição: custo de alimentação vs prenhez com baixo vs alto insumo (EN)",
+     "why": "Montana está pouco coberta; segue o achado de novilhas de ontem (63,5 vs 33,5% paridas) com o lado do custo.",
+     "found": "Candidatos encontrados por busca (não abertos): MSU ScholarWorks 'Replacement heifer development alternatives…' (item 4a8b99b1) e bitstream MSU 55036fac.",
+     "next": "Guardar peso-alvo % da adulta, % prenhez, custo de alimentação por novilha e por novilha prenha."
+    }
+   ]
+  }
+ }
+}
