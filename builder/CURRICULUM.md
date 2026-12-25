@@ -1,14 +1,14 @@
 # Curriculum — one theme per week, daily lessons go deeper each cycle
 
-Current week: **4** (starts 2026-12-18 after the Week-3 weekly)
+Current week: **5** (starts 2026-12-25 after the Week-4 weekly)
 
 | Week | Theme | Daily lesson ideas | Status |
 |---|---|---|---|
 | 1 | Wood: doors & furniture | Door treatment & sealing → Nicaraguan species → drying → joinery that survives humidity → finishes | ✅ done (weekly 2026-12-04) |
 | 2 | Stone & rock | Dry-stone walls → stone plinths → lime mortar → stone floors → sealing | ✅ done (weekly 2026-12-11; dailies 2026-12-04/05/07/08/09/10) |
 | 3 | Tropical furniture | Couch frame → outdoor table → beds → shelving → fabrics that resist mold | ✅ done (weekly 2026-12-18; dailies: couch frame 2026-12-11, outdoor table 2026-12-12, beds 2026-12-13, shelving 2026-12-14, fabrics 2026-12-15, bunk beds 2026-12-16, masonry bench & bed 2026-12-17) |
-| 4 | Roofs & ventilation | Pitch for heavy rain → overhangs → insulation under zinc → high vents → gutters | ▶ current |
-| 5 | Lot layout & house form | Sun/wind orientation → L-shaped & courtyard plans → zones → avoiding McMansions | |
+| 4 | Roofs & ventilation | Pitch for heavy rain → overhangs → insulation under zinc → high vents → gutters | ✅ done (weekly 2026-12-25; dailies: pitch + screws 2026-12-18, separate veranda roof 2026-12-19, heat under zinc 2026-12-21, high vents 2026-12-22, gutters 2026-12-23, clay tile 2026-12-24) |
+| 5 | Lot layout & house form | Sun/wind orientation → L-shaped & courtyard plans → zones → avoiding McMansions | ▶ current |
 | 6 | Master architects | Bawa, Kéré, Laurie Baker, Lelé, Severiano Porto, Lina Bo Bardi — what to steal | |
 | 7 | Earth & block | Adobe, compressed earth blocks, rammed earth — and seismic reinforcement | |
 | 8 | Water & damp | Damp-proof course, drainage, bathroom waterproofing, rain tanks | |

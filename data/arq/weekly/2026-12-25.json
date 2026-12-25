@@ -1,0 +1,621 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "week": 4,
+ "theme": "Roofs & ventilation",
+ "summary": "Hey Ricardo, this week in one line: a tropical roof is one chain — ring beam, straps, frame, sheet, screws, eaves, veranda roof, heat layer, vents and gutters — and it fails at the weakest link, so choose the covering last and spend on the chain under it. The cheap part is geometry: a 25–30° hip roof sits in the pitch band with the lowest wind pressures in tests and costs only 2–4 extra sheets per worker house (≈C$760–2,080, our math) plus slightly longer rafters and hip work, and a separate veranda roof keeps a porch uplift of ~220–308 kg per m² (PNNL table) from tearing off the house roof. For heat, foil under the sheet cut ceiling temperature by up to 5 °C in Trinidad (UWI) — we fix it under the purlins for hurricanes —, while white paint bought about 1 °C in independent tests (Gambia, Costa Rica) — ignore the 'up to 15 °C' on the can. Gutters must carry a ~200 mm/h Nicaraguan cloudburst (UNA IDF curves) and never hold water: 17–37% of gutters in Guadeloupe were breeding dengue mosquitoes. And clay tile weighs ~100 kg/m² against ~4 kg/m² for steel sheet: no teja on the Caribbean houses, and on the Pacific only over an engineered frame.",
+ "wins": [
+  "Pitch 25° (Pacific) to 25–30° hip (Caribbean) instead of the 20% (~11°) minimum on the Ternium label: +8–13% sheet = 2–4 extra 12-ft sheets ≈ C$760–2,080 per 60 m² roof (own math at C$380–520/sheet). Tests put the lowest wind pressures near 30° (CSTB via JLC); hip roofs can see up to 50% lower peak pressures than gables (BASC).",
+  "House eaves ≤45 cm + a separate 15° veranda lean-to hung on a ledger bolted to the ring beam, flashing screwed to the veranda sheets only. ≈ C$2,000–4,000 per house (estimate) — vs losing ~28 sheets (C$10,600–14,600 in sheet alone, own math) if an extended veranda roof peels the house roof (OAS, Habitat Dominica, CRDC Jamaica).",
+  "Buy sheet by millimetres, not 'calibre': Ternium sells a '28 Com' sheet at 0.18 mm and a '26' at 0.38–0.46 mm. A caliper (~C$300, estimate) at the yard and a rule of ≥0.40 mm for houses (our working rule) costs nothing extra on the invoice.",
+  "Five free foil details: shiny face toward an air gap, snug (not sagging) under the purlins, 100 mm laps taped (BlueScope), bottom edge out past the fascia, eaves ventilated and screened. Cost: tape + ~30 min supervision (estimate). They decide whether you get the tested effect or half of it.",
+  "Vents sized, not guessed: 1/300 of the ceiling, half low, half high (US code via BASC). A 60 m² house needs 0.10 m² + 0.10 m² net ≈ a 1–2 cm screened gap along each eave and each side of the ridge ≈ C$1,500–3,000 (estimate). No gable vents at La Cruz.",
+  "Gutter layout costs nothing: downpipe in the middle (NCC ≤12 m per downpipe), 1% fall each way, front lip ≥10 mm below the fascia so overflow spills outward (NCC), hangers every ≤40 cm (Wavin) ≈ C$300–500 extra (estimate). Hose-test at handover: no water standing after 10 minutes.",
+  "If any teja goes anywhere: one corrosion-resistant nail or wire per tile, no mortar bed, ridge tiles screwed ≥25 mm (IRC via BASC, FRSA/TRI; ridge screws FEMA/JLC). ≈ C$4–8 per tile (estimate). Lift-test an eave tile by hand: if it moves, it isn't done."
+ ],
+ "investments": [
+  "Screws, not nails: self-drilling screws with sealing washers on the crest, every crest at eaves/ridge/hips, every 2nd in the field, ≤25 cm field / 12.5 cm edges, ≥3 cm into wood, purlins ≤60 cm (OAS, Sint Maarten engineer; Ternium rates its pattern for 200 km/h — Felix was ~260 km/h, so our edge pattern is stricter). ≈ C$2,500–5,000 more per 60 m² roof (estimate). Avoids losing the whole roof (~28 sheets, own math) — sheeting goes first (Gleaner 2025).",
+  "A strap at every rafter into the ring beam: Jamaica's CRDC retrofit booklet asks for one hurricane strap per rafter with two 3-in nails or two 1¾-in screws at each end, and ½-in wall-plate bolts at ≤4 ft (~1.2 m) set ≥5 in (~13 cm) into the belt beam. ~28 straps on a 6 × 8 m house (own math: rafters at 61 cm) ≈ C$1,500–3,500 (estimate, replaces the earlier 'few hundred córdobas' guess — no Nicaraguan strap price found). Without it, the best screws just lift off with the frame.",
+  "Corredor posts tied top and bottom: each post at 2 m spacing pulls ~660 kg (Pacific, 130 mph row) to ~920 kg (Caribbean, 150 mph row) upward (own math from PNNL/NC tables) → footing ≥ uplift ÷ 0.6 (80×80×75 / 100×100×70 cm), standoff post base 2.5 cm up, 45° knee braces. ≈ C$10,000–20,000 for a 5-post corredor (estimate).",
+  "Double-faced foil foam under the purlins on every house: Prodex AD10 ≈ C$302/m² (SINSA) → C$22,600–29,440 per 60 m² worker house (own math). Up to −5 °C at the ceiling (UWI peak, foil under the sheet), −3.4 °C attic air (Fraunhofer), and it catches the night condensation drip. ≈ C$4,500–8,700 per °C (own math, different measures) — as good as or better than paint (~C$8,400 for ~1 °C, estimate).",
+  "Baffled raised ridge vent screwed on the same schedule as the sheets + two-stage eave intake, hose-tested on a 1 m mock-up: ≈ C$3,000–6,000 extra per house (estimate). FEMA found failed ridge vents behind 'significant water infiltration' in Florida — at La Cruz build it this way or skip the high vent.",
+  "Gutter → first flush → 2,500 L tank: ≈ US$141 (Honduras 2017 prices, BID) ≈ C$5,200 (estimate). A 66 m² zinc roof gives ~59 L per mm of rain (C 0.9, GWP); the tank fills with ~42 mm and holds 17–25 days of a family of 5's water (own math). Every Pacific house.",
+  "Clay tile only as a structural decision: engineered frame, viga corona 15 × 20 cm with pins at every rafter (COSUDE/UNI, EERI), reinforced walls, screwed sheet deck + membrane under the tile. +30–60% over a screwed zinc roof (estimate). Pacific beach house only; skip it on the Caribbean side."
+ ],
+ "guide": [
+  "1 · Start at the bottom of the chain. A roof is covering → purlin → rafter → strap/pin → ring beam → reinforced wall → footing, and it fails at the weakest link (Week-4 Skeptic; USGS on Guatemala 1976; Gleaner 2025: sheeting fails first, then framing, then walls). So before you pick sheet or tile, the walls need a continuous viga corona (COSUDE/UNI guide: 0.15 × 0.20 m) on confined or reinforced masonry, with an anchor cast in at every rafter position. Check the wind zone with your engineer: in the 1983 RNC wind table (EIRD review) the Pacific coast is Zone 1 (basic pressure 40 kg/m² for buildings up to 10 m) and Caribbean-coast towns Zone 2 (70 kg/m²) — 1.75× more (own math) — and the EIRD review calls those wind rules 'desactualizada e incompleta'. Use them as a floor, not a design: your engineer designs to the current RNC-07, which may differ.",
+  "2 · Tie every rafter down. Jamaica's CRDC retrofit booklet: one hurricane strap per rafter, two 3-in nails or two 1¾-in screws at each end; wall plate held by ½-in bolts at ≤4 ft (~1.2 m) centres, set ≥5 in (~13 cm) into the belt beam with ≥2 in above it. OAS: twisted straps nailed through the rafter with 2½-in nails, ends bent over, not too near the edge; if rafters are cast into the beam, the links must not be closed at the top or 'they will open'. On a steel-purlin roof, weld the C-purlins to pins left in the beam (EERI El Salvador manual) or bolt them, as UNDP's Cuba guide does with loops welded to the beam bars. Near the sea: hot-dip galvanized or stainless.",
+  "3 · Choose the shape: hip, 25–30°. 25° on the Pacific, 25–30° hip on the Caribbean side (CSTB: lowest pressures near 30°; Gleaner 2024: <20° prone to uplift, >35° more force; PAHO: gables ≥20°, hips ≥22.6°). A hip can cut peak pressure by up to 50% vs a gable and removes the tall block gable triangle (≈1.7 m high on a 6 m span at 30°, own math) that falls in earthquakes. Cost: roof area × 1/cos(angle) → +8% sheet at 25°, +13% at 30° vs 11° (own math).",
+  "4 · Space the frame tight. Rafters at ~61 cm (OAS, Sint Maarten after Irma), purlins ≤60 cm (OAS 2 ft maximum; Cuba ≤1.2 m is the poor-island minimum, not our target). Collar ties every second or third rafter pair (CRDC). Wood: heartwood or treated, kept dry; or galvanized C-purlins. Termites and rot attack wet wood first (Week 1).",
+  "5 · Buy the right sheet. Measure thickness with a caliper: Ternium's '26' is 0.38–0.46 mm but its '28 Com' is 0.18 mm. Our working rule ≥0.40 mm for houses, 0.43–0.53 mm on the Caribbean side (OAS recommends 24 gauge, never thinner than 26). Within ~900 m of the sea (PNNL/FEMA 3,000 ft for fasteners; for sheet it's our rule) use aluminium-zinc (AZ50) or pre-painted sheet. Store on pallets under a roof; brush off drill filings the same day (Ternium).",
+  "6 · Fix it like a hurricane is coming. Self-drilling screws with sealing washers through the crest, ≥3 cm into wood (Sint Maarten engineer), washer sealing but not crushed (PNNL). Every crest at eaves, ridge and hips; every second crest in the field; ≤25 cm in the field and 12.5 cm at edges (Sint Maarten engineer, OAS checklist). 20 cm end laps (Ternium). Use a drill with a depth stop. Ternium rates 4 screws per purlin per sheet for 200 km/h — Felix was ~260 km/h, so our edge pattern is stricter.",
+  "7 · Short house eaves, separate corredor roof. House eaves ≤45 cm (Habitat Dominica; OAS says 20 cm open); sheet overhangs the fascia 50 mm (FAO). The veranda gets its own 15° (27%) lean-to: ledger bolted to the face of the ring beam just under the house eave (½ in every 60 cm is our working rule — engineer to confirm), flashing screwed to the veranda sheets only. Never stretch the house rafters 3 m, never a half-closed porch (OAS), never a ledger on the fascia (IBHS). If the house has no real ring beam, use a second post line against the wall.",
+  "8 · Do the post math before pouring. Uplift per m² × tributary area (NC fire marshal method). Posts at 2 m on a 3 m corredor hold 3 m² each → ~660 kg up at 220 kg/m² (PNNL 130 mph row, Pacific) or ~920 kg at 308 kg/m² (150 mph row, Caribbean — Felix 2007 came ashore at ~160 mph, NHC). Footing weight ≥ uplift ÷ 0.6 (our estimate of US practice) → 80 × 80 × 75 cm Pacific, 100 × 100 × 70 cm Caribbean (own math; 2,400 kg/m³). Connector at top and bottom of every post (BASC/IBHS), foot 2.5 cm off the concrete, 45° knee braces both ways. Engineer-check the beach house and everything at La Cruz — Felix (~160 mph) exceeded the 150 mph row we used.",
+  "9 · Stop the radiant heat under the sheet. Double-faced foil foam (Prodex AD10, C$302/m², SINSA) fixed to the UNDERSIDE of the purlins — never between sheet and purlin (the washer would clamp soft foam: our hurricane rule). Shiny face toward the air gap (emittance 0.03–0.06, Fraunhofer; it only helps facing air — our explanation), snug not sagging, 100 mm laps taped (BlueScope), bottom edge past the fascia. In the Caribbean it is first a condensation layer: nightly lows sit within 0.1–1.1 °C of the dew point at Dumaguete, Philippines, same latitude band (PAGASA via AEDO). White roof paint is a Pacific add-on, ~1 °C (Gambia, UCR), not a substitute. Keep foam away from any wood or charcoal stove; foil conducts, so wiring goes in conduit. On a wood-rafter roof the engineer approves the purlin fixing through the foam.",
+  "10 · Let the roof space breathe — without opening a hurricane hole. Net vent area 1/300 of the ceiling, half at the eaves, half at the ridge (BASC); 60 m² → 0.10 + 0.10 m² net ≈ 1–2 cm screened gaps (own math, mesh roughly halves free area — estimate). That flushes the ~30 m³ roof space ~6 times an hour; 2–3× bigger gives ~15 on the Pacific (own math, WBDG stack formula). High vent = raised ridge with baffles and drip lips, screwed on the sheet schedule; eave intake in two stages. No gable vents on a ridge-vented roof (BASC) and none at La Cruz; anything you can't close gets a cover before a storm (FIU). Without a ceiling, put louvres at the top of the walls instead. Never cut the ridge beam or purlins for a vent slot without an engineer.",
+  "11 · Gutters for the storm you actually get, then a tank. Design intensity ~210 mm/h Pacific (UNA IDF, 5-min, 10-yr: Managua 208.6, Rivas 189.8) and ~250 mm/h Caribbean (estimate from Darwin, NCC). Flow = mm/h × m² ÷ 3,600 → ~1.9–2.3 L/s per 33 m² roof side (60 cm eaves, conservative; own math). Size ≥6,000 mm² (Pacific, our pick between NCC's 5,200–6,500) and ≥7,900 mm² or 150 mm D (Caribbean). Downpipe in the middle, 1% fall each way, front lip ≥10 mm below the fascia, hangers ≤40 cm, gutter centre ~20 mm outside the sheet edge (TP49). On the Pacific feed a first-flush (0.5–1 L/m² after the dusty season) and a 2,500 L tank on the ground (2.5 t full — raised stands need an engineer). Treat tank water before drinking; never collect drinking water from roofs with lead flashing or treated timber (Level/BRANZ). Gutter work: two people, ladder at 1 in 4.",
+  "12 · Decide on tile last — and with the weight in mind. Clay tile ~100 kg/m² (WHE Guatemala), micro-concrete (MCR) ~29 kg/m² (EcoSur, own math), steel tile-look sheet 4.08 kg/m² (Ternium): in an earthquake the sideways force scales with that mass (~24× clay vs steel, own math). If teja: engineered frame, bond beam with pins, screwed sheet deck + membrane, one fixing per tile, no mortar, screwed ridge, clipped eave row, stainless/copper within ~900 m of the sea (FEMA). Caribbean houses: no tile — FEMA says tiles break from wind-borne debris even when well attached. R's clay goes to floors and walls.",
+  "13 · Build in the right order and test before you repeat. Order: ring beam with anchors → straps → rafters + collar ties → foil under purlins → screwed sheets → baffled ridge → separate corredor roof → gutters. On the first worker house build a 1 m mock-up bay of ridge and eave and hose it (FIU-style), check screws aren't crushing crests, and lift-test the edges. Then copy the house 10 times. Safety: at 30° (58%) nobody walks the sheet — roof ladder hooked over the ridge, harness tied to structure, step only on purlin lines, never in wind, rain or lightning.",
+  "14 · Keep the roof alive: a calendar. Monthly in the rains: clean gutters, dump the first-flush, look for standing water (Aedes). Each year before the storm season (CRDC recommends a yearly roof inspection; OAS lists fixings, rafters/purlins and joints): re-tighten or replace loose and rusting screws and washers, check every strap and post connector for rust, look under the sheet for rust spots and drips on the foil, clear vent mesh of wasps and mould, wash white roofs on the Pacific after the dusty season (estimate). Before a hurricane warning at La Cruz: take down removable gutter runs, cover any vent that can't close, move hammocks and furniture off the corredor."
+ ],
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Aposentillo is wind Zone 1 in the 1983 RNC table (EIRD review; the engineer uses RNC-07) (40 kg/m² basic pressure, vs 70 on the Caribbean coast) and sun dominates the long dry season, so the whole chain works as taught: 25° hip, screwed sheet on straps at every rafter, separate corredor roof on the 130 mph row (~660 kg per post at 2 m), foil under the purlins plus bigger screened vents (2–3× the 1/300 minimum, estimate) and an optional white roof washed each dry season. Salt air is the enemy of metal: aluminium-zinc or painted sheet and stainless or coated screws and straps within ~900 m of the beach (FEMA/PNNL). Gutters go to a first-flush and a tank — the dry season turns them into a water supply. Earthquake hazard is high in Chinandega (ThinkHazard): clay tile only on an engineered frame with a bond beam (verdict Adapt for tile)."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "La Cruz is likely Zone 2 (EIRD: Caribbean-coast towns, 1.75× the Pacific basic pressure — confirm with the engineer, La Cruz is inland) and Felix came ashore near Punta Gorda, north of La Cruz, at ~160 mph in 2007 (NHC), with 2,500–6,500 mm of rain a year. Adapt everything upward: 25–30° hip, 0.43–0.53 mm sheet, purlins at ≤60 cm, full screw pattern and a strap at every rafter, corredor sized on the 150 mph row (~920 kg per post, footing ~1,540 kg+, engineer — watch buoyancy if the water table is high). Foil under the purlins is mainly the anti-drip layer; vents stay at the 1/300 minimum (US code via BASC) with no gable vents and a baffled ridge or none; gutters ≥7,900 mm², strapped and removable before a warning. Skip clay tile on houses: debris breaks it even when fixed (FEMA)."
+  }
+ },
+ "quiz": [
+  {
+   "q": "Going from the 11° label minimum to a 30° roof adds sheet by 1/cos(angle). On a 60 m² worker-house roof, roughly how much more sheet do you buy?",
+   "options": [
+    "About 1%",
+    "About 13% (2–4 extra sheets)",
+    "About 40%",
+    "About double"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Every Caribbean hurricane guide we read (OAS, Habitat Dominica, CRDC Jamaica) says the same about the veranda. What?",
+   "options": [
+    "Extend the house rafters so it's all one strong roof",
+    "Give the veranda its own separate roof, so if it fails the house roof stays on",
+    "Close the veranda on three sides to block the wind",
+    "Fix the veranda roof to the fascia board"
+   ],
+   "a": 1
+  },
+  {
+   "q": "At La Cruz we use ~308 kg/m² of uplift (PNNL 150 mph row). A corredor post holds 3 m² of roof. About how many kilos pull that post up in the design storm?",
+   "options": [
+    "~90 kg",
+    "~300 kg",
+    "~920 kg",
+    "~9,200 kg"
+   ],
+   "a": 2
+  },
+  {
+   "q": "A Nicaraguan roof paint says it can lower the inside temperature 'up to 15 °C'. Independent field tests of white roofs (Gambia, Costa Rica) measured about…",
+   "options": [
+    "15 °C",
+    "8 °C",
+    "About 1 °C",
+    "It made rooms hotter"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Using the 1/300 rule (half low, half high), how much NET vent area does a 60 m² worker house need at the eaves, and again at the ridge?",
+   "options": [
+    "0.01 m² each",
+    "0.10 m² each",
+    "1 m² each",
+    "6 m² each"
+   ],
+   "a": 1
+  },
+  {
+   "q": "A 5-minute cloudburst of ~209 mm/h (UNA IDF, Managua) falls on one 33 m² side of a roof. Flow = mm/h × m² ÷ 3,600. What must that gutter carry?",
+   "options": [
+    "~0.2 L/s",
+    "~1.9 L/s",
+    "~19 L/s",
+    "~69 L/s"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Old mud-set clay tile weighs ~100 kg/m²; steel tile-look sheet ~4 kg/m². In an earthquake, roughly how much more sideways force does the clay roof put on the walls?",
+   "options": [
+    "About 2×",
+    "About 5×",
+    "About 24×",
+    "No difference — tile is heavier but stiffer"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Big picture: you have budget for ONE upgrade package beyond a basic zinc roof on the 10 worker houses at La Cruz. Which protects the most?",
+   "options": [
+    "Clay tile for the look",
+    "Screws on the crest + a strap at every rafter into the ring beam",
+    "Gable vents at both ends",
+    "'Up to 15 °C' white paint"
+   ],
+   "a": 1
+  }
+ ],
+ "next_theme": "Week 5 — Lot layout & house form: sun and wind at 12°N, L-shaped and courtyard plans that wrap shade around the corredor, zoning hot, cool and wet rooms, and how to avoid the McMansion.",
+ "lessons": [
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24"
+ ],
+ "sources": [
+  {
+   "t": "Ternium — Catálogo de soluciones TX Nicaragua (pitch, laps, gauges, screws)",
+   "u": "https://amcen.ternium.com/media/4obedfth/cata-logo-de-soluciones-tx-nicaragua.pdf"
+  },
+  {
+   "t": "JLC — Experts advocate storm-resistant building shapes (CSTB 30°)",
+   "u": "https://www.jlconline.com/projects/disaster-resistant-building/experts-advocate-storm-resistant-building-shapes_o/"
+  },
+  {
+   "t": "Jamaica Gleaner 2024 — Stormproof your roof",
+   "u": "https://past.jamaica-gleaner.com/article/lead-stories/20240722/stormproof-your-roof"
+  },
+  {
+   "t": "PAHO — Category 5 hurricane-resisting buildings (2022)",
+   "u": "https://paho.org/sites/default/files/2022-07/category5-hurricane-resistingbuildings-en-2022.pdf"
+  },
+  {
+   "t": "BASC (PNNL) — Hip roof vs gable roof",
+   "u": "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof"
+  },
+  {
+   "t": "Jamaica Gleaner 2025 — Zinc still roofing material of choice (D. Goldson)",
+   "u": "https://jamaica-gleaner.com/article/business/20251203/zinc-still-roofing-material-choice-storm-victims-restore-homes"
+  },
+  {
+   "t": "The Daily Herald (Sint Maarten) — Hurricane-resistant metal sheeting roofs",
+   "u": "https://thedailyherald.sx/supplements/weekender/hurricane-resistant-metal-sheeting-roofs"
+  },
+  {
+   "t": "OAS CDMP — Minimum standards checklist",
+   "u": "https://www.oas.org/cdmp/document/toolkit/minstds.htm"
+  },
+  {
+   "t": "OAS CDMP — Roof connections slide (twisted straps)",
+   "u": "https://oas.org/cdmp/document/connect/tsld025.htm"
+  },
+  {
+   "t": "OAS CDMP — Built-in rafters slide",
+   "u": "https://oas.org/cdmp/document/connect/tsld027.htm"
+  },
+  {
+   "t": "OAS CDMP — Maintenance checks slide",
+   "u": "https://oas.org/cdmp/document/connect/tsld029.htm"
+  },
+  {
+   "t": "CRDC Jamaica — Safe roof retrofit booklet",
+   "u": "https://huairou.org/wp-content/uploads/2015/12/BookletSafeRoofRetrofit_JamaicaCRDC.pdf"
+  },
+  {
+   "t": "Jamaica Gleaner 2026 — Engineer urges proper strap installation",
+   "u": "https://jamaica-gleaner.com/article/news/20260311/engineer-urges-proper-strap-installation-boost-roof-protection"
+  },
+  {
+   "t": "EIRD — Evaluación del código de vientos de Nicaragua (RNC 1983)",
+   "u": "https://www.eird.org/cd/acs/Espanol/EvalCodi/HablaEsp/Vientos/NICARecv.pdf"
+  },
+  {
+   "t": "UNDP Cuba — Guía familiar colocación de techos",
+   "u": "https://www.undp.org/sites/g/files/zskgke326/files/2022-11/Gu%C3%ADa%20familiar%20colocaci%C3%B3n%20de%20techos.pdf"
+  },
+  {
+   "t": "OAS CDMP — Hurricane manual, porches",
+   "u": "https://oas.org/cdmp/document/chaman/chasect4.html"
+  },
+  {
+   "t": "Habitat for Humanity — Hurricane resilient wooden houses (Dominica)",
+   "u": "https://www.habitat.org/sites/default/files/20171011_HURRICANE%20RESILIENT%20WOODEN%20HOUSES_WEB.compressed.pdf"
+  },
+  {
+   "t": "IBHS — Wind damage amplifiers: porches, patio covers, overhangs",
+   "u": "https://ibhs.org/wind/wind-damage-amplifiers-porches-patio-covers-overhangs/"
+  },
+  {
+   "t": "BASC (PNNL) — Porches, carports and deck attachments (uplift table)",
+   "u": "https://basc.pnnl.gov/resource-guides/porches-carports-and-deck-attachments"
+  },
+  {
+   "t": "NC OSFM — High-wind porch post uplift",
+   "u": "https://ncosfm.gov/residential/4508-high-wind-porch-post-uplift/open"
+  },
+  {
+   "t": "NHC — Tropical Cyclone Report Hurricane Felix (2007)",
+   "u": "https://www.nhc.noaa.gov/data/tcr/AL062007_Felix.pdf"
+  },
+  {
+   "t": "UWI — Foil vs paint under galvanized roofs (Trinidad)",
+   "u": "https://uwispace.sta.uwi.edu/bitstreams/e43882ff-52bb-484d-ae16-ee4b0d5beb1a/download"
+  },
+  {
+   "t": "Fraunhofer/DOE 2013 — Roof and attic thermal radiation control",
+   "u": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/roof_attic_thermal_radiation_control.pdf"
+  },
+  {
+   "t": "Malaria Journal 2021 — Roof colour in Gambian test houses",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8555212"
+  },
+  {
+   "t": "UCR 2019 — Cool coating on galvanized sheet (Costa Rica)",
+   "u": "https://kimuk.conare.ac.cr/Record/PUCR_652ecf2c213a319bbfdaaa217228e9fe"
+  },
+  {
+   "t": "SINSA — Prodex AD10 foil foam roll",
+   "u": "https://www.sinsa.com.ni/aislante-termico-de-espuma-ad10-prodex-rollo122mtsx20mtsx10mmaluminioaluminio-100928121/p"
+  },
+  {
+   "t": "BlueScope — Prevent condensation problems",
+   "u": "https://www.bluescopesteel.com.au/howto/prevent-condensation-problems"
+  },
+  {
+   "t": "AEDO — Metal roof condensation in the Philippines",
+   "u": "https://aedoconstruction.com/blog/metal-roof-condensation-philippines/"
+  },
+  {
+   "t": "Sur Nicaragua — Thermostyl product page",
+   "u": "https://www.surnicaragua.com/product-page/thermostyl"
+  },
+  {
+   "t": "WBDG — Natural ventilation (stack formula)",
+   "u": "https://legacy.wbdg.org/node/3365"
+  },
+  {
+   "t": "BASC (PNNL) — Disaster-resistant roof venting",
+   "u": "https://basc.pnnl.gov/resource-guides/disaster-resistant-roof-venting"
+  },
+  {
+   "t": "UNF/FBC — Factors leading to ridge vent failure",
+   "u": "https://www.floridabuilding.org/fbc/commission/FBC_0622/HRAC/An_Investigation_of_the_Factors_Leading_to_Ridge_Vent_Failure_and_Passible_Mitigation_Solutions-Cigdem_Akan_UNF.pdf"
+  },
+  {
+   "t": "FIU IHRC — Roof and wall vents wind-driven rain tests",
+   "u": "https://ihrc.fiu.edu/wp-content/uploads/2012/05/HLMP_Year09_Section2_Roof_WallVents_RCMP08-09.pdf"
+  },
+  {
+   "t": "Blanco Chávez 2024 — Curvas IDF Nicaragua (La Calera, UNA)",
+   "u": "https://portal.amelica.org/ameli/journal/306/3065042007/html/"
+  },
+  {
+   "t": "NCC 2022 Part 7.4 — Gutters and downpipes",
+   "u": "https://ncc.abcb.gov.au/editions/ncc-2022/adopted/housing-provisions/7-roof-and-wall-cladding/part-74-gutters-and-downpipes"
+  },
+  {
+   "t": "TP49 — Roofwater harvesting (IRC)",
+   "u": "https://assets.publishing.service.gov.uk/media/57a08bdbed915d622c000f47/TP49Roofwater_07.pdf"
+  },
+  {
+   "t": "Wavin — Guía de instalación canales de lluvia",
+   "u": "https://mediahub.wavin.com/m/40c71fe76547c881/original/Gui-a-de-Instalacio-n-Canales-lluvia.pdf"
+  },
+  {
+   "t": "BID — Manual de cosecha de agua lluvia, Tegucigalpa (2017)",
+   "u": "https://publications.iadb.org/publications/spanish/document/Manual_de_construcci%C3%B3n_de_cosecha_de_aguas_lluvia_en_barrios_populares_de_Tegucigalpa_es.pdf"
+  },
+  {
+   "t": "GWP Centroamérica — Recomendaciones SCALL",
+   "u": "https://www.gwp.org/globalassets/global/gwp-cam_files/recomendaciones-scall.pdf"
+  },
+  {
+   "t": "J. Trop. Med. 2012 — Aedes in roof gutters, Guadeloupe",
+   "u": "https://doaj.org/article/aa7226759f89490087b9ad79c92bcc68"
+  },
+  {
+   "t": "World Housing Encyclopedia — Guatemalan adobe house (record 144)",
+   "u": "https://world-housing.net/wp-content/uploads/2024/09/record_144.pdf"
+  },
+  {
+   "t": "USGS OF 77-165 — Guatemala earthquake 1976",
+   "u": "https://pubs.usgs.gov/of/1977/0165/report.pdf"
+  },
+  {
+   "t": "EcoSur — Micro-concrete roof tile production unit",
+   "u": "https://ecosur.org/english/index.php/all-articles/64-general-information/tips/469-price-of-the-microconcret-roof-tile-production-unit"
+  },
+  {
+   "t": "Ternium — Teja Española Centroamérica",
+   "u": "https://amcen.ternium.com/media/puunhvle/ternium-teja-espanola-ca.pdf"
+  },
+  {
+   "t": "COSUDE/UNI — Guía de construcción segura, Tomo 1",
+   "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+  },
+  {
+   "t": "EERI — Manual popular de adobe (El Salvador)",
+   "u": "https://mitigation.eeri.org/wp-content/uploads/Manual_Popular_Adobe.pdf"
+  },
+  {
+   "t": "BASC (PNNL) — Clay or concrete tile roofs",
+   "u": "https://basc.pnnl.gov/resource-guides/clay-or-concrete-tile-roofs"
+  },
+  {
+   "t": "FEMA 488 Appendix D — Recovery advisories (tile roofs)",
+   "u": "https://www.fema.gov/sites/default/files/2020-08/fema488_appx_d_ras.txt"
+  },
+  {
+   "t": "BASC (PNNL) — Metal roofs (washers, stainless near the sea)",
+   "u": "https://basc.pnnl.gov/resource-guides/metal-roofs"
+  },
+  {
+   "t": "FAO — Farm structures: roofing",
+   "u": "https://www.fao.org/4/s1250e/S1250E0l.htm"
+  },
+  {
+   "t": "ThinkHazard — Chinandega earthquake hazard",
+   "u": "https://www.thinkhazard.org/en/report/2189-nicaragua-chinandega/EQ"
+  },
+  {
+   "t": "Level (BRANZ) — Harvesting rainwater",
+   "u": "https://www.level.org.nz/water/water-supply/mains-or-rainwater/harvesting-rainwater/"
+  },
+  {
+   "t": "Country Studies — Nicaragua climate",
+   "u": "https://countrystudies.us/nicaragua/21.htm"
+  },
+  {
+   "t": "lovendoaqui — Precios materiales de construcción Nicaragua 2026",
+   "u": "https://www.lovendoaqui.com/blog/precios-materiales-construccion-nicaragua-2026"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Techos y ventilación",
+   "summary": "Hola Ricardo, la semana en una línea: un techo tropical es una sola cadena — viga corona, flejes, estructura, lámina, tornillos, aleros, techo del corredor, capa térmica, ventilas y canales — y falla en el eslabón más débil, así que la cubierta se escoge de último y la plata se pone en la cadena de abajo. Lo barato es la geometría: un techo de cuatro aguas a 25–30° cae en el rango de pendiente con las menores presiones de viento en las pruebas y cuesta solo 2–4 láminas más por casa de trabajador (≈C$760–2,080, nuestro cálculo) más cabios un poco más largos y el trabajo de las limatesas, y un techo de corredor separado evita que un levantamiento de ~220–308 kg por m² (tabla PNNL) arranque el techo de la casa. Para el calor, el foil debajo de la lámina bajó la temperatura del cielo raso hasta 5 °C en Trinidad (UWI) — nosotros lo ponemos bajo las clavadoras por los huracanes —, mientras la pintura blanca dio más o menos 1 °C en pruebas independientes (Gambia, Costa Rica) — no le creas al 'hasta 15 °C' de la lata. Los canales tienen que aguantar un aguacero nica de ~200 mm/h (curvas IDF de la UNA) y nunca guardar agua: en Guadalupe el 17–37% de los canales criaba zancudos del dengue. Y la teja de barro pesa ~100 kg/m² contra ~4 kg/m² de la lámina de acero: nada de teja en las casas del Caribe, y en el Pacífico solo sobre una estructura calculada por ingeniero.",
+   "wins": [
+    "Pendiente de 25° (Pacífico) a 25–30° a cuatro aguas (Caribe) en vez del mínimo de 20% (~11°) de la etiqueta Ternium: +8–13% de lámina = 2–4 láminas de 12 pies más ≈ C$760–2,080 por techo de 60 m² (cálculo propio a C$380–520/lámina). Las pruebas ponen las menores presiones de viento cerca de 30° (CSTB vía JLC); el techo a cuatro aguas puede tener picos de presión hasta 50% menores que el de dos aguas (BASC).",
+    "Aleros de la casa ≤45 cm + un techo de corredor aparte a 15°, colgado de una viga de amarre atornillada a la viga corona, con el tapajuntas atornillado solo a las láminas del corredor. ≈ C$2,000–4,000 por casa (estimado) — contra perder ~28 láminas (C$10,600–14,600 solo en lámina, cálculo propio) si un corredor hecho alargando los cabios arranca el techo de la casa (OEA, Habitat Dominica, CRDC Jamaica).",
+    "Compra la lámina por milímetros, no por 'calibre': Ternium vende una '28 Com' de 0.18 mm y una '26' de 0.38–0.46 mm. Un pie de rey (~C$300, estimado) en la ferretería y la regla de ≥0.40 mm para casas (nuestra regla de trabajo) no cuestan nada extra en la factura.",
+    "Cinco detalles gratis del foil: cara brillante hacia una cámara de aire, tenso (no colgando) bajo las clavadoras, traslapes de 100 mm con cinta (BlueScope), el borde de abajo sale por fuera de la fascia, aleros ventilados y con malla. Costo: cinta + ~30 min de supervisión (estimado). Deciden si sacas el efecto probado o la mitad.",
+    "Ventilas calculadas, no adivinadas: 1/300 del cielo raso, mitad abajo y mitad arriba (código de EE. UU. vía BASC). Una casa de 60 m² necesita 0.10 m² + 0.10 m² netos ≈ una abertura con malla de 1–2 cm a lo largo de cada alero y de cada lado de la cumbrera ≈ C$1,500–3,000 (estimado). Nada de ventilas en los hastiales en La Cruz.",
+    "El trazado del canal no cuesta: bajante al centro (NCC ≤12 m por bajante), caída de 1% hacia cada lado, borde de afuera ≥10 mm más bajo que la fascia para que el rebalse caiga hacia afuera (NCC), ganchos cada ≤40 cm (Wavin) ≈ C$300–500 extra (estimado). Prueba con manguera al entregar: nada de agua parada a los 10 minutos.",
+    "Si pones teja en cualquier lado: un clavo o alambre resistente a la corrosión por teja, nada de cama de mortero, tejas de cumbrera atornilladas ≥25 mm (IRC vía BASC, FRSA/TRI; tornillos de cumbrera FEMA/JLC). ≈ C$4–8 por teja (estimado). Prueba levantando a mano una teja del alero: si se mueve, no está terminada."
+   ],
+   "investments": [
+    "Tornillos, no clavos: tornillos punta broca con arandela de sello en la cresta de la onda, en cada cresta en aleros/cumbrera/limatesas, cada 2da en el centro, ≤25 cm en el centro / 12.5 cm en los bordes, ≥3 cm dentro de la madera, clavadoras a ≤60 cm (OEA, ingeniero de Sint Maarten; Ternium certifica su patrón para 200 km/h — Félix tuvo ~260 km/h, por eso nuestro patrón en los bordes es más estricto). ≈ C$2,500–5,000 más por techo de 60 m² (estimado). Evita perder todo el techo (~28 láminas, cálculo propio) — la lámina es lo primero que se va (Gleaner 2025).",
+    "Un fleje en cada cabio hasta la viga corona: el folleto de reforzamiento del CRDC de Jamaica pide un fleje antihuracán por cabio con dos clavos de 3 pulgadas o dos tornillos de 1¾ pulgadas en cada punta, y pernos de ½ pulgada en la solera cada ≤4 pies (~1.2 m), metidos ≥5 pulgadas (~13 cm) en la viga. ~28 flejes en una casa de 6 × 8 m (cálculo propio: cabios a 61 cm) ≈ C$1,500–3,500 (estimado, reemplaza el cálculo anterior de 'unos cientos de córdobas' — no encontramos precio nica del fleje). Sin eso, los mejores tornillos se van volando junto con la estructura.",
+    "Postes del corredor amarrados arriba y abajo: cada poste a 2 m jala hacia arriba ~660 kg (Pacífico, fila de 130 mph) a ~920 kg (Caribe, fila de 150 mph) (cálculo propio con tablas PNNL/NC) → zapata ≥ levantamiento ÷ 0.6 (80×80×75 / 100×100×70 cm), base de poste separada 2.5 cm del concreto, riostras a 45°. ≈ C$10,000–20,000 por corredor de 5 postes (estimado).",
+    "Espuma con foil en las dos caras debajo de las clavadoras en todas las casas: Prodex AD10 ≈ C$302/m² (SINSA) → C$22,600–29,440 por casa de trabajador de 60 m² (cálculo propio). Hasta −5 °C en el cielo raso (pico UWI, foil bajo la lámina), −3.4 °C en el aire del entretecho (Fraunhofer), y atrapa el goteo de condensación de la noche. ≈ C$4,500–8,700 por °C (cálculo propio, medidas distintas) — igual o mejor negocio que la pintura (~C$8,400 por ~1 °C, estimado).",
+    "Cumbrera ventilada elevada con deflectores, atornillada con el mismo patrón que las láminas + entrada de alero en dos etapas, probada con manguera en una maqueta de 1 m: ≈ C$3,000–6,000 extra por casa (estimado). FEMA encontró que las cumbreras ventiladas que fallaron causaron 'infiltración de agua significativa' en Florida — en La Cruz se hace así o no se pone ventila alta.",
+    "Canal → primeras aguas → tanque de 2,500 L: ≈ US$141 (precios de Honduras 2017, BID) ≈ C$5,200 (estimado). Un techo de zinc de 66 m² da ~59 L por mm de lluvia (C 0.9, GWP); el tanque se llena con ~42 mm y alcanza para 17–25 días de agua de una familia de 5 (cálculo propio). En todas las casas del Pacífico.",
+    "La teja de barro solo como decisión estructural: estructura calculada, viga corona de 15 × 20 cm con pines en cada cabio (COSUDE/UNI, EERI), paredes reforzadas, base de lámina atornillada + membrana bajo la teja. +30–60% sobre un techo de zinc atornillado (estimado). Solo en la casa de playa del Pacífico; en el Caribe, no."
+   ],
+   "guide": [
+    "1 · Empieza por abajo de la cadena. Un techo es cubierta → clavadora → cabio → fleje/pin → viga corona → pared reforzada → zapata, y falla en el eslabón más débil (Skeptic de la semana 4; USGS sobre Guatemala 1976; Gleaner 2025: primero falla la lámina, después la estructura, después las paredes). Antes de escoger lámina o teja, las paredes necesitan una viga corona continua (guía COSUDE/UNI: 0.15 × 0.20 m) sobre mampostería confinada o reforzada, con un anclaje colado en cada posición de cabio. Revisa la zona de viento con tu ingeniero: en la tabla de viento del RNC de 1983 (revisión de la EIRD) la costa del Pacífico es Zona 1 (presión básica 40 kg/m² para edificios de hasta 10 m) y los pueblos de la costa Caribe son Zona 2 (70 kg/m²) — 1.75 veces más (cálculo propio) — y la revisión de la EIRD califica la normativa de viento de 'desactualizada e incompleta'. Úsala como piso, no como diseño: tu ingeniero diseña con el RNC-07 vigente, que puede ser distinto.",
+    "2 · Amarra cada cabio. El folleto de reforzamiento del CRDC de Jamaica: un fleje antihuracán por cabio, dos clavos de 3 pulgadas o dos tornillos de 1¾ pulgadas en cada punta; solera sujeta con pernos de ½ pulgada cada ≤4 pies (~1.2 m), metidos ≥5 pulgadas (~13 cm) en la viga y con ≥2 pulgadas por encima. OEA: flejes torcidos clavados a través del cabio con clavos de 2½ pulgadas, puntas dobladas, no muy cerca del borde; si los cabios se cuelan dentro de la viga, los estribos no se cierran arriba o 'se abren'. En techo de clavadoras de acero, suelda las clavadoras C a pines dejados en la viga (manual EERI El Salvador) o atorníllalas, como hace la guía del PNUD en Cuba con lazos soldados a las varillas de la viga. Cerca del mar: galvanizado en caliente o inoxidable.",
+    "3 · Escoge la forma: cuatro aguas, 25–30°. 25° en el Pacífico, 25–30° a cuatro aguas en el Caribe (CSTB: menores presiones cerca de 30°; Gleaner 2024: <20° propenso a levantarse, >35° más fuerza; OPS: dos aguas ≥20°, cuatro aguas ≥22.6°). El techo a cuatro aguas puede bajar los picos de presión hasta 50% frente al de dos aguas y elimina el triángulo alto de bloque del hastial (≈1.7 m de alto en una luz de 6 m a 30°, cálculo propio) que se cae en los terremotos. Costo: área del techo × 1/cos(ángulo) → +8% de lámina a 25°, +13% a 30° frente a 11° (cálculo propio).",
+    "4 · Estructura bien cerrada. Cabios a ~61 cm (OEA, Sint Maarten después de Irma), clavadoras a ≤60 cm (OEA máximo 2 pies; los ≤1.2 m de Cuba son el mínimo de una isla pobre, no nuestra meta). Tirantes cada segundo o tercer par de cabios (CRDC). Madera: duramen o tratada, mantenida seca; o clavadoras C galvanizadas. El comején y la pudrición atacan primero la madera mojada (semana 1).",
+    "5 · Compra la lámina correcta. Mide el grosor con pie de rey: la '26' de Ternium es 0.38–0.46 mm pero su '28 Com' es 0.18 mm. Nuestra regla: ≥0.40 mm para casas, 0.43–0.53 mm en el Caribe (la OEA recomienda calibre 24, nunca más delgado que 26). A menos de ~900 m del mar (PNNL/FEMA 3,000 pies para fijaciones; para la lámina es nuestra regla) usa aluzinc (AZ50) o lámina prepintada. Guárdala sobre tarimas bajo techo; barre la viruta del taladro el mismo día (Ternium).",
+    "6 · Fíjala como si viniera un huracán. Tornillos punta broca con arandela de sello por la cresta, ≥3 cm dentro de la madera (ingeniero de Sint Maarten), arandela que selle sin aplastarse (PNNL). Cada cresta en aleros, cumbrera y limatesas; cada segunda cresta en el centro; ≤25 cm en el centro y 12.5 cm en los bordes (ingeniero de Sint Maarten, lista de la OEA). Traslapes de 20 cm en los extremos (Ternium). Usa taladro con tope de profundidad. Ternium certifica 4 tornillos por clavadora por lámina para 200 km/h — Félix tuvo ~260 km/h, por eso nuestro patrón en los bordes es más estricto.",
+    "7 · Aleros cortos en la casa, techo del corredor aparte. Aleros de la casa ≤45 cm (Habitat Dominica; la OEA dice 20 cm abiertos); la lámina sobresale 50 mm de la fascia (FAO). El corredor lleva su propio techo de una sola agua a 15° (27%): viga de amarre atornillada a la cara de la viga corona justo debajo del alero de la casa (½ pulgada cada 60 cm es nuestra regla de trabajo — que la confirme el ingeniero), tapajuntas atornillado solo a las láminas del corredor. Nunca alargues los cabios de la casa 3 m, nunca un corredor medio cerrado (OEA), nunca la viga de amarre sobre la fascia (IBHS). Si la casa no tiene una viga corona de verdad, pon una segunda línea de postes pegada a la pared.",
+    "8 · Haz la cuenta de los postes antes de colar. Levantamiento por m² × área tributaria (método del jefe de bomberos de Carolina del Norte). Postes a 2 m en un corredor de 3 m cargan 3 m² cada uno → ~660 kg hacia arriba a 220 kg/m² (fila de 130 mph de PNNL, Pacífico) o ~920 kg a 308 kg/m² (fila de 150 mph, Caribe — Félix 2007 tocó tierra a ~160 mph, NHC). Peso de la zapata ≥ levantamiento ÷ 0.6 (nuestro estimado de la práctica de EE. UU.) → 80 × 80 × 75 cm en el Pacífico, 100 × 100 × 70 cm en el Caribe (cálculo propio; 2,400 kg/m³). Conector arriba y abajo de cada poste (BASC/IBHS), pie del poste 2.5 cm sobre el concreto, riostras a 45° en los dos sentidos. Que el ingeniero revise la casa de playa y todo lo de La Cruz — Félix (~160 mph) pasó la fila de 150 mph que usamos.",
+    "9 · Frena el calor radiante bajo la lámina. Espuma con foil en las dos caras (Prodex AD10, C$302/m², SINSA) fijada por DEBAJO de las clavadoras — nunca entre la lámina y la clavadora (la arandela apretaría espuma blanda: nuestra regla de huracán). Cara brillante hacia la cámara de aire (emitancia 0.03–0.06, Fraunhofer; solo ayuda frente al aire — nuestra explicación), tensa sin colgar, traslapes de 100 mm con cinta (BlueScope), borde de abajo por fuera de la fascia. En el Caribe es primero una capa contra la condensación: en Dumaguete, Filipinas, a la misma latitud, las mínimas de la noche quedan a 0.1–1.1 °C del punto de rocío (PAGASA vía AEDO). La pintura blanca es un extra del Pacífico, ~1 °C (Gambia, UCR), no un sustituto. Mantén la espuma lejos de cualquier fogón de leña o carbón; el foil conduce electricidad, así que los cables van en tubo. En techo de cabios de madera, el ingeniero aprueba la fijación de las clavadoras a través de la espuma.",
+    "10 · Deja respirar el entretecho — sin abrirle un hoyo al huracán. Área neta de ventila 1/300 del cielo raso, mitad en los aleros, mitad en la cumbrera (BASC); 60 m² → 0.10 + 0.10 m² netos ≈ aberturas con malla de 1–2 cm (cálculo propio; la malla quita más o menos la mitad del área libre — estimado). Eso renueva el entretecho de ~30 m³ unas 6 veces por hora; 2–3 veces más grande da ~15 en el Pacífico (cálculo propio, fórmula de chimenea de WBDG). Ventila alta = cumbrera elevada con deflectores y goteros, atornillada con el patrón de las láminas; entrada del alero en dos etapas. Nada de ventilas en el hastial con cumbrera ventilada (BASC) y ninguna en La Cruz; lo que no se pueda cerrar se tapa antes de una tormenta (FIU). Sin cielo raso, pon celosías arriba en las paredes. Nunca cortes la viga de cumbrera ni las clavadoras para una ventila sin ingeniero.",
+    "11 · Canales para la tormenta que de verdad te cae, después un tanque. Intensidad de diseño ~210 mm/h en el Pacífico (IDF de la UNA, 5 min, 10 años: Managua 208.6, Rivas 189.8) y ~250 mm/h en el Caribe (estimado con Darwin, NCC). Caudal = mm/h × m² ÷ 3,600 → ~1.9–2.3 L/s por cada lado de techo de 33 m² (aleros de 60 cm, conservador; cálculo propio). Tamaño ≥6,000 mm² (Pacífico, nuestra elección entre los 5,200–6,500 del NCC) y ≥7,900 mm² o media caña de 150 mm (Caribe). Bajante al centro, caída de 1% hacia cada lado, borde de afuera ≥10 mm más bajo que la fascia, ganchos a ≤40 cm, centro del canal ~20 mm por fuera del borde de la lámina (TP49). En el Pacífico conecta un desviador de primeras aguas (0.5–1 L/m² después del verano polvoso) y un tanque de 2,500 L en el suelo (lleno pesa 2.5 t — una base elevada necesita ingeniero). Trata el agua del tanque antes de tomarla; nunca juntes agua para tomar de techos con botaguas de plomo o madera tratada (Level/BRANZ). Trabajo de canales: dos personas, escalera a 1 en 4.",
+    "12 · La teja se decide de último — pensando en el peso. Teja de barro ~100 kg/m² (WHE Guatemala), microconcreto (MCR) ~29 kg/m² (EcoSur, cálculo propio), lámina de acero tipo teja 4.08 kg/m² (Ternium): en un terremoto la fuerza lateral crece con esa masa (~24 veces barro contra acero, cálculo propio). Si pones teja: estructura calculada, viga corona con pines, base de lámina atornillada + membrana, una fijación por teja, nada de mortero, cumbrera atornillada, primera fila del alero con clips, inoxidable/cobre a menos de ~900 m del mar (FEMA). Casas del Caribe: sin teja — FEMA dice que las tejas se quiebran con escombros volando aunque estén bien fijadas. El barro de R va a pisos y paredes.",
+    "13 · Construye en el orden correcto y prueba antes de repetir. Orden: viga corona con anclajes → flejes → cabios + tirantes → foil bajo las clavadoras → láminas atornilladas → cumbrera con deflectores → techo del corredor aparte → canales. En la primera casa de trabajadores haz una maqueta de 1 m de cumbrera y alero y échale manguera (como en la FIU), revisa que los tornillos no aplasten las crestas y prueba levantando los bordes. Después copia la casa 10 veces. Seguridad: a 30° (58%) nadie camina sobre la lámina — escalera de techo enganchada en la cumbrera, arnés amarrado a la estructura, pisar solo sobre las líneas de clavadoras, nunca con viento, lluvia o rayos.",
+    "14 · Mantén vivo el techo: un calendario. Cada mes en el invierno: limpia canales, vacía el desviador de primeras aguas, busca agua parada (Aedes). Cada año antes de la temporada de tormentas (el CRDC recomienda revisar el techo cada año; la OEA lista fijaciones, cabios/clavadoras y uniones): reaprieta o cambia tornillos y arandelas flojos u oxidados, revisa cada fleje y conector de poste por óxido, mira debajo de la lámina buscando manchas de óxido y goteo en el foil, limpia la malla de las ventilas de avispas y moho, lava los techos blancos del Pacífico después del verano polvoso (estimado). Antes de un aviso de huracán en La Cruz: baja los tramos de canal desmontables, tapa las ventilas que no se cierran, saca hamacas y muebles del corredor."
+   ],
+   "sites": {
+    "pacific": {
+     "why": "Aposentillo está en la Zona 1 de viento de la tabla del RNC de 1983 (revisión de la EIRD; el ingeniero usa el RNC-07) (presión básica 40 kg/m², contra 70 en la costa Caribe) y el sol manda en el largo verano, así que toda la cadena funciona como la enseñamos: cuatro aguas a 25°, lámina atornillada sobre flejes en cada cabio, techo del corredor aparte con la fila de 130 mph (~660 kg por poste a 2 m), foil bajo las clavadoras más ventilas con malla más grandes (2–3 veces el mínimo de 1/300, estimado) y, si quieres, techo blanco lavado cada verano. El aire salado es el enemigo del metal: aluzinc o lámina pintada y tornillos y flejes inoxidables o con recubrimiento a menos de ~900 m de la playa (FEMA/PNNL). Los canales van a un desviador de primeras aguas y a un tanque — el verano los vuelve fuente de agua. La amenaza sísmica es alta en Chinandega (ThinkHazard): teja de barro solo sobre estructura calculada con viga corona (para la teja, el veredicto es Adaptar)."
+    },
+    "caribbean": {
+     "why": "La Cruz probablemente está en la Zona 2 (EIRD: pueblos de la costa Caribe, 1.75 veces la presión básica del Pacífico — confírmalo con el ingeniero, La Cruz está tierra adentro) y Félix tocó tierra cerca de Punta Gorda, al norte de La Cruz, a ~160 mph en 2007 (NHC), con 2,500–6,500 mm de lluvia al año. Adapta todo hacia arriba: cuatro aguas a 25–30°, lámina de 0.43–0.53 mm, clavadoras a ≤60 cm, patrón completo de tornillos y un fleje en cada cabio, corredor calculado con la fila de 150 mph (~920 kg por poste, zapata de ~1,540 kg o más, ingeniero — ojo con la flotación si el nivel freático está alto). El foil bajo las clavadoras es sobre todo la capa contra el goteo; las ventilas se quedan en el mínimo de 1/300 (código de EE. UU. vía BASC), sin ventilas en los hastiales y con cumbrera con deflectores o sin ventila alta; canales ≥7,900 mm², amarrados y desmontables antes de un aviso. Nada de teja de barro en las casas: los escombros la quiebran aunque esté fijada (FEMA)."
+    }
+   },
+   "quiz": [
+    {
+     "q": "Pasar del mínimo de 11° de la etiqueta a un techo de 30° aumenta la lámina en 1/cos(ángulo). En un techo de casa de trabajador de 60 m², ¿más o menos cuánta lámina más compras?",
+     "options": [
+      "Como 1%",
+      "Como 13% (2–4 láminas más)",
+      "Como 40%",
+      "Como el doble"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Todas las guías de huracanes del Caribe que leímos (OEA, Habitat Dominica, CRDC Jamaica) dicen lo mismo sobre el corredor. ¿Qué?",
+     "options": [
+      "Alarga los cabios de la casa para que sea un solo techo fuerte",
+      "Dale al corredor su propio techo aparte, para que, si falla, el techo de la casa no se mueva",
+      "Cierra el corredor por tres lados para tapar el viento",
+      "Fija el techo del corredor a la fascia"
+     ],
+     "a": 1
+    },
+    {
+     "q": "En La Cruz usamos ~308 kg/m² de levantamiento (fila de 150 mph de PNNL). Un poste del corredor carga 3 m² de techo. ¿Más o menos cuántos kilos jalan ese poste hacia arriba en la tormenta de diseño?",
+     "options": [
+      "~90 kg",
+      "~300 kg",
+      "~920 kg",
+      "~9,200 kg"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Una pintura nica para techos dice que baja la temperatura adentro 'hasta 15 °C'. Las pruebas de campo independientes de techos blancos (Gambia, Costa Rica) midieron más o menos…",
+     "options": [
+      "15 °C",
+      "8 °C",
+      "Como 1 °C",
+      "Calentó los cuartos"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Con la regla de 1/300 (mitad abajo, mitad arriba), ¿cuánta área NETA de ventila necesita una casa de trabajador de 60 m² en los aleros, y otra igual en la cumbrera?",
+     "options": [
+      "0.01 m² cada una",
+      "0.10 m² cada una",
+      "1 m² cada una",
+      "6 m² cada una"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Un aguacero de 5 minutos de ~209 mm/h (IDF de la UNA, Managua) cae sobre un lado de techo de 33 m². Caudal = mm/h × m² ÷ 3,600. ¿Qué tiene que llevar ese canal?",
+     "options": [
+      "~0.2 L/s",
+      "~1.9 L/s",
+      "~19 L/s",
+      "~69 L/s"
+     ],
+     "a": 1
+    },
+    {
+     "q": "La teja de barro vieja pegada con mortero pesa ~100 kg/m²; la lámina de acero tipo teja ~4 kg/m². En un terremoto, ¿más o menos cuánta más fuerza lateral le mete el techo de barro a las paredes?",
+     "options": [
+      "Como 2 veces",
+      "Como 5 veces",
+      "Como 24 veces",
+      "Ninguna — la teja pesa más pero es más rígida"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Visión general: tienes plata para UN solo paquete de mejora más allá de un techo de zinc básico en las 10 casas de trabajadores de La Cruz. ¿Cuál protege más?",
+     "options": [
+      "Teja de barro por cómo se ve",
+      "Tornillos en la cresta + un fleje en cada cabio hasta la viga corona",
+      "Ventilas en los dos hastiales",
+      "Pintura blanca de 'hasta 15 °C'"
+     ],
+     "a": 1
+    }
+   ],
+   "next_theme": "Semana 5 — Lote y forma de la casa: sol y viento a 12°N, plantas en L y con patio que envuelven el corredor en sombra, zonificar cuartos calientes, frescos y húmedos, y cómo evitar la McMansión."
+  },
+  "pt": {
+   "theme": "Telhados e ventilação",
+   "summary": "Oi Ricardo, a semana numa linha: um telhado tropical é uma corrente só — cinta de amarração, fitas metálicas, estrutura, telha metálica, parafusos, beirais, telhado da varanda, camada térmica, ventilação e calhas — e falha no elo mais fraco; então escolha a cobertura por último e gaste na corrente embaixo dela. A parte barata é a geometria: um telhado de quatro águas a 25–30° fica na faixa de inclinação com as menores pressões de vento nos testes e custa só 2–4 telhas metálicas a mais por casa de trabalhador (≈C$760–2.080, nossa conta) mais caibros um pouco mais longos e o trabalho dos espigões, e um telhado de varanda separado impede que uma sucção de ~220–308 kg por m² (tabela PNNL) arranque o telhado da casa. Para o calor, a manta de alumínio sob a telha baixou a temperatura do forro em até 5 °C em Trinidad (UWI) — nós a pomos sob as terças por causa dos furacões —, enquanto a tinta branca rendeu cerca de 1 °C em testes independentes (Gâmbia, Costa Rica) — ignore o 'até 15 °C' da lata. As calhas precisam levar um aguaceiro nicaraguense de ~200 mm/h (curvas IDF da UNA) e nunca acumular água: em Guadalupe 17–37% das calhas criavam mosquitos da dengue. E a telha de barro pesa ~100 kg/m² contra ~4 kg/m² da telha de aço: nada de telha de barro nas casas do Caribe, e no Pacífico só sobre uma estrutura calculada por engenheiro.",
+   "wins": [
+    "Inclinação de 25° (Pacífico) a 25–30° em quatro águas (Caribe) em vez do mínimo de 20% (~11°) do rótulo Ternium: +8–13% de telha metálica = 2–4 telhas metálicas de 12 pés a mais ≈ C$760–2.080 por telhado de 60 m² (conta própria a C$380–520/telha). Os testes põem as menores pressões de vento perto de 30° (CSTB via JLC); o telhado de quatro águas pode ter picos de pressão até 50% menores que o de duas águas (BASC).",
+    "Beirais da casa ≤45 cm + um telhado de varanda separado a 15°, pendurado numa viga de apoio parafusada na cinta de amarração, com o rufo parafusado só nas telhas da varanda. ≈ C$2.000–4.000 por casa (estimativa) — contra perder ~28 telhas (C$10.600–14.600 só em telha, conta própria) se uma varanda feita prolongando os caibros arrancar o telhado da casa (OEA, Habitat Dominica, CRDC Jamaica).",
+    "Compre a telha metálica por milímetro, não por 'calibre': a Ternium vende uma '28 Com' de 0,18 mm e uma '26' de 0,38–0,46 mm. Um paquímetro (~C$300, estimativa) no depósito e a regra de ≥0,40 mm para casas (nossa regra de trabalho) não custam nada a mais na nota.",
+    "Cinco detalhes grátis da manta: face brilhante voltada para um vão de ar, esticada (sem barriga) sob as terças, sobreposições de 100 mm com fita (BlueScope), borda de baixo saindo por fora da testeira, beirais ventilados e telados. Custo: fita + ~30 min de supervisão (estimativa). Decidem se você tem o efeito testado ou a metade.",
+    "Ventilação calculada, não chutada: 1/300 do forro, metade embaixo e metade em cima (código dos EUA via BASC). Uma casa de 60 m² precisa de 0,10 m² + 0,10 m² líquidos ≈ uma fresta telada de 1–2 cm ao longo de cada beiral e de cada lado da cumeeira ≈ C$1.500–3.000 (estimativa). Nada de venezianas nas empenas em La Cruz.",
+    "O traçado da calha não custa nada: condutor no meio (NCC ≤12 m por condutor), caimento de 1% para cada lado, borda da frente ≥10 mm abaixo da testeira para o transbordo cair para fora (NCC), suportes a cada ≤40 cm (Wavin) ≈ C$300–500 a mais (estimativa). Teste com mangueira na entrega: nada de água parada depois de 10 minutos.",
+    "Se puser telha de barro em qualquer lugar: um prego ou arame resistente à corrosão por telha, nada de assentamento em argamassa, telhas da cumeeira parafusadas ≥25 mm (IRC via BASC, FRSA/TRI; parafusos da cumeeira FEMA/JLC). ≈ C$4–8 por telha (estimativa). Tente levantar com a mão uma telha do beiral: se mexer, não está pronta."
+   ],
+   "investments": [
+    "Parafusos, não pregos: parafusos autobrocantes com arruela de vedação na crista da onda, em toda crista nos beirais/cumeeira/espigões, a cada 2ª no meio, ≤25 cm no meio / 12,5 cm nas bordas, ≥3 cm dentro da madeira, terças a ≤60 cm (OEA, engenheiro de Sint Maarten; a Ternium certifica seu padrão para 200 km/h — o Félix teve ~260 km/h, por isso nosso padrão nas bordas é mais rígido). ≈ C$2.500–5.000 a mais por telhado de 60 m² (estimativa). Evita perder o telhado inteiro (~28 telhas metálicas, conta própria) — as telhas são as primeiras a ir (Gleaner 2025).",
+    "Uma fita metálica em cada caibro até a cinta de amarração: o manual de reforço do CRDC da Jamaica pede uma fita anti-furacão por caibro com dois pregos de 3 polegadas ou dois parafusos de 1¾ polegada em cada ponta, e chumbadores de ½ polegada no frechal a cada ≤4 pés (~1,2 m), entrando ≥5 polegadas (~13 cm) na cinta. ~28 fitas numa casa de 6 × 8 m (conta própria: caibros a 61 cm) ≈ C$1.500–3.500 (estimativa, substitui a anterior de 'algumas centenas de córdobas' — não achamos preço nicaraguense da fita). Sem isso, os melhores parafusos saem voando junto com a estrutura.",
+    "Pilares da varanda amarrados em cima e embaixo: cada pilar a 2 m puxa para cima ~660 kg (Pacífico, linha de 130 mph) a ~920 kg (Caribe, linha de 150 mph) (conta própria com tabelas PNNL/NC) → sapata ≥ sucção ÷ 0,6 (80×80×75 / 100×100×70 cm), base de pilar 2,5 cm acima do concreto, mãos-francesas a 45°. ≈ C$10.000–20.000 por varanda de 5 pilares (estimativa).",
+    "Espuma com alumínio nas duas faces sob as terças em todas as casas: Prodex AD10 ≈ C$302/m² (SINSA) → C$22.600–29.440 por casa de trabalhador de 60 m² (conta própria). Até −5 °C no forro (pico UWI, manta sob a telha), −3,4 °C no ar do sótão (Fraunhofer), e segura o gotejamento de condensação da noite. ≈ C$4.500–8.700 por °C (conta própria, medidas diferentes) — tão bom ou melhor negócio que a tinta (~C$8.400 por ~1 °C, estimativa).",
+    "Cumeeira ventilada elevada com defletores, parafusada no mesmo padrão das telhas + entrada no beiral em dois estágios, testada com mangueira numa maquete de 1 m: ≈ C$3.000–6.000 a mais por casa (estimativa). A FEMA achou que cumeeiras ventiladas que falharam causaram 'infiltração de água significativa' na Flórida — em La Cruz é assim ou sem ventilação alta.",
+    "Calha → descarte das primeiras águas → caixa de 2.500 L: ≈ US$141 (preços de Honduras 2017, BID) ≈ C$5.200 (estimativa). Um telhado metálico de 66 m² dá ~59 L por mm de chuva (C 0,9, GWP); a caixa enche com ~42 mm e dura 17–25 dias de água de uma família de 5 (conta própria). Em todas as casas do Pacífico.",
+    "Telha de barro só como decisão estrutural: estrutura calculada, cinta de 15 × 20 cm com pinos em cada caibro (COSUDE/UNI, EERI), paredes armadas, base de telha metálica parafusada + manta sob a telha. +30–60% sobre um telhado metálico parafusado (estimativa). Só na casa de praia do Pacífico; no Caribe, não."
+   ],
+   "guide": [
+    "1 · Comece por baixo da corrente. Um telhado é cobertura → terça → caibro → fita/pino → cinta de amarração → parede armada → sapata, e falha no elo mais fraco (Skeptic da semana 4; USGS sobre Guatemala 1976; Gleaner 2025: primeiro falham as telhas, depois a estrutura, depois as paredes). Antes de escolher telha metálica ou de barro, as paredes precisam de uma cinta contínua (guia COSUDE/UNI: 0,15 × 0,20 m) sobre alvenaria confinada ou armada, com um chumbador concretado em cada posição de caibro. Confira a zona de vento com seu engenheiro: na tabela de vento do RNC de 1983 (revisão da EIRD) a costa do Pacífico é Zona 1 (pressão básica 40 kg/m² para edifícios de até 10 m) e as cidades da costa do Caribe são Zona 2 (70 kg/m²) — 1,75 vez mais (conta própria) — e a revisão da EIRD chama a norma de vento de 'desactualizada e incompleta'. Use-a como piso, não como projeto: seu engenheiro projeta com o RNC-07 vigente, que pode ser diferente.",
+    "2 · Amarre cada caibro. O manual de reforço do CRDC da Jamaica: uma fita anti-furacão por caibro, dois pregos de 3 polegadas ou dois parafusos de 1¾ polegada em cada ponta; frechal preso por chumbadores de ½ polegada a cada ≤4 pés (~1,2 m), entrando ≥5 polegadas (~13 cm) na cinta e com ≥2 polegadas acima dela. OEA: fitas torcidas pregadas atravessando o caibro com pregos de 2½ polegadas, pontas dobradas, não muito perto da borda; se os caibros forem concretados dentro da cinta, os estribos não podem ser fechados em cima ou 'vão abrir'. Em telhado com terças de aço, solde as terças C em pinos deixados na cinta (manual EERI El Salvador) ou parafuse, como faz o guia do PNUD em Cuba com alças soldadas aos ferros da cinta. Perto do mar: galvanizado a fogo ou inox.",
+    "3 · Escolha a forma: quatro águas, 25–30°. 25° no Pacífico, 25–30° em quatro águas no Caribe (CSTB: menores pressões perto de 30°; Gleaner 2024: <20° propenso a arrancar, >35° mais força; OPAS: duas águas ≥20°, quatro águas ≥22,6°). O telhado de quatro águas pode baixar os picos de pressão em até 50% frente ao de duas águas e elimina o triângulo alto de bloco da empena (≈1,7 m de altura num vão de 6 m a 30°, conta própria) que cai nos terremotos. Custo: área do telhado × 1/cos(ângulo) → +8% de telha a 25°, +13% a 30° frente a 11° (conta própria).",
+    "4 · Estrutura bem fechada. Caibros a ~61 cm (OEA, Sint Maarten depois do Irma), terças a ≤60 cm (OEA máximo 2 pés; os ≤1,2 m de Cuba são o mínimo de uma ilha pobre, não nossa meta). Tirantes a cada segundo ou terceiro par de caibros (CRDC). Madeira: cerne ou tratada, mantida seca; ou terças C galvanizadas. Cupins e podridão atacam primeiro a madeira molhada (semana 1).",
+    "5 · Compre a telha certa. Meça a espessura com paquímetro: a '26' da Ternium tem 0,38–0,46 mm, mas a '28 Com' tem 0,18 mm. Nossa regra: ≥0,40 mm para casas, 0,43–0,53 mm no Caribe (a OEA recomenda bitola 24, nunca mais fina que 26). A menos de ~900 m do mar (PNNL/FEMA 3.000 pés para fixações; para a telha é nossa regra) use aluzinco (AZ50) ou telha metálica pré-pintada. Guarde sobre paletes debaixo de teto; varra as limalhas da furadeira no mesmo dia (Ternium).",
+    "6 · Fixe como se viesse um furacão. Parafusos autobrocantes com arruela de vedação pela crista, ≥3 cm dentro da madeira (engenheiro de Sint Maarten), arruela vedando sem amassar (PNNL). Toda crista nos beirais, cumeeira e espigões; a cada segunda crista no meio; ≤25 cm no meio e 12,5 cm nas bordas (engenheiro de Sint Maarten, lista da OEA). Sobreposição de 20 cm nas pontas (Ternium). Use furadeira com limitador de profundidade. A Ternium certifica 4 parafusos por terça por telha para 200 km/h — o Félix teve ~260 km/h, por isso nosso padrão nas bordas é mais rígido.",
+    "7 · Beirais curtos na casa, telhado da varanda separado. Beirais da casa ≤45 cm (Habitat Dominica; a OEA diz 20 cm abertos); a telha passa 50 mm da testeira (FAO). A varanda ganha seu próprio telhado de uma água a 15° (27%): viga de apoio parafusada na face da cinta logo abaixo do beiral da casa (½ polegada a cada 60 cm é nossa regra de trabalho — o engenheiro confirma), rufo parafusado só nas telhas da varanda. Nunca prolongue os caibros da casa 3 m, nunca uma varanda meio fechada (OEA), nunca a viga de apoio na testeira (IBHS). Se a casa não tem cinta de verdade, use uma segunda linha de pilares encostada na parede.",
+    "8 · Faça a conta dos pilares antes de concretar. Sucção por m² × área de influência (método do corpo de bombeiros da Carolina do Norte). Pilares a 2 m numa varanda de 3 m levam 3 m² cada → ~660 kg para cima a 220 kg/m² (linha de 130 mph da PNNL, Pacífico) ou ~920 kg a 308 kg/m² (linha de 150 mph, Caribe — o Félix 2007 tocou terra a ~160 mph, NHC). Peso da sapata ≥ sucção ÷ 0,6 (nossa estimativa da prática dos EUA) → 80 × 80 × 75 cm no Pacífico, 100 × 100 × 70 cm no Caribe (conta própria; 2.400 kg/m³). Conector em cima e embaixo de cada pilar (BASC/IBHS), pé do pilar 2,5 cm acima do concreto, mãos-francesas a 45° nos dois sentidos. O engenheiro confere a casa de praia e tudo em La Cruz — o Félix (~160 mph) passou da linha de 150 mph que usamos.",
+    "9 · Barre o calor radiante sob a telha. Espuma com alumínio nas duas faces (Prodex AD10, C$302/m², SINSA) fixada POR BAIXO das terças — nunca entre a telha e a terça (a arruela apertaria espuma mole: nossa regra de furacão). Face brilhante para o vão de ar (emitância 0,03–0,06, Fraunhofer; só ajuda voltada para o ar — nossa explicação), esticada sem barriga, sobreposições de 100 mm com fita (BlueScope), borda de baixo por fora da testeira. No Caribe ela é primeiro uma camada contra a condensação: em Dumaguete, Filipinas, na mesma latitude, as mínimas da noite ficam a 0,1–1,1 °C do ponto de orvalho (PAGASA via AEDO). A tinta branca é um extra do Pacífico, ~1 °C (Gâmbia, UCR), não um substituto. Mantenha a espuma longe de qualquer fogão a lenha ou carvão; o alumínio conduz eletricidade, então a fiação vai em eletroduto. Em telhado de caibros de madeira, o engenheiro aprova a fixação das terças através da espuma.",
+    "10 · Deixe o sótão respirar — sem abrir um buraco para o furacão. Área líquida de ventilação 1/300 do forro, metade nos beirais, metade na cumeeira (BASC); 60 m² → 0,10 + 0,10 m² líquidos ≈ frestas teladas de 1–2 cm (conta própria; a tela tira mais ou menos metade da área livre — estimativa). Isso renova o sótão de ~30 m³ umas 6 vezes por hora; 2–3 vezes maior dá ~15 no Pacífico (conta própria, fórmula do efeito chaminé da WBDG). Ventilação alta = cumeeira elevada com defletores e pingadeiras, parafusada no padrão das telhas; entrada do beiral em dois estágios. Nada de venezianas na empena com cumeeira ventilada (BASC) e nenhuma em La Cruz; o que não fecha recebe tampa antes da tempestade (FIU). Sem forro, ponha venezianas no alto das paredes. Nunca corte a viga da cumeeira nem as terças para uma ventilação sem engenheiro.",
+    "11 · Calhas para a chuva que realmente cai, depois uma caixa d'água. Intensidade de projeto ~210 mm/h no Pacífico (IDF da UNA, 5 min, 10 anos: Manágua 208,6, Rivas 189,8) e ~250 mm/h no Caribe (estimativa a partir de Darwin, NCC). Vazão = mm/h × m² ÷ 3.600 → ~1,9–2,3 L/s por lado de telhado de 33 m² (beirais de 60 cm, conservador; conta própria). Tamanho ≥6.000 mm² (Pacífico, nossa escolha entre os 5.200–6.500 do NCC) e ≥7.900 mm² ou meia-cana de 150 mm (Caribe). Condutor no meio, caimento de 1% para cada lado, borda da frente ≥10 mm abaixo da testeira, suportes a ≤40 cm, centro da calha ~20 mm por fora da borda da telha (TP49). No Pacífico ligue um descarte das primeiras águas (0,5–1 L/m² depois da seca poeirenta) e uma caixa de 2.500 L no chão (cheia pesa 2,5 t — base elevada precisa de engenheiro). Trate a água da caixa antes de beber; nunca colete água de beber de telhados com rufos de chumbo ou madeira tratada (Level/BRANZ). Trabalho de calha: duas pessoas, escada a 1 para 4.",
+    "12 · A telha de barro se decide por último — pensando no peso. Telha de barro ~100 kg/m² (WHE Guatemala), microconcreto (MCR) ~29 kg/m² (EcoSur, conta própria), telha de aço tipo colonial 4,08 kg/m² (Ternium): num terremoto a força lateral cresce com essa massa (~24 vezes barro contra aço, conta própria). Se for telha de barro: estrutura calculada, cinta com pinos, base de telha metálica parafusada + manta, uma fixação por telha, nada de argamassa, cumeeira parafusada, primeira fiada do beiral com clipes, inox/cobre a menos de ~900 m do mar (FEMA). Casas do Caribe: sem telha de barro — a FEMA diz que as telhas quebram com detritos voando mesmo bem fixadas. O barro do R vai para pisos e paredes.",
+    "13 · Construa na ordem certa e teste antes de repetir. Ordem: cinta com chumbadores → fitas → caibros + tirantes → manta sob as terças → telhas parafusadas → cumeeira com defletores → telhado da varanda separado → calhas. Na primeira casa de trabalhador faça uma maquete de 1 m de cumeeira e beiral e jogue mangueira (como na FIU), confira que os parafusos não amassam as cristas e teste levantando as bordas. Depois copie a casa 10 vezes. Segurança: a 30° (58%) ninguém anda na telha — escada de telhado enganchada na cumeeira, cinto preso à estrutura, pisar só nas linhas das terças, nunca com vento, chuva ou raios.",
+    "14 · Mantenha o telhado vivo: um calendário. Todo mês nas chuvas: limpe as calhas, esvazie o descarte das primeiras águas, procure água parada (Aedes). Todo ano antes da temporada de tempestades (o CRDC recomenda inspeção anual do telhado; a OEA lista fixações, caibros/terças e ligações): reaperte ou troque parafusos e arruelas soltos ou enferrujados, confira cada fita e conector de pilar por ferrugem, olhe embaixo da telha procurando pontos de ferrugem e gotejamento na manta, limpe a tela das ventilações de vespas e mofo, lave os telhados brancos do Pacífico depois da seca poeirenta (estimativa). Antes de um alerta de furacão em La Cruz: tire os trechos de calha removíveis, tampe as ventilações que não fecham, tire redes e móveis da varanda."
+   ],
+   "sites": {
+    "pacific": {
+     "why": "Aposentillo está na Zona 1 de vento da tabela do RNC de 1983 (revisão da EIRD; o engenheiro usa o RNC-07) (pressão básica 40 kg/m², contra 70 na costa do Caribe) e o sol manda na longa seca, então a corrente inteira funciona como ensinamos: quatro águas a 25°, telha parafusada sobre fitas em cada caibro, telhado da varanda separado pela linha de 130 mph (~660 kg por pilar a 2 m), manta sob as terças mais ventilações teladas maiores (2–3 vezes o mínimo de 1/300, estimativa) e, se quiser, telhado branco lavado a cada seca. O ar salgado é o inimigo do metal: aluzinco ou telha pintada e parafusos e fitas inox ou revestidos a menos de ~900 m da praia (FEMA/PNNL). As calhas vão para um descarte de primeiras águas e uma caixa — a seca as transforma em fonte de água. O risco sísmico é alto em Chinandega (ThinkHazard): telha de barro só sobre estrutura calculada com cinta (para a telha de barro, o veredito é Adaptar)."
+    },
+    "caribbean": {
+     "why": "La Cruz provavelmente está na Zona 2 (EIRD: cidades da costa do Caribe, 1,75 vez a pressão básica do Pacífico — confirme com o engenheiro, La Cruz fica no interior) e o Félix tocou terra perto de Punta Gorda, ao norte de La Cruz, a ~160 mph em 2007 (NHC), com 2.500–6.500 mm de chuva por ano. Adapte tudo para cima: quatro águas a 25–30°, telha de 0,43–0,53 mm, terças a ≤60 cm, padrão completo de parafusos e uma fita em cada caibro, varanda calculada pela linha de 150 mph (~920 kg por pilar, sapata de ~1.540 kg ou mais, engenheiro — atenção ao empuxo se o lençol freático for alto). A manta sob as terças é sobretudo a camada contra o gotejamento; as ventilações ficam no mínimo de 1/300 (código dos EUA via BASC), sem venezianas nas empenas e com cumeeira com defletores ou sem ventilação alta; calhas ≥7.900 mm², amarradas e removíveis antes de um alerta. Nada de telha de barro nas casas: detritos a quebram mesmo fixada (FEMA)."
+    }
+   },
+   "quiz": [
+    {
+     "q": "Passar do mínimo de 11° do rótulo para um telhado de 30° aumenta a telha em 1/cos(ângulo). Num telhado de casa de trabalhador de 60 m², quanto mais telha você compra, mais ou menos?",
+     "options": [
+      "Cerca de 1%",
+      "Cerca de 13% (2–4 telhas metálicas a mais)",
+      "Cerca de 40%",
+      "Cerca do dobro"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Todos os guias de furacão do Caribe que lemos (OEA, Habitat Dominica, CRDC Jamaica) dizem a mesma coisa sobre a varanda. O quê?",
+     "options": [
+      "Prolongue os caibros da casa para ser um só telhado forte",
+      "Dê à varanda seu próprio telhado separado, para que, se ele falhar, o telhado da casa continue no lugar",
+      "Feche a varanda em três lados para bloquear o vento",
+      "Fixe o telhado da varanda na testeira"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Em La Cruz usamos ~308 kg/m² de sucção (linha de 150 mph da PNNL). Um pilar da varanda leva 3 m² de telhado. Mais ou menos quantos quilos puxam esse pilar para cima na tempestade de projeto?",
+     "options": [
+      "~90 kg",
+      "~300 kg",
+      "~920 kg",
+      "~9.200 kg"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Uma tinta nicaraguense para telhados diz que baixa a temperatura interna 'até 15 °C'. Os testes de campo independentes com telhados brancos (Gâmbia, Costa Rica) mediram cerca de…",
+     "options": [
+      "15 °C",
+      "8 °C",
+      "Cerca de 1 °C",
+      "Esquentou os quartos"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Com a regra de 1/300 (metade embaixo, metade em cima), quanta área LÍQUIDA de ventilação uma casa de trabalhador de 60 m² precisa nos beirais, e outra igual na cumeeira?",
+     "options": [
+      "0,01 m² cada",
+      "0,10 m² cada",
+      "1 m² cada",
+      "6 m² cada"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Um aguaceiro de 5 minutos de ~209 mm/h (IDF da UNA, Manágua) cai num lado de telhado de 33 m². Vazão = mm/h × m² ÷ 3.600. Quanto essa calha precisa levar?",
+     "options": [
+      "~0,2 L/s",
+      "~1,9 L/s",
+      "~19 L/s",
+      "~69 L/s"
+     ],
+     "a": 1
+    },
+    {
+     "q": "A telha de barro antiga assentada em argamassa pesa ~100 kg/m²; a telha de aço tipo colonial ~4 kg/m². Num terremoto, quanto mais força lateral o telhado de barro joga nas paredes, mais ou menos?",
+     "options": [
+      "Cerca de 2 vezes",
+      "Cerca de 5 vezes",
+      "Cerca de 24 vezes",
+      "Nenhuma — a telha é mais pesada mas mais rígida"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Visão geral: você tem verba para UM pacote de melhoria além de um telhado metálico básico nas 10 casas de trabalhadores de La Cruz. Qual protege mais?",
+     "options": [
+      "Telha de barro pela aparência",
+      "Parafusos na crista + uma fita em cada caibro até a cinta",
+      "Venezianas nas duas empenas",
+      "Tinta branca de 'até 15 °C'"
+     ],
+     "a": 1
+    }
+   ],
+   "next_theme": "Semana 5 — Lote e forma da casa: sol e vento a 12°N, plantas em L e com pátio que envolvem a varanda em sombra, zonear cômodos quentes, frescos e molhados, e como evitar a McMansão."
+  }
+ },
+ "inspected": true
+}
