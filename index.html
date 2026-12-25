@@ -364,7 +364,7 @@ body:not(.tbot) #tbotApp{display:none!important}
 .lv-fl{margin-left:auto;font:inherit;font-size:9.5px;border:1px solid #dbe7e0;background:#fff;color:#64748b;border-radius:999px;padding:2px 8px}.lv-fl.on{background:#16a34a;color:#fff;border-color:#16a34a}
 .lv-chart{width:100%;display:block}.lv-pf{display:grid;grid-template-columns:1fr 1.15fr;gap:8px;align-items:center}.lv-pl small{font-size:8.5px;color:#94a3b8}.lv-eqv{display:block;font:800 22px system-ui;color:#16a34a}
 .lv-g{display:grid;grid-template-columns:1fr 1fr;gap:3px 8px;margin-top:5px}.lv-g small{display:block;font-size:7.5px;letter-spacing:.08em;color:#94a3b8}.lv-g b{font-size:11.5px}.lv-eq{width:100%;display:block}
-.lv-ai{width:100%;display:block}.lv-btns{display:flex;justify-content:flex-end;margin-top:2px}.lv-btns button{font:inherit;font-size:10.5px;background:#16a34a;color:#fff;border:0;border-radius:999px;padding:4px 11px;font-weight:700}
+.lv-ai{width:100%;display:block}.lv-row small{display:block;font-size:8px;letter-spacing:.12em;color:#94a3b8;margin-top:4px}.lv-btns{display:flex;justify-content:flex-end;margin-top:2px}.lv-btns button{font:inherit;font-size:10.5px;background:#16a34a;color:#fff;border:0;border-radius:999px;padding:4px 11px;font-weight:700}
 .tb-top.tb2{position:relative;top:auto;z-index:1}
 .tb2{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 9px 6px;margin-bottom:8px}
 .tb2-bar{display:grid;grid-template-columns:36px 1fr auto auto;gap:8px;align-items:center}.tb2-logo{width:36px;height:36px;background:#0f172a;border-radius:10px}
@@ -380,6 +380,11 @@ body:not(.tbot) #tbotApp{display:none!important}
 .tb2-tk span{display:flex;flex-direction:column;text-align:left;line-height:1.05}.tb2-tk b{font-size:10px}.tb2-tk small{font-size:7.5px;font-weight:700;letter-spacing:.04em}.tb2-tk .up{color:#16a34a}.tb2-tk .dn{color:#e11d48}.tb2-tk svg{width:36px;height:14px}
 .tb2.lite{background:#fff;border-color:#e2ebe5;color:#0f172a;box-shadow:0 2px 10px rgba(15,23,42,.05)}.tb2.lite .tb2-nm span,.tb2.lite .tb2-sub{color:#64748b}.tb2.lite .tb2-tabs,.tb2.lite .tb2-tk{border-color:#edf2ef}
 .tb2.lite .tb2-tabs button{color:#475569}.tb2.lite .tb2-tabs button.on{color:#fff}.tb2.lite .tb2-tk button{border-color:#e2ebe5}.tb2.lite .tb2-tk button.on{border-color:#16a34a;background:#f0fdf4}
+.hu-row{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.hu-run{margin-top:8px}.hu-card{padding:9px 10px}
+.hu-hd{display:grid;grid-template-columns:38px 1fr auto;gap:8px;align-items:center}.hu-hd small{display:block;font-size:10.5px;color:var(--mut)}.hu-ball{width:38px;height:38px}
+.hu-tog{font:700 11px system-ui;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:5px 12px}.hu-tog.on{background:#22c55e;color:#04210f;border-color:#22c55e}
+.hu-st{font-size:11px;margin:6px 0 4px}.hu-t td,.hu-t th{font-size:11px}.hu-sp{display:flex;align-items:center;gap:8px;margin-top:4px}.hu-sp .tb-mu{font-size:10px}.hu-live{font-size:11px;margin-top:4px}
+.hu-ck{display:grid;grid-template-columns:22px 70px 1fr;gap:6px;align-items:center;font-size:11px;padding:3px 0;border-bottom:1px solid var(--line)}.hu-ck small{color:var(--mut)}
 .gk-sk{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}.gk-sk button{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:3px 10px}.gk-sk button.on{background:#22c55e;color:#04210f;border-color:#22c55e;font-weight:700}
 .gk{background:linear-gradient(180deg,#f4faf6,#eaf3ee);border:1px solid #d7e6dd;border-radius:18px;padding:10px;color:#0f172a;font-family:ui-monospace,Menlo,monospace}
 .gk .up{color:#16a34a!important}.gk .dn{color:#dc2626!important}.gk .tb-up{color:#16a34a!important}.gk .tb-dn{color:#dc2626!important}
@@ -1128,7 +1133,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-25-6';
+  const APP_VER = '2026-12-25-7';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5677,6 +5682,7 @@ Object.assign(I18N_EXACT, {'R∞ Sanidad':['R∞ Herd Health','R∞ Sanidade'],'
 Object.assign(I18N_EXACT, {'R∞ Economía':['R∞ Economy','R∞ Economia'],'Economía':['Economy','Economia'],'3 gráficos nuevos cada día · mundo, finca, países':['3 new charts every day · world, farm, countries','3 gráficos novos por dia · mundo, fazenda, países']});
 
 Object.assign(I18N_EXACT, {'Trading Economics en X · 3 gráficos míos cada día':['Trading Economics on X · 3 charts of mine every day','Trading Economics no X · 3 gráficos meus por dia']});
+Object.assign(I18N_EXACT, {'Cazadores':['Hunters','Caçadores']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -6083,6 +6089,10 @@ const SETG = [
     ['swing.position_pct', 'Tamaño por posición (% del capital swing)', ''], ['swing.pullback', '📉↗ Retroceso (RSI-2)', ''], ['swing.pb_rsi_entry', 'RSI-2 para entrar (menor que)', ''],
     ['swing.pb_max_hold', 'Retroceso: máx. días', ''], ['swing.pb_stop_pct', 'Retroceso: stop (%)', ''], ['swing.breakout', '🚀 Ruptura de máximos', ''], ['swing.bo_n_high', 'Ruptura: máximo de N días', ''],
     ['swing.bo_trail_atr', 'Ruptura: stop móvil (× ATR)', ''], ['swing.bo_max_hold', 'Ruptura: máx. días', ''], ['swing.momentum', '🏁 Momentum semanal', ''], ['swing.mo_top_n', 'Momentum: top N', '']]],
+  ['🐙 Cazadores', [['hunters.enabled', 'Cazadores activados', 'Estrategias que buscan sus propios trades'], ['hunters.auto_verdict', 'Solo los que pasan el test', ''],
+    ['hunters.capital_pct', 'Capital por cazador (%)', ''], ['hunters.risk_pct', 'Riesgo por trade (% del capital)', ''], ['hunters.max_positions', 'Máx. posiciones por cazador', ''],
+    ['hunters.min_votes', 'Votos mínimos de los checkers (de 5)', ''], ['hunters.on_momentum', '🚀 Momentum', ''], ['hunters.on_vwap', '🧲 Reversión a VWAP', ''], ['hunters.on_gap', '🌅 Gap de apertura', ''],
+    ['hunters.on_orb', '📦 Ruptura de rango', ''], ['hunters.on_leader', '💪 Líder', ''], ['hunters.on_pullback', '🔁 Retroceso en tendencia', '']]],
   ['🧠 Cerebro', [['brain.enabled', 'Cerebro activado', 'Regresión logística + valor esperado después de costos'], ['brain.mode', 'Cómo decide', ''],
     ['brain.min_ev', 'EV mínimo (ATR)', 'Ganancia esperada mínima después de costos'], ['brain.target_accept', 'Señales aceptadas (objetivo)', 'Umbral adaptativo: % de señales que deja pasar'],
     ['brain.eta', 'Velocidad del umbral', ''], ['brain.kelly', 'Tamaño por Kelly', 'f = k·μ/σ²'], ['brain.kelly_frac', 'Fracción de Kelly', '0.5 = medio Kelly']]],
@@ -6600,16 +6610,26 @@ function tabDeskGk(){
 
 /* ===== 📈 Live desk (chart of the trade + the bot's head reaching for it, like the video) ===== */
 let GK_FOLLOW = true, GK_RP = null;
-const LV_AG = [['SCOUT', '#38bdf8'], ['TREND', '#a78bfa'], ['BRAIN', '#6366f1'], ['RISK', '#22c55e'], ['SIZER', '#eab308'], ['ENTRY', '#f43f5e'], ['EXIT', '#8b5cf6'], ['PUTS', '#f97316'], ['SWING', '#14b8a6'], ['JOURNAL', '#3b82f6']];
+const LV_AG = [['TREND', '#a78bfa', 'h'], ['MOMENTUM', '#f43f5e', 'h'], ['VWAP', '#8b5cf6', 'h'], ['GAP', '#f97316', 'h'], ['ORB', '#0ea5e9', 'h'], ['LEADER', '#eab308', 'h'], ['PULLBACK', '#14b8a6', 'h'], ['SWING', '#10b981', 'h'], ['PUTS', '#fb923c', 'h'],
+  ['SCOUT', '#38bdf8', 'c'], ['BRAIN', '#6366f1', 'c'], ['RISK', '#22c55e', 'c'], ['SIZER', '#facc15', 'c'], ['MARKET', '#0284c7', 'c'], ['VOLUME', '#64748b', 'c'], ['FLOW', '#a16207', 'c'], ['CLOCK', '#7c3aed', 'c'], ['EDGE', '#16a34a', 'c'], ['NEWS', '#475569', 'c'],
+  ['ENTRY', '#e11d48', 'a'], ['EXIT', '#9333ea', 'a'], ['JOURNAL', '#2563eb', 'a']];
+const LV_IX = Object.fromEntries(LV_AG.map(([k], i) => [k, i]));
 const LV_GRAD = `<defs><radialGradient id="gkoct" cx=".4" cy=".35"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#15803d"/></radialGradient>
   <radialGradient id="gkoctR" cx=".4" cy=".35"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></radialGradient>
   <radialGradient id="lvball" cx=".32" cy=".26" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient>
   <radialGradient id="lvshade" cx=".45" cy=".4" r=".62"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs>`;
 function lvAgent(ev){
-  if (!ev) return 0;
-  if (ev.action === 'entry') return 5; if (ev.action === 'exit') return 6; if ((ev.action || '').startsWith('put')) return 7;
-  if (ev.action === 'rejected') { const v = gkVotes(ev), k = v.indexOf('n'); return [0, 1, 2, 3, 4, 5][k] ?? 3; }
-  return 0;
+  if (!ev) return LV_IX.SCOUT;
+  const sig = String(ev.signal || ''), hm = sig.match(/^H_([A-Z]+)/), r = String(ev.reason || '').toLowerCase();
+  if (ev.action === 'entry') return hm ? (LV_IX[hm[1]] ?? LV_IX.ENTRY) : sig.startsWith('SWING') ? LV_IX.SWING : LV_IX.TREND;
+  if (ev.action === 'exit') return LV_IX.EXIT;
+  if ((ev.action || '').startsWith('put')) return LV_IX.PUTS;
+  if (ev.action === 'rejected') {
+    if (r.startsWith('checkers:')) { const c = r.slice(9).split(',')[0].trim().toUpperCase(); return LV_IX[c] ?? LV_IX.BRAIN; }
+    if (r.startsWith('news')) return LV_IX.NEWS; if (r.startsWith('risk')) return LV_IX.RISK;
+    const k = gkVotes(ev).indexOf('n'); return [LV_IX.SCOUT, LV_IX.TREND, LV_IX.BRAIN, LV_IX.RISK, LV_IX.SIZER, LV_IX.ENTRY][k] ?? LV_IX.RISK;
+  }
+  return LV_IX.SCOUT;
 }
 function lvEvent(D){
   if (GK_RP && GK_RP.list[GK_RP.k]) return GK_RP.list[GK_RP.k];
@@ -6679,7 +6699,7 @@ function tabDeskLive(){
   // follow the latest trade on the chart (unless the user picked a ticker)
   if (GK_FOLLOW && !GK_RP && ev && C && ev.sym !== C.sym && (D.syms || []).includes(ev.sym) && DSYM !== ev.sym) { DSYM = ev.sym; setTimeout(loadDesk, 50); }
   const pnl = ev && ev.v ? ev.v.net_pnl : null, bad = ev && (ev.action === 'rejected' || (ev.action === 'exit' && pnl < 0));
-  const title = !ev ? T3('Escaneando…', 'Scanning…', 'Escaneando…') : ev.action === 'entry' ? `${esc(ev.sym)} · ${(ev.signal || '').includes('SHORT') ? 'SHORT' : 'LONG'} ${T3('entró', 'entered', 'entrou')}` + (ev.v && ev.v.qty ? ` <small>${ev.v.qty} sh</small>` : '')
+  const title = !ev ? T3('Escaneando…', 'Scanning…', 'Escaneando…') : ev.action === 'entry' ? `${esc(ev.sym)} · ${(ev.signal || '').includes('SHORT') ? 'SHORT' : 'LONG'} ${T3('entró', 'entered', 'entrou')}${String(ev.signal || '').startsWith('H_') ? ` <small>${LV_AG[lvAgent(ev)][0].toLowerCase()}</small>` : ''}` + (ev.v && ev.v.qty ? ` <small>${ev.v.qty} sh</small>` : '')
     : ev.action === 'exit' ? `${esc(ev.sym)} ${T3('cerrado', 'closed', 'fechado')} <span class="${cls(pnl)}">${pnl >= 0 ? '+' : ''}$${Number(pnl).toFixed(2)}</span>` : `${esc(ev.sym)} <span class="dn">RISK VETO</span>`;
   const ai = lvAgent(ev), openN = W.filter(w => w.open).length;
   const status = !C ? '' : W.find(w => w.sym === C.sym && w.open) ? `● ${W.find(w => w.sym === C.sym).open} ${T3('activo', 'active', 'ativo')}` : ev && ev.sym === C.sym && ev.action === 'rejected' ? '● risk veto' : `● ${T3('escaneando', 'scanning', 'escaneando')}`;
@@ -6696,10 +6716,10 @@ function tabDeskLive(){
       <div class="lv-g"><div><small>ROI</small><b class="${cls(D.day_pct)}">${pct(D.day_pct, 2)}</b></div><div><small>${T3('Abiertas', 'Open', 'Abertas')}</small><b>${openN}</b></div>
         <div><small>${T3('Revisados', 'Scanned', 'Revisados')}</small><b>${(F.scanned || 0).toLocaleString()}</b></div><div><small>Win</small><b>${num(D.win_rate_pct, 0)}%</b></div></div></div>
       <div class="lv-pr">${lvEquity(D)}</div></div>`;
-  const evTxt = !ev ? '' : ev.action === 'entry' ? `ENTRY / ${esc(ev.sym)} ${T3('entró', 'entered', 'entrou')}` : ev.action === 'exit' ? `EXIT / ${esc(ev.sym)} ${pnl >= 0 ? '+' : ''}$${Number(pnl).toFixed(0)}` : `${LV_AG[ai][0]} / ${esc(ev.sym)} ${T3('bloqueado', 'blocked', 'bloqueado')}`;
-  h += `<div class="gk-card"><div class="gk-lab">AI DESK <span class="gk-r ${bad ? 'dn' : 'up'}">${evTxt}</span></div><svg viewBox="0 0 360 56" class="lv-ai">${LV_GRAD}
-      ${LV_AG.map(([k, c], i) => { const x = 18 + i * 36, on = i === ai && ev; return on ? `<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur=".7s" repeatCount="indefinite"/><circle cx="${x}" cy="22" r="16" fill="${c}" opacity=".22"><animate attributeName="r" values="14;20;14" dur="1.2s" repeatCount="indefinite"/></circle>${lvBall(x, 22, 13.5, c, '')}</g><text x="${x}" y="50" text-anchor="middle" font-size="6.8" font-weight="800" fill="${c}" letter-spacing=".05em">${k}</text>`
-        : `${lvBall(x, 22, 12, c, '')}<text x="${x}" y="50" text-anchor="middle" font-size="6.5" fill="#64748b" letter-spacing=".05em">${k}</text>`; }).join('')}</svg>
+  const evTxt = !ev ? '' : ev.action === 'entry' ? `${LV_AG[ai][0]} / ${esc(ev.sym)} ${T3('entró', 'entered', 'entrou')}` : ev.action === 'exit' ? `EXIT / ${esc(ev.sym)} ${pnl >= 0 ? '+' : ''}$${Number(pnl).toFixed(0)}` : `${LV_AG[ai][0]} / ${esc(ev.sym)} ${T3('bloqueado', 'blocked', 'bloqueado')}`;
+  h += `<div class="gk-card"><div class="gk-lab">AI DESK <span class="gk-r ${bad ? 'dn' : 'up'}">${evTxt}</span></div>${[['h', T3('CAZADORES · buscan trades', 'HUNTERS · find trades', 'CAÇADORES')], ['c', T3('CHECKERS · votan', 'CHECKERS · vote', 'CHECKERS · votam')], ['a', T3('ACCIÓN', 'ACTION', 'AÇÃO')]].map(([row, lab]) => { const items = LV_AG.map((a, i) => [a, i]).filter(([a]) => a[2] === row);
+        return `<div class="lv-row"><small>${lab}</small><svg viewBox="0 0 360 54" class="lv-ai">${LV_GRAD}${items.map(([[k, c], i], n) => { const x = 18 + n * 36, on = i === ai && ev; return on ? `<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur=".7s" repeatCount="indefinite"/><circle cx="${x}" cy="21" r="16" fill="${c}" opacity=".22"><animate attributeName="r" values="14;20;14" dur="1.2s" repeatCount="indefinite"/></circle>${lvBall(x, 21, 13.5, c, '')}</g><text x="${x}" y="49" text-anchor="middle" font-size="6.4" font-weight="800" fill="${c}">${k}</text>`
+          : `${lvBall(x, 21, 11.5, c, '')}<text x="${x}" y="49" text-anchor="middle" font-size="6.2" fill="#64748b">${k}</text>`; }).join('')}</svg></div>`; }).join('')}
       <div class="lv-btns"><button data-lvreplay>${GK_RP ? '⏹ ' + T3('Parar replay', 'Stop replay', 'Parar replay') : '▶ ' + T3('Replay del día', 'Replay the day', 'Replay do dia')}</button></div></div>`;
   return h + '</div>';
 }
@@ -6773,6 +6793,8 @@ const ORIG = {'strategy.ema_fast': 12, 'strategy.ema_slow': 48, 'strategy.trend_
   'schedule.hold_overnight': false, 'schedule.max_hold_days': 5,
   'swing.enabled': false, 'swing.capital_pct': 50.0, 'swing.max_positions': 20, 'swing.position_pct': 5.0, 'swing.pullback': true, 'swing.breakout': true, 'swing.momentum': false,
   'swing.pb_rsi_entry': 10.0, 'swing.pb_max_hold': 10, 'swing.pb_stop_pct': 8.0, 'swing.bo_n_high': 50, 'swing.bo_trail_atr': 3.0, 'swing.bo_max_hold': 60, 'swing.mo_top_n': 10,
+  'hunters.enabled': true, 'hunters.auto_verdict': true, 'hunters.capital_pct': 12.0, 'hunters.risk_pct': 0.25, 'hunters.max_positions': 4, 'hunters.min_votes': 4,
+  'hunters.on_momentum': true, 'hunters.on_vwap': true, 'hunters.on_gap': true, 'hunters.on_orb': true, 'hunters.on_leader': true, 'hunters.on_pullback': true,
   'brain.enabled': false, 'brain.mode': 'filter', 'brain.min_ev': 0.0, 'brain.target_accept': 0.25, 'brain.eta': 0.02, 'brain.kelly': true, 'brain.kelly_frac': 0.5,
   'puts.enabled': false, 'puts.risk_pct': 0.5, 'puts.max_positions': 5, 'puts.max_total_pct': 3.0, 'puts.target_delta': 0.4, 'puts.dte_min': 21, 'puts.dte_max': 45,
   'puts.stop_pct': 50.0, 'puts.target_pct': 100.0, 'puts.exit_dte': 7, 'puts.max_hold_days': 15, 'puts.rsi_min': 30.0, 'puts.market_filter': true,
@@ -7259,6 +7281,75 @@ async function swingSet(changes, msg){
   try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes})});
     const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); SETS = null; load(); } catch(e) { alert(e.message); }
 }
+
+/* ===== 🐙 Hunters: independent strategies that FIND trades + checkers that vote ===== */
+let HU = null, HUERR = null;
+async function loadHu(){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/hunters?token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.status); HU = j; HUERR = null; } catch(e) { HUERR = e.message; }
+  if (tab === 'hunt') render();
+  const B = HU && HU.bt; if (B && B.status === 'running' && tab === 'hunt') { clearTimeout(window.huP); window.huP = setTimeout(loadHu, 4000); }
+}
+async function huSet(changes, msg){
+  if (msg && !confirm(msg)) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes})});
+    const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); SETS = null; loadHu(); } catch(e) { alert(e.message); }
+}
+async function huRun(){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/huntbt?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'});
+    const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); setTimeout(loadHu, 1500); } catch(e) { alert(e.message); }
+}
+function huSpark(a, w = 120, h = 30){
+  if (!a || a.length < 2) return '';
+  const lo = Math.min(0, ...a), hi = Math.max(0, ...a), X = i => i * w / (a.length - 1), Y = v => 2 + (hi - v) / ((hi - lo) || 1) * (h - 4), up = a[a.length - 1] >= 0;
+  return `<svg viewBox="0 0 ${w} ${h}" style="width:${w}px;height:${h}px"><line x1="0" x2="${w}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/><polyline points="${a.map((v, i) => `${X(i)},${Y(v)}`).join(' ')}" fill="none" stroke="${up ? '#22c55e' : '#ef4444'}" stroke-width="1.6"/></svg>`;
+}
+function tabHunters(){
+  if (!HU && !HUERR) { loadHu(); return '<div class="tb-mu" style="padding:30px;text-align:center">…</div>'; }
+  if (HUERR && !HU) return `<div class="tb-alert" data-notr>${esc(HUERR)} — ${T3('Instala rbot-intraday v21 en el servidor.', 'Install rbot-intraday v21 on the server.', 'Instale rbot-intraday v21 no servidor.')}</div>`;
+  const P = HU.params || {}, B = HU.bt || {}, M = HU.meta || {}, V = HU.verdict || {}, R = (B.hunters || {}), L = HU.live || {}, O = HU.open || {};
+  const running = B.status === 'running';
+  const ballSvg = (c, r = 13) => `<svg viewBox="0 0 34 34" class="hu-ball">${typeof LV_GRAD !== 'undefined' ? LV_GRAD : ''}${typeof lvBall === 'function' ? lvBall(17, 15, r, c, '') : ''}</svg>`;
+  const trading = k => P.enabled && P.on[k] && (!P.auto_verdict || V[k]);
+  const nOn = Object.keys(M).filter(trading).length;
+  const tpd = Object.keys(M).filter(trading).reduce((a, k) => a + ((R[k] || {}).test || {}).per_day || 0, 0);
+  let h = `<div class="tb-card" data-notr><h3>🐙 ${T3('Cazadores', 'Hunters', 'Caçadores')} <span class="tb-mu">· ${Object.keys(M).length} ${T3('estrategias que buscan sus propios trades', 'strategies that find their own trades', 'estratégias que buscam seus próprios trades')}</span></h3>
+    <div class="rr-tiles dk-tiles"><div class="dk-tile"><small>${T3('Operando', 'Trading', 'Operando')}</small><b class="${nOn ? 'tb-up' : ''}">${nOn}/${Object.keys(M).length}</b><em>${P.enabled ? T3('interruptor general ON', 'master switch ON', 'chave geral ON') : T3('interruptor general OFF', 'master switch OFF', 'chave geral OFF')}</em></div>
+      <div class="dk-tile"><small>${T3('Trades/día extra (test)', 'Extra trades/day (test)', 'Trades/dia extra')}</small><b>${tpd ? tpd.toFixed(1) : '—'}</b><em>${T3('de los que pasaron', 'from the ones that passed', 'dos aprovados')}</em></div>
+      <div class="dk-tile"><small>${T3('Votos mínimos', 'Min votes', 'Votos mínimos')}</small><b>${P.min_votes}/5</b><em>${T3('de los checkers', 'from the checkers', 'dos checkers')}</em></div></div>
+    <div class="hu-row"><button class="tb-yes" id="huMaster">${P.enabled ? '⏸ ' + T3('Apagar todos', 'Turn all off', 'Desligar todos') : '▶ ' + T3('Encender cazadores', 'Turn hunters on', 'Ligar caçadores')}</button>
+      <button class="tb-no" id="huAuto">${P.auto_verdict ? '🔒 ' + T3('Solo los que pasan el test', 'Only the ones that pass the test', 'Só os aprovados') : '⚠️ ' + T3('Todos los encendidos (sin test)', 'All switched on (no test)', 'Todos ligados (sem teste)')}</button></div>
+    <div class="hu-run">${running ? `<div class="g-bar"><i style="display:block;height:100%;background:#22c55e;width:${B.pct || 2}%"></i></div><div class="tb-mu">${B.pct || 0}% · ${esc((B.log || []).slice(-1)[0] || '')}</div>`
+      : `<button class="tb-yes" id="huRun" style="width:100%">🧪 ${B.status === 'done' ? T3('Repetir el test honesto (2 años)', 'Re-run the honest test (2 years)', 'Repetir o teste honesto') : T3('Correr el test honesto (2 años)', 'Run the honest test (2 years)', 'Rodar o teste honesto')}</button>
+        ${B.status === 'done' ? `<div class="tb-mu" style="margin-top:4px">${B.tickers} tickers · ${esc(B.from)} → ${esc(B.to)} · ${T3('busca en', 'searched on', 'busca em')} ${esc(B.from)}→${esc(B.split)}, ${T3('juzgado en', 'judged on', 'julgado em')} ${B.test_days} ${T3('días que nunca vio', 'days it never saw', 'dias que nunca viu')} · ${esc(String(B.finished || '').slice(0, 16).replace('T', ' '))}</div>` : ''}
+        ${B.status === 'error' ? `<div class="tb-alert">${esc(B.error || '')}</div>` : ''}
+        ${!B.status ? `<div class="tb-mu" style="margin-top:4px">${T3('Ningún cazador opera hasta pasar este test (≈2–5 min).', 'No hunter trades until it passes this test (≈2–5 min).', 'Nenhum caçador opera antes de passar no teste.')}</div>` : ''}`}</div></div>`;
+  Object.entries(M).forEach(([k, m]) => {
+    const r = R[k], t = r ? r.test : null, lv = L[k], st = trading(k) ? ['🟢', T3('OPERANDO', 'TRADING', 'OPERANDO'), 'tb-up'] : !P.on[k] ? ['⚪', T3('APAGADO', 'OFF', 'DESLIGADO'), 'tb-mu'] : !P.enabled ? ['⏸', T3('EN PAUSA', 'PAUSED', 'PAUSADO'), 'tb-mu'] : !r ? ['⏳', T3('ESPERA EL TEST', 'WAITING FOR TEST', 'AGUARDA TESTE'), 'tb-mu'] : ['⛔', T3('NO PASÓ', 'FAILED TEST', 'REPROVADO'), 'tb-dn'];
+    h += `<div class="tb-card hu-card" data-notr style="border-left:3px solid ${m.color}"><div class="hu-hd">${ballSvg(m.color)}<div><b>${m.icon} ${esc(m.name)}</b><small>${esc(m.txt)}</small></div>
+      <button class="hu-tog ${P.on[k] ? 'on' : ''}" data-hutog="${k}">${P.on[k] ? 'ON' : 'OFF'}</button></div>
+      <div class="hu-st ${st[2]}">${st[0]} ${st[1]}${r ? ` · ${esc(r.why)}` : ''}</div>
+      ${t ? `<table class="tb-t hu-t"><tr><th></th><th>Trades/${T3('día', 'day', 'dia')}</th><th>${T3('Neto', 'Net', 'Líquido')}</th><th>Win</th><th>PF</th></tr>
+        <tr><td>${T3('Búsqueda', 'Search', 'Busca')}</td><td>${r.search.per_day}</td><td class="${cls(r.search.net)}">${usd(r.search.net)}</td><td>${r.search.win_pct}%</td><td>${r.search.pf}</td></tr>
+        <tr><td><b>${T3('Test (no visto)', 'Test (unseen)', 'Teste (não visto)')}</b></td><td><b>${t.per_day}</b></td><td class="${cls(t.net)}"><b>${usd(t.net)}</b></td><td>${t.win_pct}%</td><td>${t.pf}</td></tr></table>
+        <div class="hu-sp">${huSpark(r.curve)}<span class="tb-mu">${T3('costos', 'costs', 'custos')} ${usd(t.costs)} · ${T3('ajustes', 'settings', 'ajustes')} ${esc(Object.entries(r.params).map(([a, b]) => a + ' ' + b).join(', '))}</span></div>` : ''}
+      ${lv || O[k] ? `<div class="hu-live">📄 Paper: ${lv ? `${lv.trades} trades · <b class="${cls(lv.pnl)}">${usd(lv.pnl)}</b> · win ${lv.trades ? Math.round(100 * lv.wins / lv.trades) : 0}%` : ''}${O[k] ? ` · ${T3('abiertas', 'open', 'abertas')}: ${O[k].map(o => esc(o.sym) + (o.side === 'short' ? '↓' : '↑')).join(' ')}` : ''}</div>` : ''}</div>`;
+  });
+  const CK = HU.checkers || {};
+  h += `<div class="tb-card" data-notr><h3>🛡️ ${T3('Checkers (votan cada trade)', 'Checkers (vote on every trade)', 'Checkers (votam cada trade)')}</h3>
+    ${Object.entries(CK).map(([k, [ic, tx]]) => `<div class="hu-ck"><span>${ic}</span><b>${k.toUpperCase()}</b><small>${esc(tx)}</small></div>`).join('')}
+    <div class="tb-mu" style="margin-top:6px">${T3('Un trade necesita', 'A trade needs', 'Um trade precisa de')} ${P.min_votes} ${T3('votos SÍ (y EDGE siempre). Cambia votos, capital y riesgo en ⚙️ Ajustes → 🐙 Cazadores.', 'YES votes (and EDGE always). Change votes, capital and risk in ⚙️ Settings → 🐙 Hunters.', 'votos SIM. Mude em ⚙️ Ajustes → 🐙 Caçadores.')}</div></div>`;
+  return h;
+}
+function bindHunters(box){
+  if ($('huRun')) $('huRun').onclick = huRun;
+  if ($('huMaster')) $('huMaster').onclick = () => huSet({'hunters.enabled': !HU.params.enabled});
+  if ($('huAuto')) $('huAuto').onclick = () => { const v = !HU.params.auto_verdict; huSet({'hunters.auto_verdict': v}, v ? null : T3('¿Dejar operar a los cazadores aunque NO hayan pasado el test? Puede perder más dinero (paper).', 'Let hunters trade even if they did NOT pass the test? It can lose more money (paper).', 'Deixar operar sem passar no teste?')); };
+  box.querySelectorAll('[data-hutog]').forEach(b => b.onclick = () => { const k = b.dataset.hutog; huSet({['hunters.on_' + k]: !HU.params.on[k]}); });
+}
 function tabSwing(){
   const W = S.swing || {};
   if (W.error || !W.params) return `<div class="tb-alert" data-notr>${esc(W.error || '')} ${T3('Actualiza el servidor (rbot-intraday v17) para usar el bot swing.', 'Update the server (rbot-intraday v17) to use the swing bot.', 'Atualize o servidor (rbot-intraday v17) para usar o bot swing.')}</div>`;
@@ -7447,7 +7538,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['swing', '🌊', 'Swing'], ['jr', '📅', 'Diario'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
+  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['hunt', '🐙', 'Cazadores'], ['swing', '🌊', 'Swing'], ['jr', '📅', 'Diario'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -7462,7 +7553,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb2-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><span>${t[1]}</span>${t[2]}</button>`).join('')}</div>${tk}</div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'jr' ? tabJournal() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'hunt' ? tabHunters() : tab === 'jr' ? tabJournal() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
@@ -7476,6 +7567,7 @@ function render(){
   if (tab === 'jr' && JR) bindJournal(box);
   if (tab === 'cfg' && SETS) bindConfigs(box);
   if (tab === 'swing' && S) bindSwing(box);
+  if (tab === 'hunt' && HU) bindHunters(box);
   if (tab === 'run' && S) bindRunner(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; GK_FOLLOW = false; loadDesk(); });
   box.querySelectorAll('[data-lvfollow]').forEach(el => el.onclick = () => { GK_FOLLOW = !GK_FOLLOW; if (GK_FOLLOW) DSYM = null; loadDesk(); });
