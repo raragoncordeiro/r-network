@@ -1106,7 +1106,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-25-2';
+  const APP_VER = '2026-12-25-3';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6486,17 +6486,23 @@ function gkOcto(cx, cy, pos, D){
   const happy = (D.day_pnl || 0) >= 0, burst = GK_NEW.length > 0;
   g += `${burst ? `<circle cx="${cx}" cy="${cy}" r="30" fill="none" stroke="#22c55e" stroke-width="3"><animate attributeName="r" values="30;80" dur="1.2s" repeatCount="3"/><animate attributeName="opacity" values=".8;0" dur="1.2s" repeatCount="3"/></circle>` : ''}
     <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-2.5;0,0" dur="${busy ? 1.2 : 3}s" repeatCount="indefinite"/>
-    <ellipse cx="${cx}" cy="${cy - 2}" rx="28" ry="30" fill="url(#gkoct)" stroke="#15803d" stroke-width="1.5"/>
-    <ellipse cx="${cx - 9}" cy="${cy - 12}" rx="7" ry="4" fill="#fff" opacity=".35"/>
-    ${[-10, 10].map(o => `<ellipse cx="${cx + o}" cy="${cy}" rx="7" ry="8" fill="#fff"><animate attributeName="ry" values="8;8;0.8;8" keyTimes="0;.92;.96;1" dur="4s" repeatCount="indefinite"/></ellipse>
-      <circle cx="${cx + o + (busy ? 1.5 : 0)}" cy="${cy + 1}" r="${burst ? 4.6 : 3.6}" fill="#0f172a"/>`).join('')}
-    <path d="M${cx - 7},${cy + 13} Q${cx},${cy + (happy ? 19 : 9)} ${cx + 7},${cy + 13}" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/></g>`;
+    <path d="M${cx - 27},${cy + 4} C${cx - 31},${cy - 34} ${cx + 31},${cy - 34} ${cx + 27},${cy + 4} C${cx + 26},${cy + 22} ${cx + 14},${cy + 29} ${cx},${cy + 29} C${cx - 14},${cy + 29} ${cx - 26},${cy + 22} ${cx - 27},${cy + 4} Z" fill="url(#gkoct)" stroke="#14532d" stroke-width="2"/>
+    <path d="M${cx - 20},${cy + 14} C${cx - 12},${cy + 27} ${cx + 12},${cy + 27} ${cx + 20},${cy + 14} C${cx + 12},${cy + 22} ${cx - 12},${cy + 22} ${cx - 20},${cy + 14} Z" fill="#14532d" opacity=".28"/>
+    ${Array.from({length: 14}, (_, k) => `<circle cx="${cx - 14 + (k % 7) * 4.6 + (k > 6 ? 2.3 : 0)}" cy="${cy + 18 + (k > 6 ? 4 : 0)}" r=".7" fill="#052e16" opacity=".55"/>`).join('')}
+    <path d="M${cx - 15},${cy - 19} q5,-3 11,-1" fill="none" stroke="#bbf7d0" stroke-width="2" opacity=".35" stroke-linecap="round"/>
+    ${[-10, 10].map(o => `<path d="M${cx + o - 7},${cy - 1} Q${cx + o},${cy - 6} ${cx + o + 7},${cy - 1} Q${cx + o},${cy + 4} ${cx + o - 7},${cy - 1} Z" fill="#fff"><animate attributeName="opacity" values="1;1;.2;1" keyTimes="0;.93;.96;1" dur="5s" repeatCount="indefinite"/></path>
+      <circle cx="${cx + o + (busy ? 1.5 : 0)}" cy="${cy - 1}" r="${burst ? 3.2 : 2.6}" fill="#0f172a"/>`).join('')}
+    <path d="M${cx - 19},${cy - 9} L${cx - 3},${cy - 5}" stroke="#052e16" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M${cx + 19},${cy - 9} L${cx + 3},${cy - 5}" stroke="#052e16" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M${cx + 13},${cy - 18} l4,9" stroke="#14532d" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
+    <path d="M${cx - 8},${cy + 12} Q${cx + 1},${cy + (happy ? 15 : 10)} ${cx + 9},${cy + (happy ? 9 : 13)}" fill="none" stroke="#052e16" stroke-width="2.4" stroke-linecap="round"/>
+    </g>`;
   return g;
 }
 function gkWheel(W, D){
   const n = W.length, R = 118, cx = 170, cy = 170, sel = (D.chart || {}).sym;
   let g = `<svg viewBox="0 0 340 340" class="gk-wheel"><defs><radialGradient id="gkbg"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef6f1"/></radialGradient>
-    <radialGradient id="gkoct" cx=".4" cy=".35"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#16a34a"/></radialGradient><linearGradient id="gksw" x1="0" x2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="1" stop-color="#22c55e" stop-opacity=".35"/></linearGradient></defs>
+    <radialGradient id="gkoct" cx=".4" cy=".35"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#15803d"/></radialGradient><linearGradient id="gksw" x1="0" x2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="1" stop-color="#22c55e" stop-opacity=".35"/></linearGradient></defs>
     <circle cx="${cx}" cy="${cy}" r="${R + 8}" fill="url(#gkbg)" stroke="#dbe7e0"/>`;
   for (let i = 0; i < 90; i++) { const a = -Math.PI / 2 + i / 90 * 2 * Math.PI, j = n ? Math.round(i / 90 * n) % n : 0, w = W[j] || {}, c = w.pnl > 0 ? '#16a34a' : w.pnl < 0 ? '#dc2626' : '#cbd5d0';
     const r1 = R - 4, r2 = R + 4; g += `<line x1="${cx + r1 * Math.cos(a)}" y1="${cy + r1 * Math.sin(a)}" x2="${cx + r2 * Math.cos(a)}" y2="${cy + r2 * Math.sin(a)}" stroke="${c}" stroke-width="3.2" stroke-linecap="round" opacity="${i % 2 ? .55 : .95}"/>`; }
