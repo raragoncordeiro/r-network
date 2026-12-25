@@ -355,6 +355,29 @@ body:not(.tbot) #tbotApp{display:none!important}
 .tb-hind{margin-top:10px;padding:10px;border-radius:10px;border:1px dashed var(--mut);font-size:13px;line-height:1.45}.tb-hind small{color:var(--mut)}
 .tb-mrow{display:grid;grid-template-columns:42px 1fr 70px 70px;gap:6px;align-items:center;font-size:12px;margin:2px 0}
 .tb-mbar{position:relative;height:10px;background:var(--line);border-radius:3px}.tb-mbar i{position:absolute;top:0;height:100%;border-radius:3px}.tb-mbar i.up{background:#22c55e}.tb-mbar i.dn{background:#ef4444}
+.gk-sk{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}.gk-sk button{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:3px 10px}.gk-sk button.on{background:#22c55e;color:#04210f;border-color:#22c55e;font-weight:700}
+.gk{background:linear-gradient(180deg,#f4faf6,#eaf3ee);border:1px solid #d7e6dd;border-radius:18px;padding:10px;color:#0f172a;font-family:ui-monospace,Menlo,monospace}
+.gk .up{color:#16a34a!important}.gk .dn{color:#dc2626!important}.gk .tb-up{color:#16a34a!important}.gk .tb-dn{color:#dc2626!important}
+.gk-hd{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;margin-bottom:8px}.gk-logo{width:38px;height:38px;border-radius:10px;background:#0f172a;color:#fff;display:grid;place-items:center;font-weight:800;font-family:system-ui}
+.gk-ti{font:700 13.5px system-ui;color:#0f172a;white-space:nowrap}.gk-ti span{color:#16a34a}.gk-sub{font-size:9.5px;color:#64748b;margin-top:2px}.gk-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#22c55e;margin-right:4px;animation:gkp 1.4s infinite}
+@keyframes gkp{50%{opacity:.25}}.gk-np{text-align:right}.gk-np small{font-size:8.5px;color:#64748b;letter-spacing:.15em}.gk-np b{display:block;font:800 19px system-ui;color:#16a34a}.gk-hd>.gk-np .gk-sub{white-space:nowrap}.gk-hd{grid-template-columns:auto 1fr;}.gk-np{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;text-align:left;border-top:1px solid #dbe7e0;padding-top:6px}
+.gk-card{background:rgba(255,255,255,.85);border:1px solid #dbe7e0;border-radius:14px;padding:9px;margin-bottom:8px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.gk-lab{font-size:9px;letter-spacing:.14em;color:#64748b;margin-bottom:6px;display:flex;align-items:center;gap:6px}.gk-live{margin-left:auto;color:#16a34a;letter-spacing:.04em}.gk-r{margin-left:auto}
+.gk-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.gk-st small{display:block;font-size:7.5px;letter-spacing:.12em;color:#94a3b8}.gk-st b{font:700 15px system-ui;color:#0f172a}
+.gk-wheel{width:100%;max-width:400px;display:block;margin:0 auto}.gk-wheel .dk-node{cursor:pointer}
+.gk-side{display:grid;grid-template-columns:1fr 1fr;gap:8px}.gk-side .gk-card{margin-bottom:0}.gk-grid{margin-bottom:8px}.gk-grid>.gk-wcard{margin-bottom:8px}
+.gk-ver{font:800 18px system-ui;text-align:center;border-radius:10px;padding:6px;margin-bottom:5px}.gk-ver.buy{background:#16a34a;color:#fff}.gk-ver.block{background:#cbd5e1;color:#1e293b}.gk-ver.exit{background:#0f172a;color:#fff}
+.gk-vs{font-size:11px}.gk-vs span{color:#94a3b8}.gk i[style]{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:middle}
+.gk-mu{font-size:9.5px;color:#64748b}.gk-pos{display:flex;justify-content:space-between;align-items:center;font-size:11px;padding:3px 0;border-bottom:1px dashed #e2ece6}.gk-pos small{color:#94a3b8}
+.gk-kv{display:flex;justify-content:space-between;font-size:9.5px;color:#64748b;margin-top:3px}.gk-kv b{color:#0f172a}.gk-big{font:800 17px system-ui}.gk-spark{width:100%;display:block;margin-top:4px}
+.gk-agh,.gk-agr{display:grid;grid-template-columns:1.6fr repeat(6,1fr);gap:3px;align-items:center;font-size:10px}.gk-agh span{text-align:center;font-size:12px}.gk-agh small{display:block;font-size:6.5px;color:#94a3b8;letter-spacing:.05em}
+.gk-agr{padding:3px 0;border-top:1px solid #edf3ef}.gk-agr small{color:#94a3b8}.gk-v{text-align:center;border-radius:999px;font-size:8.5px;font-weight:700;padding:2px 0}.gk-v.y{background:#dcfce7;color:#15803d}.gk-v.n{background:#fee2e2;color:#b91c1c}.gk-v.-{background:#f1f5f9;color:#94a3b8}
+.gk .dk-syms button{background:#fff;color:#475569;border-color:#dbe7e0}.gk .dk-syms button.on{background:#16a34a;color:#fff;border-color:#16a34a}
+.gk .dk-grid{stroke:#e2ece6}.gk .dk-ax{fill:#94a3b8}.gk .dk-mt{fill:#0f172a}.gk .dk-w.up,.gk .dk-b.up{stroke:#16a34a;fill:#16a34a}.gk .dk-w.dn,.gk .dk-b.dn{stroke:#dc2626;fill:#dc2626}.gk-ci{width:10px!important;height:10px!important}
+.gk-term{max-height:420px;overflow-y:auto}.gk-ln{font-size:10.5px;padding:4px 0;border-bottom:1px solid #edf3ef;display:flex;flex-wrap:wrap;align-items:center}.gk-ln .t{color:#94a3b8;margin-right:6px}
+.gk-ln .a{min-width:42px;text-align:center;border-radius:4px;font-size:8.5px;font-weight:800;padding:1px 4px;margin-right:6px}.gk-ln .a.g{background:#16a34a;color:#fff}.gk-ln .a.x{background:#15803d;color:#fff}.gk-ln .a.b{background:#334155;color:#fff}.gk-ln .a.p{background:#ea580c;color:#fff}.gk-ln .a.s{background:#e2e8f0;color:#475569}
+.gk-ln .d{width:100%;color:#94a3b8;font-size:9.5px;padding-left:54px}
+@media(min-width:760px){.gk-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:8px}.gk-side{grid-template-columns:1fr}.gk-grid>.gk-wcard{margin-bottom:0}}
 .dk{background:#070b14;border:1px solid #1c2740;border-radius:14px;padding:10px;font-family:ui-monospace,Menlo,monospace;color:#cbd5e1}
 .dk-head{display:flex;justify-content:space-between;font-size:11px;color:#7dd3fc;letter-spacing:.06em;margin-bottom:8px}.dk-live{color:#22c55e}
 .dk-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:8px}.dk-tile{background:#0d1424;border:1px solid #1c2740;border-radius:10px;padding:7px}
@@ -1080,7 +1103,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-23-8';
+  const APP_VER = '2026-12-25-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6410,13 +6433,94 @@ function chartSVG(C){
   [[0, 'start'], [Math.floor(n / 2), 'middle'], [n - 1, 'end']].forEach(([i, an]) => g += `<text x="${X(i)}" y="${Ht - 3}" class="dk-ax" text-anchor="${an}">${esc(C.ts[i].slice(6))}</text>`);
   return g + '</svg>';
 }
+
+/* ===== 🎨 Grok-style skin for the Desk (light, wheel with radar sweep, agents, verdict, leaders) ===== */
+let DKSKIN = 'gk'; try { DKSKIN = localStorage.getItem('dk.skin') || 'gk'; } catch(e) {}
+const GK_COL = ['#f97316','#22c55e','#a855f7','#ec4899','#ef4444','#eab308','#3b82f6','#14b8a6','#8b5cf6','#06b6d4','#84cc16','#f43f5e'];
+const gkCol = s => GK_COL[[...String(s)].reduce((a, c) => a + c.charCodeAt(0), 0) % GK_COL.length];
+const GK_AG = [['SCAN', '🔎'], ['TREND', '📈'], ['BRAIN', '🧠'], ['RISK', '🛡️'], ['SIZER', '📏'], ['BROKER', '📤']];
+function gkVotes(x){                        // which gate said yes / no for one signal (from the log line)
+  if (x.action === 'entry') return GK_AG.map(() => 'y');
+  const r = String(x.reason || '').toLowerCase();
+  const k = /brain|p_win|pwin|ev |ev<|expected|kelly|spread|roll/.test(r) ? 2 : /risk|max|exposure|open|position|daily|loss|corr|cap|limit/.test(r) ? 3 : /qty|size|shares|buying|cash/.test(r) ? 4 : /fill|order|broker|reject/.test(r) ? 5 : 1;
+  return GK_AG.map((_, i) => i < k ? 'y' : i === k ? 'n' : '-');
+}
+function gkWheel(W, D){
+  const n = W.length, R = 118, cx = 170, cy = 170, sel = (D.chart || {}).sym;
+  let g = `<svg viewBox="0 0 340 340" class="gk-wheel"><defs><radialGradient id="gkbg"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef6f1"/></radialGradient>
+    <linearGradient id="gksw" x1="0" x2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="1" stop-color="#22c55e" stop-opacity=".35"/></linearGradient></defs>
+    <circle cx="${cx}" cy="${cy}" r="${R + 8}" fill="url(#gkbg)" stroke="#dbe7e0"/>`;
+  for (let i = 0; i < 90; i++) { const a = -Math.PI / 2 + i / 90 * 2 * Math.PI, j = n ? Math.round(i / 90 * n) % n : 0, w = W[j] || {}, c = w.pnl > 0 ? '#16a34a' : w.pnl < 0 ? '#dc2626' : '#cbd5d0';
+    const r1 = R - 4, r2 = R + 4; g += `<line x1="${cx + r1 * Math.cos(a)}" y1="${cy + r1 * Math.sin(a)}" x2="${cx + r2 * Math.cos(a)}" y2="${cy + r2 * Math.sin(a)}" stroke="${c}" stroke-width="3.2" stroke-linecap="round" opacity="${i % 2 ? .55 : .95}"/>`; }
+  g += `<circle cx="${cx}" cy="${cy}" r="${R - 26}" fill="none" stroke="#e3ece7"/><circle cx="${cx}" cy="${cy}" r="44" fill="#fff" stroke="#bbf7d0" stroke-width="2"/>`;
+  g += `<g><path d="M${cx},${cy} L${cx + (R - 6)},${cy} A${R - 6},${R - 6} 0 0,0 ${cx + (R - 6) * Math.cos(-0.6)},${cy + (R - 6) * Math.sin(-0.6)} Z" fill="url(#gksw)"/>
+    <line x1="${cx}" y1="${cy}" x2="${cx + R - 6}" y2="${cy}" stroke="#22c55e" stroke-width="1.2" opacity=".8"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 ${cx} ${cy}" to="360 ${cx} ${cy}" dur="7s" repeatCount="indefinite"/></g>`;
+  GK_AG.forEach(([k, ic], i) => { const a = -Math.PI / 2 + (i + .5) / GK_AG.length * 2 * Math.PI, x = cx + (R - 50) * Math.cos(a), y = cy + (R - 50) * Math.sin(a);
+    g += `<circle cx="${x}" cy="${y}" r="13" fill="#fff" stroke="#d6e4dc"/><text x="${x}" y="${y + 4}" text-anchor="middle" font-size="11">${ic}</text>`; });
+  g += `<circle cx="${cx}" cy="${cy}" r="30" fill="#0f172a"/><text x="${cx}" y="${cy + 7}" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">R∞</text>
+    <circle cx="${cx}" cy="${cy}" r="36" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="360 ${cx} ${cy}" to="0 ${cx} ${cy}" dur="20s" repeatCount="indefinite"/></circle>`;
+  W.forEach((w, i) => { const a = -Math.PI / 2 + i / Math.max(n, 1) * 2 * Math.PI, rr = R + 4, x = cx + rr * Math.cos(a), y = cy + rr * Math.sin(a), lx = cx + (R + 34) * Math.cos(a), ly = cy + (R + 34) * Math.sin(a), c = gkCol(w.sym);
+    const big = w.open || w.n || w.sym === sel, rad = big ? 11 : 6.5;
+    g += `<g class="dk-node" data-dsym="${esc(w.sym)}">${w.open ? `<circle cx="${x}" cy="${y}" r="13" fill="${c}" opacity=".25"><animate attributeName="r" values="12;19;12" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;0;.35" dur="1.8s" repeatCount="indefinite"/></circle>` : ''}
+      <circle cx="${x}" cy="${y}" r="${rad}" fill="${c}" stroke="${w.sym === sel ? '#0f172a' : '#fff'}" stroke-width="${w.sym === sel ? 2 : 1.5}"/>
+      ${big ? `<text x="${x}" y="${y + 3.2}" text-anchor="middle" font-size="7.5" font-weight="800" fill="#fff">${esc(w.sym.slice(0, 2))}</text>` : ''}
+      ${big || n <= 40 ? `<text x="${lx}" y="${ly}" text-anchor="middle" font-size="${n > 40 ? 6.5 : 7.5}" font-weight="700" fill="#334155">$${esc(w.sym)}</text>` : ''}
+      ${w.pnl ? `<text x="${lx}" y="${ly + 8}" text-anchor="middle" font-size="6.5" fill="${w.pnl > 0 ? '#16a34a' : '#dc2626'}">${w.pnl > 0 ? '+' : ''}$${Math.round(w.pnl).toLocaleString()}</text>` : ''}</g>`; });
+  return g + '</svg>';
+}
+function gkSpark(L){                         // cumulative closed P&L through the day, from the log
+  const ex = (L || []).filter(x => x.v && x.v.net_pnl != null).slice().reverse(); if (ex.length < 2) return '';
+  let c = 0; const ys = ex.map(x => (c += Number(x.v.net_pnl))), lo = Math.min(0, ...ys), hi = Math.max(0, ...ys), X = i => i * 150 / (ys.length - 1), Y = v => 4 + (hi - v) / ((hi - lo) || 1) * 46;
+  const pts = ys.map((v, i) => `${X(i)},${Y(v)}`).join(' '), up = ys[ys.length - 1] >= 0;
+  return `<svg viewBox="0 0 150 54" class="gk-spark"><polygon points="0,${Y(0)} ${pts} 150,${Y(0)}" fill="${up ? '#22c55e' : '#ef4444'}" opacity=".12"/><polyline points="${pts}" fill="none" stroke="${up ? '#16a34a' : '#dc2626'}" stroke-width="1.8"/><circle cx="150" cy="${Y(ys[ys.length - 1])}" r="2.6" fill="${up ? '#16a34a' : '#dc2626'}"/></svg>`;
+}
+function tabDeskGk(){
+  const D = DESK, F = D.funnel || {}, L = D.log || [], W = D.wheel || [];
+  const closedN = L.filter(x => x.v && x.v.net_pnl != null), wins = closedN.filter(x => x.v.net_pnl > 0).length;
+  const last = L.find(x => ['entry', 'rejected', 'exit'].includes(x.action));
+  const openW = W.filter(w => w.open).sort((a, b) => Math.abs(b.pnl) - Math.abs(a.pnl));
+  const lead = W.filter(w => w.pnl).sort((a, b) => b.pnl - a.pnl).slice(0, 4);
+  const cons = F.signals ? (F.passed || 0) / F.signals : null;
+  const st = (k, v, c = '') => `<div class="gk-st"><small>${k}</small><b class="${c}">${v}</b></div>`;
+  let h = `<div class="gk" data-notr><div class="gk-hd"><div class="gk-logo">R∞</div><div><div class="gk-ti">R∞ Bot <span>Trading Desk</span></div>
+      <div class="gk-sub"><i class="gk-dot"></i>${esc(D.day)} · ${hm(D.generated)} · PAPER</div></div>
+      <div class="gk-np"><small>NET · ${T3('HOY', 'TODAY', 'HOJE')}</small><b class="${cls(D.day_pnl)}">${D.day_pnl > 0 ? '+' : ''}${usd(D.day_pnl)}</b>
+      <div class="gk-sub">${T3('Capital', 'Balance', 'Capital')} ${usd(D.equity)} · ${D.trades} trades · ${wins}W/${closedN.length - wins}L</div></div></div>`;
+  h += `<div class="gk-grid"><div class="gk-card gk-wcard"><div class="gk-lab">R∞ WHEEL · ${W.length} ${T3('TICKERS', 'TICKERS', 'TICKERS')} · ${GK_AG.length} ${T3('AGENTES', 'AGENTS', 'AGENTES')}<span class="gk-live">● ${T3('escaneando', 'scanning', 'escaneando')}</span></div>
+      <div class="gk-stats">${st(T3('REVISADOS', 'SCANNED', 'REVISADOS'), (F.scanned || 0).toLocaleString())}${st(T3('SEÑALES', 'SIGNALS', 'SINAIS'), F.signals || 0)}${st(T3('PASARON', 'PASSED', 'PASSARAM'), F.passed || 0, 'up')}${st(T3('BLOQUEADAS', 'BLOCKED', 'BLOQUEADAS'), F.blocked || 0, 'dn')}${st(T3('CONSENSO', 'CONSENSUS', 'CONSENSO'), cons == null ? '—' : cons.toFixed(2), 'up')}</div>
+      ${gkWheel(W, D)}</div>`;
+  h += `<div class="gk-side"><div class="gk-card"><div class="gk-lab">${T3('VEREDICTO', 'VERDICT', 'VEREDITO')}</div>${last ? `<div class="gk-ver ${last.action === 'entry' ? 'buy' : last.action === 'exit' ? 'exit' : 'block'}">${last.action === 'entry' ? ((last.signal || '').includes('SHORT') ? 'SHORT' : 'BUY') : last.action === 'exit' ? 'EXIT' : 'BLOCK'}</div>
+      <div class="gk-vs"><i style="background:${gkCol(last.sym)}"></i><b>${esc(last.sym)}</b> <span>${esc(last.ts.slice(11, 16))}</span></div><div class="gk-mu">${esc(String(last.reason || '').slice(0, 70))}</div>` : `<div class="gk-mu">${T3('esperando señal…', 'waiting for a signal…', 'esperando sinal…')}</div>`}</div>
+    <div class="gk-card"><div class="gk-lab">${T3('POSICIÓN', 'POSITION', 'POSIÇÃO')}${openW.length > 1 ? ` · ${openW.length}` : ''}</div>${openW.length ? openW.slice(0, 3).map(w => `<div class="gk-pos"><span><i style="background:${gkCol(w.sym)}"></i><b>$${esc(w.sym)}</b> <small>${w.open}</small></span><b class="${cls(w.pnl)}">${w.pnl > 0 ? '+' : ''}${usd(w.pnl)}</b></div>`).join('')
+      : `<div class="gk-mu">${T3('sin posiciones abiertas', 'no open positions', 'sem posições abertas')}</div>`}
+      <div class="gk-kv"><span>win rate</span><b>${num(D.win_rate_pct, 1)}%</b></div><div class="gk-kv"><span>best trade</span><b class="up">${usd(D.best)}</b></div><div class="gk-kv"><span>${D.benchmark} ${T3('hoy', 'today', 'hoje')}</span><b class="${cls(D.bench_day_pct)}">${pct(D.bench_day_pct)}</b></div></div>
+    <div class="gk-card"><div class="gk-lab">NET P&L <span class="gk-r">${closedN.length} ${T3('cerrados', 'closed', 'fechados')}</span></div><b class="gk-big ${cls(D.day_pnl)}">${D.day_pnl > 0 ? '+' : ''}${usd(D.day_pnl)}</b>${gkSpark(L)}</div>
+    <div class="gk-card"><div class="gk-lab">P&L LEADERS</div>${lead.length ? lead.map(w => `<div class="gk-pos"><span><i style="background:${gkCol(w.sym)}"></i><b>${esc(w.sym)}</b></span><b class="${cls(w.pnl)}">${w.pnl > 0 ? '+' : ''}${usd(w.pnl)}</b></div>`).join('') : `<div class="gk-mu">—</div>`}</div></div></div>`;
+  const sig = L.filter(x => ['entry', 'rejected'].includes(x.action)).slice(0, 6);
+  h += `<div class="gk-card"><div class="gk-lab">AGENT ROOM · ${GK_AG.length} ${T3('VOTOS POR SEÑAL', 'VOTES PER SIGNAL', 'VOTOS POR SINAL')}<span class="gk-live">● live</span></div>
+    <div class="gk-agh"><span></span>${GK_AG.map(([k, ic]) => `<span title="${k}">${ic}<small>${k}</small></span>`).join('')}</div>
+    ${sig.map(x => `<div class="gk-agr"><span><i style="background:${gkCol(x.sym)}"></i><b>${esc(x.sym)}</b> <small>${esc(x.ts.slice(11, 16))}</small></span>${gkVotes(x).map(v => `<span class="gk-v ${v}">${v === 'y' ? 'YES' : v === 'n' ? 'NO' : '–'}</span>`).join('')}</div>`).join('') || `<div class="gk-mu">${T3('Sin señales todavía hoy.', 'No signals yet today.', 'Sem sinais ainda hoje.')}</div>`}
+    <div class="gk-mu" style="margin-top:4px">${T3('Cada señal pasa por 6 filtros en orden; el primero que dice NO la bloquea (veto).', 'Each signal goes through 6 filters in order; the first NO blocks it (veto).', 'Cada sinal passa por 6 filtros; o primeiro NÃO bloqueia.')}</div></div>`;
+  const C = D.chart;
+  h += `<div class="gk-card"><div class="gk-lab">${C ? `<i class="gk-ci" style="background:${gkCol(C.sym)}"></i>${esc(C.sym)} · 5m` : '5m'} ${openW.find(w => C && w.sym === C.sym) ? '<span class="gk-live">● HOLDING</span>' : ''}</div>
+    <div class="dk-syms">${(D.syms || []).map(s => `<button data-dsym="${esc(s)}" class="${C && s === C.sym ? 'on' : ''}">${esc(s)}</button>`).join('')}</div>${C ? chartSVG(C) : `<div class="gk-mu">${T3('Sin velas todavía (el mercado abre 9:30).', 'No bars yet (market opens 9:30).', 'Sem velas ainda.')}</div>`}</div>`;
+  const AC = {entry: ['BUY', 'g'], exit: ['SELL', 'x'], rejected: ['BLOCK', 'b'], entry_failed: ['FAIL', 'b'], entry_not_filled: ['NOFILL', 'b'], exit_failed: ['FAIL', 'b'], put_order: ['PUT', 'p'], put_filled: ['PUT✓', 'p'], put_exit: ['PUTX', 'x'], put_skip: ['SKIP', 's']};
+  h += `<div class="gk-card gk-term"><div class="gk-lab">$ tail -f wheel.log <span class="gk-r">${L.length} lines</span></div>${L.map(x => { const a = AC[x.action] || [x.action.toUpperCase().slice(0, 6), 's'], v = x.v || {};
+      const lab = x.action === 'entry' && (x.signal || '').includes('SHORT') ? 'SHORT' : a[0];
+      return `<div class="gk-ln"><span class="t">${esc(x.ts.slice(11, 16))}</span><span class="a ${a[1]}">${lab}</span><i style="background:${gkCol(x.sym)}"></i><b>$${esc(x.sym)}</b><span class="gk-r ${v.net_pnl > 0 ? 'up' : v.net_pnl < 0 ? 'dn' : ''}">${v.net_pnl != null ? (v.net_pnl >= 0 ? '+' : '') + '$' + Number(v.net_pnl).toFixed(2) : v.qty ? 'qty ' + v.qty : ''}</span>
+        <div class="d">↳ ${esc(String(x.reason || x.signal || '').replace(/(\d+\.\d{2})\d+/g, '$1').slice(0, 80))}</div></div>`; }).join('') || `<div class="gk-mu">${T3('Nada todavía hoy.', 'Nothing yet today.', 'Nada ainda hoje.')}</div>`}</div>`;
+  return h + '</div>';
+}
 function tabDesk(){
   deskTimer();
   if (!DESK && !DESKERR) { loadDesk(); return '<div class="tb-mu" style="padding:30px;text-align:center">…</div>'; }
   if (DESKERR && !DESK) return `<div class="tb-alert" data-notr>${esc(DESKERR)} — ${T3('Actualiza el servidor (rbot-intraday v8) para ver el Desk.', 'Update the server (rbot-intraday v8) to see the Desk.', 'Atualize o servidor (rbot-intraday v8) para ver o Desk.')}</div>`;
+  const skin = `<div class="gk-sk" data-notr><button data-dkskin="gk" class="${DKSKIN === 'gk' ? 'on' : ''}">☀️ Grok</button><button data-dkskin="dk" class="${DKSKIN !== 'gk' ? 'on' : ''}">🌑 ${T3('Oscuro', 'Dark', 'Escuro')}</button></div>`;
+  if (DKSKIN === 'gk') return nightBanner() + skin + tabDeskGk();
   const D = DESK, F = D.funnel || {};
   const tile = (lab, val, cl = '') => `<div class="dk-tile"><small>${lab}</small><b class="${cl}">${val}</b></div>`;
-  let h = nightBanner() + `<div class="dk" data-notr><div class="dk-head"><span>R∞ <b>DESK</b> · ${esc(D.day)} · PAPER</span><span class="dk-live">● ${T3('en vivo', 'live', 'ao vivo')} ${hm(D.generated)}</span></div>`;
+  let h = nightBanner() + skin + `<div class="dk" data-notr><div class="dk-head"><span>R∞ <b>DESK</b> · ${esc(D.day)} · PAPER</span><span class="dk-live">● ${T3('en vivo', 'live', 'ao vivo')} ${hm(D.generated)}</span></div>`;
   h += `<div class="dk-tiles">${tile(T3('Capital', 'Equity', 'Capital'), usd(D.equity))}${tile(T3('Hoy', 'Today', 'Hoje'), `${usd(D.day_pnl)}<br><small>${pct(D.day_pct)}</small>`, cls(D.day_pnl))}
     ${tile(D.benchmark + ' ' + T3('hoy', 'today', 'hoje'), pct(D.bench_day_pct), cls(D.bench_day_pct))}${tile(T3('Acierto', 'Win rate', 'Acerto'), num(D.win_rate_pct, 0) + '%')}
     ${tile(T3('Mejor', 'Best', 'Melhor'), usd(D.best), cls(D.best))}${tile('🔻 Puts', D.puts_open)}</div>`;
@@ -7158,6 +7262,7 @@ function render(){
   if (tab === 'swing' && S) bindSwing(box);
   if (tab === 'run' && S) bindRunner(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
+  box.querySelectorAll('[data-dkskin]').forEach(el => el.onclick = () => { DKSKIN = el.dataset.dkskin; try { localStorage.setItem('dk.skin', DKSKIN); } catch(e) {} render(); });
   box.querySelectorAll('[data-sell]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({sym: el.dataset.sell}, el.dataset.sell); });
   box.querySelectorAll('[data-sellall]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({all: true}, T3('TODAS las posiciones', 'ALL positions', 'TODAS as posições')); });
   box.querySelectorAll('[data-sellput]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({put_id: +el.dataset.sellput}, 'put ' + el.dataset.lab); });
