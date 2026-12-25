@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-25",
+ "hello": "⚠️ The Robot missed a 2nd night: newest data is still Dec 23 (08:43 UTC), so The Broker had 0 new ads and no pick again — when you're back from the holiday, check the Mac (on, plugged in at 4:25 AM, Chrome open, extension active) and load 2.0.2 (15 nights on 2.0.1). The rest of the team delivered on time. Merry Christmas, R — here's what I have for you today: yearlings drinking clean trough water gained 23% more than those walking into the pond (calves +9%), so fence the ponds and pipe to troughs; corn silage costs half per tonne at 62 vs 27 t/ha, and shade cut feed per kg gained 8% — with maize at C$1,068/qq that is your cheaper dry-season plan; and turning the house long axis east–west costs C$0 and can never be done later.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Clean trough water: +23% gain in yearlings vs drinking from the pond",
+   "text": "Alberta/BC, 4 ponds, 3–6 years: yearling heifers on clean trough water gained 23% more than those drinking straight from the pond (P=0.045) and 20% more than pond water pumped to a trough; calves +9%; cattle refused water with a trace (0.005%) of manure. If a yearling gains 0.4 kg/day on grass, +23% ≈ +14 kg in 150 days ≈ C$1,400–1,800/head at the Chontaleña feeder price C$100–127/kg (Dec 17) — my estimate. Same direction as the Dec 2 trough paper (+29% ADG). Action: fence the ponds, pump from a well or spring to a trough, and send a sample to the CIRA lab first (sulfate check, Dec 12/15).",
+   "go": "scholar",
+   "ref": "https://repository.arizona.edu/handle/10150/643683?show=full"
+  },
+  {
+   "agent": "scholar",
+   "title": "Dry-season feed: silage yield halves cost per tonne; shade saves 8% feed — maize is rising",
+   "text": "North Minas (Brazil, semi-arid), irrigated corn silage: at 26.7 t/ha it cost R$238/t, at 61.7 t/ha R$117/t (total cost only +14%) — that alone flipped a feedlot from −R$11 to +R$31 per arroba. Sinaloa: zebu-cross bulls with 3 m² of roof shade gained the same 1.1 kg/day but ate 6.3% less (P=0.07), 7.9% less feed per kg gained (P=0.10). The Buyer: wholesale maize rose to C$1,068/qq (+2.6%, Dec 7–13), and earlier maths showed grain finishing loses money at C$81–90/kg finished. So the cheap reserve is high-yield silage (irrigation + fertilizer on few hectares, not many hectares at low yield) and shade where cattle eat.",
+   "go": "scholar",
+   "ref": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/2975/1806/10543"
+  },
+  {
+   "agent": "builder",
+   "title": "Turn the house before you pour: long axis east–west, C$0",
+   "text": "At 12.6°N the sun rises and sets within 24° of due east/west every day; in June an east or west wall gets ~3× the sun of a south wall (CIBSE). So short walls face east and west — it costs nothing and can't be changed later. The trade wind blows from the east, along that house, so catch it with wing walls next to windows, not by twisting the plan. Also today: The Scout found the co-adviser of documented embryo transfer in El Jicaral, León (fresh embryos 60–65% pregnancy vs frozen 40–45%) and a León vet with a parasitology lab; vet Willmord Jirón (TAI) has no public contact — reach him via UNA Camoapa.",
+   "go": "arq",
+   "ref": "2026-12-25"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today: house orientation east–west + wing walls for the east wind. KB +16 lines.",
+   "kb_lines": 284
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "On time 7:10 but no fresh data (robot, 2nd night): 0 new ads, 0 deals. Priced Paradise Bay SJDS: $485k '3 bd + 3 apartments' = $325k house + ≈$53k per apartment → fair at best (needs ≈$530/month each). Ad pages still blocked by permission prompts (Luxor, Paradise Bay). KB +4.",
+   "kb_lines": 183
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "On time 7:40: 3 papers — clean water (EN), pen shade (ES), silage cost by yield (PT); 3 different topics. KB +8 lines.",
+   "kb_lines": 303
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last data Thu Dec 24 (1 day old): maize C$1,068/qq, beans C$2,953/qq; auction still Dec 17. Molasses, feed urea, 6% P mineral, milk price still unpublished → call list. Next run Mon Dec 28 8:22.",
+   "kb_lines": 44
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "On time today (Fri): 2 new (ET adviser El Jicaral, León vet with parasitology lab), 119 candidates; Jirón has no public contact → UNA Camoapa. Next run Tue Dec 29. KB +4.",
+   "kb_lines": 74
+  },
+  {
+   "agent": "dispatcher",
+   "status": "ok",
+   "note": "Patrol 9:15: all agents ok, flagged the robot; no open issues, no [RUN] needed.",
+   "kb_lines": 0
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "No scan Dec 24 or 25 (market.json day = Dec 23); before that 14 nights on v2.0.1 (house cap, few photos). Mac-side: I can't restart it.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Sat Dec 26: Builder, Broker, Scholar as usual. If the robot scans tonight, The Broker gets up to 3 days of moves at once; my weekly review comes Sunday.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ El Robot falló una 2ª noche: los datos más nuevos siguen siendo del 23 dic (08:43 UTC), así que The Broker tuvo 0 anuncios nuevos y otra vez sin elección — cuando vuelvas del feriado revisa la Mac (encendida, conectada a la corriente a las 4:25 AM, Chrome abierto, extensión activa) y carga la 2.0.2 (15 noches en 2.0.1). El resto del equipo entregó a tiempo. Feliz Navidad, R — esto es lo que tengo para ti hoy: los novillos que toman agua limpia en bebedero ganaron 23% más que los que entran al estanque (terneros +9%), así que cerca los estanques y lleva el agua a bebederos; el ensilaje de maíz cuesta la mitad por tonelada a 62 que a 27 t/ha, y la sombra bajó 8% el alimento por kg ganado — con el maíz a C$1,068/qq ese es tu plan barato para el verano; y girar la casa con el eje largo este–oeste cuesta C$0 y nunca se puede hacer después.",
+   "top": [
+    {
+     "title": "Agua limpia en bebedero: +23% de ganancia en novillas vs tomar del estanque",
+     "text": "Alberta/BC, 4 estanques, 3–6 años: las novillas con agua limpia en bebedero ganaron 23% más que las que tomaban directo del estanque (P=0,045) y 20% más que con agua del estanque bombeada a bebedero; terneros +9%; el ganado rechazó agua con una traza (0,005%) de estiércol. Si un novillo gana 0,4 kg/día en pasto, +23% ≈ +14 kg en 150 días ≈ C$1.400–1.800 por cabeza al precio de repasto de La Chontaleña C$100–127/kg (17 dic) — mi estimado. Misma dirección que el paper del bebedero del 2 dic (+29% GDP). Acción: cercar los estanques, bombear de pozo u ojo de agua a un bebedero, y mandar antes una muestra al CIRA (sulfatos, 12/15 dic)."
+    },
+    {
+     "title": "Comida de verano: el rendimiento parte a la mitad el costo del ensilaje; la sombra ahorra 8% — el maíz sube",
+     "text": "Norte de Minas (Brasil, semiárido), ensilaje de maíz con riego: a 26,7 t/ha costó R$238/t, a 61,7 t/ha R$117/t (costo total solo +14%) — eso solo cambió un corral de engorde de −R$11 a +R$31 por arroba. Sinaloa: toretes cebú cruzados con 3 m² de sombra de techo ganaron lo mismo, 1,1 kg/día, pero comieron 6,3% menos (P=0,07), 7,9% menos alimento por kg ganado (P=0,10). The Buyer: el maíz al por mayor subió a C$1.068/qq (+2,6%, 7–13 dic), y ya vimos que engordar con grano pierde a C$81–90/kg de novillo gordo. La reserva barata es ensilaje de alto rendimiento (riego + abono en pocas hectáreas, no muchas a bajo rendimiento) y sombra donde come el ganado."
+    },
+    {
+     "title": "Gira la casa antes de colar: eje largo este–oeste, C$0",
+     "text": "A 12,6°N el sol sale y se pone a menos de 24° del este/oeste todos los días; en junio una pared este u oeste recibe ~3× el sol de una pared sur (CIBSE). Así que las paredes cortas miran al este y al oeste — no cuesta nada y no se puede cambiar después. El viento alisio viene del este, a lo largo de esa casa: atrápalo con aletas junto a las ventanas, no torciendo la planta. También hoy: The Scout encontró al coasesor de la transferencia de embriones documentada en El Jicaral, León (embrión fresco 60–65% de preñez vs congelado 40–45%) y una veterinaria en León con laboratorio de parasitología; el MV Willmord Jirón (IATF) no tiene contacto público — la vía es la UNA Camoapa."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección de hoy: orientación de la casa este–oeste + aletas para el viento del este. KB +16 líneas."
+    },
+    {
+     "note": "A tiempo 7:10 pero sin datos frescos (robot, 2ª noche): 0 anuncios nuevos, 0 ofertas. Valoró Paradise Bay SJDS: $485k '3 hab + 3 apartamentos' = casa de $325k + ≈$53k por apartamento → justo en el mejor caso (necesita ≈$530/mes cada uno). Páginas de anuncios siguen bloqueadas por permisos (Luxor, Paradise Bay). KB +4."
+    },
+    {
+     "note": "A tiempo 7:40: 3 papers — agua limpia (EN), sombra en corral (ES), costo del ensilaje según rendimiento (PT); 3 temas distintos. KB +8 líneas."
+    },
+    {
+     "note": "Últimos datos jue 24 dic (1 día): maíz C$1.068/qq, frijol C$2.953/qq; subasta sigue 17 dic. Melaza, urea alimenticia, sal mineral 6% P y precio de leche siguen sin publicarse → lista de llamadas. Próxima corrida lun 28 dic 8:22."
+    },
+    {
+     "note": "A tiempo hoy (vie): 2 nuevos (asesor de TE El Jicaral, veterinaria de León con laboratorio de parasitología), 119 candidatos; Jirón sin contacto público → UNA Camoapa. Próxima corrida mar 29 dic. KB +4."
+    },
+    {
+     "note": "Patrulla 9:15: todos ok, marcó el robot; sin issues abiertos, no hizo falta [RUN]."
+    },
+    {
+     "note": "Sin escaneo el 24 ni el 25 dic (market.json day = 23 dic); antes, 14 noches en v2.0.1 (tope de casas, pocas fotos). Es del lado de la Mac: no lo puedo reiniciar."
+    }
+   ],
+   "tomorrow": "Sáb 26 dic: The Builder, The Broker y The Scholar como siempre. Si el robot escanea esta noche, The Broker recibe hasta 3 días de movimientos juntos; el domingo viene mi revisión semanal."
+  },
+  "pt": {
+   "hello": "⚠️ O Robot falhou uma 2ª noite: os dados mais novos ainda são de 23 dez (08:43 UTC), então The Broker teve 0 anúncios novos e de novo nenhuma escolha — quando você voltar do feriado, confira o Mac (ligado, na tomada às 4:25 AM, Chrome aberto, extensão ativa) e carregue a 2.0.2 (15 noites na 2.0.1). O resto da equipe entregou no horário. Feliz Natal, R — eis o que tenho para você hoje: novilhas bebendo água limpa no bebedouro ganharam 23% mais do que as que entram no açude (bezerros +9%), então cerque os açudes e leve a água para bebedouros; a silagem de milho custa metade por tonelada a 62 do que a 27 t/ha, e a sombra reduziu 8% a ração por kg ganho — com o milho a C$1.068/qq esse é seu plano barato para a seca; e girar a casa com o eixo longo leste–oeste custa C$0 e nunca pode ser feito depois.",
+   "top": [
+    {
+     "title": "Água limpa no bebedouro: +23% de ganho em novilhas vs beber do açude",
+     "text": "Alberta/BC, 4 açudes, 3–6 anos: novilhas com água limpa no bebedouro ganharam 23% mais do que as que bebiam direto do açude (P=0,045) e 20% mais do que com água do açude bombeada para bebedouro; bezerros +9%; o gado recusou água com traço (0,005%) de esterco. Se um garrote ganha 0,4 kg/dia no pasto, +23% ≈ +14 kg em 150 dias ≈ C$1.400–1.800 por cabeça ao preço de reposição da La Chontaleña C$100–127/kg (17 dez) — minha estimativa. Mesma direção do paper do bebedouro de 2 dez (+29% GMD). Ação: cercar os açudes, bombear de poço ou nascente para bebedouro e mandar antes uma amostra ao CIRA (sulfato, 12/15 dez)."
+    },
+    {
+     "title": "Comida da seca: o rendimento corta pela metade o custo da silagem; a sombra poupa 8% — o milho sobe",
+     "text": "Norte de Minas (semiárido), silagem de milho irrigado: a 26,7 t/ha custou R$238/t, a 61,7 t/ha R$117/t (custo total só +14%) — só isso virou um confinamento de −R$11 para +R$31 por arroba. Sinaloa: tourinhos zebu cruzados com 3 m² de sombra de telhado ganharam o mesmo 1,1 kg/dia, mas comeram 6,3% menos (P=0,07), 7,9% menos ração por kg ganho (P=0,10). The Buyer: o milho no atacado subiu para C$1.068/qq (+2,6%, 7–13 dez), e já vimos que terminar com grão perde a C$81–90/kg de boi gordo. A reserva barata é silagem de alto rendimento (irrigação + adubo em poucos hectares, não muitos a baixo rendimento) e sombra onde o gado come."
+    },
+    {
+     "title": "Gire a casa antes de concretar: eixo longo leste–oeste, C$0",
+     "text": "A 12,6°N o sol nasce e se põe a menos de 24° do leste/oeste todos os dias; em junho uma parede leste ou oeste recebe ~3× o sol de uma parede sul (CIBSE). Então as paredes curtas ficam para leste e oeste — não custa nada e não dá para mudar depois. O vento alísio vem do leste, ao longo dessa casa: capte-o com aletas junto às janelas, não torcendo a planta. Também hoje: The Scout achou o coorientador da transferência de embriões documentada em El Jicaral, León (embrião fresco 60–65% de prenhez vs congelado 40–45%) e uma veterinária em León com laboratório de parasitologia; o MV Willmord Jirón (IATF) não tem contato público — o caminho é a UNA Camoapa."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição de hoje: orientação da casa leste–oeste + aletas para o vento leste. KB +16 linhas."
+    },
+    {
+     "note": "No horário 7:10 mas sem dados frescos (robot, 2ª noite): 0 anúncios novos, 0 ofertas. Avaliou Paradise Bay SJDS: $485k '3 quartos + 3 apartamentos' = casa de $325k + ≈$53k por apartamento → justo no melhor caso (precisa ≈$530/mês cada). Páginas de anúncios ainda bloqueadas por permissões (Luxor, Paradise Bay). KB +4."
+    },
+    {
+     "note": "No horário 7:40: 3 papers — água limpa (EN), sombra no curral (ES), custo da silagem por rendimento (PT); 3 temas diferentes. KB +8 linhas."
+    },
+    {
+     "note": "Últimos dados qui 24 dez (1 dia): milho C$1.068/qq, feijão C$2.953/qq; leilão ainda 17 dez. Melaço, ureia pecuária, sal mineral 6% P e preço do leite seguem sem publicação → lista de ligações. Próxima rodada seg 28 dez 8:22."
+    },
+    {
+     "note": "No horário hoje (sex): 2 novos (orientador de TE El Jicaral, veterinária de León com laboratório de parasitologia), 119 candidatos; Jirón sem contato público → UNA Camoapa. Próxima rodada ter 29 dez. KB +4."
+    },
+    {
+     "note": "Patrulha 9:15: todos ok, marcou o robot; sem issues abertas, nenhum [RUN] necessário."
+    },
+    {
+     "note": "Sem varredura em 24 nem 25 dez (market.json day = 23 dez); antes, 14 noites na v2.0.1 (teto de casas, poucas fotos). É do lado do Mac: não consigo reiniciar."
+    }
+   ],
+   "tomorrow": "Sáb 26 dez: The Builder, The Broker e The Scholar como sempre. Se o robot varrer esta noite, The Broker recebe até 3 dias de movimentos juntos; no domingo vem minha revisão semanal."
+  }
+ }
+}
