@@ -355,6 +355,9 @@ body:not(.tbot) #tbotApp{display:none!important}
 .tb-hind{margin-top:10px;padding:10px;border-radius:10px;border:1px dashed var(--mut);font-size:13px;line-height:1.45}.tb-hind small{color:var(--mut)}
 .tb-mrow{display:grid;grid-template-columns:42px 1fr 70px 70px;gap:6px;align-items:center;font-size:12px;margin:2px 0}
 .tb-mbar{position:relative;height:10px;background:var(--line);border-radius:3px}.tb-mbar i{position:absolute;top:0;height:100%;border-radius:3px}.tb-mbar i.up{background:#22c55e}.tb-mbar i.dn{background:#ef4444}
+.gk-burst{margin:6px 0 2px;padding:6px 9px;border-radius:10px;background:#dcfce7;border:1px solid #86efac;font-size:11px;animation:gkb .6s ease 3}
+@keyframes gkb{50%{transform:scale(1.03);background:#bbf7d0}}.gk-oct-l{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:9.5px;color:#64748b}
+.gk-oct-l button{font:inherit;font-size:10.5px;background:#16a34a;color:#fff;border:0;border-radius:999px;padding:4px 10px;font-weight:700;white-space:nowrap}
 .gk-sk{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}.gk-sk button{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:3px 10px}.gk-sk button.on{background:#22c55e;color:#04210f;border-color:#22c55e;font-weight:700}
 .gk{background:linear-gradient(180deg,#f4faf6,#eaf3ee);border:1px solid #d7e6dd;border-radius:18px;padding:10px;color:#0f172a;font-family:ui-monospace,Menlo,monospace}
 .gk .up{color:#16a34a!important}.gk .dn{color:#dc2626!important}.gk .tb-up{color:#16a34a!important}.gk .tb-dn{color:#dc2626!important}
@@ -1103,7 +1106,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-25-1';
+  const APP_VER = '2026-12-25-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6392,7 +6395,7 @@ async function loadDesk(){
   catch(e) { DESKERR = e.message; }
   if (tab === 'desk' && document.body.classList.contains('tbot')) render();
 }
-function deskTimer(){ if (!DESKT) DESKT = setInterval(() => { if (tab === 'desk' && document.body.classList.contains('tbot') && !document.hidden) loadDesk(); }, 30000); }
+function deskTimer(){ if (!DESKT) DESKT = setInterval(() => { if (tab === 'desk' && document.body.classList.contains('tbot') && !document.hidden) loadDesk(); }, 15000); }
 function wheelSVG(W, D){
   const n = W.length, R = 120, cx = 160, cy = 160, mx = Math.max(1, ...W.map(w => Math.abs(w.pnl)));
   let g = `<svg viewBox="0 0 320 320" class="dk-wheel"><circle cx="${cx}" cy="${cy}" r="${R}" class="dk-ring"/><circle cx="${cx}" cy="${cy}" r="${R - 22}" class="dk-ring2"/>`;
@@ -6445,10 +6448,55 @@ function gkVotes(x){                        // which gate said yes / no for one 
   const k = /brain|p_win|pwin|ev |ev<|expected|kelly|spread|roll/.test(r) ? 2 : /risk|max|exposure|open|position|daily|loss|corr|cap|limit/.test(r) ? 3 : /qty|size|shares|buying|cash/.test(r) ? 4 : /fill|order|broker|reject/.test(r) ? 5 : 1;
   return GK_AG.map((_, i) => i < k ? 'y' : i === k ? 'n' : '-');
 }
+
+let GK_SEEN = null, GK_NEW = [], GK_DEMO = false;
+function gkTrack(D){                       // which trades are new since the last refresh → the octopus grabs them
+  const L = (D.log || []).filter(x => ['entry', 'exit'].includes(x.action)), keys = L.map(x => x.ts + '|' + x.sym + '|' + x.action);
+  if (GK_DEMO) { GK_NEW = L.slice(0, 4); GK_DEMO = false; }
+  else if (GK_SEEN) GK_NEW = L.filter((x, i) => !GK_SEEN.has(keys[i]));
+  else GK_NEW = [];
+  GK_SEEN = new Set(keys);
+}
+function gkOcto(cx, cy, pos, D){
+  const L = D.log || [], t0 = L.length ? Date.parse(L[0].ts) : 0;
+  const recent = [], seen = new Set();
+  for (const x of L) { if (!['entry', 'exit', 'rejected'].includes(x.action) || seen.has(x.sym) || !pos[x.sym]) continue;
+    if (t0 - Date.parse(x.ts) > 25 * 60000 && !GK_NEW.includes(x)) continue; seen.add(x.sym); recent.push(x); if (recent.length >= 8) break; }
+  GK_NEW.forEach(x => { if (!seen.has(x.sym) && pos[x.sym]) { recent.unshift(x); seen.add(x.sym); } });
+  let g = '';
+  const col = x => x.action === 'rejected' ? '#94a3b8' : x.action === 'exit' ? ((x.v || {}).net_pnl >= 0 ? '#16a34a' : '#dc2626') : '#22c55e';
+  // active tentacles: reach out to the ticker being traded
+  recent.slice(0, 8).forEach((x, i) => { const [px, py] = pos[x.sym], dx = px - cx, dy = py - cy, Ln = Math.hypot(dx, dy) || 1, nx = -dy / Ln, ny = dx / Ln, w = (i % 2 ? 1 : -1) * 26;
+    const sx = cx + dx / Ln * 26, sy = cy + dy / Ln * 26;
+    const d = k => `M${sx},${sy} C${cx + dx * .35 + nx * w * k},${cy + dy * .35 + ny * w * k} ${cx + dx * .7 - nx * w * k},${cy + dy * .7 - ny * w * k} ${px},${py}`;
+    const fresh = GK_NEW.includes(x), c = col(x), len = Math.round(Ln * 1.3), dur = (2.6 + i * .3).toFixed(1);
+    g += `<g class="gk-tent${fresh ? ' fresh' : ''}"><path d="${d(1)}" fill="none" stroke="${c}" stroke-width="${fresh ? 6 : 4.2}" stroke-linecap="round" opacity="${x.action === 'rejected' ? .45 : .9}" stroke-dasharray="${len}" stroke-dashoffset="${len}">
+        <animate attributeName="stroke-dashoffset" from="${len}" to="0" dur="${fresh ? 1.4 : .9}s" begin="${(i * .12).toFixed(2)}s" fill="freeze"/>
+        <animate attributeName="d" values="${d(1)};${d(-.6)};${d(1)}" dur="${dur}s" repeatCount="indefinite"/></path>
+      <path d="${d(1)}" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 6" opacity=".85"><animate attributeName="d" values="${d(1)};${d(-.6)};${d(1)}" dur="${dur}s" repeatCount="indefinite"/></path>
+      ${x.action !== 'rejected' ? `<circle r="${fresh ? 4 : 2.8}" fill="${c}" stroke="#fff" stroke-width="1"><animateMotion dur="${fresh ? 1.1 : 1.8}s" repeatCount="indefinite" path="${d(1)}"/></circle>` : ''}
+      <circle cx="${px}" cy="${py}" r="${fresh ? 15 : 13}" fill="none" stroke="${c}" stroke-width="2"><animate attributeName="r" values="11;${fresh ? 22 : 17};11" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1.6s" repeatCount="indefinite"/></circle></g>`; });
+  // idle tentacles: the rest curl around the head
+  const busy = recent.length;
+  for (let i = busy; i < 8; i++) { const a = -Math.PI / 2 + (i + .5) / 8 * 2 * Math.PI + .2, r0 = 24, r1 = 46;
+    const sx = cx + r0 * Math.cos(a), sy = cy + r0 * Math.sin(a), ex = cx + r1 * Math.cos(a + .5), ey = cy + r1 * Math.sin(a + .5);
+    const d = k => `M${sx},${sy} Q${cx + (r1 + 6) * Math.cos(a - .25 * k)},${cy + (r1 + 6) * Math.sin(a - .25 * k)} ${ex},${ey}`;
+    g += `<path d="${d(1)}" fill="none" stroke="#22c55e" stroke-width="4" stroke-linecap="round" opacity=".8"><animate attributeName="d" values="${d(1)};${d(-1)};${d(1)}" dur="${(2.2 + i * .25).toFixed(2)}s" repeatCount="indefinite"/></path>`; }
+  // head
+  const happy = (D.day_pnl || 0) >= 0, burst = GK_NEW.length > 0;
+  g += `${burst ? `<circle cx="${cx}" cy="${cy}" r="30" fill="none" stroke="#22c55e" stroke-width="3"><animate attributeName="r" values="30;80" dur="1.2s" repeatCount="3"/><animate attributeName="opacity" values=".8;0" dur="1.2s" repeatCount="3"/></circle>` : ''}
+    <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-2.5;0,0" dur="${busy ? 1.2 : 3}s" repeatCount="indefinite"/>
+    <ellipse cx="${cx}" cy="${cy - 2}" rx="28" ry="30" fill="url(#gkoct)" stroke="#15803d" stroke-width="1.5"/>
+    <ellipse cx="${cx - 9}" cy="${cy - 12}" rx="7" ry="4" fill="#fff" opacity=".35"/>
+    ${[-10, 10].map(o => `<ellipse cx="${cx + o}" cy="${cy}" rx="7" ry="8" fill="#fff"><animate attributeName="ry" values="8;8;0.8;8" keyTimes="0;.92;.96;1" dur="4s" repeatCount="indefinite"/></ellipse>
+      <circle cx="${cx + o + (busy ? 1.5 : 0)}" cy="${cy + 1}" r="${burst ? 4.6 : 3.6}" fill="#0f172a"/>`).join('')}
+    <path d="M${cx - 7},${cy + 13} Q${cx},${cy + (happy ? 19 : 9)} ${cx + 7},${cy + 13}" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/></g>`;
+  return g;
+}
 function gkWheel(W, D){
   const n = W.length, R = 118, cx = 170, cy = 170, sel = (D.chart || {}).sym;
   let g = `<svg viewBox="0 0 340 340" class="gk-wheel"><defs><radialGradient id="gkbg"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef6f1"/></radialGradient>
-    <linearGradient id="gksw" x1="0" x2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="1" stop-color="#22c55e" stop-opacity=".35"/></linearGradient></defs>
+    <radialGradient id="gkoct" cx=".4" cy=".35"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#16a34a"/></radialGradient><linearGradient id="gksw" x1="0" x2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="1" stop-color="#22c55e" stop-opacity=".35"/></linearGradient></defs>
     <circle cx="${cx}" cy="${cy}" r="${R + 8}" fill="url(#gkbg)" stroke="#dbe7e0"/>`;
   for (let i = 0; i < 90; i++) { const a = -Math.PI / 2 + i / 90 * 2 * Math.PI, j = n ? Math.round(i / 90 * n) % n : 0, w = W[j] || {}, c = w.pnl > 0 ? '#16a34a' : w.pnl < 0 ? '#dc2626' : '#cbd5d0';
     const r1 = R - 4, r2 = R + 4; g += `<line x1="${cx + r1 * Math.cos(a)}" y1="${cy + r1 * Math.sin(a)}" x2="${cx + r2 * Math.cos(a)}" y2="${cy + r2 * Math.sin(a)}" stroke="${c}" stroke-width="3.2" stroke-linecap="round" opacity="${i % 2 ? .55 : .95}"/>`; }
@@ -6457,9 +6505,9 @@ function gkWheel(W, D){
     <line x1="${cx}" y1="${cy}" x2="${cx + R - 6}" y2="${cy}" stroke="#22c55e" stroke-width="1.2" opacity=".8"/>
     <animateTransform attributeName="transform" type="rotate" from="0 ${cx} ${cy}" to="360 ${cx} ${cy}" dur="7s" repeatCount="indefinite"/></g>`;
   GK_AG.forEach(([k, ic], i) => { const a = -Math.PI / 2 + (i + .5) / GK_AG.length * 2 * Math.PI, x = cx + (R - 50) * Math.cos(a), y = cy + (R - 50) * Math.sin(a);
-    g += `<circle cx="${x}" cy="${y}" r="13" fill="#fff" stroke="#d6e4dc"/><text x="${x}" y="${y + 4}" text-anchor="middle" font-size="11">${ic}</text>`; });
-  g += `<circle cx="${cx}" cy="${cy}" r="30" fill="#0f172a"/><text x="${cx}" y="${cy + 7}" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">R∞</text>
-    <circle cx="${cx}" cy="${cy}" r="36" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="360 ${cx} ${cy}" to="0 ${cx} ${cy}" dur="20s" repeatCount="indefinite"/></circle>`;
+    g += `<g opacity=".55"><circle cx="${x}" cy="${y}" r="11" fill="#fff" stroke="#d6e4dc"/><text x="${x}" y="${y + 4}" text-anchor="middle" font-size="9.5">${ic}</text></g>`; });
+  const pos = {}; W.forEach((w, i) => { const a = -Math.PI / 2 + i / Math.max(n, 1) * 2 * Math.PI; pos[w.sym] = [cx + (R + 4) * Math.cos(a), cy + (R + 4) * Math.sin(a)]; });
+  g += gkOcto(cx, cy, pos, D);
   W.forEach((w, i) => { const a = -Math.PI / 2 + i / Math.max(n, 1) * 2 * Math.PI, rr = R + 4, x = cx + rr * Math.cos(a), y = cy + rr * Math.sin(a), lx = cx + (R + 34) * Math.cos(a), ly = cy + (R + 34) * Math.sin(a), c = gkCol(w.sym);
     const big = w.open || w.n || w.sym === sel, rad = big ? 11 : 6.5;
     g += `<g class="dk-node" data-dsym="${esc(w.sym)}">${w.open ? `<circle cx="${x}" cy="${y}" r="13" fill="${c}" opacity=".25"><animate attributeName="r" values="12;19;12" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;0;.35" dur="1.8s" repeatCount="indefinite"/></circle>` : ''}
@@ -6476,6 +6524,7 @@ function gkSpark(L){                         // cumulative closed P&L through th
   return `<svg viewBox="0 0 150 54" class="gk-spark"><polygon points="0,${Y(0)} ${pts} 150,${Y(0)}" fill="${up ? '#22c55e' : '#ef4444'}" opacity=".12"/><polyline points="${pts}" fill="none" stroke="${up ? '#16a34a' : '#dc2626'}" stroke-width="1.8"/><circle cx="150" cy="${Y(ys[ys.length - 1])}" r="2.6" fill="${up ? '#16a34a' : '#dc2626'}"/></svg>`;
 }
 function tabDeskGk(){
+  gkTrack(DESK);
   const D = DESK, F = D.funnel || {}, L = D.log || [], W = D.wheel || [];
   const closedN = L.filter(x => x.v && x.v.net_pnl != null), wins = closedN.filter(x => x.v.net_pnl > 0).length;
   const last = L.find(x => ['entry', 'rejected', 'exit'].includes(x.action));
@@ -6489,7 +6538,8 @@ function tabDeskGk(){
       <div class="gk-sub">${T3('Capital', 'Balance', 'Capital')} ${usd(D.equity)} · ${D.trades} trades · ${wins}W/${closedN.length - wins}L</div></div></div>`;
   h += `<div class="gk-grid"><div class="gk-card gk-wcard"><div class="gk-lab">R∞ WHEEL · ${W.length} ${T3('TICKERS', 'TICKERS', 'TICKERS')} · ${GK_AG.length} ${T3('AGENTES', 'AGENTS', 'AGENTES')}<span class="gk-live">● ${T3('escaneando', 'scanning', 'escaneando')}</span></div>
       <div class="gk-stats">${st(T3('REVISADOS', 'SCANNED', 'REVISADOS'), (F.scanned || 0).toLocaleString())}${st(T3('SEÑALES', 'SIGNALS', 'SINAIS'), F.signals || 0)}${st(T3('PASARON', 'PASSED', 'PASSARAM'), F.passed || 0, 'up')}${st(T3('BLOQUEADAS', 'BLOCKED', 'BLOQUEADAS'), F.blocked || 0, 'dn')}${st(T3('CONSENSO', 'CONSENSUS', 'CONSENSO'), cons == null ? '—' : cons.toFixed(2), 'up')}</div>
-      ${gkWheel(W, D)}</div>`;
+      ${GK_NEW.length ? `<div class="gk-burst">🐙 ${GK_NEW.map(x => `<b>${x.action === 'exit' ? 'SELL' : (x.signal || '').includes('SHORT') ? 'SHORT' : 'BUY'}</b> $${esc(x.sym)}${(x.v || {}).net_pnl != null ? ` <span class="${cls(x.v.net_pnl)}">${x.v.net_pnl >= 0 ? '+' : ''}$${Number(x.v.net_pnl).toFixed(0)}</span>` : ''}`).join(' · ')}</div>` : ''}
+      ${gkWheel(W, D)}<div class="gk-oct-l"><span>🐙 ${T3('Cada tentáculo = un trade de los últimos 25 min', 'Each tentacle = a trade in the last 25 min', 'Cada tentáculo = um trade dos últimos 25 min')}</span><button data-gkdemo>▶ ${T3('Ver al pulpo', 'Watch the octopus', 'Ver o polvo')}</button></div></div>`;
   h += `<div class="gk-side"><div class="gk-card"><div class="gk-lab">${T3('VEREDICTO', 'VERDICT', 'VEREDITO')}</div>${last ? `<div class="gk-ver ${last.action === 'entry' ? 'buy' : last.action === 'exit' ? 'exit' : 'block'}">${last.action === 'entry' ? ((last.signal || '').includes('SHORT') ? 'SHORT' : 'BUY') : last.action === 'exit' ? 'EXIT' : 'BLOCK'}</div>
       <div class="gk-vs"><i style="background:${gkCol(last.sym)}"></i><b>${esc(last.sym)}</b> <span>${esc(last.ts.slice(11, 16))}</span></div><div class="gk-mu">${esc(String(last.reason || '').slice(0, 70))}</div>` : `<div class="gk-mu">${T3('esperando señal…', 'waiting for a signal…', 'esperando sinal…')}</div>`}</div>
     <div class="gk-card"><div class="gk-lab">${T3('POSICIÓN', 'POSITION', 'POSIÇÃO')}${openW.length > 1 ? ` · ${openW.length}` : ''}</div>${openW.length ? openW.slice(0, 3).map(w => `<div class="gk-pos"><span><i style="background:${gkCol(w.sym)}"></i><b>$${esc(w.sym)}</b> <small>${w.open}</small></span><b class="${cls(w.pnl)}">${w.pnl > 0 ? '+' : ''}${usd(w.pnl)}</b></div>`).join('')
@@ -7262,6 +7312,7 @@ function render(){
   if (tab === 'swing' && S) bindSwing(box);
   if (tab === 'run' && S) bindRunner(box);
   box.querySelectorAll('[data-dsym]').forEach(el => el.onclick = () => { DSYM = el.dataset.dsym; loadDesk(); });
+  box.querySelectorAll('[data-gkdemo]').forEach(el => el.onclick = () => { GK_DEMO = true; render(); });
   box.querySelectorAll('[data-dkskin]').forEach(el => el.onclick = () => { DKSKIN = el.dataset.dkskin; try { localStorage.setItem('dk.skin', DKSKIN); } catch(e) {} render(); });
   box.querySelectorAll('[data-sell]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({sym: el.dataset.sell}, el.dataset.sell); });
   box.querySelectorAll('[data-sellall]').forEach(el => el.onclick = ev => { ev.preventDefault(); sellReq({all: true}, T3('TODAS las posiciones', 'ALL positions', 'TODAS as posições')); });
