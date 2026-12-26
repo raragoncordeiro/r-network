@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-25",
  "market_updated": "2026-12-23T08:43:45.313Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {

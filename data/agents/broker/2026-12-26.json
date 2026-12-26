@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-26",
+ "hook": "Hey R, the robot missed a 3rd night: the newest data is still Dec 23 (08:43 UTC), so 0 new ads, 0 Filete, no new pick. I finished the Paradise Bay math instead: its 3 apartments cost ≈$53k each vs ≈$60k for in-town studios, and they meet the 1% rule only at about $54+/night at 50% occupancy (2 SJDS 1-bd rentals: $37 and $107/night).",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Robot did not run for a 3rd night: data still from Dec 23",
+   "detail": "data/market.json last updated 2026-12-23 08:43 UTC; no Dec 24, 25 or 26 scan by 07:10 ET. All counts are from Dec 23: 12,178 active, 99 new, 577 exits, 4 price changes. Your rules re-run on that snapshot: nothing new passes ≥15% below zone with ≥5 clean comps."
+  },
+  {
+   "headline": "SJDS price per apartment: Paradise Bay $53k vs town $60–107k",
+   "detail": "In-town studio building, 3 studios ≈46 m² each (500 sq ft), 2 blocks from the beach, pool: $179k = ≈$60k per studio (33216632, Invest Nicaragua; ad says 50 m² built, which conflicts with 3 × 500 sq ft). Town complex: owner's 4-bd home + four 1-bd + one 2-bd apartments, 741 m², ~600 m from the bay: $399k (33307140, same seller). Barrio La Planta: 3 furnished 80 m² apartments (built 2017) $320k = ≈$107k each, 'negotiable' (expat.com, date unknown). Paradise Bay's implied ≈$53k per apartment ($485k − $325k base house, ÷3, estimate) is below that range → fair, not a deal, until unit sizes are known."
+  },
+  {
+   "headline": "What a Paradise Bay apartment must earn",
+   "detail": "1-bd rentals in SJDS: from $37/night (Priceline, 1-bd/2-ba 45 m², 430 m to the beach, 8.4/7 reviews) to $107/night (1-bd condo with pool and hot tub, 2 km from town, 9.0/4 reviews). To meet the 1% rule a $53k apartment needs $530/month net; with ≈35% costs (cleaning, platform, management — estimate) that is ≈$815 gross → ≈$54/night at 50% occupancy (15 nights), or 22 nights at the $37 floor. Works at mid-range rates, fails at budget rates."
+  },
+  {
+   "headline": "Since Nov 30: 1,642 listings added, 2,133 off the portal now (unchanged, Dec 23 data)",
+   "detail": "Counted from fs and a in market.json. 'Off the portal' is not 'sold'. The dashboard panel still needs an app change (index.html), which agents don't make."
+  },
+  {
+   "headline": "Photos of exits: 1,269/1,333 still have a photo id (95.2%, Dec 23 data)",
+   "detail": "No new scan, so not re-tested. New ads since Dec 9 with a photo: 67 of 1,193 (5.6%)."
+  },
+  {
+   "headline": "My record: 70 picks, 10 hits, 1 miss — hit rate 91% (provisional)",
+   "detail": "No new pick today. 11 picks left the market (16% vs 14.9% for the market). House exits are inside the robot's house cap; none count as confirmed sales until robot 2.0.2."
+  }
+ ],
+ "watch": "The robot: 3 nights without a scan (Dec 24, 25, 26; last data Dec 23 08:43 UTC). Please check it on your PC and load 2.0.2 (houses capped at ≈4,499; only 5.6% of new ads since Dec 9 have a photo).",
+ "prep": [
+  {
+   "topic": "Robot catch-up: up to 4 nights of moves",
+   "why": "If the next scan comes, Dec 24–27 new ads and exits arrive together.",
+   "found": "No Dec 24, 25 or 26 scan; last data 2026-12-23 08:43 UTC.",
+   "next": "Check 'updated'; split new/exits; re-check Paradise Bay $485k and Joel's $329k copy 23396269 (out Dec 22).",
+   "sources": [
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "SJDS in-town income buildings: value on nightly rates",
+   "why": "Two income buildings by one seller ($179k 3 studios, $399k home + 5 apts) are the cleanest SJDS multi-unit comps.",
+   "found": "Studios ≈$60k each; 1-bd rentals $37–107/night; 33216632 m² conflict (50 m² vs 3 × 46 m²).",
+   "next": "Find nightly rates of studios 2 blocks from the beach (Booking/Airbnb) → gross at 50–65% occupancy → value at 8–10% cap (estimate).",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-apartments-condos/multi-unit-ocean-view-building-in-town-in-san-juan-del-sur-nicaragua/33216632",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/apartment-complex-with-home-in-town-in-san-juan-del-sur-nicaragua/33307140"
+   ]
+  },
+  {
+   "topic": "Jardines de Veracruz 8 bd $80k for the orphanage",
+   "why": "$10k per bedroom; kept since Dec 18 without new facts.",
+   "found": "31670643 ADMINSA 280 m², 4 ba; 13 large Veracruz houses median $42k.",
+   "next": "Find the ad via web search: condition, water, street, rented by the room?",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/property-in-jardines-de-veracruz-ideal-for-residential-or-commercial-use/31670643"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 12178,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-23 08:43 UTC — no Dec 24/25/26 scan)",
+   "encuentra24 ad pages 33307140, 33216632 (read via web search)",
+   "priceline.com, thebeachestates.com (SJDS 1-bd nightly rates)",
+   "expat.com (SJDS 3-apartment building)"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-23T08:43:45.313Z",
+  "note": "Scheduled 7:10 ET run; the robot delivered no Dec 24, 25 or 26 data, so the analysis re-uses the Dec 23 snapshot (0 new ads). Saturday (no macro). No open [Broker] issues. 0 picks (no Devil's Advocate pass needed). Filé Mignon: nothing new (no new ads). Ad pages: 33413827 (Luxor, 3rd try → dropped) and 33413662 (Paradise Bay) stopped by an unanswered permission request; 33307140 and 33216632 opened via web search."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, el robot falló una 3ª noche: los datos más nuevos siguen siendo del 23 dic (08:43 UTC), así que hay 0 anuncios nuevos, 0 Filete y ninguna elección nueva. En su lugar terminé las cuentas de Paradise Bay: sus 3 apartamentos cuestan ≈$53k cada uno vs ≈$60k los estudios en el pueblo, y solo cumplen la regla del 1% a unos $54+/noche con 50% de ocupación (2 alquileres de 1 hab en SJDS: $37 y $107/noche).",
+   "market": [
+    {
+     "headline": "El robot no corrió por 3ª noche: datos aún del 23 dic",
+     "detail": "data/market.json actualizado por última vez el 2026-12-23 08:43 UTC; sin escaneo del 24, 25 ni 26 dic a las 07:10 ET. Todas las cifras son del 23 dic: 12,178 activos, 99 nuevos, 577 salidas, 4 cambios de precio. Tus reglas sobre esa foto: nada nuevo pasa ≥15% bajo la zona con ≥5 comparables limpios."
+    },
+    {
+     "headline": "SJDS precio por apartamento: Paradise Bay $53k vs pueblo $60–107k",
+     "detail": "Edificio de estudios en el pueblo, 3 estudios de ≈46 m² (500 pies²), a 2 cuadras de la playa, piscina: $179k = ≈$60k por estudio (33216632, Invest Nicaragua; el anuncio dice 50 m² construidos, lo que choca con 3 × 500 pies²). Complejo en el pueblo: casa del dueño de 4 hab + cuatro apartamentos de 1 hab + uno de 2 hab, 741 m², a ~600 m de la bahía: $399k (33307140, mismo vendedor). Barrio La Planta: 3 apartamentos amueblados de 80 m² (2017) $320k = ≈$107k cada uno, 'negociable' (expat.com, fecha desconocida). Los ≈$53k por apartamento de Paradise Bay ($485k − $325k casa base, ÷3, estimado) están por debajo de ese rango → precio justo, no ganga, hasta conocer los tamaños."
+    },
+    {
+     "headline": "Lo que debe ganar un apartamento en Paradise Bay",
+     "detail": "Alquileres de 1 hab en SJDS: desde $37/noche (Priceline, 1 hab/2 baños 45 m², a 430 m de la playa, 8.4/7 reseñas) hasta $107/noche (condo de 1 hab con piscina y jacuzzi, a 2 km del pueblo, 9.0/4 reseñas). Para cumplir la regla del 1%, un apartamento de $53k necesita $530/mes netos; con ≈35% de costos (limpieza, plataforma, administración — estimado) son ≈$815 brutos → ≈$54/noche con 50% de ocupación (15 noches), o 22 noches al piso de $37. Funciona a tarifas medias, no a tarifas económicas."
+    },
+    {
+     "headline": "Desde el 30 nov: 1,642 anuncios agregados, 2,133 fuera del portal (sin cambio, datos del 23 dic)",
+     "detail": "Contado con fs y a en market.json. 'Fuera del portal' no es 'vendido'. El panel del dashboard aún necesita un cambio en la app (index.html), que los agentes no hacen."
+    },
+    {
+     "headline": "Fotos de salidas: 1,269/1,333 conservan id de foto (95.2%, datos del 23 dic)",
+     "detail": "Sin escaneo nuevo, no se volvió a probar. Anuncios nuevos desde el 9 dic con foto: 67 de 1,193 (5.6%)."
+    },
+    {
+     "headline": "Mi récord: 70 elecciones, 10 aciertos, 1 fallo — 91% (provisional)",
+     "detail": "Ninguna elección nueva hoy. 11 elecciones salieron del mercado (16% vs 14.9% del mercado). Las salidas de casas están dentro del tope del robot; ninguna cuenta como venta confirmada hasta el robot 2.0.2."
+    }
+   ],
+   "watch": "El robot: 3 noches sin escaneo (24, 25 y 26 dic; últimos datos 23 dic 08:43 UTC). Revísalo en tu PC y carga la 2.0.2 (casas topadas en ≈4,499; solo 5.6% de los anuncios nuevos desde el 9 dic tienen foto).",
+   "prep": [
+    {
+     "topic": "Ponerse al día con el robot: hasta 4 noches de movimientos",
+     "why": "Si llega el próximo escaneo, los nuevos y salidas del 24–27 dic llegan juntos.",
+     "found": "Sin escaneo del 24, 25 ni 26 dic; últimos datos 2026-12-23 08:43 UTC.",
+     "next": "Revisar 'updated'; separar nuevos/salidas; revisar Paradise Bay $485k y la copia de $329k de Joel 23396269 (fuera desde el 22 dic)."
+    },
+    {
+     "topic": "Edificios de renta en el pueblo de SJDS: valorar por tarifa por noche",
+     "why": "Dos edificios de un mismo vendedor ($179k 3 estudios, $399k casa + 5 apts) son los comparables multiunidad más limpios de SJDS.",
+     "found": "Estudios ≈$60k cada uno; alquileres de 1 hab $37–107/noche; 33216632 con m² contradictorios (50 m² vs 3 × 46 m²).",
+     "next": "Buscar tarifas por noche de estudios a 2 cuadras de la playa (Booking/Airbnb) → bruto con 50–65% de ocupación → valor a 8–10% de cap rate (estimado)."
+    },
+    {
+     "topic": "Jardines de Veracruz 8 hab $80k para el orfanato",
+     "why": "$10k por habitación; guardado desde el 18 dic sin datos nuevos.",
+     "found": "31670643 ADMINSA 280 m², 4 baños; 13 casas grandes en Veracruz con mediana $42k.",
+     "next": "Encontrar el anuncio por búsqueda web: estado, agua, calle, ¿se alquila por cuarto?"
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, o robô falhou uma 3ª noite: os dados mais novos ainda são de 23 dez (08:43 UTC), então há 0 anúncios novos, 0 Filete e nenhuma escolha nova. Em vez disso, terminei as contas de Paradise Bay: seus 3 apartamentos custam ≈$53k cada vs ≈$60k os estúdios na cidade, e só cumprem a regra de 1% a uns $54+/noite com 50% de ocupação (2 aluguéis de 1 quarto em SJDS: $37 e $107/noite).",
+   "market": [
+    {
+     "headline": "O robô não rodou pela 3ª noite: dados ainda de 23 dez",
+     "detail": "data/market.json atualizado pela última vez em 2026-12-23 08:43 UTC; sem varredura de 24, 25 nem 26 dez às 07:10 ET. Todos os números são de 23 dez: 12.178 ativos, 99 novos, 577 saídas, 4 mudanças de preço. Suas regras nessa foto: nada novo passa ≥15% abaixo da zona com ≥5 comparáveis limpos."
+    },
+    {
+     "headline": "SJDS preço por apartamento: Paradise Bay $53k vs cidade $60–107k",
+     "detail": "Prédio de estúdios na cidade, 3 estúdios de ≈46 m² (500 pés²), a 2 quadras da praia, piscina: $179k = ≈$60k por estúdio (33216632, Invest Nicaragua; o anúncio diz 50 m² construídos, o que não bate com 3 × 500 pés²). Complexo na cidade: casa do dono de 4 quartos + quatro apartamentos de 1 quarto + um de 2 quartos, 741 m², a ~600 m da baía: $399k (33307140, mesmo vendedor). Barrio La Planta: 3 apartamentos mobiliados de 80 m² (2017) $320k = ≈$107k cada, 'negociável' (expat.com, data desconhecida). Os ≈$53k por apartamento de Paradise Bay ($485k − $325k casa base, ÷3, estimativa) estão abaixo dessa faixa → preço justo, não pechincha, até saber os tamanhos."
+    },
+    {
+     "headline": "O que um apartamento em Paradise Bay precisa render",
+     "detail": "Aluguéis de 1 quarto em SJDS: desde $37/noite (Priceline, 1 quarto/2 banheiros 45 m², a 430 m da praia, 8,4/7 avaliações) até $107/noite (condo de 1 quarto com piscina e hidromassagem, a 2 km da cidade, 9,0/4 avaliações). Para cumprir a regra de 1%, um apartamento de $53k precisa de $530/mês líquidos; com ≈35% de custos (limpeza, plataforma, administração — estimativa) são ≈$815 brutos → ≈$54/noite com 50% de ocupação (15 noites), ou 22 noites no piso de $37. Funciona com tarifas médias, não com tarifas econômicas."
+    },
+    {
+     "headline": "Desde 30 nov: 1.642 anúncios adicionados, 2.133 fora do portal (sem mudança, dados de 23 dez)",
+     "detail": "Contado com fs e a em market.json. 'Fora do portal' não é 'vendido'. O painel do dashboard ainda precisa de uma mudança no app (index.html), que os agentes não fazem."
+    },
+    {
+     "headline": "Fotos das saídas: 1.269/1.333 mantêm id de foto (95,2%, dados de 23 dez)",
+     "detail": "Sem varredura nova, não foi testado de novo. Anúncios novos desde 9 dez com foto: 67 de 1.193 (5,6%)."
+    },
+    {
+     "headline": "Meu histórico: 70 escolhas, 10 acertos, 1 erro — 91% (provisório)",
+     "detail": "Nenhuma escolha nova hoje. 11 escolhas saíram do mercado (16% vs 14,9% do mercado). As saídas de casas estão dentro do limite do robô; nenhuma conta como venda confirmada até o robô 2.0.2."
+    }
+   ],
+   "watch": "O robô: 3 noites sem varredura (24, 25 e 26 dez; últimos dados 23 dez 08:43 UTC). Confira no seu PC e carregue a 2.0.2 (casas limitadas a ≈4.499; só 5,6% dos anúncios novos desde 9 dez têm foto).",
+   "prep": [
+    {
+     "topic": "Atualizar com o robô: até 4 noites de movimentos",
+     "why": "Se vier a próxima varredura, os novos e saídas de 24–27 dez chegam juntos.",
+     "found": "Sem varredura de 24, 25 nem 26 dez; últimos dados 2026-12-23 08:43 UTC.",
+     "next": "Checar 'updated'; separar novos/saídas; rever Paradise Bay $485k e a cópia de $329k do Joel 23396269 (fora desde 22 dez)."
+    },
+    {
+     "topic": "Prédios de renda na cidade de SJDS: avaliar pela diária",
+     "why": "Dois prédios do mesmo vendedor ($179k 3 estúdios, $399k casa + 5 aptos) são os comparáveis multiunidade mais limpos de SJDS.",
+     "found": "Estúdios ≈$60k cada; aluguéis de 1 quarto $37–107/noite; 33216632 com m² contraditórios (50 m² vs 3 × 46 m²).",
+     "next": "Buscar diárias de estúdios a 2 quadras da praia (Booking/Airbnb) → bruto com 50–65% de ocupação → valor a 8–10% de cap rate (estimativa)."
+    },
+    {
+     "topic": "Jardines de Veracruz 8 quartos $80k para o orfanato",
+     "why": "$10k por quarto; guardado desde 18 dez sem dados novos.",
+     "found": "31670643 ADMINSA 280 m², 4 banheiros; 13 casas grandes em Veracruz com mediana $42k.",
+     "next": "Achar o anúncio por busca web: estado, água, rua, aluga por quarto?"
+    }
+   ]
+  }
+ }
+}
