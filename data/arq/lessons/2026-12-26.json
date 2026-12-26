@@ -1,0 +1,650 @@
+{
+ "id": "2026-12-26",
+ "date": "2026-12-26",
+ "week": 5,
+ "theme": "Lot layout & house form",
+ "title": "Build the L as two boxes, not one: a 5 cm gap from roof to plinth, each wing ≤ 2:1 — and a courtyard left open to the east wind",
+ "hook": "Hey Ricardo, an L-shaped house is two houses that shake differently: the codes (IS 4326, Nicaragua's old Art. 29) want rectangles no longer than 2–3× their width, split by a gap — Nicaragua's old minimum was 5 cm. Do it for ~C$12–18k (estimate) and the roof valley disappears too. Then leave the courtyard open on two sides: in a hot-humid simulation the closed one stalled at 0.15 m/s and felt ~6 °C hotter.",
+ "hotspots": [
+  "lot-layout",
+  "courtyard",
+  "seismic"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "An L-shaped house is two houses that want to shake differently",
+   "text": "In an earthquake each wing of an L sways on its own. The GEM building taxonomy says it plainly: in L-, U- or E-shaped plans 'two wings may oscillate out-of-phase', which puts large shear into the roof and floor at the inside corner. It counts a re-entrant corner when the setback is at least 15% of both plan dimensions. FEMA P-749 adds the second problem: an irregular building 'will tend to twist as well as deflect'.\n\nThe codes agree on the cure:\n• IS 4326 (India, cl. 4.4.3): L, T, E and Y plans 'shall preferably be separated into rectangular parts'. A wing that sticks out no more than 15–20% of the building's length needs no joint. Each part preferably no longer than 3× its width.\n• IIT Kanpur Tip 13: separate into '(almost) simple rectangular blocks'.\n• Nicaragua's 1983 code (simplified method, Art. 29): plan length-to-width ≤ 2, unless the house can be treated as separate modules that each meet it. Separation between structures: 5 cm at each level and not less than 4δ′ (Art. 38, via Santana's code review).\n• Meli et al. (confined masonry guide): the simple wall-density check only applies when L/W ≤ 2; 'ideally' never above 4.\n\nSo for R: one L is fine on paper only when an engineer models the twist. Two rectangles, each ≤ 2:1, need no special analysis.",
+   "sources": [
+    {
+     "t": "GEM / OpenQuake building taxonomy — Re-entrant corner (REC)",
+     "u": "https://taxonomy.openquake.org/terms/re-entrant-corner-rec"
+    },
+    {
+     "t": "FEMA P-749 — Earthquake-Resistant Design Concepts (re-entrant corners, torsion)",
+     "u": "https://www.fema.gov/sites/default/files/2020-10/earthquake-resistant-design-concepts_nehrp-seismic-provisions.pdf"
+    },
+    {
+     "t": "IS 4326:1993 — Earthquake resistant design and construction of buildings (Bureau of Indian Standards), cl. 4.4, 5.1, Table 1, Table 4",
+     "u": "https://law.resource.org/pub/in/bis/S03/is.4326.1993.pdf"
+    },
+    {
+     "t": "IIT Kanpur Earthquake Tip 13 — Box action in masonry buildings (L, T, E, Y plans)",
+     "u": "https://ddma.delhi.gov.in/sites/default/files/ddma/EQT/eqtip13.pdf"
+    },
+    {
+     "t": "Santana — Evaluación del Reglamento de Construcción de Nicaragua (1983): Art. 29, Art. 38 separación ≥5 cm y ≥4δ′",
+     "u": "https://www.eird.org/cd/acs/Espanol/EvalCodi/HablaEsp/Sismos/NICARecs.pdf"
+    },
+    {
+     "t": "Meli et al. (EERI/IAEE 2011) — Seismic Design Guide for Low-Rise Confined Masonry Buildings",
+     "u": "https://www.world-housing.net/wp-content/uploads/2011/08/ConfinedMasonryDesignGuide82011.pdf"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Smart Investment: build the L as two boxes with a 5 cm gap — no valley, no twisting",
+   "text": "How to do it:\n1. Wing A (living + bedrooms): long axis E–W, ≤ 2:1 — e.g. 6 × 12 m. Wing B (kitchen, bath, laundry, storage): N–S on the west end, e.g. 5 × 8 m. Each wing is a complete confined-masonry box: its own tie columns at all four corners, its own bond beam, its own roof.\n2. Gap between them: 5 cm clear (old Nicaraguan minimum; IS 4326 would accept 25 mm for one storey, so 5 cm covers both). It runs from the top of the roof down to the top of the plinth. IS 4326 allows footings and plinth beams to stay continuous below that (cl. 5.1.3).\n3. Cast the second wing against a 5 cm board of compressible filler (expanded polystyrene) so no mortar, rubble or concrete can bridge the gap. Seal both faces with a flexible strip.\n4. Each wing gets a simple hip or gable roof. The L-roof's valley — the leakiest, most wind-exposed line on any roof — disappears. Cover the gap with a flashing fixed to ONE side only, so it can slide.\n5. Wall check per wing (own math from Meli Table 6, 1 storey, solid brick 1.0–2.5% of floor area per direction, +33% for hollow block): a 72 m² wing like Wing A in 15 cm hollow block needs about 6–16 m of solid wall (no openings) in EACH direction, depending on the seismic zone. Ask the engineer which zone and soil your sites are (RNC-07 tables: zone factor 0.1–0.3 and soil amplification up to 2.4).\n\nCost: one extra wall line about 6 m long × 2.6 m high ≈ 16 m² ≈ 200 blocks of 6 in at C$36 ≈ C$7,200 (C$32 from 100 blocks ≈ C$6,400), plus 2 extra tie columns, filler and flashing ≈ C$12,000–18,000 total (estimate from COSTS.md block and rebar prices).",
+   "roi": {
+    "cost": "≈ C$12,000–18,000 per L-house (estimate: extra wall line, 2 tie columns, filler board, flashing)",
+    "result": "Each wing behaves like a simple box in an earthquake; no stress concentration at the inside corner, no roof valley to leak",
+    "avoid": "Diagonal cracks starting at the inside corner, a torn roof at the junction, a leaking valley every rainy season",
+    "standout": 2,
+    "verdict": "Do it on every L, T or U plan unless an engineer models the whole plan"
+   },
+   "sources": [
+    {
+     "t": "IS 4326:1993 — Earthquake resistant design and construction of buildings (Bureau of Indian Standards), cl. 4.4, 5.1, Table 1, Table 4",
+     "u": "https://law.resource.org/pub/in/bis/S03/is.4326.1993.pdf"
+    },
+    {
+     "t": "Santana — Evaluación del Reglamento de Construcción de Nicaragua (1983): Art. 29, Art. 38 separación ≥5 cm y ≥4δ′",
+     "u": "https://www.eird.org/cd/acs/Espanol/EvalCodi/HablaEsp/Sismos/NICARecs.pdf"
+    },
+    {
+     "t": "Meli et al. (EERI/IAEE 2011) — Seismic Design Guide for Low-Rise Confined Masonry Buildings",
+     "u": "https://www.world-housing.net/wp-content/uploads/2011/08/ConfinedMasonryDesignGuide82011.pdf"
+    },
+    {
+     "t": "IISEE — Nicaragua seismic code tables (RNC-07): soil types, zones, ductility Q",
+     "u": "https://iisee.kenken.go.jp/net/seismic_design_code/nicaragua/nicaragua-table_figure.htm"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Cheap Win: open the courtyard to the wind — never close all four sides",
+   "text": "A courtyard cools you with shade first and wind second, but a closed one in a humid climate traps still, wet air.\n• Dhaka (hot-humid), ENVI-met simulation: the fully enclosed courtyard had the worst wind, an average 0.15 m/s at its centre; an open-square courtyard ran about 6 °C lower PET (felt temperature) most of the day. The same study: 'shading has been proved to have far greater influence than the presence of wind'.\n• Wind tunnel (Ok et al. 2008): openings in the courtyard walls 'increase the velocities of airflows within courtyards in proportion to their dimensions'.\n• Sri Lanka courtyard house: the best wind arrives 30–60° to the courtyard's long axis.\n• Surabaya (7°S) courtyard houses: daytime 0.3–1.7 °C below outdoors, but 0.8–1.9 °C ABOVE outdoors at night — so the court must stay open to night breeze too.\n\nFor R: the L is the cheapest courtyard there is — two sides built, two sides open. Put the open sides toward the east trade wind. The west wing shades the courtyard from the afternoon sun. Leave a 1 m gap or a louvred door at the inside corner so air can also leave toward the west. Cost: C$0 — it is a decision on the plan.",
+   "roi": {
+    "cost": "C$0 (layout decision)",
+    "result": "Courtyard and the rooms around it ventilated day and night; in the Dhaka simulation the open court felt ~6 °C cooler than the closed one",
+    "avoid": "A dead-air patio that stays muggy, grows mould on its walls and breeds mosquitoes",
+    "standout": 3,
+    "verdict": "Always do it"
+   },
+   "sources": [
+    {
+     "t": "Sharmin & Steemers — Urban block types in tropical Dhaka: courtyard wind and PET (ENVI-met)",
+     "u": "https://orca.cardiff.ac.uk/126757/1/IC2UHI-012-Sharmin_updated.pdf"
+    },
+    {
+     "t": "Ok, Yasa & Özgunler 2008 — Effects of surface openings on wind airflow in courtyard buildings (Architectural Science Review 51:3, abstract)",
+     "u": "https://research.itu.edu.tr/en/publications/an-experimental-study-of-the-effects-of-surface-openings-on-air-f/"
+    },
+    {
+     "t": "University of Moratuwa — Indoor airflow behavior and thermal comfort in a courtyard house in warm humid tropics (abstract)",
+     "u": "https://dl.lib.uom.lk/items/7a0aac9e-16f0-45bb-ba57-52f451998045"
+    },
+    {
+     "t": "Nugroho et al. 2020 — Courtyard as tropical hot-humid passive design strategy (Surabaya), JDBE 20(2)",
+     "u": "https://ejournal.um.edu.my/index.php/jdbe/article/download/25905/12155"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "León and Granada already solved it: patio = ¼ of the lot, corridor = ½ the room",
+   "text": "Nicaragua's colonial houses are courtyard houses. Estrada-Castillo's 2021 study of León and Granada (surveys of 1,969 and 1,336 buildings) reports: patios about one quarter of the lot in León; rooms about 6 m wide in León, a module of about 7 m in Granada; corridor-to-room proportion 1:2; adobe walls 0.80–1.00 m thick. Their bioclimatic features served to 'contrarrestar las sensaciones del clima cálido'. Squier (19th century, quoted in Estrada-Castillo 2021) called the style 'muy adecuada al clima y necesario en un país donde los temblores son frecuentes', with spacious patios of fruit and shade trees and wide corredores.\n\nTwo lessons to steal and one not to:\n• Steal: corridor half the room depth (a 5 m room → 2.5 m corredor) facing the patio.\n• Steal: trees and soil in the patio, not paving — the León patio study lists 'the increase of paved surfaces' as a threat to these green spaces.\n• Don't steal: the 80–100 cm adobe walls. They were heavy, and heavy walls attract earthquake force. Get the same shade with roofs and corridors over light confined masonry.\n\nGeometry check: the Baghdad studies found W/H (width to wall height) the strongest factor — a square court went from 65% to 88% shaded as walls rose from 3 to 12 m. A single-storey house can't build that depth, so at 12°N the corredor roof and one tree do the shading (our judgement).",
+   "sources": [
+    {
+     "t": "Estrada-Castillo 2021 — Sistemas constructivos en la tipología doméstica virreinal de León y Granada, Nicaragua (Arquitectura+ 6:11)",
+     "u": "https://revistasnicaragua.cnu.edu.ni/index.php/arquitectura/article/view/6930/8409"
+    },
+    {
+     "t": "Gómez Sal et al. 2006 — Private patios, a valuable hidden heritage in León, Nicaragua (WIT Trans. 97, abstract)",
+     "u": "https://witpress.com/elibrary/wit-transactions-on-ecology-and-the-environment/97/17039"
+    },
+    {
+     "t": "Al-Hafith et al. 2017 — The impact of courtyard parameters on its shading level (Baghdad), Energy Procedia 134",
+     "u": "https://orca.cardiff.ac.uk/157330/1/2017%20The%20Impact%20of%20Courtyard%20parameters%20on%20its%20shading%20level.pdf"
+    },
+    {
+     "t": "Al-Hafith et al. 2019 — The impact of courtyard geometry on its mean radiant temperature (CISBAT)",
+     "u": "https://orca.cardiff.ac.uk/157063/1/2019%20The%20impact%20of%20courtyard%20Geometry%20on%20its%20Mean%20Radiant.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Mistake: a T or U poured as one block — or a 5 cm gap the crew fills with mortar",
+   "text": "The two ways to waste the joint:\n1. Building the L, T or U as one monolithic box 'because it's stronger'. It isn't: the inside corner takes the stress concentration (FEMA 454 via GEM), and Nicaragua's old simplified method only covered plans ≤ 2:1.\n2. Building the joint and then filling it: mortar droppings, a shared bond beam, floor tiles laid across, or a rigid concrete gutter spanning both roofs. Now the wings hit each other in a quake (pounding).\n\nSkeptic's warning for the beach: if Aposentillo gets an afternoon sea breeze from the SW or W, a solid west wing blocks it at the hottest hour. Make the west wing porous (louvres high and low) or leave the inside corner as an open 1–1.5 m breezeway, and log the wind before you pour.\n\nSkeptic's warning for La Cruz: a flashing over a 5 cm gap is the first thing a hurricane peels. There, where shaking is lower and wind higher, use a roofed breezeway (≥ 1 m) between the two wings instead — each wing strapped, the breezeway roof its own small strapped roof (our judgement).",
+   "sources": [
+    {
+     "t": "GEM / OpenQuake building taxonomy — Re-entrant corner (REC)",
+     "u": "https://taxonomy.openquake.org/terms/re-entrant-corner-rec"
+    },
+    {
+     "t": "Santana — Evaluación del Reglamento de Construcción de Nicaragua (1983): Art. 29, Art. 38 separación ≥5 cm y ≥4δ′",
+     "u": "https://www.eird.org/cd/acs/Espanol/EvalCodi/HablaEsp/Sismos/NICARecs.pdf"
+    },
+    {
+     "t": "IS 4326:1993 — Earthquake resistant design and construction of buildings (Bureau of Indian Standards), cl. 4.4, 5.1, Table 1, Table 4",
+     "u": "https://law.resource.org/pub/in/bis/S03/is.4326.1993.pdf"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Worker houses: two small rectangles (e.g. 4×6 m bedrooms + 3×4 m kitchen/bath) with a 1.2 m roofed breezeway between them. The gap IS the seismic joint, the breezeway is shaded outdoor space, and there is no valley. Extra cost ≈ one small roof over the breezeway, ~C$5,000–8,000 (estimate).",
+  "smart": "Beach house: L of two boxes, each ≤ 2:1, 5 cm filled-and-flashed joint (Pacific) or 1 m breezeway (Caribbean), courtyard open to the east, 2.5 m corredor on Wing A's courtyard face, one tree. ≈ C$12,000–18,000 more than one L box (estimate).",
+  "premium": "U plan of three separate wings around a court ~10 × 10 m (our judgement), open on the east side, each wing its own hip roof, engineered joints and a breezeway at each inside corner; paid structural design under RNC-07. Cost: engineer's fee + ~C$25,000–40,000 extra wall and roof edges (estimate)."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Adapt",
+   "why": "High seismic zone: the two-box rule matters most here — 5 cm joint, filled with compressible board and inspected before the bond beam. Courtyard open to the east trade wind, west wing shading the afternoon. Adapt: the beach may get a SW/W sea breeze — make the west wing louvred or leave a corner breezeway, and log the wind for two weeks first."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Lower shaking, more wind and rain. Use a ≥ 1 m roofed breezeway instead of a flashed 5 cm gap (hurricanes peel flashings). Courtyard in gravel with a perimeter drain and raised plinths (Caribbean lowlands get 2,500–6,500 mm/yr, Library of Congress country study), never closed on four sides — dead air there means mould and mosquitoes."
+  }
+ },
+ "safety": "Earthquake: L, T and U plans twist and crack at the inside corner — split them into rectangles ≤ 2:1 with a clear gap from roof to plinth (≥ 5 cm, the old Nicaraguan minimum; RNC-07 may require more — ask a structural engineer, who also confirms your zone and soil). Nothing rigid may cross the gap: no bond beam, mortar, tile, slab or concrete gutter. Hurricane: every wing roof strapped to its own bond beam; joint flashings fixed on one side only and screwed close — at the Caribbean site prefer an open breezeway. This lesson is a layout rule, not a structural design.",
+ "steps": [
+  "Stake both rectangles on site (Week-5 rule: long wing E–W). Check each is ≤ 2:1 and that the courtyard opens to the east.",
+  "Log the wind with ribbons on poles 3× a day for two weeks (Aposentillo: watch for an afternoon SW/W breeze).",
+  "Pour footings and plinth; they may run continuous under the joint (IS 4326 cl. 5.1.3).",
+  "Build wing A completely: tie columns at all corners, bond beam, roof.",
+  "Fix a 5 cm compressible board against wing A and build wing B against it, with its own corner tie columns and bond beam. HOLD POINT: inspect the gap before pouring wing B's bond beam.",
+  "Roof each wing separately; cover the gap with a flashing screwed to one side only (Caribbean: roofed breezeway ≥ 1 m instead).",
+  "Seal both wall faces of the joint with a flexible strip; lay floor tiles with a break at the joint.",
+  "Finish the courtyard in soil or gravel with one tree and a drain; build the 2.5 m corredor along Wing A's courtyard face (Wing B's too if the budget allows)."
+ ],
+ "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#ecebe4\">\n<text x=\"180\" y=\"13\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Two boxes, one courtyard, open to the wind</text>\n<g stroke=\"#ecebe4\" fill=\"none\"><line x1=\"20\" y1=\"52\" x2=\"20\" y2=\"26\"/><polyline points=\"15,34 20,26 25,34\"/></g><text x=\"20\" y=\"22\" text-anchor=\"middle\">N</text>\n<rect x=\"60\" y=\"40\" width=\"60\" height=\"112\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.10\" stroke-width=\"2\"/>\n<text x=\"90\" y=\"92\" text-anchor=\"middle\">Wing B</text><text x=\"90\" y=\"104\" text-anchor=\"middle\" font-size=\"7\">service, ≤2:1</text>\n<rect x=\"125\" y=\"40\" width=\"150\" height=\"75\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.10\" stroke-width=\"2\"/>\n<text x=\"200\" y=\"74\" text-anchor=\"middle\">Wing A: living + bedrooms</text><text x=\"200\" y=\"86\" text-anchor=\"middle\" font-size=\"8\">E–W, ≤2:1, own roof</text>\n<line x1=\"122.5\" y1=\"34\" x2=\"122.5\" y2=\"121\" stroke=\"#d9774a\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/>\n<text x=\"150\" y=\"32\" fill=\"#d9774a\" font-size=\"8\">5 cm joint, roof to plinth</text>\n<rect x=\"125\" y=\"115\" width=\"150\" height=\"14\" fill=\"#d9774a\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<text x=\"200\" y=\"125\" text-anchor=\"middle\" font-size=\"8\">2.5 m corredor</text>\n<text x=\"195\" y=\"160\" text-anchor=\"middle\" fill=\"#6fbf73\">open courtyard</text><text x=\"195\" y=\"172\" text-anchor=\"middle\" fill=\"#6fbf73\" font-size=\"8\">soil/gravel + tree</text>\n<circle cx=\"255\" cy=\"180\" r=\"12\" stroke=\"#6fbf73\" fill=\"#6fbf73\" fill-opacity=\"0.2\"/>\n<g stroke=\"#6fbf73\" stroke-width=\"2\"><line x1=\"350\" y1=\"140\" x2=\"300\" y2=\"140\"/><polyline points=\"306,135 299,140 306,145\" fill=\"none\"/><line x1=\"350\" y1=\"165\" x2=\"300\" y2=\"165\"/><polyline points=\"306,160 299,165 306,170\" fill=\"none\"/></g>\n<text x=\"328\" y=\"130\" text-anchor=\"middle\" fill=\"#6fbf73\">E trade wind</text>\n<g stroke=\"#d9774a\"><line x1=\"5\" y1=\"125\" x2=\"55\" y2=\"125\"/><polyline points=\"49,120 56,125 49,130\" fill=\"none\"/></g>\n<text x=\"30\" y=\"117\" text-anchor=\"middle\" fill=\"#d9774a\" font-size=\"8\">PM sun</text>\n<text x=\"180\" y=\"210\" text-anchor=\"middle\" font-size=\"8\">Two sides built, two open · nothing rigid crosses the joint</text>\n</svg>",
+ "videos": [
+  {
+   "t": "CASA ENTREPATIOS en CLIMA TROPICAL",
+   "u": "https://www.youtube.com/watch?v=CF04GZDe9VU"
+  },
+  {
+   "t": "La casa de patio central: fresca y privada. ¿Por qué ya nadie la construye?",
+   "u": "https://www.youtube.com/watch?v=xMLMPHwjghk"
+  },
+  {
+   "t": "CONFIGURACIÓN GEOMÉTRICA SISMO RESISTENTE",
+   "u": "https://www.youtube.com/watch?v=l9boeaGBTVA"
+  }
+ ],
+ "refs": [
+  {
+   "t": "IS 4326:1993 — Earthquake resistant design and construction of buildings (Bureau of Indian Standards), cl. 4.4, 5.1, Table 1, Table 4",
+   "u": "https://law.resource.org/pub/in/bis/S03/is.4326.1993.pdf"
+  },
+  {
+   "t": "Estrada-Castillo 2021 — Sistemas constructivos en la tipología doméstica virreinal de León y Granada, Nicaragua (Arquitectura+ 6:11)",
+   "u": "https://revistasnicaragua.cnu.edu.ni/index.php/arquitectura/article/view/6930/8409"
+  },
+  {
+   "t": "Sharmin & Steemers — Urban block types in tropical Dhaka: courtyard wind and PET (ENVI-met)",
+   "u": "https://orca.cardiff.ac.uk/126757/1/IC2UHI-012-Sharmin_updated.pdf"
+  }
+ ],
+ "crew_es": [
+  "La casa en L se hace como DOS cajas, no una.",
+  "Cada caja lleva sus propias columnas en las 4 esquinas y su propia viga corona.",
+  "Entre las dos cajas queda una ranura de 5 cm, desde el techo hasta el sobrecimiento.",
+  "La ranura se llena solo con plancha de poroplast (espuma), nunca con mezcla, piedra ni concreto.",
+  "Antes de colar la viga de la segunda caja, el maestro revisa la ranura.",
+  "Cada caja lleva su propio techo; la lámina que tapa la ranura se atornilla de un solo lado.",
+  "El piso cerámico se corta en la junta; no se pega de una caja a la otra.",
+  "El patio queda abierto hacia el este, con tierra o grava y un árbol, no con cemento."
+ ],
+ "materials": [
+  {
+   "name": "Concrete block 6 in (extra wall line at the joint)",
+   "cost": "C$36 each, ~12.5/m² → ~C$450/m² of wall (COSTS.md, Tipitapa price; per-m² is own math)",
+   "life": "50+ yrs if confined and kept dry at the base",
+   "use": "The second wall that makes each wing a closed box"
+  },
+  {
+   "name": "Expanded polystyrene board 5 cm (joint filler)",
+   "cost": "~C$300–600 per sheet (estimate, no local price found)",
+   "life": "Stays in the joint for the life of the house; termite-proof, but seal the faces",
+   "use": "Formwork that keeps mortar and concrete out of the gap"
+  },
+  {
+   "name": "Galvanized or Galvalume flashing strip, 30 cm wide",
+   "cost": "~C$150–250 per metre bent at a sheet-metal shop (estimate)",
+   "life": "15–30 yrs; shorter in salt air — inspect yearly at Aposentillo",
+   "use": "Roof cover over the joint, screwed on one side only"
+  },
+  {
+   "name": "Shade tree for the courtyard (local species, planted ≥ its mature height from walls in hurricane zones)",
+   "cost": "~C$100–500 per sapling (estimate)",
+   "life": "Decades",
+   "use": "Shades the open court where a one-storey house can't"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/371/37183.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/279/27994.jpg.htm",
+   "author": "Rrjanbiah",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "caption": "Inside a reconstructed Tamil house at DakshinaChitra, Chennai (hot-humid south India): rooms open to a shaded inner space instead of to the street — the inward-turning plan R's L-house borrows."
+  },
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/291/29160.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/252/25233.jpg.htm",
+   "author": "Dominik Hundhammer",
+   "license": "GFDL 1.2 or later",
+   "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "caption": "A Portuguese-era villa near Chapora, Goa (tropical India): simple rectangular blocks under simple roofs — complex plans in hot, wet places were traditionally made by adding blocks, not by bending one."
+  },
+  {
+   "src": "https://live.staticflickr.com/65535/49988774551_d233e77b5e_b.jpg",
+   "page": "https://www.flickr.com/photos/dalbera/49988774551",
+   "author": "Jean-Pierre Dalbéra",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Colonial houses in Granada, Nicaragua: behind these street doors sit patios of about a quarter of the lot and corridors half as deep as the rooms (Estrada-Castillo 2021)."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_de_Granada_en_Nicaragua.JPG?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Calles_de_Granada_en_Nicaragua.JPG",
+   "author": "ElmerGuevara",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A Granada street: row houses are long, narrow rectangles on the street with the patio behind — one more proof that rectangles, joined around open space, are the Nicaraguan way."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "León from above, in a high seismic zone like Aposentillo: courtyard blocks built of separate wings and roofs. Count the roofs — few valleys, many simple shapes."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "CASA ENTREPATIOS en CLIMA TROPICAL",
+   "u": "https://www.youtube.com/watch?v=CF04GZDe9VU"
+  },
+  {
+   "t": "La casa de patio central: fresca y privada. ¿Por qué ya nadie la construye?",
+   "u": "https://www.youtube.com/watch?v=xMLMPHwjghk"
+  },
+  {
+   "t": "CONFIGURACIÓN GEOMÉTRICA SISMO RESISTENTE",
+   "u": "https://www.youtube.com/watch?v=l9boeaGBTVA"
+  },
+  {
+   "t": "Cálculo de la junta sísmica: pequeña separación que salva edificios",
+   "u": "https://www.youtube.com/watch?v=sfezau7PGwg"
+  },
+  {
+   "t": "Inside a Stunning Tropical Modern Courtyard House (in English)",
+   "u": "https://www.youtube.com/watch?v=kXWSMueimk0"
+  }
+ ],
+ "sources": [
+  {
+   "t": "IS 4326:1993 — Earthquake resistant design and construction of buildings (Bureau of Indian Standards), cl. 4.4, 5.1, Table 1, Table 4",
+   "u": "https://law.resource.org/pub/in/bis/S03/is.4326.1993.pdf"
+  },
+  {
+   "t": "Santana — Evaluación del Reglamento de Construcción de Nicaragua (1983): Art. 29, Art. 38 separación ≥5 cm y ≥4δ′",
+   "u": "https://www.eird.org/cd/acs/Espanol/EvalCodi/HablaEsp/Sismos/NICARecs.pdf"
+  },
+  {
+   "t": "GEM / OpenQuake building taxonomy — Re-entrant corner (REC)",
+   "u": "https://taxonomy.openquake.org/terms/re-entrant-corner-rec"
+  },
+  {
+   "t": "Meli et al. (EERI/IAEE 2011) — Seismic Design Guide for Low-Rise Confined Masonry Buildings",
+   "u": "https://www.world-housing.net/wp-content/uploads/2011/08/ConfinedMasonryDesignGuide82011.pdf"
+  },
+  {
+   "t": "IIT Kanpur Earthquake Tip 13 — Box action in masonry buildings (L, T, E, Y plans)",
+   "u": "https://ddma.delhi.gov.in/sites/default/files/ddma/EQT/eqtip13.pdf"
+  },
+  {
+   "t": "IITK-BMTPC Earthquake Tip 29 — Essential features of confined masonry houses",
+   "u": "https://www.bmtpc.org/DataFiles/CMS/file/EQTIPS_PDFFiles/EQTip29.pdf"
+  },
+  {
+   "t": "FEMA P-749 — Earthquake-Resistant Design Concepts (re-entrant corners, torsion)",
+   "u": "https://www.fema.gov/sites/default/files/2020-10/earthquake-resistant-design-concepts_nehrp-seismic-provisions.pdf"
+  },
+  {
+   "t": "Al-Hafith et al. 2017 — The impact of courtyard parameters on its shading level (Baghdad), Energy Procedia 134",
+   "u": "https://orca.cardiff.ac.uk/157330/1/2017%20The%20Impact%20of%20Courtyard%20parameters%20on%20its%20shading%20level.pdf"
+  },
+  {
+   "t": "Al-Hafith et al. 2019 — The impact of courtyard geometry on its mean radiant temperature (CISBAT)",
+   "u": "https://orca.cardiff.ac.uk/157063/1/2019%20The%20impact%20of%20courtyard%20Geometry%20on%20its%20Mean%20Radiant.pdf"
+  },
+  {
+   "t": "Sharmin & Steemers — Urban block types in tropical Dhaka: courtyard wind and PET (ENVI-met)",
+   "u": "https://orca.cardiff.ac.uk/126757/1/IC2UHI-012-Sharmin_updated.pdf"
+  },
+  {
+   "t": "Nugroho et al. 2020 — Courtyard as tropical hot-humid passive design strategy (Surabaya), JDBE 20(2)",
+   "u": "https://ejournal.um.edu.my/index.php/jdbe/article/download/25905/12155"
+  },
+  {
+   "t": "University of Moratuwa — Indoor airflow behavior and thermal comfort in a courtyard house in warm humid tropics (abstract)",
+   "u": "https://dl.lib.uom.lk/items/7a0aac9e-16f0-45bb-ba57-52f451998045"
+  },
+  {
+   "t": "Ok, Yasa & Özgunler 2008 — Effects of surface openings on wind airflow in courtyard buildings (Architectural Science Review 51:3, abstract)",
+   "u": "https://research.itu.edu.tr/en/publications/an-experimental-study-of-the-effects-of-surface-openings-on-air-f/"
+  },
+  {
+   "t": "Estrada-Castillo 2021 — Sistemas constructivos en la tipología doméstica virreinal de León y Granada, Nicaragua (Arquitectura+ 6:11)",
+   "u": "https://revistasnicaragua.cnu.edu.ni/index.php/arquitectura/article/view/6930/8409"
+  },
+  {
+   "t": "Gómez Sal et al. 2006 — Private patios, a valuable hidden heritage in León, Nicaragua (WIT Trans. 97, abstract)",
+   "u": "https://witpress.com/elibrary/wit-transactions-on-ecology-and-the-environment/97/17039"
+  },
+  {
+   "t": "Library of Congress Country Studies — Nicaragua: climate (Caribbean lowlands rainfall)",
+   "u": "http://countrystudies.us/nicaragua/21.htm"
+  },
+  {
+   "t": "IISEE — Nicaragua seismic code tables (RNC-07): soil types, zones, ductility Q",
+   "u": "https://iisee.kenken.go.jp/net/seismic_design_code/nicaragua/nicaragua-table_figure.htm"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Distribución del lote y forma de la casa",
+   "title": "Haz la L con dos cajas, no una: ranura de 5 cm del techo al sobrecimiento, cada ala ≤ 2:1 — y un patio abierto al viento del este",
+   "hook": "Hola Ricardo, una casa en L son dos casas que se sacuden distinto: las normas (IS 4326, el viejo Art. 29 de Nicaragua) piden rectángulos de no más de 2–3 veces su ancho, separados por una junta — el mínimo nicaragüense era 5 cm. Hazlo por ~C$12–18 mil (estimado) y además desaparece la limahoya del techo. Luego deja el patio abierto por dos lados: en una simulación de clima cálido húmedo el patio cerrado se quedó en 0.15 m/s y se sentía ~6 °C más caliente.",
+   "segments": [
+    {
+     "title": "Una casa en L son dos casas que quieren sacudirse distinto",
+     "text": "En un terremoto cada ala de una L se mueve por su cuenta. La taxonomía de edificios GEM lo dice claro: en plantas en L, U o E 'dos alas pueden oscilar desfasadas', y eso mete un cortante grande en el techo y el piso en la esquina interior. Cuenta como esquina entrante cuando el retiro es al menos 15% de ambas dimensiones de la planta. FEMA P-749 agrega el segundo problema: un edificio irregular 'tiende a torcerse además de desplazarse'.\n\nLas normas coinciden en la cura:\n• IS 4326 (India, cl. 4.4.3): las plantas en L, T, E y Y 'deben preferiblemente separarse en partes rectangulares'. Un ala que sobresale no más de 15–20% del largo del edificio no necesita junta. Cada parte preferiblemente no más larga que 3× su ancho.\n• IIT Kanpur Tip 13: separar en bloques rectangulares '(casi) simples'.\n• Código nicaragüense de 1983 (método simplificado, Art. 29): relación largo/ancho de la planta ≤ 2, salvo que la casa pueda tratarse como módulos separados que cada uno la cumpla. Separación entre estructuras: 5 cm en cada nivel y no menos de 4δ′ (Art. 38, según la evaluación de Santana).\n• Meli et al. (guía de mampostería confinada): la revisión simple de densidad de muros solo aplica con L/A ≤ 2; 'idealmente' nunca más de 4.\n\nPara ti: una L sola está bien solo si un ingeniero modela la torsión. Dos rectángulos, cada uno ≤ 2:1, no necesitan análisis especial."
+    },
+    {
+     "title": "Inversión inteligente: haz la L con dos cajas y una ranura de 5 cm — sin limahoya, sin torsión",
+     "text": "Cómo hacerlo:\n1. Ala A (sala + cuartos): eje largo E–O, ≤ 2:1 — p. ej. 6 × 12 m. Ala B (cocina, baño, lavandería, bodega): N–S en el extremo oeste, p. ej. 5 × 8 m. Cada ala es una caja completa de mampostería confinada: sus propias columnas en las cuatro esquinas, su propia viga corona, su propio techo.\n2. Ranura entre ellas: 5 cm libres (mínimo nicaragüense antiguo; IS 4326 aceptaría 25 mm para un piso, así que 5 cm cumple con ambos). Va desde arriba del techo hasta el tope del sobrecimiento. IS 4326 permite que zapatas y vigas de fundación sigan continuas debajo (cl. 5.1.3).\n3. Levanta la segunda ala contra una plancha de 5 cm de relleno compresible (poroplast) para que ninguna mezcla, piedra o concreto puentee la ranura. Sella ambas caras con una tira flexible.\n4. Cada ala lleva un techo simple a cuatro o dos aguas. Desaparece la limahoya de la L — la línea más goteadora y más expuesta al viento de cualquier techo. Tapa la ranura con un botaguas fijado a UN solo lado, para que pueda deslizar.\n5. Revisión de muros por ala (cálculo propio con la Tabla 6 de Meli, 1 piso, ladrillo macizo 1.0–2.5% del área por dirección, +33% para bloque hueco): un ala de 72 m² como el Ala A en bloque hueco de 15 cm necesita unos 6–16 m de muro sólido (sin vanos) en CADA dirección, según la zona sísmica. Pregunta al ingeniero qué zona y suelo tienen tus sitios (tablas RNC-07: factor de zona 0.1–0.3 y amplificación por suelo hasta 2.4).\n\nCosto: una línea extra de pared de unos 6 m × 2.6 m ≈ 16 m² ≈ 200 bloques de 6\" a C$36 ≈ C$7,200 (C$32 desde 100 bloques ≈ C$6,400), más 2 columnas extra, relleno y botaguas ≈ C$12,000–18,000 en total (estimado con precios de bloque y varilla de COSTS.md).",
+     "roi": {
+      "cost": "≈ C$12,000–18,000 por casa en L (estimado: línea de pared extra, 2 columnas, plancha de relleno, botaguas)",
+      "result": "Cada ala se comporta como una caja simple en un terremoto; sin concentración de esfuerzos en la esquina interior, sin limahoya que gotee",
+      "avoid": "Grietas diagonales que nacen en la esquina interior, un techo rasgado en la unión, una limahoya goteando cada invierno",
+      "verdict": "Hazlo en toda planta L, T o U, salvo que un ingeniero modele la planta completa"
+     }
+    },
+    {
+     "title": "Ganga: abre el patio al viento — nunca lo cierres por los cuatro lados",
+     "text": "Un patio te refresca primero con sombra y después con viento, pero uno cerrado en clima húmedo atrapa aire quieto y mojado.\n• Daca (cálido húmedo), simulación ENVI-met: el patio totalmente cerrado tuvo el peor viento, un promedio de 0.15 m/s en el centro; un patio abierto tipo plaza tuvo unos 6 °C menos de PET (temperatura sentida) la mayor parte del día. El mismo estudio: 'la sombra ha demostrado tener mucha más influencia que la presencia de viento'.\n• Túnel de viento (Ok et al. 2008): las aberturas en los muros del patio 'aumentan la velocidad del aire dentro del patio en proporción a su tamaño'.\n• Casa con patio en Sri Lanka: el mejor viento llega a 30–60° del eje largo del patio.\n• Casas con patio en Surabaya (7°S): de día 0.3–1.7 °C bajo el exterior, pero 0.8–1.9 °C SOBRE el exterior de noche — así que el patio también debe quedar abierto a la brisa nocturna.\n\nPara ti: la L es el patio más barato que existe — dos lados construidos, dos abiertos. Pon los lados abiertos hacia el alisio del este. El ala oeste le da sombra al patio en la tarde. Deja un hueco de 1 m o una puerta de celosía en la esquina interior para que el aire también salga hacia el oeste. Costo: C$0 — es una decisión de planta.",
+     "roi": {
+      "cost": "C$0 (decisión de planta)",
+      "result": "Patio y cuartos alrededor ventilados de día y de noche; en la simulación de Daca el patio abierto se sentía ~6 °C más fresco que el cerrado",
+      "avoid": "Un patio de aire muerto que se queda bochornoso, cría moho en las paredes y zancudos",
+      "verdict": "Hazlo siempre"
+     }
+    },
+    {
+     "title": "León y Granada ya lo resolvieron: patio = ¼ del lote, corredor = ½ del cuarto",
+     "text": "Las casas coloniales de Nicaragua son casas de patio. El estudio de Estrada-Castillo (2021) sobre León y Granada (levantamientos de 1,969 y 1,336 edificios) reporta: patios de más o menos un cuarto del lote en León; cuartos de unos 6 m de ancho en León, un módulo de unos 7 m en Granada; proporción corredor-cuarto 1:2; muros de adobe de 0.80–1.00 m. Sus rasgos bioclimáticos servían para 'contrarrestar las sensaciones del clima cálido'. Squier (siglo XIX, citado por Estrada-Castillo 2021) llamó al estilo 'muy adecuado al clima y necesario en un país donde los temblores son frecuentes', con patios espaciosos de frutales y árboles de sombra y amplios corredores.\n\nDos lecciones para copiar y una no:\n• Copia: corredor de la mitad del fondo del cuarto (cuarto de 5 m → corredor de 2.5 m) frente al patio.\n• Copia: árboles y tierra en el patio, no piso de cemento — el estudio de patios de León señala 'el aumento de superficies pavimentadas' como amenaza para estos espacios verdes.\n• No copies: los muros de adobe de 80–100 cm. Eran pesados, y los muros pesados atraen fuerza sísmica. Logra la misma sombra con techos y corredores sobre mampostería confinada liviana.\n\nRevisión de geometría: los estudios de Bagdad encontraron que A/H (ancho entre altura del muro) es el factor más fuerte — un patio cuadrado pasó de 65% a 88% de sombra al subir los muros de 3 a 12 m. Una casa de un piso no logra esa profundidad, así que a 12°N la sombra la dan el techo del corredor y un árbol (nuestro criterio)."
+    },
+    {
+     "title": "Error: una T o U colada como un solo bloque — o una ranura de 5 cm que el equipo rellena con mezcla",
+     "text": "Las dos formas de desperdiciar la junta:\n1. Hacer la L, T o U como una sola caja monolítica 'porque es más fuerte'. No lo es: la esquina interior concentra los esfuerzos (FEMA 454 vía GEM), y el viejo método simplificado de Nicaragua solo cubría plantas ≤ 2:1.\n2. Hacer la junta y luego rellenarla: caída de mezcla, una viga corona compartida, cerámica pegada de lado a lado o un canal de concreto rígido entre los dos techos. Así las alas se golpean entre sí en un sismo (golpeteo).\n\nAdvertencia del Skeptic para la playa: si Aposentillo recibe una brisa marina de tarde del SO u O, un ala oeste sólida la bloquea a la hora más caliente. Haz el ala oeste porosa (celosías arriba y abajo) o deja la esquina interior como pasillo abierto de 1–1.5 m, y registra el viento antes de colar.\n\nAdvertencia del Skeptic para La Cruz: un botaguas sobre una ranura de 5 cm es lo primero que arranca un huracán. Allí, donde tiembla menos y sopla más, usa un pasillo techado (≥ 1 m) entre las dos alas — cada ala amarrada, y el pasillo con su propio techito amarrado (nuestro criterio)."
+    }
+   ],
+   "tiers": {
+    "cheap": "Casas de trabajadores: dos rectángulos pequeños (p. ej. cuartos de 4×6 m + cocina/baño de 3×4 m) con un pasillo techado de 1.2 m entre ellos. El hueco ES la junta sísmica, el pasillo es sombra para estar afuera y no hay limahoya. Costo extra ≈ un techito sobre el pasillo, ~C$5,000–8,000 (estimado).",
+    "smart": "Casa de playa: L de dos cajas, cada una ≤ 2:1, junta de 5 cm con relleno y botaguas (Pacífico) o pasillo de 1 m (Caribe), patio abierto al este, corredor de 2.5 m en la cara del Ala A hacia el patio, un árbol. ≈ C$12,000–18,000 más que una L de una sola caja (estimado).",
+    "premium": "Planta en U de tres alas separadas alrededor de un patio de ~10 × 10 m (nuestro criterio), abierta al este, cada ala con su techo a cuatro aguas, juntas diseñadas y un pasillo en cada esquina interior; diseño estructural pagado según RNC-07. Costo: honorarios del ingeniero + ~C$25,000–40,000 en muros y bordes de techo extra (estimado)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Zona sísmica alta: aquí la regla de dos cajas pesa más — junta de 5 cm, con plancha compresible e inspeccionada antes de la viga corona. Patio abierto al alisio del este, ala oeste dando sombra en la tarde. Adapta: la playa puede tener brisa marina del SO/O — haz el ala oeste con celosías o deja un pasillo en la esquina, y registra el viento dos semanas antes."
+    },
+    "caribbean": {
+     "why": "Tiembla menos, sopla y llueve más. Usa un pasillo techado de ≥ 1 m en vez de una ranura de 5 cm con botaguas (los huracanes arrancan botaguas). Patio en grava con drenaje perimetral y sobrecimientos altos (las tierras bajas del Caribe reciben 2,500–6,500 mm/año, estudio de país de la Biblioteca del Congreso), nunca cerrado por los cuatro lados — allí el aire muerto significa moho y zancudos."
+    }
+   },
+   "safety": "Sismo: las plantas en L, T y U se tuercen y se agrietan en la esquina interior — divídelas en rectángulos ≤ 2:1 con una ranura libre del techo al sobrecimiento (≥ 5 cm, el mínimo nicaragüense antiguo; el RNC-07 puede pedir más — pregunta a un ingeniero estructural, que además confirma tu zona y suelo). Nada rígido puede cruzar la ranura: ni viga corona, ni mezcla, ni cerámica, ni losa, ni canal de concreto. Huracán: cada techo amarrado a su propia viga corona; los botaguas de la junta fijados de un solo lado y bien atornillados — en el sitio del Caribe mejor un pasillo abierto. Esta lección es una regla de distribución, no un diseño estructural.",
+   "steps": [
+    "Estaca los dos rectángulos en el sitio (regla de la Semana 5: ala larga E–O). Revisa que cada uno sea ≤ 2:1 y que el patio abra hacia el este.",
+    "Registra el viento con cintas en varas 3 veces al día por dos semanas (Aposentillo: busca una brisa de tarde del SO/O).",
+    "Cuela zapatas y sobrecimiento; pueden correr continuos bajo la junta (IS 4326 cl. 5.1.3).",
+    "Construye el ala A completa: columnas en todas las esquinas, viga corona, techo.",
+    "Fija una plancha compresible de 5 cm contra el ala A y levanta el ala B contra ella, con sus propias columnas de esquina y viga corona. PUNTO DE CONTROL: revisa la ranura antes de colar la viga del ala B.",
+    "Techa cada ala por separado; tapa la ranura con un botaguas atornillado de un solo lado (Caribe: pasillo techado de ≥ 1 m).",
+    "Sella las dos caras de la junta con una tira flexible; corta la cerámica del piso en la junta.",
+    "Termina el patio en tierra o grava con un árbol y un drenaje; construye el corredor de 2.5 m en la cara del Ala A hacia el patio (también en el Ala B si alcanza el presupuesto)."
+   ],
+   "materials": [
+    {
+     "name": "Bloque de concreto de 6\" (línea de pared extra en la junta)",
+     "cost": "C$36 c/u, ~12.5/m² → ~C$450/m² de pared (COSTS.md, precio Tipitapa; el valor por m² es cálculo propio)",
+     "life": "50+ años si está confinado y seco en la base",
+     "use": "La segunda pared que hace de cada ala una caja cerrada"
+    },
+    {
+     "name": "Plancha de poroplast (poliestireno expandido) de 5 cm (relleno de junta)",
+     "cost": "~C$300–600 por lámina (estimado, sin precio local)",
+     "life": "Se queda en la junta toda la vida de la casa; el comején no la come, pero sella las caras",
+     "use": "Formaleta que mantiene la mezcla y el concreto fuera de la ranura"
+    },
+    {
+     "name": "Botaguas galvanizado o Galvalume, 30 cm de ancho",
+     "cost": "~C$150–250 por metro doblado en un taller de hojalatería (estimado)",
+     "life": "15–30 años; menos con aire salino — revisar cada año en Aposentillo",
+     "use": "Tapa de techo sobre la junta, atornillada de un solo lado"
+    },
+    {
+     "name": "Árbol de sombra para el patio (especie local, sembrado a ≥ su altura adulta de las paredes en zonas de huracán)",
+     "cost": "~C$100–500 por arbolito (estimado)",
+     "life": "Décadas",
+     "use": "Da sombra al patio abierto donde una casa de un piso no alcanza"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Interior de una casa tamil reconstruida en DakshinaChitra, Chennai (sur de India, cálido húmedo): los cuartos abren a un espacio interior con sombra en vez de a la calle — la planta volcada hacia adentro que toma tu casa en L."
+    },
+    {
+     "caption": "Villa de época portuguesa cerca de Chapora, Goa (India tropical): bloques rectangulares simples bajo techos simples — en lugares calientes y lluviosos las plantas complejas se hacían sumando bloques, no doblando uno."
+    },
+    {
+     "caption": "Casas coloniales en Granada, Nicaragua: detrás de estas puertas hay patios de más o menos un cuarto del lote y corredores de la mitad del fondo de los cuartos (Estrada-Castillo 2021)."
+    },
+    {
+     "caption": "Una calle de Granada: las casas son rectángulos largos y angostos sobre la calle con el patio atrás — otra prueba de que rectángulos unidos alrededor de espacio abierto son la forma nicaragüense."
+    },
+    {
+     "caption": "León desde arriba, en zona sísmica alta como Aposentillo: manzanas de patios hechas de alas y techos separados. Cuenta los techos — pocas limahoyas, muchas formas simples."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "CASA ENTREPATIOS en CLIMA TROPICAL"
+    },
+    {
+     "t": "La casa de patio central: fresca y privada. ¿Por qué ya nadie la construye?"
+    },
+    {
+     "t": "CONFIGURACIÓN GEOMÉTRICA SISMO RESISTENTE"
+    },
+    {
+     "t": "Cálculo de la junta sísmica: pequeña separación que salva edificios"
+    },
+    {
+     "t": "Por dentro de una impresionante casa tropical moderna con patio (en inglés)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#ecebe4\">\n<text x=\"180\" y=\"13\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Dos cajas, un patio, abierto al viento</text>\n<g stroke=\"#ecebe4\" fill=\"none\"><line x1=\"20\" y1=\"52\" x2=\"20\" y2=\"26\"/><polyline points=\"15,34 20,26 25,34\"/></g><text x=\"20\" y=\"22\" text-anchor=\"middle\">N</text>\n<rect x=\"60\" y=\"40\" width=\"60\" height=\"112\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.10\" stroke-width=\"2\"/>\n<text x=\"90\" y=\"92\" text-anchor=\"middle\">Ala B</text><text x=\"90\" y=\"104\" text-anchor=\"middle\" font-size=\"7\">servicio, ≤2:1</text>\n<rect x=\"125\" y=\"40\" width=\"150\" height=\"75\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.10\" stroke-width=\"2\"/>\n<text x=\"200\" y=\"74\" text-anchor=\"middle\">Ala A: sala + cuartos</text><text x=\"200\" y=\"86\" text-anchor=\"middle\" font-size=\"8\">E–O, ≤2:1, techo propio</text>\n<line x1=\"122.5\" y1=\"34\" x2=\"122.5\" y2=\"121\" stroke=\"#d9774a\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/>\n<text x=\"150\" y=\"32\" fill=\"#d9774a\" font-size=\"8\">junta 5 cm, techo a sobrecimiento</text>\n<rect x=\"125\" y=\"115\" width=\"150\" height=\"14\" fill=\"#d9774a\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<text x=\"200\" y=\"125\" text-anchor=\"middle\" font-size=\"8\">corredor 2.5 m</text>\n<text x=\"195\" y=\"160\" text-anchor=\"middle\" fill=\"#6fbf73\">patio abierto</text><text x=\"195\" y=\"172\" text-anchor=\"middle\" fill=\"#6fbf73\" font-size=\"8\">tierra/grava + árbol</text>\n<circle cx=\"255\" cy=\"180\" r=\"12\" stroke=\"#6fbf73\" fill=\"#6fbf73\" fill-opacity=\"0.2\"/>\n<g stroke=\"#6fbf73\" stroke-width=\"2\"><line x1=\"350\" y1=\"140\" x2=\"300\" y2=\"140\"/><polyline points=\"306,135 299,140 306,145\" fill=\"none\"/><line x1=\"350\" y1=\"165\" x2=\"300\" y2=\"165\"/><polyline points=\"306,160 299,165 306,170\" fill=\"none\"/></g>\n<text x=\"328\" y=\"130\" text-anchor=\"middle\" fill=\"#6fbf73\">alisio del E</text>\n<g stroke=\"#d9774a\"><line x1=\"5\" y1=\"125\" x2=\"55\" y2=\"125\"/><polyline points=\"49,120 56,125 49,130\" fill=\"none\"/></g>\n<text x=\"30\" y=\"117\" text-anchor=\"middle\" fill=\"#d9774a\" font-size=\"8\">sol de tarde</text>\n<text x=\"180\" y=\"210\" text-anchor=\"middle\" font-size=\"8\">Dos lados construidos, dos abiertos · nada rígido cruza la junta</text>\n</svg>"
+  },
+  "pt": {
+   "theme": "Implantação no lote e forma da casa",
+   "title": "Faça o L com duas caixas, não uma: fenda de 5 cm do telhado ao embasamento, cada ala ≤ 2:1 — e um pátio aberto ao vento leste",
+   "hook": "Oi Ricardo, uma casa em L são duas casas que tremem diferente: as normas (IS 4326, o antigo Art. 29 da Nicarágua) pedem retângulos de no máximo 2–3 vezes a largura, separados por uma junta — o mínimo nicaraguense era 5 cm. Faça por ~C$12–18 mil (estimativa) e o rincão do telhado também some. Depois deixe o pátio aberto em dois lados: numa simulação de clima quente-úmido o pátio fechado ficou em 0,15 m/s e parecia ~6 °C mais quente.",
+   "segments": [
+    {
+     "title": "Uma casa em L são duas casas que querem tremer diferente",
+     "text": "Num terremoto cada ala de um L se move por conta própria. A taxonomia de edifícios GEM diz claramente: em plantas em L, U ou E 'duas alas podem oscilar fora de fase', o que joga um grande cisalhamento no telhado e no piso no canto interno. Conta como canto reentrante quando o recuo é de pelo menos 15% das duas dimensões da planta. A FEMA P-749 acrescenta o segundo problema: um edifício irregular 'tende a torcer além de se deslocar'.\n\nAs normas concordam na cura:\n• IS 4326 (Índia, cl. 4.4.3): plantas em L, T, E e Y 'devem de preferência ser separadas em partes retangulares'. Uma ala que avança no máximo 15–20% do comprimento do edifício não precisa de junta. Cada parte de preferência não mais longa que 3× a largura.\n• IIT Kanpur Tip 13: separar em blocos retangulares '(quase) simples'.\n• Código nicaraguense de 1983 (método simplificado, Art. 29): relação comprimento/largura da planta ≤ 2, a menos que a casa possa ser tratada como módulos separados que cumpram isso cada um. Separação entre estruturas: 5 cm em cada nível e não menos que 4δ′ (Art. 38, pela avaliação de Santana).\n• Meli et al. (guia de alvenaria confinada): a verificação simples de densidade de paredes só vale com C/L ≤ 2; 'idealmente' nunca acima de 4.\n\nPara você: um L único só serve se um engenheiro modelar a torção. Dois retângulos, cada um ≤ 2:1, não precisam de análise especial."
+    },
+    {
+     "title": "Investimento inteligente: faça o L com duas caixas e uma fenda de 5 cm — sem rincão, sem torção",
+     "text": "Como fazer:\n1. Ala A (sala + quartos): eixo longo L–O, ≤ 2:1 — ex. 6 × 12 m. Ala B (cozinha, banheiro, lavanderia, depósito): N–S na ponta oeste, ex. 5 × 8 m. Cada ala é uma caixa completa de alvenaria confinada: seus próprios pilaretes nos quatro cantos, sua própria cinta, seu próprio telhado.\n2. Fenda entre elas: 5 cm livres (mínimo nicaraguense antigo; a IS 4326 aceitaria 25 mm para um pavimento, então 5 cm cumpre as duas). Vai do topo do telhado até o topo do embasamento. A IS 4326 permite que sapatas e vigas baldrame continuem contínuas por baixo (cl. 5.1.3).\n3. Levante a segunda ala contra uma placa de 5 cm de enchimento compressível (isopor) para que nenhuma argamassa, pedra ou concreto faça ponte na fenda. Vede as duas faces com uma fita flexível.\n4. Cada ala recebe um telhado simples de quatro ou duas águas. Some o rincão do L — a linha que mais goteja e mais sofre com vento em qualquer telhado. Cubra a fenda com um rufo fixado em UM só lado, para que possa deslizar.\n5. Verificação de paredes por ala (cálculo próprio com a Tabela 6 de Meli, 1 pavimento, tijolo maciço 1,0–2,5% da área por direção, +33% para bloco vazado): uma ala de 72 m² como a Ala A em bloco vazado de 15 cm precisa de uns 6–16 m de parede cheia (sem vãos) em CADA direção, conforme a zona sísmica. Pergunte ao engenheiro a zona e o solo dos seus terrenos (tabelas RNC-07: fator de zona 0,1–0,3 e amplificação do solo até 2,4).\n\nCusto: uma linha extra de parede de uns 6 m × 2,6 m ≈ 16 m² ≈ 200 blocos de 6\" a C$36 ≈ C$7.200 (C$32 a partir de 100 blocos ≈ C$6.400), mais 2 pilaretes extra, enchimento e rufo ≈ C$12.000–18.000 no total (estimativa com preços de bloco e vergalhão do COSTS.md).",
+     "roi": {
+      "cost": "≈ C$12.000–18.000 por casa em L (estimativa: linha extra de parede, 2 pilaretes, placa de enchimento, rufo)",
+      "result": "Cada ala se comporta como uma caixa simples no terremoto; sem concentração de tensões no canto interno, sem rincão para gotejar",
+      "avoid": "Trincas diagonais nascendo no canto interno, telhado rasgado na junção, rincão gotejando toda estação chuvosa",
+      "verdict": "Faça em toda planta L, T ou U, a menos que um engenheiro modele a planta inteira"
+     }
+    },
+    {
+     "title": "Ganho barato: abra o pátio ao vento — nunca feche os quatro lados",
+     "text": "Um pátio refresca primeiro com sombra e depois com vento, mas um fechado em clima úmido prende ar parado e molhado.\n• Daca (quente-úmido), simulação ENVI-met: o pátio totalmente fechado teve o pior vento, média de 0,15 m/s no centro; um pátio aberto tipo praça ficou uns 6 °C abaixo em PET (temperatura sentida) na maior parte do dia. O mesmo estudo: 'a sombra mostrou ter influência muito maior que a presença de vento'.\n• Túnel de vento (Ok et al. 2008): aberturas nas paredes do pátio 'aumentam a velocidade do ar dentro do pátio em proporção ao seu tamanho'.\n• Casa com pátio no Sri Lanka: o melhor vento chega a 30–60° do eixo longo do pátio.\n• Casas com pátio em Surabaya (7°S): de dia 0,3–1,7 °C abaixo do exterior, mas 0,8–1,9 °C ACIMA do exterior à noite — então o pátio também precisa ficar aberto à brisa noturna.\n\nPara você: o L é o pátio mais barato que existe — dois lados construídos, dois abertos. Ponha os lados abertos para o alísio do leste. A ala oeste sombreia o pátio à tarde. Deixe um vão de 1 m ou uma porta veneziana no canto interno para o ar sair também para o oeste. Custo: C$0 — é uma decisão de planta.",
+     "roi": {
+      "cost": "C$0 (decisão de planta)",
+      "result": "Pátio e quartos em volta ventilados de dia e de noite; na simulação de Daca o pátio aberto parecia ~6 °C mais fresco que o fechado",
+      "avoid": "Um pátio de ar morto que fica abafado, cria mofo nas paredes e mosquitos",
+      "verdict": "Faça sempre"
+     }
+    },
+    {
+     "title": "León e Granada já resolveram: pátio = ¼ do lote, varanda = ½ do quarto",
+     "text": "As casas coloniais da Nicarágua são casas de pátio. O estudo de Estrada-Castillo (2021) sobre León e Granada (levantamentos de 1.969 e 1.336 edifícios) relata: pátios de cerca de um quarto do lote em León; quartos de uns 6 m de largura em León, um módulo de uns 7 m em Granada; proporção corredor-quarto 1:2; paredes de adobe de 0,80–1,00 m. Seus traços bioclimáticos serviam para 'contrarrestar as sensações do clima quente'. Squier (século XIX, citado por Estrada-Castillo 2021) chamou o estilo de 'muito adequado ao clima e necessário num país onde os tremores são frequentes', com pátios espaçosos de frutíferas e árvores de sombra e amplos corredores.\n\nDuas lições para copiar e uma não:\n• Copie: corredor com metade da profundidade do quarto (quarto de 5 m → varanda de 2,5 m) de frente para o pátio.\n• Copie: árvores e terra no pátio, não piso de cimento — o estudo dos pátios de León aponta 'o aumento de superfícies pavimentadas' como ameaça a esses espaços verdes.\n• Não copie: as paredes de adobe de 80–100 cm. Eram pesadas, e paredes pesadas atraem força sísmica. Consiga a mesma sombra com telhados e varandas sobre alvenaria confinada leve.\n\nVerificação de geometria: os estudos de Bagdá acharam L/A (largura pela altura da parede) o fator mais forte — um pátio quadrado passou de 65% a 88% de sombra com paredes subindo de 3 para 12 m. Uma casa térrea não alcança essa profundidade, então a 12°N quem faz a sombra é o telhado da varanda e uma árvore (nosso critério)."
+    },
+    {
+     "title": "Erro: um T ou U concretado como um só bloco — ou uma fenda de 5 cm que a equipe enche de argamassa",
+     "text": "As duas formas de desperdiçar a junta:\n1. Fazer o L, T ou U como uma única caixa monolítica 'porque é mais forte'. Não é: o canto interno concentra as tensões (FEMA 454 via GEM), e o antigo método simplificado da Nicarágua só cobria plantas ≤ 2:1.\n2. Fazer a junta e depois enchê-la: restos de argamassa, uma cinta compartilhada, cerâmica assentada de um lado ao outro ou uma calha de concreto rígida entre os dois telhados. Aí as alas batem uma na outra no sismo (martelamento).\n\nAviso do Skeptic para a praia: se Aposentillo recebe uma brisa marinha de tarde do SO ou O, uma ala oeste fechada a bloqueia na hora mais quente. Faça a ala oeste porosa (venezianas em cima e embaixo) ou deixe o canto interno como passagem aberta de 1–1,5 m, e registre o vento antes de concretar.\n\nAviso do Skeptic para La Cruz: um rufo sobre uma fenda de 5 cm é a primeira coisa que um furacão arranca. Lá, onde treme menos e venta mais, use uma passagem coberta (≥ 1 m) entre as duas alas — cada ala amarrada, e a passagem com seu próprio telhadinho amarrado (nosso critério)."
+    }
+   ],
+   "tiers": {
+    "cheap": "Casas de trabalhadores: dois retângulos pequenos (ex. quartos de 4×6 m + cozinha/banheiro de 3×4 m) com uma passagem coberta de 1,2 m entre eles. O vão É a junta sísmica, a passagem é sombra para ficar fora e não há rincão. Custo extra ≈ um telhadinho sobre a passagem, ~C$5.000–8.000 (estimativa).",
+    "smart": "Casa de praia: L de duas caixas, cada uma ≤ 2:1, junta de 5 cm com enchimento e rufo (Pacífico) ou passagem de 1 m (Caribe), pátio aberto a leste, varanda de 2,5 m na face da Ala A voltada ao pátio, uma árvore. ≈ C$12.000–18.000 a mais que um L de caixa única (estimativa).",
+    "premium": "Planta em U de três alas separadas em volta de um pátio de ~10 × 10 m (nosso critério), aberta a leste, cada ala com seu telhado de quatro águas, juntas projetadas e uma passagem em cada canto interno; projeto estrutural pago conforme RNC-07. Custo: honorários do engenheiro + ~C$25.000–40.000 em paredes e bordas de telhado extras (estimativa)."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Zona sísmica alta: aqui a regra das duas caixas pesa mais — junta de 5 cm, com placa compressível e inspecionada antes da cinta. Pátio aberto ao alísio leste, ala oeste sombreando a tarde. Adapte: a praia pode ter brisa marinha de SO/O — faça a ala oeste com venezianas ou deixe uma passagem no canto, e registre o vento duas semanas antes."
+    },
+    "caribbean": {
+     "why": "Treme menos, venta e chove mais. Use uma passagem coberta de ≥ 1 m em vez de uma fenda de 5 cm com rufo (furacões arrancam rufos). Pátio em brita com drenagem perimetral e embasamentos altos (as terras baixas do Caribe recebem 2.500–6.500 mm/ano, estudo de país da Biblioteca do Congresso), nunca fechado nos quatro lados — lá ar morto significa mofo e mosquitos."
+    }
+   },
+   "safety": "Sismo: plantas em L, T e U torcem e trincam no canto interno — divida-as em retângulos ≤ 2:1 com uma fenda livre do telhado ao embasamento (≥ 5 cm, o mínimo nicaraguense antigo; o RNC-07 pode exigir mais — pergunte a um engenheiro estrutural, que também confirma sua zona e solo). Nada rígido pode cruzar a fenda: nem cinta, nem argamassa, nem cerâmica, nem laje, nem calha de concreto. Furacão: cada telhado amarrado à sua própria cinta; rufos da junta fixados de um só lado e bem parafusados — no terreno do Caribe prefira uma passagem aberta. Esta lição é uma regra de implantação, não um projeto estrutural.",
+   "steps": [
+    "Marque os dois retângulos no terreno (regra da Semana 5: ala longa L–O). Confira que cada um é ≤ 2:1 e que o pátio abre para o leste.",
+    "Registre o vento com fitas em varas 3× por dia durante duas semanas (Aposentillo: observe uma brisa de tarde de SO/O).",
+    "Concrete sapatas e embasamento; podem correr contínuos sob a junta (IS 4326 cl. 5.1.3).",
+    "Construa a ala A completa: pilaretes em todos os cantos, cinta, telhado.",
+    "Fixe uma placa compressível de 5 cm contra a ala A e levante a ala B contra ela, com seus próprios pilaretes de canto e cinta. PONTO DE CONTROLE: inspecione a fenda antes de concretar a cinta da ala B.",
+    "Cubra cada ala separadamente; tampe a fenda com um rufo parafusado de um só lado (Caribe: passagem coberta de ≥ 1 m).",
+    "Vede as duas faces da junta com fita flexível; corte a cerâmica do piso na junta.",
+    "Acabe o pátio em terra ou brita com uma árvore e um dreno; construa a varanda de 2,5 m na face da Ala A voltada ao pátio (também na Ala B se o orçamento permitir)."
+   ],
+   "materials": [
+    {
+     "name": "Bloco de concreto de 6\" (linha extra de parede na junta)",
+     "cost": "C$36 cada, ~12,5/m² → ~C$450/m² de parede (COSTS.md, preço Tipitapa; o valor por m² é cálculo próprio)",
+     "life": "50+ anos se confinado e seco na base",
+     "use": "A segunda parede que faz de cada ala uma caixa fechada"
+    },
+    {
+     "name": "Placa de isopor (poliestireno expandido) de 5 cm (enchimento da junta)",
+     "cost": "~C$300–600 por placa (estimativa, sem preço local)",
+     "life": "Fica na junta a vida toda da casa; cupim não come, mas vede as faces",
+     "use": "Forma que mantém argamassa e concreto fora da fenda"
+    },
+    {
+     "name": "Rufo galvanizado ou Galvalume, 30 cm de largura",
+     "cost": "~C$150–250 por metro dobrado numa funilaria (estimativa)",
+     "life": "15–30 anos; menos com ar salino — inspecionar todo ano em Aposentillo",
+     "use": "Cobertura do telhado sobre a junta, parafusada de um só lado"
+    },
+    {
+     "name": "Árvore de sombra para o pátio (espécie local, plantada a ≥ sua altura adulta das paredes em zonas de furacão)",
+     "cost": "~C$100–500 por muda (estimativa)",
+     "life": "Décadas",
+     "use": "Sombreia o pátio aberto onde uma casa térrea não alcança"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Interior de uma casa tâmil reconstruída em DakshinaChitra, Chennai (sul da Índia, quente-úmido): os cômodos abrem para um espaço interno sombreado em vez da rua — a planta voltada para dentro que sua casa em L toma emprestada."
+    },
+    {
+     "caption": "Villa da época portuguesa perto de Chapora, Goa (Índia tropical): blocos retangulares simples sob telhados simples — em lugares quentes e chuvosos plantas complexas eram feitas somando blocos, não dobrando um."
+    },
+    {
+     "caption": "Casas coloniais em Granada, Nicarágua: atrás dessas portas há pátios de cerca de um quarto do lote e corredores com metade da profundidade dos quartos (Estrada-Castillo 2021)."
+    },
+    {
+     "caption": "Uma rua de Granada: as casas são retângulos longos e estreitos na rua com o pátio atrás — mais uma prova de que retângulos unidos em volta de espaço aberto são o jeito nicaraguense."
+    },
+    {
+     "caption": "León vista de cima, em zona sísmica alta como Aposentillo: quarteirões de pátios feitos de alas e telhados separados. Conte os telhados — poucos rincões, muitas formas simples."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Casa entre pátios em clima tropical (em espanhol)"
+    },
+    {
+     "t": "A casa de pátio central: fresca e privada. Por que ninguém mais a constrói? (em espanhol)"
+    },
+    {
+     "t": "Configuração geométrica sismorresistente (em espanhol)"
+    },
+    {
+     "t": "Cálculo da junta sísmica: pequena separação que salva edifícios (em espanhol)"
+    },
+    {
+     "t": "Por dentro de uma impressionante casa tropical moderna com pátio (em inglês)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#ecebe4\">\n<text x=\"180\" y=\"13\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Duas caixas, um pátio, aberto ao vento</text>\n<g stroke=\"#ecebe4\" fill=\"none\"><line x1=\"20\" y1=\"52\" x2=\"20\" y2=\"26\"/><polyline points=\"15,34 20,26 25,34\"/></g><text x=\"20\" y=\"22\" text-anchor=\"middle\">N</text>\n<rect x=\"60\" y=\"40\" width=\"60\" height=\"112\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.10\" stroke-width=\"2\"/>\n<text x=\"90\" y=\"92\" text-anchor=\"middle\">Ala B</text><text x=\"90\" y=\"104\" text-anchor=\"middle\" font-size=\"7\">serviço, ≤2:1</text>\n<rect x=\"125\" y=\"40\" width=\"150\" height=\"75\" stroke=\"#ecebe4\" fill=\"#ecebe4\" fill-opacity=\"0.10\" stroke-width=\"2\"/>\n<text x=\"200\" y=\"74\" text-anchor=\"middle\">Ala A: sala + quartos</text><text x=\"200\" y=\"86\" text-anchor=\"middle\" font-size=\"8\">L–O, ≤2:1, telhado próprio</text>\n<line x1=\"122.5\" y1=\"34\" x2=\"122.5\" y2=\"121\" stroke=\"#d9774a\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/>\n<text x=\"150\" y=\"32\" fill=\"#d9774a\" font-size=\"8\">junta 5 cm, telhado ao embasamento</text>\n<rect x=\"125\" y=\"115\" width=\"150\" height=\"14\" fill=\"#d9774a\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<text x=\"200\" y=\"125\" text-anchor=\"middle\" font-size=\"8\">varanda 2,5 m</text>\n<text x=\"195\" y=\"160\" text-anchor=\"middle\" fill=\"#6fbf73\">pátio aberto</text><text x=\"195\" y=\"172\" text-anchor=\"middle\" fill=\"#6fbf73\" font-size=\"8\">terra/brita + árvore</text>\n<circle cx=\"255\" cy=\"180\" r=\"12\" stroke=\"#6fbf73\" fill=\"#6fbf73\" fill-opacity=\"0.2\"/>\n<g stroke=\"#6fbf73\" stroke-width=\"2\"><line x1=\"350\" y1=\"140\" x2=\"300\" y2=\"140\"/><polyline points=\"306,135 299,140 306,145\" fill=\"none\"/><line x1=\"350\" y1=\"165\" x2=\"300\" y2=\"165\"/><polyline points=\"306,160 299,165 306,170\" fill=\"none\"/></g>\n<text x=\"328\" y=\"130\" text-anchor=\"middle\" fill=\"#6fbf73\">alísio do L</text>\n<g stroke=\"#d9774a\"><line x1=\"5\" y1=\"125\" x2=\"55\" y2=\"125\"/><polyline points=\"49,120 56,125 49,130\" fill=\"none\"/></g>\n<text x=\"30\" y=\"117\" text-anchor=\"middle\" fill=\"#d9774a\" font-size=\"8\">sol da tarde</text>\n<text x=\"180\" y=\"210\" text-anchor=\"middle\" font-size=\"8\">Dois lados construídos, dois abertos · nada rígido cruza a junta</text>\n</svg>"
+  }
+ },
+ "prep": [
+  {
+   "topic": "Week 5 — Zones: public, private, service (next daily)",
+   "why": "Today's two-box L sets where service and sleeping go; next is zoning inside and around it (kitchen-veranda link, bedroom privacy, worker-house yard)",
+   "found": "Leads to read: Estrada-Castillo 2021 (zaguán → patio → traspatio sequence in León/Granada), UN-Habitat Kenya case houses, YourHome 'design for climate' zoning. Need: room-to-veranda adjacency rules, service yard size, smell/smoke distance for wood stoves.",
+   "links": [
+    "https://revistasnicaragua.cnu.edu.ni/index.php/arquitectura/article/view/6930/8409",
+    "https://unhabitat.org/sites/default/files/2020/06/gh057e.pdf"
+   ]
+  },
+  {
+   "topic": "RNC-07 seismic joint width and zone map",
+   "why": "Today used the 1983 code minimum (5 cm, ≥4δ′); RNC-07 may differ",
+   "found": "IISEE tables give RNC-07 zone factors 0.1–0.3, soil amplification up to 2.4, Q = 1.5 for confined masonry, but no separation rule or zone list in text. Next: RNC-07 full text (leybook / UNI catalogue), article on 'separación de colindancias' and the zone map figure.",
+   "links": [
+    "https://iisee.kenken.go.jp/net/seismic_design_code/nicaragua/nicaragua-table_figure.htm",
+    "https://leybook.com/doc/27191/pdf"
+   ]
+  },
+  {
+   "topic": "Local price of EPS board (poroplast) and bent flashing",
+   "why": "Joint filler and flashing were estimates today",
+   "found": "Not searched yet. Next: SINSA 'poroplast lámina', 'durapanel', hojalatería price per metre of 'botaguas'.",
+   "links": []
+  }
+ ],
+ "inspected": true
+}
