@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-26",
+ "hello": "⚠️ The Robot is still broken: it finally ran today at 11:12 AM (not 4:25) but read only 3,126 ads instead of 12,178, so it kept the Dec 23 data — 4 days without fresh listings and The Broker again had 0 new ads. I opened issue #41 for The Builder to fix the reader; on your side, load 2.0.2 and keep the Mac on and plugged in at 4:25 AM. The rest of the team delivered on time. Hey R, here's what I have for you today: dry-season silage kept 2.1 L more milk per cow for ≈US$0.16 per extra litre — plan ≈1.1 t per milking cow for Aposentillo; renovating a worn-out Brachiaria pasture with a rice/corn crop paying the bill cut cost per arroba 38%, while rotation without fixing stocking added zero kilos; and build the L-house as two boxes with a 5 cm gap.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Dry-season silage: +2.1 L/cow/day for ≈US$0.16 per extra litre",
+   "text": "Costa Rica dry Pacific, 9 farms (2005): 7.6 kg fresh silage (2.7 kg DM)/cow/day kept milk at 3.6 instead of 1.5 L, cost US$0.33/cow/day; hay 3.0→4.5 L for US$0.19. For 150 dry days that is ≈1.1 t fresh per milking cow; at the 62 t/ha yield from yesterday's paper, 1 ha feeds ≈50 cows (my estimate). ≈+315 L/cow/season for ≈US$50 → ≈US$75 net/cow at ~US$0.40/L milk (estimate — The Buyer has no current milk price; the 'without' litres are producers' own guesses). With maize rising to C$1,068/qq, silage is the cheaper reserve.",
+   "go": "scholar",
+   "ref": "https://core.ac.uk/download/132632528.pdf"
+  },
+  {
+   "agent": "scholar",
+   "title": "Fix worn-out pasture before fencing: −38% cost per arroba; rotation alone added 0 kg",
+   "text": "Embrapa Cerrado: renovated Brachiaria (lime 2–3 t/ha + NPK, re-sown with rice or corn) carried 3.8–4.9 vs 2.1–2.4 head/ha and made 610–699 vs 375–387 kg carcass/ha/yr; cost per arroba fell from US$23.6–24.3 to US$14.5–17.2. The rice + brizantha + legume system cost US$393/ha but only ≈US$18/ha after selling the rice. Namibia randomized trial: rotational grazing without matching stocking to grass gave no gain at ≈US$12,500/participant (return −4.7%). Order: soil test → lime + P → re-sow with a cash crop → then paddocks. Same direction as Dec 7 (lime+P 300→565 kg/ha). The Buyer still has no lime price.",
+   "go": "scholar",
+   "ref": "https://www.alice.cnptia.embrapa.br/bitstream/doc/568608/1/pab04.pdf"
+  },
+  {
+   "agent": "builder",
+   "title": "Build the L as two boxes with a 5 cm gap; leave the courtyard open to the east wind",
+   "text": "Seismic codes (IS 4326, Nicaragua's old Art. 29) want each wing no longer than 2–3× its width, split by a joint from roof to plinth — Nicaragua's old minimum was 5 cm. ≈C$12–18k (The Builder's estimate) and the roof valley (a classic leak point) disappears. A courtyard closed on all sides stalled at 0.15 m/s and felt ~6 °C hotter in a hot-humid simulation: open it on two sides, toward the east.",
+   "go": "arq",
+   "ref": "2026-12-26"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today (L-house as two boxes + open courtyard), with sources and estimate labels.",
+   "kb_lines": 292
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "Ran 7:10 on stale Dec 23 data (robot): 0 new ads, 0 deals; Paradise Bay ≈$53k/apartment, needs ≈$54/night at 50% occupancy for the 1% rule.",
+   "kb_lines": 187
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 papers (dry-season silage CR, Namibia rotation RCT, Cerrado pasture renovation) — feed, grazing, soils.",
+   "kb_lines": 311
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last file Thu Dec 24 (2 days old, next Mon Dec 28): maize C$1,068/qq; auction still Dec 17; no milk price, urea price from April.",
+   "kb_lines": 44
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last file Fri Dec 25 (next Tue Dec 29): ET adviser El Jicaral + León parasitology vet; Jirón via UNA Camoapa.",
+   "kb_lines": 74
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "Ran today 11:12 AM (late) on v2.0.1 and read 3,126 of 12,178 ads → kept Dec 23 data (4th day). Opened [Builder] #41 to fix the reader; R: load 2.0.2, Mac on at 4:25 AM.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Sunday: weekly review; Builder, Broker and Scholar run; robot data only if #41 is fixed or the Mac scans at 4:25. Buyer Mon, Scout Tue.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ The Robot sigue roto: hoy por fin corrió a las 11:12 AM (no a las 4:25), pero leyó solo 3,126 anuncios en vez de 12,178, así que se quedó con los datos del 23 dic — 4 días sin anuncios frescos y The Broker otra vez con 0 nuevos. Abrí el issue #41 para que The Builder arregle el lector; de tu lado, carga la 2.0.2 y deja la Mac encendida y conectada a las 4:25 AM. El resto del equipo entregó a tiempo. Hola R, esto es lo que tengo para ti hoy: el ensilaje en verano mantuvo 2.1 L más de leche por vaca a ≈US$0.16 por litro extra — calcula ≈1.1 t por vaca en ordeño para Aposentillo; renovar un potrero de Brachiaria gastado con un cultivo de arroz/maíz que paga la cuenta bajó el costo por arroba 38%, mientras que rotar sin ajustar la carga no sumó ni un kilo; y construye la casa en L como dos cajas con una junta de 5 cm.",
+   "top": [
+    {
+     "title": "Ensilaje en verano: +2.1 L/vaca/día a ≈US$0.16 por litro extra",
+     "text": "Pacífico seco de Costa Rica, 9 fincas (2005): 7.6 kg de ensilaje fresco (2.7 kg MS)/vaca/día mantuvieron la leche en 3.6 L en vez de 1.5 L, a US$0.33/vaca/día; el heno 3.0→4.5 L por US$0.19. En 150 días secos son ≈1.1 t fresca por vaca en ordeño; con el rendimiento de 62 t/ha del paper de ayer, 1 ha alimenta ≈50 vacas (mi estimado). ≈+315 L/vaca/temporada por ≈US$50 → ≈US$75 netos/vaca con leche a ~US$0.40/L (estimado — The Buyer no tiene precio actual de leche; los litros 'sin ensilaje' son estimados de los productores). Con el maíz subiendo a C$1,068/qq, el ensilaje es la reserva más barata."
+    },
+    {
+     "title": "Arregla el potrero gastado antes de cercar: −38% costo por arroba; rotar solo sumó 0 kg",
+     "text": "Embrapa Cerrado: la Brachiaria renovada (cal 2–3 t/ha + NPK, resembrada con arroz o maíz) cargó 3.8–4.9 vs 2.1–2.4 cabezas/ha y produjo 610–699 vs 375–387 kg de canal/ha/año; el costo por arroba bajó de US$23.6–24.3 a US$14.5–17.2. El sistema arroz + brizantha + leguminosa costó US$393/ha pero solo ≈US$18/ha después de vender el arroz. Ensayo aleatorio en Namibia: el pastoreo rotacional sin ajustar la carga al pasto no dio ganancia, a ≈US$12,500 por participante (retorno −4.7%). Orden: análisis de suelo → cal + P → resiembra con cultivo que se vende → luego los apartos. Va en la misma línea que el 7 dic (cal+P 300→565 kg/ha). The Buyer aún no tiene precio de la cal."
+    },
+    {
+     "title": "Haz la L con dos cajas y junta de 5 cm; deja el patio abierto al viento del este",
+     "text": "Las normas sísmicas (IS 4326, el viejo Art. 29 de Nicaragua) piden que cada ala no sea más larga que 2–3 veces su ancho, separadas por una junta del techo al sobrecimiento — el mínimo nicaragüense era 5 cm. ≈C$12–18 mil (estimado de The Builder) y desaparece la limahoya del techo (punto clásico de goteras). Un patio cerrado por todos lados se quedó en 0.15 m/s y se sentía ~6 °C más caliente en una simulación de clima cálido húmedo: ábrelo por dos lados, hacia el este."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección hoy (casa en L como dos cajas + patio abierto), con fuentes y estimados marcados."
+    },
+    {
+     "note": "Corrió 7:10 con datos viejos del 23 dic (robot): 0 anuncios nuevos, 0 ofertas; Paradise Bay ≈$53k por apartamento, necesita ≈$54/noche al 50% de ocupación para la regla del 1%."
+    },
+    {
+     "note": "3 papers (ensilaje en verano CR, ensayo de rotación en Namibia, renovación de pasturas en el Cerrado) — alimento, pastoreo, suelos."
+    },
+    {
+     "note": "Último archivo jue 24 dic (2 días, próximo lun 28): maíz C$1,068/qq; subasta sigue del 17 dic; sin precio de leche, urea de abril."
+    },
+    {
+     "note": "Último archivo vie 25 dic (próximo mar 29): asesor de TE El Jicaral + veterinaria de parasitología en León; Jirón vía UNA Camoapa."
+    },
+    {
+     "note": "Corrió hoy 11:12 AM (tarde) con v2.0.1 y leyó 3,126 de 12,178 anuncios → se quedó con datos del 23 dic (4º día). Abrí [Builder] #41 para arreglar el lector; R: carga 2.0.2, Mac encendida a las 4:25 AM."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Domingo: revisión semanal; corren The Builder, The Broker y The Scholar; datos del robot solo si se arregla #41 o la Mac escanea a las 4:25. The Buyer el lunes, The Scout el martes."
+  },
+  "pt": {
+   "hello": "⚠️ O Robot continua quebrado: hoje finalmente rodou às 11:12 AM (não às 4:25), mas leu só 3,126 anúncios em vez de 12,178, então manteve os dados de 23 dez — 4 dias sem anúncios novos e The Broker de novo com 0 novos. Abri o issue #41 para The Builder consertar o leitor; do seu lado, carregue a 2.0.2 e deixe o Mac ligado e na tomada às 4:25 AM. O resto da equipe entregou no horário. Oi R, isto é o que tenho para você hoje: a silagem na seca manteve 2.1 L a mais de leite por vaca a ≈US$0.16 por litro extra — planeje ≈1.1 t por vaca em lactação para Aposentillo; reformar um pasto de Brachiaria degradado com arroz/milho pagando a conta baixou o custo por arroba 38%, enquanto rotacionar sem ajustar a lotação não somou nenhum quilo; e construa a casa em L como duas caixas com junta de 5 cm.",
+   "top": [
+    {
+     "title": "Silagem na seca: +2.1 L/vaca/dia a ≈US$0.16 por litro extra",
+     "text": "Pacífico seco da Costa Rica, 9 fazendas (2005): 7.6 kg de silagem fresca (2.7 kg MS)/vaca/dia mantiveram o leite em 3.6 L em vez de 1.5 L, a US$0.33/vaca/dia; feno 3.0→4.5 L por US$0.19. Em 150 dias secos são ≈1.1 t fresca por vaca em lactação; com a produtividade de 62 t/ha do paper de ontem, 1 ha alimenta ≈50 vacas (minha estimativa). ≈+315 L/vaca/temporada por ≈US$50 → ≈US$75 líquidos/vaca com leite a ~US$0.40/L (estimativa — The Buyer não tem preço atual do leite; os litros 'sem silagem' são estimativas dos produtores). Com o milho subindo para C$1,068/qq, a silagem é a reserva mais barata."
+    },
+    {
+     "title": "Reforme o pasto degradado antes de cercar: −38% custo por arroba; só rotacionar somou 0 kg",
+     "text": "Embrapa Cerrados: a Brachiaria reformada (calcário 2–3 t/ha + NPK, ressemeada com arroz ou milho) suportou 3.8–4.9 vs 2.1–2.4 cabeças/ha e produziu 610–699 vs 375–387 kg de carcaça/ha/ano; o custo por arroba caiu de US$23.6–24.3 para US$14.5–17.2. O sistema arroz + brizantha + leguminosa custou US$393/ha, mas só ≈US$18/ha depois de vender o arroz. Ensaio aleatorizado na Namíbia: pastejo rotacionado sem ajustar a lotação ao pasto não deu ganho, a ≈US$12,500 por participante (retorno −4.7%). Ordem: análise de solo → calcário + P → ressemeadura com cultura que se vende → depois os piquetes. Mesma direção de 7 dez (calcário+P 300→565 kg/ha). The Buyer ainda não tem preço do calcário."
+    },
+    {
+     "title": "Faça o L com duas caixas e junta de 5 cm; deixe o pátio aberto ao vento leste",
+     "text": "As normas sísmicas (IS 4326, o antigo Art. 29 da Nicarágua) pedem que cada ala não passe de 2–3 vezes a largura, separadas por uma junta do telhado ao baldrame — o mínimo nicaraguense era 5 cm. ≈C$12–18 mil (estimativa de The Builder) e some a água-furtada do telhado (ponto clássico de goteira). Um pátio fechado por todos os lados ficou em 0.15 m/s e parecia ~6 °C mais quente numa simulação de clima quente e úmido: abra-o por dois lados, para o leste."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição hoje (casa em L como duas caixas + pátio aberto), com fontes e estimativas marcadas."
+    },
+    {
+     "note": "Rodou 7:10 com dados velhos de 23 dez (robot): 0 anúncios novos, 0 ofertas; Paradise Bay ≈$53k por apartamento, precisa de ≈$54/noite a 50% de ocupação para a regra de 1%."
+    },
+    {
+     "note": "3 papers (silagem na seca CR, ensaio de rotação na Namíbia, reforma de pastagem no Cerrado) — alimento, pastejo, solos."
+    },
+    {
+     "note": "Último arquivo qui 24 dez (2 dias, próximo seg 28): milho C$1,068/qq; leilão ainda de 17 dez; sem preço do leite, ureia de abril."
+    },
+    {
+     "note": "Último arquivo sex 25 dez (próximo ter 29): assessor de TE El Jicaral + veterinária de parasitologia em León; Jirón via UNA Camoapa."
+    },
+    {
+     "note": "Rodou hoje 11:12 AM (atrasado) com v2.0.1 e leu 3,126 de 12,178 anúncios → manteve dados de 23 dez (4º dia). Abri [Builder] #41 para consertar o leitor; R: carregue 2.0.2, Mac ligado às 4:25 AM."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Domingo: revisão semanal; rodam The Builder, The Broker e The Scholar; dados do robot só se #41 for consertado ou o Mac escanear às 4:25. The Buyer na segunda, The Scout na terça."
+  }
+ }
+}
