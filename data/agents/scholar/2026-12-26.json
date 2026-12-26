@@ -1,0 +1,752 @@
+{
+ "date": "2026-12-26",
+ "hook": "Hey R, on Costa Rica's dry Pacific coast ~2.7 kg DM of silage per cow a day kept milk at 3.6 instead of 1.5 L (+2.1 L) for US$0.33/cow/day — about US$0.16 per extra litre, made for Aposentillo's dry season. Also: a randomized trial in Namibia found rotational grazing without stocking control added zero kilos at ~US$12,500 per farmer, and renovating a 20-year-old Brachiaria pasture (with a rice crop paying the bill) cut cost per arroba 38%.",
+ "prep": [
+  {
+   "topic": "Florida (4) — year-round vs seasonal supplementation of Brahman-cross cows: does it pay? (EN)",
+   "why": "Florida still has only 4 papers; humid subtropical Brahman-cross herds are close to La Cruz.",
+   "found": "Candidate found by search (not opened): UF/IFAS Florida Cattle Enhancement Board report by Moriel, 'Does year-round supplementation of cows pay off'.",
+   "next": "Keep pregnancy %, calf weaning weight, supplement kg and cost per cow, net return.",
+   "sources": [
+    {
+     "t": "Moriel FY16-17 year-round supplementation (candidate)",
+     "u": "https://animal.ifas.ufl.edu/media/animalifasufledu/animal-sciences-website/research/florida-cattle-enhancement-board/2016-2017/FY-16-17-Moriel-Does-year-round-supplementation-of-cows-pay-off.pdf"
+    },
+    {
+     "t": "UF/IFAS molasses supplements for lactating cows on range (candidate)",
+     "u": "https://rcrec-ona.ifas.ufl.edu/media/rcrec-onaifasufledu/pdf/Molasses-Supplements-for-Mature,-Lactating-Beef-Cows-Grazing-Range.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Texas (4) — F1 cows sired by Brahman, Boran and Tuli: reproduction, weaning weight and longevity (EN)",
+   "why": "Texas still has only 4 papers; R values genetics decisions he can act on (F1 cow choice).",
+   "found": "Candidate found by search (not opened): Texas A&M thesis 'Evaluation of F1 cows sired by Brahman, Boran, and Tuli for reproductive and maternal performance and cow longevity'.",
+   "next": "Keep calving %, kg weaned per cow exposed, cow survival/longevity by sire breed.",
+   "sources": [
+    {
+     "t": "TAMU thesis 1969.1/2512 (candidate)",
+     "u": "https://tdl-ir.tdl.org/handle/1969.1/2512"
+    },
+    {
+     "t": "PMC6095282 (candidate)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6095282"
+    }
+   ]
+  },
+  {
+   "topic": "Montana (3) — replacement heifer development: feed cost vs pregnancy, low- vs high-input (EN) — carried over",
+   "why": "Montana still has only 3 papers; today's candidate PDF was a different thesis (Hubbard 2017, monensin vs calcium propionate, no costs).",
+   "found": "Fogle 1978 MSU thesis record found (no PDF link); extension candidates found by search.",
+   "next": "Keep target weight %, pregnancy %, development cost per pregnant heifer.",
+   "sources": [
+    {
+     "t": "MSU ScholarWorks Fogle 1978 record (candidate)",
+     "u": "https://scholarworks.montana.edu/items/4a8b99b1-dfb2-4adb-863f-544dd091dfa4/full"
+    },
+    {
+     "t": "SDSU reducing heifer development costs (candidate)",
+     "u": "https://extension.sdstate.edu/reducing-development-costs-replacement-heifers"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Costos y Beneficios de Suministrar Heno y Ensilaje durante la Epoca Seca en Honduras y Costa Rica",
+   "authors": "Schoonhoven AD, Holmann F, Argel P, Pérez E, Ordóñez JC, Cháves J",
+   "year": 2005,
+   "journal": "CIAT Documento de Trabajo No. 203 (Cali, Colombia)",
+   "lang": "es",
+   "url": "https://core.ac.uk/download/132632528.pdf",
+   "open_access": true,
+   "region": "Central America – Pacific Costa Rica (Esparza, Nicoya)",
+   "climate": "tropical dry (5-month dry season)",
+   "topic": "forages & silage (dry-season conserved feed)",
+   "finding": "Survey of 9 Costa Rican Pacific dairy/dual-purpose producers (7 fed silage, 2 hay) at the end of the 2005 dry season, run by CORFOGA extension staff. Silage farms fed 7.6 kg fresh (2.7 kg DM) silage/cow/day; producers said milk would drop from 3.6 to 1.5 L/cow/day without it (+2.1 L). Hay (one producer's milk data): 4.4 kg DM/day, 3.0 → 4.5 L. Silage cost about US$46/t fresh (US$130/t DM), hay US$39/t (US$44/t DM); feeding cost US$0.33 (silage) and US$0.19 (hay) per cow/day; milk paid US$0.24/L; net benefit US$0.20 (silage) and US$0.17 (hay) per cow/day, ~US$512/farm/year for silage. 'Without' yields are producers' own estimates, not measured.",
+   "simple": "On Costa Rica's dry Pacific coast, ~2.7 kg dry matter of silage per cow a day kept ~2 extra litres in the bucket (1.5 → 3.6 L). It cost US$0.33/cow/day and left ~US$0.20/cow/day profit at US$0.24/L milk. Hay did similar, cheaper.",
+   "analogy": "Like a water tank for April: small, cheap per day, but it's what keeps the tap running when the river dries.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk per cow at the end of the dry season, with vs without conserved feed (L/day)",
+    "labels": [
+     "Silage farms – without",
+     "Silage farms – with silage",
+     "Hay farm – without",
+     "Hay farm – with hay"
+    ],
+    "values": [
+     1.5,
+     3.6,
+     3.0,
+     4.5
+    ],
+    "unit": "L/cow/day",
+    "highlight": 1,
+    "note": "Schoonhoven et al. 2005, Cuadros 4a/4b; 'without' = producer estimate"
+   },
+   "apply": {
+    "finca": "Aposentillo: budget ~2.7 kg DM silage (≈7–8 kg fresh) per milking cow per day for ~150 dry days ≈ 1.1–1.2 t fresh per cow; La Cruz needs it less.",
+    "dairy": "Dry-season silage is what keeps supply to a future plant from collapsing Feb–May; cost per extra litre ~US$0.16 (estimate: 0.33 ÷ 2.1).",
+    "broker": "",
+    "msc": "Survey, 5 farms with milk data, 'without' estimated by producers → evidence D."
+   },
+   "links": [
+    "Agrees with Sánchez Sarmiento 2010 (same Esparza area: fodder banks pay vs concentrate) and with Alves 2017: the silage only pays if tonnes/ha are high enough to keep US$/t low."
+   ],
+   "quiz": [
+    {
+     "q": "How many extra litres per cow per day did silage keep at the end of the dry season?",
+     "options": [
+      "~0.5 L",
+      "~2.1 L",
+      "~6 L"
+     ],
+     "a": 1
+    },
+    {
+     "q": "At US$0.33/cow/day of silage and ~2.1 extra litres, what is the rough cost per extra litre?",
+     "options": [
+      "~US$0.05",
+      "~US$0.16",
+      "~US$0.50"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which farm does this help most?",
+     "options": [
+      "Aposentillo (long Pacific dry season)",
+      "La Cruz (wet Caribbean)",
+      "Both equally"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "2.7 kg DM silage/cow/day (7.6 kg fresh) in the late dry season",
+    "result": "+2.1 L milk/cow/day (1.5 → 3.6 L); net +US$0.20/cow/day ≈ US$512/farm/yr",
+    "cost": "US$0.33/cow/day; silage US$46/t fresh (US$130/t DM); hay US$0.19/cow/day",
+    "confidence": "low — 9-farm survey, milk data from 5 silage farms + 1 hay farm, 'without' = producer estimate"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Same Pacific dry-tropic climate as Aposentillo (Esparza/Nicoya ≈ Chinandega). Make silage in the rains and feed the milking cows Feb–May; La Cruz has grass most of the year, lower priority."
+   },
+   "evidence": "D",
+   "caveat": "The 'without silage' litres are producers' own guesses (no measured control), hay rests on 1–2 farms, and 2005 costs/prices — the +2.1 L is probably overstated; R's own silage cost per t decides it.",
+   "transfer": "high",
+   "trial": "Aposentillo Feb–Apr: 10 milking cows on ~7–8 kg fresh silage/day vs 10 on usual feed; weigh/measure litres daily; real cost per t of R's own silage → cost per extra litre vs milk price."
+  },
+  {
+   "title": "Cooperation in the Commons: Community-Based Rangeland Management in Namibia",
+   "authors": "Coppock DL, Crowley L, Durham SL, Groves D, Jamison JC, Karlan D, Norton BE, Ramsey RD",
+   "year": 2021,
+   "journal": "NBER Working Paper 29469 (+ MCC Final Evaluation Brief, 2020)",
+   "lang": "en",
+   "url": "https://www.nber.org/system/files/working_papers/w29469/w29469.pdf",
+   "open_access": true,
+   "region": "Namibia – northern communal rangelands",
+   "climate": "semi-arid",
+   "topic": "pasture & grazing systems (planned/rotational grazing + combined herding)",
+   "finding": "Randomized trial: 38 rangeland areas in northern Namibia (19 treatment, 19 control) got a 2010–2014 programme of planned rotational grazing with combined herds, plus bull scheme, vaccination, marketing help and water-point upgrades (84 sites). Herders did adopt it (planned grazing +28 points over a 22% control rate; combined herding +34 points over 38%). But ~20,000 cattle weighed later showed no significant effect on herd productivity, nor on household income. Rangeland got worse: heavily grazed sites +12 points in the rains (control 13%) and +10 points in the dry season (control 46%); protected soil −4 points (control 81%). The MCC brief puts the cost at ~US$12,500 per participant and the rate of return at −4.7%.",
+   "simple": "Namibia randomly gave 19 communities a rotational-grazing + combined-herd programme and 19 nothing. Herders followed it, but cattle weight and income didn't move, and land got more heavily grazed (+10–12 points). Cost ~US$12,500 per farmer.",
+   "analogy": "Like buying a training plan for the whole village team: everyone shows up to practice, but if nobody cuts the number of players on the field, the pitch still gets trampled.",
+   "chart": {
+    "type": "bars",
+    "title": "Rangeland sites heavily grazed: control vs rotational-grazing programme (%)",
+    "labels": [
+     "Rains – control",
+     "Rains – programme",
+     "Dry season – control",
+     "Dry season – programme"
+    ],
+    "values": [
+     13,
+     25,
+     46,
+     56
+    ],
+    "unit": "% of sites",
+    "highlight": 3,
+    "note": "Coppock et al. 2021, NBER w29469 (main text: +12 pp, +10 pp)"
+   },
+   "apply": {
+    "finca": "A paddock rotation without adjusting stocking and rest to grass growth won't add kilos by itself: count animals vs forage (grass budget) before buying fence.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Cluster RCT, large n, 2+ years after programme end; communal land, not private ranch."
+   },
+   "links": [
+    "Clashes with Lenzi 2009 (PRV +19% gain/ha in Brazil, 120 d, unreplicated) — this RCT is much stronger evidence that the rotation label alone doesn't deliver; agrees with Briske 2008 (rangeland review) and with Soares 2005 (forage allowance, not the system, drives gain)."
+   ],
+   "quiz": [
+    {
+     "q": "What happened to cattle productivity in the Namibia rotational-grazing trial?",
+     "options": [
+      "+20% weight",
+      "No significant change",
+      "−30% weight"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Roughly how much did the programme cost per participant?",
+     "options": [
+      "US$125",
+      "US$1,250",
+      "US$12,500"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Before fencing paddocks for rotation at La Cruz, what should R fix first?",
+     "options": [
+      "Stocking vs available grass",
+      "Paint the gates",
+      "Buy a new breed"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Planned rotational grazing + combined herding + training + water upgrades (4–5 years)",
+    "result": "Cattle productivity: no significant effect; household income: no effect; heavily grazed sites +10 to +12 points",
+    "cost": "~US$12,500 per participant (US$12 M programme); ERR −4.7% vs 8.7% expected",
+    "confidence": "high for 'no effect' — randomized, 38 areas, ~20,000 cattle weighed; communal land limits transfer"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Not a verdict against rotation on a private farm where R controls stocking — it shows rotation without stocking control and grass measurement does nothing. At Aposentillo (dry, like Namibia) set stocking by grass first; at La Cruz rotation can pay only if stocking rises with measured grass."
+   },
+   "evidence": "B",
+   "caveat": "The RCT tested a bundled NGO programme on communal, unfenced land; 'rotation without stocking control adds nothing' is our inference — it never isolated stocking rate or grass measurement on private improved pasture.",
+   "transfer": "medium",
+   "trial": "Before any new PRV fence: clip 10 quadrats per paddock, set animals by kg DM available, then compare one rotated block vs one continuous at the same stocking for a year (weigh every 60 d)."
+  },
+  {
+   "title": "Avaliação econômica de técnicas de recuperação de pastagens",
+   "authors": "Yokoyama LP, Viana Filho A, Balbino LC, Oliveira IP, Barcellos AO",
+   "year": 1999,
+   "journal": "Pesquisa Agropecuária Brasileira 34(8):1335–1345",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/568608/1/pab04.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Brasilândia, MS)",
+   "climate": "tropical savanna (Cerrado)",
+   "topic": "soils & pasture fertilization (recovering degraded pasture)",
+   "finding": "On a very sandy, acid Cerrado soil, six 5-ha rotationally grazed modules were compared for one year (Nov 1995–Nov 1996) with young Nelore and Nelore×Blond steers: Brachiaria brizantha re-established with a corn or rice crop (Barreirão system, lime 2–3 t/ha + NPK), rice + brizantha + Calopogonium legume, conventional renovation (1.4 t lime + 165 kg superphosphate), vs two ~20-year-old degraded pastures. Renovated modules carried 3.8–4.9 vs 2.1–2.4 head/ha and produced 610–699 vs 375–387 kg carcass/ha/year. Cost per arroba of carcass fell from US$23.6–24.3 (degraded) to US$14.5–17.2; the rice + brizantha + legume system was cheapest (US$14.51/@), cost US$393/ha to form but only ~US$18/ha after rice sales, and had the best return (B/C 1.24); the degraded pastures lost money (B/C ~0.75).",
+   "simple": "Fixing a 20-year-old run-down Brachiaria pasture (lime + fertilizer, ideally with a rice crop and a legume paying the bill) nearly doubled head per hectare and carcass per hectare (387 → 674 kg) and cut cost per arroba ~38% (US$23.6 → 14.5).",
+   "analogy": "Like rebuilding a tired engine with the money from one good harvest: the crop pays the mechanic, the cattle get the engine.",
+   "chart": {
+    "type": "bars",
+    "title": "Cost per arroba of carcass by pasture system (US$/@, 1996)",
+    "labels": [
+     "Corn + brizantha",
+     "Rice + brizantha",
+     "Rice + brizantha + legume",
+     "Conventional renovation",
+     "Degraded humidicola",
+     "Degraded mixed"
+    ],
+    "values": [
+     17.24,
+     16.65,
+     14.51,
+     16.81,
+     23.56,
+     24.31
+    ],
+    "unit": "US$/@ carcass",
+    "highlight": 2,
+    "note": "Yokoyama et al. 1999, Table 6"
+   },
+   "apply": {
+    "finca": "Degraded paddocks at La Cruz/Aposentillo: soil test, lime + P, re-sow Brachiaria with a rice/corn/sorghum crop that pays most of the bill, add a legume.",
+    "dairy": "",
+    "broker": "Land with run-down pasture is cheaper per ha, but recovery costs ~US$90–490/ha (1996 prices) — price that in.",
+    "msc": "One year, one 5-ha module per treatment (no replicates), 1995–96 prices."
+   },
+   "links": [
+    "Agrees with Euclides 1997 (lime + P on Cerrado renovation: 565 vs 395 kg LW/ha) and the 'soils' best answer: gain comes from more animals per ha, not more per animal; adds the cost side (crop pays the renovation)."
+   ],
+   "quiz": [
+    {
+     "q": "How much did cost per arroba fall from degraded pasture to the best recovered system?",
+     "options": [
+      "~5%",
+      "~38%",
+      "~80%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What made the rice + Brachiaria + legume system cheapest?",
+     "options": [
+      "Rice sales paid most of the US$393/ha renovation",
+      "No lime was used",
+      "It had fewer animals"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where does the extra beef per hectare come from?",
+     "options": [
+      "Mostly more head per hectare",
+      "Mostly heavier animals",
+      "A new breed"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Renovate degraded Brachiaria: lime 2–3 t/ha + NPK + micronutrients, re-sow with rice/corn (+ legume)",
+    "result": "Carcass 387 → 610–699 kg/ha/yr; head/ha 2.1 → 3.8–4.9; cost/@ US$23.6 → 14.5–17.2 (−27 to −38%)",
+    "cost": "Formation US$94–487/ha (1996); net of crop revenue US$18–248/ha; B/C 1.04–1.24 from year 2",
+    "confidence": "medium-low — 1 year, unreplicated 5-ha modules, one farm, 1996 prices"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Acid, worn soils and old pastures are common at both farms. La Cruz (wet): lime + P + legume likely pays fastest. Aposentillo: do it with the first rains, with sorghum/corn to pay the bill; first test soil."
+   },
+   "evidence": "C",
+   "caveat": "One year, one unreplicated 5-ha module per system, sandy soil, 1996 prices — no proof the gain lasts, and the payback relies on a rice crop that needs machinery, prices and land R may not have (waterlogging at La Cruz).",
+   "transfer": "medium",
+   "trial": "One degraded paddock at La Cruz split in two: half lime + P (soil test) re-sown with a rice/corn crop + Brachiaria + legume, half as is; head-days and tester weights for one year; full cost ÷ extra kg."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en el Pacífico seco de Costa Rica ~2,7 kg MS de ensilaje por vaca al día mantuvieron la leche en 3,6 en vez de 1,5 L (+2,1 L) por US$0,33/vaca/día — unos US$0,16 por litro extra, hecho para la seca de Aposentillo. Además: un ensayo aleatorizado en Namibia encontró que rotar potreros sin controlar la carga sumó cero kilos a ~US$12.500 por productor, y renovar un Brachiaria de 20 años (con un arroz pagando la cuenta) bajó 38% el costo por arroba.",
+   "prep": [
+    {
+     "topic": "Florida (4) — suplementación todo el año vs estacional en vacas cruce Brahman: ¿paga? (EN)",
+     "why": "Florida sigue con solo 4 papers; hatos cruce Brahman en subtrópico húmedo se parecen a La Cruz.",
+     "found": "Candidato encontrado por búsqueda (sin abrir): informe de Moriel (UF/IFAS) 'Does year-round supplementation of cows pay off'.",
+     "next": "Guardar % preñez, peso al destete, kg y costo de suplemento por vaca, retorno neto."
+    },
+    {
+     "topic": "Texas (4) — vacas F1 hijas de Brahman, Boran y Tuli: reproducción, peso al destete y longevidad (EN)",
+     "why": "Texas sigue con solo 4 papers; a R le sirven decisiones de genética accionables (qué vaca F1).",
+     "found": "Candidato encontrado por búsqueda (sin abrir): tesis de Texas A&M sobre vacas F1 de Brahman, Boran y Tuli.",
+     "next": "Guardar % parición, kg destetados por vaca expuesta, supervivencia/longevidad por raza del padre."
+    },
+    {
+     "topic": "Montana (3) — desarrollo de novillas de reemplazo: costo de alimento vs preñez, bajo vs alto insumo (EN) — arrastrado",
+     "why": "Montana sigue con solo 3 papers; el PDF candidato de hoy era otra tesis (Hubbard 2017, monensina vs propionato, sin costos).",
+     "found": "Registro de la tesis de Fogle 1978 (MSU) sin enlace al PDF; candidatos de extensión encontrados.",
+     "next": "Guardar % del peso adulto objetivo, % preñez, costo de desarrollo por novilla preñada."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "Encuesta a 9 productores de leche/doble propósito del Pacífico de Costa Rica (7 con ensilaje, 2 con heno) al final de la seca de 2005, hecha por extensionistas de CORFOGA. Las fincas con ensilaje daban 7,6 kg frescos (2,7 kg MS) por vaca/día; los productores dijeron que sin él la leche caería de 3,6 a 1,5 L/vaca/día (+2,1 L). Heno (datos de leche de un productor): 4,4 kg MS/día, 3,0 → 4,5 L. El ensilaje costó ~US$46/t fresca (US$130/t MS), el heno US$39/t (US$44/t MS); costo de alimentación US$0,33 (ensilaje) y US$0,19 (heno) por vaca/día; leche pagada a US$0,24/L; beneficio neto US$0,20 y US$0,17 por vaca/día, ~US$512/finca/año con ensilaje. Los litros 'sin' son estimaciones de los productores, no medidos.",
+     "simple": "En el Pacífico seco de Costa Rica, ~2,7 kg de materia seca de ensilaje por vaca al día mantuvieron ~2 litros más en el balde (1,5 → 3,6 L). Costó US$0,33/vaca/día y dejó ~US$0,20/vaca/día de ganancia con leche a US$0,24/L. El heno hizo algo parecido, más barato.",
+     "analogy": "Como un tanque de agua para abril: pequeño, barato por día, pero es lo que mantiene la llave abierta cuando el río se seca.",
+     "chart": {
+      "title": "Leche por vaca al final de la seca, con vs sin forraje conservado (L/día)",
+      "labels": [
+       "Fincas ensilaje – sin",
+       "Fincas ensilaje – con ensilaje",
+       "Finca heno – sin",
+       "Finca heno – con heno"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: presupuesta ~2,7 kg MS de ensilaje (≈7–8 kg frescos) por vaca en ordeño al día durante ~150 días secos ≈ 1,1–1,2 t frescas por vaca; La Cruz lo necesita menos.",
+      "dairy": "El ensilaje de verano es lo que evita que el suministro a la futura planta se desplome feb–may; costo por litro extra ~US$0,16 (estimado: 0,33 ÷ 2,1).",
+      "broker": "",
+      "msc": "Encuesta, 5 fincas con datos de leche, 'sin' estimado por los productores → evidencia D."
+     },
+     "links": [
+      "Coincide con Sánchez Sarmiento 2010 (misma zona de Esparza: los bancos forrajeros pagan frente al concentrado) y con Alves 2017: el ensilaje solo paga si las t/ha son altas y el US$/t baja."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuántos litros extra por vaca al día mantuvo el ensilaje al final de la seca?",
+       "options": [
+        "~0,5 L",
+        "~2,1 L",
+        "~6 L"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Con US$0,33/vaca/día de ensilaje y ~2,1 litros extra, ¿cuál es el costo aproximado por litro extra?",
+       "options": [
+        "~US$0,05",
+        "~US$0,16",
+        "~US$0,50"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿A qué finca le sirve más?",
+       "options": [
+        "Aposentillo (seca larga del Pacífico)",
+        "La Cruz (Caribe húmedo)",
+        "A las dos igual"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "2,7 kg MS de ensilaje/vaca/día (7,6 kg frescos) al final de la seca",
+      "result": "+2,1 L leche/vaca/día (1,5 → 3,6 L); neto +US$0,20/vaca/día ≈ US$512/finca/año",
+      "cost": "US$0,33/vaca/día; ensilaje US$46/t fresca (US$130/t MS); heno US$0,19/vaca/día",
+      "confidence": "baja — encuesta de 9 fincas, leche de 5 fincas con ensilaje + 1 con heno, 'sin' = estimación del productor"
+     },
+     "nicaragua": {
+      "why": "Mismo trópico seco del Pacífico que Aposentillo (Esparza/Nicoya ≈ Chinandega). Haz ensilaje en lluvias y dalo a las vacas en ordeño feb–may; La Cruz tiene pasto casi todo el año, menos prioridad."
+     },
+     "caveat": "Los litros 'sin ensilaje' son estimaciones de los productores (sin control medido), el heno se apoya en 1–2 fincas, y costos/precios de 2005 — el +2,1 L probablemente está inflado; decide tu propio costo por t de ensilaje.",
+     "trial": "Aposentillo feb–abr: 10 vacas en ordeño con ~7–8 kg frescos de ensilaje/día vs 10 con lo de siempre; litros diarios; costo real por t de tu propio ensilaje → costo por litro extra vs precio de la leche."
+    },
+    {
+     "finding": "Ensayo aleatorizado: 38 áreas de pastizal del norte de Namibia (19 tratadas, 19 control) recibieron en 2010–2014 un programa de pastoreo rotativo planificado con hatos combinados, más toros, vacunación, apoyo de venta y mejora de aguadas (84 sitios). Los pastores sí lo adoptaron (pastoreo planificado +28 puntos sobre 22% del control; hatos combinados +34 puntos sobre 38%). Pero ~20.000 reses pesadas después no mostraron efecto significativo en productividad del hato ni en el ingreso de los hogares. El pastizal empeoró: sitios muy pastoreados +12 puntos en lluvias (control 13%) y +10 en seca (control 46%); suelo protegido −4 puntos (control 81%). El informe de MCC da un costo de ~US$12.500 por participante y una tasa de retorno de −4,7%.",
+     "simple": "Namibia dio al azar a 19 comunidades un programa de pastoreo rotativo con hatos juntos y a 19 nada. Los pastores lo siguieron, pero el peso del ganado y el ingreso no se movieron, y la tierra quedó más sobrepastoreada (+10–12 puntos). Costo ~US$12.500 por productor.",
+     "analogy": "Como pagarle un plan de entrenamiento a todo el equipo del pueblo: todos llegan a practicar, pero si nadie reduce los jugadores en la cancha, el pasto igual se pisotea.",
+     "chart": {
+      "title": "Sitios de pastizal muy pastoreados: control vs programa de pastoreo rotativo (%)",
+      "labels": [
+       "Lluvias – control",
+       "Lluvias – programa",
+       "Seca – control",
+       "Seca – programa"
+      ]
+     },
+     "apply": {
+      "finca": "Una rotación de potreros sin ajustar carga y descanso al crecimiento del pasto no suma kilos por sí sola: cuenta animales vs forraje (presupuesto de pasto) antes de comprar cerca.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Ensayo aleatorizado por conglomerados, n grande, 2+ años tras el fin del programa; tierra comunal, no finca privada."
+     },
+     "links": [
+      "Choca con Lenzi 2009 (PRV +19% ganancia/ha en Brasil, 120 d, sin repeticiones) — este ensayo aleatorizado es evidencia mucho más fuerte de que la etiqueta 'rotación' sola no rinde; coincide con Briske 2008 (revisión de pastizales) y con Soares 2005 (la oferta de forraje, no el sistema, manda la ganancia)."
+     ],
+     "quiz": [
+      {
+       "q": "¿Qué pasó con la productividad del ganado en el ensayo de pastoreo rotativo de Namibia?",
+       "options": [
+        "+20% de peso",
+        "Sin cambio significativo",
+        "−30% de peso"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuánto costó más o menos el programa por participante?",
+       "options": [
+        "US$125",
+        "US$1.250",
+        "US$12.500"
+       ],
+       "a": 2
+      },
+      {
+       "q": "Antes de cercar potreros para rotar en La Cruz, ¿qué debes arreglar primero?",
+       "options": [
+        "Carga animal vs pasto disponible",
+        "Pintar los portones",
+        "Comprar otra raza"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Pastoreo rotativo planificado + hatos combinados + capacitación + mejora de aguadas (4–5 años)",
+      "result": "Productividad del ganado: sin efecto significativo; ingreso del hogar: sin efecto; sitios muy pastoreados +10 a +12 puntos",
+      "cost": "~US$12.500 por participante (programa de US$12 M); TIR −4,7% vs 8,7% esperada",
+      "confidence": "alta para 'sin efecto' — aleatorizado, 38 áreas, ~20.000 reses pesadas; la tierra comunal limita la transferencia"
+     },
+     "nicaragua": {
+      "why": "No es un veredicto contra la rotación en una finca privada donde tú controlas la carga — muestra que rotar sin controlar carga ni medir pasto no hace nada. En Aposentillo (seco, como Namibia) fija la carga por el pasto primero; en La Cruz la rotación paga solo si la carga sube con pasto medido."
+     },
+     "caveat": "El ensayo probó un paquete de ONG en tierra comunal sin cercas; 'rotar sin controlar carga no suma nada' es inferencia nuestra — nunca aisló la carga ni la medición de pasto en potrero privado mejorado.",
+     "trial": "Antes de cualquier cerca nueva de PRV: corta 10 marcos por potrero, fija animales por kg MS disponible y compara un bloque rotado vs uno continuo con la misma carga por un año (pesar cada 60 d)."
+    },
+    {
+     "finding": "En un suelo del Cerrado muy arenoso y ácido se compararon por un año (nov 1995–nov 1996) seis módulos de 5 ha en pastoreo rotativo con novillos jóvenes Nelore y Nelore×Blond: Brachiaria brizantha reestablecida con un cultivo de maíz o arroz (sistema Barreirão, cal 2–3 t/ha + NPK), arroz + brizantha + leguminosa Calopogonium, renovación convencional (1,4 t de cal + 165 kg superfosfato), vs dos pasturas degradadas de ~20 años. Los módulos renovados cargaron 3,8–4,9 vs 2,1–2,4 cabezas/ha y produjeron 610–699 vs 375–387 kg de canal/ha/año. El costo por arroba de canal bajó de US$23,6–24,3 (degradadas) a US$14,5–17,2; arroz + brizantha + leguminosa fue el más barato (US$14,51/@), costó US$393/ha formarlo pero solo ~US$18/ha tras vender el arroz, y tuvo el mejor retorno (B/C 1,24); las degradadas perdieron dinero (B/C ~0,75).",
+     "simple": "Arreglar un potrero de Brachiaria agotado de 20 años (cal + abono, idealmente con un cultivo de arroz y una leguminosa pagando la cuenta) casi duplicó cabezas y canal por hectárea (387 → 674 kg) y bajó ~38% el costo por arroba (US$23,6 → 14,5).",
+     "analogy": "Como reconstruir un motor cansado con la plata de una buena cosecha: el cultivo le paga al mecánico, el ganado se queda con el motor.",
+     "chart": {
+      "title": "Costo por arroba de canal según sistema de pasto (US$/@, 1996)",
+      "labels": [
+       "Maíz + brizantha",
+       "Arroz + brizantha",
+       "Arroz + brizantha + leguminosa",
+       "Renovación convencional",
+       "Humidicola degradado",
+       "Mixto degradado"
+      ]
+     },
+     "apply": {
+      "finca": "Potreros degradados en La Cruz/Aposentillo: análisis de suelo, cal + P, resiembra de Brachiaria con un cultivo de arroz/maíz/sorgo que pague la mayor parte, y suma una leguminosa.",
+      "dairy": "",
+      "broker": "Tierra con pasto agotado es más barata por ha, pero recuperarla cuesta ~US$90–490/ha (precios 1996) — inclúyelo en el precio.",
+      "msc": "Un año, un módulo de 5 ha por tratamiento (sin repeticiones), precios 1995–96."
+     },
+     "links": [
+      "Coincide con Euclides 1997 (cal + P en renovación del Cerrado: 565 vs 395 kg PV/ha) y con la mejor respuesta de 'suelos': la ganancia viene de más animales por ha, no de más por animal; suma el lado del costo (el cultivo paga la renovación)."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto bajó el costo por arroba del pasto degradado al mejor sistema recuperado?",
+       "options": [
+        "~5%",
+        "~38%",
+        "~80%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué hizo más barato el sistema arroz + Brachiaria + leguminosa?",
+       "options": [
+        "La venta del arroz pagó casi toda la renovación de US$393/ha",
+        "No se usó cal",
+        "Tenía menos animales"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿De dónde sale la carne extra por hectárea?",
+       "options": [
+        "Sobre todo de más cabezas por hectárea",
+        "Sobre todo de animales más pesados",
+        "De una raza nueva"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Renovar Brachiaria degradada: cal 2–3 t/ha + NPK + micronutrientes, resembrar con arroz/maíz (+ leguminosa)",
+      "result": "Canal 387 → 610–699 kg/ha/año; cabezas/ha 2,1 → 3,8–4,9; costo/@ US$23,6 → 14,5–17,2 (−27 a −38%)",
+      "cost": "Formación US$94–487/ha (1996); neto del cultivo US$18–248/ha; B/C 1,04–1,24 desde el año 2",
+      "confidence": "media-baja — 1 año, módulos de 5 ha sin repeticiones, una finca, precios 1996"
+     },
+     "nicaragua": {
+      "why": "Suelos ácidos y gastados y pastos viejos son comunes en las dos fincas. La Cruz (húmeda): cal + P + leguminosa probablemente paga más rápido. Aposentillo: hazlo con las primeras lluvias, con sorgo/maíz que pague la cuenta; primero el análisis de suelo."
+     },
+     "caveat": "Un año, un módulo de 5 ha sin repetición por sistema, suelo arenoso, precios 1996 — no prueba que la ganancia dure, y el repago depende de un arroz que necesita maquinaria, precios y tierra que quizá no tienes (encharcamiento en La Cruz).",
+     "trial": "Un potrero degradado de La Cruz partido en dos: mitad cal + P (según análisis) resembrada con arroz/maíz + Brachiaria + leguminosa, mitad igual; días-cabeza y peso de testigos por un año; costo total ÷ kg extra."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, no Pacífico seco da Costa Rica ~2,7 kg MS de silagem por vaca/dia mantiveram o leite em 3,6 em vez de 1,5 L (+2,1 L) por US$0,33/vaca/dia — cerca de US$0,16 por litro extra, feito para a seca de Aposentillo. Além disso: um ensaio randomizado na Namíbia viu que rotacionar sem controlar a lotação somou zero quilo a ~US$12.500 por produtor, e renovar uma Brachiaria de 20 anos (com arroz pagando a conta) cortou 38% do custo por arroba.",
+   "prep": [
+    {
+     "topic": "Flórida (4) — suplementação o ano todo vs sazonal em vacas cruza Brahman: compensa? (EN)",
+     "why": "Flórida segue com só 4 papers; rebanhos cruza Brahman em subtrópico úmido se parecem com La Cruz.",
+     "found": "Candidato achado por busca (não aberto): relatório de Moriel (UF/IFAS) 'Does year-round supplementation of cows pay off'.",
+     "next": "Guardar % prenhez, peso à desmama, kg e custo de suplemento por vaca, retorno líquido."
+    },
+    {
+     "topic": "Texas (4) — vacas F1 filhas de Brahman, Boran e Tuli: reprodução, peso à desmama e longevidade (EN)",
+     "why": "Texas segue com só 4 papers; R valoriza decisões de genética que pode aplicar (qual vaca F1).",
+     "found": "Candidato achado por busca (não aberto): tese da Texas A&M sobre vacas F1 de Brahman, Boran e Tuli.",
+     "next": "Guardar % parição, kg desmamados por vaca exposta, sobrevivência/longevidade por raça do pai."
+    },
+    {
+     "topic": "Montana (3) — recria de novilhas de reposição: custo de alimento vs prenhez, baixo vs alto insumo (EN) — transferido",
+     "why": "Montana segue com só 3 papers; o PDF candidato de hoje era outra tese (Hubbard 2017, monensina vs propionato, sem custos).",
+     "found": "Registro da tese de Fogle 1978 (MSU) sem link para o PDF; candidatos de extensão encontrados.",
+     "next": "Guardar % do peso adulto alvo, % prenhez, custo de recria por novilha prenhe."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "Levantamento com 9 produtores de leite/dupla aptidão do Pacífico da Costa Rica (7 com silagem, 2 com feno) no fim da seca de 2005, feito por extensionistas da CORFOGA. As fazendas com silagem davam 7,6 kg frescos (2,7 kg MS) por vaca/dia; os produtores disseram que sem ela o leite cairia de 3,6 para 1,5 L/vaca/dia (+2,1 L). Feno (dados de leite de um produtor): 4,4 kg MS/dia, 3,0 → 4,5 L. A silagem custou ~US$46/t fresca (US$130/t MS), o feno US$39/t (US$44/t MS); custo de alimentação US$0,33 (silagem) e US$0,19 (feno) por vaca/dia; leite pago a US$0,24/L; benefício líquido US$0,20 e US$0,17 por vaca/dia, ~US$512/fazenda/ano com silagem. Os litros 'sem' são estimativas dos produtores, não medidos.",
+     "simple": "No Pacífico seco da Costa Rica, ~2,7 kg de matéria seca de silagem por vaca/dia mantiveram ~2 litros a mais no balde (1,5 → 3,6 L). Custou US$0,33/vaca/dia e deixou ~US$0,20/vaca/dia de lucro com leite a US$0,24/L. O feno fez algo parecido, mais barato.",
+     "analogy": "Como uma caixa d'água para abril: pequena, barata por dia, mas é o que mantém a torneira aberta quando o rio seca.",
+     "chart": {
+      "title": "Leite por vaca no fim da seca, com vs sem forragem conservada (L/dia)",
+      "labels": [
+       "Fazendas silagem – sem",
+       "Fazendas silagem – com silagem",
+       "Fazenda feno – sem",
+       "Fazenda feno – com feno"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: orce ~2,7 kg MS de silagem (≈7–8 kg frescos) por vaca em lactação/dia por ~150 dias secos ≈ 1,1–1,2 t frescas por vaca; La Cruz precisa menos.",
+      "dairy": "A silagem de seca é o que evita que o fornecimento à futura planta despenque fev–mai; custo por litro extra ~US$0,16 (estimativa: 0,33 ÷ 2,1).",
+      "broker": "",
+      "msc": "Levantamento, 5 fazendas com dados de leite, 'sem' estimado pelos produtores → evidência D."
+     },
+     "links": [
+      "Concorda com Sánchez Sarmiento 2010 (mesma região de Esparza: bancos forrageiros pagam frente ao concentrado) e com Alves 2017: a silagem só paga se as t/ha forem altas e o US$/t baixo."
+     ],
+     "quiz": [
+      {
+       "q": "Quantos litros extras por vaca/dia a silagem manteve no fim da seca?",
+       "options": [
+        "~0,5 L",
+        "~2,1 L",
+        "~6 L"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Com US$0,33/vaca/dia de silagem e ~2,1 litros extras, qual o custo aproximado por litro extra?",
+       "options": [
+        "~US$0,05",
+        "~US$0,16",
+        "~US$0,50"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Qual fazenda ganha mais com isso?",
+       "options": [
+        "Aposentillo (seca longa do Pacífico)",
+        "La Cruz (Caribe úmido)",
+        "As duas igual"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "2,7 kg MS de silagem/vaca/dia (7,6 kg frescos) no fim da seca",
+      "result": "+2,1 L leite/vaca/dia (1,5 → 3,6 L); líquido +US$0,20/vaca/dia ≈ US$512/fazenda/ano",
+      "cost": "US$0,33/vaca/dia; silagem US$46/t fresca (US$130/t MS); feno US$0,19/vaca/dia",
+      "confidence": "baixa — levantamento de 9 fazendas, leite de 5 com silagem + 1 com feno, 'sem' = estimativa do produtor"
+     },
+     "nicaragua": {
+      "why": "Mesmo trópico seco do Pacífico que Aposentillo (Esparza/Nicoya ≈ Chinandega). Faça silagem nas chuvas e dê às vacas em lactação fev–mai; La Cruz tem pasto quase o ano todo, menos prioridade."
+     },
+     "caveat": "Os litros 'sem silagem' são palpites dos produtores (sem controle medido), o feno se apoia em 1–2 fazendas, e custos/preços de 2005 — o +2,1 L provavelmente está inflado; decide o seu próprio custo por t de silagem.",
+     "trial": "Aposentillo fev–abr: 10 vacas em lactação com ~7–8 kg frescos de silagem/dia vs 10 no manejo de sempre; litros diários; custo real por t da sua silagem → custo por litro extra vs preço do leite."
+    },
+    {
+     "finding": "Ensaio randomizado: 38 áreas de pastagem do norte da Namíbia (19 tratadas, 19 controle) receberam em 2010–2014 um programa de pastejo rotacionado planejado com rebanhos combinados, mais touros, vacinação, apoio à venda e melhoria de aguadas (84 locais). Os pastores adotaram (pastejo planejado +28 pontos sobre 22% do controle; rebanhos combinados +34 pontos sobre 38%). Mas ~20.000 bovinos pesados depois não mostraram efeito significativo na produtividade do rebanho nem na renda das famílias. A pastagem piorou: locais muito pastejados +12 pontos nas chuvas (controle 13%) e +10 na seca (controle 46%); solo protegido −4 pontos (controle 81%). O relatório do MCC dá custo de ~US$12.500 por participante e taxa de retorno de −4,7%.",
+     "simple": "A Namíbia sorteou 19 comunidades para um programa de pastejo rotacionado com rebanhos juntos e 19 sem nada. Os pastores seguiram, mas peso do gado e renda não mudaram, e a terra ficou mais superpastejada (+10–12 pontos). Custo ~US$12.500 por produtor.",
+     "analogy": "Como pagar um plano de treino para o time inteiro da vila: todos vêm treinar, mas se ninguém tira jogadores do campo, o gramado continua pisoteado.",
+     "chart": {
+      "title": "Locais de pastagem muito pastejados: controle vs programa de pastejo rotacionado (%)",
+      "labels": [
+       "Chuvas – controle",
+       "Chuvas – programa",
+       "Seca – controle",
+       "Seca – programa"
+      ]
+     },
+     "apply": {
+      "finca": "Rotação de piquetes sem ajustar lotação e descanso ao crescimento do capim não soma quilos sozinha: conte animais vs forragem (orçamento de pasto) antes de comprar cerca.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Ensaio randomizado por conglomerados, n grande, 2+ anos após o fim do programa; terra comunal, não fazenda privada."
+     },
+     "links": [
+      "Choca com Lenzi 2009 (PRV +19% ganho/ha no Brasil, 120 d, sem repetições) — este ensaio randomizado é evidência bem mais forte de que o rótulo 'rotação' sozinho não entrega; concorda com Briske 2008 (revisão de pastagens) e com Soares 2005 (a oferta de forragem, não o sistema, manda no ganho)."
+     ],
+     "quiz": [
+      {
+       "q": "O que aconteceu com a produtividade do gado no ensaio de pastejo rotacionado da Namíbia?",
+       "options": [
+        "+20% de peso",
+        "Sem mudança significativa",
+        "−30% de peso"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Quanto custou o programa por participante, aproximadamente?",
+       "options": [
+        "US$125",
+        "US$1.250",
+        "US$12.500"
+       ],
+       "a": 2
+      },
+      {
+       "q": "Antes de cercar piquetes para rotacionar em La Cruz, o que você deve acertar primeiro?",
+       "options": [
+        "Lotação vs pasto disponível",
+        "Pintar as porteiras",
+        "Comprar outra raça"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Pastejo rotacionado planejado + rebanhos combinados + capacitação + aguadas melhoradas (4–5 anos)",
+      "result": "Produtividade do gado: sem efeito significativo; renda familiar: sem efeito; locais muito pastejados +10 a +12 pontos",
+      "cost": "~US$12.500 por participante (programa de US$12 mi); TIR −4,7% vs 8,7% esperada",
+      "confidence": "alta para 'sem efeito' — randomizado, 38 áreas, ~20.000 bovinos pesados; terra comunal limita a transferência"
+     },
+     "nicaragua": {
+      "why": "Não é um veredito contra a rotação numa fazenda privada onde você controla a lotação — mostra que rotacionar sem controlar lotação nem medir pasto não faz nada. Em Aposentillo (seco, como a Namíbia) defina a lotação pelo pasto primeiro; em La Cruz a rotação paga só se a lotação subir com pasto medido."
+     },
+     "caveat": "O ensaio testou um pacote de ONG em terra comunal sem cercas; 'rotacionar sem controlar lotação não soma nada' é inferência nossa — nunca isolou lotação nem medição de pasto em piquete privado melhorado.",
+     "trial": "Antes de qualquer cerca nova de PRV: corte 10 quadros por piquete, defina animais por kg MS disponível e compare um bloco rotacionado vs um contínuo com a mesma lotação por um ano (pesar a cada 60 d)."
+    },
+    {
+     "finding": "Num solo de Cerrado muito arenoso e ácido, seis módulos de 5 ha em pastejo rotacionado foram comparados por um ano (nov 1995–nov 1996) com garrotes Nelore e Nelore×Blond: Brachiaria brizantha restabelecida com milho ou arroz (Sistema Barreirão, calcário 2–3 t/ha + NPK), arroz + brizantha + Calopogônio, renovação convencional (1,4 t de calcário + 165 kg de superfosfato), vs duas pastagens degradadas de ~20 anos. Os módulos renovados suportaram 3,8–4,9 vs 2,1–2,4 cabeças/ha e produziram 610–699 vs 375–387 kg de carcaça/ha/ano. O custo por arroba de carcaça caiu de US$23,6–24,3 (degradadas) para US$14,5–17,2; arroz + brizantha + leguminosa foi o mais barato (US$14,51/@), custou US$393/ha para formar mas só ~US$18/ha após vender o arroz, e teve o melhor retorno (B/C 1,24); as degradadas deram prejuízo (B/C ~0,75).",
+     "simple": "Recuperar uma pastagem de Brachiaria degradada de 20 anos (calcário + adubo, de preferência com uma lavoura de arroz e uma leguminosa pagando a conta) quase dobrou cabeças e carcaça por hectare (387 → 674 kg) e cortou ~38% do custo por arroba (US$23,6 → 14,5).",
+     "analogy": "Como retificar um motor cansado com o dinheiro de uma boa safra: a lavoura paga o mecânico, o gado fica com o motor.",
+     "chart": {
+      "title": "Custo por arroba de carcaça por sistema de pastagem (US$/@, 1996)",
+      "labels": [
+       "Milho + brizantha",
+       "Arroz + brizantha",
+       "Arroz + brizantha + leguminosa",
+       "Renovação convencional",
+       "Humidícola degradada",
+       "Mista degradada"
+      ]
+     },
+     "apply": {
+      "finca": "Piquetes degradados em La Cruz/Aposentillo: análise de solo, calcário + P, ressemear Brachiaria com arroz/milho/sorgo pagando a maior parte, e somar uma leguminosa.",
+      "dairy": "",
+      "broker": "Terra com pasto degradado é mais barata por ha, mas recuperar custa ~US$90–490/ha (preços de 1996) — coloque no preço.",
+      "msc": "Um ano, um módulo de 5 ha por tratamento (sem repetições), preços 1995–96."
+     },
+     "links": [
+      "Concorda com Euclides 1997 (calcário + P na renovação do Cerrado: 565 vs 395 kg PV/ha) e com a melhor resposta de 'solos': o ganho vem de mais animais por ha, não de mais por animal; acrescenta o lado do custo (a lavoura paga a renovação)."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto caiu o custo por arroba da pastagem degradada para o melhor sistema recuperado?",
+       "options": [
+        "~5%",
+        "~38%",
+        "~80%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O que tornou o sistema arroz + Brachiaria + leguminosa o mais barato?",
+       "options": [
+        "A venda do arroz pagou quase toda a renovação de US$393/ha",
+        "Não usou calcário",
+        "Tinha menos animais"
+       ],
+       "a": 0
+      },
+      {
+       "q": "De onde vem a carne extra por hectare?",
+       "options": [
+        "Principalmente de mais cabeças por hectare",
+        "Principalmente de animais mais pesados",
+        "De uma raça nova"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Renovar Brachiaria degradada: calcário 2–3 t/ha + NPK + micronutrientes, ressemear com arroz/milho (+ leguminosa)",
+      "result": "Carcaça 387 → 610–699 kg/ha/ano; cabeças/ha 2,1 → 3,8–4,9; custo/@ US$23,6 → 14,5–17,2 (−27 a −38%)",
+      "cost": "Formação US$94–487/ha (1996); líquido da lavoura US$18–248/ha; B/C 1,04–1,24 a partir do ano 2",
+      "confidence": "média-baixa — 1 ano, módulos de 5 ha sem repetição, uma fazenda, preços 1996"
+     },
+     "nicaragua": {
+      "why": "Solos ácidos e cansados e pastos velhos são comuns nas duas fazendas. La Cruz (úmida): calcário + P + leguminosa provavelmente paga mais rápido. Aposentillo: faça com as primeiras chuvas, com sorgo/milho pagando a conta; primeiro a análise de solo."
+     },
+     "caveat": "Um ano, um módulo de 5 ha sem repetição por sistema, solo arenoso, preços 1996 — sem prova de que o ganho dura, e o retorno depende de um arroz que exige máquinas, preço e terra que talvez você não tenha (encharcamento em La Cruz).",
+     "trial": "Um piquete degradado de La Cruz dividido em dois: metade calcário + P (pela análise) ressemeada com arroz/milho + Brachiaria + leguminosa, metade como está; dias-cabeça e peso de testadores por um ano; custo total ÷ kg extra."
+    }
+   ]
+  }
+ }
+}
