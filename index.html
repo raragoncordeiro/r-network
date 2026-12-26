@@ -385,6 +385,8 @@ body:not(.tbot) #tbotApp{display:none!important}
 .hu-tog{font:700 11px system-ui;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:5px 12px}.hu-tog.on{background:#22c55e;color:#04210f;border-color:#22c55e}
 .hu-st{font-size:11px;margin:6px 0 4px}.hu-t td,.hu-t th{font-size:11px}.hu-sp{display:flex;align-items:center;gap:8px;margin-top:4px}.hu-sp .tb-mu{font-size:10px}.hu-live{font-size:11px;margin-top:4px}
 .hu-ck{display:grid;grid-template-columns:22px 70px 1fr;gap:6px;align-items:center;font-size:11px;padding:3px 0;border-bottom:1px solid var(--line)}.hu-ck small{color:var(--mut)}
+.pa-row{display:grid;grid-template-columns:1.4fr 1fr auto;gap:6px;align-items:center;font-size:11px;margin:4px 0}.pa-bar{position:relative;height:10px;background:var(--line);border-radius:3px}
+.pa-bar i{position:absolute;top:0;bottom:0;border-radius:3px}.pa-bar i.up{background:#22c55e}.pa-bar i.dn{background:#ef4444}
 .gk-sk{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}.gk-sk button{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:3px 10px}.gk-sk button.on{background:#22c55e;color:#04210f;border-color:#22c55e;font-weight:700}
 .gk{background:linear-gradient(180deg,#f4faf6,#eaf3ee);border:1px solid #d7e6dd;border-radius:18px;padding:10px;color:#0f172a;font-family:ui-monospace,Menlo,monospace}
 .gk .up{color:#16a34a!important}.gk .dn{color:#dc2626!important}.gk .tb-up{color:#16a34a!important}.gk .tb-dn{color:#dc2626!important}
@@ -1133,7 +1135,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-25-7';
+  const APP_VER = '2026-12-25-8';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -6093,6 +6095,9 @@ const SETG = [
     ['hunters.capital_pct', 'Capital por cazador (%)', ''], ['hunters.risk_pct', 'Riesgo por trade (% del capital)', ''], ['hunters.max_positions', 'Máx. posiciones por cazador', ''],
     ['hunters.min_votes', 'Votos mínimos de los checkers (de 5)', ''], ['hunters.on_momentum', '🚀 Momentum', ''], ['hunters.on_vwap', '🧲 Reversión a VWAP', ''], ['hunters.on_gap', '🌅 Gap de apertura', ''],
     ['hunters.on_orb', '📦 Ruptura de rango', ''], ['hunters.on_leader', '💪 Líder', ''], ['hunters.on_pullback', '🔁 Retroceso en tendencia', '']]],
+  ['💲 Órdenes', [['orders.limit_entries', 'Entradas con orden límite al medio', 'Más barato que a mercado; re-precia 2 veces y no persigue'], ['orders.limit_exits', 'Salidas con orden límite', 'Si no llena en ~12 s sale a mercado']]],
+  ['🔻 Puts 2.0', [['puts.structure', 'Estructura (auto/spread/single)', 'auto = la elige el test honesto'], ['puts.entry_mode', 'Entrada (bounce/break)', ''], ['puts.short_delta', 'Delta del put vendido (spread)', ''],
+    ['puts.max_spread_pct', 'Máx. bid/ask del put (%)', ''], ['puts.fail_days', 'Días para declarar señal fallida', ''], ['puts.from_hunters', 'Recibir cortos de los cazadores', ''], ['puts.auto_verdict', 'Solo si pasa el test', '']]],
   ['🧠 Cerebro', [['brain.enabled', 'Cerebro activado', 'Regresión logística + valor esperado después de costos'], ['brain.mode', 'Cómo decide', ''],
     ['brain.min_ev', 'EV mínimo (ATR)', 'Ganancia esperada mínima después de costos'], ['brain.target_accept', 'Señales aceptadas (objetivo)', 'Umbral adaptativo: % de señales que deja pasar'],
     ['brain.eta', 'Velocidad del umbral', ''], ['brain.kelly', 'Tamaño por Kelly', 'f = k·μ/σ²'], ['brain.kelly_frac', 'Fracción de Kelly', '0.5 = medio Kelly']]],
@@ -6359,18 +6364,33 @@ function tabPuts(){
   if (P.error || !P.params) return `<div class="tb-alert" data-notr>${esc(P.error || '')} ${T3('Actualiza el servidor (rbot-intraday v7) para usar puts.', 'Update the server (rbot-intraday v7) to use puts.', 'Atualize o servidor (rbot-intraday v7) para usar puts.')}</div>`;
   const on = P.params.enabled, B = P.backtest, lvl = P.options_level;
   let h = `<div class="tb-card" data-notr><h3>🔻 Puts <span class="tb-badge">${T3('solo puts · cero calls', 'puts only · zero calls', 'só puts · zero calls')}</span></h3>
-    <div class="tb-mu">${T3('Cuando una acción está en tendencia bajista confirmada, el bot compra un put (21–45 días, delta ~0.40). Lo máximo que puede perder un trade es la prima, y el stop lo corta a la mitad.',
-      'When a stock is in a confirmed downtrend, the bot buys a put (21–45 days, delta ~0.40). The most a trade can lose is the premium, and the stop cuts that in half.',
-      'Quando uma ação está em tendência de baixa confirmada, o bot compra um put (21–45 dias, delta ~0.40). O máximo que um trade pode perder é o prêmio, e o stop corta pela metade.')}</div>
+    <div class="tb-mu">${T3('Apuesta bajista con riesgo limitado: cuando una acción está en tendencia bajista (o un cazador quiere venderla en corto y no se puede), compra un put spread o un put. Lo máximo que puede perder es lo que paga.', 'Bearish bet with capped risk: when a stock is in a downtrend (or a hunter wants to short it and can\u2019t), it buys a put spread or a put. The most it can lose is what it pays.', 'Aposta de baixa com risco limitado: compra um put spread ou um put. O máximo que pode perder é o que paga.')}</div>
     <div class="tb-rd-all ${on ? 'ok' : 'no'}">${on ? T3('🟢 Activado', '🟢 On', '🟢 Ativado') : T3('⚪ Apagado', '⚪ Off', '⚪ Desligado')}</div>
     ${lvl && lvl.trading != null && lvl.trading < 2 ? `<div class="tb-alert">${T3('Tu cuenta tiene nivel de opciones', 'Your account options level is', 'Sua conta tem nível de opções')} ${lvl.trading}: ${T3('necesita 2+ para comprar puts.', 'needs 2+ to buy puts.', 'precisa 2+ para comprar puts.')}</div>` : ''}
     <button class="${on ? 'tb-no' : 'tb-yes'}" id="tbPutsTog" style="width:100%;padding:11px;border-radius:10px;border:none;font-weight:700">${on ? T3('Apagar puts', 'Turn puts off', 'Desligar puts') : T3('Activar puts', 'Turn puts on', 'Ativar puts')}</button>
     ${!on && !(B && B.status === 'done') ? `<div class="tb-mu" style="margin-top:6px">${T3('Recomendado: corre primero el backtest de abajo.', 'Recommended: run the backtest below first.', 'Recomendado: rode primeiro o backtest abaixo.')}</div>` : ''}</div>`;
+  // 🔻 Puts 2.0 panel
+  { const pp = P.params, VA = (B && B.variants) || null, A = P.attr || {}, iv = P.iv_days || {};
+    const VN = {v1_old: T3('Reglas viejas (put solo, ruptura)', 'Old rules (single put, breakdown)', 'Regras antigas'), v2_single: T3('2.0 · put solo', '2.0 · single put', '2.0 · put único'), v2_spread: T3('2.0 · put spread', '2.0 · put spread', '2.0 · put spread')};
+    h += `<div class="tb-card" data-notr><h3>🔻 Puts 2.0</h3>
+      <div class="rr-tiles dk-tiles"><div class="dk-tile"><small>${T3('Estructura', 'Structure', 'Estrutura')}</small><b>${esc(pp.structure || 'single')}</b><em>${pp.structure === 'auto' ? T3('decide el test', 'the test decides', 'o teste decide') : ''}</em></div>
+        <div class="dk-tile"><small>${T3('Entrada', 'Entry', 'Entrada')}</small><b>${esc(pp.entry_mode || 'break')}</b><em>${pp.entry_mode === 'bounce' ? T3('rebote fallido', 'failed bounce', 'repique falho') : T3('ruptura', 'breakdown', 'rompimento')}</em></div>
+        <div class="dk-tile"><small>${T3('Historial de IV', 'IV history', 'Histórico de IV')}</small><b>${iv.n || 0}d</b><em>${iv.rows || 0} ${T3('lecturas', 'readings', 'leituras')}</em></div></div>
+      <div class="tb-mu" style="margin:6px 0">${T3('Spread = compra un put y vende uno más barato abajo (mismo vencimiento): riesgo limitado a lo que pagas, ~40–60% más barato. Órdenes límite al medio. Ventana 10:00–15:30. Sale a +', 'Spread = buy a put and sell a cheaper one below (same expiry): risk capped at what you pay, ~40–60% cheaper. Limit orders at the mid. Window 10:00–15:30. Exits at +', 'Spread = compra um put e vende um mais barato abaixo.')}${pp.target_pct}% / −${pp.stop_pct}% · ${T3('señal fallida en', 'failed signal after', 'sinal falho em')} ${pp.fail_days} ${T3('días', 'days', 'dias')} · ${pp.exit_dte} ${T3('días antes de vencer', 'days before expiry', 'dias antes do vencimento')}.</div>
+      ${P.spreads_unavailable ? `<div class="tb-alert">⚠️ ${T3('Alpaca rechazó un spread (¿nivel de opciones < 3?): ', 'Alpaca rejected a spread (options level < 3?): ', 'Alpaca rejeitou um spread: ')}${esc(P.spreads_unavailable.error || '')}</div>` : ''}
+      ${VA ? `<div class="tb-sub">🧪 ${T3('Test honesto', 'Honest test', 'Teste honesto')} · ${T3('juzgado desde', 'judged from', 'julgado desde')} ${esc(B.split || '')}</div>
+        <table class="tb-t hu-t"><tr><th></th><th>${T3('Búsqueda', 'Search', 'Busca')}</th><th>${T3('Test (no visto)', 'Test (unseen)', 'Teste')}</th><th>Win</th></tr>
+        ${Object.entries(VA).map(([k, v]) => `<tr><td>${k === B.best ? '⭐ ' : ''}${esc(VN[k] || k)}</td><td class="${cls(v.search_net)}">${usd(v.search_net)} <small class="tb-mu">${v.search_n}</small></td><td class="${cls(v.test_net)}"><b>${usd(v.test_net)}</b> <small class="tb-mu">${v.test_n}</small></td><td>${v.test_win}%</td></tr>`).join('')}</table>
+        <div class="tb-rd-all ${B.passed ? 'ok' : 'no'}">${B.passed ? '🟢 ' + T3('Pasó: opera con', 'Passed: trading with', 'Aprovado: opera com') + ' ' + esc(VN[B.best] || B.best) : '🔒 ' + esc(B.why || '') + ' — ' + T3('no abre puts nuevos', 'opens no new puts', 'não abre puts novos')}</div>`
+        : `<div class="tb-mu">⏳ ${T3('El test de Puts 2.0 corre solo después de instalar (≈5–15 min). Hasta que pase, no abre puts nuevos.', 'The Puts 2.0 test runs by itself after installing (≈5–15 min). Until it passes, no new puts are opened.', 'O teste roda sozinho após instalar.')}</div>`}
+      ${(A.direction || A.time_vol || A.costs) ? `<div class="tb-sub">💸 ${T3('¿De dónde viene el P&L? (trades cerrados)', 'Where does the P&L come from? (closed trades)', 'De onde vem o P&L?')}</div>
+        ${[['🎯 ' + T3('Dirección (la acción se movió)', 'Direction (the stock moved)', 'Direção'), A.direction], ['⏳ ' + T3('Tiempo + volatilidad', 'Time + volatility', 'Tempo + volatilidade'), A.time_vol], ['💵 ' + T3('Costos (comisiones + spread)', 'Costs (fees + spread)', 'Custos'), -A.costs]].map(([l, v]) => { const mx = Math.max(Math.abs(A.direction || 0), Math.abs(A.time_vol || 0), Math.abs(A.costs || 0), 1);
+          return `<div class="pa-row"><span>${l}</span><div class="pa-bar"><i class="${v >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(v) / mx)}%;${v >= 0 ? 'left:50%' : 'right:50%'}"></i></div><b class="${cls(v)}">${usd(v)}</b></div>`; }).join('')}` : ''}</div>`; }
   // open positions
   const O = P.open || [];
   h += `<div class="tb-card" data-notr><h3>📂 ${T3('Puts abiertos', 'Open puts', 'Puts abertos')} (${O.length})</h3>`;
   h += O.length ? `<table class="tb-t"><tr><th></th><th>${T3('Strike/Vence', 'Strike/Exp', 'Strike/Venc')}</th><th>${T3('Entrada', 'Entry', 'Entrada')}</th><th>${T3('Ahora', 'Now', 'Agora')}</th><th>P&L</th></tr>${O.map(r =>
-    `<tr><td><b>${esc(r.underlying)}</b><br><small class="tb-mu">${r.qty}x ${r.status === 'pending' ? '⏳' : ''}</small></td><td>$${num(r.strike, 0)}<br><small class="tb-mu">${esc((r.expiration || '').slice(5))}</small></td>
+    `<tr><td><b>${esc(r.underlying)}</b><br><small class="tb-mu">${r.qty}x ${r.status === 'pending' ? '⏳' : ''}${r.structure === 'spread' ? ' spread' : ''}</small></td><td>$${num(r.strike, 0)}${r.short_strike ? '/' + num(r.short_strike, 0) : ''}<br><small class="tb-mu">${esc((r.expiration || '').slice(5))}</small></td>
      <td>${r.entry_price != null ? '$' + num(r.entry_price) : '—'}<br><small class="tb-mu">SL ${r.stop != null ? num(r.stop) : '—'} · TP ${r.target != null ? num(r.target) : '—'}</small></td>
      <td>${r.last_price != null ? '$' + num(r.last_price) : '—'}</td><td class="${cls(r.unrealized)}">${usd(r.unrealized)}${r.status === 'open' ? `<br><button class="tb-sell sm" data-sellput="${r.id}" data-lab="${esc(r.underlying)} $${num(r.strike, 0)}">🖐</button>` : ''}</td></tr>`).join('')}</table>` : `<div class="tb-mu">${T3('Ninguno.', 'None.', 'Nenhum.')}</div>`;
   const st = P.stats || {};
@@ -6793,11 +6813,12 @@ const ORIG = {'strategy.ema_fast': 12, 'strategy.ema_slow': 48, 'strategy.trend_
   'schedule.hold_overnight': false, 'schedule.max_hold_days': 5,
   'swing.enabled': false, 'swing.capital_pct': 50.0, 'swing.max_positions': 20, 'swing.position_pct': 5.0, 'swing.pullback': true, 'swing.breakout': true, 'swing.momentum': false,
   'swing.pb_rsi_entry': 10.0, 'swing.pb_max_hold': 10, 'swing.pb_stop_pct': 8.0, 'swing.bo_n_high': 50, 'swing.bo_trail_atr': 3.0, 'swing.bo_max_hold': 60, 'swing.mo_top_n': 10,
+  'orders.limit_entries': true, 'orders.limit_exits': true, 'puts.structure': 'auto', 'puts.entry_mode': 'bounce', 'puts.short_delta': 0.15, 'puts.max_spread_pct': 5.0, 'puts.fail_days': 3, 'puts.from_hunters': true, 'puts.auto_verdict': true,
   'hunters.enabled': true, 'hunters.auto_verdict': true, 'hunters.capital_pct': 12.0, 'hunters.risk_pct': 0.25, 'hunters.max_positions': 4, 'hunters.min_votes': 4,
   'hunters.on_momentum': true, 'hunters.on_vwap': true, 'hunters.on_gap': true, 'hunters.on_orb': true, 'hunters.on_leader': true, 'hunters.on_pullback': true,
   'brain.enabled': false, 'brain.mode': 'filter', 'brain.min_ev': 0.0, 'brain.target_accept': 0.25, 'brain.eta': 0.02, 'brain.kelly': true, 'brain.kelly_frac': 0.5,
-  'puts.enabled': false, 'puts.risk_pct': 0.5, 'puts.max_positions': 5, 'puts.max_total_pct': 3.0, 'puts.target_delta': 0.4, 'puts.dte_min': 21, 'puts.dte_max': 45,
-  'puts.stop_pct': 50.0, 'puts.target_pct': 100.0, 'puts.exit_dte': 7, 'puts.max_hold_days': 15, 'puts.rsi_min': 30.0, 'puts.market_filter': true,
+  'puts.enabled': false, 'puts.risk_pct': 0.5, 'puts.max_positions': 5, 'puts.max_total_pct': 3.0, 'puts.target_delta': 0.4, 'puts.dte_min': 28, 'puts.dte_max': 50,
+  'puts.stop_pct': 50.0, 'puts.target_pct': 60.0, 'puts.exit_dte': 14, 'puts.max_hold_days': 10, 'puts.rsi_min': 30.0, 'puts.market_filter': true,
   'universe.mode': 'blue', 'universe.min_beta': 1.3, 'universe.min_dollar_vol_m': 150.0, 'universe.min_price': 10.0, 'universe.max_risky': 20,
   'universe.include_ndx': true, 'universe.include_r2k': true};
 function resetOrig(){
