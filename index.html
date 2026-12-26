@@ -393,6 +393,13 @@ body:not(.tbot) #tbotApp{display:none!important}
 .rr-sw{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.rr-sw .hu-tog{padding:8px}
 .bs-hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}.bs-now{border-color:#22c55e}.bs-g{margin:4px 0}.bs-g small{display:block;font-size:10px;color:var(--mut);letter-spacing:.05em}
 .bs-r{display:grid;grid-template-columns:1.6fr .7fr .8fr;gap:6px;font-size:11.5px;padding:2px 0;border-bottom:1px solid var(--line)}.bs-r b{color:#22c55e}.bs-keep{font-size:10.5px;color:var(--mut);margin-top:6px}
+.rc-st{font:700 15px system-ui;margin:4px 0}.rc-st.up{color:#22c55e}.rc-st.dn{color:#ef4444}.rc-g{padding:8px 10px}
+.rc-row{display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.rc-row:last-child{border-bottom:0}
+.rc-row b{font-size:13.5px}.rc-row small{display:block;font-size:10.5px;color:var(--mut);margin-top:1px}.rc-row small.rc-need{color:#f59e0b}.rc-ic{font-size:20px;text-align:center}
+.rc-row.danger b{color:#f87171}.rc-row.warn b{color:#fb923c}
+.rc-sw{width:52px;height:30px;border-radius:999px;border:0;background:#3f3f46;position:relative;transition:background .2s}.rc-sw i{position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .2s}
+.rc-sw.on{background:#22c55e}.rc-sw.on i{left:25px}.rc-row.danger .rc-sw.on{background:#ef4444}.rc-row.warn .rc-sw.on{background:#f97316}.rc-sw:disabled{opacity:.35}
+.rc-panic{width:100%;padding:12px;border:0;border-radius:10px;background:#dc2626;color:#fff;font:800 14px system-ui}.rc-panic:disabled{opacity:.4}
 .gk-sk{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}.gk-sk button{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:3px 10px}.gk-sk button.on{background:#22c55e;color:#04210f;border-color:#22c55e;font-weight:700}
 .gk{background:linear-gradient(180deg,#f4faf6,#eaf3ee);border:1px solid #d7e6dd;border-radius:18px;padding:10px;color:#0f172a;font-family:ui-monospace,Menlo,monospace}
 .gk .up{color:#16a34a!important}.gk .dn{color:#dc2626!important}.gk .tb-up{color:#16a34a!important}.gk .tb-dn{color:#dc2626!important}
@@ -1141,7 +1148,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-26-3';
+  const APP_VER = '2026-12-26-4';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5693,6 +5700,7 @@ Object.assign(I18N_EXACT, {'Trading Economics en X · 3 gráficos míos cada dí
 Object.assign(I18N_EXACT, {'Cazadores':['Hunters','Caçadores']});
 Object.assign(I18N_EXACT, {'Mercado':['Market','Mercado']});
 Object.assign(I18N_EXACT, {'Mejores':['Best','Melhores']});
+Object.assign(I18N_EXACT, {'Control':['Control','Controle']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -6164,7 +6172,7 @@ async function loadSettings(){
   try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
     if (!r.ok) throw new Error(j.error || r.status); SETS = j.settings; PROFS = j.profiles || []; SETERR = null; }
   catch(e) { SETERR = e.message; }
-  if (tab === 'set' || tab === 'cfg' || tab === 'jr' || tab === 'best') render();
+  if (tab === 'set' || tab === 'cfg' || tab === 'jr' || tab === 'best' || tab === 'rc') render();
 }
 const T3 = (es, en, pt) => ({es, en, pt})[LG()] || es;
 const HELP3 = {'12 = 1 hora': ['12 = 1 hora', '12 = 1 hour', '12 = 1 hora'], '48 = 4 horas': ['48 = 4 horas', '48 = 4 hours', '48 = 4 horas']};
@@ -7694,6 +7702,62 @@ function bindBest(box){
   box.querySelectorAll('[data-btest]').forEach(b => b.onclick = () => testSet(bestSets()[+b.dataset.btest].diff));
   if (!SETS && !SETERR) loadSettings();
 }
+
+/* ===== 🎛️ Remote control: every feature ON/OFF in one place ===== */
+const RC = [
+  [T3('General', 'General', 'Geral'), [
+    ['control.pause_all', '⏸', T3('Pausar TODO (sin trades nuevos)', 'Pause EVERYTHING (no new trades)', 'Pausar TUDO'), T3('Las posiciones abiertas siguen con su stop y objetivo.', 'Open positions keep their stop and target.', 'As posições abertas mantêm stop e alvo.'), 25, 'danger']]],
+  [T3('Bots', 'Bots', 'Bots'), [
+    ['hunters.enabled', '🐙', T3('Cazadores', 'Hunters', 'Caçadores'), T3('7 estrategias que buscan sus propios trades.', '7 strategies that find their own trades.', '7 estratégias.'), 21],
+    ['puts.enabled', '🔻', 'Puts 2.0', T3('Apuestas bajistas con riesgo limitado (spreads).', 'Bearish bets with capped risk (spreads).', 'Apostas de baixa.'), 22],
+    ['swing.enabled', '🌊', 'Swing', T3('Mantiene acciones 2+ días.', 'Holds stocks 2+ days.', 'Mantém ações 2+ dias.'), 17],
+    ['schedule.hold_overnight', '🌙', T3('Dormir con posiciones (bot principal)', 'Hold overnight (main bot)', 'Dormir posicionado'), T3('Si está apagado, cierra todo antes de las 4 PM.', 'If off, it closes everything before 4 PM.', 'Se desligado, fecha tudo antes das 16h.'), 13]]],
+  [T3('Cerebro y supervisores', 'Brain and supervisors', 'Cérebro e supervisores'), [
+    ['brain.enabled', '🧠', 'Brain', T3('Probabilidad de ganar y valor esperado después de costos.', 'Win probability and expected value after costs.', 'Probabilidade de ganhar.'), 13],
+    ['supervisor.enabled', '🐙🧠', 'Octopus AI (Opus)', T3('Antes de abrir solo puede BAJAR el riesgo o evitar tickers. Necesita la llave de Anthropic.', 'Before the open it can only LOWER risk or avoid tickers. Needs the Anthropic key.', 'Só pode BAIXAR o risco.'), 24]]],
+  [T3('Modo', 'Mode', 'Modo'), [
+    ['hunters.aggressive', '🔥', T3('Modo agresivo', 'Aggressive mode', 'Modo agressivo'), T3('1% de riesgo por trade en vez de 0.25%. Ganas y pierdes más rápido. (No existe 20×: Alpaca no lo permite en acciones.)', '1% risk per trade instead of 0.25%. Win and lose faster. (There is no 20×: Alpaca doesn’t allow it on stocks.)', '1% de risco por trade.'), 23, 'warn'],
+    ['hunters.auto_verdict', '🔒', T3('Cazadores solo si pasan el test', 'Hunters only if they pass the test', 'Só se passarem no teste'), T3('Recomendado ON.', 'Recommended ON.', 'Recomendado ON.'), 21],
+    ['puts.auto_verdict', '🔒', T3('Puts solo si pasan el test', 'Puts only if they pass the test', 'Puts só se passarem'), T3('Recomendado ON.', 'Recommended ON.', 'Recomendado ON.'), 22]]],
+  [T3('Órdenes', 'Orders', 'Ordens'), [
+    ['orders.limit_entries', '💲', T3('Entradas con orden límite', 'Limit-order entries', 'Entradas com limite'), T3('Más barato que a mercado.', 'Cheaper than market orders.', 'Mais barato.'), 22],
+    ['orders.limit_exits', '💲', T3('Salidas con orden límite', 'Limit-order exits', 'Saídas com limite'), T3('Si no llena en ~12 s, sale a mercado.', 'If not filled in ~12 s, exits at market.', 'Se não preencher, sai a mercado.'), 22]]],
+  [T3('Cazadores uno por uno', 'Hunters one by one', 'Caçadores um a um'), [
+    ['hunters.on_momentum', '🚀', 'Momentum', '', 21], ['hunters.on_vwap', '🧲', 'VWAP', '', 21], ['hunters.on_gap', '🌅', 'Gap', '', 21], ['hunters.on_orb', '📦', T3('Ruptura de rango', 'Range breakout', 'Rompimento'), '', 21],
+    ['hunters.on_brk15', '⚡', T3('Ruptura 15 min', 'Breakout 15', 'Rompimento 15'), '', 23], ['hunters.on_leader', '💪', T3('Líder', 'Leader', 'Líder'), '', 21], ['hunters.on_pullback', '🔁', T3('Retroceso', 'Pullback', 'Recuo'), '', 21]]],
+];
+async function rcSet(k, v, item){
+  if (k === 'control.pause_all' && v && !confirm(T3('¿Pausar todo? No abre trades nuevos hasta que lo vuelvas a encender.', 'Pause everything? No new trades until you turn it back on.', 'Pausar tudo?'))) return;
+  if (k === 'hunters.aggressive' && v && !confirm(T3('¿Modo agresivo? 1% de riesgo por trade (4× más). Ganas y pierdes más rápido.', 'Aggressive mode? 1% risk per trade (4× more). You win and lose faster.', 'Modo agressivo?'))) return;
+  if (k.endsWith('auto_verdict') && !v && !confirm(T3('¿Dejar operar sin pasar el test? Puede perder más dinero (paper).', 'Let it trade without passing the test? It can lose more money (paper).', 'Operar sem passar no teste?'))) return;
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/settings?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({changes: {[k]: v}})});
+    const j = await r.json(); if (!j.ok) alert('❌ ' + (j.errors || []).join('\n')); SETS = null; HU = null; loadSettings(); load(); } catch(e) { alert(e.message); }
+}
+function tabRemote(){
+  if (!SETS && !SETERR) { loadSettings(); return '<div class="tb-mu" style="padding:30px;text-align:center">…</div>'; }
+  if (SETERR && !SETS) return `<div class="tb-alert" data-notr>${esc(SETERR)}</div>`;
+  const b = S.bot || {}, nOn = RC.flatMap(([, it]) => it).filter(([k]) => SETS[k] && SETS[k].value === true).length;
+  let h = `<div class="tb-card" data-notr><h3>🎛️ ${T3('Control remoto', 'Remote control', 'Controle remoto')}</h3>
+    <div class="rc-st ${b.remote_paused ? 'dn' : b.running ? 'up' : 'dn'}">${b.remote_paused ? '⏸ ' + T3('PAUSADO desde aquí', 'PAUSED from here', 'PAUSADO daqui') : b.running ? '🟢 ' + T3('Bot corriendo', 'Bot running', 'Bot rodando') : '🔴 ' + T3('Bot detenido', 'Bot stopped', 'Bot parado')}</div>
+    <div class="tb-mu">${T3('Toca un interruptor: el cambio llega al bot en el próximo ciclo (≤5 min). Todo es paper trading.', 'Tap a switch: the bot gets it on its next cycle (≤5 min). Everything is paper trading.', 'Toque um interruptor: chega no próximo ciclo.')}</div></div>`;
+  RC.forEach(([gn, items]) => {
+    h += `<div class="tb-card rc-g" data-notr><div class="tb-sub" style="margin-top:0">${gn}</div>` + items.map(([k, ic, lab, sub, ver, tone]) => {
+      const on = SETS[k] ? SETS[k].value === true : null;
+      return `<div class="rc-row ${tone || ''}"><span class="rc-ic">${ic}</span><div><b>${lab}</b>${sub ? `<small>${sub}</small>` : ''}${on === null ? `<small class="rc-need">${T3('Necesita rbot-intraday v', 'Needs rbot-intraday v', 'Precisa da v')}${ver}+ ${T3('en el servidor', 'on the server', 'no servidor')}</small>` : ''}</div>
+        <button class="rc-sw ${on ? 'on' : ''}" data-rck="${k}" ${on === null ? 'disabled' : ''} aria-label="${esc(lab)}"><i></i></button></div>`; }).join('') + '</div>';
+  });
+  const O = (S.positions || []).length;
+  h += `<div class="tb-card" data-notr><div class="tb-sub" style="margin-top:0">🚨 ${T3('Emergencia', 'Emergency', 'Emergência')}</div>
+    <button class="rc-panic" id="rcClose" ${O ? '' : 'disabled'}>🖐 ${T3('Vender TODO ahora', 'Sell EVERYTHING now', 'Vender TUDO agora')} (${O})</button>
+    <div class="tb-mu" style="margin-top:4px">${T3('Cierra todas las acciones y puts abiertos en ~10 s. No apaga el bot: usa ⏸ Pausar para eso.', 'Closes all open stocks and puts within ~10 s. It does not stop the bot: use ⏸ Pause for that.', 'Fecha tudo em ~10 s.')}</div></div>`;
+  h += `<div class="tb-mu" data-notr style="padding:0 6px">${nOn} ${T3('funciones encendidas. Los números finos (riesgo, stops, capital) siguen en ⚙️ Ajustes.', 'features on. Fine-tuning (risk, stops, capital) stays in ⚙️ Settings.', 'funções ligadas.')}</div>`;
+  return h;
+}
+function bindRemote(box){
+  box.querySelectorAll('[data-rck]').forEach(b => b.onclick = () => { const k = b.dataset.rck; rcSet(k, !(SETS[k] && SETS[k].value === true)); });
+  if ($('rcClose')) $('rcClose').onclick = () => sellReq({all: true}, T3('TODAS las posiciones', 'ALL positions', 'TODAS as posições'));
+}
 function tabReal(){
   const R = S.readiness;
   return `<div class="tb-card"><h3>💵 ¿Listo para dinero real?</h3>${R.items.map(x => `<div class="tb-rd ${x.ok ? 'ok' : 'no'}"><i>${x.ok ? '🟢' : '🔴'}</i><span>${esc(x.name)}</span><b>${esc(x.value == null ? '—' : typeof x.value === 'number' ? (Number.isInteger(x.value) || Math.abs(x.value) >= 100 ? Math.round(x.value).toLocaleString('en-US') : num(x.value)) : x.value)}</b></div>`).join('')}
@@ -7709,7 +7773,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['mkt', '🌎', 'Mercado'], ['hunt', '🐙', 'Cazadores'], ['swing', '🌊', 'Swing'], ['best', '🏆', 'Mejores'], ['jr', '📅', 'Diario'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
+  const TABS = [['rc', '🎛️', 'Control'], ['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['mkt', '🌎', 'Mercado'], ['hunt', '🐙', 'Cazadores'], ['swing', '🌊', 'Swing'], ['best', '🏆', 'Mejores'], ['jr', '📅', 'Diario'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -7724,7 +7788,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb2-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><span>${t[1]}</span>${t[2]}</button>`).join('')}</div>${tk}</div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'hunt' ? tabHunters() : tab === 'mkt' ? tabMarket() : tab === 'jr' ? tabJournal() : tab === 'best' ? tabBest() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rc' ? tabRemote() : tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'hunt' ? tabHunters() : tab === 'mkt' ? tabMarket() : tab === 'jr' ? tabJournal() : tab === 'best' ? tabBest() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
@@ -7737,6 +7801,7 @@ function render(){
   if (tab === 'fin') bindFin(box);
   if (tab === 'jr' && JR) bindJournal(box);
   if (tab === 'best' && JR) bindBest(box);
+  if (tab === 'rc' && SETS) bindRemote(box);
   if (tab === 'cfg' && SETS) bindConfigs(box);
   if (tab === 'swing' && S) bindSwing(box);
   if (tab === 'hunt' && HU) bindHunters(box);

@@ -455,3 +455,4 @@ Object.assign(I18N_EXACT, {'Trading Economics en X · 3 gráficos míos cada dí
 Object.assign(I18N_EXACT, {'Cazadores':['Hunters','Caçadores']});
 Object.assign(I18N_EXACT, {'Mercado':['Market','Mercado']});
 Object.assign(I18N_EXACT, {'Mejores':['Best','Melhores']});
+Object.assign(I18N_EXACT, {'Control':['Control','Controle']});
