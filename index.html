@@ -390,6 +390,7 @@ body:not(.tbot) #tbotApp{display:none!important}
 .mk-reg{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:16px;margin:4px 0}.mk-reg small{font-size:11px;color:var(--mut)}
 .mk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}.mk-t{border:1px solid var(--line);border-radius:10px;padding:6px}.mk-t small{display:block;font-size:10px;color:var(--mut)}.mk-t b{display:block;font-size:13px}.mk-t span{font-size:11px}.mk-t em{display:block;font-style:normal;font-size:8.5px;color:var(--mut)}
 .mk-mv{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:12px;margin-top:6px}.mk-n{font-size:12px;padding:5px 0;border-bottom:1px solid var(--line)}.mk-n small{display:block;color:var(--mut);font-size:10px}.mk-n a{color:inherit}
+.rr-sw{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.rr-sw .hu-tog{padding:8px}
 .gk-sk{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}.gk-sk button{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:3px 10px}.gk-sk button.on{background:#22c55e;color:#04210f;border-color:#22c55e;font-weight:700}
 .gk{background:linear-gradient(180deg,#f4faf6,#eaf3ee);border:1px solid #d7e6dd;border-radius:18px;padding:10px;color:#0f172a;font-family:ui-monospace,Menlo,monospace}
 .gk .up{color:#16a34a!important}.gk .dn{color:#dc2626!important}.gk .tb-up{color:#16a34a!important}.gk .tb-dn{color:#dc2626!important}
@@ -1138,7 +1139,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-26-1';
+  const APP_VER = '2026-12-26-2';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -7018,9 +7019,10 @@ function bindSet2(box){
 /* ===== ⏪ Rerun: what would my settings have done on these days? ===== */
 let RRP = (() => { try { return JSON.parse(localStorage.getItem('tb.rrp') || '{"days":1}'); } catch(e) { return {days: 1}; } })();
 let RRUSE = false, RRPOLL = null;
+let RRH = (() => { try { return localStorage.getItem('tb.rrh') !== '0'; } catch(e) { return true; } })(), RRO = (() => { try { return localStorage.getItem('tb.rro') === '1'; } catch(e) { return false; } })();
 async function startRerun(){
   const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
-  const body = Object.assign({}, RRP); if (RRUSE && SETS) body.changes = quickObj();
+  const body = Object.assign({}, RRP, {with_hunters: RRH, with_octo: RRO}); if (RRUSE && SETS) body.changes = quickObj();
   try { const r = await fetch(base + '/rerun?token=' + encodeURIComponent(c.token), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
     const j = await r.json(); if (!j.ok) { alert('❌ ' + (j.errors || [j.error]).join('\n')); return; }
     S.rerun = {id: j.id, status: 'running', pct: 0}; render(); pollRerun(); } catch(e) { alert(e.message); }
@@ -7050,6 +7052,8 @@ function tabRerun(){
     <div class="rr-date"><span>${T3('O una fecha', 'Or a date', 'Ou uma data')}:</span><input type="date" id="rrD1" value="${esc(RRP.date || '')}"><span>→</span><input type="date" id="rrD2" value="${esc(RRP.date_end || '')}"></div>
     <div class="seg" style="margin-top:8px"><button id="rrA" class="${!RRUSE ? 'on' : ''}">${T3('Ajustes aplicados', 'Applied settings', 'Ajustes aplicados')}</button>
       <button id="rrB" class="${RRUSE ? 'on' : ''}" ${nd ? '' : 'disabled'}>${T3('Con mis cambios sin aplicar', 'With my unapplied changes', 'Com minhas mudanças não aplicadas')} (${nd})</button></div>
+    <div class="rr-sw"><button id="rrH" class="hu-tog ${RRH ? 'on' : ''}">🐙 ${T3('Cazadores', 'Hunters', 'Caçadores')} ${RRH ? 'ON' : 'OFF'}</button><button id="rrO" class="hu-tog ${RRO ? 'on' : ''}">🧠 Octopus AI ${RRO ? 'ON' : 'OFF'}</button></div>
+    ${RRO ? `<div class="tb-mu" style="font-size:10px">${T3('Octopus AI pregunta a Opus cada día (máx. 30 días, ~1 llamada por día, se guarda para no repetir). Necesita la llave de Anthropic en el servidor.', 'Octopus AI asks Opus for each day (max 30 days, ~1 call per day, cached so it is never asked twice). Needs the Anthropic key on the server.', 'Octopus AI pergunta ao Opus cada dia.')}</div>` : ''}
     <button class="tb-yes" id="rrGo" style="width:100%;margin-top:10px;padding:12px;border:none;border-radius:10px;font-weight:800" ${J && J.status === 'running' ? 'disabled' : ''}>▶ ${T3('Repetir', 'Rerun', 'Repetir')}</button>`;
   if (J && J.status === 'running') h += `<div class="ck-run" style="margin-top:8px"><div class="ck-pct">${J.pct || 0}%</div><div class="ck-bar"><i style="width:${J.pct || 0}%"></i></div><small>${{data: T3('bajando velas de hoy', "fetching today's bars", 'baixando velas de hoje'), models: T3('entrenando modelos con los días anteriores', 'training models on prior days', 'treinando modelos com os dias anteriores'), simulate: T3('repitiendo cada vela', 'replaying every bar', 'repetindo cada vela'), summary: '…'}[J.step] || '…'}</small></div>`;
   if (J && J.status === 'error') h += `<div class="tb-alert" style="margin-top:8px">${esc(J.error)}</div>`;
@@ -7063,6 +7067,19 @@ function tabRerun(){
       <div class="dk-tiles rr-tiles" style="margin-top:8px">${tile(T3('Total', 'Total', 'Total'), usd(R.net_pnl), cls(R.net_pnl))}${tile(T3('Prom./día', 'Avg/day', 'Média/dia'), usd(R.avg_day), cls(R.avg_day))}
         ${tile(T3('Trades · acierto', 'Trades · win', 'Trades · acerto'), `${R.trades} · ${num(R.win_rate_pct, 0)}%`)}${tile(T3('Bot real', 'Real bot', 'Bot real'), usd(R.real_net), cls(R.real_net))}
         ${tile(T3('Costos', 'Costs', 'Custos'), usd(R.costs))}${tile('QQQ', pct(R.bench_pct), cls(R.bench_pct))}</div>`;
+    const VR = R.variants;
+    if (VR && VR.combos) {
+      const VN = {rules: ['📏', T3('Solo reglas', 'Rules only', 'Só regras')], hunters: ['🐙', T3('Reglas + cazadores', 'Rules + hunters', 'Regras + caçadores')], octo: ['🧠', T3('Reglas + Octopus AI', 'Rules + Octopus AI', 'Regras + Octopus AI')], both: ['🐙🧠', T3('Todo junto', 'Everything', 'Tudo junto')]};
+      const C = VR.combos, best = Object.keys(C).reduce((a, k) => C[k].net > C[a].net ? k : a, 'rules'), mxc = Math.max(1, ...Object.values(C).map(x => Math.abs(x.net)));
+      h += `<div class="tb-sub">🐙🧠 ${T3('Comparación: mismos días, 4 formas', 'Comparison: same days, 4 ways', 'Comparação: mesmos dias, 4 formas')}</div>
+        ${Object.entries(C).map(([k, x]) => `<div class="pa-row"><span>${VN[k][0]} ${VN[k][1]}${k === best ? ' ⭐' : ''}</span><div class="pa-bar"><i class="${x.net >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(x.net) / mxc)}%;${x.net >= 0 ? 'left:50%' : 'right:50%'}"></i></div><b class="${cls(x.net)}">${usd(x.net)} <small class="tb-mu">${x.trades}</small></b></div>`).join('')}
+        ${VR.hunters && VR.hunters._untested ? `<div class="tb-mu">⚠️ ${T3('Ningún cazador pasó el test todavía: se usaron todos los encendidos.', 'No hunter has passed the test yet: all switched-on ones were used.', 'Nenhum caçador aprovado ainda.')}</div>` : ''}
+        ${VR.hunters ? `<div class="rn-chs">${Object.entries(VR.hunters).filter(([k]) => k[0] !== '_').map(([k, v]) => `<span class="rn-ch">${esc(k)}: <b class="${cls(v.pnl)}">${usd(v.pnl)}</b> · ${v.trades}</span>`).join('')}</div>` : ''}
+        ${VR.octo_error === 'no_key' ? `<div class="tb-alert">🧠 ${T3('Falta la llave de Anthropic en el servidor (anthropic_key.txt).', 'Missing the Anthropic key on the server (anthropic_key.txt).', 'Falta a chave da Anthropic no servidor.')}</div>` : ''}
+        ${VR.octo_remembered_days ? `<div class="tb-mu">⚠️ ${VR.octo_remembered_days} ${T3('días son anteriores a lo que Opus aprendió (jun 2026): puede “recordar” lo que pasó, así que esos días no son una prueba justa. La prueba real es en vivo.', 'days are before what Opus learned (Jun 2026): it may “remember” what happened, so those days are not a fair test. The real test is live.', 'dias anteriores ao que o Opus aprendeu: não é um teste justo.')}</div>` : ''}
+        <details><summary class="tb-mu">${T3('Ver por día', 'See by day', 'Ver por dia')}</summary><table class="tb-t hu-t"><tr><th></th>${Object.keys(C).map(k => `<th>${VN[k][0]}</th>`).join('')}</tr>
+        ${VR.days.map(d => `<tr><td>${esc(d.date.slice(5))}${d.octo_d ? `<br><small class="tb-mu">🧠 ${d.octo_d.mult}×${(d.octo_d.avoid || []).length ? ' −' + d.octo_d.avoid.join(',') : ''}</small>` : ''}</td>${Object.keys(C).map(k => `<td class="${cls(d[k])}">${usd(d[k])}</td>`).join('')}</tr>${d.octo_d && d.octo_d.reason ? `<tr><td colspan="5" class="tb-mu" style="font-size:9.5px">🧠 ${esc(d.octo_d.reason)}</td></tr>` : ''}`).join('')}</table></details>`;
+    }
     const mx = Math.max(1, ...R.days.map(d => Math.max(Math.abs(d.pnl), Math.abs(d.real_pnl || 0))));
     h += `<div class="tb-sub">${T3('Por día: simulado vs bot real', 'By day: simulated vs real bot', 'Por dia: simulado vs bot real')}</div>` + R.days.map(d =>
       `<div class="rr-d"><span>${esc(d.date.slice(5))}</span><div><div class="tb-mbar"><i class="${d.pnl >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(d.pnl) / mx)}%;${d.pnl >= 0 ? 'left:50%' : 'right:50%'}"></i></div>
@@ -7084,6 +7101,8 @@ function bindRerun(box){
   if ($('rrA')) $('rrA').onclick = () => { RRUSE = false; render(); };
   if ($('rrB')) $('rrB').onclick = () => { RRUSE = true; render(); };
   if ($('rrGo')) $('rrGo').onclick = startRerun;
+  if ($('rrH')) $('rrH').onclick = () => { RRH = !RRH; try { localStorage.setItem('tb.rrh', RRH ? '1' : '0'); } catch(e) {} render(); };
+  if ($('rrO')) $('rrO').onclick = () => { RRO = !RRO; try { localStorage.setItem('tb.rro', RRO ? '1' : '0'); } catch(e) {} render(); };
   if (!SETS && !SETERR) loadSettings();
   if (S.rerun && S.rerun.status === 'running') pollRerun();
 }
@@ -7384,6 +7403,13 @@ function tabHunters(){
         ${B.status === 'done' ? `<div class="tb-mu" style="margin-top:4px">${B.tickers} tickers · ${esc(B.from)} → ${esc(B.to)} · ${T3('busca en', 'searched on', 'busca em')} ${esc(B.from)}→${esc(B.split)}, ${T3('juzgado en', 'judged on', 'julgado em')} ${B.test_days} ${T3('días que nunca vio', 'days it never saw', 'dias que nunca viu')} · ${esc(String(B.finished || '').slice(0, 16).replace('T', ' '))}</div>` : ''}
         ${B.status === 'error' ? `<div class="tb-alert">${esc(B.error || '')}</div>` : ''}
         ${!B.status ? `<div class="tb-mu" style="margin-top:4px">${T3('Ningún cazador opera hasta pasar este test (≈2–5 min).', 'No hunter trades until it passes this test (≈2–5 min).', 'Nenhum caçador opera antes de passar no teste.')}</div>` : ''}`}</div></div>`;
+  const OC = HU.octo;
+  if (OC) h += `<div class="tb-card" data-notr><h3>🧠 Octopus AI <span class="tb-mu">· ${T3('supervisor diario (Opus)', 'daily supervisor (Opus)', 'supervisor diário (Opus)')}</span></h3>
+    <div class="hu-hd" style="grid-template-columns:1fr auto"><div class="tb-mu">${T3('Antes de abrir lee el mercado y las noticias. Solo puede BAJAR el riesgo (0.25–1×) o evitar tickers. Nunca opera ni sube el riesgo.', 'Before the open it reads the market and the news. It can only LOWER risk (0.25–1×) or avoid tickers. It never trades or raises risk.', 'Antes da abertura lê o mercado. Só pode BAIXAR o risco.')}</div>
+      <button class="hu-tog ${OC.enabled ? 'on' : ''}" id="ocTog">${OC.enabled ? 'ON' : 'OFF'}</button></div>
+    ${!OC.has_key ? `<div class="tb-alert">${T3('Falta la llave: pon tu API key de console.anthropic.com en el servidor, archivo /root/rbot-intraday/anthropic_key.txt', 'Missing key: put your API key from console.anthropic.com on the server, file /root/rbot-intraday/anthropic_key.txt', 'Falta a chave: /root/rbot-intraday/anthropic_key.txt')}</div>` : ''}
+    ${OC.today ? `<div class="hu-live">${esc(OC.today.day || '')}: <b>${OC.today.risk_mult}×</b>${(OC.today.avoid || []).length ? ' · ' + T3('evitar', 'avoid', 'evitar') + ' ' + OC.today.avoid.map(esc).join(', ') : ''}<br><small class="tb-mu">${esc(OC.today.reason || '')}</small></div>` : ''}
+    <div class="tb-mu" style="margin-top:4px">${T3('Compáralo en ⏪ Repetir con el botón 🧠.', 'Compare it in ⏪ Rerun with the 🧠 button.', 'Compare em ⏪ Repetir.')}</div></div>`;
   Object.entries(M).forEach(([k, m]) => {
     const r = R[k], t = r ? r.test : null, lv = L[k], st = trading(k) ? ['🟢', T3('OPERANDO', 'TRADING', 'OPERANDO'), 'tb-up'] : !P.on[k] ? ['⚪', T3('APAGADO', 'OFF', 'DESLIGADO'), 'tb-mu'] : !P.enabled ? ['⏸', T3('EN PAUSA', 'PAUSED', 'PAUSADO'), 'tb-mu'] : !r ? ['⏳', T3('ESPERA EL TEST', 'WAITING FOR TEST', 'AGUARDA TESTE'), 'tb-mu'] : ['⛔', T3('NO PASÓ', 'FAILED TEST', 'REPROVADO'), 'tb-dn'];
     h += `<div class="tb-card hu-card" data-notr style="border-left:3px solid ${m.color}"><div class="hu-hd">${ballSvg(m.color)}<div><b>${m.icon} ${esc(m.name)}</b><small>${esc(m.txt)}</small></div>
@@ -7411,6 +7437,7 @@ function tabHunters(){
 }
 function bindHunters(box){
   if ($('huRun')) $('huRun').onclick = huRun;
+  if ($('ocTog')) $('ocTog').onclick = () => huSet({'supervisor.enabled': !HU.octo.enabled});
   if ($('huAgg')) $('huAgg').onclick = () => { const v = !HU.params.aggressive; huSet({'hunters.aggressive': v}, v ? T3('¿Modo agresivo? Cada trade arriesga 1% del capital (4× más que ahora). Ganas y pierdes más rápido. Sin apalancamiento 20×.', 'Aggressive mode? Each trade risks 1% of capital (4× more than now). You win and lose faster. No 20× leverage.', 'Modo agressivo? 1% por trade.') : null); };
   if ($('huMaster')) $('huMaster').onclick = () => huSet({'hunters.enabled': !HU.params.enabled});
   if ($('huAuto')) $('huAuto').onclick = () => { const v = !HU.params.auto_verdict; huSet({'hunters.auto_verdict': v}, v ? null : T3('¿Dejar operar a los cazadores aunque NO hayan pasado el test? Puede perder más dinero (paper).', 'Let hunters trade even if they did NOT pass the test? It can lose more money (paper).', 'Deixar operar sem passar no teste?')); };
