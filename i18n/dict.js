@@ -453,3 +453,4 @@ Object.assign(I18N_EXACT, {'R∞ Economía':['R∞ Economy','R∞ Economia'],'Ec
 
 Object.assign(I18N_EXACT, {'Trading Economics en X · 3 gráficos míos cada día':['Trading Economics on X · 3 charts of mine every day','Trading Economics no X · 3 gráficos meus por dia']});
 Object.assign(I18N_EXACT, {'Cazadores':['Hunters','Caçadores']});
+Object.assign(I18N_EXACT, {'Mercado':['Market','Mercado']});

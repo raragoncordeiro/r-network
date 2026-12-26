@@ -387,6 +387,9 @@ body:not(.tbot) #tbotApp{display:none!important}
 .hu-ck{display:grid;grid-template-columns:22px 70px 1fr;gap:6px;align-items:center;font-size:11px;padding:3px 0;border-bottom:1px solid var(--line)}.hu-ck small{color:var(--mut)}
 .pa-row{display:grid;grid-template-columns:1.4fr 1fr auto;gap:6px;align-items:center;font-size:11px;margin:4px 0}.pa-bar{position:relative;height:10px;background:var(--line);border-radius:3px}
 .pa-bar i{position:absolute;top:0;bottom:0;border-radius:3px}.pa-bar i.up{background:#22c55e}.pa-bar i.dn{background:#ef4444}
+.mk-reg{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:16px;margin:4px 0}.mk-reg small{font-size:11px;color:var(--mut)}
+.mk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}.mk-t{border:1px solid var(--line);border-radius:10px;padding:6px}.mk-t small{display:block;font-size:10px;color:var(--mut)}.mk-t b{display:block;font-size:13px}.mk-t span{font-size:11px}.mk-t em{display:block;font-style:normal;font-size:8.5px;color:var(--mut)}
+.mk-mv{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:12px;margin-top:6px}.mk-n{font-size:12px;padding:5px 0;border-bottom:1px solid var(--line)}.mk-n small{display:block;color:var(--mut);font-size:10px}.mk-n a{color:inherit}
 .gk-sk{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}.gk-sk button{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:3px 10px}.gk-sk button.on{background:#22c55e;color:#04210f;border-color:#22c55e;font-weight:700}
 .gk{background:linear-gradient(180deg,#f4faf6,#eaf3ee);border:1px solid #d7e6dd;border-radius:18px;padding:10px;color:#0f172a;font-family:ui-monospace,Menlo,monospace}
 .gk .up{color:#16a34a!important}.gk .dn{color:#dc2626!important}.gk .tb-up{color:#16a34a!important}.gk .tb-dn{color:#dc2626!important}
@@ -1135,7 +1138,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-25-8';
+  const APP_VER = '2026-12-26-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -5685,6 +5688,7 @@ Object.assign(I18N_EXACT, {'R∞ Economía':['R∞ Economy','R∞ Economia'],'Ec
 
 Object.assign(I18N_EXACT, {'Trading Economics en X · 3 gráficos míos cada día':['Trading Economics on X · 3 charts of mine every day','Trading Economics no X · 3 gráficos meus por dia']});
 Object.assign(I18N_EXACT, {'Cazadores':['Hunters','Caçadores']});
+Object.assign(I18N_EXACT, {'Mercado':['Market','Mercado']});
 
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
@@ -6094,7 +6098,7 @@ const SETG = [
   ['🐙 Cazadores', [['hunters.enabled', 'Cazadores activados', 'Estrategias que buscan sus propios trades'], ['hunters.auto_verdict', 'Solo los que pasan el test', ''],
     ['hunters.capital_pct', 'Capital por cazador (%)', ''], ['hunters.risk_pct', 'Riesgo por trade (% del capital)', ''], ['hunters.max_positions', 'Máx. posiciones por cazador', ''],
     ['hunters.min_votes', 'Votos mínimos de los checkers (de 5)', ''], ['hunters.on_momentum', '🚀 Momentum', ''], ['hunters.on_vwap', '🧲 Reversión a VWAP', ''], ['hunters.on_gap', '🌅 Gap de apertura', ''],
-    ['hunters.on_orb', '📦 Ruptura de rango', ''], ['hunters.on_leader', '💪 Líder', ''], ['hunters.on_pullback', '🔁 Retroceso en tendencia', '']]],
+    ['hunters.on_orb', '📦 Ruptura de rango', ''], ['hunters.on_leader', '💪 Líder', ''], ['hunters.on_pullback', '🔁 Retroceso en tendencia', ''], ['hunters.on_brk15', '⚡ Ruptura 15 min', ''], ['hunters.aggressive', '🔥 Modo agresivo (1% por trade)', '']]],
   ['💲 Órdenes', [['orders.limit_entries', 'Entradas con orden límite al medio', 'Más barato que a mercado; re-precia 2 veces y no persigue'], ['orders.limit_exits', 'Salidas con orden límite', 'Si no llena en ~12 s sale a mercado']]],
   ['🔻 Puts 2.0', [['puts.structure', 'Estructura (auto/spread/single)', 'auto = la elige el test honesto'], ['puts.entry_mode', 'Entrada (bounce/break)', ''], ['puts.short_delta', 'Delta del put vendido (spread)', ''],
     ['puts.max_spread_pct', 'Máx. bid/ask del put (%)', ''], ['puts.fail_days', 'Días para declarar señal fallida', ''], ['puts.from_hunters', 'Recibir cortos de los cazadores', ''], ['puts.auto_verdict', 'Solo si pasa el test', '']]],
@@ -6630,7 +6634,7 @@ function tabDeskGk(){
 
 /* ===== 📈 Live desk (chart of the trade + the bot's head reaching for it, like the video) ===== */
 let GK_FOLLOW = true, GK_RP = null;
-const LV_AG = [['TREND', '#a78bfa', 'h'], ['MOMENTUM', '#f43f5e', 'h'], ['VWAP', '#8b5cf6', 'h'], ['GAP', '#f97316', 'h'], ['ORB', '#0ea5e9', 'h'], ['LEADER', '#eab308', 'h'], ['PULLBACK', '#14b8a6', 'h'], ['SWING', '#10b981', 'h'], ['PUTS', '#fb923c', 'h'],
+const LV_AG = [['TREND', '#a78bfa', 'h'], ['MOMENTUM', '#f43f5e', 'h'], ['VWAP', '#8b5cf6', 'h'], ['GAP', '#f97316', 'h'], ['ORB', '#0ea5e9', 'h'], ['LEADER', '#eab308', 'h'], ['PULLBACK', '#14b8a6', 'h'], ['BRK15', '#06b6d4', 'h'], ['SWING', '#10b981', 'h'], ['PUTS', '#fb923c', 'h'],
   ['SCOUT', '#38bdf8', 'c'], ['BRAIN', '#6366f1', 'c'], ['RISK', '#22c55e', 'c'], ['SIZER', '#facc15', 'c'], ['MARKET', '#0284c7', 'c'], ['VOLUME', '#64748b', 'c'], ['FLOW', '#a16207', 'c'], ['CLOCK', '#7c3aed', 'c'], ['EDGE', '#16a34a', 'c'], ['NEWS', '#475569', 'c'],
   ['ENTRY', '#e11d48', 'a'], ['EXIT', '#9333ea', 'a'], ['JOURNAL', '#2563eb', 'a']];
 const LV_IX = Object.fromEntries(LV_AG.map(([k], i) => [k, i]));
@@ -6815,7 +6819,7 @@ const ORIG = {'strategy.ema_fast': 12, 'strategy.ema_slow': 48, 'strategy.trend_
   'swing.pb_rsi_entry': 10.0, 'swing.pb_max_hold': 10, 'swing.pb_stop_pct': 8.0, 'swing.bo_n_high': 50, 'swing.bo_trail_atr': 3.0, 'swing.bo_max_hold': 60, 'swing.mo_top_n': 10,
   'orders.limit_entries': true, 'orders.limit_exits': true, 'puts.structure': 'auto', 'puts.entry_mode': 'bounce', 'puts.short_delta': 0.15, 'puts.max_spread_pct': 5.0, 'puts.fail_days': 3, 'puts.from_hunters': true, 'puts.auto_verdict': true,
   'hunters.enabled': true, 'hunters.auto_verdict': true, 'hunters.capital_pct': 12.0, 'hunters.risk_pct': 0.25, 'hunters.max_positions': 4, 'hunters.min_votes': 4,
-  'hunters.on_momentum': true, 'hunters.on_vwap': true, 'hunters.on_gap': true, 'hunters.on_orb': true, 'hunters.on_leader': true, 'hunters.on_pullback': true,
+  'hunters.on_momentum': true, 'hunters.on_vwap': true, 'hunters.on_gap': true, 'hunters.on_orb': true, 'hunters.on_leader': true, 'hunters.on_pullback': true, 'hunters.on_brk15': true, 'hunters.aggressive': false,
   'brain.enabled': false, 'brain.mode': 'filter', 'brain.min_ev': 0.0, 'brain.target_accept': 0.25, 'brain.eta': 0.02, 'brain.kelly': true, 'brain.kelly_frac': 0.5,
   'puts.enabled': false, 'puts.risk_pct': 0.5, 'puts.max_positions': 5, 'puts.max_total_pct': 3.0, 'puts.target_delta': 0.4, 'puts.dte_min': 28, 'puts.dte_max': 50,
   'puts.stop_pct': 50.0, 'puts.target_pct': 60.0, 'puts.exit_dte': 14, 'puts.max_hold_days': 10, 'puts.rsi_min': 30.0, 'puts.market_filter': true,
@@ -7328,6 +7332,37 @@ function huSpark(a, w = 120, h = 30){
   const lo = Math.min(0, ...a), hi = Math.max(0, ...a), X = i => i * w / (a.length - 1), Y = v => 2 + (hi - v) / ((hi - lo) || 1) * (h - 4), up = a[a.length - 1] >= 0;
   return `<svg viewBox="0 0 ${w} ${h}" style="width:${w}px;height:${h}px"><line x1="0" x2="${w}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/><polyline points="${a.map((v, i) => `${X(i)},${Y(v)}`).join(' ')}" fill="none" stroke="${up ? '#22c55e' : '#ef4444'}" stroke-width="1.6"/></svg>`;
 }
+
+/* ===== 🌎 Market monitor ===== */
+let MK = null, MKERR = null;
+async function loadMk(){
+  const c = cfg(), base = c.url.replace(/\/status\/?$/, '');
+  try { const r = await fetch(base + '/market?token=' + encodeURIComponent(c.token), {cache: 'no-store'}); const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.status); MK = j; MKERR = null; } catch(e) { MKERR = e.message; }
+  if (tab === 'mkt') render();
+}
+function tabMarket(){
+  if (!MK && !MKERR) { loadMk(); return '<div class="tb-mu" style="padding:30px;text-align:center">…</div>'; }
+  if (MKERR && !MK) return `<div class="tb-alert" data-notr>${esc(MKERR)} — ${T3('Instala rbot-intraday v23.', 'Install rbot-intraday v23.', 'Instale rbot-intraday v23.')}</div>`;
+  if (MK.empty) return `<div class="tb-card" data-notr>🌎 ${T3('El monitor se llena en el primer ciclo con el mercado abierto (9:30).', 'The monitor fills in on the first cycle with the market open (9:30).', 'O monitor se preenche no primeiro ciclo com o mercado aberto.')}</div>`;
+  const R = MK.regime || {}, B = MK.breadth || {};
+  const RG = {trend_up: ['📈', T3('Tendencia alcista', 'Uptrend day', 'Dia de alta'), 'tb-up'], trend_down: ['📉', T3('Tendencia bajista', 'Downtrend day', 'Dia de baixa'), 'tb-dn'],
+    range: ['↔️', T3('Lateral', 'Range day', 'Lateral'), ''], panic: ['🚨', T3('Pánico', 'Panic', 'Pânico'), 'tb-dn']}[R.type] || ['❔', R.type, ''];
+  const chip = x => `<span class="${cls(x.chg_pct)}">${x.chg_pct == null ? '—' : pct(x.chg_pct, 2)}</span>`;
+  let h = `<div class="tb-card" data-notr><h3>🌎 ${T3('Monitor de mercado', 'Market monitor', 'Monitor de mercado')} <span class="tb-mu">· ${hm(MK.ts)}</span></h3>
+    <div class="mk-reg ${RG[2]}">${RG[0]} <b>${RG[1]}</b><small>${esc(R.why || '')}</small></div>
+    <div class="tb-mu">${T3('Mejores cazadores para hoy', 'Best hunters for today', 'Melhores caçadores hoje')}: <b>${(R.best_hunters || []).join(' · ')}</b></div>
+    <div class="mk-grid">${(MK.index || []).map(x => `<div class="mk-t"><small>${esc(x.sym)}</small><b>${x.price ? num(x.price) : '—'}</b>${chip(x)}<em>${esc(x.name)}</em></div>`).join('')}</div></div>`;
+  if (B.n) h += `<div class="tb-card" data-notr><h3>📊 ${T3('Amplitud (tu universo)', 'Breadth (your universe)', 'Amplitude')}</h3>
+    ${[[T3('Suben hoy', 'Up today', 'Sobem hoje'), B.up_pct, B.up], [T3('Sobre VWAP', 'Above VWAP', 'Acima do VWAP'), B.above_vwap_pct, B.above_vwap]].map(([l, v, n]) => `<div class="pa-row"><span>${l}</span><div class="pa-bar"><i class="${v >= 50 ? 'up' : 'dn'}" style="left:0;width:${v}%"></i></div><b>${v}% <small class="tb-mu">${n}/${B.n}</small></b></div>`).join('')}</div>`;
+  const mx = Math.max(1, ...(MK.sectors || []).map(x => Math.abs(x.chg_pct || 0)));
+  h += `<div class="tb-card" data-notr><h3>🏭 ${T3('Sectores', 'Sectors', 'Setores')}</h3>${(MK.sectors || []).map(x => `<div class="pa-row"><span>${esc(x.name)} <small class="tb-mu">${esc(x.sym)}</small></span><div class="pa-bar"><i class="${(x.chg_pct || 0) >= 0 ? 'up' : 'dn'}" style="width:${Math.round(50 * Math.abs(x.chg_pct || 0) / mx)}%;${(x.chg_pct || 0) >= 0 ? 'left:50%' : 'right:50%'}"></i></div>${chip(x)}</div>`).join('')}</div>`;
+  if ((MK.spikes || []).length || (MK.movers_up || []).length) h += `<div class="tb-card" data-notr><h3>🔥 ${T3('Volumen anormal y movimientos', 'Volume spikes and movers', 'Volume anormal')}</h3>
+    ${(MK.spikes || []).length ? `<div class="rn-chs">${MK.spikes.map(x => `<span class="rn-ch">📊 <b>${esc(x.sym)}</b> ${x.rvol}× ${chip(x)}</span>`).join('')}</div>` : ''}
+    <div class="mk-mv"><div><small>▲</small>${(MK.movers_up || []).map(x => `<div><b>${esc(x.sym)}</b> ${chip(x)}</div>`).join('')}</div><div><small>▼</small>${(MK.movers_dn || []).map(x => `<div><b>${esc(x.sym)}</b> ${chip(x)}</div>`).join('')}</div></div></div>`;
+  if ((MK.news || []).length) h += `<div class="tb-card" data-notr><h3>📰 ${T3('Noticias', 'News', 'Notícias')}</h3>${MK.news.map(n => `<div class="mk-n"><small>${esc(String(n.ts || '').slice(11, 16))} · ${esc(n.source || '')} ${(n.syms || []).map(x => '<b>' + esc(x) + '</b>').join(' ')}</small>${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.headline)}</a>` : esc(n.headline)}</div>`).join('')}</div>`;
+  return h;
+}
 function tabHunters(){
   if (!HU && !HUERR) { loadHu(); return '<div class="tb-mu" style="padding:30px;text-align:center">…</div>'; }
   if (HUERR && !HU) return `<div class="tb-alert" data-notr>${esc(HUERR)} — ${T3('Instala rbot-intraday v21 en el servidor.', 'Install rbot-intraday v21 on the server.', 'Instale rbot-intraday v21 no servidor.')}</div>`;
@@ -7342,6 +7377,7 @@ function tabHunters(){
       <div class="dk-tile"><small>${T3('Trades/día extra (test)', 'Extra trades/day (test)', 'Trades/dia extra')}</small><b>${tpd ? tpd.toFixed(1) : '—'}</b><em>${T3('de los que pasaron', 'from the ones that passed', 'dos aprovados')}</em></div>
       <div class="dk-tile"><small>${T3('Votos mínimos', 'Min votes', 'Votos mínimos')}</small><b>${P.min_votes}/5</b><em>${T3('de los checkers', 'from the checkers', 'dos checkers')}</em></div></div>
     <div class="hu-row"><button class="tb-yes" id="huMaster">${P.enabled ? '⏸ ' + T3('Apagar todos', 'Turn all off', 'Desligar todos') : '▶ ' + T3('Encender cazadores', 'Turn hunters on', 'Ligar caçadores')}</button>
+      <button class="tb-no" id="huAgg" style="grid-column:1/-1">${P.aggressive ? '🔥 ' + T3('Agresivo: 1% riesgo por trade (toca para normal)', 'Aggressive: 1% risk per trade (tap for normal)', 'Agressivo: 1% de risco') : '🛡️ ' + T3('Normal: 0.25% riesgo por trade (toca para agresivo)', 'Normal: 0.25% risk per trade (tap for aggressive)', 'Normal: 0.25% de risco')}</button>
       <button class="tb-no" id="huAuto">${P.auto_verdict ? '🔒 ' + T3('Solo los que pasan el test', 'Only the ones that pass the test', 'Só os aprovados') : '⚠️ ' + T3('Todos los encendidos (sin test)', 'All switched on (no test)', 'Todos ligados (sem teste)')}</button></div>
     <div class="hu-run">${running ? `<div class="g-bar"><i style="display:block;height:100%;background:#22c55e;width:${B.pct || 2}%"></i></div><div class="tb-mu">${B.pct || 0}% · ${esc((B.log || []).slice(-1)[0] || '')}</div>`
       : `<button class="tb-yes" id="huRun" style="width:100%">🧪 ${B.status === 'done' ? T3('Repetir el test honesto (2 años)', 'Re-run the honest test (2 years)', 'Repetir o teste honesto') : T3('Correr el test honesto (2 años)', 'Run the honest test (2 years)', 'Rodar o teste honesto')}</button>
@@ -7359,6 +7395,14 @@ function tabHunters(){
         <div class="hu-sp">${huSpark(r.curve)}<span class="tb-mu">${T3('costos', 'costs', 'custos')} ${usd(t.costs)} · ${T3('ajustes', 'settings', 'ajustes')} ${esc(Object.entries(r.params).map(([a, b]) => a + ' ' + b).join(', '))}</span></div>` : ''}
       ${lv || O[k] ? `<div class="hu-live">📄 Paper: ${lv ? `${lv.trades} trades · <b class="${cls(lv.pnl)}">${usd(lv.pnl)}</b> · win ${lv.trades ? Math.round(100 * lv.wins / lv.trades) : 0}%` : ''}${O[k] ? ` · ${T3('abiertas', 'open', 'abertas')}: ${O[k].map(o => esc(o.sym) + (o.side === 'short' ? '↓' : '↑')).join(' ')}` : ''}</div>` : ''}</div>`;
   });
+  const PMX = HU.pm;
+  if (PMX && PMX.mult) h += `<div class="tb-card" data-notr><h3>👔 ${T3('Portfolio manager', 'Portfolio manager', 'Portfolio manager')} <span class="tb-mu">· ${esc(PMX.date || '')}${PMX.regime ? ' · ' + esc(PMX.regime) : ''}</span></h3>
+    ${Object.entries(PMX.mult).map(([k, m]) => `<div class="pa-row"><span>${(M[k] || {}).icon || ''} ${esc((M[k] || {}).name || k)}</span><div class="pa-bar"><i class="${m >= 1 ? 'up' : 'dn'}" style="left:0;width:${Math.round(100 * m / 1.5)}%"></i></div><b>${m}×</b></div><div class="tb-mu" style="font-size:9.5px;margin:-2px 0 4px">${esc((PMX.why || {})[k] || '')}</div>`).join('')}
+    <div class="tb-mu">${T3('Capital de cada cazador × multiplicador (0.5–1.5×) según sus últimas 4 semanas y el tipo de mercado de hoy. Límites: máx.', 'Each hunter\u2019s capital × multiplier (0.5–1.5×) from its last 4 weeks and today\u2019s market type. Limits: max', 'Capital × multiplicador. Limites: máx.')} ${PMX.rules.max_open_total} ${T3('posiciones, máx.', 'positions, max', 'posições, máx.')} ${PMX.rules.max_same_side} ${T3('del mismo lado, 3 pérdidas seguidas = pausa ese día.', 'on the same side, 3 losses in a row = paused for the day.', 'do mesmo lado, 3 perdas seguidas = pausa.')}</div></div>`;
+  const LN = Object.entries(R).filter(([k, r]) => r.learn && Object.keys(r.learn).length);
+  if (LN.length) h += `<div class="tb-card" data-notr><h3>🧠 ${T3('Agente de aprendizaje: ¿qué checker acierta?', 'Learning agent: which checker is right?', 'Agente de aprendizado')}</h3>
+    <div class="tb-mu" style="margin-bottom:4px">${T3('$ promedio por trade cuando el checker dijo SÍ vs NO (todas las señales de 2 años).', 'Average $ per trade when the checker said YES vs NO (all signals, 2 years).', '$ médio por trade quando disse SIM vs NÃO.')}</div>
+    ${LN.map(([k, r]) => `<details><summary class="tb-sub">${(M[k] || {}).icon || ''} ${esc((M[k] || {}).name || k)} ${Object.values(r.learn).filter(x => x.verdict === 'helps').length ? '✅' : ''}${Object.values(r.learn).filter(x => x.verdict === 'hurts').length ? '⚠️' : ''}</summary><table class="tb-t hu-t"><tr><th></th><th>${T3('SÍ', 'YES', 'SIM')}</th><th>NO</th><th></th></tr>${Object.entries(r.learn).map(([c, x]) => `<tr><td>${esc(c)}</td><td class="${cls(x.yes_avg)}">$${Number(x.yes_avg).toFixed(2)} <small class="tb-mu">${x.yes_n}</small></td><td class="${cls(x.no_avg)}">$${Number(x.no_avg).toFixed(2)} <small class="tb-mu">${x.no_n}</small></td><td>${x.verdict === 'helps' ? '✅' : x.verdict === 'hurts' ? '⚠️' : '·'}</td></tr>`).join('')}</table></details>`).join('')}</div>`;
   const CK = HU.checkers || {};
   h += `<div class="tb-card" data-notr><h3>🛡️ ${T3('Checkers (votan cada trade)', 'Checkers (vote on every trade)', 'Checkers (votam cada trade)')}</h3>
     ${Object.entries(CK).map(([k, [ic, tx]]) => `<div class="hu-ck"><span>${ic}</span><b>${k.toUpperCase()}</b><small>${esc(tx)}</small></div>`).join('')}
@@ -7367,6 +7411,7 @@ function tabHunters(){
 }
 function bindHunters(box){
   if ($('huRun')) $('huRun').onclick = huRun;
+  if ($('huAgg')) $('huAgg').onclick = () => { const v = !HU.params.aggressive; huSet({'hunters.aggressive': v}, v ? T3('¿Modo agresivo? Cada trade arriesga 1% del capital (4× más que ahora). Ganas y pierdes más rápido. Sin apalancamiento 20×.', 'Aggressive mode? Each trade risks 1% of capital (4× more than now). You win and lose faster. No 20× leverage.', 'Modo agressivo? 1% por trade.') : null); };
   if ($('huMaster')) $('huMaster').onclick = () => huSet({'hunters.enabled': !HU.params.enabled});
   if ($('huAuto')) $('huAuto').onclick = () => { const v = !HU.params.auto_verdict; huSet({'hunters.auto_verdict': v}, v ? null : T3('¿Dejar operar a los cazadores aunque NO hayan pasado el test? Puede perder más dinero (paper).', 'Let hunters trade even if they did NOT pass the test? It can lose more money (paper).', 'Deixar operar sem passar no teste?')); };
   box.querySelectorAll('[data-hutog]').forEach(b => b.onclick = () => { const k = b.dataset.hutog; huSet({['hunters.on_' + k]: !HU.params.on[k]}); });
@@ -7559,7 +7604,7 @@ function render(){
   const c = cfg();
   if (!c.url || !c.token) { box.innerHTML = setup(); bindSetup(); return; }
   if (!S && !err) { box.innerHTML = '<div class="tb-mu" style="text-align:center;padding:30px">Conectando con el bot…</div>'; load(); return; }
-  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['hunt', '🐙', 'Cazadores'], ['swing', '🌊', 'Swing'], ['jr', '📅', 'Diario'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
+  const TABS = [['desk', '🖥️', 'Desk'], ['rr', '⏪', 'Repetir'], ['run', '🏃', 'Runner'], ['hoy', '⚡', 'Hoy'], ['sem', '📋', 'Semana'], ['rend', '📈', 'Rend.'], ['bt', '🧪', 'Backtest'], ['mkt', '🌎', 'Mercado'], ['hunt', '🐙', 'Cazadores'], ['swing', '🌊', 'Swing'], ['jr', '📅', 'Diario'], ['fin', '💰', 'Finanzas'], ['put', '🔻', 'Puts'], ['set', '⚙️', 'Ajustes'], ['cfg', '📋', 'Configs'], ['real', '💵', 'Real $']];
   let h = '';
   if (S) {
     const b = S.bot;
@@ -7574,7 +7619,7 @@ function render(){
       ${b.halted_today ? '<div class="tb-alert">🛑 Límite de pérdida diaria alcanzado: no opera más hoy.</div>' : ''}
       ${S.errors && S.errors.length ? `<details class="tb-err"><summary>⚠️ Últimos errores (${S.errors.length})</summary>${S.errors.slice(0, 5).map(e => `<div>${esc(e.ts.slice(5, 16).replace('T', ' '))} · ${esc(e.place)}: ${esc(String(e.message).slice(0, 160))}</div>`).join('')}</details>` : ''}
       <div class="tb2-tabs">${TABS.map(t => `<button data-t="${t[0]}" class="${t[0] === tab ? 'on' : ''}"><span>${t[1]}</span>${t[2]}</button>`).join('')}</div>${tk}</div>`;
-    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'hunt' ? tabHunters() : tab === 'jr' ? tabJournal() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
+    h += tab === 'rend' ? tabRend() : tab === 'sem' ? tabSem() : tab === 'set' ? tabSet2() : tab === 'put' ? tabPuts() : tab === 'desk' ? tabDesk() : tab === 'hunt' ? tabHunters() : tab === 'mkt' ? tabMarket() : tab === 'jr' ? tabJournal() : tab === 'cfg' ? tabConfigs() : tab === 'swing' ? tabSwing() : tab === 'run' ? tabRunner() : tab === 'fin' ? tabFin() : tab === 'rr' ? tabRerun() : tab === 'bt' ? tabBT() : tab === 'real' ? tabReal() : tabHoy();
     h += `<div class="tb-mu" style="text-align:center;margin-top:8px">Actualizado ${hm(S.generated)} · se refresca cada minuto</div>`;
   }
   if (err && S) h = `<div class="tb-mu" data-notr style="text-align:center;padding:4px">⏳ ${T3('Reconectando con el bot… (el servidor está ocupado o reiniciando)', 'Reconnecting to the bot… (server busy or restarting)', 'Reconectando com o bot… (servidor ocupado ou reiniciando)')}</div>` + h;
