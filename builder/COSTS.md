@@ -94,3 +94,6 @@ Found 2026-12-23 (Honduras, BID Tegucigalpa manual 2017 — reference only until
 | Stainless/copper tile fixing (derived) | per tile | ≈ C$4–8 (estimate) | own estimate, lesson 2026-12-24 | 2026-12-24 |
 
 Still to find (2026-12-24): teja de barro per unit in Nicaragua (tejares), Ternium Teja Española per sheet/m², MCR tile per unit if made locally; La Prensa IPMC articles give only % changes.
+| Ecofogón Modelo Justa (improved wood stove with 4" chimney), built incl. 2 mason days | 1 stove | C$6,462.5 ≈ US$195.83 (1 USD = C$33.0); yearly maintenance C$1,440 | qcat.wocat.net technologies 5601 (data compiled 2019, Dipilto) | 2026-12-27 |
+| Prolena Ecostove (portable Justa) | 1 stove | US$40 subsidised + transport (2003) | ashden.org/winners/prolena | 2026-12-27 |
+Still to find (2026-12-27): Nicaraguan price of prefabricated septic tank / biodigester (only Peru/Mexico retail found), 4" galvanized chimney pipe per metre.
