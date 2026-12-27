@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-27",
+ "hook": "Hey R, still no fresh data: the robot did run on Dec 26 but read only 3,126 ads (vs 12,178) and rightly refused to save them, so the newest data is Dec 23 → 0 new ads, 0 Filete, no pick. Best find today: the SJDS 3-studio building at $179k ($60k/studio) clears your 1% rule if studios rent at ≥$60/night half the year — similar studios ask $72/night (estimate: ≈1.2%/month net).",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Robot ran on Dec 26 but rejected a bad read: data still from Dec 23",
+   "detail": "data/status.json: robot 2.0.1 ran 2026-12-26 16:12 UTC, read 110 pages / 3,126 ads vs 12,178 the day before, and kept the old data (ok=false, 'Lectura rara'). No Dec 27 scan by 07:10 ET. 4th day without new data. The Chief opened issue #41 for The Builder to fix the robot's pagination. All counts below are from Dec 23."
+  },
+  {
+   "headline": "SJDS 3-studio building $179k: income value ≈$256–416k (estimate)",
+   "detail": "33216632 (Invest Nicaragua): 3 studios ≈46 m² each, 2 blocks from the beach, pool = ≈$60k/studio. Comparable SJDS studios with pool (Talanguera, 39 m², 5 min walk to the beach) ask from $72/night (thebeachestates, 2 listings: 1 review and none); a similar Airbnb studio has 4.89★/157 reviews (price needs dates). At $72: 50–65% occupancy → $13.1–17.1k gross per studio/yr; after ≈35% costs $8.5–11.1k; at an 8–10% cap → $85–139k per studio, ×3 = $256–416k (estimate). 1% rule: needs $1,790/month net = ≈$60/night at 50% occupancy; at $72 it gives ≈$2,140/month net = 1.19% → green (estimate)."
+  },
+  {
+   "headline": "Why the SJDS studios may NOT be a deal",
+   "detail": "A 14% net cap (estimate) on a $179k listing is too good to take at face value: the $72 is an asking 'from' rate for newer units with almost no reviews, SJDS is seasonal (Dec–Apr high), and the robot's 50 m² contradicts the ad's 3 × 500 sq ft. Not a pick until I see real booking history or rent rolls. Prepped for tomorrow."
+  },
+  {
+   "headline": "Jardines de Veracruz 8-bd $80k: fair price, same property on 2 ads",
+   "detail": "31670643 (ADMINSA): 280 m² built / 361 m² total, 2 levels, 8 bd / 4 ba = main house (3 bd) + back apartment (2 bd) + side apartment (3 small rooms), main street, 5 parking; condition, water and title not stated. Elieth Medrano's 'House and 2 apartments (same property), Anexo Jardines Veracruz' 32804511 is also 361 m² and $80k → very likely the same building. Jardines de Veracruz comps: $77k (160 m²), $86k (236 m², 6 bd), $98k (180 m², 'sold') → in line, not ≥15% below (n=3). For the orphanage: cheap per bedroom ($10k) but split into 3 units, small rooms, not an 'área noble' → no."
+  },
+  {
+   "headline": "Since Nov 30: 1,642 listings added, 2,133 off the portal now (unchanged, Dec 23 data)",
+   "detail": "Counted from fs and a in market.json. 'Off the portal' is not 'sold'. The dashboard panel still needs an app change (index.html), which agents don't make."
+  },
+  {
+   "headline": "Photos of exits: 1,269/1,333 still have a photo id (95.2%, Dec 23 data)",
+   "detail": "No new scan, so not re-tested. New ads since Dec 9 with a photo: 67 of 1,193 (5.6%)."
+  },
+  {
+   "headline": "My record: 70 picks, 10 hits, 1 miss — hit rate 91% (provisional)",
+   "detail": "No new pick today. 11 picks left the market (16% vs 14.9% for the market). House exits are inside the robot's house cap; none count as confirmed sales until robot 2.0.2."
+  }
+ ],
+ "watch": "The robot: 4 days without usable data. It ran Dec 26 at 11:12 AM ET but read only 3,126 of ~12,178 ads (110 pages) and kept the Dec 23 data. Issue #41 (The Builder) is the pagination fix; until it lands, no new deals are possible.",
+ "prep": [
+  {
+   "topic": "Robot catch-up: up to 5 nights of moves",
+   "why": "When a good scan arrives, Dec 24–28 new ads and exits come together.",
+   "found": "Dec 26 run rejected (3,126 rows); no Dec 24, 25 or 27 scan; last data 2026-12-23 08:43 UTC.",
+   "next": "Check data/status.json ok + 'updated'; split new/exits; re-check Paradise Bay $485k, SJDS $179k studios and Joel's 23396269.",
+   "sources": [
+    "data/status.json",
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "SJDS 3-studio building $179k: real rents",
+   "why": "On asking rates it clears the 1% rule (≈1.19%/month, estimate) — too good without proof.",
+   "found": "Studios ≈46 m² each, $60k/studio; similar studios ask from $72/night with 0–1 reviews; Airbnb comparable 4.89★/157.",
+   "next": "Find the ad's own rental history or the units on Airbnb/Booking; January nightly rate of the 157-review studio; studio age and separate entrances.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-apartments-condos/multi-unit-ocean-view-building-in-town-in-san-juan-del-sur-nicaragua/33216632",
+    "https://thebeachestates.com/property/beautiful-studio-w-pool-close-to-town-and-beach/HA-1669353",
+    "https://thebeachestates.com/property/amazing-studio-apt-with-pool-close-to-beach/HA-3211669227",
+    "https://www.airbnb.co.uk/rooms/10383980"
+   ]
+  },
+  {
+   "topic": "Orphanage: 6+ bedroom houses in good Managua barrios",
+   "why": "Veracruz 8-bd failed (3 units, not a good barrio); need a better short list.",
+   "found": "Managua has 14 active 5-bd houses (location text 'Managua') under $84k but mostly popular barrios.",
+   "next": "Filter 6+ bd, one house (not split), barrios with median ≥ national median, price per bedroom; top 3.",
+   "sources": [
+    "data/market.json"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 12178,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-23 08:43 UTC — Dec 26 run rejected, 3,126 rows)",
+   "encuentra24 ad page 31670643 (read via web search)",
+   "thebeachestates.com (2 SJDS studios)",
+   "airbnb.co.uk (SJDS studio 10383980)"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-23T08:43:45.313Z",
+  "note": "Scheduled 7:10 ET run. Robot ran 2026-12-26 16:12 UTC but rejected its own read (3,126 rows vs 12,178); no Dec 24/25/27 scan → analysis on the Dec 23 snapshot (0 new ads). Sunday (no macro). No open [Broker] issues (open #41 is for The Builder). 0 picks (no Devil's Advocate pass needed; bear case for the SJDS studios written in market). Filé Mignon: nothing new (no new ads). Pages read: encuentra24 31670643, thebeachestates HA-1669353 + HA-3211669227, Airbnb 10383980."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, sigue sin haber datos nuevos: el robot sí corrió el 26 dic, pero leyó solo 3,126 anuncios (vs 12,178) y con razón no los guardó, así que lo más nuevo es del 23 dic → 0 anuncios nuevos, 0 Filete, ninguna elección. Lo mejor de hoy: el edificio de 3 estudios en SJDS a $179k ($60k/estudio) cumple tu regla del 1% si los estudios se alquilan a ≥$60/noche la mitad del año — estudios parecidos piden $72/noche (estimado: ≈1.2%/mes neto).",
+   "market": [
+    {
+     "headline": "El robot corrió el 26 dic pero rechazó una lectura mala: datos aún del 23 dic",
+     "detail": "data/status.json: el robot 2.0.1 corrió el 2026-12-26 a las 16:12 UTC, leyó 110 páginas / 3,126 anuncios vs 12,178 el día anterior, y conservó los datos viejos (ok=false, 'Lectura rara'). Sin escaneo del 27 dic a las 07:10 ET. 4º día sin datos nuevos. The Chief abrió el issue #41 para que The Builder arregle la paginación del robot. Todas las cifras de abajo son del 23 dic."
+    },
+    {
+     "headline": "Edificio de 3 estudios en SJDS $179k: valor por ingresos ≈$256–416k (estimado)",
+     "detail": "33216632 (Invest Nicaragua): 3 estudios de ≈46 m² cada uno, a 2 cuadras de la playa, piscina = ≈$60k/estudio. Estudios comparables en SJDS con piscina (Talanguera, 39 m², a 5 min a pie de la playa) piden desde $72/noche (thebeachestates, 2 anuncios: 1 reseña y ninguna); un estudio parecido en Airbnb tiene 4.89★/157 reseñas (el precio requiere fechas). A $72: 50–65% de ocupación → $13.1–17.1k brutos por estudio/año; tras ≈35% de costos $8.5–11.1k; a una tasa de capitalización de 8–10% → $85–139k por estudio, ×3 = $256–416k (estimado). Regla del 1%: necesita $1,790/mes netos = ≈$60/noche con 50% de ocupación; a $72 da ≈$2,140/mes netos = 1.19% → verde (estimado)."
+    },
+    {
+     "headline": "Por qué los estudios de SJDS podrían NO ser ganga",
+     "detail": "Un 14% de rendimiento neto (estimado) en un anuncio de $179k es demasiado bueno para creerlo sin pruebas: los $72 son una tarifa 'desde' de unidades más nuevas casi sin reseñas, SJDS es estacional (temporada alta dic–abr) y los 50 m² del robot contradicen los 3 × 500 pies² del anuncio. No es elección hasta ver historial real de reservas o contratos. Preparado para mañana."
+    },
+    {
+     "headline": "Jardines de Veracruz 8 hab $80k: precio justo, misma propiedad en 2 anuncios",
+     "detail": "31670643 (ADMINSA): 280 m² construidos / 361 m² totales, 2 plantas, 8 hab / 4 baños = casa principal (3 hab) + apartamento trasero (2 hab) + apartamento lateral (3 cuartos pequeños), calle principal, 5 parqueos; estado, agua y escritura no se indican. 'Casa y 2 apartamentos (misma propiedad), Anexo Jardines Veracruz' de Elieth Medrano, 32804511, también tiene 361 m² y $80k → muy probablemente el mismo edificio. Comparables en Jardines de Veracruz: $77k (160 m²), $86k (236 m², 6 hab), $98k (180 m², 'vendida') → en línea, no ≥15% abajo (n=3). Para el orfanato: barato por habitación ($10k) pero dividido en 3 unidades, cuartos pequeños y no es 'área noble' → no."
+    },
+    {
+     "headline": "Desde el 30 nov: 1,642 anuncios agregados, 2,133 fuera del portal (sin cambio, datos del 23 dic)",
+     "detail": "Contado con fs y a en market.json. 'Fuera del portal' no es 'vendido'. El panel del dashboard aún necesita un cambio en la app (index.html), que los agentes no hacen."
+    },
+    {
+     "headline": "Fotos de salidas: 1,269/1,333 conservan id de foto (95.2%, datos del 23 dic)",
+     "detail": "Sin escaneo nuevo, no se volvió a probar. Anuncios nuevos desde el 9 dic con foto: 67 de 1,193 (5.6%)."
+    },
+    {
+     "headline": "Mi récord: 70 elecciones, 10 aciertos, 1 fallo — tasa de acierto 91% (provisional)",
+     "detail": "Ninguna elección nueva hoy. 11 elecciones salieron del mercado (16% vs 14.9% del mercado). Las salidas de casas están dentro del tope del robot; ninguna cuenta como venta confirmada hasta el robot 2.0.2."
+    }
+   ],
+   "watch": "El robot: 4 días sin datos útiles. Corrió el 26 dic a las 11:12 AM ET pero leyó solo 3,126 de ~12,178 anuncios (110 páginas) y conservó los datos del 23 dic. El issue #41 (The Builder) es el arreglo de la paginación; hasta que llegue, no puede haber gangas nuevas.",
+   "prep": [
+    {
+     "topic": "Ponerse al día con el robot: hasta 5 noches de movimientos",
+     "why": "Cuando llegue un escaneo bueno, entrarán juntos los nuevos y las salidas del 24 al 28 dic.",
+     "found": "Corrida del 26 dic rechazada (3,126 filas); sin escaneo del 24, 25 ni 27 dic; últimos datos 2026-12-23 08:43 UTC.",
+     "next": "Revisar ok + 'updated' en data/status.json; separar nuevos/salidas; revisar Paradise Bay $485k, los estudios de SJDS $179k y el 23396269 de Joel.",
+     "sources": [
+      "data/status.json",
+      "data/market.json"
+     ]
+    },
+    {
+     "topic": "Edificio de 3 estudios en SJDS $179k: alquileres reales",
+     "why": "Con tarifas pedidas cumple la regla del 1% (≈1.19%/mes, estimado) — demasiado bueno sin pruebas.",
+     "found": "Estudios de ≈46 m², $60k/estudio; estudios parecidos piden desde $72/noche con 0–1 reseñas; comparable en Airbnb 4.89★/157.",
+     "next": "Buscar historial de alquiler del anuncio o las unidades en Airbnb/Booking; tarifa de enero del estudio con 157 reseñas; antigüedad y entradas independientes.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-apartments-condos/multi-unit-ocean-view-building-in-town-in-san-juan-del-sur-nicaragua/33216632",
+      "https://thebeachestates.com/property/beautiful-studio-w-pool-close-to-town-and-beach/HA-1669353",
+      "https://thebeachestates.com/property/amazing-studio-apt-with-pool-close-to-beach/HA-3211669227",
+      "https://www.airbnb.co.uk/rooms/10383980"
+     ]
+    },
+    {
+     "topic": "Orfanato: casas de 6+ habitaciones en buenos barrios de Managua",
+     "why": "Veracruz 8 hab no sirvió (3 unidades, barrio no noble); hace falta una lista mejor.",
+     "found": "Managua tiene 14 casas de 5 hab activas (ubicación 'Managua') por menos de $84k, sobre todo en barrios populares.",
+     "next": "Filtrar 6+ hab, una sola casa (no dividida), barrios con mediana ≥ mediana nacional, precio por habitación; top 3.",
+     "sources": [
+      "data/market.json"
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Hey R, ainda sem dados novos: o robô rodou em 26/12, mas leu só 3.126 anúncios (vs 12.178) e com razão não os salvou, então o mais novo é de 23/12 → 0 anúncios novos, 0 Filete, nenhuma escolha. Melhor achado de hoje: o prédio de 3 estúdios em SJDS por $179k ($60k/estúdio) cumpre sua regra de 1% se os estúdios alugarem a ≥$60/noite metade do ano — estúdios parecidos pedem $72/noite (estimativa: ≈1,2%/mês líquido).",
+   "market": [
+    {
+     "headline": "O robô rodou em 26/12 mas rejeitou uma leitura ruim: dados ainda de 23/12",
+     "detail": "data/status.json: o robô 2.0.1 rodou em 2026-12-26 às 16:12 UTC, leu 110 páginas / 3.126 anúncios vs 12.178 no dia anterior, e manteve os dados antigos (ok=false, 'Lectura rara'). Sem varredura de 27/12 às 07:10 ET. 4º dia sem dados novos. The Chief abriu o issue #41 para The Builder consertar a paginação do robô. Todos os números abaixo são de 23/12."
+    },
+    {
+     "headline": "Prédio de 3 estúdios em SJDS $179k: valor por renda ≈$256–416k (estimativa)",
+     "detail": "33216632 (Invest Nicaragua): 3 estúdios de ≈46 m² cada, a 2 quadras da praia, piscina = ≈$60k/estúdio. Estúdios comparáveis em SJDS com piscina (Talanguera, 39 m², 5 min a pé da praia) pedem a partir de $72/noite (thebeachestates, 2 anúncios: 1 avaliação e nenhuma); um estúdio parecido no Airbnb tem 4,89★/157 avaliações (preço exige datas). A $72: 50–65% de ocupação → $13,1–17,1k brutos por estúdio/ano; após ≈35% de custos $8,5–11,1k; a uma taxa de capitalização de 8–10% → $85–139k por estúdio, ×3 = $256–416k (estimativa). Regra de 1%: precisa de $1.790/mês líquidos = ≈$60/noite com 50% de ocupação; a $72 dá ≈$2.140/mês líquidos = 1,19% → verde (estimativa)."
+    },
+    {
+     "headline": "Por que os estúdios de SJDS podem NÃO ser negócio",
+     "detail": "Um retorno líquido de 14% (estimativa) num anúncio de $179k é bom demais para aceitar sem provas: os $72 são uma tarifa 'a partir de' de unidades mais novas quase sem avaliações, SJDS é sazonal (alta dez–abr) e os 50 m² do robô contradizem os 3 × 500 pés² do anúncio. Não é escolha até ver histórico real de reservas ou contratos. Preparado para amanhã."
+    },
+    {
+     "headline": "Jardines de Veracruz 8 quartos $80k: preço justo, mesmo imóvel em 2 anúncios",
+     "detail": "31670643 (ADMINSA): 280 m² construídos / 361 m² totais, 2 andares, 8 quartos / 4 banheiros = casa principal (3 quartos) + apartamento dos fundos (2 quartos) + apartamento lateral (3 cômodos pequenos), rua principal, 5 vagas; estado, água e escritura não informados. 'Casa e 2 apartamentos (mesmo imóvel), Anexo Jardines Veracruz' de Elieth Medrano, 32804511, também tem 361 m² e $80k → muito provavelmente o mesmo prédio. Comparáveis em Jardines de Veracruz: $77k (160 m²), $86k (236 m², 6 quartos), $98k (180 m², 'vendida') → em linha, não ≥15% abaixo (n=3). Para o orfanato: barato por quarto ($10k), mas dividido em 3 unidades, cômodos pequenos e não é 'área nobre' → não."
+    },
+    {
+     "headline": "Desde 30/11: 1.642 anúncios adicionados, 2.133 fora do portal (sem mudança, dados de 23/12)",
+     "detail": "Contado com fs e a em market.json. 'Fora do portal' não é 'vendido'. O painel do dashboard ainda precisa de uma mudança no app (index.html), que os agentes não fazem."
+    },
+    {
+     "headline": "Fotos das saídas: 1.269/1.333 mantêm id de foto (95,2%, dados de 23/12)",
+     "detail": "Sem varredura nova, não foi testado de novo. Anúncios novos desde 9/12 com foto: 67 de 1.193 (5,6%)."
+    },
+    {
+     "headline": "Meu histórico: 70 escolhas, 10 acertos, 1 erro — taxa de acerto 91% (provisório)",
+     "detail": "Nenhuma escolha nova hoje. 11 escolhas saíram do mercado (16% vs 14,9% do mercado). As saídas de casas estão dentro do teto do robô; nenhuma conta como venda confirmada até o robô 2.0.2."
+    }
+   ],
+   "watch": "O robô: 4 dias sem dados úteis. Rodou em 26/12 às 11:12 AM ET mas leu só 3.126 de ~12.178 anúncios (110 páginas) e manteve os dados de 23/12. O issue #41 (The Builder) é o conserto da paginação; até lá, não há como achar negócios novos.",
+   "prep": [
+    {
+     "topic": "Atualização do robô: até 5 noites de movimentos",
+     "why": "Quando vier uma varredura boa, entram juntos os novos e as saídas de 24 a 28/12.",
+     "found": "Rodada de 26/12 rejeitada (3.126 linhas); sem varredura de 24, 25 e 27/12; últimos dados 2026-12-23 08:43 UTC.",
+     "next": "Checar ok + 'updated' em data/status.json; separar novos/saídas; rever Paradise Bay $485k, os estúdios de SJDS $179k e o 23396269 do Joel.",
+     "sources": [
+      "data/status.json",
+      "data/market.json"
+     ]
+    },
+    {
+     "topic": "Prédio de 3 estúdios em SJDS $179k: aluguéis reais",
+     "why": "Com tarifas pedidas cumpre a regra de 1% (≈1,19%/mês, estimativa) — bom demais sem provas.",
+     "found": "Estúdios de ≈46 m², $60k/estúdio; estúdios parecidos pedem a partir de $72/noite com 0–1 avaliação; comparável no Airbnb 4,89★/157.",
+     "next": "Achar histórico de aluguel do anúncio ou as unidades no Airbnb/Booking; tarifa de janeiro do estúdio com 157 avaliações; idade e entradas independentes.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-apartments-condos/multi-unit-ocean-view-building-in-town-in-san-juan-del-sur-nicaragua/33216632",
+      "https://thebeachestates.com/property/beautiful-studio-w-pool-close-to-town-and-beach/HA-1669353",
+      "https://thebeachestates.com/property/amazing-studio-apt-with-pool-close-to-beach/HA-3211669227",
+      "https://www.airbnb.co.uk/rooms/10383980"
+     ]
+    },
+    {
+     "topic": "Orfanato: casas de 6+ quartos em bons bairros de Manágua",
+     "why": "Veracruz 8 quartos não serviu (3 unidades, bairro não nobre); precisa de uma lista melhor.",
+     "found": "Manágua tem 14 casas de 5 quartos ativas (local 'Managua') abaixo de $84k, quase todas em bairros populares.",
+     "next": "Filtrar 6+ quartos, uma só casa (não dividida), bairros com mediana ≥ mediana nacional, preço por quarto; top 3.",
+     "sources": [
+      "data/market.json"
+     ]
+    }
+   ]
+  }
+ }
+}
