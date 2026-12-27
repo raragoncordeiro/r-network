@@ -1,0 +1,741 @@
+{
+ "date": "2026-12-27",
+ "hook": "Hey R, cows grazing good pasture part of the day gave the same milk as cows on silage + concentrate in a pen (25.8 vs 25.9 L) — and total cost per litre fell ~20% (R$0.46 → 0.36), profit per litre +50%. Also: shutting a Guinea-grass paddock in February instead of April stored ~4× more standing feed for the dry season (3.8 vs 0.9 t DM/ha) — but at 7% protein, so add urea; and a small summer supplement to Brangus cows on green grass showed no gain in Florida.",
+ "prep": [
+  {
+   "topic": "South Africa (6) — phosphorus supplementation of beef cows on P-poor veld: calving rate and weaning weight (EN)",
+   "why": "Tropical soils at Aposentillo/La Cruz are often P-poor; minerals are cheap and R's cows may be short. A measured calving response would be a big-ROI number.",
+   "found": "Candidates found by search (not opened): UP repository thesis 2263/27405; SAJAS (AJOL) article 44323.",
+   "next": "Keep g P/cow/day, calving % with vs without, kg weaned, cost of lick per cow/year.",
+   "sources": [
+    {
+     "t": "UP repository 2263/27405 (candidate)",
+     "u": "https://repository.up.ac.za/handle/2263/27405"
+    },
+    {
+     "t": "SAJAS AJOL 44323 (candidate)",
+     "u": "https://ajol.info/index.php/sajas/article/view/44323/27832"
+    }
+   ]
+  },
+  {
+   "topic": "Mexico (7) — multinutritional blocks for grazing young bulls in the dry tropics: weight gain and cost (ES)",
+   "why": "Urea-molasses blocks are the cheapest way to fix the low protein of deferred dry-season grass (today's Cavallero paper).",
+   "found": "Candidates found by search (not opened): Universidad y Ciencia 28(1) art. 4 (SciELO México); same article record in Biblat.",
+   "next": "Keep g/day of block eaten, ADG with vs without, cost per kg extra gain.",
+   "sources": [
+    {
+     "t": "Universidad y Ciencia v28n1a4 (candidate)",
+     "u": "https://www.scielo.org.mx/pdf/uc/v28n1/v28n1a4.pdf"
+    },
+    {
+     "t": "Biblat record — toretes en pastoreo + bloque multinutricional (candidate)",
+     "u": "https://biblat.unam.mx/es/revista/universidad-y-ciencia/articulo/cambio-de-peso-de-toretes-en-pastoreo-en-el-tropico-respuesta-a-suplementacion-con-bloque-multinutricional"
+    }
+   ]
+  },
+  {
+   "topic": "Florida (5) — shade for grazing cattle in the Panhandle: gain and grazing behaviour (EN)",
+   "why": "Shade on pasture (not feedlot) is still thin in the notebook and matters for both farms.",
+   "found": "Candidates found by search (not opened): UF/IFAS NFREC article (Rostoll, Dubeux, DiLorenzo 2017); PLOS ONE PMC10355427.",
+   "next": "Keep ADG shade vs no shade, body temperature/THI, m² shade per head, cost of shade structure or trees.",
+   "sources": [
+    {
+     "t": "UF/IFAS NFREC – impact of shade in the Florida Panhandle (candidate)",
+     "u": "https://nwdistrict.ifas.ufl.edu/phag/2017/12/01/the-impact-of-shade-on-cattle-performance-in-the-florida-panhandle/"
+    },
+    {
+     "t": "PMC10355427 (candidate)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10355427"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Desempenho de vacas leiteiras em pastagem de alfafa suplementada com silagem de milho e concentrado e viabilidade econômica do sistema",
+   "authors": "Peres Netto D, Rodrigues AA, Wechsler FS, Ferreira RP, Mendonça FC, Freitas AR",
+   "year": 2011,
+   "journal": "Arquivo Brasileiro de Medicina Veterinária e Zootecnia 63(2):399–407",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/890294/1/40137762Diego.pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (São Carlos, SP)",
+   "climate": "tropical (1,502 mm)",
+   "topic": "dairy feeding system (grazed pasture vs confinement: cost per litre)",
+   "finding": "24 mid-lactation Holsteins (576 kg, 176 DIM), 8 per treatment, 84 days (Sep–Dec 2007), randomized blocks. Confinement on corn silage + concentrate vs irrigated alfalfa grazed 4 h/day vs grazed freely (both still got silage + concentrate). Milk 25.9 / 25.8 / 25.2 L/cow/d (not different); liveweight change NS. Total cost R$0.459 / 0.370 / 0.364 per litre; profit R$0.191 / 0.279 / 0.286 per litre at R$0.65; milk per hectare of feed area 45.7 / 59.3 / 63.0 L/ha/d. Silage cost per litre fell from R$0.186 to 0.110 / 0.070.",
+   "simple": "Same milk (≈25.8 L/cow/day) whether cows ate silage in a pen or grazed good legume pasture part of the day — but grazing cut total cost per litre ~20% (R$0.46 → 0.36) and lifted profit per litre ~50%.",
+   "analogy": "Like letting the cows harvest their own feed instead of paying the chopper, the truck and the silo bag — same milk in the tank, fewer bills.",
+   "chart": {
+    "type": "bars",
+    "title": "Total cost per litre of milk by feeding system (R$/L, 2007)",
+    "labels": [
+     "Confinement (silage + conc.)",
+     "Alfalfa grazing 4 h/d",
+     "Alfalfa grazing free"
+    ],
+    "values": [
+     0.459,
+     0.37,
+     0.364
+    ],
+    "unit": "R$/L",
+    "highlight": 2,
+    "note": "Peres Netto et al. 2011, cost table; milk 25.9 / 25.8 / 25.2 L/cow/d (NS)"
+   },
+   "apply": {
+    "finca": "La Cruz (green most of the year): put milking cows on the best paddock (Mombasa/legume mix) part of the day and cut silage/concentrate, not the reverse; Aposentillo needs the silage in the dry months.",
+    "dairy": "Feed is ~45–70% of milk cost; every R$/US$ cent saved per litre on the farm is margin a future plant can share or use to pay a quality bonus.",
+    "broker": "",
+    "msc": "Randomized blocks but 8 cows/treatment, 84 days, high-yield Holsteins → evidence C."
+   },
+   "links": [
+    "Agrees with Jobim 2006 and Arguedas 2025 in this notebook: cheaper forage can replace part of the expensive feed without losing milk — the money is in cost per litre, not litres per cow.",
+    "Clashes in scale with Schoonhoven 2005 (Costa Rica): there silage was the cheap option because there was no green grass — dry season changes the answer."
+   ],
+   "quiz": [
+    {
+     "q": "How much did total cost per litre fall from confinement to free alfalfa grazing?",
+     "options": [
+      "~5%",
+      "~20%",
+      "~60%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Milk per cow on free grazing vs confinement was…",
+     "options": [
+      "Much lower",
+      "About the same",
+      "Much higher"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where does this lesson fit best for R?",
+     "options": [
+      "La Cruz in the wet months",
+      "Aposentillo in April",
+      "Neither"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Replace part of the corn silage + concentrate with grazed high-quality (irrigated alfalfa) pasture",
+    "result": "Milk unchanged (25.9 vs 25.2 L/cow/d, NS); total cost −R$0.095/L (−21%); profit +R$0.095/L (+50%); milk/ha of feed area +38%",
+    "cost": "Irrigated pasture establishment not separated in the paper; operating cost R$0.292 vs 0.413/L (2007)",
+    "confidence": "medium-low — randomized, but 8 cows/group, 84 days, Holsteins at 25 L, one site"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Alfalfa will not persist in hot lowland Nicaragua; the transferable lesson is the system: graze good grass/legume and buy less silage + concentrate. La Cruz yes in the wet months; Aposentillo only with irrigated paddocks or in the rains."
+   },
+   "evidence": "C",
+   "caveat": "High-yield Holsteins (25 L) on irrigated alfalfa with silage and concentrate kept in every treatment; R's zebu-cross cows give far less, alfalfa won't grow in Chinandega, 2007 reals — and 8 cows/group can't see small milk drops.",
+   "transfer": "medium",
+   "trial": "La Cruz, rainy season: 10 milking cows on the best paddock 6 h/day + half the concentrate vs 10 on the usual ration for 60 days; record litres daily and feed bought → cost per litre."
+  },
+  {
+   "title": "Efecto del momento de diferimiento y utilización sobre el rendimiento y la calidad de Megathyrsus maximus cv. Gatton panic, en el Chaco semiárido",
+   "authors": "Cavallero MI, Pinto JJ, Bono GR, Rigonatto GM",
+   "year": 2023,
+   "journal": "Agrotecnia (UNNE) 33:12–17",
+   "lang": "es",
+   "url": "https://revistas.unne.edu.ar/index.php/agr/article/view/6896/6301",
+   "open_access": true,
+   "region": "Argentina – semi-arid Chaco (Ing. Juárez, Formosa)",
+   "climate": "semi-arid (650 mm; 504 mm that year)",
+   "topic": "drought management (deferred standing forage of Guinea grass)",
+   "finding": "Gatton panic (Megathyrsus maximus, 4-year stand) was cut level and then closed on 17 Feb, 17 Mar or 17 Apr 2020 and harvested on 17 Jun or 17 Aug (split-plot, 4 reps, no interaction). Standing forage: 3,802 / 2,376 / 879 kg DM/ha (p<0.01); crude protein 7.43 / 8.88 / 13.70%; NDF 72.4 / 69.9 / 67.7%; leaf:stem 0.72 / 1.23 / 4.91. June vs August harvest: 2,621 vs 2,083 kg DM/ha (NS), CP 10.7 vs 9.3% (p=0.03). Authors: March/April forage covers a beef cow's ~8.5% CP need; February forage needs a protein supplement.",
+   "simple": "Close a Guinea-grass paddock early (Feb) → ~3.8 t of dry standing feed per hectare but only 7.4% protein. Close it 2 months later (Apr) → under 0.9 t but 13.7% protein. March is the middle: 2.4 t at 8.9%, enough protein for a beef cow.",
+   "analogy": "Like filling the barn: fill it early and you get more bales but poorer ones; fill it late and you get fewer, better bales — choose by which animals will eat it.",
+   "chart": {
+    "type": "bars",
+    "title": "Standing Gatton panic stored for winter by closing date (kg DM/ha)",
+    "labels": [
+     "Closed 17 Feb",
+     "Closed 17 Mar",
+     "Closed 17 Apr"
+    ],
+    "values": [
+     3802,
+     2376,
+     879
+    ],
+    "unit": "kg DM/ha",
+    "highlight": 1,
+    "note": "Cavallero et al. 2023, Table 1; crude protein 7.4 / 8.9 / 13.7%"
+   },
+   "apply": {
+    "finca": "Aposentillo: shut 1–2 Mombasa/Guinea paddocks ~2–3 months before the rains stop (Sep–Oct) as standing feed for Jan–Mar; early-closed = volume for dry cows + urea/molasses, late-closed = protein for milking cows and weaners.",
+    "dairy": "Standing hay costs almost nothing in cash; it can carry the dry cows and heifers so silage goes only to the milking cows.",
+    "broker": "",
+    "msc": "Split-plot, 4 reps, 1 year, clipped plots, no animals → evidence C."
+   },
+   "links": [
+    "Complements Schoonhoven 2005 and Alves 2017 (silage): deferred standing grass is the zero-machinery reserve; silage is for cows that need more energy.",
+    "Agrees with the Cerrado drought notes: dry-season feed must be stored as standing forage or silage — the choice is volume vs quality."
+   ],
+   "quiz": [
+    {
+     "q": "Closing the paddock in February instead of April gave about how much more standing forage?",
+     "options": [
+      "~1.5×",
+      "~4×",
+      "~10×"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which closing date gave enough protein (~8.5%) for a beef cow and decent volume?",
+     "options": [
+      "February",
+      "March",
+      "April only"
+     ],
+     "a": 1
+    },
+    {
+     "q": "If R closes a paddock early for volume, what should he add in the dry season?",
+     "options": [
+      "Nothing",
+      "A protein source (urea/molasses or legume)",
+      "More salt only"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Close (defer) a Guinea-grass paddock in Feb vs Mar vs Apr, graze it in the dry season",
+    "result": "3,802 / 2,376 / 879 kg DM/ha standing feed; crude protein 7.4 / 8.9 / 13.7%",
+    "cost": "No cash cost (estimate): only the grazing given up for 2–4 months; early closure needs a protein supplement (urea-molasses ≈ US$0.10–0.20/cow/day, estimate)",
+    "confidence": "medium — split-plot with 4 reps and clear P<0.01, but 1 dry year, small clipped plots, no animal data"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Aposentillo's 5–6-month dry season is the textbook case: Guinea/Mombasa grass is already there and deferring costs only management. Expect faster, stemmier growth than in the Chaco, so close a bit later. La Cruz rarely needs it."
+   },
+   "evidence": "C",
+   "caveat": "One dry year (504 mm, frosts) on small clipped plots with no cattle; in hot, wetter Aposentillo closed Mombasa grows faster and goes stemmy sooner, and standing grass loses leaf over a 5–6-month dry season — protein may fall further.",
+   "transfer": "high",
+   "trial": "Aposentillo: close 1 paddock in early Sep and 1 in mid-Oct; clip 3 × 1 m² before grazing in Feb and send to lab for CP; count cow-days each paddock carries → kg DM and cow-days per ha by closing date."
+  },
+  {
+   "title": "Does year-round supplementation of cows pay off? (FCEB interim report)",
+   "authors": "Moriel P, Vendramini J, Prevatt C, DiLorenzo N, Peñagaricano F, Ferraretto L",
+   "year": 2017,
+   "journal": "UF/IFAS Florida Cattle Enhancement Board grant progress report (FCEB No. 6, project AGR7486) — interim data, not peer-reviewed; year inferred from 2017 data",
+   "lang": "en",
+   "url": "https://animal.ifas.ufl.edu/media/animalifasufledu/animal-sciences-website/research/florida-cattle-enhancement-board/2016-2017/FY-16-17-Moriel-Does-year-round-supplementation-of-cows-pay-off.pdf",
+   "open_access": true,
+   "region": "Florida (Ona, Range Cattle REC)",
+   "climate": "humid subtropical",
+   "topic": "supplementation (year-round vs dry-season-only supplement for cows)",
+   "finding": "Mature Brangus cows on bahiagrass, 6 pastures × 14 pairs (2 pastures per treatment). Control = molasses only Nov–Apr; YMOL = year-round molasses; YCUB = year-round range cubes (~600 lb DM/cow/yr in all). Summer level 0.62 lb molasses (+0.13 lb mineral salt) or 0.72 lb cubes/cow/d. After 56 days (Jun–Aug 2017): BCS 5.04 / 5.10 / 5.14 (P=0.42), cow ADG NS (P=0.34), calf ADG 1.87 / 1.99 / 2.02 lb/d (P=0.52); cubes raised blood glucose/IGF-1 slightly. Pregnancy, weaning and economics not yet reported (interim).",
+   "simple": "Giving cows ~0.3 kg/day of molasses or cubes in the green summer months did not change their condition (BCS 5.0–5.1) or calf growth (~0.85–0.92 kg/day) in 2 months. Interim data only — pregnancy and money results still missing.",
+   "analogy": "Like topping up a full tank: when the pasture is green, a little extra feed has nowhere to go.",
+   "chart": {
+    "type": "bars",
+    "title": "Calf daily gain Jun–Aug by cow supplement program (kg/day)",
+    "labels": [
+     "Dry-season molasses only",
+     "Year-round molasses",
+     "Year-round cubes"
+    ],
+    "values": [
+     0.85,
+     0.9,
+     0.92
+    ],
+    "unit": "kg/day",
+    "highlight": 0,
+    "note": "Moriel et al. 2017 interim, Table 1 (1.87/1.99/2.02 lb/d, P=0.52)"
+   },
+   "apply": {
+    "finca": "La Cruz and Aposentillo in the rains: don't spend on routine molasses/cubes for cows on green pasture; keep only mineral salt and put the money into the dry season.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Interim, 2 pastures per treatment, 56 days → evidence C at best; treat 'no effect' as 'not shown yet'."
+   },
+   "links": [
+    "Agrees with Turner 1985 (Montana) and Erasmus 1985 (South Africa) in this notebook: supplement pays when the grass is poor (winter/dry), not when it is green.",
+    "Does not clash with Moriel 2020 (heifers): growing heifers needed extra feed to get pregnant; mature cows on green grass did not."
+   ],
+   "quiz": [
+    {
+     "q": "What happened to calf gain when cows got a small summer supplement?",
+     "options": [
+      "+30%",
+      "No significant change",
+      "−20%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why is this result not final?",
+     "options": [
+      "Interim: pregnancy and economics not reported yet",
+      "It used dairy cows",
+      "It was in a desert"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where should R spend supplement money first?",
+     "options": [
+      "Green rainy months",
+      "Dry season",
+      "Same every month"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "~0.3 kg/cow/day molasses or range cubes in the green summer months (on top of dry-season molasses)",
+    "result": "No change in 56 d: BCS 5.04 vs 5.10–5.14 (P=0.42), calf ADG 0.85 vs 0.90–0.92 kg/d (P=0.52)",
+    "cost": "Per-cow cost not reported; estimate ~US$0.05–0.10/cow/day (≈US$5–9/cow over 90 summer days) spent with no measured return yet",
+    "confidence": "low — interim report, 56 days, 2 pastures per treatment; pregnancy and economics pending"
+   },
+   "nicaragua": {
+    "fit": "Skip",
+    "why": "For both farms in the rainy season: no measured return from small supplements to cows on green pasture. Keep mineral salt year-round and save molasses/urea for the Aposentillo dry season."
+   },
+   "evidence": "C",
+   "caveat": "Unreviewed interim data, 56 days, only 2 pastures per treatment as real replicates; pregnancy rate and economics — the point of the study — are missing, so 'no effect' may be low power, not proof.",
+   "transfer": "medium",
+   "trial": "La Cruz rainy season: 2 cow groups, one with 0.3 kg molasses/day, one with mineral salt only, 90 days; BCS score monthly, weigh calves at start/end → kg calf per US$ spent."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, vacas pastoreando buen pasto parte del día dieron la misma leche que vacas con ensilaje + concentrado en corral (25,8 vs 25,9 L) — y el costo total por litro bajó ~20% (R$0,46 → 0,36), la ganancia por litro +50%. Además: cerrar un potrero de Guinea en febrero en vez de abril guardó ~4× más pasto en pie para la seca (3,8 vs 0,9 t MS/ha) — pero con 7% de proteína, así que agrega urea; y un suplemento pequeño en verano a vacas Brangus en pasto verde no mostró ganancia en Florida.",
+   "prep": [
+    {
+     "topic": "Sudáfrica (6) — suplementación con fósforo de vacas de carne en veld pobre en P: % de parición y peso al destete (EN)",
+     "why": "Los suelos tropicales de Aposentillo/La Cruz suelen ser pobres en P; los minerales son baratos y tus vacas pueden estar cortas. Una respuesta medida en parición sería un número de alto retorno.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): tesis UP 2263/27405; artículo SAJAS (AJOL) 44323.",
+     "next": "Guardar g P/vaca/día, % parición con vs sin, kg destetados, costo del mineral por vaca/año."
+    },
+    {
+     "topic": "México (7) — bloques multinutricionales para toretes en pastoreo en trópico seco: ganancia de peso y costo (ES)",
+     "why": "Los bloques de urea-melaza son la forma más barata de corregir la baja proteína del pasto diferido en la seca (paper de Cavallero de hoy).",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): Universidad y Ciencia 28(1) art. 4 (SciELO México); mismo artículo en Biblat.",
+     "next": "Guardar g/día de bloque consumido, GDP con vs sin, costo por kg extra."
+    },
+    {
+     "topic": "Florida (5) — sombra para ganado en pastoreo en el Panhandle: ganancia y comportamiento (EN)",
+     "why": "La sombra en potrero (no en corral) sigue flaca en el cuaderno y sirve para las dos fincas.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): artículo UF/IFAS NFREC (Rostoll, Dubeux, DiLorenzo 2017); PLOS ONE PMC10355427.",
+     "next": "Guardar GDP con vs sin sombra, temperatura corporal/ITH, m² de sombra por cabeza, costo de estructura o árboles."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "24 vacas Holstein a mitad de lactancia (576 kg, 176 días en leche), 8 por tratamiento, 84 días (sep–dic 2007), bloques al azar. Confinamiento con ensilaje de maíz + concentrado vs alfalfa irrigada pastoreada 4 h/día vs pastoreo libre (ambos seguían con ensilaje + concentrado). Leche 25,9 / 25,8 / 25,2 L/vaca/d (sin diferencia); cambio de peso NS. Costo total R$0,459 / 0,370 / 0,364 por litro; ganancia R$0,191 / 0,279 / 0,286 por litro a R$0,65; leche por hectárea de área de alimento 45,7 / 59,3 / 63,0 L/ha/d. El costo del ensilaje por litro bajó de R$0,186 a 0,110 / 0,070.",
+     "simple": "La misma leche (≈25,8 L/vaca/día) con vacas comiendo ensilaje en corral o pastoreando buena leguminosa parte del día — pero el pastoreo bajó el costo total por litro ~20% (R$0,46 → 0,36) y subió la ganancia por litro ~50%.",
+     "analogy": "Como dejar que las vacas cosechen su propia comida en vez de pagar la picadora, el camión y la bolsa del silo — misma leche en el tanque, menos facturas.",
+     "chart": {
+      "title": "Costo total por litro de leche según sistema de alimentación (R$/L, 2007)",
+      "labels": [
+       "Confinamiento (ensilaje + conc.)",
+       "Pastoreo alfalfa 4 h/d",
+       "Pastoreo alfalfa libre"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz (verde casi todo el año): pon las vacas en ordeño en el mejor potrero (Mombasa/mezcla con leguminosa) parte del día y recorta ensilaje/concentrado, no al revés; Aposentillo sí necesita el ensilaje en los meses secos.",
+      "dairy": "El alimento es ~45–70% del costo de la leche; cada centavo ahorrado por litro en la finca es margen que la futura planta puede compartir o usar para pagar un bono de calidad.",
+      "broker": "",
+      "msc": "Bloques al azar pero 8 vacas/tratamiento, 84 días, Holstein de alta producción → evidencia C."
+     },
+     "links": [
+      "Coincide con Jobim 2006 y Arguedas 2025 del cuaderno: un forraje más barato puede reemplazar parte del alimento caro sin perder leche — la plata está en el costo por litro, no en litros por vaca.",
+      "Choca en escala con Schoonhoven 2005 (Costa Rica): ahí el ensilaje era lo barato porque no había pasto verde — la seca cambia la respuesta."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto bajó el costo total por litro del confinamiento al pastoreo libre de alfalfa?",
+       "options": [
+        "~5%",
+        "~20%",
+        "~60%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "La leche por vaca en pastoreo libre vs confinamiento fue…",
+       "options": [
+        "Mucho menor",
+        "Más o menos igual",
+        "Mucho mayor"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Dónde le sirve más esta lección a R?",
+       "options": [
+        "La Cruz en los meses de lluvia",
+        "Aposentillo en abril",
+        "En ninguna"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Reemplazar parte del ensilaje de maíz + concentrado con pasto de alta calidad pastoreado (alfalfa irrigada)",
+      "result": "Leche igual (25,9 vs 25,2 L/vaca/d, NS); costo total −R$0,095/L (−21%); ganancia +R$0,095/L (+50%); leche/ha de área de alimento +38%",
+      "cost": "El establecimiento del pasto irrigado no se separa en el paper; costo operativo R$0,292 vs 0,413/L (2007)",
+      "confidence": "media-baja — al azar, pero 8 vacas/grupo, 84 días, Holstein a 25 L, un solo sitio"
+     },
+     "nicaragua": {
+      "why": "La alfalfa no aguanta en las tierras bajas calientes de Nicaragua; lo que se transfiere es el sistema: pastorear buen pasto/leguminosa y comprar menos ensilaje + concentrado. La Cruz sí en los meses de lluvia; Aposentillo solo con potreros irrigados o en invierno."
+     },
+     "caveat": "Holstein de alta producción (25 L) en alfalfa irrigada, con ensilaje y concentrado en todos los tratamientos; las vacas cruzadas cebú de R dan mucho menos, la alfalfa no crece en Chinandega, reales de 2007 — y 8 vacas/grupo no detectan caídas pequeñas de leche.",
+     "trial": "La Cruz, invierno: 10 vacas en ordeño en el mejor potrero 6 h/día + la mitad del concentrado vs 10 con la ración de siempre por 60 días; anotar litros diarios y alimento comprado → costo por litro."
+    },
+    {
+     "finding": "Gatton panic (Megathyrsus maximus, pastura de 4 años) se cortó a ras y se cerró el 17 feb, 17 mar o 17 abr de 2020 y se cosechó el 17 jun o 17 ago (parcelas divididas, 4 repeticiones, sin interacción). Pasto en pie: 3.802 / 2.376 / 879 kg MS/ha (p<0,01); proteína bruta 7,43 / 8,88 / 13,70%; FDN 72,4 / 69,9 / 67,7%; hoja:tallo 0,72 / 1,23 / 4,91. Cosecha junio vs agosto: 2.621 vs 2.083 kg MS/ha (NS), PB 10,7 vs 9,3% (p=0,03). Los autores: el pasto de marzo/abril cubre el ~8,5% de PB que pide una vaca de cría; el de febrero necesita suplemento proteico.",
+     "simple": "Cierra temprano (feb) un potrero de Guinea → ~3,8 t de pasto seco en pie por hectárea pero solo 7,4% de proteína. Ciérralo 2 meses después (abr) → menos de 0,9 t pero con 13,7% de proteína. Marzo es el punto medio: 2,4 t al 8,9%, suficiente proteína para una vaca de cría.",
+     "analogy": "Como llenar la bodega: si la llenas temprano tienes más pacas pero peores; si la llenas tarde, menos pacas y mejores — elige según qué animales se las van a comer.",
+     "chart": {
+      "title": "Gatton panic en pie guardado para el invierno según fecha de cierre (kg MS/ha)",
+      "labels": [
+       "Cerrado 17 feb",
+       "Cerrado 17 mar",
+       "Cerrado 17 abr"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: cierra 1–2 potreros de Mombasa/Guinea ~2–3 meses antes de que paren las lluvias (sep–oct) como pasto en pie para ene–mar; cerrado temprano = volumen para vacas secas + urea/melaza, cerrado tarde = proteína para vacas en ordeño y destetes.",
+      "dairy": "El heno en pie casi no cuesta efectivo; puede mantener vacas secas y vaquillas para que el ensilaje vaya solo a las vacas en ordeño.",
+      "broker": "",
+      "msc": "Parcelas divididas, 4 repeticiones, 1 año, parcelas cortadas, sin animales → evidencia C."
+     },
+     "links": [
+      "Complementa a Schoonhoven 2005 y Alves 2017 (ensilaje): el pasto diferido en pie es la reserva sin maquinaria; el ensilaje es para las vacas que necesitan más energía.",
+      "Coincide con las notas de sequía del Cerrado: el alimento de la seca se guarda como pasto en pie o ensilaje — la elección es volumen vs calidad."
+     ],
+     "quiz": [
+      {
+       "q": "Cerrar el potrero en febrero en vez de abril dio ¿cuánto más pasto en pie?",
+       "options": [
+        "~1,5×",
+        "~4×",
+        "~10×"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué fecha de cierre dio proteína suficiente (~8,5%) para una vaca de cría y un volumen decente?",
+       "options": [
+        "Febrero",
+        "Marzo",
+        "Solo abril"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Si R cierra temprano por volumen, ¿qué debe agregar en la seca?",
+       "options": [
+        "Nada",
+        "Una fuente de proteína (urea/melaza o leguminosa)",
+        "Solo más sal"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Cerrar (diferir) un potrero de Guinea en feb vs mar vs abr y pastorearlo en la seca",
+      "result": "3.802 / 2.376 / 879 kg MS/ha de pasto en pie; proteína bruta 7,4 / 8,9 / 13,7%",
+      "cost": "Sin costo en efectivo (estimación): solo el pastoreo que se deja de usar 2–4 meses; el cierre temprano necesita suplemento proteico (urea-melaza ≈ US$0,10–0,20/vaca/día, estimación)",
+      "confidence": "media — parcelas divididas con 4 repeticiones y P<0,01 claro, pero 1 año seco, parcelas pequeñas cortadas, sin datos animales"
+     },
+     "nicaragua": {
+      "why": "La seca de 5–6 meses de Aposentillo es el caso de libro: el Guinea/Mombasa ya está ahí y diferir solo cuesta manejo. Espera un crecimiento más rápido y con más tallo que en el Chaco, así que cierra un poco más tarde. La Cruz casi no lo necesita."
+     },
+     "caveat": "Un solo año seco (504 mm, heladas) en parcelas pequeñas cortadas sin ganado; en Aposentillo, más caliente y lluvioso, el Mombasa cerrado crece más rápido y se encaña antes, y el pasto en pie pierde hoja en 5–6 meses de seca — la proteína puede caer más.",
+     "trial": "Aposentillo: cierra 1 potrero a inicios de sep y 1 a mediados de oct; corta 3 × 1 m² antes de pastorear en feb y manda a laboratorio la PB; cuenta los días-vaca que aguanta cada potrero → kg MS y días-vaca por ha según fecha de cierre."
+    },
+    {
+     "finding": "Vacas Brangus adultas en bahiagrass, 6 potreros × 14 pares (2 potreros por tratamiento). Control = melaza solo nov–abr; YMOL = melaza todo el año; YCUB = cubos todo el año (~600 lb MS/vaca/año en todos). Nivel de verano 0,62 lb de melaza (+0,13 lb de sal mineral) o 0,72 lb de cubos/vaca/d. A los 56 días (jun–ago 2017): CC 5,04 / 5,10 / 5,14 (P=0,42), GDP de la vaca NS (P=0,34), GDP del ternero 1,87 / 1,99 / 2,02 lb/d (P=0,52); los cubos subieron un poco glucosa/IGF-1 en sangre. Preñez, destete y economía aún no reportados (informe parcial).",
+     "simple": "Darle a las vacas ~0,3 kg/día de melaza o cubos en los meses verdes del verano no cambió su condición (CC 5,0–5,1) ni el crecimiento del ternero (~0,85–0,92 kg/día) en 2 meses. Solo datos parciales — faltan preñez y plata.",
+     "analogy": "Como echarle gasolina a un tanque lleno: cuando el pasto está verde, un poquito más de comida no tiene adónde ir.",
+     "chart": {
+      "title": "Ganancia diaria del ternero jun–ago según programa de suplemento de la vaca (kg/día)",
+      "labels": [
+       "Melaza solo en seca",
+       "Melaza todo el año",
+       "Cubos todo el año"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz y Aposentillo en lluvias: no gastes en melaza/cubos de rutina para vacas en pasto verde; deja solo la sal mineral y mete esa plata en la seca.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Parcial, 2 potreros por tratamiento, 56 días → evidencia C como mucho; 'sin efecto' = 'todavía no demostrado'."
+     },
+     "links": [
+      "Coincide con Turner 1985 (Montana) y Erasmus 1985 (Sudáfrica) del cuaderno: el suplemento paga cuando el pasto es malo (invierno/seca), no cuando está verde.",
+      "No choca con Moriel 2020 (vaquillas): las vaquillas en crecimiento sí necesitaron más comida para preñarse; las vacas adultas en pasto verde no."
+     ],
+     "quiz": [
+      {
+       "q": "¿Qué pasó con la ganancia del ternero cuando las vacas recibieron un suplemento pequeño en verano?",
+       "options": [
+        "+30%",
+        "Sin cambio significativo",
+        "−20%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Por qué este resultado no es definitivo?",
+       "options": [
+        "Es parcial: faltan preñez y economía",
+        "Usó vacas lecheras",
+        "Fue en un desierto"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Dónde debe gastar R primero la plata del suplemento?",
+       "options": [
+        "Meses verdes de lluvia",
+        "La seca",
+        "Igual todos los meses"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "~0,3 kg/vaca/día de melaza o cubos en los meses verdes del verano (además de la melaza de la seca)",
+      "result": "Sin cambio en 56 d: CC 5,04 vs 5,10–5,14 (P=0,42), GDP del ternero 0,85 vs 0,90–0,92 kg/d (P=0,52)",
+      "cost": "Costo por vaca no reportado; estimación ~US$0,05–0,10/vaca/día (≈US$5–9/vaca en 90 días de verano) gastados sin retorno medido aún",
+      "confidence": "baja — informe parcial, 56 días, 2 potreros por tratamiento; preñez y economía pendientes"
+     },
+     "nicaragua": {
+      "why": "Para las dos fincas en invierno: no hay retorno medido de suplementos pequeños a vacas en pasto verde. Mantén la sal mineral todo el año y guarda la melaza/urea para la seca de Aposentillo."
+     },
+     "caveat": "Datos parciales sin revisión, 56 días, solo 2 potreros por tratamiento como réplicas reales; la preñez y la economía — el objetivo del estudio — faltan, así que 'sin efecto' puede ser falta de poder estadístico, no prueba.",
+     "trial": "La Cruz en lluvias: 2 grupos de vacas, uno con 0,3 kg de melaza/día y otro solo con sal mineral, 90 días; condición corporal cada mes, pesar terneros al inicio y al final → kg de ternero por US$ gastado."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, vacas pastejando bom pasto parte do dia deram o mesmo leite que vacas com silagem + concentrado no cocho (25,8 vs 25,9 L) — e o custo total por litro caiu ~20% (R$0,46 → 0,36), o lucro por litro +50%. Além disso: vedar um piquete de capim-guiné em fevereiro em vez de abril guardou ~4× mais pasto em pé para a seca (3,8 vs 0,9 t MS/ha) — mas com 7% de proteína, então adicione ureia; e um suplemento pequeno no verão para vacas Brangus em pasto verde não mostrou ganho na Flórida.",
+   "prep": [
+    {
+     "topic": "África do Sul (6) — suplementação de fósforo para vacas de corte em pasto pobre em P: taxa de parição e peso à desmama (EN)",
+     "why": "Os solos tropicais de Aposentillo/La Cruz costumam ser pobres em P; mineral é barato e suas vacas podem estar deficientes. Uma resposta medida na parição seria um número de alto retorno.",
+     "found": "Candidatos achados por busca (não abertos): tese UP 2263/27405; artigo SAJAS (AJOL) 44323.",
+     "next": "Guardar g P/vaca/dia, % parição com vs sem, kg desmamados, custo do sal mineral por vaca/ano."
+    },
+    {
+     "topic": "México (7) — blocos multinutricionais para garrotes a pasto no trópico seco: ganho de peso e custo (ES)",
+     "why": "Blocos de ureia-melaço são o jeito mais barato de corrigir a proteína baixa do pasto vedado na seca (paper de Cavallero de hoje).",
+     "found": "Candidatos achados por busca (não abertos): Universidad y Ciencia 28(1) art. 4 (SciELO México); mesmo artigo no Biblat.",
+     "next": "Guardar g/dia de bloco consumido, GMD com vs sem, custo por kg extra."
+    },
+    {
+     "topic": "Flórida (5) — sombra para gado a pasto no Panhandle: ganho e comportamento (EN)",
+     "why": "Sombra no pasto (não no confinamento) ainda está fraca no caderno e serve às duas fazendas.",
+     "found": "Candidatos achados por busca (não abertos): artigo UF/IFAS NFREC (Rostoll, Dubeux, DiLorenzo 2017); PLOS ONE PMC10355427.",
+     "next": "Guardar GMD com vs sem sombra, temperatura corporal/ITU, m² de sombra por cabeça, custo da estrutura ou árvores."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "24 vacas Holandesas no meio da lactação (576 kg, 176 dias em lactação), 8 por tratamento, 84 dias (set–dez 2007), blocos casualizados. Confinamento com silagem de milho + concentrado vs alfafa irrigada pastejada 4 h/dia vs pastejo livre (ambos ainda com silagem + concentrado). Leite 25,9 / 25,8 / 25,2 L/vaca/d (sem diferença); variação de peso NS. Custo total R$0,459 / 0,370 / 0,364 por litro; lucro R$0,191 / 0,279 / 0,286 por litro a R$0,65; leite por hectare de área de alimento 45,7 / 59,3 / 63,0 L/ha/d. O custo da silagem por litro caiu de R$0,186 para 0,110 / 0,070.",
+     "simple": "O mesmo leite (≈25,8 L/vaca/dia) com vacas comendo silagem no cocho ou pastejando boa leguminosa parte do dia — mas o pastejo cortou o custo total por litro ~20% (R$0,46 → 0,36) e subiu o lucro por litro ~50%.",
+     "analogy": "Como deixar as vacas colherem a própria comida em vez de pagar a picadeira, o caminhão e o silo-bolsa — mesmo leite no tanque, menos contas.",
+     "chart": {
+      "title": "Custo total por litro de leite por sistema de alimentação (R$/L, 2007)",
+      "labels": [
+       "Confinamento (silagem + conc.)",
+       "Pastejo de alfafa 4 h/d",
+       "Pastejo de alfafa livre"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz (verde quase o ano todo): coloque as vacas em lactação no melhor piquete (Mombaça/consórcio com leguminosa) parte do dia e corte silagem/concentrado, não o contrário; Aposentillo precisa da silagem nos meses secos.",
+      "dairy": "A alimentação é ~45–70% do custo do leite; cada centavo economizado por litro na fazenda é margem que a futura planta pode dividir ou usar para pagar bônus de qualidade.",
+      "broker": "",
+      "msc": "Blocos casualizados mas 8 vacas/tratamento, 84 dias, Holandesas de alta produção → evidência C."
+     },
+     "links": [
+      "Concorda com Jobim 2006 e Arguedas 2025 do caderno: forragem mais barata pode substituir parte do alimento caro sem perder leite — o dinheiro está no custo por litro, não em litros por vaca.",
+      "Choca em escala com Schoonhoven 2005 (Costa Rica): lá a silagem era o barato porque não havia pasto verde — a seca muda a resposta."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto caiu o custo total por litro do confinamento para o pastejo livre de alfafa?",
+       "options": [
+        "~5%",
+        "~20%",
+        "~60%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "O leite por vaca no pastejo livre vs confinamento foi…",
+       "options": [
+        "Muito menor",
+        "Mais ou menos igual",
+        "Muito maior"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Onde esta lição serve mais ao R?",
+       "options": [
+        "La Cruz nos meses de chuva",
+        "Aposentillo em abril",
+        "Em nenhuma"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Substituir parte da silagem de milho + concentrado por pasto de alta qualidade pastejado (alfafa irrigada)",
+      "result": "Leite igual (25,9 vs 25,2 L/vaca/d, NS); custo total −R$0,095/L (−21%); lucro +R$0,095/L (+50%); leite/ha de área de alimento +38%",
+      "cost": "A implantação do pasto irrigado não é separada no artigo; custo operacional R$0,292 vs 0,413/L (2007)",
+      "confidence": "média-baixa — casualizado, mas 8 vacas/grupo, 84 dias, Holandesas a 25 L, um só local"
+     },
+     "nicaragua": {
+      "why": "A alfafa não persiste nas terras baixas quentes da Nicarágua; o que se transfere é o sistema: pastejar bom capim/leguminosa e comprar menos silagem + concentrado. La Cruz sim nos meses de chuva; Aposentillo só com piquetes irrigados ou nas águas."
+     },
+     "caveat": "Holandesas de alta produção (25 L) em alfafa irrigada, com silagem e concentrado em todos os tratamentos; as vacas mestiças zebu do R dão bem menos, alfafa não cresce em Chinandega, reais de 2007 — e 8 vacas/grupo não detectam quedas pequenas de leite.",
+     "trial": "La Cruz, nas águas: 10 vacas em lactação no melhor piquete 6 h/dia + metade do concentrado vs 10 na ração de sempre por 60 dias; anotar litros diários e alimento comprado → custo por litro."
+    },
+    {
+     "finding": "Capim Gatton panic (Megathyrsus maximus, pasto de 4 anos) foi rebaixado e vedado em 17 fev, 17 mar ou 17 abr de 2020 e colhido em 17 jun ou 17 ago (parcelas subdivididas, 4 repetições, sem interação). Pasto em pé: 3.802 / 2.376 / 879 kg MS/ha (p<0,01); proteína bruta 7,43 / 8,88 / 13,70%; FDN 72,4 / 69,9 / 67,7%; folha:colmo 0,72 / 1,23 / 4,91. Colheita junho vs agosto: 2.621 vs 2.083 kg MS/ha (NS), PB 10,7 vs 9,3% (p=0,03). Os autores: o pasto de março/abril cobre os ~8,5% de PB de uma vaca de cria; o de fevereiro precisa de suplemento proteico.",
+     "simple": "Vede cedo (fev) um piquete de capim-guiné → ~3,8 t de pasto seco em pé por hectare, mas só 7,4% de proteína. Vede 2 meses depois (abr) → menos de 0,9 t, mas com 13,7% de proteína. Março é o meio-termo: 2,4 t a 8,9%, proteína suficiente para uma vaca de cria.",
+     "analogy": "Como encher o galpão: enche cedo e você tem mais fardos, porém piores; enche tarde e tem menos fardos, melhores — escolha pelos animais que vão comer.",
+     "chart": {
+      "title": "Gatton panic em pé guardado para o inverno por data de vedação (kg MS/ha)",
+      "labels": [
+       "Vedado 17 fev",
+       "Vedado 17 mar",
+       "Vedado 17 abr"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: vede 1–2 piquetes de Mombaça/guiné ~2–3 meses antes do fim das chuvas (set–out) como pasto em pé para jan–mar; vedado cedo = volume para vacas secas + ureia/melaço, vedado tarde = proteína para vacas em lactação e bezerros desmamados.",
+      "dairy": "Feno em pé quase não custa dinheiro; pode segurar vacas secas e novilhas para a silagem ir só para as vacas em lactação.",
+      "broker": "",
+      "msc": "Parcelas subdivididas, 4 repetições, 1 ano, parcelas cortadas, sem animais → evidência C."
+     },
+     "links": [
+      "Complementa Schoonhoven 2005 e Alves 2017 (silagem): o pasto vedado em pé é a reserva sem máquinas; a silagem é para as vacas que precisam de mais energia.",
+      "Concorda com as notas de seca do Cerrado: o alimento da seca se guarda como pasto em pé ou silagem — a escolha é volume vs qualidade."
+     ],
+     "quiz": [
+      {
+       "q": "Vedar o piquete em fevereiro em vez de abril deu quanto mais pasto em pé?",
+       "options": [
+        "~1,5×",
+        "~4×",
+        "~10×"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Qual data de vedação deu proteína suficiente (~8,5%) para uma vaca de cria e um volume razoável?",
+       "options": [
+        "Fevereiro",
+        "Março",
+        "Só abril"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Se R vedar cedo por volume, o que deve adicionar na seca?",
+       "options": [
+        "Nada",
+        "Uma fonte de proteína (ureia/melaço ou leguminosa)",
+        "Só mais sal"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Vedar (diferir) um piquete de capim-guiné em fev vs mar vs abr e pastejá-lo na seca",
+      "result": "3.802 / 2.376 / 879 kg MS/ha de pasto em pé; proteína bruta 7,4 / 8,9 / 13,7%",
+      "cost": "Sem custo em dinheiro (estimativa): só o pastejo que se deixa de usar por 2–4 meses; a vedação cedo precisa de suplemento proteico (ureia-melaço ≈ US$0,10–0,20/vaca/dia, estimativa)",
+      "confidence": "média — parcelas subdivididas com 4 repetições e P<0,01 claro, mas 1 ano seco, parcelas pequenas cortadas, sem dados animais"
+     },
+     "nicaragua": {
+      "why": "A seca de 5–6 meses de Aposentillo é o caso clássico: o guiné/Mombaça já está lá e vedar só custa manejo. Espere crescimento mais rápido e com mais colmo que no Chaco, então vede um pouco mais tarde. La Cruz quase não precisa."
+     },
+     "caveat": "Um só ano seco (504 mm, geadas) em parcelas pequenas cortadas sem gado; em Aposentillo, mais quente e chuvosa, o Mombaça vedado cresce mais rápido e passa do ponto antes, e o pasto em pé perde folha em 5–6 meses de seca — a proteína pode cair mais.",
+     "trial": "Aposentillo: vede 1 piquete no início de set e 1 em meados de out; corte 3 × 1 m² antes do pastejo em fev e mande ao laboratório a PB; conte os dias-vaca que cada piquete aguenta → kg MS e dias-vaca por ha por data de vedação."
+    },
+    {
+     "finding": "Vacas Brangus adultas em bahiagrass, 6 pastos × 14 pares (2 pastos por tratamento). Controle = melaço só nov–abr; YMOL = melaço o ano todo; YCUB = cubos o ano todo (~600 lb MS/vaca/ano em todos). Nível de verão 0,62 lb de melaço (+0,13 lb de sal mineral) ou 0,72 lb de cubos/vaca/d. Aos 56 dias (jun–ago 2017): ECC 5,04 / 5,10 / 5,14 (P=0,42), GMD da vaca NS (P=0,34), GMD do bezerro 1,87 / 1,99 / 2,02 lb/d (P=0,52); os cubos subiram um pouco glicose/IGF-1 no sangue. Prenhez, desmama e economia ainda não relatadas (relatório parcial).",
+     "simple": "Dar às vacas ~0,3 kg/dia de melaço ou cubos nos meses verdes do verão não mudou a condição delas (ECC 5,0–5,1) nem o crescimento do bezerro (~0,85–0,92 kg/dia) em 2 meses. Só dados parciais — faltam prenhez e dinheiro.",
+     "analogy": "Como pôr gasolina num tanque cheio: quando o pasto está verde, um pouco mais de comida não tem para onde ir.",
+     "chart": {
+      "title": "Ganho diário do bezerro jun–ago por programa de suplemento da vaca (kg/dia)",
+      "labels": [
+       "Melaço só na seca",
+       "Melaço o ano todo",
+       "Cubos o ano todo"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz e Aposentillo nas águas: não gaste com melaço/cubos de rotina para vacas em pasto verde; deixe só o sal mineral e coloque esse dinheiro na seca.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Parcial, 2 pastos por tratamento, 56 dias → evidência C no máximo; 'sem efeito' = 'ainda não demonstrado'."
+     },
+     "links": [
+      "Concorda com Turner 1985 (Montana) e Erasmus 1985 (África do Sul) do caderno: suplemento paga quando o pasto é ruim (inverno/seca), não quando está verde.",
+      "Não choca com Moriel 2020 (novilhas): novilhas em crescimento precisaram de mais comida para emprenhar; vacas adultas em pasto verde não."
+     ],
+     "quiz": [
+      {
+       "q": "O que aconteceu com o ganho do bezerro quando as vacas receberam um suplemento pequeno no verão?",
+       "options": [
+        "+30%",
+        "Sem mudança significativa",
+        "−20%"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Por que este resultado não é final?",
+       "options": [
+        "É parcial: faltam prenhez e economia",
+        "Usou vacas leiteiras",
+        "Foi num deserto"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Onde R deve gastar primeiro o dinheiro do suplemento?",
+       "options": [
+        "Meses verdes de chuva",
+        "Na seca",
+        "Igual todo mês"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "~0,3 kg/vaca/dia de melaço ou cubos nos meses verdes do verão (além do melaço da seca)",
+      "result": "Sem mudança em 56 d: ECC 5,04 vs 5,10–5,14 (P=0,42), GMD do bezerro 0,85 vs 0,90–0,92 kg/d (P=0,52)",
+      "cost": "Custo por vaca não relatado; estimativa ~US$0,05–0,10/vaca/dia (≈US$5–9/vaca em 90 dias de verão) gastos sem retorno medido ainda",
+      "confidence": "baixa — relatório parcial, 56 dias, 2 pastos por tratamento; prenhez e economia pendentes"
+     },
+     "nicaragua": {
+      "why": "Para as duas fazendas nas águas: não há retorno medido de suplementos pequenos para vacas em pasto verde. Mantenha o sal mineral o ano todo e guarde melaço/ureia para a seca de Aposentillo."
+     },
+     "caveat": "Dados parciais sem revisão, 56 dias, só 2 pastos por tratamento como repetições reais; prenhez e economia — o objetivo do estudo — faltam, então 'sem efeito' pode ser falta de poder estatístico, não prova.",
+     "trial": "La Cruz nas águas: 2 grupos de vacas, um com 0,3 kg de melaço/dia e outro só com sal mineral, 90 dias; escore de condição corporal todo mês, pesar bezerros no início e no fim → kg de bezerro por US$ gasto."
+    }
+   ]
+  }
+ }
+}
