@@ -1,28 +1,29 @@
 {
  "summary": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "picks": 70,
-  "exited": 11,
-  "active": 58,
-  "hits": 10,
+  "exited": 10,
+  "active": 59,
+  "hits": 8,
   "misses": 1,
-  "hit_rate": 91,
+  "hit_rate": 89,
   "r_up_rate": 0,
   "r_rated": 1,
   "sales_logged": 1,
-  "pick_exit_rate": 16,
-  "market_exit_rate": 14.9,
+  "pick_exit_rate": 14,
+  "market_exit_rate": 17.2,
   "market_median_days_to_exit": {
-   "apartamentos": 15,
-   "casas": 21.0,
-   "comercial": 9.0,
-   "fincas": 11.0,
-   "playa": 9,
-   "renta_aptos": 9,
-   "renta_casas": 9,
-   "renta_local": 13.0,
-   "renta_ofic": 22.5,
-   "terrenos": 13
+   "apartamentos": 27,
+   "casas": 23.0,
+   "comercial": 22.0,
+   "edificios": 27,
+   "fincas": 11,
+   "playa": 12,
+   "renta_aptos": 11,
+   "renta_casas": 15.0,
+   "renta_local": 19,
+   "renta_ofic": 23,
+   "terrenos": 18
   }
  },
  "picks": [
@@ -40,7 +41,7 @@
    "price_now": 289000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 1,
+   "days_since_flag": 5,
    "verdict": "pending"
   },
   {
@@ -57,7 +58,7 @@
    "price_now": 165000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 6,
    "verdict": "pending"
   },
   {
@@ -74,7 +75,7 @@
    "price_now": 129000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 2,
+   "days_since_flag": 6,
    "verdict": "pending"
   },
   {
@@ -91,7 +92,7 @@
    "price_now": 84000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 4,
+   "days_since_flag": 8,
    "verdict": "pending"
   },
   {
@@ -108,7 +109,7 @@
    "price_now": 125000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 5,
+   "days_since_flag": 9,
    "verdict": "pending"
   },
   {
@@ -125,7 +126,7 @@
    "price_now": 200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 5,
+   "days_since_flag": 9,
    "verdict": "pending"
   },
   {
@@ -141,11 +142,9 @@
    "times": 1,
    "price_now": 187000,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-23",
-   "days_to_exit": 6,
-   "vs_market_days": -15.0,
-   "verdict": "hit"
+   "status": "active",
+   "days_since_flag": 10,
+   "verdict": "pending"
   },
   {
    "id": "32698061",
@@ -161,7 +160,7 @@
    "price_now": 85000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 6,
+   "days_since_flag": 10,
    "verdict": "pending"
   },
   {
@@ -178,7 +177,7 @@
    "price_now": 135000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 7,
+   "days_since_flag": 11,
    "verdict": "pending"
   },
   {
@@ -195,7 +194,7 @@
    "price_now": 397500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 7,
+   "days_since_flag": 11,
    "verdict": "pending"
   },
   {
@@ -212,7 +211,7 @@
    "price_now": 310000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 8,
+   "days_since_flag": 12,
    "verdict": "pending"
   },
   {
@@ -229,7 +228,7 @@
    "price_now": 55000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 8,
+   "days_since_flag": 12,
    "verdict": "pending"
   },
   {
@@ -246,7 +245,7 @@
    "price_now": 109000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 8,
+   "days_since_flag": 12,
    "verdict": "pending"
   },
   {
@@ -263,7 +262,7 @@
    "price_now": 450000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 9,
+   "days_since_flag": 13,
    "verdict": "pending"
   },
   {
@@ -280,7 +279,7 @@
    "price_now": 168000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 10,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -297,7 +296,7 @@
    "price_now": 175000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 10,
+   "days_since_flag": 14,
    "verdict": "pending"
   },
   {
@@ -314,7 +313,7 @@
    "price_now": 115000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 11,
+   "days_since_flag": 15,
    "verdict": "pending"
   },
   {
@@ -331,7 +330,7 @@
    "price_now": 265000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 16,
    "verdict": "pending"
   },
   {
@@ -348,7 +347,7 @@
    "price_now": 180000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 12,
+   "days_since_flag": 16,
    "verdict": "pending"
   },
   {
@@ -379,7 +378,7 @@
    "price_now": 400000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 17,
    "verdict": "pending"
   },
   {
@@ -396,7 +395,7 @@
    "price_now": 10000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 17,
    "verdict": "pending"
   },
   {
@@ -413,7 +412,7 @@
    "price_now": 110000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 13,
+   "days_since_flag": 17,
    "verdict": "pending"
   },
   {
@@ -429,9 +428,11 @@
    "times": 1,
    "price_now": 145000,
    "price_change_pct": 0.0,
-   "status": "active",
-   "days_since_flag": 14,
-   "verdict": "pending"
+   "status": "exited",
+   "exit_date": "2026-12-27",
+   "days_to_exit": 18,
+   "vs_market_days": -5.0,
+   "verdict": "hit"
   },
   {
    "id": "32072360",
@@ -447,7 +448,7 @@
    "price_now": 161000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 14,
+   "days_since_flag": 18,
    "verdict": "pending"
   },
   {
@@ -466,7 +467,7 @@
    "status": "exited",
    "exit_date": "2026-12-21",
    "days_to_exit": 13,
-   "vs_market_days": -8.0,
+   "vs_market_days": -10.0,
    "verdict": "hit"
   },
   {
@@ -483,7 +484,7 @@
    "price_now": 2107000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 15,
+   "days_since_flag": 19,
    "verdict": "pending"
   },
   {
@@ -500,7 +501,7 @@
    "price_now": 280000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 16,
+   "days_since_flag": 20,
    "verdict": "pending"
   },
   {
@@ -519,7 +520,7 @@
    "status": "exited",
    "exit_date": "2026-12-19",
    "days_to_exit": 12,
-   "vs_market_days": -9.0,
+   "vs_market_days": -11.0,
    "verdict": "hit"
   },
   {
@@ -535,9 +536,11 @@
    "times": 1,
    "price_now": 250000,
    "price_change_pct": 0.0,
-   "status": "active",
-   "days_since_flag": 16,
-   "verdict": "pending"
+   "status": "exited",
+   "exit_date": "2026-12-27",
+   "days_to_exit": 20,
+   "vs_market_days": -3.0,
+   "verdict": "hit"
   },
   {
    "id": "33089435",
@@ -552,9 +555,11 @@
    "times": 1,
    "price_now": 199000,
    "price_change_pct": 0.0,
-   "status": "active",
-   "days_since_flag": 16,
-   "verdict": "pending"
+   "status": "exited",
+   "exit_date": "2026-12-27",
+   "days_to_exit": 20,
+   "vs_market_days": -3.0,
+   "verdict": "hit"
   },
   {
    "id": "23688864",
@@ -569,9 +574,11 @@
    "times": 1,
    "price_now": 140000,
    "price_change_pct": 0.0,
-   "status": "active",
-   "days_since_flag": 16,
-   "verdict": "pending"
+   "status": "exited",
+   "exit_date": "2026-12-27",
+   "days_to_exit": 20,
+   "vs_market_days": -3.0,
+   "verdict": "hit"
   },
   {
    "id": "33217639",
@@ -587,7 +594,7 @@
    "price_now": 353800,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 16,
+   "days_since_flag": 20,
    "verdict": "pending"
   },
   {
@@ -604,7 +611,7 @@
    "price_now": 71250,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 16,
+   "days_since_flag": 20,
    "verdict": "pending"
   },
   {
@@ -621,7 +628,7 @@
    "price_now": 1221000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 16,
+   "days_since_flag": 20,
    "verdict": "pending"
   },
   {
@@ -638,7 +645,7 @@
    "price_now": 205000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 18,
+   "days_since_flag": 22,
    "verdict": "pending"
   },
   {
@@ -655,7 +662,7 @@
    "price_now": 135000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 18,
+   "days_since_flag": 22,
    "verdict": "pending"
   },
   {
@@ -671,11 +678,9 @@
    "times": 1,
    "price_now": 160000,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-23",
-   "days_to_exit": 18,
-   "vs_market_days": -3.0,
-   "verdict": "hit"
+   "status": "active",
+   "days_since_flag": 22,
+   "verdict": "pending"
   },
   {
    "id": "31837328",
@@ -691,7 +696,7 @@
    "price_now": 250000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 18,
+   "days_since_flag": 22,
    "verdict": "pending"
   },
   {
@@ -708,7 +713,7 @@
    "price_now": 226900,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 18,
+   "days_since_flag": 22,
    "verdict": "pending"
   },
   {
@@ -725,7 +730,7 @@
    "price_now": 389000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 19,
+   "days_since_flag": 23,
    "verdict": "pending"
   },
   {
@@ -742,7 +747,7 @@
    "price_now": 189000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 19,
+   "days_since_flag": 23,
    "verdict": "pending"
   },
   {
@@ -758,11 +763,9 @@
    "times": 1,
    "price_now": 120000,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-23",
-   "days_to_exit": 19,
-   "vs_market_days": -2.0,
-   "verdict": "hit"
+   "status": "active",
+   "days_since_flag": 23,
+   "verdict": "pending"
   },
   {
    "id": "33188836",
@@ -778,7 +781,7 @@
    "price_now": 90000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 19,
+   "days_since_flag": 23,
    "verdict": "pending"
   },
   {
@@ -795,7 +798,7 @@
    "price_now": 216000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 19,
+   "days_since_flag": 23,
    "verdict": "pending"
   },
   {
@@ -812,7 +815,7 @@
    "price_now": 2000,
    "price_change_pct": -99.8,
    "status": "active",
-   "days_since_flag": 19,
+   "days_since_flag": 23,
    "verdict": "pending"
   },
   {
@@ -829,7 +832,7 @@
    "price_now": 290000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 20,
+   "days_since_flag": 24,
    "verdict": "pending"
   },
   {
@@ -845,11 +848,9 @@
    "times": 1,
    "price_now": 180000,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-23",
-   "days_to_exit": 20,
-   "vs_market_days": -1.0,
-   "verdict": "hit"
+   "status": "active",
+   "days_since_flag": 24,
+   "verdict": "pending"
   },
   {
    "id": "32230726",
@@ -865,7 +866,7 @@
    "price_now": 190000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 20,
+   "days_since_flag": 24,
    "verdict": "pending"
   },
   {
@@ -882,7 +883,7 @@
    "price_now": 200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 20,
+   "days_since_flag": 24,
    "verdict": "pending"
   },
   {
@@ -899,7 +900,7 @@
    "price_now": 168000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 20,
+   "days_since_flag": 24,
    "verdict": "pending"
   },
   {
@@ -916,7 +917,7 @@
    "price_now": 230000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 21,
+   "days_since_flag": 25,
    "verdict": "pending"
   },
   {
@@ -933,7 +934,7 @@
    "price_now": 190000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 21,
+   "days_since_flag": 25,
    "verdict": "pending"
   },
   {
@@ -950,7 +951,7 @@
    "price_now": 215000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 21,
+   "days_since_flag": 25,
    "verdict": "pending"
   },
   {
@@ -967,7 +968,7 @@
    "price_now": 600000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 21,
+   "days_since_flag": 25,
    "r_rating": "down",
    "verdict": "miss"
   },
@@ -985,7 +986,7 @@
    "price_now": 237500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 21,
+   "days_since_flag": 25,
    "verdict": "pending"
   },
   {
@@ -1002,7 +1003,7 @@
    "price_now": 1474000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 21,
+   "days_since_flag": 25,
    "verdict": "pending"
   },
   {
@@ -1021,7 +1022,7 @@
    "status": "exited",
    "exit_date": "2026-12-21",
    "days_to_exit": 19,
-   "vs_market_days": 8.0,
+   "vs_market_days": 8,
    "verdict": "pending"
   },
   {
@@ -1040,7 +1041,7 @@
    "status": "exited",
    "exit_date": "2026-12-09",
    "days_to_exit": 7,
-   "vs_market_days": -4.0,
+   "vs_market_days": -4,
    "verdict": "hit"
   },
   {
@@ -1059,7 +1060,7 @@
    "status": "exited",
    "exit_date": "2026-12-03",
    "days_to_exit": 2,
-   "vs_market_days": -19.0,
+   "vs_market_days": -21.0,
    "verdict": "hit"
   },
   {
@@ -1075,11 +1076,9 @@
    "times": 1,
    "price_now": 194000,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-21",
-   "days_to_exit": 20,
-   "vs_market_days": -1.0,
-   "verdict": "hit"
+   "status": "active",
+   "days_since_flag": 26,
+   "verdict": "pending"
   },
   {
    "id": "32611339",
@@ -1094,11 +1093,9 @@
    "times": 1,
    "price_now": 193000,
    "price_change_pct": 0.0,
-   "status": "exited",
-   "exit_date": "2026-12-21",
-   "days_to_exit": 20,
-   "vs_market_days": -1.0,
-   "verdict": "hit"
+   "status": "active",
+   "days_since_flag": 26,
+   "verdict": "pending"
   },
   {
    "id": "32961249",
@@ -1113,8 +1110,10 @@
    "times": 1,
    "price_now": 235000,
    "price_change_pct": 0.0,
-   "status": "active",
-   "days_since_flag": 22,
+   "status": "exited",
+   "exit_date": "2026-12-27",
+   "days_to_exit": 26,
+   "vs_market_days": 3.0,
    "verdict": "pending"
   },
   {
@@ -1131,7 +1130,7 @@
    "price_now": 195000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 22,
+   "days_since_flag": 26,
    "verdict": "pending"
   },
   {
@@ -1148,7 +1147,7 @@
    "price_now": 650000,
    "price_change_pct": 18.2,
    "status": "active",
-   "days_since_flag": 22,
+   "days_since_flag": 26,
    "verdict": "pending"
   },
   {
@@ -1165,7 +1164,7 @@
    "price_now": 950000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 22,
+   "days_since_flag": 26,
    "verdict": "pending"
   },
   {
@@ -1182,7 +1181,7 @@
    "price_now": 315000,
    "price_change_pct": 8.6,
    "status": "active",
-   "days_since_flag": 22,
+   "days_since_flag": 26,
    "verdict": "pending"
   },
   {
@@ -1199,7 +1198,7 @@
    "price_now": 65000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 22,
+   "days_since_flag": 26,
    "verdict": "pending"
   },
   {
@@ -1216,7 +1215,7 @@
    "price_now": 437500,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 22,
+   "days_since_flag": 26,
    "verdict": "pending"
   },
   {
@@ -1233,7 +1232,7 @@
    "price_now": 3200000,
    "price_change_pct": 0.0,
    "status": "active",
-   "days_since_flag": 22,
+   "days_since_flag": 26,
    "verdict": "pending"
   }
  ]

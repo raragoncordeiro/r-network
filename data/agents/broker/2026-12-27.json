@@ -1,221 +1,273 @@
 {
  "date": "2026-12-27",
- "hook": "Hey R, still no fresh data: the robot did run on Dec 26 but read only 3,126 ads (vs 12,178) and rightly refused to save them, so the newest data is Dec 23 → 0 new ads, 0 Filete, no pick. Best find today: the SJDS 3-studio building at $179k ($60k/studio) clears your 1% rule if studios rent at ≥$60/night half the year — similar studios ask $72/night (estimate: ≈1.2%/month net).",
+ "hook": "Hey R, fresh data at last (robot 2:16 PM, 11,956 ads, 4 days of moves): I reviewed 132 new ads (73 repeat an older ad at the same price, 4 have a photo) and 0 passed Filete; no house deal or orphanage pick passes your rule. The one to look at is a new private dairy/beef finca near El Rama: 130.7 mz with river and pasture for $468k ($3,580/mz) — cattle land, not a bargain (about 12% above the $3,194/mz Muy Muy benchmark).",
  "deals": [],
  "orphanage": [],
- "fincas": [],
- "market": [
+ "fincas": [
   {
-   "headline": "Robot ran on Dec 26 but rejected a bad read: data still from Dec 23",
-   "detail": "data/status.json: robot 2.0.1 ran 2026-12-26 16:12 UTC, read 110 pages / 3,126 ads vs 12,178 the day before, and kept the old data (ok=false, 'Lectura rara'). No Dec 27 scan by 07:10 ET. 4th day without new data. The Chief opened issue #41 for The Builder to fix the robot's pagination. All counts below are from Dec 23."
-  },
-  {
-   "headline": "SJDS 3-studio building $179k: income value ≈$256–416k (estimate)",
-   "detail": "33216632 (Invest Nicaragua): 3 studios ≈46 m² each, 2 blocks from the beach, pool = ≈$60k/studio. Comparable SJDS studios with pool (Talanguera, 39 m², 5 min walk to the beach) ask from $72/night (thebeachestates, 2 listings: 1 review and none); a similar Airbnb studio has 4.89★/157 reviews (price needs dates). At $72: 50–65% occupancy → $13.1–17.1k gross per studio/yr; after ≈35% costs $8.5–11.1k; at an 8–10% cap → $85–139k per studio, ×3 = $256–416k (estimate). 1% rule: needs $1,790/month net = ≈$60/night at 50% occupancy; at $72 it gives ≈$2,140/month net = 1.19% → green (estimate)."
-  },
-  {
-   "headline": "Why the SJDS studios may NOT be a deal",
-   "detail": "A 14% net cap (estimate) on a $179k listing is too good to take at face value: the $72 is an asking 'from' rate for newer units with almost no reviews, SJDS is seasonal (Dec–Apr high), and the robot's 50 m² contradicts the ad's 3 × 500 sq ft. Not a pick until I see real booking history or rent rolls. Prepped for tomorrow."
-  },
-  {
-   "headline": "Jardines de Veracruz 8-bd $80k: fair price, same property on 2 ads",
-   "detail": "31670643 (ADMINSA): 280 m² built / 361 m² total, 2 levels, 8 bd / 4 ba = main house (3 bd) + back apartment (2 bd) + side apartment (3 small rooms), main street, 5 parking; condition, water and title not stated. Elieth Medrano's 'House and 2 apartments (same property), Anexo Jardines Veracruz' 32804511 is also 361 m² and $80k → very likely the same building. Jardines de Veracruz comps: $77k (160 m²), $86k (236 m², 6 bd), $98k (180 m², 'sold') → in line, not ≥15% below (n=3). For the orphanage: cheap per bedroom ($10k) but split into 3 units, small rooms, not an 'área noble' → no."
-  },
-  {
-   "headline": "Since Nov 30: 1,642 listings added, 2,133 off the portal now (unchanged, Dec 23 data)",
-   "detail": "Counted from fs and a in market.json. 'Off the portal' is not 'sold'. The dashboard panel still needs an app change (index.html), which agents don't make."
-  },
-  {
-   "headline": "Photos of exits: 1,269/1,333 still have a photo id (95.2%, Dec 23 data)",
-   "detail": "No new scan, so not re-tested. New ads since Dec 9 with a photo: 67 of 1,193 (5.6%)."
-  },
-  {
-   "headline": "My record: 70 picks, 10 hits, 1 miss — hit rate 91% (provisional)",
-   "detail": "No new pick today. 11 picks left the market (16% vs 14.9% for the market). House exits are inside the robot's house cap; none count as confirmed sales until robot 2.0.2."
+   "id": "33418267",
+   "title": "Ganga: Finca Agroecológica, Tierras para Cultivos y Ganadería todo el año (producción de leche y carne)",
+   "cat": "fincas",
+   "loc": "Rama",
+   "price": 468000,
+   "metric": "130.7 mz (913,380 m²) → $3,580/mz; only finca filed under Rama (n=1), so no municipio median",
+   "value": "Big cattle land benchmarks: Chontales/Acoyapa $2,000/mz, Muy Muy $3,194/mz, Río San Juan 369 mz $1,951/mz → $255k–417k for 130.7 mz; ask $468k = 12–83% above",
+   "why": "Private seller (not an agency), published Dec 24; the robot's ad keywords show river, pasture and road, and the title says year-round dairy + beef. It's the only 100+ mz cattle finca with a river that came in this week.",
+   "bear": "At $3,580/mz it asks more than every big cattle-land benchmark we have: 12% over Muy Muy (on the Río Grande, closer to markets) and 79–83% over Acoyapa and Río San Juan. No local comparable (n=1), no photo, ad unread, seller shows only a first name; on the Caribbean side title, floods and squatters can make 'cheap' land expensive. Rough productive value ≈$90–300k (estimate).",
+   "risk": 4,
+   "verify": [
+    "ad page did not open: comarca, distance to El Rama and to the paved road, rainy-season access",
+    "escritura inscrita + libertad de gravamen (Caribbean side: check it is not communal/indigenous land)",
+    "cattle, corrales, cercas and electricity included or not; pasture vs forest share (tree cover)",
+    "units: manzanas, not hectares (130.7 ha = 187 mz → $2,505/mz)",
+    "possession/precaristas; not inside the Rama-Kriol territory or Cerro Silva reserve; river flood extent"
+   ],
+   "rent": "n/a",
+   "url": "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ganga-finca-agroecologica-tierras-para-cultivos-y-ganaria-todo-el-ano-produccion-de-leche-y-carne/33418267",
+   "img": "",
+   "water": [
+    "río"
+   ],
+   "source": "encuentra24 (robot data)"
   }
  ],
- "watch": "The robot: 4 days without usable data. It ran Dec 26 at 11:12 AM ET but read only 3,126 of ~12,178 ads (110 pages) and kept the Dec 23 data. Issue #41 (The Builder) is the pagination fix; until it lands, no new deals are possible.",
+ "market": [
+  {
+   "headline": "Data: Dec 27 scan used (2:16 PM ET); a 3:13 PM robot commit replaced it with a partial read",
+   "detail": "Robot 2.0.1 commit 4e71d5b (Dec 27 19:16 UTC): 406 pages, 11,956 ads read, ok=true — this run uses that snapshot. At 20:12 UTC another commit ('Robot: datos 2026-12-26', ecde01d) overwrote market.json with 261 pages / 7,608 ads read, day labeled 2026-12-26, and dropped the Dec 27 row from history.json; its 92 'new' and 313 'exits' are counted against Dec 23 again. Flagged for The Chief/The Builder (issue #41 open)."
+  },
+  {
+   "headline": "132 new ads in 4 days, 4 with photo; 1,035 exits, 681 returns",
+   "detail": "Active 11,956 (−222 vs Dec 23). New: Edmundo Delgadillo 62, Elio Pérez Molina 14, Nelson Orozco 13; 44 houses, 37 house rentals, 19 lots, 3 fincas. 73 of the 132 repeat an older ad at the same price (same size, lot or title). Exits 1,035 (722 houses — the house cap again, 4,498 houses): Keller Williams 465, Aurora Beachfront 233, Aurora León 115. Returns: 681 earlier exits came back (678 houses; REAL ESTATE AGENT 221, kwNicaragua 98)."
+  },
+  {
+   "headline": "12 price changes — none is a deal",
+   "detail": "Colinas de Santa Cruz 3-bd 198 m²: Elio's two copies $215k → $195k ($985/m²) = in line with the development (175 m² $175k, 178 m² $178.5k, pre-construction 195 m² $215k) and ≈4% under Las Colinas same-size comps ($1,022/m², n=53) and ≈4% above the barrio median ($947, n=139); Total Realty's copy still $215k. Altamira 4-bd 283.55 m² $220k → $210k ($741/m², ≈5% below Altamira $784, n=10). 25 Aniversario 3-bd 120 m² $80k → $64k → $60k (2nd Elio cut; n=2 comps, a repeated cut = overpricing). Casa Nicoletta SJDS 167 m² $449k → $399k ($2,389/m² vs SJDS same-size $1,526, n=15). SJDS 5-bd luxury $1.35M → $1.2M; INVERNIC Altagracia winery $850k → $800k and Carretera a Masaya km 5.5 lot $895k → $855k — both titled 'IS SOLD', so the cut is suspect."
+  },
+  {
+   "headline": "Rejected today: Veracruz $95k 'new house', Carretera Sur $195k, Estancia $450k, Reparto San Juan $320k",
+   "detail": "Veracruz km 14 $95k (Nelson Orozco, copies): 230.57 m² = exactly 330 vr² → that's the lot, not the house. Carretera Sur 3-bd/3-ba (Elio, 33418759) $195k on a 2,231 m² lot: land ≈ $105k at $47/m² (Carretera Sur lots 1,000–4,500 m², n=35) + house → fair, like KW's 1,747 m² at $200k. Estancia de Santo Domingo 3-bd/4.5-ba $450k on a 1,420 m² lot (built size unknown). KW 'Oportunidad en Reparto San Juan' $320k: 663.77 m² = 950 vr² lot, built size unknown → prep. Fincas: Tisma 2.8 mz $109k = $38.7k/mz (Tisma 17 mz $22.6k/mz); Guanacastillo km 34 5.9 mz $115k = $19.4k/mz (Orozco team copies) → no finca deal."
+  },
+  {
+   "headline": "Orphanage: 6+ bedroom houses in good barrios — 54 unique, none passes",
+   "detail": "Filter: 6+ bd, barrio median ≥90% of the national $846/m² and ≥5 comps, deduped → 54. Cheapest per bedroom: Villa Tiscapa 9 bd $150k (32523866) — ad read: a 4-bd/2-ba house + 5 independent apartments on 268 m², not one house (same problem as Veracruz). Colonia Centroamérica 6-bd $90k (33188836, shortlisted Dec 4; filed as 'Managua' — its own barrio median is only $442/m²), Bolonia 6/6 318 m² $160k (33178961, new to the list; ad did not open — may be the 378 m² $160k Bolonia house 32638907), Veracruz 6/4.5 $180k (31745882) and Altos de Santo Domingo 6/4 $265k (33217365) unchanged."
+  },
+  {
+   "headline": "House index: $230k median, $846/m² (+1.0% vs Dec 23)",
+   "detail": "history.json (Dec 27 snapshot), casas: Dec 23 $230k / $838 → Dec 27 $230k / $846; week ago (Dec 20) $230k / $846 → flat. Santo Domingo $1,180/m² (n=533, up from 490 as houses returned). Fincas median $289.5k, 302 active, 3 new / 1 exit (Villa El Carmen road 15.1 mz $600k). Houses are capped at ≈4,498, so moves under ±3% are noise."
+  },
+  {
+   "headline": "Photos of exits: 1,394/1,501 kept (92.9%)",
+   "detail": "Listings that left in the last 7 days that still have a photo id. Photo host returned 403 through this run's network (not tested on the portal itself). New ads since Dec 9 with a photo: 74 of 1,325 (5.6%) — photo capture still broken for new ads."
+  },
+  {
+   "headline": "Since Nov 30: 1,774 listings added, 2,487 off the portal now",
+   "detail": "From fs and a in market.json (Dec 27 snapshot). 'Off the portal' is not 'sold' — 681 came back in this scan alone. The dashboard panel still needs an app change (index.html)."
+  },
+  {
+   "headline": "My record: 70 picks, 8 hits, 1 miss — hit rate 89% (provisional)",
+   "detail": "scorecard.py on the Dec 27 snapshot: 10 picks have left (14% vs 17.2% for the market). Most house-pick exits are inside the robot's house cap; none counts as a confirmed sale."
+  }
+ ],
+ "watch": "The robot's 3:13 PM ET commit (labeled Dec 26, 7,608 ads read) replaced today's full Dec 27 scan in market.json and history.json: if tomorrow's scan is also partial, the app will show old/duplicated 'new' and 'exits' — The Builder should check issue #41 before the next run. Second: the El Rama 130.7 mz finca — open the ad and see if it holds at $468k.",
  "prep": [
   {
-   "topic": "Robot catch-up: up to 5 nights of moves",
-   "why": "When a good scan arrives, Dec 24–28 new ads and exits come together.",
-   "found": "Dec 26 run rejected (3,126 rows); no Dec 24, 25 or 27 scan; last data 2026-12-23 08:43 UTC.",
-   "next": "Check data/status.json ok + 'updated'; split new/exits; re-check Paradise Bay $485k, SJDS $179k studios and Joel's 23396269.",
+   "topic": "El Rama 130.7 mz dairy/beef finca $468k",
+   "why": "Only 100+ mz cattle finca with a river that came in this week; private seller.",
+   "found": "$3,580/mz; robot keywords: río, pasto, carretera, agua; published Dec 24; ad page blocked by a permission prompt today.",
+   "next": "Find the ad by web search → comarca, km to El Rama and paved road, cattle/corrales included, pasture vs forest; El Rama/Nueva Guinea land $/mz from other sites.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ganga-finca-agroecologica-tierras-para-cultivos-y-ganaria-todo-el-ano-produccion-de-leche-y-carne/33418267"
+   ]
+  },
+  {
+   "topic": "Robot data: which snapshot is right?",
+   "why": "The 3:13 PM ET commit (day 2026-12-26, 7,608 ads read) overwrote the full Dec 27 scan (11,956).",
+   "found": "Dec 27 = commit 4e71d5b, 406 pages, ok=true; ecde01d = 261 pages, history row of Dec 27 removed.",
+   "next": "Check data/status.json day + rows; diff new/exits against the 4e71d5b snapshot, not the overwritten file.",
    "sources": [
     "data/status.json",
     "data/market.json"
    ]
   },
   {
-   "topic": "SJDS 3-studio building $179k: real rents",
-   "why": "On asking rates it clears the 1% rule (≈1.19%/month, estimate) — too good without proof.",
-   "found": "Studios ≈46 m² each, $60k/studio; similar studios ask from $72/night with 0–1 reviews; Airbnb comparable 4.89★/157.",
-   "next": "Find the ad's own rental history or the units on Airbnb/Booking; January nightly rate of the 157-review studio; studio age and separate entrances.",
+   "topic": "Reparto San Juan KW $320k on 950 vr²",
+   "why": "'Oportunidad' on a 663.77 m² lot in a barrio where big houses ask $856–1,144/m².",
+   "found": "33422567 Keller NICARAGUA, published Dec 27, no built m² or bedrooms; RSJ 420 m² house $250k (Dec 8 note).",
+   "next": "Ad via web search → built m², rooms, condition, commercial or residential use.",
    "sources": [
-    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-apartments-condos/multi-unit-ocean-view-building-in-town-in-san-juan-del-sur-nicaragua/33216632",
-    "https://thebeachestates.com/property/beautiful-studio-w-pool-close-to-town-and-beach/HA-1669353",
-    "https://thebeachestates.com/property/amazing-studio-apt-with-pool-close-to-beach/HA-3211669227",
-    "https://www.airbnb.co.uk/rooms/10383980"
-   ]
-  },
-  {
-   "topic": "Orphanage: 6+ bedroom houses in good Managua barrios",
-   "why": "Veracruz 8-bd failed (3 units, not a good barrio); need a better short list.",
-   "found": "Managua has 14 active 5-bd houses (location text 'Managua') under $84k but mostly popular barrios.",
-   "next": "Filter 6+ bd, one house (not split), barrios with median ≥ national median, price per bedroom; top 3.",
-   "sources": [
-    "data/market.json"
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/kw-oportunidad-en-reparto-san-juan/33422567"
    ]
   }
  ],
  "filet": [],
  "scan": {
-  "reviewed": 12178,
-  "new": 0,
+  "reviewed": 132,
+  "new": 132,
   "filete": 0,
   "sources": [
-   "encuentra24 (robot snapshot 2026-12-23 08:43 UTC — Dec 26 run rejected, 3,126 rows)",
-   "encuentra24 ad page 31670643 (read via web search)",
-   "thebeachestates.com (2 SJDS studios)",
-   "airbnb.co.uk (SJDS studio 10383980)"
+   "encuentra24 (robot snapshot 2026-12-27 19:16 UTC, commit 4e71d5b)",
+   "encuentra24 ad page 32523866 (read via web search)"
   ]
  },
  "run": {
-  "data_snapshot": "2026-12-23T08:43:45.313Z",
-  "note": "Scheduled 7:10 ET run. Robot ran 2026-12-26 16:12 UTC but rejected its own read (3,126 rows vs 12,178); no Dec 24/25/27 scan → analysis on the Dec 23 snapshot (0 new ads). Sunday (no macro). No open [Broker] issues (open #41 is for The Builder). 0 picks (no Devil's Advocate pass needed; bear case for the SJDS studios written in market). Filé Mignon: nothing new (no new ads). Pages read: encuentra24 31670643, thebeachestates HA-1669353 + HA-3211669227, Airbnb 10383980."
+  "data_snapshot": "2026-12-27T19:16:16.686Z",
+  "note": "[RUN] #42 re-run on the fresh Dec 27 data (the 7:10 run had only the Dec 23 snapshot). Overwrote today's file. A later robot commit (20:12 UTC, day 2026-12-26, 7,608 rows) replaced market.json mid-run; analysis kept on the 4e71d5b snapshot. Pages read: encuentra24 32523866; 33418267 and 33178961 blocked by a permission prompt. Filé Mignon: nothing new qualified. Sunday (no macro)."
  },
  "tr": {
   "es": {
-   "hook": "Hey R, sigue sin haber datos nuevos: el robot sí corrió el 26 dic, pero leyó solo 3,126 anuncios (vs 12,178) y con razón no los guardó, así que lo más nuevo es del 23 dic → 0 anuncios nuevos, 0 Filete, ninguna elección. Lo mejor de hoy: el edificio de 3 estudios en SJDS a $179k ($60k/estudio) cumple tu regla del 1% si los estudios se alquilan a ≥$60/noche la mitad del año — estudios parecidos piden $72/noche (estimado: ≈1.2%/mes neto).",
+   "hook": "Hola R, por fin datos frescos (robot 2:16 PM, 11,956 anuncios, 4 días de movimiento): revisé 132 anuncios nuevos (73 repiten uno viejo al mismo precio, 4 traen foto) y 0 pasaron Filete; ninguna casa ni opción de orfanato pasa tu regla. La que vale mirar es una finca nueva de leche/carne cerca de El Rama, de dueño: 130.7 mz con río y pasto a $468k ($3,580/mz) — tierra ganadera, no ganga (≈12% arriba de la referencia de Muy Muy, $3,194/mz).",
    "market": [
     {
-     "headline": "El robot corrió el 26 dic pero rechazó una lectura mala: datos aún del 23 dic",
-     "detail": "data/status.json: el robot 2.0.1 corrió el 2026-12-26 a las 16:12 UTC, leyó 110 páginas / 3,126 anuncios vs 12,178 el día anterior, y conservó los datos viejos (ok=false, 'Lectura rara'). Sin escaneo del 27 dic a las 07:10 ET. 4º día sin datos nuevos. The Chief abrió el issue #41 para que The Builder arregle la paginación del robot. Todas las cifras de abajo son del 23 dic."
+     "headline": "Datos: usé el escaneo del 27 dic (2:16 PM ET); un commit del robot a las 3:13 PM lo reemplazó con una lectura parcial",
+     "detail": "Commit 4e71d5b del robot 2.0.1 (27 dic 19:16 UTC): 406 páginas, 11,956 anuncios leídos, ok=true — esta corrida usa esa foto. A las 20:12 UTC otro commit ('Robot: datos 2026-12-26', ecde01d) sobrescribió market.json con 261 páginas / 7,608 anuncios, con día 2026-12-26, y borró la fila del 27 dic de history.json; sus 92 'nuevos' y 313 'salidas' vuelven a contar contra el 23 dic. Avisado a The Chief/The Builder (issue #41 abierto)."
     },
     {
-     "headline": "Edificio de 3 estudios en SJDS $179k: valor por ingresos ≈$256–416k (estimado)",
-     "detail": "33216632 (Invest Nicaragua): 3 estudios de ≈46 m² cada uno, a 2 cuadras de la playa, piscina = ≈$60k/estudio. Estudios comparables en SJDS con piscina (Talanguera, 39 m², a 5 min a pie de la playa) piden desde $72/noche (thebeachestates, 2 anuncios: 1 reseña y ninguna); un estudio parecido en Airbnb tiene 4.89★/157 reseñas (el precio requiere fechas). A $72: 50–65% de ocupación → $13.1–17.1k brutos por estudio/año; tras ≈35% de costos $8.5–11.1k; a una tasa de capitalización de 8–10% → $85–139k por estudio, ×3 = $256–416k (estimado). Regla del 1%: necesita $1,790/mes netos = ≈$60/noche con 50% de ocupación; a $72 da ≈$2,140/mes netos = 1.19% → verde (estimado)."
+     "headline": "132 anuncios nuevos en 4 días, 4 con foto; 1,035 salidas, 681 regresos",
+     "detail": "Activos 11,956 (−222 vs 23 dic). Nuevos: Edmundo Delgadillo 62, Elio Pérez Molina 14, Nelson Orozco 13; 44 casas, 37 casas en renta, 19 terrenos, 3 fincas. 73 de los 132 repiten un anuncio viejo al mismo precio (mismo tamaño, lote o título). Salidas 1,035 (722 casas — otra vez el tope de casas, 4,498): Keller Williams 465, Aurora Beachfront 233, Aurora León 115. Regresos: 681 salidas anteriores volvieron (678 casas; REAL ESTATE AGENT 221, kwNicaragua 98)."
     },
     {
-     "headline": "Por qué los estudios de SJDS podrían NO ser ganga",
-     "detail": "Un 14% de rendimiento neto (estimado) en un anuncio de $179k es demasiado bueno para creerlo sin pruebas: los $72 son una tarifa 'desde' de unidades más nuevas casi sin reseñas, SJDS es estacional (temporada alta dic–abr) y los 50 m² del robot contradicen los 3 × 500 pies² del anuncio. No es elección hasta ver historial real de reservas o contratos. Preparado para mañana."
+     "headline": "12 cambios de precio — ninguno es ganga",
+     "detail": "Colinas de Santa Cruz 3 hab 198 m²: dos copias de Elio $215k → $195k ($985/m²) = en línea con el residencial (175 m² $175k, 178 m² $178.5k, preventa 195 m² $215k) y ≈4% bajo los comparables de Las Colinas ($1,022/m², n=53) y ≈4% sobre la mediana del barrio ($947, n=139); la copia de Total Realty sigue en $215k. Altamira 4 hab 283.55 m² $220k → $210k ($741/m², ≈5% bajo Altamira $784, n=10). 25 Aniversario 3 hab 120 m² $80k → $64k → $60k (2º recorte de Elio; n=2 comparables; recortar seguido = sobreprecio). Casa Nicoletta SJDS 167 m² $449k → $399k ($2,389/m² vs SJDS mismo tamaño $1,526, n=15). SJDS lujo 5 hab $1.35M → $1.2M; bodega de vino INVERNIC en Altagracia $850k → $800k y terreno km 5.5 Carretera a Masaya $895k → $855k — ambos titulados 'IS SOLD', así que el recorte es dudoso."
     },
     {
-     "headline": "Jardines de Veracruz 8 hab $80k: precio justo, misma propiedad en 2 anuncios",
-     "detail": "31670643 (ADMINSA): 280 m² construidos / 361 m² totales, 2 plantas, 8 hab / 4 baños = casa principal (3 hab) + apartamento trasero (2 hab) + apartamento lateral (3 cuartos pequeños), calle principal, 5 parqueos; estado, agua y escritura no se indican. 'Casa y 2 apartamentos (misma propiedad), Anexo Jardines Veracruz' de Elieth Medrano, 32804511, también tiene 361 m² y $80k → muy probablemente el mismo edificio. Comparables en Jardines de Veracruz: $77k (160 m²), $86k (236 m², 6 hab), $98k (180 m², 'vendida') → en línea, no ≥15% abajo (n=3). Para el orfanato: barato por habitación ($10k) pero dividido en 3 unidades, cuartos pequeños y no es 'área noble' → no."
+     "headline": "Descartadas hoy: 'casa nueva' Veracruz $95k, Carretera Sur $195k, Estancia $450k, Reparto San Juan $320k",
+     "detail": "Veracruz km 14 $95k (Nelson Orozco, copias): 230.57 m² = exactamente 330 vr² → es el lote, no la casa. Carretera Sur 3 hab/3 baños (Elio, 33418759) $195k en lote de 2,231 m²: terreno ≈ $105k a $47/m² (lotes de 1,000–4,500 m² en Carretera Sur, n=35) + casa → justo, como la de KW de 1,747 m² a $200k. Estancia de Santo Domingo 3 hab/4.5 baños $450k en lote de 1,420 m² (sin m² construidos). KW 'Oportunidad en Reparto San Juan' $320k: 663.77 m² = lote de 950 vr², sin m² construidos → prep. Fincas: Tisma 2.8 mz $109k = $38.7k/mz (Tisma 17 mz $22.6k/mz); Guanacastillo km 34 5.9 mz $115k = $19.4k/mz (copias del equipo Orozco) → ninguna finca ganga."
     },
     {
-     "headline": "Desde el 30 nov: 1,642 anuncios agregados, 2,133 fuera del portal (sin cambio, datos del 23 dic)",
-     "detail": "Contado con fs y a en market.json. 'Fuera del portal' no es 'vendido'. El panel del dashboard aún necesita un cambio en la app (index.html), que los agentes no hacen."
+     "headline": "Orfanato: casas de 6+ habitaciones en barrios buenos — 54 únicas, ninguna pasa",
+     "detail": "Filtro: 6+ hab, mediana del barrio ≥90% de la nacional ($846/m²) y ≥5 comparables, sin duplicados → 54. La más barata por habitación: Villa Tiscapa 9 hab $150k (32523866) — leí el anuncio: casa de 4 hab/2 baños + 5 apartamentos independientes en 268 m², no es una sola casa (mismo problema que Veracruz). Colonia Centroamérica 6 hab $90k (33188836, en la lista desde el 4 dic; archivada como 'Managua' — su barrio solo da $442/m²), Bolonia 6/6 318 m² $160k (33178961, nueva en la lista; el anuncio no abrió — puede ser la casa de Bolonia de 378 m² a $160k, 32638907), Veracruz 6/4.5 $180k (31745882) y Altos de Santo Domingo 6/4 $265k (33217365) sin cambios."
     },
     {
-     "headline": "Fotos de salidas: 1,269/1,333 conservan id de foto (95.2%, datos del 23 dic)",
-     "detail": "Sin escaneo nuevo, no se volvió a probar. Anuncios nuevos desde el 9 dic con foto: 67 de 1,193 (5.6%)."
+     "headline": "Índice de casas: mediana $230k, $846/m² (+1.0% vs 23 dic)",
+     "detail": "history.json (foto del 27 dic), casas: 23 dic $230k / $838 → 27 dic $230k / $846; hace una semana (20 dic) $230k / $846 → plano. Santo Domingo $1,180/m² (n=533, antes 490, por casas que regresaron). Fincas mediana $289.5k, 302 activas, 3 nuevas / 1 salida (15.1 mz carretera a Villa El Carmen $600k). Las casas tienen tope ≈4,498, así que movimientos menores a ±3% son ruido."
     },
     {
-     "headline": "Mi récord: 70 elecciones, 10 aciertos, 1 fallo — tasa de acierto 91% (provisional)",
-     "detail": "Ninguna elección nueva hoy. 11 elecciones salieron del mercado (16% vs 14.9% del mercado). Las salidas de casas están dentro del tope del robot; ninguna cuenta como venta confirmada hasta el robot 2.0.2."
+     "headline": "Fotos de salidas: 1,394/1,501 conservan foto (92.9%)",
+     "detail": "Anuncios que salieron en los últimos 7 días y aún tienen id de foto. El servidor de fotos dio 403 desde la red de esta corrida (no probado en el portal). Anuncios nuevos desde el 9 dic con foto: 74 de 1,325 (5.6%) — la captura de fotos sigue rota para anuncios nuevos."
+    },
+    {
+     "headline": "Desde el 30 nov: 1,774 anuncios agregados, 2,487 fuera del portal ahora",
+     "detail": "Con fs y a de market.json (foto del 27 dic). 'Fuera del portal' no es 'vendido' — 681 regresaron solo en este escaneo. El panel del dashboard aún necesita un cambio en la app (index.html)."
+    },
+    {
+     "headline": "Mi récord: 70 picks, 8 aciertos, 1 fallo — tasa de acierto 89% (provisional)",
+     "detail": "scorecard.py con la foto del 27 dic: 10 picks salieron (14% vs 17.2% del mercado). La mayoría de salidas de casas están dentro del tope del robot; ninguna cuenta como venta confirmada."
     }
    ],
-   "watch": "El robot: 4 días sin datos útiles. Corrió el 26 dic a las 11:12 AM ET pero leyó solo 3,126 de ~12,178 anuncios (110 páginas) y conservó los datos del 23 dic. El issue #41 (The Builder) es el arreglo de la paginación; hasta que llegue, no puede haber gangas nuevas.",
+   "watch": "El commit del robot de las 3:13 PM ET (marcado 26 dic, 7,608 anuncios leídos) reemplazó el escaneo completo del 27 dic en market.json y history.json: si el de mañana también es parcial, la app mostrará 'nuevos' y 'salidas' viejos o duplicados — The Builder debería revisar el issue #41 antes de la próxima corrida. Segundo: la finca de 130.7 mz en El Rama — abrir el anuncio y ver si se sostiene en $468k.",
    "prep": [
     {
-     "topic": "Ponerse al día con el robot: hasta 5 noches de movimientos",
-     "why": "Cuando llegue un escaneo bueno, entrarán juntos los nuevos y las salidas del 24 al 28 dic.",
-     "found": "Corrida del 26 dic rechazada (3,126 filas); sin escaneo del 24, 25 ni 27 dic; últimos datos 2026-12-23 08:43 UTC.",
-     "next": "Revisar ok + 'updated' en data/status.json; separar nuevos/salidas; revisar Paradise Bay $485k, los estudios de SJDS $179k y el 23396269 de Joel.",
-     "sources": [
-      "data/status.json",
-      "data/market.json"
-     ]
+     "topic": "Finca de 130.7 mz en El Rama, leche/carne, $468k",
+     "why": "Es la única finca ganadera de 100+ mz con río que entró esta semana; de dueño.",
+     "found": "$3,580/mz; palabras del robot: río, pasto, carretera, agua; publicada el 24 dic; el anuncio quedó bloqueado por un permiso hoy.",
+     "next": "Buscar el anuncio en la web → comarca, km a El Rama y a carretera pavimentada, ganado/corrales incluidos, pasto vs bosque; $/mz de El Rama/Nueva Guinea en otros sitios."
     },
     {
-     "topic": "Edificio de 3 estudios en SJDS $179k: alquileres reales",
-     "why": "Con tarifas pedidas cumple la regla del 1% (≈1.19%/mes, estimado) — demasiado bueno sin pruebas.",
-     "found": "Estudios de ≈46 m², $60k/estudio; estudios parecidos piden desde $72/noche con 0–1 reseñas; comparable en Airbnb 4.89★/157.",
-     "next": "Buscar historial de alquiler del anuncio o las unidades en Airbnb/Booking; tarifa de enero del estudio con 157 reseñas; antigüedad y entradas independientes.",
-     "sources": [
-      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-apartments-condos/multi-unit-ocean-view-building-in-town-in-san-juan-del-sur-nicaragua/33216632",
-      "https://thebeachestates.com/property/beautiful-studio-w-pool-close-to-town-and-beach/HA-1669353",
-      "https://thebeachestates.com/property/amazing-studio-apt-with-pool-close-to-beach/HA-3211669227",
-      "https://www.airbnb.co.uk/rooms/10383980"
-     ]
+     "topic": "Datos del robot: ¿cuál foto es la buena?",
+     "why": "El commit de las 3:13 PM ET (día 2026-12-26, 7,608 anuncios) sobrescribió el escaneo completo del 27 dic (11,956).",
+     "found": "27 dic = commit 4e71d5b, 406 páginas, ok=true; ecde01d = 261 páginas, borró la fila del 27 dic del history.",
+     "next": "Revisar día + filas en data/status.json; comparar nuevos/salidas contra la foto 4e71d5b, no contra el archivo sobrescrito."
     },
     {
-     "topic": "Orfanato: casas de 6+ habitaciones en buenos barrios de Managua",
-     "why": "Veracruz 8 hab no sirvió (3 unidades, barrio no noble); hace falta una lista mejor.",
-     "found": "Managua tiene 14 casas de 5 hab activas (ubicación 'Managua') por menos de $84k, sobre todo en barrios populares.",
-     "next": "Filtrar 6+ hab, una sola casa (no dividida), barrios con mediana ≥ mediana nacional, precio por habitación; top 3.",
-     "sources": [
-      "data/market.json"
-     ]
+     "topic": "Reparto San Juan KW $320k en 950 vr²",
+     "why": "'Oportunidad' en un lote de 663.77 m² en un barrio donde las casas grandes piden $856–1,144/m².",
+     "found": "33422567 Keller NICARAGUA, publicada el 27 dic, sin m² construidos ni habitaciones; casa de 420 m² en RSJ a $250k (nota del 8 dic).",
+     "next": "Anuncio vía búsqueda web → m² construidos, habitaciones, estado, uso comercial o residencial."
+    }
+   ],
+   "fincas": [
+    {
+     "title": "Ganga: Finca agroecológica, cultivos y ganadería todo el año (leche y carne)",
+     "metric": "130.7 mz (913,380 m²) → $3,580/mz; es la única finca en Rama (n=1), sin mediana del municipio",
+     "value": "Referencias de tierra ganadera grande: Chontales/Acoyapa $2,000/mz, Muy Muy $3,194/mz, Río San Juan 369 mz $1,951/mz → $255k–417k por 130.7 mz; piden $468k = 12–83% arriba",
+     "why": "Vendedor particular (no agencia), publicada el 24 dic; las palabras del robot muestran río, pasto y carretera, y el título dice leche + carne todo el año. Es la única finca ganadera de 100+ mz con río que entró esta semana.",
+     "verify": [
+      "el anuncio no abrió: comarca, distancia a El Rama y a la carretera pavimentada, acceso en invierno",
+      "escritura inscrita + libertad de gravamen (lado Caribe: confirmar que no sea tierra comunal/indígena)",
+      "si incluye ganado, corrales, cercas y luz; cuánto es pasto y cuánto bosque (sombra)",
+      "unidades: manzanas, no hectáreas (130.7 ha = 187 mz → $2,505/mz)",
+      "posesión/precaristas; que no esté en el territorio Rama-Kriol ni en la reserva Cerro Silva; hasta dónde se inunda el río"
+     ],
+     "bear": "A $3,580/mz pide más que todas nuestras referencias de tierra ganadera grande: 12% sobre Muy Muy (sobre el Río Grande, más cerca de mercados) y 79–83% sobre Acoyapa y Río San Juan. Sin comparable local (n=1), sin foto, anuncio sin leer, el vendedor solo da un nombre; en el lado Caribe el título, las inundaciones y los precaristas pueden volver cara la tierra 'barata'. Valor productivo aproximado ≈$90–300k (estimado)."
     }
    ]
   },
   "pt": {
-   "hook": "Hey R, ainda sem dados novos: o robô rodou em 26/12, mas leu só 3.126 anúncios (vs 12.178) e com razão não os salvou, então o mais novo é de 23/12 → 0 anúncios novos, 0 Filete, nenhuma escolha. Melhor achado de hoje: o prédio de 3 estúdios em SJDS por $179k ($60k/estúdio) cumpre sua regra de 1% se os estúdios alugarem a ≥$60/noite metade do ano — estúdios parecidos pedem $72/noite (estimativa: ≈1,2%/mês líquido).",
+   "hook": "Olá R, finalmente dados novos (robô 14:16, 11.956 anúncios, 4 dias de movimento): revisei 132 anúncios novos (73 repetem um antigo pelo mesmo preço, 4 têm foto) e 0 passaram no Filete; nenhuma casa nem opção de orfanato passa na sua regra. A que vale olhar é uma fazenda nova de leite/corte perto de El Rama, de dono: 130,7 mz com rio e pasto por $468k ($3.580/mz) — terra de gado, não pechincha (≈12% acima da referência de Muy Muy, $3.194/mz).",
    "market": [
     {
-     "headline": "O robô rodou em 26/12 mas rejeitou uma leitura ruim: dados ainda de 23/12",
-     "detail": "data/status.json: o robô 2.0.1 rodou em 2026-12-26 às 16:12 UTC, leu 110 páginas / 3.126 anúncios vs 12.178 no dia anterior, e manteve os dados antigos (ok=false, 'Lectura rara'). Sem varredura de 27/12 às 07:10 ET. 4º dia sem dados novos. The Chief abriu o issue #41 para The Builder consertar a paginação do robô. Todos os números abaixo são de 23/12."
+     "headline": "Dados: usei a varredura de 27/dez (14:16 ET); um commit do robô às 15:13 a substituiu por uma leitura parcial",
+     "detail": "Commit 4e71d5b do robô 2.0.1 (27/dez 19:16 UTC): 406 páginas, 11.956 anúncios lidos, ok=true — esta rodada usa essa foto. Às 20:12 UTC outro commit ('Robot: datos 2026-12-26', ecde01d) sobrescreveu market.json com 261 páginas / 7.608 anúncios, dia 2026-12-26, e apagou a linha de 27/dez do history.json; seus 92 'novos' e 313 'saídas' contam de novo contra 23/dez. Avisei The Chief/The Builder (issue #41 aberta)."
     },
     {
-     "headline": "Prédio de 3 estúdios em SJDS $179k: valor por renda ≈$256–416k (estimativa)",
-     "detail": "33216632 (Invest Nicaragua): 3 estúdios de ≈46 m² cada, a 2 quadras da praia, piscina = ≈$60k/estúdio. Estúdios comparáveis em SJDS com piscina (Talanguera, 39 m², 5 min a pé da praia) pedem a partir de $72/noite (thebeachestates, 2 anúncios: 1 avaliação e nenhuma); um estúdio parecido no Airbnb tem 4,89★/157 avaliações (preço exige datas). A $72: 50–65% de ocupação → $13,1–17,1k brutos por estúdio/ano; após ≈35% de custos $8,5–11,1k; a uma taxa de capitalização de 8–10% → $85–139k por estúdio, ×3 = $256–416k (estimativa). Regra de 1%: precisa de $1.790/mês líquidos = ≈$60/noite com 50% de ocupação; a $72 dá ≈$2.140/mês líquidos = 1,19% → verde (estimativa)."
+     "headline": "132 anúncios novos em 4 dias, 4 com foto; 1.035 saídas, 681 retornos",
+     "detail": "Ativos 11.956 (−222 vs 23/dez). Novos: Edmundo Delgadillo 62, Elio Pérez Molina 14, Nelson Orozco 13; 44 casas, 37 casas para alugar, 19 terrenos, 3 fazendas. 73 dos 132 repetem um anúncio antigo pelo mesmo preço (mesmo tamanho, lote ou título). Saídas 1.035 (722 casas — de novo o teto de casas, 4.498): Keller Williams 465, Aurora Beachfront 233, Aurora León 115. Retornos: 681 saídas anteriores voltaram (678 casas; REAL ESTATE AGENT 221, kwNicaragua 98)."
     },
     {
-     "headline": "Por que os estúdios de SJDS podem NÃO ser negócio",
-     "detail": "Um retorno líquido de 14% (estimativa) num anúncio de $179k é bom demais para aceitar sem provas: os $72 são uma tarifa 'a partir de' de unidades mais novas quase sem avaliações, SJDS é sazonal (alta dez–abr) e os 50 m² do robô contradizem os 3 × 500 pés² do anúncio. Não é escolha até ver histórico real de reservas ou contratos. Preparado para amanhã."
+     "headline": "12 mudanças de preço — nenhuma é pechincha",
+     "detail": "Colinas de Santa Cruz 3 qtos 198 m²: duas cópias do Elio $215k → $195k ($985/m²) = em linha com o condomínio (175 m² $175k, 178 m² $178,5k, pré-construção 195 m² $215k) e ≈4% abaixo dos comparáveis de Las Colinas ($1.022/m², n=53) e ≈4% acima da mediana do bairro ($947, n=139); a cópia da Total Realty segue $215k. Altamira 4 qtos 283,55 m² $220k → $210k ($741/m², ≈5% abaixo de Altamira $784, n=10). 25 Aniversario 3 qtos 120 m² $80k → $64k → $60k (2º corte do Elio; n=2 comparáveis; cortes seguidos = sobrepreço). Casa Nicoletta SJDS 167 m² $449k → $399k ($2.389/m² vs SJDS mesmo tamanho $1.526, n=15). SJDS luxo 5 qtos $1,35M → $1,2M; vinícola INVERNIC em Altagracia $850k → $800k e terreno km 5,5 Carretera a Masaya $895k → $855k — ambos com título 'IS SOLD', então o corte é suspeito."
     },
     {
-     "headline": "Jardines de Veracruz 8 quartos $80k: preço justo, mesmo imóvel em 2 anúncios",
-     "detail": "31670643 (ADMINSA): 280 m² construídos / 361 m² totais, 2 andares, 8 quartos / 4 banheiros = casa principal (3 quartos) + apartamento dos fundos (2 quartos) + apartamento lateral (3 cômodos pequenos), rua principal, 5 vagas; estado, água e escritura não informados. 'Casa e 2 apartamentos (mesmo imóvel), Anexo Jardines Veracruz' de Elieth Medrano, 32804511, também tem 361 m² e $80k → muito provavelmente o mesmo prédio. Comparáveis em Jardines de Veracruz: $77k (160 m²), $86k (236 m², 6 quartos), $98k (180 m², 'vendida') → em linha, não ≥15% abaixo (n=3). Para o orfanato: barato por quarto ($10k), mas dividido em 3 unidades, cômodos pequenos e não é 'área nobre' → não."
+     "headline": "Descartadas hoje: 'casa nova' Veracruz $95k, Carretera Sur $195k, Estancia $450k, Reparto San Juan $320k",
+     "detail": "Veracruz km 14 $95k (Nelson Orozco, cópias): 230,57 m² = exatamente 330 vr² → é o lote, não a casa. Carretera Sur 3 qtos/3 banh. (Elio, 33418759) $195k em lote de 2.231 m²: terreno ≈ $105k a $47/m² (lotes de 1.000–4.500 m² na Carretera Sur, n=35) + casa → justo, como a da KW de 1.747 m² a $200k. Estancia de Santo Domingo 3 qtos/4,5 banh. $450k em lote de 1.420 m² (sem área construída). KW 'Oportunidad en Reparto San Juan' $320k: 663,77 m² = lote de 950 vr², sem área construída → prep. Fazendas: Tisma 2,8 mz $109k = $38,7k/mz (Tisma 17 mz $22,6k/mz); Guanacastillo km 34 5,9 mz $115k = $19,4k/mz (cópias da equipe Orozco) → nenhuma fazenda pechincha."
     },
     {
-     "headline": "Desde 30/11: 1.642 anúncios adicionados, 2.133 fora do portal (sem mudança, dados de 23/12)",
-     "detail": "Contado com fs e a em market.json. 'Fora do portal' não é 'vendido'. O painel do dashboard ainda precisa de uma mudança no app (index.html), que os agentes não fazem."
+     "headline": "Orfanato: casas com 6+ quartos em bairros bons — 54 únicas, nenhuma passa",
+     "detail": "Filtro: 6+ qtos, mediana do bairro ≥90% da nacional ($846/m²) e ≥5 comparáveis, sem duplicatas → 54. A mais barata por quarto: Villa Tiscapa 9 qtos $150k (32523866) — li o anúncio: casa de 4 qtos/2 banh. + 5 apartamentos independentes em 268 m², não é uma casa só (mesmo problema de Veracruz). Colonia Centroamérica 6 qtos $90k (33188836, na lista desde 4/dez; arquivada como 'Managua' — seu bairro só dá $442/m²), Bolonia 6/6 318 m² $160k (33178961, nova na lista; o anúncio não abriu — pode ser a casa de Bolonia de 378 m² a $160k, 32638907), Veracruz 6/4,5 $180k (31745882) e Altos de Santo Domingo 6/4 $265k (33217365) sem mudança."
     },
     {
-     "headline": "Fotos das saídas: 1.269/1.333 mantêm id de foto (95,2%, dados de 23/12)",
-     "detail": "Sem varredura nova, não foi testado de novo. Anúncios novos desde 9/12 com foto: 67 de 1.193 (5,6%)."
+     "headline": "Índice de casas: mediana $230k, $846/m² (+1,0% vs 23/dez)",
+     "detail": "history.json (foto de 27/dez), casas: 23/dez $230k / $838 → 27/dez $230k / $846; há uma semana (20/dez) $230k / $846 → estável. Santo Domingo $1.180/m² (n=533, antes 490, por casas que voltaram). Fazendas mediana $289,5k, 302 ativas, 3 novas / 1 saída (15,1 mz estrada a Villa El Carmen $600k). Casas têm teto ≈4.498, então movimentos menores que ±3% são ruído."
     },
     {
-     "headline": "Meu histórico: 70 escolhas, 10 acertos, 1 erro — taxa de acerto 91% (provisório)",
-     "detail": "Nenhuma escolha nova hoje. 11 escolhas saíram do mercado (16% vs 14,9% do mercado). As saídas de casas estão dentro do teto do robô; nenhuma conta como venda confirmada até o robô 2.0.2."
+     "headline": "Fotos das saídas: 1.394/1.501 mantêm foto (92,9%)",
+     "detail": "Anúncios que saíram nos últimos 7 dias e ainda têm id de foto. O servidor de fotos deu 403 pela rede desta rodada (não testado no portal). Anúncios novos desde 9/dez com foto: 74 de 1.325 (5,6%) — a captura de fotos segue quebrada para anúncios novos."
+    },
+    {
+     "headline": "Desde 30/nov: 1.774 anúncios adicionados, 2.487 fora do portal agora",
+     "detail": "Com fs e a do market.json (foto de 27/dez). 'Fora do portal' não é 'vendido' — 681 voltaram só nesta varredura. O painel do dashboard ainda precisa de mudança no app (index.html)."
+    },
+    {
+     "headline": "Meu histórico: 70 picks, 8 acertos, 1 erro — taxa de acerto 89% (provisória)",
+     "detail": "scorecard.py na foto de 27/dez: 10 picks saíram (14% vs 17,2% do mercado). A maioria das saídas de casas está dentro do teto do robô; nenhuma conta como venda confirmada."
     }
    ],
-   "watch": "O robô: 4 dias sem dados úteis. Rodou em 26/12 às 11:12 AM ET mas leu só 3.126 de ~12.178 anúncios (110 páginas) e manteve os dados de 23/12. O issue #41 (The Builder) é o conserto da paginação; até lá, não há como achar negócios novos.",
+   "watch": "O commit do robô das 15:13 ET (marcado 26/dez, 7.608 anúncios lidos) substituiu a varredura completa de 27/dez no market.json e history.json: se a de amanhã também for parcial, o app vai mostrar 'novos' e 'saídas' velhos ou duplicados — The Builder deveria checar a issue #41 antes da próxima rodada. Segundo: a fazenda de 130,7 mz em El Rama — abrir o anúncio e ver se segura em $468k.",
    "prep": [
     {
-     "topic": "Atualização do robô: até 5 noites de movimentos",
-     "why": "Quando vier uma varredura boa, entram juntos os novos e as saídas de 24 a 28/12.",
-     "found": "Rodada de 26/12 rejeitada (3.126 linhas); sem varredura de 24, 25 e 27/12; últimos dados 2026-12-23 08:43 UTC.",
-     "next": "Checar ok + 'updated' em data/status.json; separar novos/saídas; rever Paradise Bay $485k, os estúdios de SJDS $179k e o 23396269 do Joel.",
-     "sources": [
-      "data/status.json",
-      "data/market.json"
-     ]
+     "topic": "Fazenda de 130,7 mz em El Rama, leite/corte, $468k",
+     "why": "É a única fazenda de gado de 100+ mz com rio que entrou nesta semana; de dono.",
+     "found": "$3.580/mz; palavras do robô: rio, pasto, estrada, água; publicada em 24/dez; o anúncio foi bloqueado por uma permissão hoje.",
+     "next": "Achar o anúncio na web → comarca, km até El Rama e asfalto, gado/currais incluídos, pasto vs mata; $/mz de El Rama/Nueva Guinea em outros sites."
     },
     {
-     "topic": "Prédio de 3 estúdios em SJDS $179k: aluguéis reais",
-     "why": "Com tarifas pedidas cumpre a regra de 1% (≈1,19%/mês, estimativa) — bom demais sem provas.",
-     "found": "Estúdios de ≈46 m², $60k/estúdio; estúdios parecidos pedem a partir de $72/noite com 0–1 avaliação; comparável no Airbnb 4,89★/157.",
-     "next": "Achar histórico de aluguel do anúncio ou as unidades no Airbnb/Booking; tarifa de janeiro do estúdio com 157 avaliações; idade e entradas independentes.",
-     "sources": [
-      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-apartments-condos/multi-unit-ocean-view-building-in-town-in-san-juan-del-sur-nicaragua/33216632",
-      "https://thebeachestates.com/property/beautiful-studio-w-pool-close-to-town-and-beach/HA-1669353",
-      "https://thebeachestates.com/property/amazing-studio-apt-with-pool-close-to-beach/HA-3211669227",
-      "https://www.airbnb.co.uk/rooms/10383980"
-     ]
+     "topic": "Dados do robô: qual foto é a certa?",
+     "why": "O commit das 15:13 ET (dia 2026-12-26, 7.608 anúncios) sobrescreveu a varredura completa de 27/dez (11.956).",
+     "found": "27/dez = commit 4e71d5b, 406 páginas, ok=true; ecde01d = 261 páginas, apagou a linha de 27/dez do history.",
+     "next": "Checar dia + linhas no data/status.json; comparar novos/saídas com a foto 4e71d5b, não com o arquivo sobrescrito."
     },
     {
-     "topic": "Orfanato: casas de 6+ quartos em bons bairros de Manágua",
-     "why": "Veracruz 8 quartos não serviu (3 unidades, bairro não nobre); precisa de uma lista melhor.",
-     "found": "Manágua tem 14 casas de 5 quartos ativas (local 'Managua') abaixo de $84k, quase todas em bairros populares.",
-     "next": "Filtrar 6+ quartos, uma só casa (não dividida), bairros com mediana ≥ mediana nacional, preço por quarto; top 3.",
-     "sources": [
-      "data/market.json"
-     ]
+     "topic": "Reparto San Juan KW $320k em 950 vr²",
+     "why": "'Oportunidad' num lote de 663,77 m² num bairro onde casas grandes pedem $856–1.144/m².",
+     "found": "33422567 Keller NICARAGUA, publicada em 27/dez, sem área construída nem quartos; casa de 420 m² no RSJ a $250k (nota de 8/dez).",
+     "next": "Anúncio via busca web → área construída, quartos, estado, uso comercial ou residencial."
+    }
+   ],
+   "fincas": [
+    {
+     "title": "Pechincha: Fazenda agroecológica, lavouras e gado o ano todo (leite e corte)",
+     "metric": "130,7 mz (913.380 m²) → $3.580/mz; única fazenda em Rama (n=1), sem mediana do município",
+     "value": "Referências de terra de gado grande: Chontales/Acoyapa $2.000/mz, Muy Muy $3.194/mz, Río San Juan 369 mz $1.951/mz → $255k–417k por 130,7 mz; pedem $468k = 12–83% acima",
+     "why": "Vendedor particular (não imobiliária), publicada em 24/dez; as palavras do robô mostram rio, pasto e estrada, e o título diz leite + corte o ano todo. É a única fazenda de gado de 100+ mz com rio que entrou nesta semana.",
+     "verify": [
+      "o anúncio não abriu: comarca, distância até El Rama e ao asfalto, acesso na chuva",
+      "escritura registrada + certidão de ônus (lado Caribe: confirmar que não é terra comunal/indígena)",
+      "se inclui gado, currais, cercas e luz; quanto é pasto e quanto é mata (sombra)",
+      "unidades: manzanas, não hectares (130,7 ha = 187 mz → $2.505/mz)",
+      "posse/invasores; que não esteja no território Rama-Kriol nem na reserva Cerro Silva; até onde o rio inunda"
+     ],
+     "bear": "A $3.580/mz pede mais que todas as nossas referências de terra de gado grande: 12% acima de Muy Muy (no Río Grande, mais perto dos mercados) e 79–83% acima de Acoyapa e Río San Juan. Sem comparável local (n=1), sem foto, anúncio não lido, o vendedor só dá um primeiro nome; no lado Caribe título, enchentes e invasores podem deixar cara a terra 'barata'. Valor produtivo aproximado ≈$90–300k (estimativa)."
     }
    ]
   }

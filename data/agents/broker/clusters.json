@@ -1,91 +1,91 @@
 {
- "date": "2026-12-25",
- "market_updated": "2026-12-23T08:43:45.313Z",
+ "date": "2026-12-27",
+ "market_updated": "2026-12-27T19:16:16.686Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
-   "with_m2": 120,
-   "clusters": 14,
-   "extra_copies": 24,
-   "dup_share_pct": 20.0
+   "with_m2": 111,
+   "clusters": 12,
+   "extra_copies": 21,
+   "dup_share_pct": 18.9
   },
   "casas": {
-   "with_m2": 3756,
-   "clusters": 474,
-   "extra_copies": 1683,
-   "dup_share_pct": 44.8
+   "with_m2": 4007,
+   "clusters": 524,
+   "extra_copies": 1806,
+   "dup_share_pct": 45.1
   },
   "comercial": {
-   "with_m2": 335,
+   "with_m2": 320,
    "clusters": 31,
-   "extra_copies": 46,
-   "dup_share_pct": 13.7
+   "extra_copies": 47,
+   "dup_share_pct": 14.7
   },
   "edificios": {
-   "with_m2": 94,
+   "with_m2": 91,
    "clusters": 3,
    "extra_copies": 3,
-   "dup_share_pct": 3.2
+   "dup_share_pct": 3.3
   },
   "fincas": {
-   "with_m2": 255,
+   "with_m2": 257,
    "clusters": 24,
-   "extra_copies": 37,
-   "dup_share_pct": 14.5
+   "extra_copies": 38,
+   "dup_share_pct": 14.8
   },
   "islas": {
-   "with_m2": 18,
+   "with_m2": 17,
    "clusters": 1,
    "extra_copies": 2,
-   "dup_share_pct": 11.1
+   "dup_share_pct": 11.8
   },
   "negocios": {
-   "with_m2": 39,
+   "with_m2": 38,
    "clusters": 3,
    "extra_copies": 3,
-   "dup_share_pct": 7.7
+   "dup_share_pct": 7.9
   },
   "oficinas": {
-   "with_m2": 49,
+   "with_m2": 48,
    "clusters": 6,
    "extra_copies": 6,
-   "dup_share_pct": 12.2
+   "dup_share_pct": 12.5
   },
   "playa": {
-   "with_m2": 166,
+   "with_m2": 163,
    "clusters": 19,
    "extra_copies": 27,
-   "dup_share_pct": 16.3
+   "dup_share_pct": 16.6
   },
   "renta_aptos": {
-   "with_m2": 196,
-   "clusters": 24,
-   "extra_copies": 129,
-   "dup_share_pct": 65.8
+   "with_m2": 184,
+   "clusters": 19,
+   "extra_copies": 120,
+   "dup_share_pct": 65.2
   },
   "renta_casas": {
-   "with_m2": 1390,
-   "clusters": 153,
-   "extra_copies": 1082,
-   "dup_share_pct": 77.8
+   "with_m2": 1317,
+   "clusters": 143,
+   "extra_copies": 1030,
+   "dup_share_pct": 78.2
   },
   "renta_local": {
-   "with_m2": 790,
-   "clusters": 138,
-   "extra_copies": 387,
-   "dup_share_pct": 49.0
+   "with_m2": 753,
+   "clusters": 131,
+   "extra_copies": 372,
+   "dup_share_pct": 49.4
   },
   "renta_ofic": {
-   "with_m2": 304,
-   "clusters": 52,
-   "extra_copies": 128,
-   "dup_share_pct": 42.1
+   "with_m2": 285,
+   "clusters": 49,
+   "extra_copies": 124,
+   "dup_share_pct": 43.5
   },
   "terrenos": {
-   "with_m2": 1826,
-   "clusters": 222,
-   "extra_copies": 479,
-   "dup_share_pct": 26.2
+   "with_m2": 1768,
+   "clusters": 209,
+   "extra_copies": 465,
+   "dup_share_pct": 26.3
   }
  },
  "picks": []
