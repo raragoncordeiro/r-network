@@ -28,3 +28,4 @@
 - 2026-12-21: [RUN] #38 dispatcher re-run because the 7:10 run did not deliver.
 - 2026-12-27 · [RUN] #42 (R: "El robot terminó a las 2:16:21 PM. Corre el Broker con los datos de hoy.") — re-ran on the fresh Dec 27 scan and overwrote today's file. When the robot finishes late, R wants the Broker re-run the same day.
 - 2026-12-27 · [RUN] #43 (R: "El robot terminó a las 3:13:03 PM. Corre el Broker con los datos de hoy.") — auto-issue from the robot's 15:13 commit; that read was partial/older (0 new ids, cuts rolled back), so the 2:16 PM analysis stands. When a robot commit is a re-read with an older `day`, compare it with the previous snapshot before redoing the run.
+- 2026-12-27 · [RUN] #44 (R: "El robot terminó a las 4:13:47 PM. Corre el Broker con los datos de hoy.") — 3rd late-robot order today. The 4:13 commit was a full re-read nearly identical to 2:16 PM (+4 ads, 0 price changes) → added a note to today's file instead of redoing the picks.

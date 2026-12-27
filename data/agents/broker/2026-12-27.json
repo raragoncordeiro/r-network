@@ -37,6 +37,10 @@
    "detail": "Robot 2.0.1 commit 4e71d5b (Dec 27 19:16 UTC): 406 pages, 11,956 ads read, ok=true — this run uses that snapshot. At 20:12 UTC another commit ('Robot: datos 2026-12-26', ecde01d) overwrote market.json with 261 pages / 7,608 ads read, day labeled 2026-12-26, and dropped the Dec 27 row from history.json; its 92 'new' and 313 'exits' are counted against Dec 23 again. Flagged for The Chief/The Builder (issue #41 open). [RUN] #43 check (16:20 ET): vs 4e71d5b the 15:13 file has 0 new ids, 40 fewer ids, only 150 of 4,502 active houses re-read (the other 7,458 re-read rows are non-house categories), and it rolls back 5 of today's price changes (Colinas de Santa Cruz $195k ×2 → $215k, Mirador SD $586k → $595k, Nicoletta $399k → $449k, Altamira $210k → $220k) — an older, partial read, not newer data. Today's picks and numbers stand on 4e71d5b."
   },
   {
+   "headline": "Robot 4:13 PM re-read confirms today's data: +4 ads, 0 price changes",
+   "detail": "[RUN] #44 check (robot 4:13 PM ET, commit 5521cdb, day 2026-12-27, 11,959 active): a full re-read that restores today's data. Vs 4e71d5b (2:16 PM): +4 new ids, 1 exit, 0 price changes; house medians unchanged ($230k, $846/m², 4,498 houses). New: Diriamba 5-bd house $50k (33422053, private seller, no photo, lot 107 — units not stated) — cheapest of 12 Diriamba houses with 4+ bd (next $58k, median of the 12 ≈$193k) → >35% below = suspicious until proven (likely small lot/old house); its page was blocked by a permission prompt, so not a pick. Also Nindirí lot 597 vr² $13k, Buenos Aires lot $8k, a C. Centroamérica rental. Exit: 32004981 (a Villa Fontana Sur apartment rental miscategorised as a house sale, $1,800). Note: history.json's Dec 27 row now counts 'new/exits' against the partial Dec 26 row (lots: 2 new/0 exits instead of 19/66) — use this file's 4-day counts. Today's picks and numbers stand."
+  },
+  {
    "headline": "132 new ads in 4 days, 4 with photo; 1,035 exits, 681 returns",
    "detail": "Active 11,956 (−222 vs Dec 23). New: Edmundo Delgadillo 62, Elio Pérez Molina 14, Nelson Orozco 13; 44 houses, 37 house rentals, 19 lots, 3 fincas. 73 of the 132 repeat an older ad at the same price (same size, lot or title). Exits 1,035 (722 houses — the house cap again, 4,498 houses): Keller Williams 465, Aurora Beachfront 233, Aurora León 115. Returns: 681 earlier exits came back (678 houses; REAL ESTATE AGENT 221, kwNicaragua 98)."
   },
@@ -102,17 +106,18 @@
  ],
  "filet": [],
  "scan": {
-  "reviewed": 132,
-  "new": 132,
+  "reviewed": 136,
+  "new": 136,
   "filete": 0,
   "sources": [
    "encuentra24 (robot snapshot 2026-12-27 19:16 UTC, commit 4e71d5b)",
-   "encuentra24 ad page 32523866 (read via web search)"
+   "encuentra24 ad page 32523866 (read via web search)",
+   "encuentra24 (robot snapshot 2026-12-27 21:13 UTC, commit 5521cdb)"
   ]
  },
  "run": {
-  "data_snapshot": "2026-12-27T19:16:16.686Z",
-  "note": "[RUN] #42 re-run on the fresh Dec 27 data (the 7:10 run had only the Dec 23 snapshot). Overwrote today's file. A later robot commit (20:12 UTC, day 2026-12-26, 7,608 rows) replaced market.json mid-run; analysis kept on the 4e71d5b snapshot. Pages read: encuentra24 32523866; 33418267 and 33178961 blocked by a permission prompt. Filé Mignon: nothing new qualified. Sunday (no macro). [RUN] #43 (R, 'robot terminó 3:13 PM'): compared ecde01d vs 4e71d5b — 0 new ids, 5 cuts rolled back, partial (150 houses) → no fresh data; file kept, data note extended."
+  "data_snapshot": "2026-12-27T21:13:41.033Z",
+  "note": "[RUN] #42 re-run on the fresh Dec 27 data (the 7:10 run had only the Dec 23 snapshot). Overwrote today's file. A later robot commit (20:12 UTC, day 2026-12-26, 7,608 rows) replaced market.json mid-run; analysis kept on the 4e71d5b snapshot. Pages read: encuentra24 32523866; 33418267 and 33178961 blocked by a permission prompt. Filé Mignon: nothing new qualified. Sunday (no macro). [RUN] #43 (R, 'robot terminó 3:13 PM'): compared ecde01d vs 4e71d5b — 0 new ids, 5 cuts rolled back, partial (150 houses) → no fresh data; file kept, data note extended. [RUN] #44 (R, 'robot terminó 4:13 PM'): commit 5521cdb is a full re-read (11,959 active) — +4 new ids (Diriamba 5-bd $50k flagged, page blocked by permission prompt), 1 exit, 0 price changes → picks unchanged; added market[1] (EN/ES/PT)."
  },
  "tr": {
   "es": {
@@ -121,6 +126,10 @@
     {
      "headline": "Datos: usé el escaneo del 27 dic (2:16 PM ET); un commit del robot a las 3:13 PM lo reemplazó con una lectura parcial",
      "detail": "Commit 4e71d5b del robot 2.0.1 (27 dic 19:16 UTC): 406 páginas, 11,956 anuncios leídos, ok=true — esta corrida usa esa foto. A las 20:12 UTC otro commit ('Robot: datos 2026-12-26', ecde01d) sobrescribió market.json con 261 páginas / 7,608 anuncios, con día 2026-12-26, y borró la fila del 27 dic de history.json; sus 92 'nuevos' y 313 'salidas' vuelven a contar contra el 23 dic. Avisado a The Chief/The Builder (issue #41 abierto). Revisión [RUN] #43 (4:20 PM ET): contra 4e71d5b, el archivo de las 3:13 trae 0 ids nuevos, 40 ids menos, solo 150 de 4,502 casas activas releídas (las otras 7,458 filas releídas son de otras categorías) y deshace 5 de los cambios de precio de hoy (Colinas de Santa Cruz $195k ×2 → $215k, Mirador SD $586k → $595k, Nicoletta $399k → $449k, Altamira $210k → $220k) — una lectura más vieja y parcial, no datos nuevos. Los picks y números de hoy se mantienen sobre 4e71d5b."
+    },
+    {
+     "headline": "El robot de las 4:13 PM confirma los datos de hoy: +4 anuncios, 0 cambios de precio",
+     "detail": "Revisión del [RUN] #44 (robot 4:13 PM ET, commit 5521cdb, día 2026-12-27, 11,959 activos): relectura completa que restaura los datos de hoy. Contra 4e71d5b (2:16 PM): +4 anuncios nuevos, 1 salida, 0 cambios de precio; medianas de casas iguales ($230k, $846/m², 4,498 casas). Nuevo: casa de 5 hab. en Diriamba $50k (33422053, vendedor particular, sin foto, lote 107 — no dice unidades) — la más barata de 12 casas de 4+ hab. en Diriamba (la siguiente $58k, mediana de las 12 ≈$193k) → >35% abajo = sospechosa hasta probar lo contrario (probable lote pequeño/casa vieja); su página quedó bloqueada por un aviso de permiso, así que no es pick. También lote en Nindirí 597 vr² $13k, lote en Buenos Aires $8k y una renta en C. Centroamérica. Salida: 32004981 (renta de apartamento en Villa Fontana Sur mal categorizada como casa en venta, $1,800). Ojo: la fila del 27 dic en history.json ahora cuenta 'nuevos/salidas' contra la fila parcial del 26 (terrenos: 2/0 en vez de 19/66) — usa los conteos de 4 días de este archivo. Los picks y números de hoy se mantienen."
     },
     {
      "headline": "132 anuncios nuevos en 4 días, 4 con foto; 1,035 salidas, 681 regresos",
@@ -199,6 +208,10 @@
     {
      "headline": "Dados: usei a varredura de 27/dez (14:16 ET); um commit do robô às 15:13 a substituiu por uma leitura parcial",
      "detail": "Commit 4e71d5b do robô 2.0.1 (27/dez 19:16 UTC): 406 páginas, 11.956 anúncios lidos, ok=true — esta rodada usa essa foto. Às 20:12 UTC outro commit ('Robot: datos 2026-12-26', ecde01d) sobrescreveu market.json com 261 páginas / 7.608 anúncios, dia 2026-12-26, e apagou a linha de 27/dez do history.json; seus 92 'novos' e 313 'saídas' contam de novo contra 23/dez. Avisei The Chief/The Builder (issue #41 aberta). Checagem [RUN] #43 (16:20 ET): contra 4e71d5b, o arquivo das 15:13 traz 0 ids novos, 40 ids a menos, só 150 de 4.502 casas ativas relidas (as outras 7.458 linhas relidas são de outras categorias) e desfaz 5 das mudanças de preço de hoje (Colinas de Santa Cruz $195k ×2 → $215k, Mirador SD $586k → $595k, Nicoletta $399k → $449k, Altamira $210k → $220k) — uma leitura mais velha e parcial, não dados novos. Os picks e números de hoje continuam sobre 4e71d5b."
+    },
+    {
+     "headline": "Robô das 4:13 PM confirma os dados de hoje: +4 anúncios, 0 mudanças de preço",
+     "detail": "Verificação do [RUN] #44 (robô 4:13 PM ET, commit 5521cdb, dia 2026-12-27, 11.959 ativos): releitura completa que restaura os dados de hoje. Vs 4e71d5b (2:16 PM): +4 anúncios novos, 1 saída, 0 mudanças de preço; medianas de casas iguais ($230k, $846/m², 4.498 casas). Novo: casa de 5 quartos em Diriamba $50k (33422053, vendedor particular, sem foto, lote 107 — unidade não informada) — a mais barata de 12 casas com 4+ quartos em Diriamba (a seguinte $58k, mediana das 12 ≈$193k) → >35% abaixo = suspeita até prova em contrário (provável lote pequeno/casa velha); a página foi bloqueada por um pedido de permissão, então não é pick. Também lote em Nindirí 597 vr² $13k, lote em Buenos Aires $8k e um aluguel na C. Centroamérica. Saída: 32004981 (aluguel de apartamento em Villa Fontana Sur classificado como casa à venda, $1.800). Atenção: a linha de 27/dez do history.json agora conta 'novos/saídas' contra a linha parcial de 26/dez (terrenos: 2/0 em vez de 19/66) — use as contagens de 4 dias deste arquivo. Os picks e números de hoje continuam valendo."
     },
     {
      "headline": "132 anúncios novos em 4 dias, 4 com foto; 1.035 saídas, 681 retornos",
