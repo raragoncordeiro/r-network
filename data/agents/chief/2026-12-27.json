@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-27",
+ "hello": "⚠️ The Robot is still down: no scan at all today (last try Dec 26 at 11:12 AM read only 3,126 of 12,178 ads), so listings are frozen at Dec 23 and The Broker had 0 new ads for the 4th day. Issue #41 (fix the reader) is stuck: The Builder may not edit extension/robot/, so nobody is allowed to fix it — tell me who should (I propose an [URGENT][Builder] run allowed to touch extension/robot/), and keep the Mac on and plugged in at 4:25 AM with Chrome open and 2.0.2 loaded. The other 5 agents delivered on time. Hey R, here's what I have for you today: shut a Guinea-grass paddock ~2–3 months before the rains end and you bank ≈3.8 t of standing dry feed/ha vs 0.9 t if you shut it late — worth ≈US$230/ha in silage terms (estimate), add urea because it is only 7.4% protein; in the green months graze, don't feed — pasture cut cost per litre 21% with the same milk and a summer supplement gave zero gain; and put the septic tank ≥20 m from the well (drain field ≥30 m), kitchen downwind. Plus the Sunday weekly review.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Shut Guinea grass early: 3.8 t vs 0.9 t of dry-season standing feed per hectare",
+   "text": "Argentine Chaco, Gatton panic (Megathyrsus maximus): closed 17 Feb / 17 Mar / 17 Apr, grazed in winter → 3,802 / 2,376 / 879 kg DM/ha, but protein 7.4 / 8.9 / 13.7%. At ~50% use by a 400 kg cow eating 10 kg DM/day that is ≈190 vs ≈44 cow-days/ha; valued at yesterday's silage cost (US$0.33 per 2.7 kg DM ≈ US$0.12/kg DM) the early paddock holds ≈US$230/ha (my estimate, lower-quality feed). For Pacific Nicaragua the same timing means shutting paddocks ~Aug–Sep, 2–3 months before the rains stop (my translation of the dates). Early-shut grass is under a cow's 8.5% protein → urea-molasses (The Buyer has no current feed-urea or molasses price; maize C$1,068/qq). Tomorrow The Scholar reads a Mexican paper on urea-molasses blocks.",
+   "go": "scholar",
+   "ref": "https://revistas.unne.edu.ar/index.php/agr/article/view/6896/6301"
+  },
+  {
+   "agent": "scholar",
+   "title": "Green months: graze, don't feed — −21% cost per litre and a summer supplement that gained 0 kg",
+   "text": "Brazil (Embrapa, 24 Holsteins, 84 d): cows grazing good pasture part of the day gave the same milk as cows in a pen on silage + concentrate (25.8 vs 25.9 L) while total cost per litre fell R$0.459→0.364 (−21%) and profit per litre rose ~50%. Florida (interim, 56 d): ~0.3 kg/cow/day molasses or cubes on green grass left body condition (5.04 vs 5.10–5.14) and calf gain (0.85 vs 0.90–0.92 kg/d) unchanged — ≈US$5–9/cow per 90 days for nothing (estimate). Rule for La Cruz: spend feed money in the dry season (silage, urea, P mineral), not in the rains. Trial: 10 cows on the best paddock 6 h/day + half the concentrate vs 10 as usual, 60 days, cost per litre.",
+   "go": "scholar",
+   "ref": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/890294/1/40137762Diego.pdf"
+  },
+  {
+   "agent": "builder",
+   "title": "Septic ≥20 m from the well, drain field ≥30 m, kitchen downwind — C$0 on paper",
+   "text": "The Builder's zoning lesson: by Nicaraguan norm the septic tank sits ≥20 m from the well and the drain field ≥30 m; bedrooms upwind, the firewood fogón in a roofed pavilion downwind or crosswind (53% of Nicaraguans cook with firewood; a Justa chimney stove cut kitchen smoke 62% in Honduras), bathrooms on one wet wall. Links to the well-water work: test the Aposentillo well at CIRA (sulfate, plus coliforms once a septic exists) before siting anything. Drawing it right costs C$0; moving a septic later costs a new tank and drain field.",
+   "go": "arq",
+   "ref": "2026-12-27"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today 10:55 (zone the lot by wind: septic 20/30 m, kitchen downwind), sources + estimates; left #41 open because it may not edit extension/robot/.",
+   "kb_lines": 299
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "Ran 7:10 on stale Dec 23 data: 0 new ads, 0 deals, 0 Filete. SJDS 3-studio building $179k clears the 1% rule only if studios rent ≥$60/night half the year (asking $72, almost no reviews) → not a pick until rent proof; Veracruz 8-bd $80k fair, not for the orphanage.",
+   "kb_lines": 191
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 papers 7:40 (pasture vs pen −21% cost/L; deferred Guinea grass Feb/Mar/Apr; Florida summer supplement no effect) — dairy, drought forage, supplements; prep used.",
+   "kb_lines": 318
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last file Thu Dec 24 (3 days old, next Mon Dec 28 8:22): maize C$1,068/qq; auction still Dec 17; no milk, feed-urea, molasses or lime price; urea from April.",
+   "kb_lines": 44
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last file Fri Dec 25 (next Tue Dec 29 8:47): 119 candidates; ET adviser El Jicaral + León parasitology vet.",
+   "kb_lines": 74
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "No scan today (status still from Dec 26: v2.0.1 read 3,126 of 12,178 → kept Dec 23 data). #41 open with no owner allowed to edit extension/robot/ → R decides; Mac on at 4:25 AM + load 2.0.2.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Monday: The Buyer runs 8:22 (new prices; ask for feed urea/molasses), Broker and Scholar in the morning (my patrol watches the Monday gap), Scout Tue; robot data only if the Mac scans at 4:25 or #41 gets an owner.",
+ "review": {
+  "period": "Dec 21–27",
+  "agents": [
+   {
+    "agent": "builder",
+    "outputs": "7 of 7 lessons (Week 5 started: orientation, L-house, zoning); notebook 292→299 lines",
+    "feedback": "none this week",
+    "verdict": "keep",
+    "how": "Steady, every lesson priced in C$; Commons photos blocked most days. Did not take #41 (no permission for the robot folder)."
+   },
+   {
+    "agent": "broker",
+    "outputs": "7 of 7 (Dec 21 via [RUN] #38); 4 of 7 on frozen Dec 23 data → 0 new ads Dec 24–27",
+    "feedback": "none this week",
+    "verdict": "keep",
+    "how": "Honest when data is stale (no fake picks); real deals blocked by the robot, not by the Broker. Hit rate 91% provisional (70 picks)."
+   },
+   {
+    "agent": "scholar",
+    "outputs": "7 × 3 = 21 papers (Dec 21 via #39); notebook ~311→318",
+    "feedback": "none this week",
+    "verdict": "keep",
+    "how": "Best value of the week: feed-cost papers priced with The Buyer's maize and silage numbers; good spread (water, pasture, silage, repro, supplements)."
+   },
+   {
+    "agent": "buyer",
+    "outputs": "2 of 2 (Dec 21 via #40, Dec 24); notebook stuck at 44 lines",
+    "feedback": "none this week",
+    "verdict": "improve",
+    "how": "Maize price fresh, but auction stale since Dec 17 and still no milk, feed-urea, molasses, lime or 6% P mineral price — the exact numbers The Scholar's findings need. Needs phone/WhatsApp quotes, not more web searches."
+   },
+   {
+    "agent": "scout",
+    "outputs": "2 of 2 (Dec 22, Dec 25); 119 candidates; notebook 74",
+    "feedback": "no new orders",
+    "verdict": "keep",
+    "how": "Contacts tied to the team's findings (TAI vet, ET adviser, parasitology); Jirón Aragón still without a public contact."
+   },
+   {
+    "agent": "robot",
+    "outputs": "Last good scan Dec 23; no scan Dec 24, 25, 27; Dec 26 bad read (3,126/12,178) rejected; still v2.0.1",
+    "feedback": "—",
+    "verdict": "improve",
+    "how": "Two fixes, both blocked: the Mac side (on, plugged in, 4:25 AM, 2.0.2) is yours, R; the reader fix #41 has no agent allowed to edit extension/robot/."
+   }
+  ],
+  "proposals": [
+   "Give the robot code an owner: let issues titled [Builder] Robot… (extension/robot/) be run the same day by the hourly Dispatcher as an [URGENT][Builder] job allowed to edit extension/robot/ — today #41 sits open because The Builder's daily run may only commit data/arq/ and builder/. You decide; it is an instruction change.",
+   "The Buyer: every Mon/Thu, try to get by phone/WhatsApp (call_list) and report at least 2 of the 5 standing gaps — farm-gate milk, feed urea, molasses, lime, 6% P mineral — or say who it called and what they said. Those prices decide whether The Scholar's findings (urea on deferred grass, P mineral, silage) pay."
+  ],
+  "summary": "No ratings or questions from R this week, so usefulness is my judgement: Scholar and Builder deliver daily value; Broker is blocked by the robot; Buyer still misses the feed and milk prices the rest of the team needs."
+ },
+ "tr": {
+  "es": {
+   "hello": "⚠️ The Robot sigue caído: hoy no escaneó nada (el último intento, el 26 dic a las 11:12 AM, leyó solo 3,126 de 12,178 anuncios), así que los anuncios siguen congelados al 23 dic y The Broker tuvo 0 nuevos por 4º día. El issue #41 (arreglar el lector) está trancado: The Builder no tiene permiso para tocar extension/robot/, así que nadie puede arreglarlo — dime quién lo hace (propongo una corrida [URGENT][Builder] con permiso para extension/robot/), y deja la Mac encendida y conectada a las 4:25 AM con Chrome abierto y la 2.0.2 cargada. Los otros 5 agentes entregaron a tiempo. Hola R, esto es lo que tengo para ti hoy: cierra un potrero de Guinea ~2–3 meses antes de que terminen las lluvias y guardas ≈3.8 t de pasto seco en pie/ha contra 0.9 t si lo cierras tarde — vale ≈US$230/ha en términos de ensilaje (estimado); ponle urea porque solo tiene 7.4% de proteína; en los meses verdes pastorea, no suplementes — el pasto bajó el costo por litro 21% con la misma leche y un suplemento en época verde dio cero ganancia; y pon el séptico a ≥20 m del pozo (drenaje ≥30 m), con la cocina a sotavento. Más la revisión semanal del domingo.",
+   "top": [
+    {
+     "title": "Cierra temprano el Guinea: 3.8 t contra 0.9 t de pasto en pie para el verano por hectárea",
+     "text": "Chaco argentino, Gatton panic (Megathyrsus maximus): cerrado el 17 feb / 17 mar / 17 abr y pastoreado en invierno → 3,802 / 2,376 / 879 kg MS/ha, pero proteína 7.4 / 8.9 / 13.7%. Con ~50% de aprovechamiento y una vaca de 400 kg comiendo 10 kg MS/día son ≈190 contra ≈44 días-vaca/ha; al costo del ensilaje de ayer (US$0.33 por 2.7 kg MS ≈ US$0.12/kg MS) el potrero cerrado temprano guarda ≈US$230/ha (mi estimado, pasto de menor calidad). En el Pacífico de Nicaragua ese calendario equivale a cerrar potreros ~ago–sep, 2–3 meses antes de que paren las lluvias (mi traducción de las fechas). El pasto cerrado temprano queda bajo el 8.5% de proteína que pide una vaca → urea-melaza (The Buyer no tiene precio actual de urea grado alimenticio ni de melaza; maíz C$1,068/qq). Mañana The Scholar lee un paper mexicano de bloques de urea-melaza."
+    },
+    {
+     "title": "Meses verdes: pastorea, no suplementes — −21% de costo por litro y un suplemento de verano que ganó 0 kg",
+     "text": "Brasil (Embrapa, 24 Holstein, 84 días): las vacas que pastaban buen potrero parte del día dieron la misma leche que las del corral con ensilaje + concentrado (25.8 vs 25.9 L) y el costo total por litro bajó de R$0.459 a 0.364 (−21%), con ~50% más ganancia por litro. Florida (informe parcial, 56 días): ~0.3 kg/vaca/día de melaza o cubos sobre pasto verde no cambió la condición corporal (5.04 vs 5.10–5.14) ni la ganancia del ternero (0.85 vs 0.90–0.92 kg/día) — ≈US$5–9/vaca por 90 días para nada (estimado). Regla para La Cruz: gasta en alimento en el verano (ensilaje, urea, mineral con P), no en las lluvias. Prueba: 10 vacas en el mejor potrero 6 h/día + la mitad del concentrado contra 10 como siempre, 60 días, costo por litro."
+    },
+    {
+     "title": "Séptico a ≥20 m del pozo, drenaje a ≥30 m, cocina a sotavento — C$0 en papel",
+     "text": "Lección de zonificación de The Builder: por norma nicaragüense el tanque séptico va a ≥20 m del pozo y el campo de drenaje a ≥30 m; cuartos del lado del viento, el fogón de leña en un ranchito techado a sotavento o de lado (53% de los nicaragüenses cocina con leña; una cocina Justa con chimenea bajó el humo 62% en Honduras), baños en una sola pared húmeda. Se une con lo del agua: analiza el pozo de Aposentillo en el CIRA (sulfato, y coliformes una vez que haya séptico) antes de ubicar nada. Dibujarlo bien cuesta C$0; mover un séptico después cuesta un tanque y un drenaje nuevos."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección hoy 10:55 (zonificar el lote por el viento: séptico 20/30 m, cocina a sotavento), con fuentes y estimados; dejó abierto el #41 porque no puede tocar extension/robot/."
+    },
+    {
+     "note": "Corrió 7:10 con datos viejos del 23 dic: 0 anuncios nuevos, 0 gangas, 0 Filete. Edificio de 3 estudios en SJDS $179k pasa la regla del 1% solo si rentan ≥$60/noche la mitad del año (piden $72, casi sin reseñas) → no es pick hasta ver rentas reales; Veracruz 8 cuartos $80k precio justo, no sirve para el orfanato."
+    },
+    {
+     "note": "3 papers 7:40 (pasto vs corral −21% costo/L; Guinea diferido feb/mar/abr; suplemento de verano en Florida sin efecto) — lechería, forraje de sequía, suplementos; usó el prep."
+    },
+    {
+     "note": "Último archivo jue 24 dic (3 días, próximo lun 28 dic 8:22): maíz C$1,068/qq; subasta sigue del 17 dic; sin precio de leche, urea alimenticia, melaza ni cal; urea de abril."
+    },
+    {
+     "note": "Último archivo vie 25 dic (próximo mar 29 dic 8:47): 119 candidatos; asesor de TE en El Jicaral + veterinaria de parasitología en León."
+    },
+    {
+     "note": "Hoy no escaneó (el estado sigue del 26 dic: v2.0.1 leyó 3,126 de 12,178 → se quedó con datos del 23 dic). #41 abierto sin nadie con permiso para tocar extension/robot/ → decide R; Mac encendida a las 4:25 AM + cargar la 2.0.2."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Lunes: The Buyer corre 8:22 (precios nuevos; pedí urea alimenticia/melaza), Broker y Scholar en la mañana (mi ronda vigila el hueco de los lunes), Scout el martes; datos del robot solo si la Mac escanea a las 4:25 o el #41 tiene dueño.",
+   "review": {
+    "period": "21–27 dic",
+    "agents": [
+     {
+      "outputs": "7 de 7 lecciones (arrancó la Semana 5: orientación, casa en L, zonificación); cuaderno 292→299 líneas",
+      "feedback": "nada esta semana",
+      "how": "Constante, cada lección con precio en C$; fotos de Commons bloqueadas casi todos los días. No tomó el #41 (sin permiso para la carpeta del robot)."
+     },
+     {
+      "outputs": "7 de 7 (21 dic vía [RUN] #38); 4 de 7 con datos congelados del 23 dic → 0 anuncios nuevos 24–27 dic",
+      "feedback": "nada esta semana",
+      "how": "Honesto cuando los datos están viejos (no inventa picks); los negocios reales los frena el robot, no The Broker. Acierto 91% provisional (70 picks)."
+     },
+     {
+      "outputs": "7 × 3 = 21 papers (21 dic vía #39); cuaderno ~311→318",
+      "feedback": "nada esta semana",
+      "how": "Lo más valioso de la semana: papers de costo de alimento con precios de maíz y ensilaje de The Buyer; buena variedad (agua, pasto, ensilaje, reproducción, suplementos)."
+     },
+     {
+      "outputs": "2 de 2 (21 dic vía #40, 24 dic); cuaderno parado en 44 líneas",
+      "feedback": "nada esta semana",
+      "how": "Precio del maíz al día, pero la subasta sigue del 17 dic y aún sin precio de leche, urea alimenticia, melaza, cal ni mineral 6% P — justo los números que necesitan los hallazgos de The Scholar. Necesita cotizaciones por teléfono/WhatsApp, no más búsquedas web."
+     },
+     {
+      "outputs": "2 de 2 (22 dic, 25 dic); 119 candidatos; cuaderno 74",
+      "feedback": "sin órdenes nuevas",
+      "how": "Contactos ligados a los hallazgos del equipo (veterinario IATF, asesor de TE, parasitología); Jirón Aragón sigue sin contacto público."
+     },
+     {
+      "outputs": "Último escaneo bueno 23 dic; sin escaneo 24, 25 y 27 dic; el 26 lectura mala (3,126/12,178) rechazada; sigue v2.0.1",
+      "feedback": "—",
+      "how": "Dos arreglos, ambos trancados: lo de la Mac (encendida, conectada, 4:25 AM, 2.0.2) es tuyo, R; el arreglo del lector #41 no tiene agente con permiso para tocar extension/robot/."
+     }
+    ],
+    "proposals": [
+     "Dale dueño al código del robot: que los issues [Builder] Robot… (extension/robot/) los corra el mismo día el Dispatcher de cada hora como trabajo [URGENT][Builder] con permiso para tocar extension/robot/ — hoy el #41 sigue abierto porque la corrida diaria de The Builder solo puede guardar en data/arq/ y builder/. Tú decides; es un cambio de instrucciones.",
+     "The Buyer: cada lunes/jueves, conseguir por teléfono/WhatsApp (call_list) y reportar al menos 2 de los 5 huecos fijos — leche al productor, urea alimenticia, melaza, cal, mineral 6% P — o decir a quién llamó y qué le dijeron. Esos precios deciden si pagan los hallazgos de The Scholar (urea en pasto diferido, mineral con P, ensilaje)."
+    ],
+    "summary": "Esta semana no hubo calificaciones ni preguntas tuyas, así que la utilidad la juzgo yo: The Scholar y The Builder entregan valor diario; The Broker está frenado por el robot; The Buyer todavía no trae los precios de alimento y leche que el resto del equipo necesita."
+   }
+  },
+  "pt": {
+   "hello": "⚠️ The Robot continua parado: hoje não escaneou nada (a última tentativa, 26 dez às 11:12, leu só 3.126 de 12.178 anúncios), então os anúncios seguem congelados em 23 dez e The Broker teve 0 novos pelo 4º dia. A issue #41 (consertar o leitor) está travada: The Builder não pode mexer em extension/robot/, então ninguém tem permissão para consertar — me diga quem faz (proponho uma rodada [URGENT][Builder] com permissão para extension/robot/), e deixe o Mac ligado na tomada às 4:25 com o Chrome aberto e a 2.0.2 carregada. Os outros 5 agentes entregaram no horário. Oi R, aqui está o que tenho para você hoje: feche um piquete de Guiné ~2–3 meses antes do fim das chuvas e você guarda ≈3,8 t de pasto seco em pé/ha contra 0,9 t se fechar tarde — vale ≈US$230/ha em termos de silagem (estimativa); coloque ureia porque tem só 7,4% de proteína; nos meses verdes, pasteje e não suplemente — o pasto cortou o custo por litro em 21% com o mesmo leite e um suplemento no verão deu ganho zero; e ponha a fossa a ≥20 m do poço (sumidouro ≥30 m), cozinha a sotavento. Mais a revisão semanal de domingo.",
+   "top": [
+    {
+     "title": "Feche o Guiné cedo: 3,8 t contra 0,9 t de pasto em pé para a seca por hectare",
+     "text": "Chaco argentino, Gatton panic (Megathyrsus maximus): fechado em 17 fev / 17 mar / 17 abr e pastejado no inverno → 3.802 / 2.376 / 879 kg MS/ha, mas proteína 7,4 / 8,9 / 13,7%. Com ~50% de aproveitamento e uma vaca de 400 kg comendo 10 kg MS/dia são ≈190 contra ≈44 dias-vaca/ha; ao custo da silagem de ontem (US$0,33 por 2,7 kg MS ≈ US$0,12/kg MS) o piquete fechado cedo guarda ≈US$230/ha (minha estimativa, pasto de menor qualidade). No Pacífico da Nicarágua esse calendário equivale a fechar piquetes ~ago–set, 2–3 meses antes do fim das chuvas (minha tradução das datas). O pasto fechado cedo fica abaixo dos 8,5% de proteína que a vaca pede → ureia-melaço (The Buyer não tem preço atual de ureia pecuária nem de melaço; milho C$1.068/qq). Amanhã The Scholar lê um paper mexicano de blocos de ureia-melaço."
+    },
+    {
+     "title": "Meses verdes: paste, não suplemente — −21% no custo por litro e um suplemento de verão que ganhou 0 kg",
+     "text": "Brasil (Embrapa, 24 Holandesas, 84 dias): vacas pastejando bom pasto parte do dia deram o mesmo leite que as confinadas com silagem + concentrado (25,8 vs 25,9 L) e o custo total por litro caiu de R$0,459 para 0,364 (−21%), com ~50% mais lucro por litro. Flórida (relatório parcial, 56 dias): ~0,3 kg/vaca/dia de melaço ou cubos no pasto verde não mudou o escore corporal (5,04 vs 5,10–5,14) nem o ganho do bezerro (0,85 vs 0,90–0,92 kg/dia) — ≈US$5–9/vaca por 90 dias por nada (estimativa). Regra para La Cruz: gaste com alimento na seca (silagem, ureia, mineral com P), não nas chuvas. Teste: 10 vacas no melhor piquete 6 h/dia + metade do concentrado contra 10 como sempre, 60 dias, custo por litro."
+    },
+    {
+     "title": "Fossa a ≥20 m do poço, sumidouro a ≥30 m, cozinha a sotavento — C$0 no papel",
+     "text": "Lição de zoneamento de The Builder: pela norma nicaraguense a fossa séptica fica a ≥20 m do poço e o sumidouro a ≥30 m; quartos do lado do vento, o fogão a lenha num rancho coberto a sotavento ou de lado (53% dos nicaraguenses cozinham com lenha; um fogão Justa com chaminé cortou a fumaça 62% em Honduras), banheiros numa só parede hidráulica. Liga com o trabalho da água: analise o poço de Aposentillo no CIRA (sulfato, e coliformes quando houver fossa) antes de posicionar qualquer coisa. Desenhar certo custa C$0; mudar uma fossa depois custa tanque e sumidouro novos."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição hoje 10:55 (zonear o lote pelo vento: fossa 20/30 m, cozinha a sotavento), com fontes e estimativas; deixou a #41 aberta porque não pode mexer em extension/robot/."
+    },
+    {
+     "note": "Rodou 7:10 com dados velhos de 23 dez: 0 anúncios novos, 0 pechinchas, 0 Filé. Prédio de 3 estúdios em SJDS $179k passa a regra de 1% só se alugarem ≥$60/noite metade do ano (pedem $72, quase sem avaliações) → não é pick sem prova de aluguel; Veracruz 8 quartos $80k preço justo, não serve para o orfanato."
+    },
+    {
+     "note": "3 papers 7:40 (pasto vs confinamento −21% custo/L; Guiné diferido fev/mar/abr; suplemento de verão na Flórida sem efeito) — leite, forragem de seca, suplementos; usou o prep."
+    },
+    {
+     "note": "Último arquivo qui 24 dez (3 dias, próximo seg 28 dez 8:22): milho C$1.068/qq; leilão ainda de 17 dez; sem preço de leite, ureia pecuária, melaço nem calcário; ureia de abril."
+    },
+    {
+     "note": "Último arquivo sex 25 dez (próximo ter 29 dez 8:47): 119 candidatos; assessor de TE em El Jicaral + veterinária de parasitologia em León."
+    },
+    {
+     "note": "Hoje não escaneou (status ainda de 26 dez: v2.0.1 leu 3.126 de 12.178 → manteve dados de 23 dez). #41 aberta sem ninguém com permissão para mexer em extension/robot/ → R decide; Mac ligado às 4:25 + carregar a 2.0.2."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Segunda: The Buyer roda 8:22 (preços novos; pedi ureia pecuária/melaço), Broker e Scholar de manhã (minha ronda vigia o buraco das segundas), Scout na terça; dados do robô só se o Mac escanear às 4:25 ou a #41 ganhar dono.",
+   "review": {
+    "period": "21–27 dez",
+    "agents": [
+     {
+      "outputs": "7 de 7 lições (começou a Semana 5: orientação, casa em L, zoneamento); caderno 292→299 linhas",
+      "feedback": "nada esta semana",
+      "how": "Constante, cada lição com preço em C$; fotos do Commons bloqueadas quase todo dia. Não pegou a #41 (sem permissão para a pasta do robô)."
+     },
+     {
+      "outputs": "7 de 7 (21 dez via [RUN] #38); 4 de 7 com dados congelados de 23 dez → 0 anúncios novos 24–27 dez",
+      "feedback": "nada esta semana",
+      "how": "Honesto quando os dados estão velhos (não inventa picks); os negócios reais estão travados pelo robô, não pelo Broker. Acerto 91% provisório (70 picks)."
+     },
+     {
+      "outputs": "7 × 3 = 21 papers (21 dez via #39); caderno ~311→318",
+      "feedback": "nada esta semana",
+      "how": "O mais valioso da semana: papers de custo de alimento com preços de milho e silagem do The Buyer; boa variedade (água, pasto, silagem, reprodução, suplementos)."
+     },
+     {
+      "outputs": "2 de 2 (21 dez via #40, 24 dez); caderno parado em 44 linhas",
+      "feedback": "nada esta semana",
+      "how": "Preço do milho em dia, mas o leilão segue de 17 dez e ainda sem preço de leite, ureia pecuária, melaço, calcário nem mineral 6% P — exatamente os números que os achados do Scholar precisam. Precisa de cotações por telefone/WhatsApp, não mais buscas na web."
+     },
+     {
+      "outputs": "2 de 2 (22 dez, 25 dez); 119 candidatos; caderno 74",
+      "feedback": "sem ordens novas",
+      "how": "Contatos ligados aos achados da equipe (veterinário IATF, assessor de TE, parasitologia); Jirón Aragón ainda sem contato público."
+     },
+     {
+      "outputs": "Último scan bom 23 dez; sem scan 24, 25 e 27 dez; dia 26 leitura ruim (3.126/12.178) rejeitada; ainda v2.0.1",
+      "feedback": "—",
+      "how": "Dois consertos, ambos travados: o lado do Mac (ligado, na tomada, 4:25, 2.0.2) é seu, R; o conserto do leitor #41 não tem agente com permissão para mexer em extension/robot/."
+     }
+    ],
+    "proposals": [
+     "Dê dono ao código do robô: que as issues [Builder] Robot… (extension/robot/) sejam rodadas no mesmo dia pelo Dispatcher horário como trabalho [URGENT][Builder] com permissão para mexer em extension/robot/ — hoje a #41 segue aberta porque a rodada diária do The Builder só pode salvar em data/arq/ e builder/. Você decide; é uma mudança de instruções.",
+     "The Buyer: toda segunda/quinta, conseguir por telefone/WhatsApp (call_list) e reportar pelo menos 2 das 5 lacunas fixas — leite ao produtor, ureia pecuária, melaço, calcário, mineral 6% P — ou dizer para quem ligou e o que disseram. Esses preços decidem se os achados do Scholar (ureia no pasto diferido, mineral com P, silagem) pagam."
+    ],
+    "summary": "Nesta semana não houve avaliações nem perguntas suas, então a utilidade é julgamento meu: The Scholar e The Builder entregam valor diário; The Broker está travado pelo robô; The Buyer ainda não traz os preços de alimento e leite que o resto da equipe precisa."
+   }
+  }
+ }
+}
