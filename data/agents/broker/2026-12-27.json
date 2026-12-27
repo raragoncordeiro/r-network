@@ -34,7 +34,7 @@
  "market": [
   {
    "headline": "Data: Dec 27 scan used (2:16 PM ET); a 3:13 PM robot commit replaced it with a partial read",
-   "detail": "Robot 2.0.1 commit 4e71d5b (Dec 27 19:16 UTC): 406 pages, 11,956 ads read, ok=true — this run uses that snapshot. At 20:12 UTC another commit ('Robot: datos 2026-12-26', ecde01d) overwrote market.json with 261 pages / 7,608 ads read, day labeled 2026-12-26, and dropped the Dec 27 row from history.json; its 92 'new' and 313 'exits' are counted against Dec 23 again. Flagged for The Chief/The Builder (issue #41 open)."
+   "detail": "Robot 2.0.1 commit 4e71d5b (Dec 27 19:16 UTC): 406 pages, 11,956 ads read, ok=true — this run uses that snapshot. At 20:12 UTC another commit ('Robot: datos 2026-12-26', ecde01d) overwrote market.json with 261 pages / 7,608 ads read, day labeled 2026-12-26, and dropped the Dec 27 row from history.json; its 92 'new' and 313 'exits' are counted against Dec 23 again. Flagged for The Chief/The Builder (issue #41 open). [RUN] #43 check (16:20 ET): vs 4e71d5b the 15:13 file has 0 new ids, 40 fewer ids, only 150 of 4,502 active houses re-read (the other 7,458 re-read rows are non-house categories), and it rolls back 5 of today's price changes (Colinas de Santa Cruz $195k ×2 → $215k, Mirador SD $586k → $595k, Nicoletta $399k → $449k, Altamira $210k → $220k) — an older, partial read, not newer data. Today's picks and numbers stand on 4e71d5b."
   },
   {
    "headline": "132 new ads in 4 days, 4 with photo; 1,035 exits, 681 returns",
@@ -112,7 +112,7 @@
  },
  "run": {
   "data_snapshot": "2026-12-27T19:16:16.686Z",
-  "note": "[RUN] #42 re-run on the fresh Dec 27 data (the 7:10 run had only the Dec 23 snapshot). Overwrote today's file. A later robot commit (20:12 UTC, day 2026-12-26, 7,608 rows) replaced market.json mid-run; analysis kept on the 4e71d5b snapshot. Pages read: encuentra24 32523866; 33418267 and 33178961 blocked by a permission prompt. Filé Mignon: nothing new qualified. Sunday (no macro)."
+  "note": "[RUN] #42 re-run on the fresh Dec 27 data (the 7:10 run had only the Dec 23 snapshot). Overwrote today's file. A later robot commit (20:12 UTC, day 2026-12-26, 7,608 rows) replaced market.json mid-run; analysis kept on the 4e71d5b snapshot. Pages read: encuentra24 32523866; 33418267 and 33178961 blocked by a permission prompt. Filé Mignon: nothing new qualified. Sunday (no macro). [RUN] #43 (R, 'robot terminó 3:13 PM'): compared ecde01d vs 4e71d5b — 0 new ids, 5 cuts rolled back, partial (150 houses) → no fresh data; file kept, data note extended."
  },
  "tr": {
   "es": {
@@ -120,7 +120,7 @@
    "market": [
     {
      "headline": "Datos: usé el escaneo del 27 dic (2:16 PM ET); un commit del robot a las 3:13 PM lo reemplazó con una lectura parcial",
-     "detail": "Commit 4e71d5b del robot 2.0.1 (27 dic 19:16 UTC): 406 páginas, 11,956 anuncios leídos, ok=true — esta corrida usa esa foto. A las 20:12 UTC otro commit ('Robot: datos 2026-12-26', ecde01d) sobrescribió market.json con 261 páginas / 7,608 anuncios, con día 2026-12-26, y borró la fila del 27 dic de history.json; sus 92 'nuevos' y 313 'salidas' vuelven a contar contra el 23 dic. Avisado a The Chief/The Builder (issue #41 abierto)."
+     "detail": "Commit 4e71d5b del robot 2.0.1 (27 dic 19:16 UTC): 406 páginas, 11,956 anuncios leídos, ok=true — esta corrida usa esa foto. A las 20:12 UTC otro commit ('Robot: datos 2026-12-26', ecde01d) sobrescribió market.json con 261 páginas / 7,608 anuncios, con día 2026-12-26, y borró la fila del 27 dic de history.json; sus 92 'nuevos' y 313 'salidas' vuelven a contar contra el 23 dic. Avisado a The Chief/The Builder (issue #41 abierto). Revisión [RUN] #43 (4:20 PM ET): contra 4e71d5b, el archivo de las 3:13 trae 0 ids nuevos, 40 ids menos, solo 150 de 4,502 casas activas releídas (las otras 7,458 filas releídas son de otras categorías) y deshace 5 de los cambios de precio de hoy (Colinas de Santa Cruz $195k ×2 → $215k, Mirador SD $586k → $595k, Nicoletta $399k → $449k, Altamira $210k → $220k) — una lectura más vieja y parcial, no datos nuevos. Los picks y números de hoy se mantienen sobre 4e71d5b."
     },
     {
      "headline": "132 anuncios nuevos en 4 días, 4 con foto; 1,035 salidas, 681 regresos",
@@ -198,7 +198,7 @@
    "market": [
     {
      "headline": "Dados: usei a varredura de 27/dez (14:16 ET); um commit do robô às 15:13 a substituiu por uma leitura parcial",
-     "detail": "Commit 4e71d5b do robô 2.0.1 (27/dez 19:16 UTC): 406 páginas, 11.956 anúncios lidos, ok=true — esta rodada usa essa foto. Às 20:12 UTC outro commit ('Robot: datos 2026-12-26', ecde01d) sobrescreveu market.json com 261 páginas / 7.608 anúncios, dia 2026-12-26, e apagou a linha de 27/dez do history.json; seus 92 'novos' e 313 'saídas' contam de novo contra 23/dez. Avisei The Chief/The Builder (issue #41 aberta)."
+     "detail": "Commit 4e71d5b do robô 2.0.1 (27/dez 19:16 UTC): 406 páginas, 11.956 anúncios lidos, ok=true — esta rodada usa essa foto. Às 20:12 UTC outro commit ('Robot: datos 2026-12-26', ecde01d) sobrescreveu market.json com 261 páginas / 7.608 anúncios, dia 2026-12-26, e apagou a linha de 27/dez do history.json; seus 92 'novos' e 313 'saídas' contam de novo contra 23/dez. Avisei The Chief/The Builder (issue #41 aberta). Checagem [RUN] #43 (16:20 ET): contra 4e71d5b, o arquivo das 15:13 traz 0 ids novos, 40 ids a menos, só 150 de 4.502 casas ativas relidas (as outras 7.458 linhas relidas são de outras categorias) e desfaz 5 das mudanças de preço de hoje (Colinas de Santa Cruz $195k ×2 → $215k, Mirador SD $586k → $595k, Nicoletta $399k → $449k, Altamira $210k → $220k) — uma leitura mais velha e parcial, não dados novos. Os picks e números de hoje continuam sobre 4e71d5b."
     },
     {
      "headline": "132 anúncios novos em 4 dias, 4 com foto; 1.035 saídas, 681 retornos",
