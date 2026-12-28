@@ -65,6 +65,8 @@ def link(w):
     l=w.get("best_oa_location") or {}
     return l.get("pdf_url") or l.get("landing_page_url") or w.get("doi") or w["id"]
 
+def wid(w): return w["id"].split("/")[-1]
+
 def catalog(cat,sent):
     ok={x["id"] for x in sent}
     o=["# Papers por autor","","Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ = ya enviado al Kindle.",""]
@@ -75,14 +77,38 @@ def catalog(cat,sent):
             o.append(f"{i}. {'✅ ' if key(w) in ok else ''}[{t}](<{link(w)}>) · {w['publication_year']} · {w.get('language') or '?'} · {w['cited_by_count']} citas")
         o.append("")
     os.makedirs(os.path.dirname(STATE),exist_ok=True)
+    J={"actualizado":time.strftime("%Y-%m-%d"),"autores":[{"n":n,"p":[{"id":wid(w),"t":" ".join(re.sub(r"<[^>]+>","",w["title"]).split())[:220],"y":w["publication_year"],"l":w.get("language") or "","c":w["cited_by_count"],"u":link(w)} for w in q[:60]]} for n,q in cat]}
+    json.dump(J,open(os.path.join(os.path.dirname(STATE),"catalog.json"),"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
     open(os.path.join(os.path.dirname(STATE),"CATALOGO.md"),"w",encoding="utf-8").write("\n".join(o))
+
+def save(sent,w,name):
+    sent.append({"id":key(w),"w":wid(w),"titulo":w["title"],"autor":name,"año":w["publication_year"],"u":link(w),"enviado":time.strftime("%Y-%m-%d")})
+    os.makedirs(os.path.dirname(STATE),exist_ok=True)
+    json.dump(sent,open(STATE,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
+
+def report(lines):
+    if env("RESULT"): open(env("RESULT"),"w",encoding="utf-8").write("\n".join(lines)+"\n")
+
+def picked(ids_,cfg,sent,send):   # papers escogidos a mano desde la app
+    of={i:a["nombre"] for a in cfg["autores"] for i in a.get("ids",[])}; out=[]; n=0
+    for w in api("works",filter="openalex:"+"|".join(ids_),per_page=50)["results"]:
+        au=[(x["author"].get("id") or "").split("/")[-1] for x in w["authorships"]]
+        name=next((of[i] for i in au if i in of),None) or (w["authorships"][0]["author"]["display_name"] if w["authorships"] else "Paper")
+        b=pdf(w)
+        if not b: out.append(f"❌ {w['title']} — no se pudo bajar. Ábrelo aquí: {link(w)}"); continue
+        if send: mail(name,w,b,cfg.get("convertir")); save(sent,w,name)
+        n+=1; out.append(f"✅ {w['title']}")
+    print("\n".join(out)); report([f"**{n} de {len(ids_)} enviados a tu Kindle.**",""]+["- "+x for x in out])
 
 def main():
     send=env("SEND")=="1"; need=[k for k in("KINDLE_EMAIL","GMAIL_USER","GMAIL_APP_PASSWORD") if not env(k)]
-    if send and need: sys.exit("Faltan secrets en GitHub: "+", ".join(need))
+    if send and need:
+        report(["No se envió nada. Faltan estos secrets en GitHub: "+", ".join(need)]); sys.exit("Faltan secrets en GitHub: "+", ".join(need))
     if send and not env("KINDLE_EMAIL").lower().endswith("@kindle.com"): sys.exit("KINDLE_EMAIL debe terminar en @kindle.com")
     cfg=json.load(open(os.path.join(HERE,"authors.json"),encoding="utf-8"))
     sent=json.load(open(STATE,encoding="utf-8")) if os.path.exists(STATE) else []
+    pick=list(dict.fromkeys(re.findall(r"\bW\d{5,12}\b",env("PICK"))))[:10]
+    if pick: return picked(pick,cfg,sent,send)
     done={x["id"] for x in sent}|{norm(x["titulo"]) for x in sent}
     queues=[]; cat=[]
     for a in cfg["autores"]:
@@ -93,7 +119,7 @@ def main():
         q=[w for w in q if w.get("title")]; cat.append((a["nombre"],list(q)))
         q=[w for w in q if key(w) not in done and norm(w["title"]) not in done]
         print(f"   {len(q)} abiertos por leer"); queues.append((a["nombre"],q))
-    n=0; tries={}
+    n=0; tries={}; out=[]
     if queues:                              # el turno rota según lo ya enviado
         k=len(sent)%len(queues); queues=queues[k:]+queues[:k]
     while n<cfg["por_semana"] and any(q for _,q in queues):
@@ -105,13 +131,11 @@ def main():
                 if not b: continue
                 if send:
                     mail(name,w,b,cfg.get("convertir"))
-                    sent.append({"id":key(w),"titulo":w["title"],"autor":name,"año":w["publication_year"],"enviado":time.strftime("%Y-%m-%d")})
-                    os.makedirs(os.path.dirname(STATE),exist_ok=True)
-                    json.dump(sent,open(STATE,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
-                done|={key(w),norm(w["title"])}; n+=1
+                    save(sent,w,name)
+                done|={key(w),norm(w["title"])}; n+=1; out.append(f"- ✅ {w['title']} ({name})")
                 print("ENVIADO" if send else "PRUEBA",f"[{name}] {w['publication_year']} {w['title'][:110]} ({len(b)//1024} KB)"); break
             if tries.get(name,0)>=25: q.clear()
     catalog(cat,sent)
-    print(f"Total: {n}")
+    print(f"Total: {n}"); report([f"**{n} enviados a tu Kindle.**",""]+out)
     if not n: sys.exit("No se encontró ningún PDF")
 if __name__=="__main__": main()

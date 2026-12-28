@@ -253,6 +253,19 @@ body:not(.econ) #econApp{display:none!important}
 .e-tw{position:relative;margin-bottom:12px}.e-tw iframe{display:block;width:100%;max-width:550px;height:520px;border:0;margin:0 auto;border-radius:13px;color-scheme:normal}.e-tw button{position:absolute;right:0;top:-6px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--mut);z-index:1}
 .e-mo{display:block;width:100%;background:none;border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:11px;font-size:14px;margin-top:10px}
 /*ECON-CSS-END*/
+/*KIN-CSS-START — kindle/ui.css*/
+body.kin #netNav,body.kin .view,body.kin #saveTag,body.kin #upd{display:none!important}
+body:not(.kin) #kinApp{display:none!important}
+#kinApp{padding:0 12px 110px}
+.k-tb{display:flex;gap:8px;margin:4px 0 12px}.k-tb button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:12px;padding:11px 6px;font-size:14px}.k-tb .on{background:var(--acc);color:var(--bg);font-weight:700}
+.k-au{display:flex;gap:6px;overflow-x:auto;padding:0 0 10px}.k-au button{flex:none;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:9px 13px;font-size:13px}.k-au .on{background:var(--acc);color:var(--bg);font-weight:700}
+.k-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;font-size:14px;line-height:1.45;color:var(--txt)}.k-c h3{font-size:15px;margin:0 0 6px;color:var(--txt)}.k-c small{color:var(--mut);font-size:12.5px}.k-c a{color:var(--acc)}
+.k-b{display:block;width:100%;box-sizing:border-box;text-align:center;background:var(--acc);color:var(--bg)!important;border:0;border-radius:12px;padding:13px;font-size:15px;font-weight:700;text-decoration:none;margin-top:10px}
+.k-r{display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--line);padding:12px 0}.k-r:first-of-type{border-top:0}.k-r>div{flex:1;min-width:0;overflow-wrap:anywhere}.k-r a{color:var(--txt);text-decoration:none;font-size:14px;line-height:1.35}.k-r small{display:block;margin-top:3px}
+.k-r button{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--acc);font-size:20px}.k-r button.on{background:var(--acc);color:var(--bg)}
+.k-go{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;max-width:720px;margin:0 auto}.k-go .k-b{box-shadow:0 6px 22px rgba(0,0,0,.35);margin:0}
+.k-q{width:100%;box-sizing:border-box;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:11px 12px;font-size:16px;margin-bottom:10px}
+/*KIN-CSS-END*/
 /* ===== FORMULADOR (concentrados / núcleo) ===== */
 body.feed #netNav,body.feed .view,body.feed #saveTag,body.feed #upd{display:none!important}
 body:not(.feed) #feedApp{display:none!important}
@@ -930,6 +943,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <div id="oxApp"></div>
 <div id="vacApp" data-notr></div>
 <div id="econApp" data-notr></div>
+<div id="kinApp" data-notr></div>
 <div id="vSheet" data-notr><div id="vSh"></div></div>
 <div id="goalsApp"></div>
 <div id="gSheet"><div class="g-sh" id="gSh"></div></div>
@@ -938,6 +952,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
   <button class="item" data-sec="feed">🧪 <span>Formulador<small>Exigencia BR-CORTE → mezcla mineral · costo</small></span></button>
   <button class="item" data-sec="vac">💉 <span>Sanidad<small>Vacunas, desparasitar y crecimiento · calendario del año</small></span></button>
   <button class="item" data-sec="econ">📊 <span>Economía<small>Trading Economics en X · 3 gráficos míos cada día</small></span></button>
+  <button class="item" data-sec="kin">📖 <span>Papers al Kindle<small>Lo enviado · escoge papers por autor</small></span></button>
   <button class="item" data-sec="oxen">🐂 <span>Empresas Buey<small>Empresas y CEOs del Año del Buey · todas las bolsas</small></span></button>
   <button class="item" data-sec="tbot">📈 <span>Trading Bot<small>R-Bot intradía · paper · posiciones, P&amp;L, backtest</small></span></button>
   <button class="item" data-sec="buy">🛒 <span>Precios<small>The Buyer · subastas, mataderos, mercados, insumos</small></span></button>
@@ -1148,7 +1163,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-26-4';
+  const APP_VER = '2026-12-28-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
@@ -3832,11 +3847,12 @@ function setSection(sec){
   document.body.classList.toggle('oxen', sec === 'oxen');
   document.body.classList.toggle('vac', sec === 'vac');
   document.body.classList.toggle('econ', sec === 'econ');
+  document.body.classList.toggle('kin', sec === 'kin');
   try { localStorage.setItem(RK.sec, sec); } catch(e) {}
-  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : sec === 'tbot' ? 'R∞ Trading Bot' : sec === 'econ' ? 'R∞ Economía' : sec === 'vac' ? 'R∞ Sanidad' : sec === 'oxen' ? 'R∞ Empresas Buey' : 'R∞ Network';
+  document.querySelector('header h1').textContent = sec === 're' ? 'R∞ Real Estate' : sec === 'arq' ? 'R∞ Arquitectura' : sec === 'cmd' ? 'R∞ Mi Equipo' : sec === 'goals' ? 'R∞ Goals 2027' : sec === 'feed' ? 'R∞ Formulador' : sec === 'ideas' ? 'R∞ Mis ideas' : sec === 'buy' ? 'R∞ Precios' : sec === 'tbot' ? 'R∞ Trading Bot' : sec === 'econ' ? 'R∞ Economía' : sec === 'kin' ? 'R∞ Papers al Kindle' : sec === 'vac' ? 'R∞ Sanidad' : sec === 'oxen' ? 'R∞ Empresas Buey' : 'R∞ Network';
   document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.classList.toggle('on', b.dataset.sec === sec));
   $('drawer').style.display = 'none';
-  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (sec === 'tbot') { if (window.tbotRender) window.tbotRender(); } else if (sec === 'oxen') { if (window.oxRender) window.oxRender(); } else if (sec === 'vac') { if (window.vacRender) window.vacRender(); } else if (sec === 'econ') { if (window.econRender) window.econRender(); } else if (typeof window.render === 'function') window.render();
+  if (sec === 're') render(); else if (sec === 'arq') { if (window.arqRender) window.arqRender(); } else if (sec === 'cmd') { if (window.cmdRender) window.cmdRender(); } else if (sec === 'goals') { if (window.goalsRender) window.goalsRender(); } else if (sec === 'feed') { if (window.feedRender) window.feedRender(); } else if (sec === 'ideas') { if (window.ideasRender) window.ideasRender(); } else if (sec === 'buy') { if (window.buyRender) window.buyRender(); } else if (sec === 'tbot') { if (window.tbotRender) window.tbotRender(); } else if (sec === 'oxen') { if (window.oxRender) window.oxRender(); } else if (sec === 'vac') { if (window.vacRender) window.vacRender(); } else if (sec === 'econ') { if (window.econRender) window.econRender(); } else if (sec === 'kin') { if (window.kinRender) window.kinRender(); } else if (typeof window.render === 'function') window.render();
 }
 window.setSection = setSection;
 const mb = document.createElement('button'); mb.id = 'menuBtn'; mb.textContent = '☰';
@@ -3845,7 +3861,7 @@ mb.onclick = () => $('drawer').style.display = 'block';
 document.querySelector('#drawer .dim').onclick = () => $('drawer').style.display = 'none';
 document.querySelectorAll('#drawer .item[data-sec]').forEach(b => b.onclick = () => setSection(b.dataset.sec));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('re')) { M = null; render(); } });
-setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' || v === 'tbot' || v === 'oxen' || v === 'vac' || v === 'econ' ? v : 'net'; } catch(e) { return 'net'; } })());
+setSection((function(){ try { const v = localStorage.getItem(RK.sec); return v === 're' || v === 'arq' || v === 'cmd' || v === 'goals' || v === 'feed' || v === 'ideas' || v === 'buy' || v === 'tbot' || v === 'oxen' || v === 'vac' || v === 'econ' || v === 'kin' ? v : 'net'; } catch(e) { return 'net'; } })());
 })();
 </script>
 <script>
@@ -5242,6 +5258,52 @@ window.econRender = render; if (document.body.classList.contains('econ')) render
 /*ECON-END*/
 </script>
 <script>
+/*KIN-START — generated by kindle/build.py from kindle/ui.js */
+/* ===== PAPERS AL KINDLE — lo que mandó el robot (kindle/send.py) y pedidos por autor ===== */
+(function(){
+const $ = id => document.getElementById(id), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LG = () => { try { const l = JSON.parse(localStorage.getItem('arq.lang')); return ['es','en','pt'].includes(l) ? l : 'es'; } catch(e) { return 'es'; } };
+const T = (es, en, pt) => ({es, en, pt})[LG()], url = u => /^https?:\/\//i.test(u || '') ? esc(u) : '#';
+const RP = 'https://github.com/raragoncordeiro/r-network', MAX = 10;
+let C = null, S = [], err = false, tab = 'env', au = 0, q = '', lim = 20, pick = new Set();
+async function js(f){ const t = '?t=' + Math.floor(Date.now() / 6e4);
+  for (const b of ['https://raw.githubusercontent.com/raragoncordeiro/r-network/main/', '']) try { const r = await fetch(b + f + t); if (r.ok) return await r.json(); if (r.status === 404) return null; } catch(e) {}
+  throw 0; }
+async function load(){ err = false; try { const [c, s] = await Promise.all([js('data/kindle/catalog.json'), js('data/kindle/sent.json')]); C = c || C; S = s || []; } catch(e) { err = true; } }
+const day = d => new Date(d + 'T12:00').toLocaleDateString(({es:'es', en:'en-US', pt:'pt-BR'})[LG()], {weekday:'long', day:'numeric', month:'long'});
+const order = t => window.open(RP + '/issues/new?title=' + encodeURIComponent('[KINDLE] ' + t) + '&body=' + encodeURIComponent(T('Pedido desde mi app.', 'Order from my app.', 'Pedido do meu app.')), '_blank');
+const tabs = () => `<div class="k-tb"><button data-t="env" class="${tab === 'env' ? 'on' : ''}">📬 ${T('Enviados', 'Sent', 'Enviados')}</button><button data-t="cat" class="${tab === 'cat' ? 'on' : ''}">📚 ${T('Por autor', 'By author', 'Por autor')}</button></div>`;
+const tip = () => `<small>${T('Se abre GitHub con el pedido escrito: toca Create. Llega en unos minutos.', 'GitHub opens with the order written: tap Create. It arrives in a few minutes.', 'O GitHub abre com o pedido escrito: toque em Create. Chega em alguns minutos.')}</small>`;
+function vEnv(){
+  const by = {}; S.forEach(p => (by[p.enviado] = by[p.enviado] || []).push(p));
+  let h = `<div class="k-c"><h3>${T('5 papers cada domingo en la tarde', '5 papers every Sunday afternoon', '5 papers todo domingo à tarde')}</h3>${S.length ? `${S.length} ${T('enviados hasta hoy', 'sent so far', 'enviados até hoje')}` : T('Todavía no se ha enviado nada. Falta conectar tu Gmail y el correo del Kindle, una sola vez.', 'Nothing sent yet. Your Gmail and Kindle address must be connected once.', 'Nada enviado ainda. Falta conectar seu Gmail e o e-mail do Kindle, uma única vez.')}
+    ${S.length ? `<button class="k-b" id="kNow">📤 ${T('Mandar 5 ahora', 'Send 5 now', 'Enviar 5 agora')}</button>${tip()}` : `<a class="k-b" href="${RP}/settings/secrets/actions" target="_blank" rel="noopener">🔑 ${T('Conectar', 'Connect', 'Conectar')}</a><small>GMAIL_USER · GMAIL_APP_PASSWORD · KINDLE_EMAIL</small><button class="k-b" id="kNow">📤 ${T('Ya conecté: mandar los primeros 5', 'Connected: send the first 5', 'Já conectei: enviar os primeiros 5')}</button>${tip()}`}</div>`;
+  Object.keys(by).sort().reverse().forEach(d => h += `<div class="k-c"><h3>📬 ${esc(day(d))}</h3>${by[d].map(p => `<div class="k-r"><div><a href="${url(p.u || p.id)}" target="_blank" rel="noopener">${esc(p.titulo)}</a><small>${esc(p.autor)} · ${esc(p['año'])}</small></div></div>`).join('')}</div>`);
+  return h; }
+function rows(){ const A = C.autores[au], ok = new Set(S.map(p => p.w)), k = q.trim().toLowerCase(), L = A.p.filter(p => !k || (p.t + ' ' + p.y).toLowerCase().includes(k));
+  return `<div class="k-c">${L.slice(0, lim).map(p => `<div class="k-r"><div><a href="${url(p.u)}" target="_blank" rel="noopener">${esc(p.t)}</a><small>${esc(p.y)} · ${esc(({pt:'português', es:'español', en:'English', fr:'français'})[p.l] || p.l)} · ${esc(p.c)} ${T('citas', 'citations', 'citações')}${ok.has(p.id) ? ' · ✅ ' + T('enviado', 'sent', 'enviado') : ''}</small></div><button data-p="${esc(p.id)}" class="${pick.has(p.id) ? 'on' : ''}" aria-pressed="${pick.has(p.id)}" aria-label="${T('Escoger', 'Pick', 'Escolher')}">${pick.has(p.id) ? '✓' : '+'}</button></div>`).join('') || T('Nada con esa palabra.', 'Nothing with that word.', 'Nada com essa palavra.')}
+    ${L.length > lim ? `<button class="k-b" id="kMore">${T('Ver más', 'See more', 'Ver mais')} (${L.length - lim})</button>` : ''}</div>`; }
+const bar = () => pick.size ? `<div class="k-go"><button class="k-b" id="kGo">📤 ${T(`Mandar ${pick.size} al Kindle`, `Send ${pick.size} to Kindle`, `Enviar ${pick.size} ao Kindle`)}</button></div>` : '';
+function bind(){
+  $('kinRows').querySelectorAll('[data-p]').forEach(b => b.onclick = () => { const i = b.dataset.p; if (pick.has(i)) pick.delete(i); else if (pick.size < MAX) pick.add(i); else return alert(T('Máximo 10 por pedido.', 'Up to 10 per order.', 'Máximo 10 por pedido.')); draw(); });
+  if ($('kMore')) $('kMore').onclick = () => { lim += 20; draw(); };
+  if ($('kGo')) $('kGo').onclick = () => { order([...pick].join(' ')); pick.clear(); draw(); }; }
+function draw(){ $('kinRows').innerHTML = rows(); $('kinBar').innerHTML = bar(); bind(); }
+function paint(){ const box = $('kinApp'); if (!box) return; const sl = (box.querySelector('.k-au') || {}).scrollLeft || 0;
+  if (err && !C) box.innerHTML = tabs() + `<div class="k-c">${T('No pude cargar los papers. Revisa tu internet.', 'Could not load the papers. Check your internet.', 'Não consegui carregar os papers. Verifique a internet.')}<button class="k-b" id="kRe">⟳</button></div>`;
+  else if (tab === 'env') box.innerHTML = tabs() + vEnv();
+  else if (!C) box.innerHTML = tabs() + `<div class="k-c">${T('El catálogo todavía no está listo.', 'The catalog is not ready yet.', 'O catálogo ainda não está pronto.')}</div>`;
+  else { box.innerHTML = tabs() + `<div class="k-au">${C.autores.map((a, i) => `<button data-a="${i}" class="${i === au ? 'on' : ''}">${esc(a.n)}</button>`).join('')}</div><input class="k-q" id="kQ" placeholder="🔎 ${T('Buscar en sus títulos', 'Search titles', 'Buscar nos títulos')}" value="${esc(q)}"><div id="kinRows"></div><div id="kinBar"></div>`;
+    box.querySelector('.k-au').scrollLeft = sl; box.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { au = +b.dataset.a; q = ''; lim = 20; paint(); }); $('kQ').oninput = e => { q = e.target.value; lim = 20; draw(); }; draw(); }
+  box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; paint(); });
+  if ($('kNow')) $('kNow').onclick = () => order('semana'); if ($('kRe')) $('kRe').onclick = render; }
+async function render(){ const box = $('kinApp'); if (!box) return; if (!C) box.innerHTML = '<div class="k-c">⏳</div>'; await load(); paint(); }
+document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('kin') && tab === 'env') load().then(paint); });
+window.kinRender = render; if (document.body.classList.contains('kin')) render();
+})();
+/*KIN-END*/
+</script>
+<script>
 /*I18N-START — generated by i18n/build.py; edit i18n/dict.js and i18n/run.js */
 /* R∞ i18n — Spanish UI text → [English, Portuguese]. Exact matches first; PHRASES fill composed strings (numbers, barrios). */
 const I18N_EXACT = {
@@ -5702,6 +5764,8 @@ Object.assign(I18N_EXACT, {'Mercado':['Market','Mercado']});
 Object.assign(I18N_EXACT, {'Mejores':['Best','Melhores']});
 Object.assign(I18N_EXACT, {'Control':['Control','Controle']});
 
+Object.assign(I18N_EXACT, {'R∞ Papers al Kindle':['R∞ Papers to Kindle','R∞ Papers no Kindle'],'Papers al Kindle':['Papers to Kindle','Papers no Kindle'],'Lo enviado · escoge papers por autor':['What was sent · pick papers by author','O que foi enviado · escolha por autor']});
+
 /* R∞ i18n runtime — translates the Spanish UI of every section (Networking, Real Estate, Goals, Formulador, menus) to EN/PT.
    Arquitectura and Mi Equipo keep their own built-in translations. Data (listing titles, names, feeds) is left as is. */
 (function(){
@@ -5757,7 +5821,7 @@ window.i18nRun = run; window.i18nTr = tr;
 function syncSel(){ document.querySelectorAll('#langSel button').forEach(b => b.classList.toggle('on', b.dataset.l === lang())); }
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('#langSel button'); if (!b) return;
   setTimeout(() => { try { localStorage.setItem('arq.lang', JSON.stringify(b.dataset.l)); } catch(x) {} syncSel(); document.documentElement.lang = b.dataset.l;
-    const bd = document.body.classList; if (bd.contains('goals') && window.goalsRender) window.goalsRender(); if (bd.contains('feed') && window.feedRender) window.feedRender(); if (bd.contains('vac') && window.vacRender) window.vacRender(); if (bd.contains('econ') && window.econRender) window.econRender(); run(document.body); }, 0); }, true);
+    const bd = document.body.classList; if (bd.contains('goals') && window.goalsRender) window.goalsRender(); if (bd.contains('feed') && window.feedRender) window.feedRender(); if (bd.contains('vac') && window.vacRender) window.vacRender(); if (bd.contains('econ') && window.econRender) window.econRender(); if (bd.contains('kin') && window.kinRender) window.kinRender(); run(document.body); }, 0); }, true);
 document.documentElement.lang = lang(); syncSel(); run(document.body);
 })();
 

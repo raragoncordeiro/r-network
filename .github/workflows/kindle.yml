@@ -3,13 +3,18 @@ on:
   schedule:
     - cron: '17 21 * * 0'   # domingos, 4:17-5:17 PM en Nueva York
   workflow_dispatch:         # botón "Run workflow": envía de verdad
+  issues:                    # pedidos desde la app: "[KINDLE] W123 W456" o "[KINDLE] semana"
+    types: [opened]
   push:                      # cambios al robot: solo prueba, no envía
     paths: ['kindle/**', '.github/workflows/kindle.yml']
 permissions:
   contents: write
-concurrency: kindle
+  issues: write
 jobs:
   run:
+    # el repo es público: solo cuentan los pedidos de R
+    if: github.event_name != 'issues' || (startsWith(github.event.issue.title, '[KINDLE]') && github.event.issue.user.login == github.repository_owner)
+    concurrency: kindle
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -17,6 +22,8 @@ jobs:
       - run: python3 -u kindle/send.py
         env:
           SEND: ${{ github.event_name != 'push' && '1' || '' }}
+          PICK: ${{ github.event.issue.title }}
+          RESULT: /tmp/resultado.md
           KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -30,3 +37,12 @@ jobs:
           git config user.name "R-Kindle"; git config user.email "noreply@github.com"
           git commit -qm "Kindle: papers enviados"
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done; exit 1
+      - name: responder el pedido
+        if: always() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          [ -s /tmp/resultado.md ] || echo "Algo falló en el envío. Revisa el robot en la pestaña Actions." > /tmp/resultado.md
+          gh issue comment "$N" -R "$GITHUB_REPOSITORY" -F /tmp/resultado.md
+          gh issue close "$N" -R "$GITHUB_REPOSITORY"

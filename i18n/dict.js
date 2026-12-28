@@ -456,3 +456,5 @@ Object.assign(I18N_EXACT, {'Cazadores':['Hunters','Caçadores']});
 Object.assign(I18N_EXACT, {'Mercado':['Market','Mercado']});
 Object.assign(I18N_EXACT, {'Mejores':['Best','Melhores']});
 Object.assign(I18N_EXACT, {'Control':['Control','Controle']});
+
+Object.assign(I18N_EXACT, {'R∞ Papers al Kindle':['R∞ Papers to Kindle','R∞ Papers no Kindle'],'Papers al Kindle':['Papers to Kindle','Papers no Kindle'],'Lo enviado · escoge papers por autor':['What was sent · pick papers by author','O que foi enviado · escolha por autor']});
