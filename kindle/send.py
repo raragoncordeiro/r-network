@@ -36,7 +36,7 @@ def works(a):
     i=ids(a)
     if not i: print("   !! autor no encontrado"); return []
     r=api("works",filter=f"authorships.author.id:{'|'.join(i)},is_oa:true,type:article|preprint|review|book-chapter|report",sort="cited_by_count:desc",per_page=100)["results"]
-    def lead(w): return any(x["author"]["id"].split("/")[-1] in i and x["author_position"] in("first","last") for x in w["authorships"])
+    def lead(w): return any((x["author"].get("id") or "").split("/")[-1] in i and x["author_position"] in("first","last") for x in w["authorships"])
     return sorted(r,key=lambda w:not lead(w))   # primero los que lideró, y dentro, los más citados
 
 def pdf(w):
