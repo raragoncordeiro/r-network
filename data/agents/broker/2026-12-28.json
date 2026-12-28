@@ -1,13 +1,25 @@
 {
  "date": "2026-12-28",
- "hook": "Hey R, the robot did not scan last night, so today runs on yesterday's 4:13 PM data (11,959 ads, 0 new since then): no house, orphanage or finca pick passes your rule. Monday macro: dollar mortgages are at 8.36% (October, down from 8.40% a year ago), close to the 8.5% your Carretera a Masaya buyer got; inflation 4.16% in November, córdoba fixed at 36.6243 through 2027.",
+ "hook": "Hey R, the robot ran at 4:02 PM: 5 new ads, 874 out — 714 of them one agency (Tu Casa Nicaragua, Santo Domingo) pulling its whole account, so house rentals on the portal fell 25% overnight (2,637 → 1,985). Still 0 picks: the only cut that looked cheap (5-bd 'near the airport' $130k → $100k) is at market once duplicate comps are removed ($105k, n=21).",
  "deals": [],
  "orphanage": [],
  "fincas": [],
  "market": [
   {
-   "headline": "Data: no Dec 28 scan — same snapshot as yesterday 4:13 PM",
-   "detail": "data/status.json: day 2026-12-27, 21:13 UTC, 406 pages, 11,959 active, ok=true (robot 2.0.1, commit 5521cdb). No robot commit since. I re-ran both screens on it: 210 raw house flags (≥15% below barrio $/m², n≥5, >$180k) and 56 raw finca flags (≥15% below municipio $/mz) — the same ones rejected since Nov 30 (lot m² read as built m², generic 'Managua' locations, vr²/mz typos, 'IS SOLD' titles). None first seen after Dec 5 → 0 deals."
+   "headline": "Data: robot ran at 4:02 PM — 5 new ads, 874 exits, 177 back, 11,267 active",
+   "detail": "status.json day 2026-12-28, 382 pages (406 yesterday), 11,267 active (−692 vs 11,959), ok=true, robot 2.0.1, commit 24e2f51. New: 5 (2 house sales: Estelí 'Cabaña Tisey' $10k 70 m², Masaya $35k no size; 2 house rentals; 1 Jinotepe business $186k). Exits 874: 654 house rentals, 179 houses (the 4,498 cap rotation), 23 apartment rentals, 6 shop rentals, 6 lots, 3 office rentals, 2 fincas, 1 commercial sale. 177 houses came back. Price changes: 1 active (Carretera a Masaya km 12, 4-bd 254 m², $210k → $205k = 2% below same-size median $210k, n=77 → not a deal) + 1 returning house cut $130k → $100k (5-bd 'near the airport', 33409374 — The Devil's Advocate killed it: see next item)."
+  },
+  {
+   "headline": "Rejected: 5-bd 'near the airport' $100k (33409374), cut from $130k",
+   "detail": "Private seller, posted Dec 21, robot saw it Dec 23 at $130k, back Dec 28 at $100k (−23%). First look: 26% below Carretera Norte 5+bd asks (median $135k) — but that set had a $1.85M hotel and an auction lot, and the $135–140k anchor is 1–2 houses reposted 6×. Cleaned: 4–6 bd in the airport area median $105k (n=21, duplicates removed) → only 5% below; Montecristi 'cerca del aeropuerto' 4/4 328 m² asks $105k. No m², no photo, generic location, ad page blocked. The Devil's Advocate: at market, risk 4 → not a deal."
+  },
+  {
+   "headline": "One agency pulled its whole account: Tu Casa Nicaragua, 714 ads (house rentals −25%)",
+   "detail": "All 714 active ads of 'Tu Casa Nicaragua Bienes Raices | Santo Domingo' left overnight: 653 house rentals (median $1,600/month; Santo Domingo 249, Las Colinas 200, Carretera a Masaya 70, Las Cumbres 61), 31 houses, 22 apartment rentals, 4 shop rentals, 3 office rentals, 1 lot. House rentals on the portal: 2,637 → 1,985 (−24.7%). Earlier whole-account pulls (Carlos Ramos Dec 3, Solórzano Dec 4, Legacy/Angela Dec 18) mostly came back within days → read as 'left the portal', not rented. Effect on your rent test: rent medians per barrio now rest on fewer ads (house rent median $6.67/m² vs $6.74 yesterday) — I'll recheck tomorrow."
+  },
+  {
+   "headline": "Finca exit: my Dec 5 pick El Crucero La Chona 22.7 mz $226.9k left",
+   "detail": "Keller Williams took off 5 rural/land ads tonight (2 fincas, 3 lots), including La Chona (31748177) and a Jinotega 'productive property' $110k. KW rotates stock (Dec 22: 461 out, 464 back Dec 23), so it may return; scorecard counts it as an exit for now. Fincas active: 300 (−2), median $290k."
   },
   {
    "headline": "Macro (Monday): dollar mortgage 8.36%, inflation 4.16%, C$36.6243 fixed",
@@ -19,68 +31,69 @@
   },
   {
    "headline": "House index flat: $230k median, $846/m² (Dec 20: same)",
-   "detail": "history.json casas Dec 27: $230k / $846.46 (4,498 houses, capped); Dec 20: $230k / $846.46 → 0.0% w/w. Fincas: $289.5k median, 302 active, 0 new / 0 exits in the last row."
+   "detail": "history.json casas Dec 28: $230k / $846.46 (4,498 houses, capped); Dec 20: $230k / $846.46 → 0.0% w/w. House rentals median $1,700/month, $6.67/m²."
   },
   {
-   "headline": "Photos of exits: 1,395/1,502 kept (92.9%)",
-   "detail": "Listings that left in the last 7 days that still have a photo id (Dec 27 snapshot). New ads since Dec 9 with a photo: 154 of 1,329 (11.6%) — new-ad photo capture still weak."
+   "headline": "Photos of exits: 2,101/2,207 kept (95.2%)",
+   "detail": "Listings that left in the last 7 days that still have a photo id (Dec 28 snapshot; the Tu Casa batch has photos). New ads since Dec 9 with a photo: 155 of 1,334 (11.6%) — none of today's 5 new house/rental ads has one."
   },
   {
-   "headline": "Since Nov 30: 1,778 listings added, 2,488 off the portal now",
-   "detail": "From fs and a in market.json. 'Off the portal' is not 'sold'. The dashboard panel still needs an app change (index.html)."
+   "headline": "Since Nov 30: 1,783 listings added, 3,185 off the portal now",
+   "detail": "From fs and a in market.json (+714 Tu Casa tonight). 'Off the portal' is not 'sold'. The dashboard panel still needs an app change (index.html)."
   },
   {
-   "headline": "My record: 71 picks, 8 hits, 1 miss — hit rate 89% (provisional)",
-   "detail": "scorecard.py (Dec 27 snapshot): 10 picks exited (14% vs 17.2% for the market). R has rated 1 pick so far; 1 real sale logged."
+   "headline": "My record: 71 picks, 7 hits, 1 miss — hit rate 88% (provisional)",
+   "detail": "scorecard.py (Dec 28 snapshot): 10 picks exited (14% vs 22% for the market — the market rate is inflated tonight by the Tu Casa pull). R has rated 1 pick so far; 1 real sale logged."
   }
  ],
- "watch": "Whether the robot scans tonight: two late-day reads on Dec 27 (one partial) and none last night — if tomorrow's status.json still says 2026-12-27, The Builder should look at issue #41. Ad pages from the robot are still blocked by an unanswered permission prompt (El Rama 33418267 and Reparto San Juan 33422567 did not open again).",
+ "watch": "Whether Tu Casa Nicaragua's 714 ads come back tomorrow (past whole-account pulls returned within days). If they don't, Santo Domingo/Las Colinas rent medians lose ~450 ads and the rent test gets thinner. Ad pages are still blocked by an unanswered permission prompt (4 tried tonight).",
  "prep": [
   {
-   "topic": "Robot catch-up: Dec 28 scan",
-   "why": "No scan last night; Dec 27 had a partial read between two full ones.",
-   "found": "status.json day 2026-12-27, 11,959 active, commit 5521cdb.",
-   "next": "Check status day + rows; if full, diff new/exits/price cuts vs 5521cdb; re-screen.",
+   "topic": "Tu Casa Nicaragua: back or gone?",
+   "why": "714 ads (653 house rentals) left at once on Dec 28.",
+   "found": "708 of 714 first seen Nov 30; Santo Domingo 249, Las Colinas 200 rentals; median $1,600/month.",
+   "next": "Count how many return; if <50%, recompute barrio rent medians without them and flag it in the rent tests.",
    "sources": [
-    "data/status.json",
     "data/market.json"
    ]
   },
   {
-   "topic": "El Rama 130.7 mz dairy/beef finca $468k (last try)",
-   "why": "Only 100+ mz cattle finca with a river that came in; private seller.",
-   "found": "$3,580/mz; ad page blocked twice (Dec 27, Dec 28); no web copy found by search.",
-   "next": "Try the ad once more; else drop and keep the robot keywords only.",
+   "topic": "5-bd 'near the airport' $100k (33409374)",
+   "why": "Rejected today (at market on cleaned comps), but a private seller cutting 23% within a week of posting may cut again.",
+   "found": "No m², no photo, generic loc; Carretera Norte 5+bd median $135k (n=10). Ad page blocked.",
+   "next": "Try the ad page / a web copy → barrio, built m², lot, title; drop if it is Carretera Norte industrial side or derechos.",
    "sources": [
-    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ganga-finca-agroecologica-tierras-para-cultivos-y-ganaria-todo-el-ano-produccion-de-leche-y-carne/33418267"
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/house-with-5-bedrooms-4-bathrooms-and-1-office-near-the-airport/33409374"
    ]
   },
   {
-   "topic": "Reparto San Juan KW $320k on 950 vr²",
-   "why": "'Oportunidad' on a 663.77 m² lot in a strong barrio.",
-   "found": "Ad blocked Dec 28; no built m² or rooms in robot data.",
-   "next": "Web search for a KW copy → built m², rooms, use; else drop.",
+   "topic": "Estelí 'Cabaña Tisey' $10k, 70 m²",
+   "why": "Possible Filé Mignon seed (Tisey–Estanzuela reserve, mountain) but $10k for a cabin smells like derechos/posesión.",
+   "found": "New Dec 28, robot flags 'agua', no photo; ad page blocked; reserve coordinates 13.02 N 86.39 W (Wikipedia stub, no altitude).",
+   "next": "Find the ad text or a copy: lot size, altitude, title type, inside/outside the reserve.",
    "sources": [
-    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/kw-oportunidad-en-reparto-san-juan/33422567"
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/cabana-tisey/33423766",
+    "https://en.wikipedia.org/wiki/Cerro_Tisey%E2%80%93Estanzuela_Nature_Reserve"
    ]
   }
  ],
  "filet": [],
  "scan": {
-  "reviewed": 0,
-  "new": 0,
+  "reviewed": 5,
+  "new": 5,
   "filete": 0,
   "sources": [
-   "encuentra24 (robot snapshot 2026-12-27 21:13 UTC, commit 5521cdb — no Dec 28 scan)",
+   "encuentra24 (robot snapshot 2026-12-28 21:02 UTC, commit 24e2f51)",
    "remax-centralamerica.com (Ometepe, 00158184098)",
    "laprensani.com",
    "riotimesonline.com",
-   "infobae.com"
+   "infobae.com",
+   "wikipedia (Tisey–Estanzuela)"
   ]
  },
  "run": {
-  "data_snapshot": "2026-12-27T21:13:41.033Z",
-  "note": "7:10 daily run on the Dec 27 4:13 PM snapshot (no robot scan overnight). Pages opened: La Prensa ×2, Rio Times, Infobae, RE/MAX 00158184098. Blocked by an unanswered permission prompt: encuentra24 33418267 and 33422567. Filé Mignon: nothing new qualified (0 new ads). Devil's Advocate: Quinta Paso Real risk 4 → dropped.",
+  "data_snapshot": "2026-12-28T21:02:09.011Z",
+  "note": "[RUN] #47 re-run on the robot's 4:02 PM Dec 28 scan (commit 24e2f51; earlier 7:10 run used the Dec 27 snapshot). Diff vs 5521cdb: 5 new, 874 exits (Tu Casa Nicaragua 714), 177 returns, 2 price changes. Kept Monday macro + RE/MAX Ometepe items. Ad pages 33409374, 33423766, 33422567, 33418267 blocked by an unanswered permission prompt. Filé Mignon: nothing new qualified. Devil's Advocate (subagent): 33409374 at market on cleaned comps ($105k n=21) → dropped. Inspector (subagent): 6 fixes (exit/Tu Casa breakdowns to 874/714, KW 5 not 6, 708/714 first seen Nov 30, comp set had a hotel, 7 days since posting).",
   "macro_sources": [
    "https://www.laprensani.com/2026/11/26/economia/3816754-se-abaratan-las-tasas-de-interes-de-la-gran-mayoria-de-los-creditos-de-los-bancos-en-nicaragua",
    "https://www.riotimesonline.com/nicaragua-inflation-november-2026-inide/",
@@ -93,11 +106,23 @@
  },
  "tr": {
   "es": {
-   "hook": "Hola R, el robot no escaneó anoche, así que hoy trabajo con los datos de ayer a las 4:13 PM (11,959 anuncios, 0 nuevos desde entonces): ninguna casa, opción de orfanato ni finca pasa tu regla. Macro del lunes: las hipotecas en dólares están en 8.36% (octubre, bajando de 8.40% hace un año), cerca del 8.5% que consiguió el comprador de Carretera a Masaya; inflación 4.16% en noviembre, córdoba fijo en 36.6243 hasta 2027.",
+   "hook": "Hola R, el robot corrió a las 4:02 PM: 5 anuncios nuevos, 874 salieron — 714 de una sola agencia (Tu Casa Nicaragua, Santo Domingo) que retiró toda su cuenta, así que las casas en renta en el portal cayeron 25% de un día para otro (2,637 → 1,985). Sigo con 0 picks: la única rebaja que parecía barata (5 hab 'cerca del aeropuerto' de $130k a $100k) queda a precio de mercado al quitar comparables duplicados ($105k, n=21).",
    "market": [
     {
-     "headline": "Datos: sin escaneo del 28 dic — la misma foto de ayer 4:13 PM",
-     "detail": "data/status.json: día 2026-12-27, 21:13 UTC, 406 páginas, 11,959 activos, ok=true (robot 2.0.1, commit 5521cdb). Ningún commit del robot desde entonces. Volví a correr los dos filtros: 210 alertas brutas de casas (≥15% bajo el $/m² del barrio, n≥5, >$180k) y 56 de fincas (≥15% bajo el $/mz del municipio) — las mismas rechazadas desde el 30 nov (m² de lote leído como construcción, ubicaciones genéricas 'Managua', errores vr²/mz, títulos 'IS SOLD'). Ninguna vista por primera vez después del 5 dic → 0 ofertas."
+     "headline": "Datos: el robot corrió a las 4:02 PM — 5 nuevos, 874 salidas, 177 regresos, 11,267 activos",
+     "detail": "status.json día 2026-12-28, 382 páginas (406 ayer), 11,267 activos (−692 vs 11,959), ok=true, robot 2.0.1, commit 24e2f51. Nuevos: 5 (2 casas en venta: 'Cabaña Tisey' en Estelí $10k 70 m², Masaya $35k sin tamaño; 2 casas en renta; 1 negocio en Jinotepe $186k). Salidas 874: 654 casas en renta, 179 casas (la rotación del tope de 4,498), 23 apartamentos en renta, 6 locales en renta, 6 lotes, 3 oficinas en renta, 2 fincas, 1 comercial en venta. Regresaron 177 casas. Cambios de precio: 1 activo (Carretera a Masaya km 12, 4 hab 254 m², $210k → $205k = 2% bajo la mediana de mismo tamaño $210k, n=77 → no es oferta) + 1 casa que regresó rebajada de $130k a $100k (5 hab 'cerca del aeropuerto', 33409374 — The Devil's Advocate la descartó: ver el siguiente punto)."
+    },
+    {
+     "headline": "Descartada: 5 hab 'cerca del aeropuerto' $100k (33409374), rebajada de $130k",
+     "detail": "Vendedor particular, publicada el 21 dic, el robot la vio el 23 a $130k, volvió el 28 a $100k (−23%). Primera mirada: 26% bajo las casas de 5+ hab en Carretera Norte (mediana $135k) — pero ese grupo incluía un hotel de $1.85M y una subasta, y el ancla de $135–140k son 1–2 casas publicadas 6 veces. Limpio: 4–6 hab en la zona del aeropuerto mediana $105k (n=21, sin duplicados) → solo 5% abajo; en Montecristi 'cerca del aeropuerto' una 4/4 de 328 m² pide $105k. Sin m², sin foto, ubicación genérica, página bloqueada. The Devil's Advocate: a precio de mercado, riesgo 4 → no es oferta."
+    },
+    {
+     "headline": "Una agencia retiró toda su cuenta: Tu Casa Nicaragua, 714 anuncios (casas en renta −25%)",
+     "detail": "Los 714 anuncios activos de 'Tu Casa Nicaragua Bienes Raices | Santo Domingo' salieron anoche: 653 casas en renta (mediana $1,600/mes; Santo Domingo 249, Las Colinas 200, Carretera a Masaya 70, Las Cumbres 61), 31 casas, 22 apartamentos en renta, 4 locales en renta, 3 oficinas en renta, 1 lote. Casas en renta en el portal: 2,637 → 1,985 (−24.7%). Los retiros de cuentas completas anteriores (Carlos Ramos 3 dic, Solórzano 4 dic, Legacy/Angela 18 dic) volvieron casi todos en días → lo leo como 'salió del portal', no como alquilado. Efecto en tu prueba de renta: las medianas por barrio ahora se basan en menos anuncios (mediana $6.67/m² vs $6.74 ayer) — lo reviso mañana."
+    },
+    {
+     "headline": "Salida de finca: mi pick del 5 dic, El Crucero La Chona 22.7 mz $226.9k, salió",
+     "detail": "Keller Williams quitó 5 anuncios rurales/terrenos anoche (2 fincas, 3 lotes), entre ellos La Chona (31748177) y una 'propiedad productiva' en Jinotega $110k. KW rota su inventario (22 dic: 461 fuera, 464 de vuelta el 23), así que puede regresar; el marcador la cuenta como salida por ahora. Fincas activas: 300 (−2), mediana $290k."
     },
     {
      "headline": "Macro (lunes): hipoteca en dólares 8.36%, inflación 4.16%, C$36.6243 fijo",
@@ -109,49 +134,62 @@
     },
     {
      "headline": "Índice de casas plano: mediana $230k, $846/m² (20 dic: igual)",
-     "detail": "history.json casas 27 dic: $230k / $846.46 (4,498 casas, con tope); 20 dic: $230k / $846.46 → 0.0% semanal. Fincas: mediana $289.5k, 302 activas, 0 nuevas / 0 salidas en la última fila."
+     "detail": "history.json casas 28 dic: $230k / $846.46 (4,498 casas, con tope); 20 dic: $230k / $846.46 → 0.0% semanal. Casas en renta: mediana $1,700/mes, $6.67/m²."
     },
     {
-     "headline": "Fotos de salidas: 1,395/1,502 conservadas (92.9%)",
-     "detail": "Anuncios que salieron en los últimos 7 días y aún tienen id de foto (foto del 27 dic). Anuncios nuevos desde el 9 dic con foto: 154 de 1,329 (11.6%) — la captura de fotos de anuncios nuevos sigue floja."
+     "headline": "Fotos de salidas: 2,101/2,207 conservadas (95.2%)",
+     "detail": "Anuncios que salieron en los últimos 7 días y aún tienen foto (foto del 28 dic; el lote de Tu Casa tiene fotos). Anuncios nuevos desde el 9 dic con foto: 155 de 1,334 (11.6%) — ninguno de los 5 nuevos de hoy tiene."
     },
     {
-     "headline": "Desde el 30 nov: 1,778 anuncios agregados, 2,488 fuera del portal hoy",
-     "detail": "Con fs y a de market.json. 'Fuera del portal' no es 'vendido'. El panel del dashboard todavía necesita un cambio en la app (index.html)."
+     "headline": "Desde el 30 nov: 1,783 anuncios agregados, 3,185 fuera del portal ahora",
+     "detail": "De fs y a en market.json (+714 de Tu Casa anoche). 'Fuera del portal' no es 'vendido'. El panel del dashboard todavía necesita un cambio en la app (index.html)."
     },
     {
-     "headline": "Mi récord: 71 picks, 8 aciertos, 1 fallo — tasa de acierto 89% (provisional)",
-     "detail": "scorecard.py (foto del 27 dic): 10 picks salieron (14% vs 17.2% del mercado). Has calificado 1 pick hasta ahora; 1 venta real registrada."
+     "headline": "Mi récord: 71 picks, 7 aciertos, 1 fallo — tasa de acierto 88% (provisional)",
+     "detail": "scorecard.py (foto del 28 dic): 10 picks salieron (14% vs 22% del mercado — la tasa del mercado está inflada hoy por el retiro de Tu Casa). Has calificado 1 pick; 1 venta real registrada."
     }
    ],
-   "watch": "Si el robot escanea esta noche: el 27 dic hubo dos lecturas tarde (una parcial) y anoche ninguna — si mañana status.json sigue diciendo 2026-12-27, The Builder debería revisar el issue #41. Las páginas de anuncios del robot siguen bloqueadas por un permiso sin responder (El Rama 33418267 y Reparto San Juan 33422567 no abrieron otra vez).",
+   "watch": "Si los 714 anuncios de Tu Casa Nicaragua regresan mañana (los retiros de cuentas completas anteriores volvieron en días). Si no, las medianas de renta de Santo Domingo/Las Colinas pierden ~450 anuncios y la prueba de renta queda más débil. Las páginas de anuncios siguen bloqueadas por un permiso sin responder (probé 4 esta noche).",
    "prep": [
     {
-     "topic": "Robot: escaneo del 28 dic",
-     "why": "Anoche no hubo escaneo; el 27 dic hubo una lectura parcial entre dos completas.",
-     "found": "status.json día 2026-12-27, 11,959 activos, commit 5521cdb.",
-     "next": "Revisar día + filas; si está completo, comparar nuevos/salidas/rebajas contra 5521cdb y volver a filtrar."
+     "topic": "Tu Casa Nicaragua: ¿vuelve o se fue?",
+     "why": "714 anuncios (653 casas en renta) salieron juntos el 28 dic.",
+     "found": "708 de 714 vistos por primera vez el 30 nov; Santo Domingo 249, Las Colinas 200 rentas; mediana $1,600/mes.",
+     "next": "Contar cuántos regresan; si <50%, recalcular medianas de renta por barrio sin ellos y avisarlo en las pruebas de renta."
     },
     {
-     "topic": "Finca de leche/carne en El Rama, 130.7 mz, $468k (último intento)",
-     "why": "La única finca ganadera de 100+ mz con río que entró; dueño directo.",
-     "found": "$3,580/mz; página del anuncio bloqueada dos veces (27 y 28 dic); la búsqueda web no encontró copia.",
-     "next": "Intentar el anuncio una vez más; si no, descartarla y quedarnos con las palabras clave del robot."
+     "topic": "5 hab 'cerca del aeropuerto' $100k (33409374)",
+     "why": "Descartada hoy (a precio de mercado con comparables limpios), pero un particular que rebaja 23% a una semana de publicar puede volver a rebajar.",
+     "found": "Sin m², sin foto, ubicación genérica; mediana 5+ hab Carretera Norte $135k (n=10). Página bloqueada.",
+     "next": "Probar la página / una copia en la web → barrio, m² construidos, lote, título; descartarla si es el lado industrial de Carretera Norte o derechos."
     },
     {
-     "topic": "Reparto San Juan KW $320k en 950 vr²",
-     "why": "'Oportunidad' en un lote de 663.77 m² en un barrio fuerte.",
-     "found": "Anuncio bloqueado el 28 dic; sin m² construidos ni cuartos en los datos del robot.",
-     "next": "Buscar copia de KW en la web → m² construidos, cuartos, uso; si no, descartar."
+     "topic": "Estelí 'Cabaña Tisey' $10k, 70 m²",
+     "why": "Posible semilla de Filé Mignon (reserva Tisey–Estanzuela, montaña) pero $10k por una cabaña huele a derechos/posesión.",
+     "found": "Nuevo 28 dic, el robot marca 'agua', sin foto; página bloqueada; coordenadas de la reserva 13.02 N 86.39 O (Wikipedia, sin altitud).",
+     "next": "Buscar el texto o una copia: tamaño del lote, altitud, tipo de título, dentro/fuera de la reserva."
     }
-   ]
+   ],
+   "deals": []
   },
   "pt": {
-   "hook": "Olá R, o robô não fez a varredura ontem à noite, então hoje trabalho com os dados de ontem às 16:13 (11.959 anúncios, 0 novos desde então): nenhuma casa, opção de orfanato ou fazenda passa na sua regra. Macro de segunda: as hipotecas em dólar estão em 8,36% (outubro, abaixo dos 8,40% de um ano atrás), perto dos 8,5% que o comprador da Carretera a Masaya conseguiu; inflação de 4,16% em novembro, córdoba fixo em 36,6243 até 2027.",
+   "hook": "Hey R, o robô rodou às 4:02 PM: 5 anúncios novos, 874 saíram — 714 de uma só imobiliária (Tu Casa Nicaragua, Santo Domingo) que tirou a conta inteira, então as casas para alugar no portal caíram 25% de um dia para o outro (2.637 → 1.985). Continuo com 0 picks: o único corte que parecia barato (5 quartos 'perto do aeroporto' de $130k para $100k) fica a preço de mercado sem os comparáveis duplicados ($105k, n=21).",
    "market": [
     {
-     "headline": "Dados: sem varredura de 28/12 — a mesma foto de ontem 16:13",
-     "detail": "data/status.json: dia 2026-12-27, 21:13 UTC, 406 páginas, 11.959 ativos, ok=true (robô 2.0.1, commit 5521cdb). Nenhum commit do robô desde então. Rodei de novo os dois filtros: 210 alertas brutos de casas (≥15% abaixo do $/m² do bairro, n≥5, >$180k) e 56 de fazendas (≥15% abaixo do $/mz do município) — os mesmos rejeitados desde 30/11 (m² do lote lido como construção, localizações genéricas 'Managua', erros vr²/mz, títulos 'IS SOLD'). Nenhum visto pela primeira vez depois de 5/12 → 0 oportunidades."
+     "headline": "Dados: o robô rodou às 4:02 PM — 5 novos, 874 saídas, 177 retornos, 11.267 ativos",
+     "detail": "status.json dia 2026-12-28, 382 páginas (406 ontem), 11.267 ativos (−692 vs 11.959), ok=true, robô 2.0.1, commit 24e2f51. Novos: 5 (2 casas à venda: 'Cabaña Tisey' em Estelí $10k 70 m², Masaya $35k sem tamanho; 2 casas para alugar; 1 negócio em Jinotepe $186k). Saídas 874: 654 casas para alugar, 179 casas (rotação do teto de 4.498), 23 apartamentos para alugar, 6 lojas para alugar, 6 lotes, 3 escritórios para alugar, 2 fazendas, 1 comercial à venda. Voltaram 177 casas. Mudanças de preço: 1 ativa (Carretera a Masaya km 12, 4 quartos 254 m², $210k → $205k = 2% abaixo da mediana do mesmo tamanho $210k, n=77 → não é oferta) + 1 casa que voltou com corte de $130k para $100k (5 quartos 'perto do aeroporto', 33409374 — The Devil's Advocate descartou: ver o próximo item)."
+    },
+    {
+     "headline": "Descartada: 5 quartos 'perto do aeroporto' $100k (33409374), corte de $130k",
+     "detail": "Vendedor particular, publicada em 21 dez, o robô viu em 23 a $130k, voltou em 28 a $100k (−23%). Primeira olhada: 26% abaixo das casas de 5+ quartos na Carretera Norte (mediana $135k) — mas esse grupo tinha um hotel de $1,85M e um leilão, e a âncora de $135–140k são 1–2 casas postadas 6 vezes. Limpo: 4–6 quartos na área do aeroporto mediana $105k (n=21, sem duplicados) → só 5% abaixo; em Montecristi 'perto do aeroporto' uma 4/4 de 328 m² pede $105k. Sem m², sem foto, localização genérica, página bloqueada. The Devil's Advocate: a preço de mercado, risco 4 → não é oferta."
+    },
+    {
+     "headline": "Uma imobiliária tirou a conta inteira: Tu Casa Nicaragua, 714 anúncios (casas para alugar −25%)",
+     "detail": "Os 714 anúncios ativos da 'Tu Casa Nicaragua Bienes Raices | Santo Domingo' saíram esta noite: 653 casas para alugar (mediana $1.600/mês; Santo Domingo 249, Las Colinas 200, Carretera a Masaya 70, Las Cumbres 61), 31 casas, 22 apartamentos para alugar, 4 lojas para alugar, 3 escritórios para alugar, 1 lote. Casas para alugar no portal: 2.637 → 1.985 (−24,7%). Retiradas de contas inteiras anteriores (Carlos Ramos 3 dez, Solórzano 4 dez, Legacy/Angela 18 dez) voltaram quase todas em dias → leio como 'saiu do portal', não alugado. Efeito no seu teste de aluguel: as medianas por bairro agora usam menos anúncios (mediana $6,67/m² vs $6,74 ontem) — confiro amanhã."
+    },
+    {
+     "headline": "Saída de fazenda: meu pick de 5 dez, El Crucero La Chona 22,7 mz $226,9k, saiu",
+     "detail": "A Keller Williams tirou 5 anúncios rurais/terrenos esta noite (2 fazendas, 3 lotes), entre eles La Chona (31748177) e uma 'propriedade produtiva' em Jinotega $110k. A KW gira o estoque (22 dez: 461 fora, 464 de volta no dia 23), então pode voltar; o placar conta como saída por enquanto. Fazendas ativas: 300 (−2), mediana $290k."
     },
     {
      "headline": "Macro (segunda): hipoteca em dólar 8,36%, inflação 4,16%, C$36,6243 fixo",
@@ -162,43 +200,44 @@
      "detail": "RE/MAX Coastal Properties (remax-centralamerica.com 00158184098, não está no Encuentra24): Altagracia, 22.739 m² (3,25 mz), casa de 4 quartos construída em 2007, casa do caseiro, ~1 acre de bananeiras, reduzida de $399k. Os lotes de terra na ilha, em Altagracia, pedem $32,8–32,9k/mz (RE/MAX 31006371 + 31012603) ≈ $107k → ≈ $243k pela casa; $87,5k por quarto vs $54k (Altagracia 5 quartos $270k), $55k (Esquipulas $165k) e $83k (Moyogalpa 3 quartos $249k). Não informa m² construídos nem fonte de água; 3,25 mz é pouco para uma leiteria irrigada. Advogado do Diabo: risco 4 → descartada."
     },
     {
-     "headline": "Índice de casas estável: mediana $230k, $846/m² (20/12: igual)",
-     "detail": "history.json casas 27/12: $230k / $846,46 (4.498 casas, com teto); 20/12: $230k / $846,46 → 0,0% na semana. Fazendas: mediana $289,5k, 302 ativas, 0 novas / 0 saídas na última linha."
+     "headline": "Índice de casas estável: mediana $230k, $846/m² (20 dez: igual)",
+     "detail": "history.json casas 28 dez: $230k / $846,46 (4.498 casas, com teto); 20 dez: $230k / $846,46 → 0,0% semanal. Casas para alugar: mediana $1.700/mês, $6,67/m²."
     },
     {
-     "headline": "Fotos das saídas: 1.395/1.502 mantidas (92,9%)",
-     "detail": "Anúncios que saíram nos últimos 7 dias e ainda têm id de foto (foto de 27/12). Anúncios novos desde 9/12 com foto: 154 de 1.329 (11,6%) — a captura de fotos de anúncios novos continua fraca."
+     "headline": "Fotos das saídas: 2.101/2.207 mantidas (95,2%)",
+     "detail": "Anúncios que saíram nos últimos 7 dias e ainda têm foto (foto de 28 dez; o lote da Tu Casa tem fotos). Anúncios novos desde 9 dez com foto: 155 de 1.334 (11,6%) — nenhum dos 5 novos de hoje tem."
     },
     {
-     "headline": "Desde 30/11: 1.778 anúncios adicionados, 2.488 fora do portal hoje",
-     "detail": "Com fs e a do market.json. 'Fora do portal' não é 'vendido'. O painel do dashboard ainda precisa de uma mudança no app (index.html)."
+     "headline": "Desde 30 nov: 1.783 anúncios adicionados, 3.185 fora do portal agora",
+     "detail": "De fs e a no market.json (+714 da Tu Casa esta noite). 'Fora do portal' não é 'vendido'. O painel do dashboard ainda precisa de uma mudança no app (index.html)."
     },
     {
-     "headline": "Meu histórico: 71 picks, 8 acertos, 1 erro — taxa de acerto 89% (provisória)",
-     "detail": "scorecard.py (foto de 27/12): 10 picks saíram (14% vs 17,2% do mercado). Você avaliou 1 pick até agora; 1 venda real registrada."
+     "headline": "Meu placar: 71 picks, 7 acertos, 1 erro — taxa de acerto 88% (provisória)",
+     "detail": "scorecard.py (foto de 28 dez): 10 picks saíram (14% vs 22% do mercado — a taxa do mercado está inflada hoje pela retirada da Tu Casa). Você avaliou 1 pick; 1 venda real registrada."
     }
    ],
-   "watch": "Se o robô faz a varredura hoje à noite: em 27/12 houve duas leituras tarde (uma parcial) e ontem nenhuma — se amanhã o status.json ainda disser 2026-12-27, The Builder deve olhar a issue #41. As páginas de anúncios do robô continuam bloqueadas por uma permissão sem resposta (El Rama 33418267 e Reparto San Juan 33422567 não abriram de novo).",
+   "watch": "Se os 714 anúncios da Tu Casa Nicaragua voltam amanhã (retiradas de contas inteiras anteriores voltaram em dias). Se não, as medianas de aluguel de Santo Domingo/Las Colinas perdem ~450 anúncios e o teste de aluguel fica mais fraco. As páginas dos anúncios continuam bloqueadas por uma permissão sem resposta (tentei 4 esta noite).",
    "prep": [
     {
-     "topic": "Robô: varredura de 28/12",
-     "why": "Sem varredura ontem; em 27/12 houve uma leitura parcial entre duas completas.",
-     "found": "status.json dia 2026-12-27, 11.959 ativos, commit 5521cdb.",
-     "next": "Checar dia + linhas; se completo, comparar novos/saídas/reduções com 5521cdb e filtrar de novo."
+     "topic": "Tu Casa Nicaragua: volta ou saiu?",
+     "why": "714 anúncios (653 casas para alugar) saíram juntos em 28 dez.",
+     "found": "708 de 714 vistos pela primeira vez em 30 nov; Santo Domingo 249, Las Colinas 200 aluguéis; mediana $1.600/mês.",
+     "next": "Contar quantos voltam; se <50%, recalcular as medianas de aluguel por bairro sem eles e avisar nos testes de aluguel."
     },
     {
-     "topic": "Fazenda de leite/corte em El Rama, 130,7 mz, $468k (última tentativa)",
-     "why": "A única fazenda de gado de 100+ mz com rio que entrou; dono direto.",
-     "found": "$3.580/mz; página do anúncio bloqueada duas vezes (27 e 28/12); a busca na web não achou cópia.",
-     "next": "Tentar o anúncio mais uma vez; senão, descartar e ficar com as palavras-chave do robô."
+     "topic": "5 quartos 'perto do aeroporto' $100k (33409374)",
+     "why": "Descartada hoje (a preço de mercado com comparáveis limpos), mas um particular que corta 23% uma semana após publicar pode cortar de novo.",
+     "found": "Sem m², sem foto, localização genérica; mediana 5+ quartos Carretera Norte $135k (n=10). Página bloqueada.",
+     "next": "Tentar a página / uma cópia na web → bairro, m² construídos, lote, título; descartar se for o lado industrial da Carretera Norte ou derechos."
     },
     {
-     "topic": "Reparto San Juan KW $320k em 950 vr²",
-     "why": "'Oportunidade' num lote de 663,77 m² num bairro forte.",
-     "found": "Anúncio bloqueado em 28/12; sem m² construídos nem quartos nos dados do robô.",
-     "next": "Buscar cópia da KW na web → m² construídos, quartos, uso; senão, descartar."
+     "topic": "Estelí 'Cabaña Tisey' $10k, 70 m²",
+     "why": "Possível semente de Filé Mignon (reserva Tisey–Estanzuela, montanha) mas $10k por uma cabana cheira a derechos/posse.",
+     "found": "Novo 28 dez, o robô marca 'agua', sem foto; página bloqueada; coordenadas da reserva 13.02 N 86.39 O (Wikipedia, sem altitude).",
+     "next": "Achar o texto ou uma cópia: tamanho do lote, altitude, tipo de título, dentro/fora da reserva."
     }
-   ]
+   ],
+   "deals": []
   }
  }
 }

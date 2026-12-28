@@ -45,6 +45,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-24: a 'new' ad with a big lot and a round price in Masaya/Granada is a copy until proven otherwise — check the exact m² across all categories (fincas AND terrenos): the Catarina block sat in both. [data/market.json]
 - 2026-12-24: Paradise Bay benchmark per built m²: Casa Travista oceanfront 3-bd 145.5 m² built / 602.6 m² lot, titled, $429k → $2,948/m² built, $712/m² lot. Use $/m² built, not lot, for SJDS view homes. [encuentra24 30661835]
 
+- 2026-12-28 (RUN #47): Tu Casa Nicaragua (Santo Domingo) pulled its whole account — 714 ads, 653 of them house rentals (median $1,600/mo) → house rentals on the portal 2,637 → 1,985 (−24.7%) in one night. A single rental agency is ~25% of rental supply: rent medians per barrio (SD, Las Colinas) swing with one account; check seller concentration before using a rent test. [data/market.json 24e2f51 vs 5521cdb]
+
 ## Barrios to watch
 - 2026-12-01 gross rent yield (median rent ×12 ÷ median ask, estimate): Carretera a Masaya 10.2%, Carretera Sur 8.1%, Veracruz 7.9%, Las Colinas ~7.2–7.4%, Villa Fontana 6.9%, Santo Domingo ~6.0%; San Juan del Sur 2.2% (only 7 house rentals). Bolonia 19% is distorted — houses there rent as offices. [data/market.json]
 
@@ -66,6 +68,8 @@ Add 2–4 observations per run, with numbers and dates. Merge, sharpen, correct.
 - 2026-12-10: Granada 'lot m²' trap — colonial-style 3-bd 32402344 cut $299.9k → $249k is $630 per LOT m² (395 m²); at a 55–70% built share it is ≈$890–1,130 per built m² = colonial-centre tier. Aurora files central Granada colonials under 'San Juan del Sur' (Casa Xalteva 4/4 $175k 33089237, Casa Cuiscoma 5/5 $119k 33089236). Bolonia floor: independent houses $150–160k (Edmundo 274–387 m²), fix-up 7-bd 203 m² $85k; a $95k 4-bd 333 m² (33356340) is a call-first lead, not a deal. [data/market.json; encuentra24 32402344]
 
 - 2026-12-11: Carretera a Masaya km 12–14 small tiers — 230.57 m² (330 vr²) is a standard development lot asking $95–110k (Valle Santa María 4/4 $98k, Veracruz 'casa nueva' copies $95k; same group also posts $130k); 3-bd houses on 210–213 m² lots ask $80–117k (n=4). Altos de Santo Domingo 263–300 m² houses ask $1,200–1,293/m² (n=3). Las Jaguitas: land $22–35/m², houses ≤$435/m²; the 'many warehouses' are one 1,000 m² bodega reposted ~18×. [data/market.json, Devil's Advocate]
+
+- 2026-12-28: 'Near the airport' 4–6 bd houses (Carretera Norte side) ask a median $105k after removing reposts (n=21); raw sets show $135–140k because 1–2 houses are reposted 6× and a hotel/auction lot sneak in. Dedupe before calling anything there cheap. [data/market.json, Devil's Advocate]
 
 ## Fincas (price per manzana, water, regions)
 - 2026-12-01: $/manzana falls hard with size — median <5 mz $65.2k (n=64), 5–20 mz $26.1k (n=55), 20–100 mz $10.1k (n=42), 100+ mz $2,977 (n=31). Always compare fincas within a size band, not the raw municipio median. [data/market.json]
