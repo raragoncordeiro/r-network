@@ -23,6 +23,7 @@
 - Encuentra24 "alimentos" category: only silage at C$160 (Carazo, unit and date not given). Old milk prices that resurface: VosTV and Confidencial, Feb 2024 (C$16.50–18/L) — not current.
 - 2026-12-21: Bolsagro ganado opened after a WebSearch surfaced the URL (again): La Chontaleña 17 dic posted (3 and 10 dic never posted). bagsa.net + Brownfield Dec 11 refused (permission timeout). ProFarmer 'After the Bell' archive pages give year-ago closes (e.g. 19 dic 2025) for chg_y. EnergyNow weekly oil wrap gives Brent settle + weekly %. Chief 17 dic: for unpublished items use `call_list` in prices.json instead of re-searching.
 - 2026-12-24: Trick that works: WebSearch with allowed_domains ["bolsagro.com.ni"] / ["bagsa.net"] surfaces the URL, then WebFetch opens it (first try without search timed out). BAGSA updates the table ~1 week late (24 dic showed 7–13 dic). Brownfield 2026 pages refuse fetch (client_error); Pro Farmer "After the Bell" daily gives all closes (soymeal = MARCH contract, not Jan). Year-ago closes: siouxcountyradio.com/brownfield-ag/closing-grain-and-livestock-futures-<month>-<d>-2025/. MIFIC detalle now on radiolaprimerisima.com (14 and 23 dic articles; compare vs previous day, not week). Bolsagro still 17 dic on 24 dic (24 dic is a holiday-week sale).
+- 2026-12-28: Brownfield 2026 closing page opened again (Dec 24). Year-ago fallback: siouxcountyradio Brownfield mirror (Dec 23 2025 teaser, no milk). Brent: nationthailand.com (Reuters settles). DTN weekly fertilizer URL 2026/12/23/fertilizer-prices-continue-mostly. Christmas week: no La Chontaleña sale posted for 24 dic, BAGSA not refreshed, MIFIC no report found. Agent has no phone: unpublished items only via R (call_list).
 ## Supplier directory (businesses only)
 - GuiagroNicaragua, Ciudad Sandino — granos y harinas (maíz, sorgo, soya, harina de soya, maní). WhatsApp (505) 8379-4267, ventas@guiagronicaragua.com
 - Disagro Nicaragua — sal mineralizada 4/6/8%. +505 2249-1640
@@ -32,6 +33,7 @@
 - To check: Concentrados La Soya (lasoya.net), Cargill Nicaragua, Agrovesa, Agroalsa, Solprosa (Facebook)
 ## Seasonal patterns
 - Nicaragua grain seasons: primera (May–Aug), postrera (Sep–Dec), apante (Dec–Mar). Prices usually soften after harvests — 2026 confirmed: MIFIC maíz blanco −21% from Aug (14.67) to late Nov (11.60) despite El Niño. Kept falling to 10.47 on 8 dic (−29% vs Aug). Bottom reached: wholesale BAGSA turned up +2.6% in 7–13 dic (C$1,068/qq) → buy maize for the dry season in December, before the apante gap.
+- Christmas/New Year weeks: Nicaraguan sources (Bolsagro auctions, BAGSA, MIFIC) pause or lag; expect fresh NI data only from the 2nd week of January.
 
 ## Cattle auctions — sin datos recientes (2026-12-04)
 - La Chontaleña (Juigalpa, sales Thursdays), Nandaime, Camoapa, Muy Muy, Matiguás, Nueva Guinea, Rivas, El Rama, Boaco, Chinandega: no online results ≤21 days. They publish on Facebook (blocked to fetch). hatopro.com: blocked.
