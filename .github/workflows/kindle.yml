@@ -2,7 +2,9 @@ name: Kindle - papers de la semana
 on:
   schedule:
     - cron: '17 21 * * 0'   # domingos, 4:17-5:17 PM en Nueva York
-  workflow_dispatch:         # botón "Run workflow": envía de verdad
+  workflow_dispatch:
+    inputs: {papers: {description: 'IDs de papers (W123 W456); vacío = los de la semana', required: false}}
+    #         # botón "Run workflow": envía de verdad
   issues:                    # pedidos desde la app: "[KINDLE] W123 W456" o "[KINDLE] semana"
     types: [opened]
   push:                      # cambios al robot: solo prueba, no envía
@@ -19,10 +21,11 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: pip install -q pymupdf==2.3
       - run: python3 -u kindle/send.py
         env:
           SEND: ${{ github.event_name != 'push' && '1' || '' }}
-          PICK: ${{ github.event.issue.title }}
+          PICK: ${{ github.event.issue.title || inputs.papers }}
           RESULT: /tmp/resultado.md
           KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}

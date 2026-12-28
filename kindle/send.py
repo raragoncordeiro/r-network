@@ -53,13 +53,27 @@ def pdf(w):
 def key(w): return (w.get("doi") or w["id"]).lower()
 def norm(s): return re.sub(r"[^a-z0-9]","",unicodedata.normalize("NFKD",s or "").encode("ascii","ignore").decode().lower())
 
-def mail(name,w,b,conv):
-    t=re.sub(r"<[^>]+>","",w["title"]); t=" ".join(t.split())
-    fn=re.sub(r"[^\w .\-]","",f"{name.split()[-1]} {w['publication_year']} - {t}")[:120].strip()+".pdf"
-    m=EmailMessage(); m["From"]=env("GMAIL_USER"); m["To"]=env("KINDLE_EMAIL"); m["Subject"]="Convert" if conv else "Paper"
-    m.set_content(t); m.add_attachment(b,maintype="application",subtype="pdf",filename=fn)
+def kindle(w,b,name):      # versión Kindle: texto + tablas como imagen. None si el PDF no se deja
+    try:
+        import pdf2epub
+        e,i=pdf2epub.convert(b," ".join(re.sub(r"<[^>]+>","",w["title"]).split()),name,w.get("language") or "en")
+        print(f"     versión Kindle: {i['paginas']} pág, {i['tablas']} tablas, {i['figuras']} figuras, {len(e)//1024} KB")
+        return e if len(e)<=MAX else None
+    except Exception as x: print("     sin versión Kindle, va solo el PDF:",type(x).__name__,str(x)[:100]); return None
+
+def mail(name,w,b,cfg):
+    t=" ".join(re.sub(r"<[^>]+>","",w["title"]).split())
+    fn=re.sub(r"[^\w .\-]","",f"{name.split()[-1]} {w['publication_year']} - {t}")[:110].strip()
+    e=kindle(w,b,name); F=[(e,"application","epub+zip",fn+".epub")] if e else []
+    if not e or cfg.get("pdf_original",True): F.append((b,"application","pdf",("PDF - " if e else "")+fn+".pdf"))
+    groups=[F] if sum(len(f[0]) for f in F)<=MAX else [[f] for f in F]
     with smtplib.SMTP_SSL("smtp.gmail.com",465,timeout=90) as s:
-        s.login(env("GMAIL_USER"),env("GMAIL_APP_PASSWORD").replace(" ","")); s.send_message(m)
+        s.login(env("GMAIL_USER"),env("GMAIL_APP_PASSWORD").replace(" ",""))
+        for g in groups:
+            m=EmailMessage(); m["From"]=env("GMAIL_USER"); m["To"]=env("KINDLE_EMAIL"); m["Subject"]="Paper"; m.set_content(t)
+            for d,x,y,n in g: m.add_attachment(d,maintype=x,subtype=y,filename=n)
+            s.send_message(m)
+    return bool(e)
 
 def link(w):
     l=w.get("best_oa_location") or {}
@@ -82,6 +96,7 @@ def catalog(cat,sent):
     open(os.path.join(os.path.dirname(STATE),"CATALOGO.md"),"w",encoding="utf-8").write("\n".join(o))
 
 def save(sent,w,name):
+    sent[:]=[x for x in sent if x["id"]!=key(w)]   # reenvío: queda una sola vez
     sent.append({"id":key(w),"w":wid(w),"titulo":w["title"],"autor":name,"año":w["publication_year"],"u":link(w),"enviado":time.strftime("%Y-%m-%d")})
     os.makedirs(os.path.dirname(STATE),exist_ok=True)
     json.dump(sent,open(STATE,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
@@ -96,7 +111,8 @@ def picked(ids_,cfg,sent,send):   # papers escogidos a mano desde la app
         name=next((of[i] for i in au if i in of),None) or (w["authorships"][0]["author"]["display_name"] if w["authorships"] else "Paper")
         b=pdf(w)
         if not b: out.append(f"❌ {w['title']} — no se pudo bajar. Ábrelo aquí: {link(w)}"); continue
-        if send: mail(name,w,b,cfg.get("convertir")); save(sent,w,name)
+        if send: mail(name,w,b,cfg); save(sent,w,name)
+        else: kindle(w,b,name)
         n+=1; out.append(f"✅ {w['title']}")
     print("\n".join(out)); report([f"**{n} de {len(ids_)} enviados a tu Kindle.**",""]+["- "+x for x in out])
 
@@ -130,8 +146,9 @@ def main():
                 b=pdf(w)
                 if not b: continue
                 if send:
-                    mail(name,w,b,cfg.get("convertir"))
+                    mail(name,w,b,cfg)
                     save(sent,w,name)
+                else: kindle(w,b,name)
                 done|={key(w),norm(w["title"])}; n+=1; out.append(f"- ✅ {w['title']} ({name})")
                 print("ENVIADO" if send else "PRUEBA",f"[{name}] {w['publication_year']} {w['title'][:110]} ({len(b)//1024} KB)"); break
             if tries.get(name,0)>=25: q.clear()
