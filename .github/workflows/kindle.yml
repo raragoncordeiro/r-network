@@ -22,7 +22,7 @@ jobs:
       - run: python3 -u kindle/send.py
         env:
           SEND: ${{ github.event_name != 'push' && '1' || '' }}
-          PICK: ${{ github.event.issue.title }}
+          PICK: "[KINDLE] W2110736785 W2100557599"
           RESULT: /tmp/resultado.md
           KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
