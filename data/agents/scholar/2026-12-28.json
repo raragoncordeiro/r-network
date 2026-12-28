@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-28",
+ "hook": "Hey R, same farm, same grass: ¾ Holstein–¼ Gyr cows gave 3,823 kg milk per lactation vs 2,349 kg for ¾ Gyr cows (+63%) and calved 3 months sooner — pure Holstein lost to the F1. Also: a protein block for bulls on tall rainy-season grass gave zero extra gain (0.40 vs 0.41 kg/day) in Tabasco, and feedlot shade added only +0.06 kg/day in Nebraska — keep the money for genetics.",
+ "prep": [
+  {
+   "topic": "South Africa (6) — phosphorus supplementation of beef cows on P-poor veld: calving rate and weaning weight (EN), carried over",
+   "why": "Phosphorus is the mineral most often short on tropical soils; a measured calving response is a big-ROI number. Carried over because today's day already had a supplementation paper.",
+   "found": "Candidates found by search (not opened): UP repository thesis 2263/27405; SAJAS (AJOL) 44323.",
+   "next": "Keep g P/cow/day, calving % with vs without, kg weaned, lick cost/cow/yr.",
+   "sources": [
+    {
+     "t": "UP repository 2263/27405 (candidate)",
+     "u": "https://repository.up.ac.za/handle/2263/27405"
+    },
+    {
+     "t": "SAJAS AJOL 44323 (candidate)",
+     "u": "https://ajol.info/index.php/sajas/article/view/44323/27832"
+    }
+   ]
+  },
+  {
+   "topic": "Texas (5) — rotational vs continuous grazing: steer gain per head and per acre (EN)",
+   "why": "Grazing systems decide kg/ha at La Cruz; Texas is a less-covered region and Overton runs warm-season grass trials.",
+   "found": "Candidates found by search (not opened): Overton TAMU 2015 report; JRM 4414.",
+   "next": "Keep ADG, kg gain/ha, stocking rate, fence/water cost.",
+   "sources": [
+    {
+     "t": "Overton TAMU 2015-2 (candidate)",
+     "u": "https://overton.tamu.edu/files/2018/08/2015-2-1.pdf"
+    },
+    {
+     "t": "JRM 4414 (candidate)",
+     "u": "https://journals.uair.arizona.edu/index.php/jrm/article/download/4414/4025"
+    }
+   ]
+  },
+  {
+   "topic": "Water (Brazil, PT) — clean trough water vs dirty water: weight gain or intake (PT)",
+   "why": "Water is under-covered (6 lines) and Aposentillo depends on ponds in the dry season.",
+   "found": "Candidates found by search (not opened): Embrapa Alice 1152766 (water requirements); UFV locus thesis.",
+   "next": "Keep L/animal/day, ADG clean vs dirty, cost of trough/pump.",
+   "sources": [
+    {
+     "t": "Embrapa Alice 1152766 (candidate)",
+     "u": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1152766/1/AguaPecuariaRequerimento.pdf"
+    },
+    {
+     "t": "UFV locus 7bcb9d08 (candidate)",
+     "u": "https://locus.ufv.br/bitstreams/7bcb9d08-6024-4756-93a9-52be8e3f9247/download"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Características produtivas e reprodutivas de vacas Holandesas e mestiças Holandês × Gir no Planalto Central",
+   "authors": "McManus C, Teixeira RA, Dias LT, Louvandini H, Oliveira EMB",
+   "year": 2008,
+   "journal": "Revista Brasileira de Zootecnia 37(5):819–823",
+   "lang": "pt",
+   "url": "https://www.repositorio.unb.br/bitstream/10482/6841/1/ARTIGO_Caracter%c3%adsticasProdutivasReprodutivas.pdf",
+   "open_access": true,
+   "region": "Brazil – Cerrado (Goiás / Distrito Federal border)",
+   "climate": "tropical (Cerrado, wet summer / dry winter)",
+   "topic": "genetics & crossbreeding (dairy Holstein × Gyr fractions)",
+   "finding": "One commercial dairy herd, 1993–2002, 1,456 lactation records (1,010 for calving interval, 370 for age at first calving) (Brachiaria/Andropogon pasture; corn silage + concentrate in the dry season; 2 milkings). Least-squares means (Table 2) for Holstein / ¾H¼G / ½H½G / ⅜H⅝G / ¼H¾G: 305-d milk 3,049 / 3,823 / 3,473 / 2,760 / 2,349 kg; milk/day 8.8 / 12.6 / 11.5 / 9.5 / 7.9 kg; calving interval 458 / 356 / 443 / 412 / 439 d; age at first calving 1,069 / 844 / 1,003 / 1,240 / 1,279 d. Genetic group significant for all traits (Table 1). Pure Holstein lost to the ¾ and ½ crosses, likely heat and feed stress. No economics.",
+   "simple": "Same farm, same grass: ¾ Holstein–¼ Gyr cows gave 3,823 kg per lactation vs 2,349 kg for ¼ Holstein–¾ Gyr (+63%), calved 3 months sooner and 7 months younger. Pure Holstein was worse than the F1. Milk per day of calving interval ≈10.7 vs 5.4 kg (derived).",
+   "analogy": "Like a pickup with a gas engine and a diesel chassis: the right blend does more work than either pure one on a rough road.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk per day of calving interval by genetic group (kg, derived = 305-d milk ÷ calving interval)",
+    "labels": [
+     "Holstein",
+     "¾H ¼Gyr",
+     "½H ½Gyr (F1)",
+     "⅜H ⅝Gyr",
+     "¼H ¾Gyr"
+    ],
+    "values": [
+     6.7,
+     10.7,
+     7.8,
+     6.7,
+     5.4
+    ],
+    "unit": "kg milk/day of interval",
+    "highlight": 1,
+    "note": "derived from Table 2 (P305 ÷ IEP)"
+   },
+   "apply": {
+    "finca": "When buying or breeding milking cows, aim for the ½–¾ Holstein band; avoid high-Gyr (¾ zebu) cows for milk and avoid pure Holstein on grass. At Aposentillo keep the ¾H only if you feed silage in the dry season (this herd did).",
+    "dairy": "For the plant's milk supply, farms with ½–¾H cows deliver more litres per cow per year; a supplier-genetics checklist is worth more than a price premium.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Facó 2008 (F1 heterosis +830 kg milk, −60 d interval) and López-Ordaz 2009 (Veracruz, more Holstein → more milk per day of interval).",
+    "Clashes slightly: here ¾H beat the F1 on interval — small group (77), one herd; Facó's 4,805 lactations favour F1/rotation as the safer bet."
+   ],
+   "quiz": [
+    {
+     "q": "In this herd, how much more milk per lactation did ¾H¼G cows give than ¼H¾G cows?",
+     "options": [
+      "≈+500 kg",
+      "≈+1,470 kg (+63%)",
+      "No difference"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Calving interval of pure Holstein vs ¾H¼G?",
+     "options": [
+      "458 vs 356 d",
+      "356 vs 458 d",
+      "Same, ~410 d"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Buying 20 milking cows for La Cruz, which band does this paper back?",
+     "options": [
+      "¾ Gyr for hardiness",
+      "½–¾ Holstein crosses",
+      "Pure Holstein"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Choose ½–¾ Holstein × Gyr cows instead of ¼H¾G (or pure Holstein) on pasture + dry-season silage",
+    "result": "+1,124 to +1,474 kg milk per 305-d lactation; calving interval 356–443 vs 439–458 d; first calving at 28–33 vs 42 months",
+    "cost": "Semen/cow choice only; ¾H cows need dry-season silage + concentrate (this herd fed it) — estimate",
+    "confidence": "medium-low — D, one herd, 10 years, groups not randomized (77 ¾H vs 936 ⅜H), ± values look like SD; direction agrees with larger studies"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "La Cruz: ½–¾H crosses fit (green grass, heat). Aposentillo: ½H (F1) safer unless silage is guaranteed Nov–May; skip ¾ Gyr cows for milk — keep them for beef/dual-purpose calves."
+   },
+   "evidence": "D",
+   "caveat": "The Skeptic: one supplemented herd, crosses not randomly assigned; ¾H beating F1 with only 77 records vs 936 ⅜H may be selection or year effects. On unsupplemented dry-season grass high-Holstein cows lose most.",
+   "transfer": "medium",
+   "trial": "3 years of calving dates + weekly litres per milking cow at La Cruz, grouped by fraction; litres per day of calving interval decides what to buy next."
+  },
+  {
+   "title": "Cambio de peso de toretes en pastoreo en el trópico: respuesta a suplementación con bloque multinutricional",
+   "authors": "Mijares-López H, Hernández-Mendo O, Mendoza-Martínez G, Vargas-Villamil L, Aranda-Ibáñez E",
+   "year": 2012,
+   "journal": "Universidad y Ciencia 28(1):39–49",
+   "lang": "es",
+   "url": "https://www.scielo.org.mx/pdf/uc/v28n1/v28n1a4.pdf",
+   "open_access": true,
+   "region": "Mexico – humid tropics (Cárdenas, Tabasco)",
+   "climate": "tropical humid (1,869 mm, 26.2 °C)",
+   "topic": "supplementation (multinutritional blocks on wet-season grass)",
+   "finding": "30 Bos taurus × indicus young bulls (360 kg, ~2 yr), 10/group, 90 d (Sep–Nov 2003), rotational African star grass (3 d in / 27 d rest), 4,100–6,800 kg DM/ha offered, CP 6.8%. Treatments: block (22% CP, 2% P) ad lib vs poultry litter + molasses supplement 2 kg/d vs grass + salt. Intake (Table 3): block 0.32 kg DM/d, supplement 1.56 kg DM/d; forage 10.5 / 11.9 / 14.5 kg DM/d. ADG (Table 4): 0.400 / 0.493 / 0.413 kg/d — no significant difference. Block cut forage intake ~28%. No costs.",
+   "simple": "With plenty of rainy-season grass, a protein block (0.32 kg/day eaten) gave 0.40 kg/day gain vs 0.41 for grass and salt only. Bulls just ate less grass. Zero extra kg — every peso on blocks was lost here.",
+   "analogy": "Like buying vitamins for a crew that is already well fed: they eat less lunch, but they don't work harder.",
+   "chart": {
+    "type": "bars",
+    "title": "Daily gain, 90 days, crossbred bulls on star grass (kg/day)",
+    "labels": [
+     "Block (0.32 kg/d)",
+     "Litter + molasses (2 kg/d)",
+     "Grass + salt only"
+    ],
+    "values": [
+     0.4,
+     0.493,
+     0.413
+    ],
+    "unit": "kg/day",
+    "highlight": 0,
+    "note": "Table 4, overall means; differences not significant"
+   },
+   "apply": {
+    "finca": "La Cruz in the rains: don't buy blocks or molasses for finishing bulls if grass is tall; spend on paddock rotation and minerals. Save blocks for Aposentillo's dry season when grass protein drops below ~7%.",
+    "dairy": "",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Bicalho 2014 (mineral only in rains = same gain, R$150/head saved) and Moriel 2017 Florida (summer supplement on green grass: no gain).",
+    "Contrasts with dry-season trials where low-protein forage responds to urea/protein (Foster 2018, Slanac 2007)."
+   ],
+   "quiz": [
+    {
+     "q": "Gain with block vs grass + salt only?",
+     "options": [
+      "0.40 vs 0.41 kg/day",
+      "0.60 vs 0.41 kg/day",
+      "0.40 vs 0.20 kg/day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the block do to grass intake?",
+     "options": [
+      "Raised it 20%",
+      "Cut it ~28% (10.5 vs 14.5 kg DM)",
+      "No change"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Rainy season, La Cruz, tall grass, finishing bulls — best spend?",
+     "options": [
+      "Protein blocks",
+      "Minerals + rotation, no block",
+      "Molasses 2 kg/day"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Multinutritional block (or 2 kg/d litter + molasses) for finishing bulls on abundant rainy-season grass",
+    "result": "0.400 / 0.493 vs 0.413 kg/day — no significant extra gain in 90 d; forage intake −28% with block",
+    "cost": "Block ~0.32 kg/head/day ≈ 29 kg/head per 90 d — all cost, no measured return (price not reported; estimate)",
+    "confidence": "medium-low — C, 10 animals/group, 90 d, one season; too small to detect <0.1 kg/d"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "La Cruz (wet, tall grass): skip blocks for bulls in the rains. Aposentillo dry season is a different case (forage protein collapses) — this paper does not answer it; test there."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: 10 bulls per group can't show a 0.08 kg/d gain (≈7 kg per bull) as significant — 'no difference' isn't proof of zero. It fits La Cruz in the rains, not Aposentillo's dry season.",
+   "transfer": "medium",
+   "trial": "Aposentillo Jan–Apr: 15 bulls with block vs 15 with salt-mineral only; weigh block weekly, weigh bulls 0/45/90 d; cost per extra kg."
+  },
+  {
+   "title": "Impact of shade in beef feedyards on performance, ear temperature, and heat stress measures",
+   "authors": "Winders TM, Melton BA, Boyd BM, Macken CN, Watson AK, MacDonald JC, Erickson GE",
+   "year": 2023,
+   "journal": "Journal of Animal Science 101:skad004",
+   "lang": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202550",
+   "open_access": true,
+   "region": "Cold-climate intensification – US Great Plains (eastern Nebraska)",
+   "climate": "temperate continental (hot summers)",
+   "topic": "heat stress & shade (feedlot)",
+   "finding": "Commercial feedyard, 2 summers (2017, 2018), ~3,390 British-cross steers (~375 kg), 5 shade vs 5 no-shade pens per year, ~163 days on feed. 70% shade cloth at 5.5 m, 3–4 m²/steer. ADG year 1 1.74 vs 1.76 kg/d (P=0.29); year 2 1.77 vs 1.83 kg/d (P=0.04); final BW +2 / +7 kg (ns). Panting score lower with shade (year 1 0.74 vs 0.55; year 2 0.98 vs 0.70; P<0.01). In a heat event intake 9.5 vs 10.1 kg/d (P<0.01). Ground temperature (year 1) 40.7 °C in the sun vs 26.2 °C under shade. No costs.",
+   "simple": "Shade cloth (3–4 m² per steer) in a feedlot: +0.02 to +0.06 kg/day gain and steers kept eating ~0.6 kg more feed in heat waves. Ground under shade 26 °C vs 41 °C. Small gain in Nebraska; welfare benefit clear.",
+   "analogy": "Like a roof over a worker in July: he doesn't get stronger, but he doesn't stop for breaks every hour.",
+   "chart": {
+    "type": "bars",
+    "title": "Feed intake during a heat event (kg DM/steer/day)",
+    "labels": [
+     "No shade",
+     "Shade (3–4 m²/steer)"
+    ],
+    "values": [
+     9.5,
+     10.1
+    ],
+    "unit": "kg DM/day",
+    "highlight": 1,
+    "note": "Table 2, year 1, heat event 2 (P<0.01)"
+   },
+   "apply": {
+    "finca": "If you pen steers at Aposentillo, 3–4 m² of shade per head is the dose that worked; on pasture, trees in each paddock do the same job. Brahman crosses gain less from it than British cattle.",
+    "dairy": "High-Holstein cows are the ones that lose intake in heat — shade the milking group first.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Barajas Cruz 2010 (Sinaloa pen roof: same gain, less feed per kg) — shade pays mostly through intake/efficiency, not huge ADG jumps.",
+    "Weaker than Rodrigues 2010 review (fans + spray on shade +2.3 kg milk) — dairy responds more than beef."
+   ],
+   "quiz": [
+    {
+     "q": "Best year ADG gain from shade?",
+     "options": [
+      "+0.06 kg/day (1.77 → 1.83)",
+      "+0.5 kg/day",
+      "None at all"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Shade per steer that was used?",
+     "options": [
+      "0.5 m²",
+      "3–4 m²",
+      "10 m²"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which animals on R's farms should get shade first?",
+     "options": [
+      "Brahman bulls on pasture",
+      "High-Holstein milking cows and penned steers",
+      "Weaned calves in the rains"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "70% shade cloth, 3–4 m² per steer, feedlot pens (summer)",
+    "result": "+0.02 to +0.06 kg/day ADG (+2 to +7 kg final BW, only year 2 significant); +0.6 kg/day intake in heat events; panting −26%",
+    "cost": "Not reported; estimate US$10–20/head of capacity for cloth + posts (estimate)",
+    "confidence": "medium — B, 2 years, ~3,390 steers, 5 pens/treatment/year; British cattle in temperate summer"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo penned steers and milking cows in Mar–May heat: shade likely helps more than in Nebraska, but Brahman crosses tolerate heat — measure. La Cruz: shade matters less than drainage/mud."
+   },
+   "evidence": "B",
+   "caveat": "The Skeptic: wrong breed and system — heat-sensitive British steers densely penned on a hot ration. Brahman crosses on pasture with trees may gain nothing; dairy crosses are where it may pay.",
+   "transfer": "low",
+   "trial": "Next penned batch at Aposentillo: half pens with 3–4 m²/head shade cloth; feed offered/refused daily + weigh 0/60 d."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, misma finca, mismo pasto: vacas ¾ Holstein–¼ Gyr dieron 3.823 kg de leche por lactancia vs 2.349 kg las ¾ Gyr (+63%) y parieron 3 meses antes — la Holstein pura perdió frente a la F1. Además: un bloque proteico para toretes en pasto alto de lluvias dio cero ganancia extra (0,40 vs 0,41 kg/día) en Tabasco, y la sombra en corral sumó solo +0,06 kg/día en Nebraska — guarda la plata para genética.",
+   "prep": [
+    {
+     "topic": "Sudáfrica (6) — suplementación con fósforo de vacas de carne en veld pobre en P: % de parición y peso al destete (EN), pendiente",
+     "why": "El fósforo es el mineral que más falta en suelos tropicales; una respuesta medida en parición es un número de alto retorno. Se pasa a mañana porque hoy ya hubo un paper de suplementación.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): tesis UP 2263/27405; SAJAS (AJOL) 44323.",
+     "next": "Guardar g P/vaca/día, % parición con vs sin, kg destetados, costo del mineral/vaca/año."
+    },
+    {
+     "topic": "Texas (5) — pastoreo rotacional vs continuo: ganancia por novillo y por hectárea (EN)",
+     "why": "El sistema de pastoreo decide los kg/ha en La Cruz; Texas es una región poco cubierta y Overton hace ensayos con pastos tropicales.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): informe Overton TAMU 2015; JRM 4414.",
+     "next": "Guardar GDP, kg/ha, carga, costo de cercas/agua."
+    },
+    {
+     "topic": "Agua (Brasil, PT) — agua limpia en bebedero vs agua sucia: ganancia o consumo (PT)",
+     "why": "El agua está poco cubierta (6 líneas) y Aposentillo depende de lagunas en la seca.",
+     "found": "Candidatos encontrados por búsqueda (sin abrir): Embrapa Alice 1152766; tesis UFV.",
+     "next": "Guardar L/animal/día, GDP limpia vs sucia, costo de bebedero/bomba."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "Un hato lechero comercial, 1993–2002, 1.456 lactancias (1.010 para intervalo, 370 para edad al primer parto; pasto Brachiaria/Andropogon; ensilaje de maíz + concentrado en seca; 2 ordeños). Medias (Tabla 2) Holstein / ¾H¼G / ½H½G / ⅜H⅝G / ¼H¾G: leche 305 d 3.049 / 3.823 / 3.473 / 2.760 / 2.349 kg; leche/día 8,8 / 12,6 / 11,5 / 9,5 / 7,9 kg; intervalo entre partos 458 / 356 / 443 / 412 / 439 d; edad al primer parto 1.069 / 844 / 1.003 / 1.240 / 1.279 d. El grupo genético fue significativo en todo (Tabla 1). La Holstein pura perdió frente a ¾ y ½, probablemente por calor y alimentación. Sin economía.",
+     "simple": "Misma finca, mismo pasto: vacas ¾ Holstein–¼ Gyr dieron 3.823 kg por lactancia vs 2.349 kg las ¼ Holstein–¾ Gyr (+63%), parieron 3 meses antes y 7 meses más jóvenes. La Holstein pura rindió menos que la F1. Leche por día de intervalo ≈10,7 vs 5,4 kg (calculado).",
+     "analogy": "Como una camioneta con motor de gasolina y chasis de diésel: la mezcla correcta trabaja más que cualquiera de las puras en camino malo.",
+     "chart": {
+      "title": "Leche por día de intervalo entre partos según grupo genético (kg, calculado = leche 305 d ÷ intervalo)",
+      "labels": [
+       "Holstein",
+       "¾H ¼Gyr",
+       "½H ½Gyr (F1)",
+       "⅜H ⅝Gyr",
+       "¼H ¾Gyr"
+      ]
+     },
+     "apply": {
+      "finca": "Al comprar o cruzar vacas de ordeño, apunta a la franja ½–¾ Holstein; evita vacas muy Gyr (¾ cebú) para leche y la Holstein pura en pasto. En Aposentillo la ¾H solo si das ensilaje en seca (este hato lo daba).",
+      "dairy": "Para el acopio de la planta, fincas con vacas ½–¾H entregan más litros por vaca al año; una lista de genética de proveedores vale más que un sobreprecio.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Facó 2008 (heterosis F1 +830 kg de leche, −60 d de intervalo) y López-Ordaz 2009 (Veracruz, más Holstein → más leche por día de intervalo).",
+      "Choca un poco: aquí la ¾H le ganó a la F1 en intervalo — grupo pequeño (77), un solo hato; las 4.805 lactancias de Facó favorecen F1/rotación como apuesta más segura."
+     ],
+     "quiz": [
+      {
+       "q": "En este hato, ¿cuánta más leche por lactancia dieron las ¾H¼G que las ¼H¾G?",
+       "options": [
+        "≈+500 kg",
+        "≈+1.470 kg (+63%)",
+        "Ninguna diferencia"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Intervalo entre partos de Holstein pura vs ¾H¼G?",
+       "options": [
+        "458 vs 356 d",
+        "356 vs 458 d",
+        "Igual, ~410 d"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Comprando 20 vacas de ordeño para La Cruz, ¿qué franja respalda este paper?",
+       "options": [
+        "¾ Gyr por rusticidad",
+        "Cruces ½–¾ Holstein",
+        "Holstein pura"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Elegir vacas ½–¾ Holstein × Gyr en vez de ¼H¾G (o Holstein pura) en pasto + ensilaje en seca",
+      "result": "+1.124 a +1.474 kg de leche por lactancia de 305 d; intervalo 356–443 vs 439–458 d; primer parto a 28–33 vs 42 meses",
+      "cost": "Solo elección de semen/vaca; las ¾H necesitan ensilaje + concentrado en seca (este hato lo daba) — estimado",
+      "confidence": "media-baja — D, un hato, 10 años, grupos no al azar (77 ¾H vs 936 ⅜H), los ± parecen DE; la dirección coincide con estudios más grandes"
+     },
+     "nicaragua": {
+      "why": "La Cruz: cruces ½–¾H sirven (pasto verde, calor). Aposentillo: ½H (F1) más segura salvo que tengas ensilaje garantizado nov–may; no uses vacas ¾ Gyr para leche — déjalas para terneros de carne/doble propósito."
+     }
+    },
+    {
+     "finding": "30 toretes Bos taurus × indicus (360 kg, ~2 años), 10/grupo, 90 d (sep–nov 2003), estrella africana en rotación (3 d dentro / 27 d descanso), 4.100–6.800 kg MS/ha ofrecidos, PC 6,8%. Tratamientos: bloque (22% PC, 2% P) a libre acceso vs pollinaza + melaza 2 kg/d vs pasto + sal. Consumo (Tabla 3): bloque 0,32 kg MS/d, suplemento 1,56 kg MS/d; forraje 10,5 / 11,9 / 14,5 kg MS/d. GDP (Tabla 4): 0,400 / 0,493 / 0,413 kg/d — sin diferencia significativa. El bloque redujo el consumo de pasto ~28%. Sin costos.",
+     "simple": "Con mucho pasto de lluvias, un bloque proteico (0,32 kg/día consumidos) dio 0,40 kg/día de ganancia vs 0,41 con solo pasto y sal. Los toretes simplemente comieron menos pasto. Cero kilos extra — cada córdoba en bloques se perdió aquí.",
+     "analogy": "Como comprar vitaminas para una cuadrilla que ya come bien: almuerzan menos, pero no trabajan más.",
+     "chart": {
+      "title": "Ganancia diaria, 90 días, toretes cruzados en estrella (kg/día)",
+      "labels": [
+       "Bloque (0,32 kg/d)",
+       "Pollinaza + melaza (2 kg/d)",
+       "Solo pasto + sal"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz en lluvias: no compres bloques ni melaza para toretes de engorde si el pasto está alto; invierte en rotación de potreros y minerales. Guarda los bloques para la seca de Aposentillo, cuando la proteína del pasto baja de ~7%.",
+      "dairy": "",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Bicalho 2014 (solo mineral en lluvias = misma ganancia, R$150/cabeza ahorrados) y Moriel 2017 Florida (suplemento de verano en pasto verde: sin ganancia).",
+      "Contrasta con ensayos de seca donde el forraje pobre en proteína responde a urea/proteína (Foster 2018, Slanac 2007)."
+     ],
+     "quiz": [
+      {
+       "q": "¿Ganancia con bloque vs solo pasto + sal?",
+       "options": [
+        "0,40 vs 0,41 kg/día",
+        "0,60 vs 0,41 kg/día",
+        "0,40 vs 0,20 kg/día"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué le hizo el bloque al consumo de pasto?",
+       "options": [
+        "Lo subió 20%",
+        "Lo bajó ~28% (10,5 vs 14,5 kg MS)",
+        "Sin cambio"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Lluvias, La Cruz, pasto alto, toretes de engorde — ¿mejor gasto?",
+       "options": [
+        "Bloques proteicos",
+        "Minerales + rotación, sin bloque",
+        "Melaza 2 kg/día"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Bloque multinutricional (o 2 kg/d de pollinaza + melaza) para toretes de engorde en pasto abundante de lluvias",
+      "result": "0,400 / 0,493 vs 0,413 kg/día — sin ganancia extra significativa en 90 d; consumo de forraje −28% con bloque",
+      "cost": "Bloque ~0,32 kg/cabeza/día ≈ 29 kg/cabeza en 90 d — todo costo, sin retorno medido (precio no reportado; estimado)",
+      "confidence": "media-baja — C, 10 animales/grupo, 90 d, una temporada; muy pequeño para detectar <0,1 kg/d"
+     },
+     "nicaragua": {
+      "why": "La Cruz (húmeda, pasto alto): no uses bloques para toretes en lluvias. La seca de Aposentillo es otro caso (la proteína del pasto se cae) — este paper no lo responde; pruébalo allí."
+     }
+    },
+    {
+     "finding": "Corral de engorde comercial, 2 veranos (2017, 2018), ~3.390 novillos cruza británica (~375 kg), 5 corrales con sombra vs 5 sin sombra por año, ~163 días de engorde. Malla 70% a 5,5 m, 3–4 m²/novillo. GDP año 1 1,74 vs 1,76 kg/d (P=0,29); año 2 1,77 vs 1,83 kg/d (P=0,04); peso final +2 / +7 kg (ns). Puntaje de jadeo menor con sombra (año 1 0,74 vs 0,55; año 2 0,98 vs 0,70; P<0,01). En un golpe de calor el consumo fue 9,5 vs 10,1 kg/d (P<0,01). Suelo (año 1) a 40,7 °C al sol vs 26,2 °C bajo sombra. Sin costos.",
+     "simple": "Malla de sombra (3–4 m² por novillo) en corral: +0,02 a +0,06 kg/día de ganancia y los novillos siguieron comiendo ~0,6 kg más en olas de calor. Suelo bajo sombra 26 °C vs 41 °C. Ganancia chica en Nebraska; el bienestar mejora claro.",
+     "analogy": "Como un techo sobre un trabajador en julio: no se pone más fuerte, pero no para a descansar cada hora.",
+     "chart": {
+      "title": "Consumo durante un golpe de calor (kg MS/novillo/día)",
+      "labels": [
+       "Sin sombra",
+       "Sombra (3–4 m²/novillo)"
+      ]
+     },
+     "apply": {
+      "finca": "Si encierras novillos en Aposentillo, 3–4 m² de sombra por cabeza es la dosis que funcionó; en pasto, árboles en cada potrero hacen el mismo trabajo. Los cruces Brahman ganan menos con esto que el ganado británico.",
+      "dairy": "Las vacas muy Holstein son las que dejan de comer con calor — da sombra primero al grupo de ordeño.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Barajas Cruz 2010 (techo en corral en Sinaloa: misma ganancia, menos alimento por kg) — la sombra paga sobre todo por consumo/eficiencia, no por saltos grandes de GDP.",
+      "Más débil que la revisión de Rodrigues 2010 (ventiladores + aspersión con sombra +2,3 kg de leche) — la lechería responde más que la carne."
+     ],
+     "quiz": [
+      {
+       "q": "¿Mejor ganancia de GDP por la sombra en un año?",
+       "options": [
+        "+0,06 kg/día (1,77 → 1,83)",
+        "+0,5 kg/día",
+        "Ninguna"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Sombra por novillo que se usó?",
+       "options": [
+        "0,5 m²",
+        "3–4 m²",
+        "10 m²"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué animales de tus fincas deberían recibir sombra primero?",
+       "options": [
+        "Toros Brahman en pasto",
+        "Vacas de ordeño muy Holstein y novillos encerrados",
+        "Terneros destetados en lluvias"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Malla de sombra 70%, 3–4 m² por novillo, corrales de engorde (verano)",
+      "result": "+0,02 a +0,06 kg/día de GDP (+2 a +7 kg de peso final, solo el año 2 significativo); +0,6 kg/día de consumo en golpes de calor; jadeo −26%",
+      "cost": "No reportado; estimado US$10–20/cabeza de capacidad en malla + postes (estimado)",
+      "confidence": "media — B, 2 años, ~3.390 novillos, 5 corrales/tratamiento/año; ganado británico en verano templado"
+     },
+     "nicaragua": {
+      "why": "Novillos encerrados y vacas de ordeño en Aposentillo en el calor de mar–may: la sombra probablemente ayuda más que en Nebraska, pero los cruces Brahman toleran el calor — mídelo. La Cruz: importa menos la sombra que el drenaje/barro."
+     }
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, mesma fazenda, mesmo pasto: vacas ¾ Holandês–¼ Gir deram 3.823 kg de leite por lactação vs 2.349 kg das ¾ Gir (+63%) e pariram 3 meses antes — a Holandesa pura perdeu para a F1. Além disso: um bloco proteico para garrotes em pasto alto das águas deu zero ganho extra (0,40 vs 0,41 kg/dia) em Tabasco, e a sombra no confinamento somou só +0,06 kg/dia em Nebraska — guarde o dinheiro para genética.",
+   "prep": [
+    {
+     "topic": "África do Sul (6) — suplementação de fósforo de vacas de corte em pastagem pobre em P: taxa de parição e peso à desmama (EN), adiado",
+     "why": "O fósforo é o mineral que mais falta em solos tropicais; uma resposta medida em parição é um número de alto retorno. Adiado porque hoje já houve um paper de suplementação.",
+     "found": "Candidatos encontrados por busca (não abertos): tese UP 2263/27405; SAJAS (AJOL) 44323.",
+     "next": "Guardar g P/vaca/dia, % parição com vs sem, kg desmamados, custo do mineral/vaca/ano."
+    },
+    {
+     "topic": "Texas (5) — pastejo rotacionado vs contínuo: ganho por novilho e por hectare (EN)",
+     "why": "O sistema de pastejo decide os kg/ha em La Cruz; Texas é região pouco coberta e Overton faz ensaios com capins tropicais.",
+     "found": "Candidatos encontrados por busca (não abertos): relatório Overton TAMU 2015; JRM 4414.",
+     "next": "Guardar GMD, kg/ha, lotação, custo de cerca/água."
+    },
+    {
+     "topic": "Água (Brasil, PT) — água limpa no bebedouro vs água suja: ganho ou consumo (PT)",
+     "why": "Água está pouco coberta (6 linhas) e Aposentillo depende de lagoas na seca.",
+     "found": "Candidatos encontrados por busca (não abertos): Embrapa Alice 1152766; tese UFV.",
+     "next": "Guardar L/animal/dia, GMD limpa vs suja, custo de bebedouro/bomba."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "Um rebanho leiteiro comercial, 1993–2002, 1.456 lactações (1.010 para intervalo, 370 para idade ao primeiro parto; pasto de Brachiaria/Andropogon; silagem de milho + concentrado na seca; 2 ordenhas). Médias (Tabela 2) Holandês / ¾H¼G / ½H½G / ⅜H⅝G / ¼H¾G: leite 305 d 3.049 / 3.823 / 3.473 / 2.760 / 2.349 kg; leite/dia 8,8 / 12,6 / 11,5 / 9,5 / 7,9 kg; intervalo de partos 458 / 356 / 443 / 412 / 439 d; idade ao primeiro parto 1.069 / 844 / 1.003 / 1.240 / 1.279 d. Grupo genético significativo em tudo (Tabela 1). A Holandesa pura perdeu para ¾ e ½, provavelmente por calor e alimentação. Sem economia.",
+     "simple": "Mesma fazenda, mesmo pasto: vacas ¾ Holandês–¼ Gir deram 3.823 kg por lactação vs 2.349 kg das ¼ Holandês–¾ Gir (+63%), pariram 3 meses antes e 7 meses mais jovens. A Holandesa pura rendeu menos que a F1. Leite por dia de intervalo ≈10,7 vs 5,4 kg (calculado).",
+     "analogy": "Como uma caminhonete com motor a gasolina e chassi de diesel: a mistura certa trabalha mais que qualquer uma das puras em estrada ruim.",
+     "chart": {
+      "title": "Leite por dia de intervalo de partos por grupo genético (kg, calculado = leite 305 d ÷ intervalo)",
+      "labels": [
+       "Holandês",
+       "¾H ¼Gir",
+       "½H ½Gir (F1)",
+       "⅜H ⅝Gir",
+       "¼H ¾Gir"
+      ]
+     },
+     "apply": {
+      "finca": "Ao comprar ou cruzar vacas de leite, mire na faixa ½–¾ Holandês; evite vacas muito Gir (¾ zebu) para leite e a Holandesa pura a pasto. Em Aposentillo, a ¾H só se você der silagem na seca (este rebanho dava).",
+      "dairy": "Para a captação da planta, fazendas com vacas ½–¾H entregam mais litros por vaca ao ano; um checklist de genética dos fornecedores vale mais que um prêmio no preço.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Facó 2008 (heterose F1 +830 kg de leite, −60 d de intervalo) e López-Ordaz 2009 (Veracruz, mais Holandês → mais leite por dia de intervalo).",
+      "Choca um pouco: aqui a ¾H ganhou da F1 no intervalo — grupo pequeno (77), um só rebanho; as 4.805 lactações de Facó favorecem F1/rotação como aposta mais segura."
+     ],
+     "quiz": [
+      {
+       "q": "Neste rebanho, quanto mais leite por lactação deram as ¾H¼G que as ¼H¾G?",
+       "options": [
+        "≈+500 kg",
+        "≈+1.470 kg (+63%)",
+        "Nenhuma diferença"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Intervalo de partos da Holandesa pura vs ¾H¼G?",
+       "options": [
+        "458 vs 356 d",
+        "356 vs 458 d",
+        "Igual, ~410 d"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Comprando 20 vacas de leite para La Cruz, qual faixa este paper apoia?",
+       "options": [
+        "¾ Gir pela rusticidade",
+        "Cruzas ½–¾ Holandês",
+        "Holandesa pura"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Escolher vacas ½–¾ Holandês × Gir em vez de ¼H¾G (ou Holandesa pura) a pasto + silagem na seca",
+      "result": "+1.124 a +1.474 kg de leite por lactação de 305 d; intervalo 356–443 vs 439–458 d; primeiro parto aos 28–33 vs 42 meses",
+      "cost": "Só escolha de sêmen/vaca; as ¾H precisam de silagem + concentrado na seca (este rebanho dava) — estimativa",
+      "confidence": "média-baixa — D, um rebanho, 10 anos, grupos não aleatorizados (77 ¾H vs 936 ⅜H), os ± parecem DP; a direção concorda com estudos maiores"
+     },
+     "nicaragua": {
+      "why": "La Cruz: cruzas ½–¾H servem (pasto verde, calor). Aposentillo: ½H (F1) mais segura, a não ser que a silagem esteja garantida nov–mai; não use vacas ¾ Gir para leite — deixe para bezerros de corte/dupla aptidão."
+     }
+    },
+    {
+     "finding": "30 garrotes Bos taurus × indicus (360 kg, ~2 anos), 10/grupo, 90 d (set–nov 2003), estrela-africana em rotação (3 d dentro / 27 d descanso), 4.100–6.800 kg MS/ha ofertados, PB 6,8%. Tratamentos: bloco (22% PB, 2% P) à vontade vs cama de frango + melaço 2 kg/d vs pasto + sal. Consumo (Tabela 3): bloco 0,32 kg MS/d, suplemento 1,56 kg MS/d; forragem 10,5 / 11,9 / 14,5 kg MS/d. GMD (Tabela 4): 0,400 / 0,493 / 0,413 kg/d — sem diferença significativa. O bloco reduziu o consumo de pasto ~28%. Sem custos.",
+     "simple": "Com muito pasto das águas, um bloco proteico (0,32 kg/dia consumidos) deu 0,40 kg/dia de ganho vs 0,41 só com pasto e sal. Os garrotes apenas comeram menos pasto. Zero quilo extra — cada real em bloco foi perdido aqui.",
+     "analogy": "Como comprar vitamina para uma turma que já come bem: almoçam menos, mas não trabalham mais.",
+     "chart": {
+      "title": "Ganho diário, 90 dias, garrotes cruzados em estrela (kg/dia)",
+      "labels": [
+       "Bloco (0,32 kg/d)",
+       "Cama de frango + melaço (2 kg/d)",
+       "Só pasto + sal"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz nas águas: não compre bloco nem melaço para garrotes de engorda se o pasto está alto; invista em rotação de piquetes e minerais. Guarde os blocos para a seca de Aposentillo, quando a proteína do pasto cai abaixo de ~7%.",
+      "dairy": "",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Bicalho 2014 (só mineral nas águas = mesmo ganho, R$150/cabeça economizados) e Moriel 2017 Flórida (suplemento de verão em pasto verde: sem ganho).",
+      "Contrasta com ensaios de seca onde a forragem pobre em proteína responde a ureia/proteína (Foster 2018, Slanac 2007)."
+     ],
+     "quiz": [
+      {
+       "q": "Ganho com bloco vs só pasto + sal?",
+       "options": [
+        "0,40 vs 0,41 kg/dia",
+        "0,60 vs 0,41 kg/dia",
+        "0,40 vs 0,20 kg/dia"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que o bloco fez com o consumo de pasto?",
+       "options": [
+        "Subiu 20%",
+        "Baixou ~28% (10,5 vs 14,5 kg MS)",
+        "Sem mudança"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Águas, La Cruz, pasto alto, garrotes de engorda — melhor gasto?",
+       "options": [
+        "Blocos proteicos",
+        "Minerais + rotação, sem bloco",
+        "Melaço 2 kg/dia"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Bloco multinutricional (ou 2 kg/d de cama de frango + melaço) para garrotes de engorda em pasto abundante das águas",
+      "result": "0,400 / 0,493 vs 0,413 kg/dia — sem ganho extra significativo em 90 d; consumo de forragem −28% com bloco",
+      "cost": "Bloco ~0,32 kg/cabeça/dia ≈ 29 kg/cabeça em 90 d — só custo, sem retorno medido (preço não informado; estimativa)",
+      "confidence": "média-baixa — C, 10 animais/grupo, 90 d, uma estação; pequeno demais para detectar <0,1 kg/d"
+     },
+     "nicaragua": {
+      "why": "La Cruz (úmida, pasto alto): não use bloco para garrotes nas águas. A seca de Aposentillo é outro caso (a proteína do pasto despenca) — este paper não responde; teste lá."
+     }
+    },
+    {
+     "finding": "Confinamento comercial, 2 verões (2017, 2018), ~3.390 novilhos cruza britânica (~375 kg), 5 baias com sombra vs 5 sem sombra por ano, ~163 dias de cocho. Tela 70% a 5,5 m, 3–4 m²/novilho. GMD ano 1 1,74 vs 1,76 kg/d (P=0,29); ano 2 1,77 vs 1,83 kg/d (P=0,04); peso final +2 / +7 kg (ns). Escore de ofegação menor com sombra (ano 1 0,74 vs 0,55; ano 2 0,98 vs 0,70; P<0,01). Numa onda de calor o consumo foi 9,5 vs 10,1 kg/d (P<0,01). Solo (ano 1) a 40,7 °C ao sol vs 26,2 °C na sombra. Sem custos.",
+     "simple": "Tela de sombra (3–4 m² por novilho) no confinamento: +0,02 a +0,06 kg/dia de ganho e os novilhos continuaram comendo ~0,6 kg a mais nas ondas de calor. Solo na sombra 26 °C vs 41 °C. Ganho pequeno em Nebraska; bem-estar melhora claramente.",
+     "analogy": "Como um telhado sobre um trabalhador em julho: ele não fica mais forte, mas não para para descansar a cada hora.",
+     "chart": {
+      "title": "Consumo durante uma onda de calor (kg MS/novilho/dia)",
+      "labels": [
+       "Sem sombra",
+       "Sombra (3–4 m²/novilho)"
+      ]
+     },
+     "apply": {
+      "finca": "Se você confinar novilhos em Aposentillo, 3–4 m² de sombra por cabeça é a dose que funcionou; no pasto, árvores em cada piquete fazem o mesmo. Cruzas Brahman ganham menos com isso que o gado britânico.",
+      "dairy": "Vacas muito Holandesas são as que param de comer no calor — dê sombra primeiro ao lote em lactação.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Barajas Cruz 2010 (telhado na baia em Sinaloa: mesmo ganho, menos ração por kg) — a sombra paga sobretudo por consumo/eficiência, não por grandes saltos de GMD.",
+      "Mais fraco que a revisão de Rodrigues 2010 (ventiladores + aspersão com sombra +2,3 kg de leite) — o leite responde mais que o corte."
+     ],
+     "quiz": [
+      {
+       "q": "Melhor ganho de GMD com sombra em um ano?",
+       "options": [
+        "+0,06 kg/dia (1,77 → 1,83)",
+        "+0,5 kg/dia",
+        "Nenhum"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Sombra por novilho usada?",
+       "options": [
+        "0,5 m²",
+        "3–4 m²",
+        "10 m²"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Quais animais das suas fazendas devem receber sombra primeiro?",
+       "options": [
+        "Touros Brahman no pasto",
+        "Vacas em lactação muito Holandesas e novilhos confinados",
+        "Bezerros desmamados nas águas"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Tela de sombra 70%, 3–4 m² por novilho, baias de confinamento (verão)",
+      "result": "+0,02 a +0,06 kg/dia de GMD (+2 a +7 kg de peso final, só o ano 2 significativo); +0,6 kg/dia de consumo nas ondas de calor; ofegação −26%",
+      "cost": "Não informado; estimativa US$10–20/cabeça de capacidade em tela + postes (estimativa)",
+      "confidence": "média — B, 2 anos, ~3.390 novilhos, 5 baias/tratamento/ano; gado britânico em verão temperado"
+     },
+     "nicaragua": {
+      "why": "Novilhos confinados e vacas em lactação em Aposentillo no calor de mar–mai: a sombra provavelmente ajuda mais que em Nebraska, mas cruzas Brahman toleram calor — meça. La Cruz: importa menos a sombra que a drenagem/barro."
+     }
+    }
+   ]
+  }
+ }
+}
