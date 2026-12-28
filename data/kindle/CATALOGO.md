@@ -244,7 +244,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 ## Sila Carneiro da Silva (100)
 
 1. [Avanços na pesquisa com plantas forrageiras tropicais em pastagens: características morfofisiológicas e manejo do pastejo](<https://www.scielo.br/j/rbz/a/twHK6R3x5bRshsmwHQsgykp/?lang=pt&format=pdf>) · 2007 · pt · 399 citas
-2. [Ecophysiology of C4 Forage Grasses—Understanding Plant Growth for Optimising Their Use and Management](<https://www.mdpi.com/2077-0472/5/3/598/pdf?version=1438167577>) · 2015 · en · 320 citas
+2. ✅ [Ecophysiology of C4 Forage Grasses—Understanding Plant Growth for Optimising Their Use and Management](<https://www.mdpi.com/2077-0472/5/3/598/pdf?version=1438167577>) · 2015 · en · 320 citas
 3. [Compensação tamanho/densidade populacional de perfilhos em pastos de capim-marandu](<https://www.scielo.br/j/rbz/a/JxnxKnLTPfPYvBvWdxhvRfG/?lang=pt&format=pdf>) · 2008 · pt · 261 citas
 4. [Estrutura do dossel e acúmulo de forragem de Brachiaria brizantha cultivar Xaraés em resposta a estratégias de pastejo](<https://www.scielo.br/j/pab/a/ND8tGBhLwm9hFdMbwxdpjCc/?lang=pt&format=pdf>) · 2007 · pt · 213 citas
 5. [Sward structural characteristics and herbage accumulation of Panicum maximum cv. Mombaça subjected to rotational stocking managements](<https://www.scielo.br/j/sa/a/ryCmZVcp9fdPPzkzcgTMb7P/?lang=en&format=pdf>) · 2009 · en · 190 citas
@@ -346,7 +346,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 ## José C. B. Dubeux (100)
 
-1. [Adubação mineral no crescimento e composição mineral da palma forrageira –Clone IPA-201](<http://www.agraria.pro.br/ojs32/index.php/RBCA/article/download/v5i1a591/1223>) · 2010 · pt · 134 citas
+1. ✅ [Adubação mineral no crescimento e composição mineral da palma forrageira –Clone IPA-201](<http://www.agraria.pro.br/ojs32/index.php/RBCA/article/download/v5i1a591/1223>) · 2010 · pt · 134 citas
 2. [Tree legumes: an underexploited resource in warm-climate silvopastures](<https://www.scielo.br/pdf/rbz/v46n8/1806-9290-rbz-46-08-0689.pdf>) · 2017 · en · 83 citas
 3. [Enhancing the Sustainability of Temperate Pasture Systems through More Diverse Swards](<https://www.mdpi.com/2073-4395/11/10/1912/pdf?version=1632820705>) · 2021 · en · 80 citas
 4. [Deep soil organic carbon: A review](<https://www.cabidigitallibrary.org/doi/pdf/10.1079/cabireviews.2024.0024>) · 2024 · en · 49 citas
@@ -450,7 +450,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 ## Enrique Murgueitio (30)
 
 1. [Sustainable, efficient livestock production with high biodiversity and good welfare for animals](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3790492/pdf/rspb20132025.pdf>) · 2013 · en · 442 citas
-2. [Feeding ruminants using Tithonia diversifolia as forage](<https://medcraveonline.com/JDVAR/JDVAR-05-00146.pdf>) · 2017 · en · 44 citas
+2. ✅ [Feeding ruminants using Tithonia diversifolia as forage](<https://medcraveonline.com/JDVAR/JDVAR-05-00146.pdf>) · 2017 · en · 44 citas
 3. [Incentivos para los sistemas silvopastoriles en América Latina](<https://www.redalyc.org/pdf/837/83712269002.pdf>) · 2009 · es · 44 citas
 4. [Influence of silvopastoral systems on bird diversity in La Vieja watershed, Colombia.](<http://hdl.handle.net/11554/6403>) · 2009 · es · 26 citas
 5. [La investigación participativa en Bienestar y Comportamiento animal en el trópico de América: oportunidades para nuevo conocimiento aplicado](<https://revistas.udea.edu.co/index.php/rccp/article/download/324692/20782037>) · 2011 · es · 22 citas
@@ -486,7 +486,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 2. [Invited review: Heat stress effects during late gestation on dry cows and their calves](<https://www.journalofdairyscience.org/article/S0022030213003342/pdf>) · 2013 · en · 448 citas
 3. [Effect of late-gestation maternal heat stress on growth and immune function of dairy calves](<https://www.journalofdairyscience.org/article/S0022030212007126/pdf>) · 2012 · en · 379 citas
 4. [Effect of heat stress during the dry period on mammary gland development](<https://www.journalofdairyscience.org/article/S002203021100631X/pdf>) · 2011 · en · 259 citas
-5. [Heat Stress Impacts Immune Status in Cows Across the Life Cycle](<https://www.frontiersin.org/articles/10.3389/fvets.2020.00116/pdf>) · 2020 · en · 242 citas
+5. ✅ [Heat Stress Impacts Immune Status in Cows Across the Life Cycle](<https://www.frontiersin.org/articles/10.3389/fvets.2020.00116/pdf>) · 2020 · en · 242 citas
 6. [Heat stress abatement during the dry period influences metabolic gene expression and improves immune status in the transition period of dairy cows](<https://www.journalofdairyscience.org/article/S0022030210006776/pdf>) · 2010 · en · 236 citas
 7. [In utero heat stress decreases calf survival and performance through the first lactation](<https://www.journalofdairyscience.org/article/S002203021630529X/pdf>) · 2016 · en · 219 citas
 8. [Heat-stress abatement during the dry period: Does cooling improve transition into lactation?](<https://www.journalofdairyscience.org/article/S0022030209713165/pdf>) · 2009 · en · 216 citas
@@ -586,7 +586,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 ## Sebastião de Campos Valadares Filho (100)
 
 1. [On the estimation of non-fibrous carbohydrates in feeds and diets](<https://www.scielo.br/j/abmvz/a/vqhsKCf5B7mGx7t6YJ77FjP/?lang=en&format=pdf>) · 2010 · pt · 430 citas
-2. [Rumen dynamics of neutral detergent fiber in cattle fed low-quality tropical forage and supplemented with nitrogenous compounds](<https://www.scielo.br/j/rbz/a/vPBXxYj6ZvTrKsZGtDhLQzB/?lang=en&format=pdf>) · 2009 · en · 164 citas
+2. ✅ [Rumen dynamics of neutral detergent fiber in cattle fed low-quality tropical forage and supplemented with nitrogenous compounds](<https://www.scielo.br/j/rbz/a/vPBXxYj6ZvTrKsZGtDhLQzB/?lang=en&format=pdf>) · 2009 · en · 164 citas
 3. [Nutrient Requirements of Zebu and Crossbred Cattle - BR-CORTE](<https://doi.org/10.5935/978-85-8179-111-1.2016b002>) · 2016 · en · 119 citas
 4. [Effect of Replacing Alfalfa Silage with High Moisture Corn on Nutrient Utilization and Milk Production](<https://doi.org/10.3168/jds.s0022-0302(00)74861-2>) · 2000 · en · 119 citas
 5. [Influência da monensina no consumo e na fermentação ruminal em bovinos recebendo dietas com teores baixo e alto de proteína](<https://www.scielo.br/j/rbz/a/s4VnQwjHbYd7W9mJwCHYr7c/?lang=pt&format=pdf>) · 2005 · pt · 55 citas
