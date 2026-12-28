@@ -1,0 +1,628 @@
+{
+ "id": "2026-12-28",
+ "date": "2026-12-28",
+ "week": 5,
+ "theme": "Lot layout & house form",
+ "title": "Kill the McMansion on paper: one rectangle, one hip roof, zero foam — and spend the savings on the door and the corredor",
+ "hook": "Hey Ricardo, the same floor area drawn as a jagged plan cost 4–12% more per m² in a cost study, and FEMA rates cornices, parapets and decoration a high life-safety hazard in moderate shaking — ornament is money that can fall on your door. Recap from Week 4: one hip roof per box, zero valleys. Delete the ornament; buy a real door.",
+ "hotspots": [
+  "lot-layout",
+  "roof-frame",
+  "seismic"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "Every jog in the plan is money in the wall",
+   "text": "The numbers:\n• Ibrahim 2007 priced one villa of fixed floor area in several shapes. Long and thin (perimeter/area 0.80 vs 0.70): +3.4% per m². An irregular plan with 9% more perimeter: almost +4%. A very irregular plan (perimeter +57%): about +12%. A 5 × 60 m strip: about +20%. His conclusion: 'The simpler the building plan shape, the lower the cost per unit' of floor. One 600 m² building, one cost database — treat it as a direction, not a law.\n• Your own math: a 96 m² house as an 8 × 12 m rectangle has 40 m of wall. Same 96 m² as an 8 × 10 box with two 2 × 4 m bump-outs: 44 m of wall (+10%) and 8 extra corners. At 2.6 m high that is ~10 m² more wall ≈ 130 more blocks ≈ C$4,200 in block alone (own math, block C$32 from COSTS.md, 12.5 blocks/m² assumed for 40 × 20 cm block) — before the extra columns every confined-masonry corner needs.\n• Size: US new houses went from ~100 m² (1950) to ~200 m² (1997) while families shrank; area per person roughly tripled (BuildingGreen; Wilson & Boehland 2005). NAHB estimated a 5,000 ft² house uses about 3× the material of a 2,085 ft² one while only 2.4× larger. And a small house built to moderate standards beat a big house built to high standards on heating and cooling energy (Wilson & Boehland abstract).\n\nLesson: size and shape are the two biggest cost levers you control with a pencil. Both are free to change before the first block.",
+   "sources": [
+    {
+     "t": "Ibrahim 2007 — Effect of Changes in Layout Shape on Unit Construction Cost of Residential Buildings (Samaru J. Inf. Studies 7(1))",
+     "u": "https://core.ac.uk/download/478405312.pdf"
+    },
+    {
+     "t": "BuildingGreen (A. Wilson) — Small is Beautiful: House Size, Resource Use, and the Environment",
+     "u": "https://buildinggreen.com/feature/small-beautiful-house-size-resource-use-and-environment"
+    },
+    {
+     "t": "Wilson & Boehland 2005 — Small is Beautiful: U.S. House Size, Resource Use, and the Environment (J. Industrial Ecology 9(1–2), abstract)",
+     "u": "https://ideas.repec.org/a/bla/inecol/v9y2005i1-2p277-287.html"
+    },
+    {
+     "t": "The Builder — COSTS.md (block C$32–36 Tipitapa; straps estimate)",
+     "u": "https://github.com/raragoncordeiro/r-network/blob/main/builder/COSTS.md"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "One hip roof per box, zero valleys",
+   "text": "A McMansion roof has 6–12 planes, valleys and little gables. Each valley is a gutter you can't clean and the first place a leak starts. PNNL's Building America guide: 'Leaks are most likely to occur in valleys and where a wall meets a roof' and 'the more complicated the roof design, the more opportunities it will have to leak water and the more surfaces it will have to catch the wind.'\nWind: wind-tunnel tests (Meecham 1992; Shao et al. 2018, via PNNL) found peak wind pressures up to 50% lower on a hip roof than on a gable. Hip roofs are braced against racking on all four sides; gables need their end walls braced. Habitat for Humanity's Caribbean guide says the same in plain Spanish: a single slope is the weakest, two slopes a bit better, 'la forma más resistente es la cubierta a cuatro aguas'.\nRule for your plans: each rectangle gets ONE hip roof (4 planes, 25–30° per the Week-4 lessons), the corredor gets its own lean-to roof, and the drawing shows zero valleys. In the two-box L (lesson 2026-12-26) the gap between boxes replaces the valley.\n\nSkeptic's catch — the hip has costs: (1) ridge length = long side − short side, so an 8 × 12 box has a 4 m ridge, a 6 × 8 house 2 m, a 6 × 6 none (a pyramid). Check the 1/300 vent area from lesson 2026-12-22 still fits; if not, use a small gablet (Dutch hip) with screened louvres or vented hip caps — never a pyramid with no exhaust. (2) Every hip cuts zinc sheets on a diagonal: more waste, and cut edges rust first in salt air — budget the waste and paint every cut edge. (3) For the 10 worker houses a simple gable with braced gable ends and a strap on every rafter is acceptable and cheaper; build the first hip as a supervised mock-up. (4) The corredor lean-to meets the wall — the other leak spot PNNL names — so flash that joint.",
+   "roi": {
+    "cost": "C$0 on paper; a hip frame takes more cutting and hip caps than a gable — roughly +5–10% on roof framing labour plus diagonal zinc waste (estimate)",
+    "result": "Up to 50% lower peak wind pressure (wind tunnel, PNNL), no valleys to leak, a calm, low silhouette",
+    "avoid": "Valley leaks, gable-end blow-outs, a roof that looks like a hotel in Orlando",
+    "standout": 3,
+    "verdict": "Always on the beach house; worker houses: hip or braced gable"
+   },
+   "sources": [
+    {
+     "t": "PNNL Building America Solution Center — Hip roof vs gable roof",
+     "u": "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof?view=full"
+    },
+    {
+     "t": "Hábitat para la Humanidad 2017 — Viviendas de madera resistentes a huracanes (guía, Jamaica/LAC)",
+     "u": "https://www.habitat.org/sites/default/files/20171011_VIVIENDAS%20RESISTENTES%20A%20HURACANES.compressed.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Ornament that falls, rots or feeds termites",
+   "text": "The three McMansion trademarks are dangerous in Nicaragua, not just ugly:\n• Parapets and cornices: FEMA E-74 rates 'parapets, cornices, decoration' as a HIGH life-safety risk in moderate shaking (unbraced). FEMA P-774: parapet failure 'can occur even in relatively light earthquake shaking', and a square foot of typical masonry wall weighs 120 lb or more (~590 kg/m²). They fall exactly where people walk — the door and the sidewalk.\n• Foam (poroplast) cornices and window trims: termites can't eat EPS, but ORNL says foam gives them 'protective cover and easy tunneling'; a foam maker warns termites 'can tunnel through the EPS foam and remain unseen'. In the tropics a foam band is a hidden highway to your roof wood. It also cracks and yellows in sun (tradition, not measured here).\n• Fake columns: a 30 × 30 cm concrete 'Roman' column that carries nothing is ~0.5 t of dead weight per 2.5 m (own math, 2.4 t/m³) sitting on a slab that wasn't designed for it — mass with no job in an earthquake zone.\n\nNicaragua's own lesson: the minifalda house (masonry base, light wood top) 'behaved well' in past quakes per the World Housing Encyclopedia, and its listed weakness is the heavy tile roof. Heavy things high up are the enemy.",
+   "sources": [
+    {
+     "t": "FEMA E-74 — Reducing the Risks of Nonstructural Earthquake Damage, Appendix E (parapets, cornices, decoration)",
+     "u": "https://femae74.atcouncil.org/appendices/appendix-e"
+    },
+    {
+     "t": "FEMA P-774 — Unreinforced Masonry Buildings and Earthquakes",
+     "u": "https://mitigation.eeri.org/wp-content/uploads/femap774.pdf"
+    },
+    {
+     "t": "ORNL Builder's Foundation Handbook — Termite and wood decay control (foam insulation)",
+     "u": "https://foundationhandbook.ornl.gov/handbook/section4-1-termite.shtml"
+    },
+    {
+     "t": "BuildBlock (ICF maker) — Termite Prevention Strategies (vendor document)",
+     "u": "https://buildblock.com/wp-content/uploads/Termite-Prevention-Strategies.pdf"
+    },
+    {
+     "t": "World Housing Encyclopedia Report 148 — Vivienda de minifalda, Nicaragua (Lang et al.)",
+     "u": "https://world-housing.net/wp-content/uploads/2024/09/record_148.pdf"
+    }
+   ]
+  },
+  {
+   "type": "spend",
+   "title": "Move the ornament budget to where life happens",
+   "text": "Same money, two houses:\n• McMansion version: 20 m of foam cornice, 4 fake columns, a parapet front and 10 m² of extra 'foyer' — none of it makes shade, breeze or rain protection.\n• Honest version: delete those, take 10 m² off the enclosed plan and put it into a deeper corredor, a solid wood front door (Week 1), and R's own hand-painted tiles on the corredor floor and the kitchen wall.\nScale of the trade: Honduras' central-bank survey put the 2025 construction price near US$495/m² (general figure, not houses only) — so 10 m² of enclosed space is roughly US$5,000 (own math; no Nicaraguan per-m² figure found). Nicaraguan materials rose 6.86% in 2025 and 5.26% in the 12 months to May 2026 (INIDE via La Prensa), so every m² you don't need gets dearer each year. A roofed corredor has no walls, windows or doors to buy, so it typically costs well under an enclosed m² (estimate) — and in your climate it's the living room (RULES #2).",
+   "roi": {
+    "cost": "Neutral: cornices, columns and parapet cost about what a good door + tiles cost (estimate, no Nicaraguan prices found for foam trims)",
+    "result": "A house that reads as quality from the gate; more shaded living area for the same budget",
+    "avoid": "Falling ornament, termite highways, a façade that dates fast",
+    "standout": 3,
+    "verdict": "Do it — design rule for every house"
+   },
+   "sources": [
+    {
+     "t": "E&N, 30 Sep 2025 — El precio por metro cuadrado en Honduras casi llega a los US$500 (BCH survey)",
+     "u": "https://www.revistaeyn.com/empresasymanagement/el-precio-por-metro-cuadrado-en-honduras-casi-llega-a-los-us-500-OH27572419"
+    },
+    {
+     "t": "La Prensa, 15 Jul 2026 — La arena y los bloques suben de precio en Nicaragua (INIDE IPMC)",
+     "u": "https://www.laprensani.com/2026/07/15/economia/3738747-la-arena-y-los-bloques-suben-de-precios-en-nicaragua-en-careciendo-el-costo-de-construccion"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "The honest tropical house already exists — copy its proportions",
+   "text": "Look at what survives in hot, stormy places: the Caymanian cottage (one room deep, hip roof, shuttered openings, veranda), the Goa villa (simple rectangular blocks added together), the León/Granada street house (a plain rectangle, tall doors, the patio behind) and Nicaragua's own minifalda (a rectangle; the common 'módulo básico' is 6 × 6 m = 36 m², WHE 148). None has a cornice or a fake column. Their beauty is proportion and material: tall openings, deep shade, one roof form, real wood.\nProportion rules worth stealing (tradition, not tested science): openings taller than wide (about 1:2, like the colonial doors), lined up on one rhythm; the roof reads as one shape; the veranda posts are honest structure, sized for the load; one strong material accent instead of ten weak ones.",
+   "sources": [
+    {
+     "t": "World Housing Encyclopedia Report 148 — Vivienda de minifalda, Nicaragua (Lang et al.)",
+     "u": "https://world-housing.net/wp-content/uploads/2024/09/record_148.pdf"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Worker house: one 6 × 6 m or 6 × 8 m rectangle, simple gable zinc roof with braced gable ends and a strap on every rafter (cheaper and crew-proof; hip if the crew has built one), separate corredor lean-to, no ornament at all — lime-washed walls and one colour of R's tile at the door.",
+  "smart": "Beach house: two plain rectangles (the two-box L), each with one hip roof 25–30° and short eaves, separate corredor roofs, zero valleys; the ornament budget moves to a solid hardwood front door and hand-painted tiles on the corredor floor.",
+  "premium": "Same honest forms, richer materials: exposed hardwood posts and rafters on the corredor, carved door and shutters, tiled kitchen wall and bathroom — still no parapets, cornices or foam, ever."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "High seismic zone: deleting parapets, cornices and heavy decoration removes the falling hazards FEMA rates highest, and a plain rectangle is the most regular plan for a quake. Salt air also rusts the rebar in thin decorative concrete first (our judgement). Hip roof + strapping works as is."
+  },
+  "caribbean": {
+   "verdict": "Build",
+   "why": "Hurricane coast: the hip roof with no valleys is the single most useful form decision (Habitat, PNNL), and fewer edges and trims means fewer pieces to tear off. Long rains make every valley and foam trim a leak or a termite path. Keep eaves short and the corredor roof separate."
+  }
+ },
+ "safety": "A hip roof is not storm-proof by itself: Stevenson et al. 2018 found hip roofs still fail where rafters are only toe-nailed to the wall (the weakest link, demand/capacity 0.98 vs 0.47 with hurricane straps in their model). Strap every rafter/truss to the ring beam. Any existing parapet or masonry cornice over a door or path must be braced by an engineer or removed — FEMA warns that non-engineered fixes have failed in past earthquakes. No concrete decoration (columns, balusters, arches) without an engineer checking the load path. Keep EPS/foam away from the ground and from wood; if used anywhere, leave it visible for termite inspection. Before deleting anything, get one local quote for the door, the tiles and the corredor roof: the savings only count if they are really spent there.",
+ "steps": [
+  "Draw the enclosed rooms as 1–2 plain rectangles, each ≤2:1 (lesson 2026-12-26). Target area first: what do you really need?",
+  "Count the corners: 4 per box. Every extra jog = more wall, more columns, more cost (Ibrahim: +4–12%).",
+  "Give each box ONE hip roof, 25–30°, short eaves (≤45 cm); give the corredor its own roof. Check the roof plan: zero valleys.",
+  "Delete list: parapets, cornices, foam trims, fake columns, arches that carry nothing, 'foyer' double-height rooms.",
+  "Proportion check: tall openings (~1:2) on one rhythm; corredor posts sized for the real load; one material accent.",
+  "Move the savings: deeper corredor, solid wood front door, R's tiles where hands and feet touch.",
+  "Strap every rafter to the ring beam and inspect before the roofing goes on."
+ ],
+ "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Same 96 m²: McMansion vs honest box</text><text x=\"90\" y=\"32\" text-anchor=\"middle\" fill=\"#d9774a\" font-weight=\"bold\">McMANSION</text><text x=\"270\" y=\"32\" text-anchor=\"middle\" fill=\"#6fbf73\" font-weight=\"bold\">HONEST BOX</text><line x1=\"180\" y1=\"24\" x2=\"180\" y2=\"210\" stroke=\"#ecebe4\" stroke-opacity=\"0.3\"/><g stroke=\"#d9774a\" stroke-width=\"1.4\" fill=\"none\"><rect x=\"25\" y=\"95\" width=\"130\" height=\"55\"/><polyline points=\"25,95 50,65 75,95\"/><polyline points=\"60,95 90,55 120,95\"/><polyline points=\"110,95 135,70 155,95\"/><rect x=\"20\" y=\"88\" width=\"140\" height=\"7\"/><rect x=\"72\" y=\"105\" width=\"6\" height=\"45\"/><rect x=\"102\" y=\"105\" width=\"6\" height=\"45\"/><path d=\"M80 150 L80 120 Q90 108 100 120 L100 150\"/></g><g fill=\"#d9774a\"><text x=\"68\" y=\"90\" text-anchor=\"middle\" font-size=\"10\">✕</text><text x=\"115\" y=\"90\" font-size=\"10\" text-anchor=\"middle\">✕</text></g><text x=\"90\" y=\"166\" text-anchor=\"middle\" fill=\"#d9774a\">✕ valleys = leaks</text><text x=\"90\" y=\"178\" text-anchor=\"middle\" fill=\"#d9774a\">cornice + parapet fall in quakes</text><text x=\"90\" y=\"190\" text-anchor=\"middle\" fill=\"#d9774a\">fake columns, foam trims</text><text x=\"90\" y=\"202\" text-anchor=\"middle\" fill=\"#d9774a\">jogs: 44 m wall, +8 corners</text><g stroke=\"#6fbf73\" stroke-width=\"1.4\" fill=\"none\"><polygon points=\"215,95 245,68 295,68 325,95\"/><rect x=\"220\" y=\"95\" width=\"100\" height=\"55\"/><polyline points=\"320,105 345,112 345,150\"/><line x1=\"320\" y1=\"105\" x2=\"320\" y2=\"150\"/><rect x=\"240\" y=\"110\" width=\"12\" height=\"25\"/><rect x=\"290\" y=\"110\" width=\"12\" height=\"25\"/><rect x=\"262\" y=\"112\" width=\"16\" height=\"38\"/></g><rect x=\"262\" y=\"112\" width=\"16\" height=\"38\" fill=\"#d9774a\" fill-opacity=\"0.5\"/><g stroke=\"#ecebe4\" stroke-width=\"0.8\"><line x1=\"220\" y1=\"150\" x2=\"345\" y2=\"150\"/><rect x=\"320\" y=\"146\" width=\"25\" height=\"4\" fill=\"#d9774a\" fill-opacity=\"0.6\"/></g><text x=\"270\" y=\"62\" text-anchor=\"middle\" fill=\"#6fbf73\">ONE hip roof 25–30°</text><text x=\"345\" y=\"100\" text-anchor=\"end\" fill=\"#6fbf73\">corredor</text><text x=\"270\" y=\"166\" text-anchor=\"middle\" fill=\"#6fbf73\">8 × 12 m = 40 m of wall</text><text x=\"270\" y=\"178\" text-anchor=\"middle\" fill=\"#6fbf73\">zero valleys, straps on every rafter</text><text x=\"270\" y=\"190\" text-anchor=\"middle\" fill=\"#6fbf73\">savings → real door + R's tiles</text><text x=\"270\" y=\"202\" text-anchor=\"middle\" fill=\"#6fbf73\">peak wind up to 50% lower (hip)</text></svg>",
+ "videos": [
+  {
+   "t": "Proporcionalidad en la composición arquitectónica (Spanish)",
+   "u": "https://www.youtube.com/watch?v=BYj1XN8Fdko"
+  },
+  {
+   "t": "En un huracán el techo no se cae… ¡sale volando! (Spanish)",
+   "u": "https://www.youtube.com/watch?v=Or9GsdMsjIM"
+  },
+  {
+   "t": "McMansions: The houses that people love to hate",
+   "u": "https://www.youtube.com/watch?v=YX3G1r3ynfw"
+  }
+ ],
+ "refs": [
+  {
+   "t": "PNNL Building America Solution Center — Hip roof vs gable roof",
+   "u": "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof?view=full"
+  },
+  {
+   "t": "World Housing Encyclopedia Report 148 — Vivienda de minifalda, Nicaragua (Lang et al.)",
+   "u": "https://world-housing.net/wp-content/uploads/2024/09/record_148.pdf"
+  },
+  {
+   "t": "Hábitat para la Humanidad 2017 — Viviendas de madera resistentes a huracanes (guía, Jamaica/LAC)",
+   "u": "https://www.habitat.org/sites/default/files/20171011_VIVIENDAS%20RESISTENTES%20A%20HURACANES.compressed.pdf"
+  }
+ ],
+ "crew_es": [
+  "La casa es una caja rectangular. No hacemos quiebres ni salientes que no estén en el plano.",
+  "Cada caja lleva el techo que dice el plano (cuatro aguas en la casa de playa). Si ves una limahoya en el plano, pregunta antes de cortar. Pinta cada borde de zinc cortado.",
+  "Cada cabio o cercha va amarrado a la viga corona con su amarre de huracán. Nada solo clavado.",
+  "Alero corto (máximo 45 cm). El corredor lleva su propio techo aparte.",
+  "No ponemos cornisas, pretiles, columnas falsas ni molduras de poroplast.",
+  "Nada de poroplast pegado al suelo o a la madera: esconde el comején.",
+  "Los postes del corredor son estructura de verdad: se plantan sobre su base, aplomados y anclados.",
+  "Antes de poner el zinc, el maestro de obra revisa los amarres y toma foto."
+ ],
+ "materials": [
+  {
+   "name": "Hip roof frame (wood or steel purlins)",
+   "cost": "Roughly +5–10% framing labour vs a gable (estimate)",
+   "life": "50 yrs with straps, treated wood or galvanised steel (estimate)",
+   "use": "Every enclosed box"
+  },
+  {
+   "name": "Hurricane straps",
+   "cost": "≈ C$1,500–3,500 per 6 × 8 m house (estimate, COSTS.md)",
+   "life": "Life of the roof if galvanised/stainless near the sea",
+   "use": "Every rafter to ring beam"
+  },
+  {
+   "name": "EPS (poroplast) cornices and trims",
+   "cost": "No Nicaraguan price found",
+   "life": "Short in sun; hides termite tunnels (ORNL)",
+   "use": "Don't — delete from every plan"
+  },
+  {
+   "name": "Solid hardwood front door",
+   "cost": "See Week-1 lessons",
+   "life": "50+ yrs if under a roof and maintained (estimate)",
+   "use": "Where the ornament budget goes"
+  },
+  {
+   "name": "R's hand-painted ceramic tiles",
+   "cost": "From the farm workshop",
+   "life": "Decades on floors and walls",
+   "use": "Corredor floor, door surround, kitchen wall"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_caymanian_home_east_end.jpg?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_caymanian_home_east_end.jpg",
+   "author": "Lhb1239",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A traditional Caymanian home (Grand Cayman): one simple roof, shutters, a veranda — no cornice, no fake column, and it still looks right a century on."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_de_Granada_en_Nicaragua.JPG?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Calles_de_Granada_en_Nicaragua.JPG",
+   "author": "ElmerGuevara",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A Granada street: plain rectangles, tall doors, one rhythm. Proportion, not decoration, is what makes these façades beautiful."
+  },
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/291/29160.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/252/25233.jpg.htm",
+   "author": "Dominik Hundhammer",
+   "license": "GFDL 1.2 or later",
+   "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "caption": "A Portuguese-era villa near Chapora, Goa: plain blocks under plain roofs. A big house in the tropics was made by adding simple boxes, not by bending one into a maze of gables."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "León from above: many simple roofs, very few valleys. The old town is a lesson in how few roof shapes you need."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324987.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324986.jpg.htm",
+   "author": "Iain Mill",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Homes in the Bahamas after Hurricane Wilma (2005): wind attacks every edge, gable and loose trim — the fewer you build, the less it can peel off."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Proportionality in architectural composition (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=BYj1XN8Fdko"
+  },
+  {
+   "t": "How to proportion in architectural design — easy (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=ny18oe7VUyc"
+  },
+  {
+   "t": "In a hurricane the roof doesn't fall… it flies away! (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=Or9GsdMsjIM"
+  },
+  {
+   "t": "Hip roof (4 slopes) — how it's built (in Spanish)",
+   "u": "https://www.youtube.com/watch?v=wdfdIKVIrYA"
+  },
+  {
+   "t": "McMansions: The houses that people love to hate",
+   "u": "https://www.youtube.com/watch?v=YX3G1r3ynfw"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Ibrahim 2007 — Effect of Changes in Layout Shape on Unit Construction Cost of Residential Buildings (Samaru J. Inf. Studies 7(1))",
+   "u": "https://core.ac.uk/download/478405312.pdf"
+  },
+  {
+   "t": "BuildingGreen (A. Wilson) — Small is Beautiful: House Size, Resource Use, and the Environment",
+   "u": "https://buildinggreen.com/feature/small-beautiful-house-size-resource-use-and-environment"
+  },
+  {
+   "t": "GreenBuildingAdvisor (A. Wilson, 2010) — Green Building Priority #5: Build Smaller",
+   "u": "https://www.greenbuildingadvisor.com/blogs/dept/energy-solutions/green-building-priority-5-build-smaller"
+  },
+  {
+   "t": "Wilson & Boehland 2005 — Small is Beautiful: U.S. House Size, Resource Use, and the Environment (J. Industrial Ecology 9(1–2), abstract)",
+   "u": "https://ideas.repec.org/a/bla/inecol/v9y2005i1-2p277-287.html"
+  },
+  {
+   "t": "PNNL Building America Solution Center — Hip roof vs gable roof",
+   "u": "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof?view=full"
+  },
+  {
+   "t": "Stevenson, Kopp & El Ansary 2018 — Framing Failures in Wood-Frame Hip Roofs under Extreme Wind Loads (Frontiers in Built Environment 4:6)",
+   "u": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2018.00006/pdf"
+  },
+  {
+   "t": "Hábitat para la Humanidad 2017 — Viviendas de madera resistentes a huracanes (guía, Jamaica/LAC)",
+   "u": "https://www.habitat.org/sites/default/files/20171011_VIVIENDAS%20RESISTENTES%20A%20HURACANES.compressed.pdf"
+  },
+  {
+   "t": "FEMA E-74 — Reducing the Risks of Nonstructural Earthquake Damage, Appendix E (parapets, cornices, decoration)",
+   "u": "https://femae74.atcouncil.org/appendices/appendix-e"
+  },
+  {
+   "t": "FEMA E-74 — Chapter 4 (parapet bracing ordinances, non-engineered fixes)",
+   "u": "https://femae74.atcouncil.org/chapters-1-5/chapter-4"
+  },
+  {
+   "t": "FEMA P-774 — Unreinforced Masonry Buildings and Earthquakes",
+   "u": "https://mitigation.eeri.org/wp-content/uploads/femap774.pdf"
+  },
+  {
+   "t": "ORNL Builder's Foundation Handbook — Termite and wood decay control (foam insulation)",
+   "u": "https://foundationhandbook.ornl.gov/handbook/section4-1-termite.shtml"
+  },
+  {
+   "t": "BuildBlock (ICF maker) — Termite Prevention Strategies (vendor document)",
+   "u": "https://buildblock.com/wp-content/uploads/Termite-Prevention-Strategies.pdf"
+  },
+  {
+   "t": "World Housing Encyclopedia Report 148 — Vivienda de minifalda, Nicaragua (Lang et al.)",
+   "u": "https://world-housing.net/wp-content/uploads/2024/09/record_148.pdf"
+  },
+  {
+   "t": "E&N, 30 Sep 2025 — El precio por metro cuadrado en Honduras casi llega a los US$500 (BCH survey)",
+   "u": "https://www.revistaeyn.com/empresasymanagement/el-precio-por-metro-cuadrado-en-honduras-casi-llega-a-los-us-500-OH27572419"
+  },
+  {
+   "t": "La Prensa, 15 Jul 2026 — La arena y los bloques suben de precio en Nicaragua (INIDE IPMC)",
+   "u": "https://www.laprensani.com/2026/07/15/economia/3738747-la-arena-y-los-bloques-suben-de-precios-en-nicaragua-en-careciendo-el-costo-de-construccion"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Distribución del lote y forma de la casa",
+   "title": "Mata la McMansión en el papel: un rectángulo, un techo a cuatro aguas, cero poroplast — y gasta lo ahorrado en la puerta y el corredor",
+   "hook": "Hola Ricardo, la misma área dibujada como planta quebrada costó 4–12% más por m² en un estudio de costos, y FEMA califica cornisas, pretiles y decoración como peligro alto para la vida en sismo moderado — el adorno es plata que se te puede caer en la puerta. Repaso de la Semana 4: un techo a cuatro aguas por caja, cero limahoyas. Borra el adorno; compra una puerta de verdad.",
+   "segments": [
+    {
+     "title": "Cada quiebre en la planta es plata metida en la pared",
+     "text": "Los números:\n• Ibrahim 2007 presupuestó una misma villa, con la misma área, en varias formas. Larga y angosta (perímetro/área 0.80 vs 0.70): +3.4% por m². Una planta irregular con 9% más perímetro: casi +4%. Una muy irregular (perímetro +57%): cerca de +12%. Una tira de 5 × 60 m: cerca de +20%. Su conclusión: 'mientras más simple la forma de la planta, menor el costo por unidad' de área. Un solo edificio de 600 m² y una sola base de costos — tómalo como dirección, no como ley.\n• Tu propia cuenta: una casa de 96 m² en rectángulo de 8 × 12 m tiene 40 m de pared. Los mismos 96 m² como caja de 8 × 10 con dos salientes de 2 × 4 m: 44 m de pared (+10%) y 8 esquinas más. Con 2.6 m de alto son ~10 m² más de pared ≈ 130 bloques más ≈ C$4,200 solo en bloque (cuenta propia, bloque C$32 de COSTS.md, 12.5 bloques/m² supuesto para bloque de 40 × 20 cm) — antes de los castillos extra que pide cada esquina en mampostería confinada.\n• Tamaño: la casa nueva en EE. UU. pasó de ~100 m² (1950) a ~200 m² (1997) mientras las familias se achicaban; el área por persona casi se triplicó (BuildingGreen; Wilson y Boehland 2005). NAHB estimó que una casa de 5,000 pie² usa unas 3 veces el material de una de 2,085 pie², aunque es solo 2.4 veces más grande. Y una casa pequeña con normas moderadas usó menos energía de calefacción y enfriamiento que una grande con normas altas (resumen de Wilson y Boehland).\n\nLección: tamaño y forma son las dos palancas de costo más grandes que controlas con un lápiz. Las dos son gratis de cambiar antes del primer bloque."
+    },
+    {
+     "title": "Un techo a cuatro aguas por caja, cero limahoyas",
+     "text": "Un techo de McMansión tiene 6–12 planos, limahoyas y gabletes chiquitos. Cada limahoya es un canal que no puedes limpiar y el primer lugar donde empieza una gotera. La guía Building America de PNNL: 'las goteras son más probables en las limahoyas y donde una pared se encuentra con el techo' y 'mientras más complicado el techo, más oportunidades de goteras y más superficies para agarrar viento'.\nViento: pruebas en túnel de viento (Meecham 1992; Shao et al. 2018, vía PNNL) encontraron presiones pico hasta 50% menores en un techo a cuatro aguas que en uno a dos aguas. El de cuatro aguas está arriostrado en los cuatro lados; el de dos aguas necesita arriostrar sus culatas. La guía de Hábitat para la Humanidad para el Caribe lo dice claro: un agua es lo más débil, dos aguas un poco mejor, 'la forma más resistente es la cubierta a cuatro aguas'.\nRegla para tus planos: cada rectángulo lleva UN techo a cuatro aguas (4 planos, 25–30° según las lecciones de la Semana 4), el corredor lleva su propio techo, y el plano muestra cero limahoyas. En la L de dos cajas (lección 2026-12-26) la junta entre cajas reemplaza la limahoya.\n\nLo que vio The Skeptic — el cuatro aguas tiene costos: (1) largo de la cumbrera = lado largo − lado corto, así que una caja de 8 × 12 tiene 4 m de cumbrera, una casa de 6 × 8 tiene 2 m y una de 6 × 6 ninguna (una pirámide). Revisa que el área de ventilación 1/300 de la lección 2026-12-22 todavía quepa; si no, usa un pequeño frontón (cuatro aguas holandés) con celosía con malla o caballetes ventilados — nunca una pirámide sin salida de aire. (2) Cada limatesa corta láminas de zinc en diagonal: más desperdicio, y los bordes cortados se oxidan primero con el salitre — presupuesta el desperdicio y pinta cada borde cortado. (3) Para las 10 casas de trabajadores un techo a dos aguas sencillo con culatas arriostradas y amarre en cada cabio es aceptable y más barato; haz el primer cuatro aguas como prueba supervisada. (4) El techo del corredor se junta con la pared — el otro punto de goteras que nombra PNNL — así que ponle botaguas a esa junta.",
+     "roi": {
+      "cost": "C$0 en papel; la estructura a cuatro aguas lleva más cortes y caballetes que una de dos aguas — más o menos +5–10% de mano de obra del techo más desperdicio de zinc en diagonal (estimado)",
+      "result": "Presión pico de viento hasta 50% menor (túnel de viento, PNNL), sin limahoyas que goteen, una silueta baja y tranquila",
+      "avoid": "Goteras en limahoyas, culatas reventadas, un techo que parece hotel de Orlando",
+      "verdict": "Siempre en la casa de playa; casas de trabajadores: cuatro aguas o dos aguas arriostrado"
+     }
+    },
+    {
+     "title": "Adorno que se cae, se pudre o alimenta al comején",
+     "text": "Las tres marcas de la McMansión son peligrosas en Nicaragua, no solo feas:\n• Pretiles y cornisas: FEMA E-74 califica 'pretiles, cornisas, decoración' como riesgo ALTO para la vida en sismo moderado (sin arriostrar). FEMA P-774: el pretil 'puede fallar incluso con sacudidas relativamente leves', y un pie cuadrado de pared de mampostería típica pesa 120 lb o más (~590 kg/m²). Caen justo donde camina la gente — la puerta y la acera.\n• Cornisas y molduras de poroplast (EPS): el comején no come EPS, pero ORNL dice que la espuma le da 'protección y túneles fáciles'; un fabricante de espuma advierte que el comején 'puede hacer túneles a través del EPS sin que se vea'. En el trópico una banda de espuma es una autopista escondida hacia la madera del techo. También se raja y se pone amarilla al sol (tradición, no medido aquí).\n• Columnas falsas: una columna 'romana' de concreto de 30 × 30 cm que no carga nada son ~0.5 t de peso muerto por cada 2.5 m (cuenta propia, 2.4 t/m³) sobre una losa que no se diseñó para eso — masa sin trabajo en zona sísmica.\n\nLa lección nicaragüense: la casa de minifalda (base de mampostería, parte alta de madera liviana) 'se comportó bien' en terremotos pasados según la World Housing Encyclopedia, y su debilidad señalada es el techo pesado de teja. Lo pesado arriba es el enemigo."
+    },
+    {
+     "title": "Mueve la plata del adorno a donde pasa la vida",
+     "text": "Misma plata, dos casas:\n• Versión McMansión: 20 m de cornisa de poroplast, 4 columnas falsas, un pretil al frente y 10 m² extra de 'recibidor' — nada de eso da sombra, brisa ni protección de lluvia.\n• Versión honesta: bórralos, quítale 10 m² a la planta cerrada y ponlos en un corredor más hondo, una puerta principal de madera sólida (Semana 1) y los azulejos pintados a mano de R en el piso del corredor y la pared de la cocina.\nEscala del cambio: la encuesta del banco central de Honduras puso el precio de construcción 2025 cerca de US$495/m² (cifra general, no solo viviendas) — así que 10 m² cerrados son más o menos US$5,000 (cuenta propia; no se encontró cifra nicaragüense por m²). Los materiales en Nicaragua subieron 6.86% en 2025 y 5.26% en los 12 meses a mayo 2026 (INIDE vía La Prensa), así que cada m² que no necesitas sale más caro cada año. Un corredor techado no lleva paredes, ventanas ni puertas, así que normalmente cuesta bastante menos que un m² cerrado (estimado) — y en tu clima es la sala (REGLA #2).",
+     "roi": {
+      "cost": "Neutro: cornisas, columnas y pretil cuestan más o menos lo que una buena puerta + azulejos (estimado; no se encontraron precios nicaragüenses de molduras de espuma)",
+      "result": "Una casa que se ve de calidad desde el portón; más área de vida a la sombra por el mismo presupuesto",
+      "avoid": "Adornos que caen, autopistas de comején, una fachada que pasa de moda rápido",
+      "verdict": "Hazlo — regla de diseño para cada casa"
+     }
+    },
+    {
+     "title": "La casa tropical honesta ya existe — copia sus proporciones",
+     "text": "Mira lo que sobrevive en lugares calientes y de tormentas: la casita de Caimán (un cuarto de fondo, techo a cuatro aguas, ventanas con contraventanas, corredor), la villa de Goa (bloques rectangulares sencillos sumados), la casa de calle de León y Granada (un rectángulo simple, puertas altas, el patio atrás) y nuestra minifalda (un rectángulo; el 'módulo básico' común es 6 × 6 m = 36 m², WHE 148). Ninguna tiene cornisa ni columna falsa. Su belleza es proporción y material: vanos altos, sombra honda, una sola forma de techo, madera de verdad.\nReglas de proporción para robar (tradición, no ciencia probada): vanos más altos que anchos (más o menos 1:2, como las puertas coloniales), alineados en un mismo ritmo; el techo se lee como una sola forma; los postes del corredor son estructura honesta, del tamaño de la carga; un acento fuerte de material en vez de diez débiles."
+    }
+   ],
+   "tiers": {
+    "cheap": "Casa de trabajador: un rectángulo de 6 × 6 m o 6 × 8 m, techo de zinc a dos aguas sencillo con culatas arriostradas y amarre en cada cabio (más barato y fácil para la cuadrilla; cuatro aguas si ya hicieron uno), corredor con su propio techo, ningún adorno — paredes encaladas y un color de azulejo de R en la puerta.",
+    "smart": "Casa de playa: dos rectángulos simples (la L de dos cajas), cada uno con un techo a cuatro aguas de 25–30° y aleros cortos, techos de corredor aparte, cero limahoyas; la plata del adorno va a una puerta principal de madera dura sólida y azulejos pintados a mano en el piso del corredor.",
+    "premium": "Las mismas formas honestas, materiales más ricos: postes y cabios de madera dura a la vista en el corredor, puerta y contraventanas talladas, pared de cocina y baño con azulejo — y nunca pretiles, cornisas ni poroplast."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Zona sísmica alta: quitar pretiles, cornisas y decoración pesada elimina los peligros de caída que FEMA califica más alto, y un rectángulo simple es la planta más regular para un terremoto. El aire salado también oxida primero las varillas del concreto decorativo delgado (criterio propio). Techo a cuatro aguas + amarres funciona tal cual."
+    },
+    "caribbean": {
+     "why": "Costa de huracanes: el techo a cuatro aguas sin limahoyas es la decisión de forma más útil (Hábitat, PNNL), y menos bordes y molduras son menos piezas que el viento arranca. Las lluvias largas hacen de cada limahoya y moldura de espuma una gotera o un camino de comején. Aleros cortos y techo de corredor aparte."
+    }
+   },
+   "safety": "Un techo a cuatro aguas no aguanta tormentas por sí solo: Stevenson et al. 2018 encontraron que los techos a cuatro aguas igual fallan donde los cabios solo van clavados en diagonal a la pared (el eslabón más débil, demanda/capacidad 0.98 vs 0.47 con amarres de huracán en su modelo). Amarra cada cabio o cercha a la viga corona. Cualquier pretil o cornisa de mampostería sobre una puerta o paso debe arriostrarla un ingeniero o quitarse — FEMA advierte que los arreglos sin ingeniería han fallado en terremotos pasados. Nada de decoración de concreto (columnas, balaustres, arcos) sin que un ingeniero revise el camino de cargas. Mantén el EPS/poroplast lejos del suelo y de la madera; si se usa en algún lugar, déjalo a la vista para revisar comején. Antes de borrar nada, pide una cotización local de la puerta, los azulejos y el techo del corredor: el ahorro solo cuenta si de verdad se gasta ahí.",
+   "steps": [
+    "Dibuja los cuartos cerrados como 1–2 rectángulos simples, cada uno ≤2:1 (lección 2026-12-26). Primero el área: ¿qué necesitas de verdad?",
+    "Cuenta las esquinas: 4 por caja. Cada quiebre extra = más pared, más castillos, más costo (Ibrahim: +4–12%).",
+    "Dale a cada caja UN techo a cuatro aguas, 25–30°, aleros cortos (≤45 cm); el corredor lleva su propio techo. Revisa la planta de techos: cero limahoyas.",
+    "Lista para borrar: pretiles, cornisas, molduras de espuma, columnas falsas, arcos que no cargan nada, recibidores de doble altura.",
+    "Revisa proporción: vanos altos (~1:2) en un mismo ritmo; postes del corredor del tamaño de la carga real; un solo acento de material.",
+    "Mueve lo ahorrado: corredor más hondo, puerta principal de madera sólida, azulejos de R donde tocan manos y pies.",
+    "Amarra cada cabio a la viga corona e inspecciona antes de poner la cubierta."
+   ],
+   "materials": [
+    {
+     "name": "Estructura de techo a cuatro aguas (madera o perlines de acero)",
+     "cost": "Más o menos +5–10% de mano de obra vs dos aguas (estimado)",
+     "life": "50 años con amarres, madera tratada o acero galvanizado (estimado)",
+     "use": "Cada caja cerrada"
+    },
+    {
+     "name": "Amarres de huracán",
+     "cost": "≈ C$1,500–3,500 por casa de 6 × 8 m (estimado, COSTS.md)",
+     "life": "La vida del techo si son galvanizados/inoxidables cerca del mar",
+     "use": "Cada cabio a la viga corona"
+    },
+    {
+     "name": "Cornisas y molduras de EPS (poroplast)",
+     "cost": "No se encontró precio nicaragüense",
+     "life": "Corta al sol; esconde túneles de comején (ORNL)",
+     "use": "No — bórralas de todos los planos"
+    },
+    {
+     "name": "Puerta principal de madera dura sólida",
+     "cost": "Ver lecciones de la Semana 1",
+     "life": "50+ años si está bajo techo y con mantenimiento (estimado)",
+     "use": "A donde va la plata del adorno"
+    },
+    {
+     "name": "Azulejos de cerámica pintados a mano de R",
+     "cost": "Del taller de la finca",
+     "life": "Décadas en pisos y paredes",
+     "use": "Piso del corredor, marco de la puerta, pared de la cocina"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Una casa tradicional de Caimán: un techo sencillo, contraventanas y corredor — sin cornisa ni columna falsa, y se ve bien un siglo después."
+    },
+    {
+     "caption": "Una calle de Granada: rectángulos simples, puertas altas, un mismo ritmo. La proporción, no la decoración, hace bonitas estas fachadas."
+    },
+    {
+     "caption": "Una villa de época portuguesa cerca de Chapora, Goa: bloques simples bajo techos simples. Una casa grande en el trópico se hacía sumando cajas sencillas, no doblando una en un laberinto de gabletes."
+    },
+    {
+     "caption": "León desde arriba: muchos techos simples, muy pocas limahoyas. El centro viejo enseña cuán pocas formas de techo necesitas."
+    },
+    {
+     "caption": "Casas en las Bahamas después del huracán Wilma (2005): el viento ataca cada borde, culata y moldura suelta — mientras menos construyas, menos puede arrancar."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Proporcionalidad en la composición arquitectónica"
+    },
+    {
+     "t": "Cómo PROPORCIONAR en DISEÑO ARQUITECTÓNICO [fácil]"
+    },
+    {
+     "t": "En un huracán el techo no se cae… ¡sale volando!"
+    },
+    {
+     "t": "Techo a 4 aguas"
+    },
+    {
+     "t": "McMansions: las casas que la gente ama odiar (en inglés)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Los mismos 96 m²: McMansión vs caja honesta</text><text x=\"90\" y=\"32\" text-anchor=\"middle\" fill=\"#d9774a\" font-weight=\"bold\">McMANSIÓN</text><text x=\"270\" y=\"32\" text-anchor=\"middle\" fill=\"#6fbf73\" font-weight=\"bold\">CAJA HONESTA</text><line x1=\"180\" y1=\"24\" x2=\"180\" y2=\"210\" stroke=\"#ecebe4\" stroke-opacity=\"0.3\"/><g stroke=\"#d9774a\" stroke-width=\"1.4\" fill=\"none\"><rect x=\"25\" y=\"95\" width=\"130\" height=\"55\"/><polyline points=\"25,95 50,65 75,95\"/><polyline points=\"60,95 90,55 120,95\"/><polyline points=\"110,95 135,70 155,95\"/><rect x=\"20\" y=\"88\" width=\"140\" height=\"7\"/><rect x=\"72\" y=\"105\" width=\"6\" height=\"45\"/><rect x=\"102\" y=\"105\" width=\"6\" height=\"45\"/><path d=\"M80 150 L80 120 Q90 108 100 120 L100 150\"/></g><g fill=\"#d9774a\"><text x=\"68\" y=\"90\" text-anchor=\"middle\" font-size=\"10\">✕</text><text x=\"115\" y=\"90\" font-size=\"10\" text-anchor=\"middle\">✕</text></g><text x=\"90\" y=\"166\" text-anchor=\"middle\" fill=\"#d9774a\">✕ limahoyas = goteras</text><text x=\"90\" y=\"178\" text-anchor=\"middle\" fill=\"#d9774a\">cornisa + pretil caen en sismos</text><text x=\"90\" y=\"190\" text-anchor=\"middle\" fill=\"#d9774a\">columnas falsas, poroplast</text><text x=\"90\" y=\"202\" text-anchor=\"middle\" fill=\"#d9774a\">quiebres: 44 m de pared, +8 esquinas</text><g stroke=\"#6fbf73\" stroke-width=\"1.4\" fill=\"none\"><polygon points=\"215,95 245,68 295,68 325,95\"/><rect x=\"220\" y=\"95\" width=\"100\" height=\"55\"/><polyline points=\"320,105 345,112 345,150\"/><line x1=\"320\" y1=\"105\" x2=\"320\" y2=\"150\"/><rect x=\"240\" y=\"110\" width=\"12\" height=\"25\"/><rect x=\"290\" y=\"110\" width=\"12\" height=\"25\"/><rect x=\"262\" y=\"112\" width=\"16\" height=\"38\"/></g><rect x=\"262\" y=\"112\" width=\"16\" height=\"38\" fill=\"#d9774a\" fill-opacity=\"0.5\"/><g stroke=\"#ecebe4\" stroke-width=\"0.8\"><line x1=\"220\" y1=\"150\" x2=\"345\" y2=\"150\"/><rect x=\"320\" y=\"146\" width=\"25\" height=\"4\" fill=\"#d9774a\" fill-opacity=\"0.6\"/></g><text x=\"270\" y=\"62\" text-anchor=\"middle\" fill=\"#6fbf73\">UN techo a 4 aguas 25–30°</text><text x=\"345\" y=\"100\" text-anchor=\"end\" fill=\"#6fbf73\">corredor</text><text x=\"270\" y=\"166\" text-anchor=\"middle\" fill=\"#6fbf73\">8 × 12 m = 40 m de pared</text><text x=\"270\" y=\"178\" text-anchor=\"middle\" fill=\"#6fbf73\">cero limahoyas, amarre en cada cabio</text><text x=\"270\" y=\"190\" text-anchor=\"middle\" fill=\"#6fbf73\">ahorro → puerta real + azulejos de R</text><text x=\"270\" y=\"202\" text-anchor=\"middle\" fill=\"#6fbf73\">viento pico hasta 50% menor</text></svg>"
+  },
+  "pt": {
+   "theme": "Implantação do lote e forma da casa",
+   "title": "Mate a McMansão no papel: um retângulo, um telhado de quatro águas, zero isopor — e gaste a economia na porta e na varanda",
+   "hook": "Oi Ricardo, a mesma área desenhada como planta recortada custou 4–12% a mais por m² num estudo de custos, e a FEMA classifica cornijas, platibandas e decoração como risco alto à vida em sismo moderado — enfeite é dinheiro que pode cair na sua porta. Revisão da Semana 4: um telhado de quatro águas por caixa, zero rincões. Apague o enfeite; compre uma porta de verdade.",
+   "segments": [
+    {
+     "title": "Cada recorte na planta é dinheiro na parede",
+     "text": "Os números:\n• Ibrahim 2007 orçou uma mesma vila, com a mesma área, em várias formas. Longa e estreita (perímetro/área 0,80 vs 0,70): +3,4% por m². Uma planta irregular com 9% mais perímetro: quase +4%. Uma muito irregular (perímetro +57%): cerca de +12%. Uma faixa de 5 × 60 m: cerca de +20%. Conclusão dele: 'quanto mais simples a forma da planta, menor o custo por unidade' de área. Uma vila só, uma base de custos só — use como direção, não como lei.\n• Sua própria conta: uma casa de 96 m² como retângulo de 8 × 12 m tem 40 m de parede. Os mesmos 96 m² como caixa de 8 × 10 com dois avanços de 2 × 4 m: 44 m de parede (+10%) e 8 cantos a mais. Com 2,6 m de altura são ~10 m² a mais de parede ≈ 130 blocos a mais ≈ C$4.200 só em bloco (conta própria, bloco C$32 do COSTS.md, 12,5 blocos/m² supondo bloco de 40 × 20 cm) — antes dos pilaretes extras que cada canto pede na alvenaria confinada.\n• Tamanho: a casa nova nos EUA passou de ~100 m² (1950) para ~200 m² (1997) enquanto as famílias encolhiam; a área por pessoa quase triplicou (BuildingGreen; Wilson e Boehland 2005). A NAHB estimou que uma casa de 5.000 pés² usa cerca de 3× o material de uma de 2.085 pés², sendo só 2,4× maior. E uma casa pequena com padrão moderado gastou menos energia de aquecimento e resfriamento que uma grande com padrão alto (resumo de Wilson e Boehland).\n\nLição: tamanho e forma são as duas maiores alavancas de custo que você controla com um lápis. As duas são grátis de mudar antes do primeiro bloco."
+    },
+    {
+     "title": "Um telhado de quatro águas por caixa, zero rincões",
+     "text": "Um telhado de McMansão tem 6–12 planos, rincões e pequenas empenas. Cada rincão é uma calha que você não consegue limpar e o primeiro lugar onde começa uma goteira. O guia Building America do PNNL: 'goteiras são mais prováveis nos rincões e onde uma parede encontra o telhado' e 'quanto mais complicado o telhado, mais chances de goteira e mais superfícies para pegar vento'.\nVento: testes em túnel de vento (Meecham 1992; Shao et al. 2018, via PNNL) encontraram pressões de pico até 50% menores num telhado de quatro águas do que num de duas. O de quatro águas é travado nos quatro lados; o de duas precisa travar as empenas. O guia da Habitat para a Humanidade para o Caribe diz claramente: uma água é o mais fraco, duas águas um pouco melhor, 'a forma mais resistente é a cobertura de quatro águas'.\nRegra para seus projetos: cada retângulo leva UM telhado de quatro águas (4 planos, 25–30° pelas lições da Semana 4), a varanda leva seu próprio telhado, e a planta de cobertura mostra zero rincões. No L de duas caixas (lição 2026-12-26) a junta entre as caixas substitui o rincão.\n\nO que The Skeptic viu — o quatro águas tem custos: (1) comprimento da cumeeira = lado longo − lado curto, então uma caixa de 8 × 12 tem 4 m de cumeeira, uma casa de 6 × 8 tem 2 m e uma de 6 × 6 nenhuma (uma pirâmide). Confira se a área de ventilação 1/300 da lição 2026-12-22 ainda cabe; se não, use um pequeno oitão (quatro águas holandês) com veneziana telada ou cumeeiras ventiladas — nunca uma pirâmide sem saída de ar. (2) Cada espigão corta telhas de zinco na diagonal: mais desperdício, e bordas cortadas enferrujam primeiro com a maresia — orce o desperdício e pinte cada borda cortada. (3) Para as 10 casas de trabalhadores um telhado de duas águas simples com empenas travadas e amarra em cada caibro é aceitável e mais barato; faça o primeiro quatro águas como teste supervisionado. (4) O telhado da varanda encontra a parede — o outro ponto de goteira que o PNNL cita — então coloque rufo nessa junta.",
+     "roi": {
+      "cost": "C$0 no papel; a estrutura de quatro águas leva mais cortes e cumeeiras de espigão que uma de duas — cerca de +5–10% de mão de obra do telhado mais desperdício de zinco na diagonal (estimativa)",
+      "result": "Pressão de pico do vento até 50% menor (túnel de vento, PNNL), sem rincões para vazar, uma silhueta baixa e calma",
+      "avoid": "Goteiras em rincões, empenas arrancadas, um telhado que parece hotel de Orlando",
+      "verdict": "Sempre na casa de praia; casas de trabalhadores: quatro águas ou duas águas travado"
+     }
+    },
+    {
+     "title": "Enfeite que cai, apodrece ou alimenta cupim",
+     "text": "As três marcas da McMansão são perigosas na Nicarágua, não só feias:\n• Platibandas e cornijas: a FEMA E-74 classifica 'platibandas, cornijas, decoração' como risco ALTO à vida em sismo moderado (sem travamento). FEMA P-774: a platibanda 'pode cair mesmo com tremores relativamente leves', e um pé quadrado de parede de alvenaria típica pesa 120 lb ou mais (~590 kg/m²). Caem bem onde as pessoas passam — a porta e a calçada.\n• Cornijas e molduras de isopor (EPS): cupim não come EPS, mas o ORNL diz que a espuma lhe dá 'proteção e túneis fáceis'; um fabricante de espuma avisa que o cupim 'pode abrir túneis pelo EPS sem ser visto'. Nos trópicos uma faixa de espuma é uma estrada escondida até a madeira do telhado. Também racha e amarela ao sol (tradição, não medido aqui).\n• Colunas falsas: uma coluna 'romana' de concreto de 30 × 30 cm que não carrega nada são ~0,5 t de peso morto a cada 2,5 m (conta própria, 2,4 t/m³) sobre uma laje que não foi projetada para isso — massa sem função em zona sísmica.\n\nA lição nicaraguense: a casa 'minifalda' (base de alvenaria, parte de cima de madeira leve) 'se comportou bem' em terremotos passados segundo a World Housing Encyclopedia, e o ponto fraco apontado é o telhado pesado de telha. Peso no alto é o inimigo."
+    },
+    {
+     "title": "Leve o dinheiro do enfeite para onde a vida acontece",
+     "text": "Mesmo dinheiro, duas casas:\n• Versão McMansão: 20 m de cornija de isopor, 4 colunas falsas, uma platibanda na frente e 10 m² a mais de 'hall' — nada disso dá sombra, brisa ou proteção da chuva.\n• Versão honesta: apague tudo isso, tire 10 m² da planta fechada e coloque numa varanda mais funda, numa porta de entrada de madeira maciça (Semana 1) e nos azulejos pintados à mão do R no piso da varanda e na parede da cozinha.\nEscala da troca: a pesquisa do banco central de Honduras pôs o preço de construção 2025 perto de US$495/m² (número geral, não só moradias) — então 10 m² fechados são mais ou menos US$5.000 (conta própria; não achei número nicaraguense por m²). Os materiais na Nicarágua subiram 6,86% em 2025 e 5,26% nos 12 meses até maio de 2026 (INIDE via La Prensa), então cada m² que você não precisa fica mais caro a cada ano. Uma varanda coberta não tem paredes, janelas nem portas para comprar, então normalmente custa bem menos que um m² fechado (estimativa) — e no seu clima ela é a sala (REGRA #2).",
+     "roi": {
+      "cost": "Neutro: cornijas, colunas e platibanda custam mais ou menos o que uma boa porta + azulejos custam (estimativa; sem preços nicaraguenses de molduras de espuma)",
+      "result": "Uma casa que parece de qualidade desde o portão; mais área de vida na sombra pelo mesmo orçamento",
+      "avoid": "Enfeite caindo, estradas de cupim, uma fachada que sai de moda rápido",
+      "verdict": "Faça — regra de projeto para toda casa"
+     }
+    },
+    {
+     "title": "A casa tropical honesta já existe — copie as proporções",
+     "text": "Veja o que sobrevive em lugares quentes e de tempestades: a casinha das Ilhas Cayman (um cômodo de profundidade, telhado de quatro águas, janelas com venezianas, varanda), a vila de Goa (blocos retangulares simples somados), a casa de rua de León e Granada (um retângulo simples, portas altas, o pátio atrás) e a minifalda nicaraguense (um retângulo; o 'módulo básico' comum é 6 × 6 m = 36 m², WHE 148). Nenhuma tem cornija ou coluna falsa. A beleza delas é proporção e material: vãos altos, sombra funda, uma só forma de telhado, madeira de verdade.\nRegras de proporção para copiar (tradição, não ciência testada): vãos mais altos que largos (cerca de 1:2, como as portas coloniais), alinhados num mesmo ritmo; o telhado se lê como uma forma só; os pilares da varanda são estrutura honesta, do tamanho da carga; um acento forte de material em vez de dez fracos."
+    }
+   ],
+   "tiers": {
+    "cheap": "Casa de trabalhador: um retângulo de 6 × 6 m ou 6 × 8 m, telhado de zinco de duas águas simples com empenas travadas e amarra em cada caibro (mais barato e fácil para a equipe; quatro águas se já fizeram um), varanda com telhado próprio, nenhum enfeite — paredes caiadas e uma cor de azulejo do R na porta.",
+    "smart": "Casa de praia: dois retângulos simples (o L de duas caixas), cada um com um telhado de quatro águas de 25–30° e beirais curtos, telhados de varanda separados, zero rincões; o dinheiro do enfeite vai para uma porta de entrada de madeira de lei maciça e azulejos pintados à mão no piso da varanda.",
+    "premium": "As mesmas formas honestas, materiais mais ricos: pilares e caibros de madeira de lei aparentes na varanda, porta e venezianas entalhadas, parede da cozinha e banheiro com azulejo — e nunca platibandas, cornijas ou isopor."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Zona sísmica alta: tirar platibandas, cornijas e decoração pesada elimina os riscos de queda que a FEMA classifica mais alto, e um retângulo simples é a planta mais regular para um terremoto. O ar salgado também enferruja primeiro o aço do concreto decorativo fino (avaliação nossa). Telhado de quatro águas + amarras funciona como está."
+    },
+    "caribbean": {
+     "why": "Costa de furacões: o telhado de quatro águas sem rincões é a decisão de forma mais útil (Habitat, PNNL), e menos bordas e molduras são menos peças para o vento arrancar. As chuvas longas fazem de cada rincão e moldura de espuma uma goteira ou um caminho de cupim. Beirais curtos e telhado da varanda separado."
+    }
+   },
+   "safety": "Um telhado de quatro águas não resiste a tempestades sozinho: Stevenson et al. 2018 viram que telhados de quatro águas ainda falham onde os caibros só estão pregados de viés na parede (o elo mais fraco, demanda/capacidade 0,98 vs 0,47 com amarras de furacão no modelo deles). Amarre cada caibro ou tesoura à cinta de amarração. Qualquer platibanda ou cornija de alvenaria sobre uma porta ou passagem deve ser travada por um engenheiro ou retirada — a FEMA avisa que consertos sem engenharia já falharam em terremotos. Nada de decoração de concreto (colunas, balaústres, arcos) sem um engenheiro conferir o caminho das cargas. Mantenha EPS/isopor longe do chão e da madeira; se usar em algum lugar, deixe visível para inspecionar cupim. Antes de apagar qualquer coisa, peça um orçamento local da porta, dos azulejos e do telhado da varanda: a economia só conta se for mesmo gasta ali.",
+   "steps": [
+    "Desenhe os cômodos fechados como 1–2 retângulos simples, cada um ≤2:1 (lição 2026-12-26). Primeiro a área: do que você precisa de verdade?",
+    "Conte os cantos: 4 por caixa. Cada recorte extra = mais parede, mais pilaretes, mais custo (Ibrahim: +4–12%).",
+    "Dê a cada caixa UM telhado de quatro águas, 25–30°, beirais curtos (≤45 cm); a varanda leva telhado próprio. Confira a planta de cobertura: zero rincões.",
+    "Lista para apagar: platibandas, cornijas, molduras de espuma, colunas falsas, arcos que não carregam nada, halls de pé-direito duplo.",
+    "Confira a proporção: vãos altos (~1:2) num mesmo ritmo; pilares da varanda do tamanho da carga real; um só acento de material.",
+    "Leve a economia: varanda mais funda, porta de entrada de madeira maciça, azulejos do R onde mãos e pés tocam.",
+    "Amarre cada caibro à cinta de amarração e inspecione antes de pôr a cobertura."
+   ],
+   "materials": [
+    {
+     "name": "Estrutura de telhado de quatro águas (madeira ou terças de aço)",
+     "cost": "Cerca de +5–10% de mão de obra vs duas águas (estimativa)",
+     "life": "50 anos com amarras, madeira tratada ou aço galvanizado (estimativa)",
+     "use": "Toda caixa fechada"
+    },
+    {
+     "name": "Amarras contra furacão",
+     "cost": "≈ C$1.500–3.500 por casa de 6 × 8 m (estimativa, COSTS.md)",
+     "life": "A vida do telhado se galvanizadas/inox perto do mar",
+     "use": "Cada caibro à cinta de amarração"
+    },
+    {
+     "name": "Cornijas e molduras de EPS (isopor)",
+     "cost": "Sem preço nicaraguense encontrado",
+     "life": "Curta ao sol; esconde túneis de cupim (ORNL)",
+     "use": "Não — apague de todos os projetos"
+    },
+    {
+     "name": "Porta de entrada de madeira de lei maciça",
+     "cost": "Ver lições da Semana 1",
+     "life": "50+ anos se coberta e com manutenção (estimativa)",
+     "use": "Para onde vai o dinheiro do enfeite"
+    },
+    {
+     "name": "Azulejos cerâmicos pintados à mão do R",
+     "cost": "Da oficina da fazenda",
+     "life": "Décadas em pisos e paredes",
+     "use": "Piso da varanda, moldura da porta, parede da cozinha"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Uma casa tradicional das Ilhas Cayman: um telhado simples, venezianas e varanda — sem cornija nem coluna falsa, e continua bonita um século depois."
+    },
+    {
+     "caption": "Uma rua de Granada: retângulos simples, portas altas, um mesmo ritmo. A proporção, não a decoração, faz essas fachadas bonitas."
+    },
+    {
+     "caption": "Uma vila da época portuguesa perto de Chapora, Goa: blocos simples sob telhados simples. Uma casa grande nos trópicos era feita somando caixas simples, não dobrando uma num labirinto de empenas."
+    },
+    {
+     "caption": "León vista de cima: muitos telhados simples, pouquíssimos rincões. O centro antigo ensina de quão poucas formas de telhado você precisa."
+    },
+    {
+     "caption": "Casas nas Bahamas depois do furacão Wilma (2005): o vento ataca cada borda, empena e moldura solta — quanto menos você constrói, menos ele arranca."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Proporcionalidade na composição arquitetônica (em espanhol)"
+    },
+    {
+     "t": "Como PROPORCIONAR no projeto arquitetônico — fácil (em espanhol)"
+    },
+    {
+     "t": "Num furacão o telhado não cai… ele sai voando! (em espanhol)"
+    },
+    {
+     "t": "Telhado de 4 águas (em espanhol)"
+    },
+    {
+     "t": "McMansions: as casas que as pessoas amam odiar (em inglês)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Os mesmos 96 m²: McMansão vs caixa honesta</text><text x=\"90\" y=\"32\" text-anchor=\"middle\" fill=\"#d9774a\" font-weight=\"bold\">McMANSÃO</text><text x=\"270\" y=\"32\" text-anchor=\"middle\" fill=\"#6fbf73\" font-weight=\"bold\">CAIXA HONESTA</text><line x1=\"180\" y1=\"24\" x2=\"180\" y2=\"210\" stroke=\"#ecebe4\" stroke-opacity=\"0.3\"/><g stroke=\"#d9774a\" stroke-width=\"1.4\" fill=\"none\"><rect x=\"25\" y=\"95\" width=\"130\" height=\"55\"/><polyline points=\"25,95 50,65 75,95\"/><polyline points=\"60,95 90,55 120,95\"/><polyline points=\"110,95 135,70 155,95\"/><rect x=\"20\" y=\"88\" width=\"140\" height=\"7\"/><rect x=\"72\" y=\"105\" width=\"6\" height=\"45\"/><rect x=\"102\" y=\"105\" width=\"6\" height=\"45\"/><path d=\"M80 150 L80 120 Q90 108 100 120 L100 150\"/></g><g fill=\"#d9774a\"><text x=\"68\" y=\"90\" text-anchor=\"middle\" font-size=\"10\">✕</text><text x=\"115\" y=\"90\" font-size=\"10\" text-anchor=\"middle\">✕</text></g><text x=\"90\" y=\"166\" text-anchor=\"middle\" fill=\"#d9774a\">✕ rincões = goteiras</text><text x=\"90\" y=\"178\" text-anchor=\"middle\" fill=\"#d9774a\">cornija + platibanda caem em sismos</text><text x=\"90\" y=\"190\" text-anchor=\"middle\" fill=\"#d9774a\">colunas falsas, isopor</text><text x=\"90\" y=\"202\" text-anchor=\"middle\" fill=\"#d9774a\">recortes: 44 m de parede, +8 cantos</text><g stroke=\"#6fbf73\" stroke-width=\"1.4\" fill=\"none\"><polygon points=\"215,95 245,68 295,68 325,95\"/><rect x=\"220\" y=\"95\" width=\"100\" height=\"55\"/><polyline points=\"320,105 345,112 345,150\"/><line x1=\"320\" y1=\"105\" x2=\"320\" y2=\"150\"/><rect x=\"240\" y=\"110\" width=\"12\" height=\"25\"/><rect x=\"290\" y=\"110\" width=\"12\" height=\"25\"/><rect x=\"262\" y=\"112\" width=\"16\" height=\"38\"/></g><rect x=\"262\" y=\"112\" width=\"16\" height=\"38\" fill=\"#d9774a\" fill-opacity=\"0.5\"/><g stroke=\"#ecebe4\" stroke-width=\"0.8\"><line x1=\"220\" y1=\"150\" x2=\"345\" y2=\"150\"/><rect x=\"320\" y=\"146\" width=\"25\" height=\"4\" fill=\"#d9774a\" fill-opacity=\"0.6\"/></g><text x=\"270\" y=\"62\" text-anchor=\"middle\" fill=\"#6fbf73\">UM telhado de 4 águas 25–30°</text><text x=\"345\" y=\"100\" text-anchor=\"end\" fill=\"#6fbf73\">varanda</text><text x=\"270\" y=\"166\" text-anchor=\"middle\" fill=\"#6fbf73\">8 × 12 m = 40 m de parede</text><text x=\"270\" y=\"178\" text-anchor=\"middle\" fill=\"#6fbf73\">zero rincões, amarra em cada caibro</text><text x=\"270\" y=\"190\" text-anchor=\"middle\" fill=\"#6fbf73\">economia → porta real + azulejos do R</text><text x=\"270\" y=\"202\" text-anchor=\"middle\" fill=\"#6fbf73\">vento de pico até 50% menor</text></svg>"
+  }
+ },
+ "prep": [
+  {
+   "topic": "Week-5 weekly (2027-01-01)",
+   "why": "Friday weekly merges 2026-12-25…28",
+   "found": "Chain: orient E–W + wing walls → two-box L with 5 cm joint and open courtyard → zone by wind (sleep upwind, fogón downwind, septic 20/30 m) → honest rectangles, one hip roof each, zero valleys, no ornament. Quiz numbers: CIBSE 166 vs 54 W/m², ≤2:1, 5 cm, 62% PM2.5, 20/30 m, +4–12% irregular plan, hip −50% peak pressure.",
+   "links": [
+    "https://core.ac.uk/download/478405312.pdf",
+    "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof?view=full"
+   ]
+  },
+  {
+   "topic": "Week 6 — Master architects (Bawa, Kéré, Baker, Lelé, Severiano Porto, Lina Bo Bardi)",
+   "why": "Next week's theme",
+   "found": "Not yet sourced. Start with Laurie Baker cost-reduction (rat-trap bond, filler slabs: % savings), Kéré's double roof at Gando, Lelé's prefab hospitals (Sarah network) — need open-licence photos.",
+   "links": []
+  },
+  {
+   "topic": "Nicaraguan cost per m² of house",
+   "why": "Today used Honduras BCH ~US$495/m² as reference",
+   "found": "INIDE publishes only the IPMC index (+6.86% 2025). Next: Cámara Nicaragüense de la Construcción, MTI/INVUR social-housing unit costs, contractor quotes in Chinandega.",
+   "links": [
+    "https://www.laprensani.com/2026/07/15/economia/3738747-la-arena-y-los-bloques-suben-de-precios-en-nicaragua-en-careciendo-el-costo-de-construccion"
+   ]
+  }
+ ],
+ "inspected": true
+}
