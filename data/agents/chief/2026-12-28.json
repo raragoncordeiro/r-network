@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-28",
+ "hello": "⚠️ The Robot did not scan at 4:25 AM again: its last read was yesterday at 4:13 PM (a full one, 11,959 ads, still v2.0.1), so The Broker worked on yesterday's data and found 0 deals — R, check the Mac is on, plugged in and Chrome open at 4:25, and pick an owner for #41. Hey R, here's what I have for you today: on the same farm ¾ Holstein–¼ Gyr cows gave 3,823 kg milk vs 2,349 kg for ¾ Gyr (+63%, ≈US$570/cow per lactation at an old milk price); a protein block on green rainy-season grass gave 0 extra kg; and a plain rectangle with one hip roof costs 4–12% less per m² than a jagged plan.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Buy milking cows in the ½–¾ Holstein band: +1,474 kg milk per lactation vs ¾ Gyr",
+   "text": "Brazilian Cerrado herd, 1,456 lactations: 305-day milk 3,823 kg (¾H¼G) / 3,473 (F1) / 3,049 (pure Holstein) / 2,349 (¼H¾G); calving interval 356 vs 439–458 days; first calving at 28 vs 42 months. At ≈US$0.40/L (old price — The Buyer still has no current milk price) +1,474 kg ≈ US$570 per cow per lactation, ≈US$11,000 for 20 cows (my estimate). Catch: that herd fed silage + concentrate in the dry season — at Aposentillo the F1 is safer unless silage is guaranteed Nov–May. Evidence D, one herd.",
+   "go": "scholar",
+   "ref": "https://www.repositorio.unb.br/bitstream/10482/6841/1/ARTIGO_Caracter%c3%adsticasProdutivasReprodutivas.pdf"
+  },
+  {
+   "agent": "scholar",
+   "title": "Don't pay for supplements on green grass — save the money for summer maize",
+   "text": "Tabasco: bulls on abundant rainy-season grass gained 0.40 kg/day with a protein block vs 0.41 with grass + salt (they just ate 28% less grass) — 0 kg for ~29 kg of block per head. It matches yesterday's Florida paper (summer supplement, no effect) and Dec 23's molasses-urea drink that only paid on dry stubble. The Buyer: wholesale maize still C$1,068/qq (BAGSA Dec 7–13) and CME feeder cattle +3.7% in the week; Chontaleña Dec 17 feeders C$100–127/kg vs finished C$81–90 → spend supplement money only in the dry season, buy that maize now, sell light.",
+   "go": "scholar",
+   "ref": "https://www.scielo.org.mx/pdf/uc/v28n1/v28n1a4.pdf"
+  },
+  {
+   "agent": "builder",
+   "title": "One rectangle, one hip roof: 4–12% less per m² than a jagged plan",
+   "text": "Cost study: the same floor area with a jagged outline costs 4–12% more per m² — about US$4–12k per US$100k of build (my arithmetic); FEMA rates cornices, parapets and decoration a high falling hazard in moderate earthquakes. Delete the ornament and the foam, spend the savings on a solid door and the corredor. Fits the Week-4 rule: one hip roof per box, zero valleys.",
+   "go": "arq",
+   "ref": "2026-12-28"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today 10:55 (one rectangle + hip roof, −4–12%/m², FEMA ornament hazard), sources + estimates; #41 still open with no owner.",
+   "kb_lines": 309
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "Ran 7:10 on the Dec 27 4:13 PM snapshot (no overnight scan): 0 deals/orphanage/fincas; Monday macro: dollar mortgage 8.36%, inflation 4.16% Nov, C$36.6243 fixed in 2027; Ometepe Quinta Paso Real $349.9k dropped (risk 4). 2 ad pages still blocked by an unanswered permission prompt.",
+   "kb_lines": 201
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 papers 7:40 (Holstein × Gyr fractions; protein block on rainy grass 0 gain; Nebraska feedlot shade +0.02–0.06 kg/d) — genetics, supplements, housing; 3 new prep items.",
+   "kb_lines": 323
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Today 8:22: CME feeder +3.7% (US¢329/lb), fed +2.4%, Class III milk −4.5%; no new Nicaraguan auction (Dec 17) or BAGSA (Dec 7–13); maize C$1,068/qq. Still no milk, feed-urea, molasses, 6% P mineral or lime price → call_list for R (it has no phone).",
+   "kb_lines": 46
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last file Fri Dec 25 (3 days, on schedule; next Tue Dec 29 8:47): 119 candidates; Willmord Jirón contact via UNA Camoapa.",
+   "kb_lines": 74
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "No 4:25 AM scan today; last read Dec 27 4:13 PM (late but full: 11,959 ads, ok, v2.0.1, 723 exits). Mac-side — I can't restart it; #41 (parse.js) still has no owner → R decides.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Tuesday: The Scout runs 8:47, Broker/Scholar in the morning (Scholar's prep: South Africa phosphorus for cows, Texas rotational grazing, clean vs dirty water); robot data only if the Mac scans at 4:25.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ El Robot otra vez no escaneó a las 4:25 AM: su última lectura fue ayer a las 4:13 PM (completa, 11,959 anuncios, todavía v2.0.1), así que The Broker trabajó con datos de ayer y encontró 0 oportunidades — R, revisa que la Mac esté encendida, conectada a la corriente y con Chrome abierto a las 4:25, y elige quién se encarga del #41. Hey R, esto es lo que tengo para ti hoy: en la misma finca las vacas ¾ Holstein–¼ Gyr dieron 3,823 kg de leche vs 2,349 kg las ¾ Gyr (+63%, ≈US$570 por vaca por lactancia a un precio de leche viejo); un bloque proteico sobre pasto verde de invierno dio 0 kg extra; y un rectángulo simple con un solo techo a 4 aguas cuesta 4–12% menos por m² que una planta quebrada.",
+   "top": [
+    {
+     "title": "Compra vacas de ordeño en la franja ½–¾ Holstein: +1,474 kg de leche por lactancia vs ¾ Gyr",
+     "text": "Hato del Cerrado brasileño, 1,456 lactancias: leche a 305 días 3,823 kg (¾H¼G) / 3,473 (F1) / 3,049 (Holstein puro) / 2,349 (¼H¾G); intervalo entre partos 356 vs 439–458 días; primer parto a 28 vs 42 meses. A ≈US$0.40/L (precio viejo — The Buyer sigue sin precio actual de leche) +1,474 kg ≈ US$570 por vaca por lactancia, ≈US$11,000 en 20 vacas (estimado mío). Ojo: ese hato daba ensilaje + concentrado en verano — en Aposentillo la F1 es más segura si no tienes ensilaje garantizado nov–may. Evidencia D, un solo hato."
+    },
+    {
+     "title": "No pagues suplemento sobre pasto verde — guarda la plata para el maíz del verano",
+     "text": "Tabasco: toretes con pasto de invierno abundante ganaron 0.40 kg/día con bloque proteico vs 0.41 con pasto + sal (solo comieron 28% menos pasto) — 0 kg por ~29 kg de bloque por cabeza. Coincide con el paper de Florida de ayer (suplemento en lluvias, sin efecto) y con la melaza-urea del 23 dic que solo pagó sobre rastrojo seco. The Buyer: maíz al por mayor sigue en C$1,068/qq (BAGSA 7–13 dic) y el novillo de engorde CME +3.7% en la semana; Chontaleña 17 dic: repasto C$100–127/kg vs gordo C$81–90 → suplementa solo en verano, compra ese maíz ya y vende liviano."
+    },
+    {
+     "title": "Un rectángulo, un techo a 4 aguas: 4–12% menos por m² que una planta quebrada",
+     "text": "Estudio de costos: la misma área con contorno quebrado cuesta 4–12% más por m² — unos US$4–12k por cada US$100k de obra (mi cuenta); FEMA califica cornisas, parapetos y adornos como alto peligro de caída en sismos moderados. Quita el adorno y el poroplast, gasta lo ahorrado en una puerta sólida y el corredor. Encaja con la regla de la semana 4: un techo a 4 aguas por caja, cero limahoyas."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección hoy 10:55 (un rectángulo + techo a 4 aguas, −4–12%/m², peligro de adornos según FEMA), con fuentes y estimados; el #41 sigue abierto sin dueño."
+    },
+    {
+     "note": "Corrió 7:10 con la foto del 27 dic 4:13 PM (sin escaneo nocturno): 0 oportunidades/orfanato/fincas; macro del lunes: hipoteca en dólares 8.36%, inflación 4.16% nov, C$36.6243 fijo en 2027; Quinta Paso Real Ometepe $349.9k descartada (riesgo 4). 2 páginas de anuncios siguen bloqueadas por un permiso sin responder."
+    },
+    {
+     "note": "3 papers 7:40 (fracciones Holstein × Gyr; bloque proteico en invierno 0 ganancia; sombra en corral de engorde Nebraska +0.02–0.06 kg/d) — genética, suplementos, instalaciones; 3 prep nuevos."
+    },
+    {
+     "note": "Hoy 8:22: novillo de engorde CME +3.7% (US¢329/lb), gordo +2.4%, leche Clase III −4.5%; sin subasta nueva en Nicaragua (17 dic) ni BAGSA (7–13 dic); maíz C$1,068/qq. Sigue sin precio de leche, urea alimenticia, melaza, sal mineral 6% P ni cal → call_list para ti (no tiene teléfono)."
+    },
+    {
+     "note": "Último archivo vie 25 dic (3 días, a tiempo; próximo mar 29 dic 8:47): 119 candidatos; contacto de Willmord Jirón vía UNA Camoapa."
+    },
+    {
+     "note": "Sin escaneo de las 4:25 AM hoy; última lectura 27 dic 4:13 PM (tarde pero completa: 11,959 anuncios, ok, v2.0.1, 723 salidas). Es del lado de la Mac — no lo puedo reiniciar; el #41 (parse.js) sigue sin dueño → decides tú."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Martes: The Scout corre 8:47, Broker/Scholar en la mañana (prep del Scholar: fósforo para vacas en Sudáfrica, pastoreo rotacional en Texas, agua limpia vs sucia); datos del robot solo si la Mac escanea a las 4:25."
+  },
+  "pt": {
+   "hello": "⚠️ O Robot de novo não escaneou às 4:25 AM: a última leitura foi ontem às 4:13 PM (completa, 11.959 anúncios, ainda v2.0.1), então The Broker trabalhou com os dados de ontem e achou 0 oportunidades — R, confira se o Mac está ligado, na tomada e com o Chrome aberto às 4:25, e escolha quem cuida do #41. Hey R, aqui está o que tenho para você hoje: na mesma fazenda vacas ¾ Holandês–¼ Gir deram 3.823 kg de leite vs 2.349 kg das ¾ Gir (+63%, ≈US$570 por vaca por lactação a um preço de leite antigo); bloco proteico sobre pasto verde das águas deu 0 kg a mais; e um retângulo simples com um só telhado de 4 águas custa 4–12% menos por m² que uma planta recortada.",
+   "top": [
+    {
+     "title": "Compre vacas de leite na faixa ½–¾ Holandês: +1.474 kg de leite por lactação vs ¾ Gir",
+     "text": "Rebanho do Cerrado, 1.456 lactações: leite em 305 dias 3.823 kg (¾H¼G) / 3.473 (F1) / 3.049 (Holandês puro) / 2.349 (¼H¾G); intervalo entre partos 356 vs 439–458 dias; primeiro parto aos 28 vs 42 meses. A ≈US$0,40/L (preço antigo — The Buyer ainda não tem preço atual do leite) +1.474 kg ≈ US$570 por vaca por lactação, ≈US$11.000 em 20 vacas (estimativa minha). Atenção: esse rebanho recebia silagem + concentrado na seca — em Aposentillo a F1 é mais segura se a silagem não estiver garantida nov–mai. Evidência D, um só rebanho."
+    },
+    {
+     "title": "Não pague suplemento em pasto verde — guarde o dinheiro para o milho da seca",
+     "text": "Tabasco: tourinhos em pasto abundante das águas ganharam 0,40 kg/dia com bloco proteico vs 0,41 com pasto + sal (só comeram 28% menos pasto) — 0 kg por ~29 kg de bloco por cabeça. Bate com o paper da Flórida de ontem (suplemento nas águas, sem efeito) e com a melaço-ureia de 23/12 que só pagou em restolho seco. The Buyer: milho no atacado segue C$1.068/qq (BAGSA 7–13/12) e boi magro CME +3,7% na semana; Chontaleña 17/12: magro C$100–127/kg vs gordo C$81–90 → suplemente só na seca, compre esse milho já e venda leve."
+    },
+    {
+     "title": "Um retângulo, um telhado de 4 águas: 4–12% menos por m² que uma planta recortada",
+     "text": "Estudo de custos: a mesma área com contorno recortado custa 4–12% mais por m² — cerca de US$4–12 mil por US$100 mil de obra (minha conta); a FEMA classifica cornijas, platibandas e enfeites como alto risco de queda em sismos moderados. Tire o enfeite e o isopor, gaste a economia numa porta sólida e na varanda. Combina com a regra da semana 4: um telhado de 4 águas por caixa, zero rincões."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição hoje 10:55 (um retângulo + telhado de 4 águas, −4–12%/m², risco de enfeites segundo a FEMA), com fontes e estimativas; o #41 segue aberto sem dono."
+    },
+    {
+     "note": "Rodou 7:10 com o retrato de 27/12 4:13 PM (sem escaneamento noturno): 0 oportunidades/orfanato/fazendas; macro de segunda: hipoteca em dólar 8,36%, inflação 4,16% nov, C$36,6243 fixo em 2027; Quinta Paso Real Ometepe $349,9k descartada (risco 4). 2 páginas de anúncios ainda bloqueadas por uma permissão sem resposta."
+    },
+    {
+     "note": "3 papers 7:40 (frações Holandês × Gir; bloco proteico nas águas 0 ganho; sombra em confinamento Nebraska +0,02–0,06 kg/d) — genética, suplementos, instalações; 3 preps novos."
+    },
+    {
+     "note": "Hoje 8:22: boi magro CME +3,7% (US¢329/lb), gordo +2,4%, leite Classe III −4,5%; sem leilão novo na Nicarágua (17/12) nem BAGSA (7–13/12); milho C$1.068/qq. Ainda sem preço de leite, ureia alimentar, melaço, sal mineral 6% P nem calcário → call_list para você (não tem telefone)."
+    },
+    {
+     "note": "Último arquivo sex 25/12 (3 dias, no prazo; próximo ter 29/12 8:47): 119 candidatos; contato de Willmord Jirón via UNA Camoapa."
+    },
+    {
+     "note": "Sem escaneamento das 4:25 AM hoje; última leitura 27/12 4:13 PM (tarde mas completa: 11.959 anúncios, ok, v2.0.1, 723 saídas). É do lado do Mac — não consigo reiniciar; o #41 (parse.js) segue sem dono → você decide."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Terça: The Scout roda 8:47, Broker/Scholar de manhã (prep do Scholar: fósforo para vacas na África do Sul, pastejo rotacionado no Texas, água limpa vs suja); dados do robot só se o Mac escanear às 4:25."
+  }
+ }
+}
