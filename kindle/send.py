@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""Busca papers de acceso abierto de los autores de authors.json y los manda al Kindle.
+SEND=1 envía; sin eso solo prueba (no envía ni marca nada).
+Secrets: KINDLE_EMAIL, GMAIL_USER, GMAIL_APP_PASSWORD (OPENALEX_KEY opcional)."""
+import json,os,re,smtplib,sys,time,unicodedata,urllib.parse,urllib.request
+from email.message import EmailMessage
+HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(HERE)
+STATE=os.path.join(ROOT,"data/kindle/sent.json"); MAX=17*1024*1024
+UA={"User-Agent":"Mozilla/5.0 (compatible; R-Kindle/1.0)"}
+env=lambda k:(os.environ.get(k) or "").strip()
+
+def get(url,limit=None,timeout=40):
+    if not url.lower().startswith(("https://","http://")): raise ValueError("url")
+    with urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=timeout) as r:
+        return r.read((limit or 50_000_000)+1)
+
+def api(path,**q):
+    if env("OPENALEX_KEY"): q["api_key"]=env("OPENALEX_KEY")
+    u=f"https://api.openalex.org/{path}?{urllib.parse.urlencode(q)}"
+    for i in range(4):
+        try: return json.loads(get(u))
+        except Exception as e:
+            err=type(e).__name__+" "+str(getattr(e,"code","")); time.sleep(3*(i+1))
+    raise RuntimeError(f"OpenAlex {path}: {err}")   # sin URL: puede llevar la llave
+
+def places(a): return " | ".join(x["institution"]["display_name"] for x in a.get("affiliations",[]))
+
+def ids(a):
+    if a.get("ids"): return a["ids"]
+    c=[x for x in api("authors",search=a["nombre"],per_page=15)["results"] if re.search(a["pista"],places(x),re.I)]
+    c.sort(key=lambda x:-x["works_count"])
+    for x in c[:4]: print("   candidato",x["id"].split("/")[-1],x["display_name"],x["works_count"],"|",places(x)[:120])
+    return [c[0]["id"].split("/")[-1]] if c else []
+
+def works(a):
+    i=ids(a)
+    if not i: print("   !! autor no encontrado"); return []
+    r=api("works",filter=f"authorships.author.id:{'|'.join(i)},is_oa:true,type:article|preprint|review|book-chapter|report",sort="cited_by_count:desc",per_page=100)["results"]
+    def lead(w): return any(x["author"]["id"].split("/")[-1] in i and x["author_position"] in("first","last") for x in w["authorships"])
+    return sorted(r,key=lambda w:not lead(w))   # primero los que lideró, y dentro, los más citados
+
+def pdf(w):
+    urls=[]
+    for l in [w.get("best_oa_location")]+w.get("locations",[]):
+        if l and l.get("is_oa") and l.get("pdf_url") and l["pdf_url"] not in urls: urls.append(l["pdf_url"])
+    for u in urls[:4]:
+        try:
+            b=get(u,MAX)
+            if b[:1024].find(b"%PDF")>=0 and len(b)<=MAX: return b
+        except Exception as e: print("     x",urllib.parse.urlsplit(u).netloc,type(e).__name__,getattr(e,"code",""))
+    return None
+
+def key(w): return (w.get("doi") or w["id"]).lower()
+def norm(s): return re.sub(r"[^a-z0-9]","",unicodedata.normalize("NFKD",s or "").encode("ascii","ignore").decode().lower())
+
+def mail(name,w,b,conv):
+    t=re.sub(r"<[^>]+>","",w["title"]); t=" ".join(t.split())
+    fn=re.sub(r"[^\w .\-]","",f"{name.split()[-1]} {w['publication_year']} - {t}")[:120].strip()+".pdf"
+    m=EmailMessage(); m["From"]=env("GMAIL_USER"); m["To"]=env("KINDLE_EMAIL"); m["Subject"]="Convert" if conv else "Paper"
+    m.set_content(t); m.add_attachment(b,maintype="application",subtype="pdf",filename=fn)
+    with smtplib.SMTP_SSL("smtp.gmail.com",465,timeout=90) as s:
+        s.login(env("GMAIL_USER"),env("GMAIL_APP_PASSWORD").replace(" ","")); s.send_message(m)
+
+def main():
+    send=env("SEND")=="1"; need=[k for k in("KINDLE_EMAIL","GMAIL_USER","GMAIL_APP_PASSWORD") if not env(k)]
+    if send and need: sys.exit("Faltan secrets en GitHub: "+", ".join(need))
+    if send and not env("KINDLE_EMAIL").lower().endswith("@kindle.com"): sys.exit("KINDLE_EMAIL debe terminar en @kindle.com")
+    cfg=json.load(open(os.path.join(HERE,"authors.json"),encoding="utf-8"))
+    sent=json.load(open(STATE,encoding="utf-8")) if os.path.exists(STATE) else []
+    done={x["id"] for x in sent}|{norm(x["titulo"]) for x in sent}
+    queues=[]
+    for a in cfg["autores"]:
+        if not a["on"]: continue
+        print("##",a["nombre"])
+        try: q=works(a)
+        except Exception as e: print("   !!",e); continue
+        q=[w for w in q if w.get("title") and key(w) not in done and norm(w["title"]) not in done]
+        print(f"   {len(q)} abiertos por leer"); queues.append((a["nombre"],q))
+    n=0; tries={}
+    if queues:                              # el turno rota según lo ya enviado
+        k=len(sent)%len(queues); queues=queues[k:]+queues[:k]
+    while n<cfg["por_semana"] and any(q for _,q in queues):
+        for name,q in queues:
+            while q and n<cfg["por_semana"] and tries.get(name,0)<25:
+                w=q.pop(0); tries[name]=tries.get(name,0)+1
+                if key(w) in done or norm(w["title"]) in done: continue
+                b=pdf(w)
+                if not b: continue
+                if send:
+                    mail(name,w,b,cfg.get("convertir"))
+                    sent.append({"id":key(w),"titulo":w["title"],"autor":name,"año":w["publication_year"],"enviado":time.strftime("%Y-%m-%d")})
+                    os.makedirs(os.path.dirname(STATE),exist_ok=True)
+                    json.dump(sent,open(STATE,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
+                done|={key(w),norm(w["title"])}; n+=1
+                print("ENVIADO" if send else "PRUEBA",f"[{name}] {w['publication_year']} {w['title'][:110]} ({len(b)//1024} KB)"); break
+            if tries.get(name,0)>=25: q.clear()
+    print(f"Total: {n}")
+    if not n: sys.exit("No se encontró ningún PDF")
+if __name__=="__main__": main()

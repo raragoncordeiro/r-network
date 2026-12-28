@@ -1,0 +1,32 @@
+name: Kindle - papers de la semana
+on:
+  schedule:
+    - cron: '17 21 * * 0'   # domingos, 4:17-5:17 PM en Nueva York
+  workflow_dispatch:         # botón "Run workflow": envía de verdad
+  push:                      # cambios al robot: solo prueba, no envía
+    paths: ['kindle/**', '.github/workflows/kindle.yml']
+permissions:
+  contents: write
+concurrency: kindle
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u kindle/send.py
+        env:
+          SEND: ${{ github.event_name != 'push' && '1' || '' }}
+          KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          OPENALEX_KEY: ${{ secrets.OPENALEX_KEY }}
+      - name: guardar lo enviado
+        if: always()
+        run: |
+          [ -d data/kindle ] || exit 0
+          git add data/kindle
+          git diff --cached --quiet && exit 0
+          git config user.name "R-Kindle"; git config user.email "noreply@github.com"
+          git commit -qm "Kindle: papers enviados"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done; exit 1
