@@ -1,9 +1,9 @@
 {
  "summary": {
   "updated": "2026-12-27",
-  "picks": 70,
+  "picks": 71,
   "exited": 10,
-  "active": 59,
+  "active": 60,
   "hits": 8,
   "misses": 1,
   "hit_rate": 89,
@@ -13,20 +13,37 @@
   "pick_exit_rate": 14,
   "market_exit_rate": 17.2,
   "market_median_days_to_exit": {
-   "apartamentos": 27,
-   "casas": 23.0,
+   "apartamentos": 26,
+   "casas": 23,
    "comercial": 22.0,
-   "edificios": 27,
+   "edificios": 26,
    "fincas": 11,
    "playa": 12,
    "renta_aptos": 11,
-   "renta_casas": 15.0,
+   "renta_casas": 14.0,
    "renta_local": 19,
    "renta_ofic": 23,
    "terrenos": 18
   }
  },
  "picks": [
+  {
+   "id": "33418267",
+   "flagged": "2026-12-27",
+   "section": "fincas",
+   "title": "Ganga: Finca Agroecológica, Tierras para Cultivos y Ganadería todo el año (producción de leche y carne)",
+   "cat": "fincas",
+   "loc": "Rama",
+   "price_flag": 468000,
+   "metric": "130.7 mz (913,380 m²) → $3,580/mz; only finca filed under Rama (n=1), so no municipio median",
+   "risk": 4,
+   "times": 1,
+   "price_now": 468000,
+   "price_change_pct": 0.0,
+   "status": "active",
+   "days_since_flag": 0,
+   "verdict": "pending"
+  },
   {
    "id": "32461447",
    "flagged": "2026-12-22",
@@ -431,7 +448,7 @@
    "status": "exited",
    "exit_date": "2026-12-27",
    "days_to_exit": 18,
-   "vs_market_days": -5.0,
+   "vs_market_days": -5,
    "verdict": "hit"
   },
   {
@@ -467,7 +484,7 @@
    "status": "exited",
    "exit_date": "2026-12-21",
    "days_to_exit": 13,
-   "vs_market_days": -10.0,
+   "vs_market_days": -10,
    "verdict": "hit"
   },
   {
@@ -520,7 +537,7 @@
    "status": "exited",
    "exit_date": "2026-12-19",
    "days_to_exit": 12,
-   "vs_market_days": -11.0,
+   "vs_market_days": -11,
    "verdict": "hit"
   },
   {
@@ -539,7 +556,7 @@
    "status": "exited",
    "exit_date": "2026-12-27",
    "days_to_exit": 20,
-   "vs_market_days": -3.0,
+   "vs_market_days": -3,
    "verdict": "hit"
   },
   {
@@ -558,7 +575,7 @@
    "status": "exited",
    "exit_date": "2026-12-27",
    "days_to_exit": 20,
-   "vs_market_days": -3.0,
+   "vs_market_days": -3,
    "verdict": "hit"
   },
   {
@@ -577,7 +594,7 @@
    "status": "exited",
    "exit_date": "2026-12-27",
    "days_to_exit": 20,
-   "vs_market_days": -3.0,
+   "vs_market_days": -3,
    "verdict": "hit"
   },
   {
@@ -1060,7 +1077,7 @@
    "status": "exited",
    "exit_date": "2026-12-03",
    "days_to_exit": 2,
-   "vs_market_days": -21.0,
+   "vs_market_days": -21,
    "verdict": "hit"
   },
   {
@@ -1113,7 +1130,7 @@
    "status": "exited",
    "exit_date": "2026-12-27",
    "days_to_exit": 26,
-   "vs_market_days": 3.0,
+   "vs_market_days": 3,
    "verdict": "pending"
   },
   {

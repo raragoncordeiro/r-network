@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "market_updated": "2026-12-27T19:16:16.686Z",
+ "market_updated": "2026-12-27T21:13:41.033Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
@@ -10,7 +10,7 @@
    "dup_share_pct": 18.9
   },
   "casas": {
-   "with_m2": 4007,
+   "with_m2": 4006,
    "clusters": 524,
    "extra_copies": 1806,
    "dup_share_pct": 45.1
@@ -88,5 +88,24 @@
    "dup_share_pct": 26.3
   }
  },
- "picks": []
+ "picks": [
+  {
+   "id": "33418267",
+   "section": "fincas",
+   "loc": "Rama",
+   "price": 468000,
+   "m2": 913380,
+   "bd": null,
+   "ba": null,
+   "sel": "Rachel",
+   "exact_copies": [],
+   "near_same_loc": [],
+   "near_other_loc": 0,
+   "cluster_price_range": [
+    468000,
+    468000
+   ],
+   "is_cheapest_copy": true
+  }
+ ]
 }

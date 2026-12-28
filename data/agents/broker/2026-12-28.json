@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-28",
+ "hook": "Hey R, the robot did not scan last night, so today runs on yesterday's 4:13 PM data (11,959 ads, 0 new since then): no house, orphanage or finca pick passes your rule. Monday macro: dollar mortgages are at 8.36% (October, down from 8.40% a year ago), close to the 8.5% your Carretera a Masaya buyer got; inflation 4.16% in November, córdoba fixed at 36.6243 through 2027.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Data: no Dec 28 scan — same snapshot as yesterday 4:13 PM",
+   "detail": "data/status.json: day 2026-12-27, 21:13 UTC, 406 pages, 11,959 active, ok=true (robot 2.0.1, commit 5521cdb). No robot commit since. I re-ran both screens on it: 210 raw house flags (≥15% below barrio $/m², n≥5, >$180k) and 56 raw finca flags (≥15% below municipio $/mz) — the same ones rejected since Nov 30 (lot m² read as built m², generic 'Managua' locations, vr²/mz typos, 'IS SOLD' titles). None first seen after Dec 5 → 0 deals."
+  },
+  {
+   "headline": "Macro (Monday): dollar mortgage 8.36%, inflation 4.16%, C$36.6243 fixed",
+   "detail": "Bank rates (BCN via La Prensa, Nov 26, data to October): dollar mortgage 8.36% long term (8.40% a year ago, 8.68% Dec 2025); all dollar loans 10.47% (10.67%); cattle (ganadero) dollar loans 10.36% short / 11.63% long; agricultural 9.67% / 9.03%. R's real sale benchmark (Carretera a Masaya $280k at 8.5%) is in line. Inflation (INIDE via Rio Times, Dec 16): 4.16% y/y in November (4.33% Oct; 2.89% Nov 2025), 0.51% m/m, food +0.86% m/m; BCN raised its 2026 range to 3.5–4.5%. Basic basket C$21,788 in October (+C$1,229 y/y, La Prensa Nov 18). Exchange rate fixed at C$36.6243 per US$ with 0% crawl in 2027; reserves US$10,076.6M end-September. Remittances: BCN still publishes no 2026 figure; IDB had Q1 2026 +7.5% y/y (vs +18.2% in 2025) and expects a slowdown (Infobae, Jun 18). Meaning: fixed rate + falling loan rates + slower remittances = flat-to-soft demand for mid-price houses; mortgage cost on a $230k median house at 8.36%/20 yrs ≈ $1,980/month (estimate)."
+  },
+  {
+   "headline": "Outside source: Ometepe 'Quinta Paso Real' $349.9k — not a pick",
+   "detail": "RE/MAX Coastal Properties (remax-centralamerica.com 00158184098, not on Encuentra24): Altagracia, 22,739 m² (3.25 mz), 4-bd house built 2007, caretaker's quarters, ~1 acre bananas, cut from $399k. Island land lots at Altagracia ask $32.8–32.9k/mz (RE/MAX 31006371 + 31012603) ≈ $107k → ≈ $243k for the house; $87.5k per bedroom vs $54k (Altagracia 5-bd $270k), $55k (Esquipulas $165k) and $83k (Moyogalpa 3-bd $249k). Built m² and water not stated; 3.25 mz is too small for an irrigated dairy. Devil's Advocate: risk 4 → dropped."
+  },
+  {
+   "headline": "House index flat: $230k median, $846/m² (Dec 20: same)",
+   "detail": "history.json casas Dec 27: $230k / $846.46 (4,498 houses, capped); Dec 20: $230k / $846.46 → 0.0% w/w. Fincas: $289.5k median, 302 active, 0 new / 0 exits in the last row."
+  },
+  {
+   "headline": "Photos of exits: 1,395/1,502 kept (92.9%)",
+   "detail": "Listings that left in the last 7 days that still have a photo id (Dec 27 snapshot). New ads since Dec 9 with a photo: 154 of 1,329 (11.6%) — new-ad photo capture still weak."
+  },
+  {
+   "headline": "Since Nov 30: 1,778 listings added, 2,488 off the portal now",
+   "detail": "From fs and a in market.json. 'Off the portal' is not 'sold'. The dashboard panel still needs an app change (index.html)."
+  },
+  {
+   "headline": "My record: 71 picks, 8 hits, 1 miss — hit rate 89% (provisional)",
+   "detail": "scorecard.py (Dec 27 snapshot): 10 picks exited (14% vs 17.2% for the market). R has rated 1 pick so far; 1 real sale logged."
+  }
+ ],
+ "watch": "Whether the robot scans tonight: two late-day reads on Dec 27 (one partial) and none last night — if tomorrow's status.json still says 2026-12-27, The Builder should look at issue #41. Ad pages from the robot are still blocked by an unanswered permission prompt (El Rama 33418267 and Reparto San Juan 33422567 did not open again).",
+ "prep": [
+  {
+   "topic": "Robot catch-up: Dec 28 scan",
+   "why": "No scan last night; Dec 27 had a partial read between two full ones.",
+   "found": "status.json day 2026-12-27, 11,959 active, commit 5521cdb.",
+   "next": "Check status day + rows; if full, diff new/exits/price cuts vs 5521cdb; re-screen.",
+   "sources": [
+    "data/status.json",
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "El Rama 130.7 mz dairy/beef finca $468k (last try)",
+   "why": "Only 100+ mz cattle finca with a river that came in; private seller.",
+   "found": "$3,580/mz; ad page blocked twice (Dec 27, Dec 28); no web copy found by search.",
+   "next": "Try the ad once more; else drop and keep the robot keywords only.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-farms/ganga-finca-agroecologica-tierras-para-cultivos-y-ganaria-todo-el-ano-produccion-de-leche-y-carne/33418267"
+   ]
+  },
+  {
+   "topic": "Reparto San Juan KW $320k on 950 vr²",
+   "why": "'Oportunidad' on a 663.77 m² lot in a strong barrio.",
+   "found": "Ad blocked Dec 28; no built m² or rooms in robot data.",
+   "next": "Web search for a KW copy → built m², rooms, use; else drop.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/kw-oportunidad-en-reparto-san-juan/33422567"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 0,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-27 21:13 UTC, commit 5521cdb — no Dec 28 scan)",
+   "remax-centralamerica.com (Ometepe, 00158184098)",
+   "laprensani.com",
+   "riotimesonline.com",
+   "infobae.com"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-27T21:13:41.033Z",
+  "note": "7:10 daily run on the Dec 27 4:13 PM snapshot (no robot scan overnight). Pages opened: La Prensa ×2, Rio Times, Infobae, RE/MAX 00158184098. Blocked by an unanswered permission prompt: encuentra24 33418267 and 33422567. Filé Mignon: nothing new qualified (0 new ads). Devil's Advocate: Quinta Paso Real risk 4 → dropped.",
+  "macro_sources": [
+   "https://www.laprensani.com/2026/11/26/economia/3816754-se-abaratan-las-tasas-de-interes-de-la-gran-mayoria-de-los-creditos-de-los-bancos-en-nicaragua",
+   "https://www.riotimesonline.com/nicaragua-inflation-november-2026-inide/",
+   "https://www.laprensani.com/2026/11/18/economia/3813576-lo-que-ocultaba-el-inide-canasta-basica-va-rumbo-a-los-22000-cordobas",
+   "https://www.infobae.com/nicaragua/2026/06/18/remesas-hacia-nicaragua-crecieron-75-en-el-primer-trimestre-de-2026-pero-advierten-disminucion-para-el-resto-del-ano/"
+  ],
+  "other_sources": [
+   "https://www.remax-centralamerica.com/00158184098"
+  ]
+ },
+ "tr": {
+  "es": {
+   "hook": "Hola R, el robot no escaneó anoche, así que hoy trabajo con los datos de ayer a las 4:13 PM (11,959 anuncios, 0 nuevos desde entonces): ninguna casa, opción de orfanato ni finca pasa tu regla. Macro del lunes: las hipotecas en dólares están en 8.36% (octubre, bajando de 8.40% hace un año), cerca del 8.5% que consiguió el comprador de Carretera a Masaya; inflación 4.16% en noviembre, córdoba fijo en 36.6243 hasta 2027.",
+   "market": [
+    {
+     "headline": "Datos: sin escaneo del 28 dic — la misma foto de ayer 4:13 PM",
+     "detail": "data/status.json: día 2026-12-27, 21:13 UTC, 406 páginas, 11,959 activos, ok=true (robot 2.0.1, commit 5521cdb). Ningún commit del robot desde entonces. Volví a correr los dos filtros: 210 alertas brutas de casas (≥15% bajo el $/m² del barrio, n≥5, >$180k) y 56 de fincas (≥15% bajo el $/mz del municipio) — las mismas rechazadas desde el 30 nov (m² de lote leído como construcción, ubicaciones genéricas 'Managua', errores vr²/mz, títulos 'IS SOLD'). Ninguna vista por primera vez después del 5 dic → 0 ofertas."
+    },
+    {
+     "headline": "Macro (lunes): hipoteca en dólares 8.36%, inflación 4.16%, C$36.6243 fijo",
+     "detail": "Tasas bancarias (BCN vía La Prensa, 26 nov, datos a octubre): hipoteca en dólares 8.36% largo plazo (8.40% hace un año, 8.68% dic 2025); todos los préstamos en dólares 10.47% (10.67%); crédito ganadero en dólares 10.36% corto / 11.63% largo; agrícola 9.67% / 9.03%. Tu venta real de referencia (Carretera a Masaya $280k al 8.5%) está en línea. Inflación (INIDE vía Rio Times, 16 dic): 4.16% interanual en noviembre (4.33% oct; 2.89% nov 2025), 0.51% mensual, alimentos +0.86% mensual; el BCN subió su rango 2026 a 3.5–4.5%. Canasta básica C$21,788 en octubre (+C$1,229 interanual, La Prensa 18 nov). Tipo de cambio fijo en C$36.6243 por US$ con deslizamiento 0% en 2027; reservas US$10,076.6M a fin de septiembre. Remesas: el BCN sigue sin publicar cifra 2026; el BID dio +7.5% interanual en el 1er trimestre 2026 (vs +18.2% en 2025) y espera desaceleración (Infobae, 18 jun). Qué significa: cambio fijo + tasas bajando + remesas más lentas = demanda plana o floja para casas de precio medio; la cuota de una casa mediana de $230k al 8.36% a 20 años ≈ $1,980/mes (estimado)."
+    },
+    {
+     "headline": "Otra fuente: 'Quinta Paso Real' en Ometepe $349.9k — no es pick",
+     "detail": "RE/MAX Coastal Properties (remax-centralamerica.com 00158184098, no está en Encuentra24): Altagracia, 22,739 m² (3.25 mz), casa de 4 hab construida en 2007, cuarto del cuidador, ~1 acre de bananos, rebajada de $399k. Los lotes de tierra en la isla, en Altagracia, piden $32.8–32.9k/mz (RE/MAX 31006371 + 31012603) ≈ $107k → ≈ $243k por la casa; $87.5k por habitación vs $54k (Altagracia 5 hab $270k), $55k (Esquipulas $165k) y $83k (Moyogalpa 3 hab $249k). No dice m² construidos ni fuente de agua; 3.25 mz es muy poco para una lechería con riego. Abogado del Diablo: riesgo 4 → descartada."
+    },
+    {
+     "headline": "Índice de casas plano: mediana $230k, $846/m² (20 dic: igual)",
+     "detail": "history.json casas 27 dic: $230k / $846.46 (4,498 casas, con tope); 20 dic: $230k / $846.46 → 0.0% semanal. Fincas: mediana $289.5k, 302 activas, 0 nuevas / 0 salidas en la última fila."
+    },
+    {
+     "headline": "Fotos de salidas: 1,395/1,502 conservadas (92.9%)",
+     "detail": "Anuncios que salieron en los últimos 7 días y aún tienen id de foto (foto del 27 dic). Anuncios nuevos desde el 9 dic con foto: 154 de 1,329 (11.6%) — la captura de fotos de anuncios nuevos sigue floja."
+    },
+    {
+     "headline": "Desde el 30 nov: 1,778 anuncios agregados, 2,488 fuera del portal hoy",
+     "detail": "Con fs y a de market.json. 'Fuera del portal' no es 'vendido'. El panel del dashboard todavía necesita un cambio en la app (index.html)."
+    },
+    {
+     "headline": "Mi récord: 71 picks, 8 aciertos, 1 fallo — tasa de acierto 89% (provisional)",
+     "detail": "scorecard.py (foto del 27 dic): 10 picks salieron (14% vs 17.2% del mercado). Has calificado 1 pick hasta ahora; 1 venta real registrada."
+    }
+   ],
+   "watch": "Si el robot escanea esta noche: el 27 dic hubo dos lecturas tarde (una parcial) y anoche ninguna — si mañana status.json sigue diciendo 2026-12-27, The Builder debería revisar el issue #41. Las páginas de anuncios del robot siguen bloqueadas por un permiso sin responder (El Rama 33418267 y Reparto San Juan 33422567 no abrieron otra vez).",
+   "prep": [
+    {
+     "topic": "Robot: escaneo del 28 dic",
+     "why": "Anoche no hubo escaneo; el 27 dic hubo una lectura parcial entre dos completas.",
+     "found": "status.json día 2026-12-27, 11,959 activos, commit 5521cdb.",
+     "next": "Revisar día + filas; si está completo, comparar nuevos/salidas/rebajas contra 5521cdb y volver a filtrar."
+    },
+    {
+     "topic": "Finca de leche/carne en El Rama, 130.7 mz, $468k (último intento)",
+     "why": "La única finca ganadera de 100+ mz con río que entró; dueño directo.",
+     "found": "$3,580/mz; página del anuncio bloqueada dos veces (27 y 28 dic); la búsqueda web no encontró copia.",
+     "next": "Intentar el anuncio una vez más; si no, descartarla y quedarnos con las palabras clave del robot."
+    },
+    {
+     "topic": "Reparto San Juan KW $320k en 950 vr²",
+     "why": "'Oportunidad' en un lote de 663.77 m² en un barrio fuerte.",
+     "found": "Anuncio bloqueado el 28 dic; sin m² construidos ni cuartos en los datos del robot.",
+     "next": "Buscar copia de KW en la web → m² construidos, cuartos, uso; si no, descartar."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, o robô não fez a varredura ontem à noite, então hoje trabalho com os dados de ontem às 16:13 (11.959 anúncios, 0 novos desde então): nenhuma casa, opção de orfanato ou fazenda passa na sua regra. Macro de segunda: as hipotecas em dólar estão em 8,36% (outubro, abaixo dos 8,40% de um ano atrás), perto dos 8,5% que o comprador da Carretera a Masaya conseguiu; inflação de 4,16% em novembro, córdoba fixo em 36,6243 até 2027.",
+   "market": [
+    {
+     "headline": "Dados: sem varredura de 28/12 — a mesma foto de ontem 16:13",
+     "detail": "data/status.json: dia 2026-12-27, 21:13 UTC, 406 páginas, 11.959 ativos, ok=true (robô 2.0.1, commit 5521cdb). Nenhum commit do robô desde então. Rodei de novo os dois filtros: 210 alertas brutos de casas (≥15% abaixo do $/m² do bairro, n≥5, >$180k) e 56 de fazendas (≥15% abaixo do $/mz do município) — os mesmos rejeitados desde 30/11 (m² do lote lido como construção, localizações genéricas 'Managua', erros vr²/mz, títulos 'IS SOLD'). Nenhum visto pela primeira vez depois de 5/12 → 0 oportunidades."
+    },
+    {
+     "headline": "Macro (segunda): hipoteca em dólar 8,36%, inflação 4,16%, C$36,6243 fixo",
+     "detail": "Juros bancários (BCN via La Prensa, 26/11, dados até outubro): hipoteca em dólar 8,36% longo prazo (8,40% um ano atrás, 8,68% dez 2025); todos os empréstimos em dólar 10,47% (10,67%); crédito pecuário em dólar 10,36% curto / 11,63% longo; agrícola 9,67% / 9,03%. Sua venda real de referência (Carretera a Masaya $280k a 8,5%) está em linha. Inflação (INIDE via Rio Times, 16/12): 4,16% em 12 meses em novembro (4,33% out; 2,89% nov 2025), 0,51% no mês, alimentos +0,86% no mês; o BCN elevou a faixa de 2026 para 3,5–4,5%. Cesta básica C$21.788 em outubro (+C$1.229 em 12 meses, La Prensa 18/11). Câmbio fixo em C$36,6243 por US$ com deslize 0% em 2027; reservas US$10.076,6M no fim de setembro. Remessas: o BCN continua sem publicar número de 2026; o BID deu +7,5% no 1º trimestre de 2026 (vs +18,2% em 2025) e espera desaceleração (Infobae, 18/06). O que significa: câmbio fixo + juros caindo + remessas mais lentas = demanda estável a fraca para casas de preço médio; a parcela de uma casa mediana de $230k a 8,36% em 20 anos ≈ $1.980/mês (estimativa)."
+    },
+    {
+     "headline": "Outra fonte: 'Quinta Paso Real' em Ometepe $349,9k — não é pick",
+     "detail": "RE/MAX Coastal Properties (remax-centralamerica.com 00158184098, não está no Encuentra24): Altagracia, 22.739 m² (3,25 mz), casa de 4 quartos construída em 2007, casa do caseiro, ~1 acre de bananeiras, reduzida de $399k. Os lotes de terra na ilha, em Altagracia, pedem $32,8–32,9k/mz (RE/MAX 31006371 + 31012603) ≈ $107k → ≈ $243k pela casa; $87,5k por quarto vs $54k (Altagracia 5 quartos $270k), $55k (Esquipulas $165k) e $83k (Moyogalpa 3 quartos $249k). Não informa m² construídos nem fonte de água; 3,25 mz é pouco para uma leiteria irrigada. Advogado do Diabo: risco 4 → descartada."
+    },
+    {
+     "headline": "Índice de casas estável: mediana $230k, $846/m² (20/12: igual)",
+     "detail": "history.json casas 27/12: $230k / $846,46 (4.498 casas, com teto); 20/12: $230k / $846,46 → 0,0% na semana. Fazendas: mediana $289,5k, 302 ativas, 0 novas / 0 saídas na última linha."
+    },
+    {
+     "headline": "Fotos das saídas: 1.395/1.502 mantidas (92,9%)",
+     "detail": "Anúncios que saíram nos últimos 7 dias e ainda têm id de foto (foto de 27/12). Anúncios novos desde 9/12 com foto: 154 de 1.329 (11,6%) — a captura de fotos de anúncios novos continua fraca."
+    },
+    {
+     "headline": "Desde 30/11: 1.778 anúncios adicionados, 2.488 fora do portal hoje",
+     "detail": "Com fs e a do market.json. 'Fora do portal' não é 'vendido'. O painel do dashboard ainda precisa de uma mudança no app (index.html)."
+    },
+    {
+     "headline": "Meu histórico: 71 picks, 8 acertos, 1 erro — taxa de acerto 89% (provisória)",
+     "detail": "scorecard.py (foto de 27/12): 10 picks saíram (14% vs 17,2% do mercado). Você avaliou 1 pick até agora; 1 venda real registrada."
+    }
+   ],
+   "watch": "Se o robô faz a varredura hoje à noite: em 27/12 houve duas leituras tarde (uma parcial) e ontem nenhuma — se amanhã o status.json ainda disser 2026-12-27, The Builder deve olhar a issue #41. As páginas de anúncios do robô continuam bloqueadas por uma permissão sem resposta (El Rama 33418267 e Reparto San Juan 33422567 não abriram de novo).",
+   "prep": [
+    {
+     "topic": "Robô: varredura de 28/12",
+     "why": "Sem varredura ontem; em 27/12 houve uma leitura parcial entre duas completas.",
+     "found": "status.json dia 2026-12-27, 11.959 ativos, commit 5521cdb.",
+     "next": "Checar dia + linhas; se completo, comparar novos/saídas/reduções com 5521cdb e filtrar de novo."
+    },
+    {
+     "topic": "Fazenda de leite/corte em El Rama, 130,7 mz, $468k (última tentativa)",
+     "why": "A única fazenda de gado de 100+ mz com rio que entrou; dono direto.",
+     "found": "$3.580/mz; página do anúncio bloqueada duas vezes (27 e 28/12); a busca na web não achou cópia.",
+     "next": "Tentar o anúncio mais uma vez; senão, descartar e ficar com as palavras-chave do robô."
+    },
+    {
+     "topic": "Reparto San Juan KW $320k em 950 vr²",
+     "why": "'Oportunidade' num lote de 663,77 m² num bairro forte.",
+     "found": "Anúncio bloqueado em 28/12; sem m² construídos nem quartos nos dados do robô.",
+     "next": "Buscar cópia da KW na web → m² construídos, quartos, uso; senão, descartar."
+    }
+   ]
+  }
+ }
+}
