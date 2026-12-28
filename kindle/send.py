@@ -61,6 +61,22 @@ def mail(name,w,b,conv):
     with smtplib.SMTP_SSL("smtp.gmail.com",465,timeout=90) as s:
         s.login(env("GMAIL_USER"),env("GMAIL_APP_PASSWORD").replace(" ","")); s.send_message(m)
 
+def link(w):
+    l=w.get("best_oa_location") or {}
+    return l.get("pdf_url") or l.get("landing_page_url") or w.get("doi") or w["id"]
+
+def catalog(cat,sent):
+    ok={x["id"] for x in sent}
+    o=["# Papers por autor","","Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ = ya enviado al Kindle.",""]
+    for name,q in cat:
+        o+=[f"## {name} ({len(q)})",""]
+        for i,w in enumerate(q,1):
+            t=" ".join(re.sub(r"<[^>]+>","",w["title"]).split()).replace("[","(").replace("]",")")
+            o.append(f"{i}. {'✅ ' if key(w) in ok else ''}[{t}](<{link(w)}>) · {w['publication_year']} · {w.get('language') or '?'} · {w['cited_by_count']} citas")
+        o.append("")
+    os.makedirs(os.path.dirname(STATE),exist_ok=True)
+    open(os.path.join(os.path.dirname(STATE),"CATALOGO.md"),"w",encoding="utf-8").write("\n".join(o))
+
 def main():
     send=env("SEND")=="1"; need=[k for k in("KINDLE_EMAIL","GMAIL_USER","GMAIL_APP_PASSWORD") if not env(k)]
     if send and need: sys.exit("Faltan secrets en GitHub: "+", ".join(need))
@@ -68,13 +84,14 @@ def main():
     cfg=json.load(open(os.path.join(HERE,"authors.json"),encoding="utf-8"))
     sent=json.load(open(STATE,encoding="utf-8")) if os.path.exists(STATE) else []
     done={x["id"] for x in sent}|{norm(x["titulo"]) for x in sent}
-    queues=[]
+    queues=[]; cat=[]
     for a in cfg["autores"]:
         if not a["on"]: continue
         print("##",a["nombre"])
         try: q=works(a)
         except Exception as e: print("   !!",e); continue
-        q=[w for w in q if w.get("title") and key(w) not in done and norm(w["title"]) not in done]
+        q=[w for w in q if w.get("title")]; cat.append((a["nombre"],list(q)))
+        q=[w for w in q if key(w) not in done and norm(w["title"]) not in done]
         print(f"   {len(q)} abiertos por leer"); queues.append((a["nombre"],q))
     n=0; tries={}
     if queues:                              # el turno rota según lo ya enviado
@@ -94,6 +111,7 @@ def main():
                 done|={key(w),norm(w["title"])}; n+=1
                 print("ENVIADO" if send else "PRUEBA",f"[{name}] {w['publication_year']} {w['title'][:110]} ({len(b)//1024} KB)"); break
             if tries.get(name,0)>=25: q.clear()
+    catalog(cat,sent)
     print(f"Total: {n}")
     if not n: sys.exit("No se encontró ningún PDF")
 if __name__=="__main__": main()
