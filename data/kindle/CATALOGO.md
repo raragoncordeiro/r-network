@@ -4,7 +4,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 ## Luís César Dias Drumond (31)
 
-1. [Produção de matéria seca em pastagem de Tifton 85 irrigada, com diferentes doses de dejeto líquido de suíno](<https://www.scielo.br/j/eagri/a/TrFgcVV3NJH5RH7CdfpPjrN/?lang=pt&format=pdf>) · 2006 · pt · 51 citas
+1. ✅ [Produção de matéria seca em pastagem de Tifton 85 irrigada, com diferentes doses de dejeto líquido de suíno](<https://www.scielo.br/j/eagri/a/TrFgcVV3NJH5RH7CdfpPjrN/?lang=pt&format=pdf>) · 2006 · pt · 51 citas
 2. [Respostas ecofisiológicas de cafeeiros submetidos ao deficit hídrico para concentração da florada no Cerrado de Minas Gerais](<https://www.scielo.br/j/pab/a/rGKsD9HXVYV5czb5hPfmF6y/?lang=pt&format=pdf>) · 2015 · pt · 49 citas
 3. [Uniformidade de distribuição superficial e subsuperficial de água e de água residuária de suinocultura com irrigação por aspersão em malha](<https://www.scielo.br/j/eagri/a/D5LPDmSdsbMzrZBpnLWPnzF/?lang=pt&format=pdf>) · 2006 · pt · 25 citas
 4. [CRESCIMENTO E PRODUTIVIDADE DE BRACHIARIA ADUBADA E IRRIGADA POR GOTEJAMENTO SUBSUPERFICIAL](<http://revistas.fca.unesp.br/index.php/irriga/article/download/3743/2628>) · 2020 · pt · 14 citas
@@ -42,7 +42,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 2. [Plasma concentrations of substance P and cortisol in beef calves after castration or simulated castration](<https://avmajournals.avma.org/downloadpdf/journals/ajvr/69/6/ajvr.69.6.751.pdf>) · 2008 · en · 184 citas
 3. [A mixed treatment comparison meta-analysis of metaphylaxis treatments for bovine respiratory disease in beef cattle](<https://krex.k-state.edu/bitstreams/5cffdb0d-9e8f-40df-bcc0-8319c9171817/download>) · 2017 · en · 96 citas
 4. [Analgesic efficacy of sodium salicylate in an amphotericin B-induced bovine synovitis-arthritis model](<https://www.journalofdairyscience.org/article/S0022030209706952/pdf>) · 2009 · en · 70 citas
-5. [Survey to describe current feeder cattle health and well-being program recommendations made by Feedlot Veterinary Consultants in the United States and Canada](<https://bovine-ojs-tamu.tdl.org/bovine/article/download/2787/2777>) · 2011 · en · 53 citas
+5. ✅ [Survey to describe current feeder cattle health and well-being program recommendations made by Feedlot Veterinary Consultants in the United States and Canada](<https://bovine-ojs-tamu.tdl.org/bovine/article/download/2787/2777>) · 2011 · en · 53 citas
 6. [Effects of two anti-inflammatory drugs on physiologic variables and milk production in cows with endotoxin-induced mastitis](<https://avmajournals.avma.org/downloadpdf/journals/ajvr/65/1/ajvr.65.1.64.pdf>) · 2004 · en · 53 citas
 7. [Lung tissue concentrations and plasma pharmacokinetics of danofloxacin in calves with acute pneumonia](<https://avmajournals.avma.org/downloadpdf/view/journals/ajvr/54/6/ajvr.1993.54.06.937.pdf>) · 1993 · en · 41 citas
 8. [Antimicrobial usage in broiler chicken production in the United States, 2013–2021](<https://www.frontiersin.org/articles/10.3389/fvets.2023.1139908/pdf>) · 2023 · en · 34 citas
@@ -64,7 +64,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 24. [Case Report—Myonecrosis in Feedlot Cattle](<https://www.iastatedigitalpress.com/air/article/id/6715/download/pdf/>) · 2006 · en · 0 citas
 25. [Practical aspects of flexible labeling in feedlots](<https://avmajournals.avma.org/downloadpdf/journals/javma/207/7/javma.1995.207.07.0901.pdf>) · 1995 · en · 0 citas
 26. [Animal and Human Multidrug-Resistant, Cephalosporin-Resistant Salmonella Isolates Expressing a Plasmid-Mediated CMY-2 AmpC β-Lactamase](<https://europepmc.org/articles/PMC90151>) · 2000 · en · 361 citas
-27. [Antimicrobial Drug Use in Veterinary Medicine](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1939-1676.2005.tb02739.x>) · 2005 · en · 280 citas
+27. [Antimicrobial Drug Use in Veterinary Medicine](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1939-1676.2005.tb02739.x>) · 2005 · en · 281 citas
 28. [Genomic signatures of Mannheimia haemolytica that associate with the lungs of cattle with respiratory disease, an integrative conjugative element, and antibiotic resistance genes](<https://bmcgenomics.biomedcentral.com/track/pdf/10.1186/s12864-016-3316-8>) · 2016 · en · 75 citas
 29. [Pharmacokinetics and pharmacodynamics of gamithromycin in pulmonary epithelial lining fluid in naturally occurring bovine respiratory disease in multisource commingled feedlot cattle](<https://digitalcommons.unl.edu/context/hruskareports/article/1354/viewcontent/DeDonder_JVPT_2015_Pharmacokinetics_and_pharmacodynamics.pdf>) · 2015 · en · 39 citas
 30. [Comparison of the complement fixation test and competitive ELISA for serodiagnosis of Anaplasma marginale infection in experimentally infected steers](<https://avmajournals.avma.org/downloadpdf/journals/ajvr/68/8/ajvr.68.8.872.pdf>) · 2007 · en · 37 citas
@@ -102,42 +102,42 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 ## Dani Rodrik (100)
 
-1. [Institutions Rule: The Primacy of Institutions Over Geography and Integration in Economic Development](<https://dash.harvard.edu/bitstreams/47266f34-9d71-4344-bfdd-9e1d8773f6ef/download>) · 2004 · en · 6102 citas
-2. [Distributive Politics and Economic Growth](<https://www.nber.org/papers/w3668.pdf>) · 1994 · en · 5475 citas
-3. [What you export matters](<https://www.nber.org/papers/w11905.pdf>) · 2006 · en · 4149 citas
-4. [Why Do More Open Economies Have Bigger Governments?](<https://doi.org/10.3386/w5537>) · 1998 · en · 3687 citas
-5. [Premature deindustrialization](<https://www.nber.org/papers/w20935.pdf>) · 2015 · en · 3273 citas
-6. [Economic development as self-discovery](<https://www.nber.org/papers/w8952.pdf>) · 2003 · en · 2691 citas
+1. [Institutions Rule: The Primacy of Institutions Over Geography and Integration in Economic Development](<https://dash.harvard.edu/bitstreams/47266f34-9d71-4344-bfdd-9e1d8773f6ef/download>) · 2004 · en · 6103 citas
+2. [Distributive Politics and Economic Growth](<https://www.nber.org/papers/w3668.pdf>) · 1994 · en · 5477 citas
+3. [What you export matters](<https://www.nber.org/papers/w11905.pdf>) · 2006 · en · 4152 citas
+4. [Why Do More Open Economies Have Bigger Governments?](<https://doi.org/10.3386/w5537>) · 1998 · en · 3688 citas
+5. [Premature deindustrialization](<https://www.nber.org/papers/w20935.pdf>) · 2015 · en · 3276 citas
+6. [Economic development as self-discovery](<https://www.nber.org/papers/w8952.pdf>) · 2003 · en · 2693 citas
 7. [The Real Exchange Rate and Economic Growth](<https://muse.jhu.edu/article/261232/pdf>) · 2008 · en · 2398 citas
-8. [Where Did All The Growth Go? External Shocks, Social Conflict, and Growth Collapses](<https://doi.org/10.3386/w6350>) · 1999 · en · 2315 citas
-9. [Industrial Policy for the Twenty-First Century](<https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=617544>) · 2004 · en · 2310 citas
-10. [Populism and the economics of globalization](<https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=2992819>) · 2018 · en · 2038 citas
-11. [Globalization, Structural Change and Productivity Growth](<https://doi.org/10.3386/w17143>) · 2011 · en · 1827 citas
-12. [Institutions Rule: The Primacy of Institutions over Geography and Integration in Economic Development](<https://doi.org/10.3386/w9305>) · 2002 · en · 1810 citas
-13. [Institutions for high-quality growth: What they are and how to acquire them](<https://papers.nber.org/papers/w7540.pdf>) · 2000 · en · 1424 citas
+8. [Where Did All The Growth Go? External Shocks, Social Conflict, and Growth Collapses](<https://doi.org/10.3386/w6350>) · 1999 · en · 2316 citas
+9. [Industrial Policy for the Twenty-First Century](<https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=617544>) · 2004 · en · 2311 citas
+10. [Populism and the economics of globalization](<https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=2992819>) · 2018 · en · 2039 citas
+11. [Globalization, Structural Change and Productivity Growth](<https://doi.org/10.3386/w17143>) · 2011 · en · 1829 citas
+12. [Institutions Rule: The Primacy of Institutions over Geography and Integration in Economic Development](<https://doi.org/10.3386/w9305>) · 2002 · en · 1812 citas
+13. [Institutions for high-quality growth: What they are and how to acquire them](<https://papers.nber.org/papers/w7540.pdf>) · 2000 · en · 1426 citas
 14. [Growth Accelerations](<https://www.nber.org/papers/w10566.pdf>) · 2005 · en · 1367 citas
-15. [Trade Policy and Economic Growth: A Skeptic's Guide to Cross-National Evidence](<https://www.nber.org/chapters/c11058.pdf>) · 1999 · en · 1230 citas
-16. [Policy uncertainty and private investment in developing countries](<https://www.nber.org/papers/w2999.pdf>) · 1991 · en · 1042 citas
-17. [What's So Special about China's Exports?](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1749-124X.2006.00038.x>) · 2006 · en · 984 citas
-18. [How Far Will International Economic Integration Go?](<https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.14.1.177>) · 2000 · en · 942 citas
+15. [Trade Policy and Economic Growth: A Skeptic's Guide to Cross-National Evidence](<https://www.nber.org/chapters/c11058.pdf>) · 1999 · en · 1232 citas
+16. [Policy uncertainty and private investment in developing countries](<https://www.nber.org/papers/w2999.pdf>) · 1991 · en · 1041 citas
+17. [What's So Special about China's Exports?](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1749-124X.2006.00038.x>) · 2006 · en · 985 citas
+18. [How Far Will International Economic Integration Go?](<https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.14.1.177>) · 2000 · en · 943 citas
 19. [Why are some people (and countries) more protectionist than others?](<https://papers.nber.org/papers/w8461.pdf>) · 2004 · en · 898 citas
 20. [Getting Interventions Right: How South Korea and Taiwan Grew Rich](<https://www.nber.org/papers/w4964.pdf>) · 1995 · en · 861 citas
-21. [Second-Best Institutions](<https://doi.org/10.3386/w14050>) · 2008 · en · 856 citas
-22. [The New Economics of Industrial Policy](<https://www.annualreviews.org/content/journals/10.1146/annurev-economics-081023-024638?crawler=true&mimetype=application/pdf>) · 2024 · en · 852 citas
-23. [Economic Growth in East Asia: Accumulation versus Assimilation](<https://www.brookings.edu/wp-content/uploads/1997/06/1996b_bpea_collins_bosworth_rodrik.pdf>) · 1996 · en · 849 citas
+21. [Second-Best Institutions](<https://doi.org/10.3386/w14050>) · 2008 · en · 857 citas
+22. [The New Economics of Industrial Policy](<https://www.annualreviews.org/content/journals/10.1146/annurev-economics-081023-024638?crawler=true&mimetype=application/pdf>) · 2024 · en · 850 citas
+23. ✅ [Economic Growth in East Asia: Accumulation versus Assimilation](<https://www.brookings.edu/wp-content/uploads/1997/06/1996b_bpea_collins_bosworth_rodrik.pdf>) · 1996 · en · 849 citas
 24. [The Social Cost of Foreign Exchange Reserves](<https://doi.org/10.3386/w11952>) · 2006 · en · 754 citas
 25. [Why Does Globalization Fuel Populism? Economics, Culture, and the Rise of Right-Wing Populism](<https://doi.org/10.2139/ssrn.3649890>) · 2021 · en · 748 citas
-26. [Short-Term Capital Flows](<https://doi.org/10.3386/w7364>) · 1999 · en · 709 citas
+26. [Short-Term Capital Flows](<https://doi.org/10.3386/w7364>) · 1999 · en · 710 citas
 27. [Chapter 28 Political economy of trade policy](<https://www.sciencedirect.com/science/article/pii/S1573440405800085/pdf>) · 1995 · en · 677 citas
 28. [What Do Trade Agreements Really Do?](<https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.32.2.73>) · 2018 · en · 659 citas
-29. [Institutions for High-Quality Growth: What They are and How to Acquire Them](<https://doi.org/10.3386/w7540>) · 2000 · en · 634 citas
+29. [Institutions for High-Quality Growth: What They are and How to Acquire Them](<https://doi.org/10.3386/w7540>) · 2000 · en · 635 citas
 30. [Premature Deindustrialization](<https://doi.org/10.3386/w20935>) · 2015 · en · 541 citas
-31. [What You Export Matters](<https://doi.org/10.3386/w11905>) · 2005 · en · 522 citas
+31. [What You Export Matters](<https://doi.org/10.3386/w11905>) · 2005 · en · 523 citas
 32. [An African Growth Miracle?](<https://doi.org/10.3386/w20188>) · 2016 · en · 462 citas
 33. [What's So Special about China's Exports?](<https://doi.org/10.3386/w11947>) · 2006 · en · 456 citas
-34. [Trade Policy and Economic Performance in Sub-Saharan Africa](<https://doi.org/10.3386/w6562>) · 1998 · en · 444 citas
+34. [Trade Policy and Economic Performance in Sub-Saharan Africa](<https://doi.org/10.3386/w6562>) · 1998 · en · 443 citas
 35. [Coordination failures and government policy: A model with applications to East Asia and Eastern Europe](<https://www.sciencedirect.com/science/article/pii/0022199695013865/pdf>) · 1996 · en · 443 citas
-36. [Getting Interventions Right: How South Korea and Taiwan Grew Rich](<https://doi.org/10.3386/w4964>) · 1994 · en · 424 citas
+36. [Getting Interventions Right: How South Korea and Taiwan Grew Rich](<https://doi.org/10.3386/w4964>) · 1994 · en · 425 citas
 37. [Did the Malaysian Capital Controls Work?](<https://doi.org/10.3386/w8142>) · 2001 · en · 391 citas
 38. [Patents, appropriate technology, and North-South trade](<https://www.nber.org/papers/w2974.pdf>) · 1991 · en · 386 citas
 39. [The Future of Economic Convergence](<https://doi.org/10.3386/w17400>) · 2011 · en · 346 citas
@@ -147,13 +147,13 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 43. [Populism and the Economics of Globalization](<https://doi.org/10.3386/w23559>) · 2017 · en · 327 citas
 44. [The New Development Economics: We Shall Experiment, but How Shall We Learn?](<https://doi.org/10.2139/ssrn.1296115>) · 2009 · en · 322 citas
 45. [From “Hindu Growth” to Productivity Surge: The Mystery of the Indian Growth Transition](<https://doi.org/10.2139/ssrn.878900>) · 2005 · en · 311 citas
-46. [Understanding South Africa's economic puzzles](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1468-0351.2008.00343.x>) · 2008 · en · 294 citas
+46. [Understanding South Africa's economic puzzles](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1468-0351.2008.00343.x>) · 2008 · en · 295 citas
 47. [Economic Development as Self-Discovery](<https://doi.org/10.3386/w8952>) · 2002 · en · 294 citas
 48. [Goodbye Washington Consensus, hello Washington confusion?: A review of the World Bank's 'Economic growth in the 1990s: Learning from a decade of reform'](<http://www.doiserbia.nb.rs/ft.aspx?id=1452-595X0802135R>) · 2008 · en · 282 citas
 49. [Why is there Multilateral Lending?](<https://doi.org/10.3386/w5160>) · 1995 · en · 277 citas
 50. [Rule of Law, Democracy, Openness, and Income: Estimating the Interrelationships](<https://doi.org/10.3386/w10750>) · 2004 · en · 253 citas
 51. [Growth Strategies](<https://doi.org/10.3386/w10050>) · 2003 · en · 249 citas
-52. [The Recent Growth Boom in Developing Economies: A Structural Change Perspective](<https://doi.org/10.3386/w23132>) · 2017 · en · 246 citas
+52. [The Recent Growth Boom in Developing Economies: A Structural Change Perspective](<https://doi.org/10.3386/w23132>) · 2017 · en · 247 citas
 53. [In Search of the Holy Grail: Policy Convergence, Experimentation, and Economic Performance](<https://doi.org/10.2139/ssrn.329901>) · 2005 · en · 229 citas
 54. [TFPG Controversies, Institutions, and Economic Performance in East Asia](<https://doi.org/10.3386/w5914>) · 1997 · en · 224 citas
 55. [Why Are Some People (and Countries) More Protectionist Than Others?](<https://doi.org/10.3386/w8461>) · 2001 · en · 215 citas
@@ -165,7 +165,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 61. [Trade, Social Insurance, and the Limits to Globalization](<https://doi.org/10.3386/w5905>) · 1997 · en · 161 citas
 62. [Institutions and Economic Performance - Getting Institutions Right](<http://www.cesifo-group.de/DocDL/dicereport204-forum2.pdf>) · 2004 · en · 160 citas
 63. [The Political Economy of Liberal Democracy](<https://doi.org/10.2139/ssrn.2973082>) · 2020 · en · 158 citas
-64. [Trade Policy Reform as Institutional Reform](<https://publications.iadb.org/publications/english/document/Trade-Policy-Reform-as-Institutional-Reform.pdf>) · 2000 · en · 146 citas
+64. [Trade Policy Reform as Institutional Reform](<https://publications.iadb.org/publications/english/document/Trade-Policy-Reform-as-Institutional-Reform.pdf>) · 2000 · en · 147 citas
 65. [Building a Good Jobs Economy](<https://scholarship.law.columbia.edu/context/faculty_scholarship/article/3612/viewcontent/Sabel_Building_a_Good_Jobs_Economy_SSRN_id3533430.pdf>) · 2020 · en · 135 citas
 66. [Policy Uncertainty and Private Investment in Developing Countries](<https://doi.org/10.3386/w2999>) · 1989 · en · 131 citas
 67. [Symposium on Globalization in Perspective: An Introduction](<https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.12.4.3>) · 1998 · en · 129 citas
@@ -185,7 +185,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 81. [Policies for economic diversification](<https://repositorio.cepal.org/bitstreams/65330888-3826-4956-a06a-256d5bfa0b14/download>) · 2005 · en · 96 citas
 82. [What Drives Public Employment?](<https://doi.org/10.3386/w6141>) · 1997 · en · 87 citas
 83. [Do the Benefits of Fixed Exchange Rates Outweigh Their Costs? The Franc Zone in Africa](<https://doi.org/10.3386/w3727>) · 1991 · en · 87 citas
-84. [Political-Economy Arguments for a Uniform Tariff](<https://www.nber.org/papers/w3661.pdf>) · 1993 · en · 85 citas
+84. [Political-Economy Arguments for a Uniform Tariff](<https://www.nber.org/papers/w3661.pdf>) · 1993 · en · 86 citas
 85. [The New Economics of Industrial Policy](<https://doi.org/10.2139/ssrn.4542861>) · 2023 · en · 81 citas
 86. [The Political Economy of Ideas: On Ideas Versus Interests in Policymaking](<https://doi.org/10.3386/w24467>) · 2018 · en · 81 citas
 87. [From “Hindu Growth” to Productivity Surge: The Mystery of the Indian Growth Transition](<https://www.elibrary.imf.org/downloadpdf/journals/001/2004/077/001.2004.issue-077-en.xml>) · 2004 · en · 81 citas
@@ -198,16 +198,16 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 94. [From 'Hindu Growth' to Productivity Surge: The Mystery of the Indian Growth Transition](<https://doi.org/10.2139/ssrn.529064>) · 2004 · en · 71 citas
 95. [A Policy Matrix for Inclusive Prosperity](<https://doi.org/10.3386/w28736>) · 2021 · en · 68 citas
 96. [Taking Trade Policy Seriously: Export Subsidization as a Case Study in Policy Effectiveness](<https://doi.org/10.3386/w4567>) · 1993 · en · 68 citas
-97. [Trade Policy and Economic Growth: A Skeptic's Guide to the Cross-National Evidence](<https://www.journals.uchicago.edu/doi/epdf/10.1086/654419>) · 2000 · en · 2859 citas
+97. [Trade Policy and Economic Growth: A Skeptic's Guide to the Cross-National Evidence](<https://www.journals.uchicago.edu/doi/epdf/10.1086/654419>) · 2000 · en · 2860 citas
 98. [Reconfiguring Industrial Policy: A Framework with an Application to South Africa](<https://www.hks.harvard.edu/sites/default/files/centers/cid/files/publications/faculty-working-papers/168.pdf>) · 2008 · en · 238 citas
 99. [Structural Change, Fundamentals and Growth: A Framework and Case Studies](<https://doi.org/10.3386/w23378>) · 2017 · en · 216 citas
 100. [When Economic Reform Goes Wrong: Cashews in Mozambique](<https://doi.org/10.3386/w9117>) · 2002 · en · 151 citas
 
 ## Ronald S. Burt (30)
 
-1. [Social Network Analysis: Foundations and Frontiers on Advantage](<https://pure.eur.nl/en/publications/37d5f435-12da-4e51-ab32-3b290fa79056>) · 2013 · en · 851 citas
+1. ✅ [Social Network Analysis: Foundations and Frontiers on Advantage](<https://pure.eur.nl/en/publications/37d5f435-12da-4e51-ab32-3b290fa79056>) · 2013 · en · 852 citas
 2. [Structural Holes: The Social Structure of Competition](<https://www.persee.fr/doc/rfsoc_0035-2969_1995_num_36_4_4430>) · 1995 · en · 724 citas
-3. [Le capital social, les trous structuraux et l'entrepreneur](<https://www.persee.fr/doc/rfsoc_0035-2969_1995_num_36_4_4421>) · 1995 · fr · 471 citas
+3. [Le capital social, les trous structuraux et l'entrepreneur](<https://www.persee.fr/doc/rfsoc_0035-2969_1995_num_36_4_4421>) · 1995 · fr · 472 citas
 4. [Chinese Entrepreneurs, Social Networks, and Guanxi](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/43CF75DF8F6CDF6EF8047C2566F091AE/S1740877617000067a.pdf/div-class-title-chinese-entrepreneurs-social-networks-and-span-class-italic-guanxi-span-div.pdf>) · 2017 · en · 313 citas
 5. [Networks, Creativity, and Time: Staying Creative through Brokerage and Network Rejuvenation](<https://lbsresearch.london.edu/id/eprint/1689/1/AMJ-2019-1209.final.pdf>) · 2021 · en · 210 citas
 6. [A note on sociometric order in the general social survey network data](<https://doi.org/10.1016/s0378-8733(86)80002-8>) · 1986 · en · 168 citas
@@ -238,7 +238,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 ## Iain Thomson (2)
 
-1. [Heidegger's Contributions to Education (from Thinking)](<https://ojs.lib.uwo.ca/index.php/chiasma/article/download/303/153>) · 2015 · en · 2 citas
+1. ✅ [Heidegger's Contributions to Education (from Thinking)](<https://ojs.lib.uwo.ca/index.php/chiasma/article/download/303/153>) · 2015 · en · 2 citas
 2. [Rorty, Heidegger, and the Danger and Promise of the Technological Archive](<https://escholarship.org/content/qt4b09r4st/qt4b09r4st.pdf?t=l4s1gs>) · 2010 · en · 2 citas
 
 ## Sila Carneiro da Silva (100)
@@ -332,7 +332,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 87. [Effects of two post-grazing heights on morphogenic and structural characteristics of guinea grass under rotational grazing](<https://repositorio.udesc.br/handle/UDESC/11121>) · 2010 · en · 20 citas
 88. [Morphogenetic and structural characteristics of tillers of guinea grass of different age and grazing severities](<https://www.scielo.br/j/rbz/a/tZWsQvRXJNC3r5dDrgpbH3L/?lang=en&format=pdf>) · 2011 · en · 19 citas
 89. [Dynamics of forage accumulation in Elephant grass subjected to rotational grazing intensities](<https://www.scielo.br/j/rbz/a/k5QNJ7yWvZhrtBfYmxzdPSc/?lang=en&format=pdf>) · 2013 · en · 17 citas
-90. [Desempenho de ovinos e respostas de pastagens de Florakirk (Cynodon spp) submetidas a regimes de desfolha sob lotação contínua](<https://bia.iz.sp.gov.br/index.php/bia/article/download/899/893>) · 2000 · en · 17 citas
+90. [Desempenho de ovinos e respostas de pastagens de Florakirk (Cynodon spp) submetidas a regimes de desfolha sob lotação contínua](<https://bia.iz.sp.gov.br/index.php/bia/article/download/899/893>) · 2000 · pt · 17 citas
 91. [Citrus pulp-based supplement reduces the detrimental effects of high grazing pressure on the performance of beef cattle under a rotational system of Urochloa brizantha](<https://www.scielo.br/pdf/rbspa/v20/1519-9940-rbspa-20-e0362019.pdf>) · 2019 · en · 14 citas
 92. [N-alkanes to estimate voluntary forage intake of cattle using controlled-release capsules](<https://www.scielo.br/j/sa/a/MB5KNDjWFVhrskWwRwgTLRF/?lang=en&format=pdf>) · 2008 · en · 12 citas
 93. [Herbage utilisation efficiency of continuously stocked pastures during periods of restricted pasture growth](<https://repositorio.udesc.br/handle/UDESC/4687>) · 2019 · en · 10 citas
@@ -372,7 +372,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 24. [Nutrient excretion from cattle grazing nitrogen‐fertilized grass or grass–legume pastures](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/agj2.20675>) · 2021 · en · 52 citas
 25. [Ecosystem services provided by silvopastoral systems: a review](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/054177A0FFD3CBE9763F0C0B9E65CE90/S0021859624000595a.pdf/div-class-title-ecosystem-services-provided-by-silvopastoral-systems-a-review-div.pdf>) · 2024 · en · 51 citas
 26. [Water footprint, herbage, and livestock responses for nitrogen‐fertilized grass and grass–legume grazing systems](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/csc2.20568>) · 2021 · en · 50 citas
-27. [Aspectos agronômicos e bromatológicos de leguminosas forrageiras no Nordeste Brasileiro](<https://www.uco.es/ucopress/az/index.php/az/article/download/4739/2993>) · 2008 · es · 48 citas
+27. [Aspectos agronômicos e bromatológicos de leguminosas forrageiras no Nordeste Brasileiro](<https://www.uco.es/ucopress/az/index.php/az/article/download/4739/2993>) · 2008 · pt · 48 citas
 28. [Elephant grass clones for silage production](<https://www.scielo.br/j/sa/a/3MsQbn6VVV5SsBXqq4KVgNv/?lang=en&format=pdf>) · 2013 · en · 47 citas
 29. [Efeitos da Adubação e de Nematicida no Crescimento e na Produção da Palma Forrageira (Opuntia ficus indica Mill) cv. Gigante](<https://www.scielo.br/j/rbz/a/PHjvTYhJ5T5JpjXtTBzFJbM/?lang=pt&format=pdf>) · 2002 · pt · 44 citas
 30. [Fodder development in sub‐Saharan Africa: An introduction](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/agj2.20924>) · 2021 · en · 43 citas
@@ -449,7 +449,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 ## Enrique Murgueitio (30)
 
-1. [Sustainable, efficient livestock production with high biodiversity and good welfare for animals](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3790492/pdf/rspb20132025.pdf>) · 2013 · en · 441 citas
+1. [Sustainable, efficient livestock production with high biodiversity and good welfare for animals](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3790492/pdf/rspb20132025.pdf>) · 2013 · en · 442 citas
 2. [Feeding ruminants using Tithonia diversifolia as forage](<https://medcraveonline.com/JDVAR/JDVAR-05-00146.pdf>) · 2017 · en · 44 citas
 3. [Incentivos para los sistemas silvopastoriles en América Latina](<https://www.redalyc.org/pdf/837/83712269002.pdf>) · 2009 · es · 44 citas
 4. [Influence of silvopastoral systems on bird diversity in La Vieja watershed, Colombia.](<http://hdl.handle.net/11554/6403>) · 2009 · es · 26 citas
@@ -484,11 +484,11 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 1. [Animal source foods: Sustainability problem or malnutrition and sustainability solution? Perspective matters](<https://doi.org/10.1016/j.gfs.2019.100325>) · 2019 · en · 487 citas
 2. [Invited review: Heat stress effects during late gestation on dry cows and their calves](<https://www.journalofdairyscience.org/article/S0022030213003342/pdf>) · 2013 · en · 448 citas
-3. [Effect of late-gestation maternal heat stress on growth and immune function of dairy calves](<https://www.journalofdairyscience.org/article/S0022030212007126/pdf>) · 2012 · en · 378 citas
+3. [Effect of late-gestation maternal heat stress on growth and immune function of dairy calves](<https://www.journalofdairyscience.org/article/S0022030212007126/pdf>) · 2012 · en · 379 citas
 4. [Effect of heat stress during the dry period on mammary gland development](<https://www.journalofdairyscience.org/article/S002203021100631X/pdf>) · 2011 · en · 259 citas
 5. [Heat Stress Impacts Immune Status in Cows Across the Life Cycle](<https://www.frontiersin.org/articles/10.3389/fvets.2020.00116/pdf>) · 2020 · en · 242 citas
 6. [Heat stress abatement during the dry period influences metabolic gene expression and improves immune status in the transition period of dairy cows](<https://www.journalofdairyscience.org/article/S0022030210006776/pdf>) · 2010 · en · 236 citas
-7. [In utero heat stress decreases calf survival and performance through the first lactation](<https://www.journalofdairyscience.org/article/S002203021630529X/pdf>) · 2016 · en · 218 citas
+7. [In utero heat stress decreases calf survival and performance through the first lactation](<https://www.journalofdairyscience.org/article/S002203021630529X/pdf>) · 2016 · en · 219 citas
 8. [Heat-stress abatement during the dry period: Does cooling improve transition into lactation?](<https://www.journalofdairyscience.org/article/S0022030209713165/pdf>) · 2009 · en · 216 citas
 9. [Late-gestation heat stress impairs daughter and granddaughter lifetime performance](<https://www.journalofdairyscience.org/article/S0022030220304483/pdf>) · 2020 · en · 198 citas
 10. [Effect of heat stress during late gestation on immune function and growth performance of calves: Isolation of altered colostral and calf factors](<https://www.journalofdairyscience.org/article/S0022030214005396/pdf>) · 2014 · en · 167 citas
@@ -515,8 +515,8 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 31. [Short-Day Photoperiod Increases Milk Yield in Cows with a Reduced Dry Period Length](<https://www.journalofdairyscience.org/article/S0022030208710610/pdf>) · 2008 · en · 53 citas
 32. [TRIENNIAL LACTATION SYMPOSIUM/BOLFA: Late gestation heat stress of dairy cattle programs dam and daughter milk production1](<https://academic.oup.com/jas/article-pdf/95/12/5701/27120820/5701.pdf>) · 2017 · en · 52 citas
 33. [In Utero Heat Stress Programs Reduced Performance and Health in Calves](<https://www.sciencedirect.com/science/article/am/pii/S0749072019300052>) · 2019 · en · 49 citas
-34. [Long-Day Photoperiod that Enhances Puberty Does Not Limit Body Growth in Holstein Heifers,](<https://www.journalofdairyscience.org/article/S0022030205731222/pdf>) · 2005 · en · 48 citas
-35. [Short communication: Effect of heat stress during the dry period on gene expression in mammary tissue and peripheral blood mononuclear cells](<https://www.journalofdairyscience.org/article/S0022030212008211/pdf>) · 2012 · en · 47 citas
+34. [Short communication: Effect of heat stress during the dry period on gene expression in mammary tissue and peripheral blood mononuclear cells](<https://www.journalofdairyscience.org/article/S0022030212008211/pdf>) · 2012 · en · 48 citas
+35. [Long-Day Photoperiod that Enhances Puberty Does Not Limit Body Growth in Holstein Heifers,](<https://www.journalofdairyscience.org/article/S0022030205731222/pdf>) · 2005 · en · 48 citas
 36. [Exposure to Long-Day Photoperiod Prepubertally May Increase Milk Yield in First-Lactation Cows](<https://www.journalofdairyscience.org/article/S0022030206722779/pdf>) · 2006 · en · 47 citas
 37. [MILK Symposium review: Improving control of mastitis in dairy animals in Nepal](<https://www.journalofdairyscience.org/article/S0022030220307797/pdf>) · 2020 · en · 38 citas
 38. [Effect of heat stress during the early and late dry period on mammary gland development of Holstein dairy cattle](<https://www.journalofdairyscience.org/article/S0022030220305257/pdf>) · 2020 · en · 38 citas
@@ -537,7 +537,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 53. [Sustainable livestock systems to improve human health, nutrition, and economic status](<https://academic.oup.com/af/article-pdf/9/4/39/32413740/vfz041.pdf>) · 2019 · en · 158 citas
 54. [In Utero Heat Stress Alters the Offspring Epigenome](<https://www.nature.com/articles/s41598-018-32975-1.pdf>) · 2018 · en · 139 citas
 55. [Economic feasibility of cooling dry cows across the United States](<https://www.journalofdairyscience.org/article/S0022030216307020/pdf>) · 2016 · en · 116 citas
-56. [Effect of maternal heat stress during the dry period on growth and metabolism of calves](<https://www.journalofdairyscience.org/article/S0022030216300145/pdf>) · 2016 · en · 104 citas
+56. [Effect of maternal heat stress during the dry period on growth and metabolism of calves](<https://www.journalofdairyscience.org/article/S0022030216300145/pdf>) · 2016 · en · 105 citas
 57. [Pre- and postnatal heat stress abatement affects dairy calf thermoregulation and performance](<https://www.journalofdairyscience.org/article/S002203022030165X/pdf>) · 2020 · en · 98 citas
 58. [Association of dry matter intake and energy balance prepartum and postpartum with health disorders postpartum: Part I. Calving disorders and metritis](<https://www.journalofdairyscience.org/article/S0022030219306101/pdf>) · 2019 · en · 82 citas
 59. [RNA-Seq reveals novel genes and pathways involved in bovine mammary involution during the dry period and under environmental heat stress](<https://www.nature.com/articles/s41598-018-29420-8.pdf>) · 2018 · en · 82 citas
@@ -587,7 +587,7 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 1. [On the estimation of non-fibrous carbohydrates in feeds and diets](<https://www.scielo.br/j/abmvz/a/vqhsKCf5B7mGx7t6YJ77FjP/?lang=en&format=pdf>) · 2010 · pt · 430 citas
 2. [Rumen dynamics of neutral detergent fiber in cattle fed low-quality tropical forage and supplemented with nitrogenous compounds](<https://www.scielo.br/j/rbz/a/vPBXxYj6ZvTrKsZGtDhLQzB/?lang=en&format=pdf>) · 2009 · en · 164 citas
-3. [Nutrient Requirements of Zebu and Crossbred Cattle - BR-CORTE](<https://doi.org/10.5935/978-85-8179-111-1.2016b002>) · 2016 · pt · 119 citas
+3. [Nutrient Requirements of Zebu and Crossbred Cattle - BR-CORTE](<https://doi.org/10.5935/978-85-8179-111-1.2016b002>) · 2016 · en · 119 citas
 4. [Effect of Replacing Alfalfa Silage with High Moisture Corn on Nutrient Utilization and Milk Production](<https://doi.org/10.3168/jds.s0022-0302(00)74861-2>) · 2000 · en · 119 citas
 5. [Influência da monensina no consumo e na fermentação ruminal em bovinos recebendo dietas com teores baixo e alto de proteína](<https://www.scielo.br/j/rbz/a/s4VnQwjHbYd7W9mJwCHYr7c/?lang=pt&format=pdf>) · 2005 · pt · 55 citas
 6. [Effect of Replacing Alfalfa Silage with High Moisture Corn on Ruminal Protein Synthesis Estimated from Excretion of Total Purine Derivatives](<https://doi.org/10.3168/jds.s0022-0302(99)75525-6>) · 1999 · en · 914 citas
@@ -691,25 +691,25 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 1. [Effect of maternal heat-stress on follicular growth and oocyte competence in Bos indicus cattle](<http://www.alice.cnptia.embrapa.br/bitstream/doc/596415/1/Effect-of-maternal-heat-stress-on-follicular-growth-and-oocyte-competence-in-Bos-indicus-cattle.pdf>) · 2008 · en · 270 citas
 2. [Superovulation and embryo transfer in Bos indicus cattle](<http://pa.bibdigital.ucc.edu.ar/4006/1/A_Baruselli_DeSaFilho_Martins_Nasser_Nogueira_Barros_B%C3%B3.pdf>) · 2005 · en · 270 citas
 3. [Effects of equine chorionic gonadotropin and type of ovulatory stimulus in a timed-AI protocol on reproductive responses in dairy cows](<https://doi.org/10.1016/j.theriogenology.2008.12.025>) · 2009 · en · 244 citas
-4. [Validation of body condition score as a predictor of subcutaneous fat in Nelore (Bos indicus) cows](<http://www.sciencedirect.com/science/article/pii/S1871141308003478>) · 2008 · en · 230 citas
+4. [Validation of body condition score as a predictor of subcutaneous fat in Nelore (Bos indicus) cows](<http://www.sciencedirect.com/science/article/pii/S1871141308003478>) · 2008 · en · 231 citas
 5. [The low fertility of repeat-breeder cows during summer heat stress is related to a low oocyte competence to develop into blastocysts](<https://www.journalofdairyscience.org/article/S0022030211002141/pdf>) · 2011 · en · 215 citas
 6. [Synchronization of ovulation and fixed-time artificial insemination in beef cattle](<https://doi.org/10.1017/s1751731114000822>) · 2014 · en · 206 citas
 7. [Equine chorionic gonadotropin and gonadotropin-releasing hormone enhance fertility in a norgestomet-based, timed artificial insemination protocol in suckled Nelore (Bos indicus) cows](<https://www.sciencedirect.com/science/article/pii/S0093691X09005093/pdf>) · 2010 · en · 205 citas
-8. [Effects of two estradiol esters (benzoate and cypionate) on the induction of synchronized ovulations in Bos indicus cows submitted to a timed artificial insemination protocol](<https://www.sciencedirect.com/science/article/pii/S0093691X12001422?via%3Dihub>) · 2012 · en · 203 citas
+8. [Effects of two estradiol esters (benzoate and cypionate) on the induction of synchronized ovulations in Bos indicus cows submitted to a timed artificial insemination protocol](<https://www.sciencedirect.com/science/article/pii/S0093691X12001422?via%3Dihub>) · 2012 · en · 204 citas
 9. [Timed artificial insemination: current challenges and recent advances in reproductive efficiency in beef and dairy herds in Brazil](<https://doi.org/10.21451/1984-3143-ar999>) · 2017 · en · 195 citas
 10. [Importance of estrus on pregnancy per insemination in suckled Bos indicus cows submitted to estradiol/progesterone-based timed insemination protocols](<https://doi.org/10.1016/j.theriogenology.2011.02.022>) · 2011 · en · 181 citas
 11. [Review: Using artificial insemination v. natural service in beef herds](<https://doi.org/10.1017/s175173111800054x>) · 2018 · en · 176 citas
 12. [Timed embryo transfer programs for management of donor and recipient cattle](<https://www.sciencedirect.com/science/article/pii/S0093691X11002780/pdf>) · 2011 · en · 156 citas
 13. [History, evolution and perspect ives of timed artificial in semination programs in Brazil](<http://repositorio.ufla.br/jspui/handle/1/38655>) · 2012 · en · 149 citas
 14. [Timed artificial insemination early in the breeding season improves the reproductive performance of suckled beef cows](<https://doi.org/10.1016/j.theriogenology.2012.11.016>) · 2012 · en · 146 citas
-15. [Timing of insemination and fertility in dairy and beef cattle receiving timed artificial insemination using sex-sorted sperm](<https://www.sciencedirect.com/science/article/pii/S0093691X11001014/pdf>) · 2011 · en · 145 citas
+15. [Timing of insemination and fertility in dairy and beef cattle receiving timed artificial insemination using sex-sorted sperm](<https://www.sciencedirect.com/science/article/pii/S0093691X11001014/pdf>) · 2011 · en · 146 citas
 16. [Fixed-time AI protocols replacing eCG with a single dose of FSH were less effective in stimulating follicular growth, ovulation, and fertility in suckled-anestrus Nelore beef cows](<https://repositorio.ufla.br//handle/1/57969>) · 2011 · en · 145 citas
 17. [Association between body condition score change during the dry period and postpartum health and performance](<https://www.journalofdairyscience.org/article/S0022030218302376/pdf>) · 2018 · en · 123 citas
 18. [Superstimulation prior to the ovum pick-up to improve in vitro embryo production in lactating and non-lactating Holstein cows](<https://doi.org/10.1016/j.theriogenology.2014.04.013>) · 2014 · en · 113 citas
 19. [Effects of a high-energy diet on oocyte quality and in vitro embryo production in Bos indicus and Bos taurus cows](<https://www.journalofdairyscience.org/article/S002203021500137X/pdf>) · 2015 · en · 111 citas
 20. [The Infertility of Repeat-Breeder Cows During Summer Is Associated with Decreased Mitochondrial DNA and Increased Expression of Mitochondrial and Apoptotic Genes in Oocytes1](<https://doi.org/10.1095/biolreprod.115.133017>) · 2016 · en · 108 citas
 21. [Number of oocytes retrieved per donor during OPU and its relationship with in vitro embryo production and field fertility following embryo transfer](<https://doi.org/10.21451/1984-3143-ar1008>) · 2017 · en · 101 citas
-22. [Strategies to improve pregnancy per insemination using sex-sorted semen in dairy heifers detected in estrus](<https://www.sciencedirect.com/science/article/pii/S0093691X10003547/pdf>) · 2010 · en · 94 citas
+22. [Strategies to improve pregnancy per insemination using sex-sorted semen in dairy heifers detected in estrus](<https://www.sciencedirect.com/science/article/pii/S0093691X10003547/pdf>) · 2010 · en · 95 citas
 23. [Inferences of body energy reserves on conception rate of suckled Zebu beef cows subjected to timed artificial insemination followed by natural mating](<https://doi.org/10.1016/j.theriogenology.2014.04.026>) · 2014 · en · 89 citas
 24. [Exogenous progesterone enhances ova and embryo quality following superstimulation of the first follicular wave in Nelore (Bos indicus) donors](<https://doi.org/10.1016/j.theriogenology.2011.02.009>) · 2011 · en · 88 citas
 25. [Update and overview on assisted reproductive technologies (ARTs) in Brazil](<https://doi.org/10.21451/1984-3143-ar873>) · 2016 · en · 86 citas
@@ -734,12 +734,12 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 44. [Technologies for fixed-time artificial insemination and their influence on reproductive performance of Bos indicus cattle](<http://www.biosciproceedings.org/bp/0006/pdf/bp0006rdr14.pdf>) · 2019 · en · 43 citas
 45. [Scanning tunneling spectroscopy and surface quasiparticle interference in models for the strongly correlated topological insulators SmB6 and PuB6](<https://arxiv.org/pdf/1409.6722>) · 2014 · en · 38 citas
 46. [Distinct Topological Crystalline Phases in Models for the Strongly Correlated Topological Insulator SmB6](<https://arxiv.org/pdf/1505.03507>) · 2015 · en · 37 citas
-47. [Different circulating progesterone concentrations during synchronization of ovulation protocol did not affect ovarian follicular and pregnancy responses in seasonal anestrous buffalo cows](<https://repositorio.ufla.br//handle/1/57194>) · 2013 · en · 35 citas
-48. [Use of new recombinant proteins for ovarian stimulation in ruminants](<https://www.scielo.br/j/ar/a/7JxQkFsQRkLtNBbbBW9N8zd/?lang=en&format=pdf>) · 2023 · en · 34 citas
-49. [Relationship of body maturation with response to estrus synchronization and fixed-time AI in Nelore (Bos indicus) heifers](<https://repositorio.udesc.br/handle/UDESC/3620>) · 2021 · en · 34 citas
+47. [Relationship of body maturation with response to estrus synchronization and fixed-time AI in Nelore (Bos indicus) heifers](<https://repositorio.udesc.br/handle/UDESC/3620>) · 2021 · en · 35 citas
+48. [Different circulating progesterone concentrations during synchronization of ovulation protocol did not affect ovarian follicular and pregnancy responses in seasonal anestrous buffalo cows](<https://repositorio.ufla.br//handle/1/57194>) · 2013 · en · 35 citas
+49. [Use of new recombinant proteins for ovarian stimulation in ruminants](<https://www.scielo.br/j/ar/a/7JxQkFsQRkLtNBbbBW9N8zd/?lang=en&format=pdf>) · 2023 · en · 34 citas
 50. [Review: Development, adoption, and impact of assisted reproduction in domestic buffaloes](<https://doi.org/10.1016/j.animal.2023.100764>) · 2023 · en · 33 citas
-51. [Co adatoms on Cu surfaces: Ballistic conductance and Kondo temperature](<https://arxiv.org/pdf/1507.00253>) · 2015 · en · 32 citas
-52. [Evolution over the last 40 years of the assisted reproduction technologies in cattle - the Brazilian perspective I - timed artificial insemination](<https://doi.org/10.1590/1984-3143-ar2024-0034>) · 2024 · en · 31 citas
+51. [Evolution over the last 40 years of the assisted reproduction technologies in cattle - the Brazilian perspective I - timed artificial insemination](<https://doi.org/10.1590/1984-3143-ar2024-0034>) · 2024 · en · 32 citas
+52. [Co adatoms on Cu surfaces: Ballistic conductance and Kondo temperature](<https://arxiv.org/pdf/1507.00253>) · 2015 · en · 32 citas
 53. [Hepatic mRNA expression of enzymes associated with progesterone metabolism and its impact on ovarian and endocrine responses in Nelore (Bos indicus) and Holstein (Bos taurus) heifers with differing feed intakes](<https://doi.org/10.1016/j.theriogenology.2019.11.033>) · 2019 · en · 31 citas
 54. [Evaluation of clinical and subclinical endometritis impacts on the reproductive performance and milk production of dairy cows in Brazilian herds](<https://www.researchsquare.com/article/rs-1585629/latest.pdf>) · 2023 · en · 30 citas
 55. [Synchronization treatments previous to natural breeding anticipate and improve the pregnancy rate of postpartum primiparous beef cows](<https://repositorio.ufla.br//handle/1/57818>) · 2018 · en · 30 citas
@@ -894,8 +894,8 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 ## Marcos López de Prado (100)
 
-1. [The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality](<https://doi.org/10.2139/ssrn.2460551>) · 2014 · en · 531 citas
-2. [Building Diversified Portfolios that Outperform Out of Sample](<https://doi.org/10.2139/ssrn.2708678>) · 2016 · en · 480 citas
+1. [The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality](<https://doi.org/10.2139/ssrn.2460551>) · 2014 · en · 535 citas
+2. [Building Diversified Portfolios that Outperform Out of Sample](<https://doi.org/10.2139/ssrn.2708678>) · 2016 · en · 482 citas
 3. [Solving the Optimal Trading Trajectory Problem Using a Quantum Annealer](<https://arxiv.org/pdf/1508.06182>) · 2016 · en · 285 citas
 4. [The Sharpe ratio efficient frontier](<https://doi.org/10.2139/ssrn.1821643>) · 2012 · en · 285 citas
 5. [Ten Applications of Financial Machine Learning](<https://doi.org/10.2139/ssrn.3365271>) · 2025 · en · 110 citas
@@ -977,10 +977,10 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 81. [AI Challenges in Mathematical Investing](<https://doi.org/10.2139/ssrn.5352282>) · 2025 · en · 1 citas
 82. [Private Equity Valuation with Quadratic Utility: A Continuous-Time Framework](<https://doi.org/10.2139/ssrn.5449256>) · 2025 · en · 1 citas
 83. [Connecting the dots in trustworthy Artificial Intelligence: From AI principles, ethics, and key requirements to responsible AI systems and regulation](<https://doi.org/10.1016/j.inffus.2023.101896>) · 2023 · en · 1404 citas
-84. [Flow Toxicity and Liquidity in a High-frequency World](<https://doi.org/10.2139/ssrn.1695596>) · 2012 · en · 727 citas
-85. [The Microstructure of the “Flash Crash”: Flow Toxicity, Liquidity Crashes, and the Probability of Informed Trading](<https://doi.org/10.2139/ssrn.1695041>) · 2011 · en · 526 citas
-86. [Pseudo-Mathematics and Financial Charlatanism: The Effects of Backtest Overfitting on Out-of-Sample Performance](<https://doi.org/10.1090/noti1105>) · 2014 · en · 440 citas
-87. [The probability of backtest overfitting](<https://doi.org/10.2139/ssrn.2326253>) · 2016 · en · 403 citas
+84. [Flow Toxicity and Liquidity in a High-frequency World](<https://doi.org/10.2139/ssrn.1695596>) · 2012 · en · 728 citas
+85. [The Microstructure of the “Flash Crash”: Flow Toxicity, Liquidity Crashes, and the Probability of Informed Trading](<https://doi.org/10.2139/ssrn.1695041>) · 2011 · en · 527 citas
+86. [Pseudo-Mathematics and Financial Charlatanism: The Effects of Backtest Overfitting on Out-of-Sample Performance](<https://doi.org/10.1090/noti1105>) · 2014 · en · 442 citas
+87. [The probability of backtest overfitting](<https://doi.org/10.2139/ssrn.2326253>) · 2016 · en · 405 citas
 88. [The Volume Clock: Insights into the High-Frequency Paradigm](<https://doi.org/10.2139/ssrn.2034858>) · 2012 · en · 170 citas
 89. [Microstructure in the Machine Age](<https://doi.org/10.2139/ssrn.3345183>) · 2020 · en · 125 citas
 90. [Discerning information from trade data](<https://doi.org/10.2139/ssrn.1989555>) · 2016 · en · 120 citas
@@ -997,8 +997,8 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 
 ## Theo Notteboom (100)
 
-1. [Disruptions and resilience in global container shipping and ports: the COVID-19 pandemic versus the 2008–2009 financial crisis](<https://link.springer.com/content/pdf/10.1057/s41278-020-00180-5.pdf>) · 2021 · en · 797 citas
-2. [The worldwide maritime network of container shipping: spatial structure and regional dynamics](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1471-0374.2011.00355.x>) · 2012 · en · 584 citas
+1. [Disruptions and resilience in global container shipping and ports: the COVID-19 pandemic versus the 2008–2009 financial crisis](<https://link.springer.com/content/pdf/10.1057/s41278-020-00180-5.pdf>) · 2021 · en · 798 citas
+2. [The worldwide maritime network of container shipping: spatial structure and regional dynamics](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1471-0374.2011.00355.x>) · 2012 · en · 585 citas
 3. [Container Shipping And Ports: An Overview](<https://www.degruyter.com/document/doi/10.2202/1446-9022.1045/pdf>) · 2004 · en · 479 citas
 4. [The Role of Seaports in Green Supply Chain Management: Initiatives, Attitudes, and Perspectives in Rotterdam, Antwerp, North Sea Port, and Zeebrugge](<https://www.mdpi.com/2071-1050/12/4/1688/pdf?version=1582900501>) · 2020 · en · 189 citas
 5. [Port governance in China since 2004: Institutional layering and the growing impact of broader policies](<https://repository.uantwerpen.be/docman/irua/9d0abc/139124_2018_09_18.pdf>) · 2016 · en · 188 citas
@@ -1019,8 +1019,8 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 20. [Peripheral challenge by Small and Medium Sized Ports (SMPs) in Multi-Port Gateway Regions: the case study of northeast of China](<https://sciendo.com/pdf/10.2478/pomr-2013-0027>) · 2013 · en · 78 citas
 21. [National Integrated Maritime Policies (IMP): Vision Formulation, Regional Embeddedness, and Institutional Attributes for Effective Policy Integration](<https://www.mdpi.com/2071-1050/13/17/9557/pdf?version=1629888269>) · 2021 · en · 76 citas
 22. [Port Hinterland Connectivity](<https://www.econstor.eu/bitstream/10419/121944/1/826033350.pdf>) · 2015 · en · 75 citas
-23. [Strategic locations for logistics distribution centers along the Belt and Road: Explorative analysis and research agenda](<http://hdl.handle.net/1854/LU-8728355>) · 2021 · en · 70 citas
-24. [Towards a prioritization of alternative energy sources for sustainable shipping](<https://doi.org/10.1016/j.marpol.2023.105579>) · 2023 · en · 68 citas
+23. [Towards a prioritization of alternative energy sources for sustainable shipping](<https://doi.org/10.1016/j.marpol.2023.105579>) · 2023 · en · 70 citas
+24. [Strategic locations for logistics distribution centers along the Belt and Road: Explorative analysis and research agenda](<http://hdl.handle.net/1854/LU-8728355>) · 2021 · en · 70 citas
 25. [An Energy Consumption Approach to Estimate Air Emission Reductions in Container Shipping](<https://www.mdpi.com/1996-1073/14/2/278/pdf?version=1609992492>) · 2021 · en · 66 citas
 26. [Container barge network development in inland rivers: A comparison between the Yangtze River and the Rhine River](<http://hdl.handle.net/10397/89904>) · 2019 · en · 64 citas
 27. [Autonomous ships for container shipping in the Arctic routes](<https://link.springer.com/content/pdf/10.1007/s00773-021-00836-8.pdf>) · 2021 · en · 60 citas
@@ -1199,4 +1199,4 @@ Los abiertos que encontró el robot, en el orden en que los intenta mandar. ✅ 
 97. [Comportamiento estacional de Fasciola hepatica en bovinos sacrificados en el matadero Chacuba, Camagüey, Cuba](<http://scielo.sld.cu/pdf/rpa/v29n1/rpa06117.pdf>) · 2017 · es · 7 citas
 98. [Management practices to control gastrointestinal parasites in sheep farms in Minas Gerais, southeastern Brazil](<https://www.scielo.br/j/pvb/a/yndLj8FSmLdVCnbTZRh9Zpp/?lang=en&format=pdf>) · 2013 · en · 6 citas
 99. [Tumores neoplásicos de cães e gatos diagnosticados no laboratório de patologia veterinária da Universidade Federal do Paraná](<https://revistas.ufpr.br/veterinary/article/viewFile/37095/33145>) · 2015 · pt · 5 citas
-100. [The influence of the silvopastoral system on physiological, behavior, and health responses of the Purunã breed of cattle](<https://doi.org/10.5380/avs.v28i4.92665>) · 2023 · pt · 4 citas
+100. [The influence of the silvopastoral system on physiological, behavior, and health responses of the Purunã breed of cattle](<https://doi.org/10.5380/avs.v28i4.92665>) · 2023 · en · 4 citas
