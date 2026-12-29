@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '23 10 * * *'
     - cron: '53 13 * * *'   # second try; does nothing if the day is already done
+    - cron: '17 16 * * *'   # third try (GitHub sometimes skips scheduled runs)
+    - cron: '41 19 * * *'   # fourth try
   workflow_dispatch:
   push:
     paths: ['econ/collect.py', '.github/workflows/economia.yml']
