@@ -39,6 +39,8 @@
 
 - **2026-12-25 (Fri, Christmas):** Willmord Jirón Aragón: NO public phone/email anywhere (theses only show a blank 'Tel' template) — route is UNA Sede Camoapa. TE in the Pacific: UNA trabajo especial tenl10a696 (2 FAGANIC farms, Belén-Rivas + El Jicaral-León, TE since 2006 in León) — advisors Karla Ríos Reyes + Luis Alberto Balmaceda. Engormix 'servicios.htm' pages show a 'Personal details' block (home address, mobile, webmail) for some vets (Luz Adilia Luna, León) — never copy; store professional lines only. Silvio Jarquín Zapata (MV, Managua, ex-Bayer/regencia) found but not added (pharma/legal, not herd work). UNA IA/TE module 2025 (facilitator Luis Irías) — IA only, not added. Searches for agricola (galera/corral design), quimico (suero/efluentes) and agronomo (bebederos) returned crop-irrigation or non-Nicaraguan theses only.
 
+- **2026-12-29 (Tue):** core.ac.uk mirrors many UNI theses (MABE pumped water: tutors Henry Javier Vílchez Pérez — Madriz; Juan Carlos Mendoza — El Chagüe, León). UNA Ciencia Animal pasantías name commercial-farm 'tutores institucionales' (Finca El Gallo/Matadero Central: Roonell Carrillo Romero; feedlots GINSA/Sukarne and El Ancla). Dra. Fredda Ramírez Gutiérrez (MV, UNA) = asesora of IPSA zoonosis surveillance in Muelle de los Bueyes, RACCS (Caribbean). El Higo journal (UNI RUACS Estelí) has whey/suero work (biogás, yogur) → quimico. UNA 2011 TE thesis (CIDR, Malacatoya) asesores López Flores + Dr. Eveling Cuadra PhD. Searches for agronomo (bebederos design) and agricola (galera/sala de ordeño) again found only drinking-water or crop theses — these two folders need a different route (CATIE/GAMMA staff, dealers, or R's own referrals).
+
 ## Privacy lessons (Inspector)
 - Source PDFs (La Calera, URACCAN, UAM) print authors' personal yahoo/gmail — never copy them; Engormix shows street addresses — never copy.
 - Don't upgrade titles ("Dr. MV", "doctorado") beyond what the page says; check partnership status (La Campesina's Rikolto alliance had ENDED).
@@ -52,6 +54,7 @@
 - Thesis costs printed with '$' only — write '$', not 'US$'. A whole-trial average cost is not a per-protocol cost. Don't use contact_url for a second source document; cite it in evidence.
 - Engormix contact tool is for paying clients only → contact_url empty.
 - Engormix servicios.htm can include personal address/phones/emails in 'Personal details' — never say 'no contact published'; say 'only personal data shown, not copied'.
+- A tutor institucional in a pasantía ≠ employee of that farm (say 'cargo no indicado'). Abstract vs body can disagree (per litre vs per day; 63% vs 64%; 209 vs 177 fincas) — cite both or the body.
 - WebFetch summaries of long PDFs contradict the verbatim text — trust only verbatim parts; label summary-only numbers 'aprox.'.
 
 ## What R likes (from ratings)
