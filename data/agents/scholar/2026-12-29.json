@@ -1,0 +1,726 @@
+{
+ "date": "2026-12-29",
+ "hook": "Hey R, in dry bushveld with no supplement the small fertile cow won: Nguni cows of 337 kg weaned 37.6 kg of calf per 100 kg of cow mated vs 27.6 kg for 486-kg Simmental crosses (+36%), because 85% vs 69% calved. Also: rotating paddocks every 14 days at the same stocking gave no extra gain in Pacific Mexico (506 vs 454 kg/ha, NS), and one extra prostaglandin shot in FTAI lifted Nelore pregnancy 41% → 67% (one trial, check it on half your cows).",
+ "prep": [
+  {
+   "topic": "Water (6) — clean trough water vs pond/dugout water: weight gain of calves and cows on pasture (EN; Brazil PT sources failed twice)",
+   "why": "Water is still the thinnest topic, and Aposentillo drinks from ponds in the dry season. Brazilian sources tried today were reviews (Embrapa chapter, Unesp, IF Goiano) or blocked (UFV).",
+   "found": "Candidates found by search (not opened): Manitoba Agriculture page summarising Lardner 2005 water-quality trials; JRM article 9741.",
+   "next": "Keep ADG clean vs pond water, L/day, n, years, cost of pump/trough.",
+   "sources": [
+    {
+     "t": "Manitoba — Water quality on pasture (candidate)",
+     "u": "https://www.manitoba.ca/agriculture/livestock/beef/providing-water-on-pasture.html"
+    },
+    {
+     "t": "JRM 9741 (candidate)",
+     "u": "https://journals.uair.arizona.edu/index.php/jrm/article/viewFile/9741/9353"
+    }
+   ]
+  },
+  {
+   "topic": "Venezuela (3) — ticks in dual-purpose cows: milk or weight lost and cost of control (ES)",
+   "why": "Venezuela/Colombia lowlands are among the least-covered regions and ticks hit La Cruz every rainy season.",
+   "found": "Candidates found by search (not opened): Zootecnia Tropical 28(4) art10; Rev Fac Cienc Vet 53(2) art05.",
+   "next": "Keep ticks/animal, kg milk or kg LW lost, treatments/yr, cost per animal.",
+   "sources": [
+    {
+     "t": "Zootecnia Tropical 28(4) art10 (candidate)",
+     "u": "https://ve.scielo.org/pdf/zt/v28n4/art10.pdf"
+    },
+    {
+     "t": "Rev Fac Cienc Vet 53(2) art05 (candidate)",
+     "u": "https://ve.scielo.org/pdf/rfcv/v53n2/art05.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Texas (5) — Overton warm-season pasture trials: stocking, gain and cost per kg (EN)",
+   "why": "Texas is still under-covered; Overton runs bermudagrass/bahiagrass trials close to La Cruz conditions. Rotational grazing itself was covered today, so look for forage or fertilizer economics.",
+   "found": "Candidates found by search (not opened): Overton 2024 Field Day report; Overton article 2229 (2025).",
+   "next": "Keep ADG, kg gain/ha, stocking, fertilizer and cost per kg gain.",
+   "sources": [
+    {
+     "t": "Overton 2024 Field Day report (candidate)",
+     "u": "https://overton.tamu.edu/files/2024/04/2024FieldDayRptFINAL-compressed-protected.pdf"
+    },
+    {
+     "t": "Overton article 2229 (candidate)",
+     "u": "https://overton.tamu.edu/files/2025/04/article2229.pdf"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Influence of reproduction traits and pre-weaning growth rate on herd efficiency of different beef breed types in an arid sub-tropical environment",
+   "authors": "du Plessis I, Hoffman LC, Calitz FJ",
+   "year": 2006,
+   "journal": "South African Journal of Animal Science 36(2):89–98",
+   "lang": "en",
+   "url": "https://scielo.org.za/pdf/sajas/v36n2/03.pdf",
+   "open_access": true,
+   "region": "South Africa – Limpopo (Mara Research Station, Arid Sweet Bushveld)",
+   "climate": "semi-arid (452 mm long-term mean, 480 mm in the study years; 80% Nov–Mar)",
+   "topic": "genetics & crossbreeding (cow size vs herd efficiency)",
+   "finding": "134 cows of four breed types — Simmentaler cross (SX, 30), Bonsmara cross (BX, 32), Afrikaner (AF, 34), Nguni (NG, 38) — ran together on unsupplemented bushveld 1995–2003, 63-day mating, weaning at 205 d. Postpartum cow weight 486/455/431/337 kg. Herd calving rate 69/72/55/85% (Table 4; NG highest, AF lowest, P<0.05); calves weaned of born 75/85/82/90%. 205-d weaning weight 241/213/178/162 kg (Table 6, all differ). Herd efficiency, kg calf weaned per 100 kg cow mated (Table 7): SX 27.6, BX 31.0, AF 20.9, NG 37.6 (all differ, P<0.05). Cow efficiency per calf weaned (ignores open cows) was similar except AF (48.7/46.9/41.5/47.9%). No economics.",
+   "simple": "In dry bushveld with no supplement, small Nguni cows (337 kg) weaned 37.6 kg of calf per 100 kg of cow mated vs 27.6 kg for big Simmental crosses (486 kg) — +36%, because 85% vs 69% calved. Fertility beat calf size.",
+   "analogy": "Like a small truck that makes every trip vs a big one that misses one in three: the small one moves more cargo per litre.",
+   "chart": {
+    "type": "bars",
+    "title": "Kg calf weaned per 100 kg of cow mated",
+    "labels": [
+     "Nguni (337 kg)",
+     "Bonsmara X (455 kg)",
+     "Simmentaler X (486 kg)",
+     "Afrikaner (431 kg)"
+    ],
+    "values": [
+     37.6,
+     31.0,
+     27.6,
+     20.9
+    ],
+    "unit": "kg/100 kg cow",
+    "highlight": 0,
+    "note": "Table 7; cow weights Table 2"
+   },
+   "apply": {
+    "finca": "Rank cows by kg of calf weaned per 100 kg of cow exposed (open cows count as zero). At Aposentillo favour moderate, fertile Brahman-type cows over heavy European crosses that skip a year.",
+    "dairy": "",
+    "broker": "A herd's value is its calves per year, not the cows' size: ask for calving records when buying a farm with cattle.",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Williams 2018 Montana (light high-ratio cows weaned 56% vs 43% of their weight) and the Namibia record (Nguni calving interval 366 vs 484–487 d).",
+    "Clashes in part with the terminal-sire SA trial (Sanga × terminal 52.9 kg/100 kg): big calves pay when the cow is small and fertile — the cross on the sire side, not the cow side."
+   ],
+   "quiz": [
+    {
+     "q": "How much more calf per 100 kg of cow mated did Nguni wean than Simmental crosses?",
+     "options": [
+      "About +36% (37.6 vs 27.6 kg)",
+      "About the same",
+      "−20%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why did the smaller cow win?",
+     "options": [
+      "Heavier calves",
+      "More cows calved (85 vs 69%)",
+      "They ate supplement"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which cow should go first at Aposentillo before the dry season?",
+     "options": [
+      "The biggest cow",
+      "The cow that is open or skipped a calf",
+      "The youngest cow"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Small, fertile adapted cow (337 kg) vs large cross (486 kg), same veld, no supplement",
+    "result": "37.6 vs 27.6 kg weaned per 100 kg cow mated (+36%); calving 85 vs 69%; calf 162 vs 241 kg",
+    "cost": "No extra cost; for 45 t of cow (≈100 × 450 kg), 10 kg/100 kg more = ~4.5 t more calf ≈ US$12,000–16,000/yr at US$2.7–3.5/kg repasto (The Buyer, La Chontaleña 17 Dec) — estimate",
+    "confidence": "medium — 134 cows over 8 years at one station; breeds not replicated across sites"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Nguni are not available in Nicaragua, but the rule transfers: in Aposentillo's long dry season, judge cows by calves weaned per kg of cow, and cull open or late cows first. At La Cruz (more grass) bigger crosses lose less, but fertility still drives the number."
+   },
+   "evidence": "C",
+   "caveat": "Calves are sold per head/kg, not per 100 kg of cow: heavy SX calves (241 kg) earn more each, and the advantage only becomes money if you stock more small cows per hectare; Brahman crosses (R's base) were not tested.",
+   "transfer": "medium",
+   "trial": "At weaning weigh every cow and calf; compute kg calf per 100 kg cow (open = 0) by type for 2 years; sell the bottom 10%."
+  },
+  {
+   "title": "Utilización de dos sistemas de pastoreo en praderas de pasto Pará y Pangola en condiciones de trópico seco en la costa norte del Pacífico",
+   "authors": "Aguirre Hernández A, Eguiarte Vázquez JA, Carrete Carreón F, Rodríguez Preciado CG, Garza Treviño R",
+   "year": 1984,
+   "journal": "Técnica Pecuaria en México 46:79–83",
+   "lang": "es",
+   "url": "https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/3294/2714/4632",
+   "open_access": true,
+   "region": "Mexico – Pacific dry tropics (Santiago Ixcuintla, Nayarit)",
+   "climate": "tropical (Aw, 1,200–1,300 mm, dry season irrigated)",
+   "topic": "pasture & grazing systems (rotational vs continuous)",
+   "finding": "48 Guzerat heifers (260 kg, 18–20 mo) grazed Pangola (Digitaria decumbens) or Pará (Brachiaria mutica) for 364 d at a fixed 4 head/ha (≈1,000 kg LW/ha), either rotational (4 paddocks, moved every 14 d) or continuous; 2×2 factorial, 2 replicates; fertilized 150-50-0 and irrigated in the dry season. Daily gain (Table 2): rotational/continuous Pangola 0.332/0.331 kg; Pará 0.347/0.311 kg; gain per ha 484/482 and 506/454 kg — all non-significant (P<0.05). The only advantage the authors saw was fewer weeds in rotated paddocks. No forage mass or costs. Context (same station, Guevara et al. 1986): 16 weaned Brown Swiss calves on irrigated star grass at 7.5 head/ha → rotational 0.175 vs continuous 0.123 kg/d, 449 vs 314 kg/ha (P<0.05), low gains overall (weaning stress, pneumonia). Loera Sánchez et al. 2025 (Durango, native grassland, drought year): 89.6 vs 90.4 kg per heifer, P=0.83, but rotational paddocks had 2.4× more grass in April.",
+   "simple": "Same grass, same 4 heifers/ha for a full year: moving them every 14 days gave 0.33–0.35 kg/day vs 0.31–0.33 kg left in one paddock (454–506 kg/ha, no real difference). Rotation pays only when it lets you carry more cattle or keep more grass.",
+   "analogy": "Like putting more doors in a barn: it only pays if you then fit more animals inside.",
+   "chart": {
+    "type": "bars",
+    "title": "Gain per hectare in one year, rotational vs continuous (kg LW/ha)",
+    "labels": [
+     "Pangola rotational",
+     "Pangola continuous",
+     "Pará rotational",
+     "Pará continuous"
+    ],
+    "values": [
+     484,
+     482,
+     506,
+     454
+    ],
+    "unit": "kg LW/ha/yr",
+    "highlight": 2,
+    "note": "Table 2 (Cuadro 2), all NS at P<0.05"
+   },
+   "apply": {
+    "finca": "Do not split paddocks expecting more gain per animal at the same stocking. Fence and add water points only where you plan to raise stocking (La Cruz rains) or to rest grass for the dry season (Aposentillo).",
+    "dairy": "",
+    "broker": "When valuing a farm, paddock subdivision is worth something only with water in each paddock and grass to carry more cattle.",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Coppock 2021 (Namibia RCT: rotational package, no cattle gain) and with Lenzi 2009 Paraná (PRV gave more kg/ha via more animals, but lower ADG).",
+    "Guevara 1986 (same station, 7.5 calves/ha) found +42% ADG for rotation — at high stocking the fence starts to matter."
+   ],
+   "quiz": [
+    {
+     "q": "At a fixed 4 heifers/ha, how much more did rotational Pará give per hectare than continuous?",
+     "options": [
+      "About +52 kg/ha, not significant",
+      "+200 kg/ha, significant",
+      "Double"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When does subdividing a paddock most likely pay at La Cruz?",
+     "options": [
+      "Always, cattle gain more per head",
+      "When it lets you stock more animals or rest grass for the dry season",
+      "Never"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Rotational grazing (4 paddocks, 14-d moves) vs continuous, same stocking 4 head/ha",
+    "result": "+0 to +52 kg LW/ha/yr (0.33–0.35 vs 0.31–0.33 kg/d per heifer), not significant",
+    "cost": "Fencing + water per paddock (not costed in the paper); no return unless stocking rises",
+    "confidence": "medium — controlled, 48 heifers, 364 d, but only 2 replicates and irrigated dry season"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Same Pacific dry-tropic climate and zebu-type cattle as Aposentillo, so the lesson transfers well: the fence alone does not add kg. But their dry season was irrigated; on dry Aposentillo the value of rotation is resting/deferring grass. At La Cruz (wet) test rotation only together with +25% stocking."
+   },
+   "evidence": "C",
+   "caveat": "Stocking was fixed at 4 head/ha, so rotation could not show its main benefit (carrying more animals); irrigation and fertilizer removed the dry-season stress where resting grass matters most.",
+   "transfer": "high",
+   "trial": "La Cruz rains: split one paddock into 4 with polywire + 1 portable trough and stock it 25% heavier than a similar continuous paddock; weigh 10 testers each at 0/60/120 d; kg/ha and cost of wire + trough."
+  },
+  {
+   "title": "Análise bioeconômica da relação custo-benefício de dois protocolos de IATF utilizados em vacas zebuínas",
+   "authors": "Ferreira JL, Rodrigues MHD, Peres GA, Silva Júnior MF, Vilches Júnior MA, Santos HD, Ferraz JBS",
+   "year": 2022,
+   "journal": "Journal of Biotechnology and Biodiversity 10(1):44–50",
+   "lang": "pt",
+   "url": "https://core.ac.uk/download/492728131.pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (Araguaína, Tocantins)",
+   "climate": "tropical (Cerrado–Amazon transition)",
+   "topic": "reproduction (FTAI protocols, cost per pregnancy)",
+   "finding": "Two add-ons to a standard FTAI protocol in zebu (Nelore) cows, each against its own control (2019 and 2020 trials): P1 = an extra PGF2α dose on day 9 → pregnancy 66.67 vs 41.33%; P2 = butafosfan + vitamin B12 → 61.29 vs 45.45% (both P<0.05, Table 2). Simulated economics for 100 cows (Table 3, 2021 Araguaína prices): cost per cow R$63.98 vs R$60.58 (P1) and R$67.58 (P2; the extra PGF ≈ R$3.40 is implied by the cost difference — dose volume not stated); cost per pregnancy R$95.97 vs R$146.58 (P1) and R$110.26 vs R$133.29 (P2); calves weaned 62 vs 38 and 57 vs 42; net revenue R$150,600 vs R$90,167 (P1) and R$137,747 vs R$100,295 (P2). Group sizes of the underlying trials are not given in this paper. Context: Pasolini & Ferreira 2014 (148 Nelore, Rio de Janeiro) — adding eCG to all cows gave 63.4 vs 59% (NS) at +R$7.44/cow.",
+   "simple": "One extra prostaglandin shot (~R$3.40) on day 9 of the FTAI protocol: 67% vs 41% of Nelore cows pregnant. Cost per pregnancy fell from R$147 to R$96. But another add-on (eCG) did nothing in a different herd.",
+   "analogy": "Like a second coat of paint on a rough wall: cheap, and it shows — but only on the walls that needed it.",
+   "chart": {
+    "type": "bars",
+    "title": "FTAI pregnancy rate with and without the add-on (%)",
+    "labels": [
+     "Control P1",
+     "+ PGF2α day 9",
+     "Control P2",
+     "+ butafosfan/B12"
+    ],
+    "values": [
+     41.33,
+     66.67,
+     45.45,
+     61.29
+    ],
+    "unit": "% pregnant",
+    "highlight": 1,
+    "note": "Table 2; both P<0.05"
+   },
+   "apply": {
+    "finca": "If you do FTAI in Brahman-type cows, ask the vet about an extra PGF2α on day 9 — the cheapest add-on with the largest effect here. Track cost per pregnancy, not cost per cow.",
+    "dairy": "Dairy-cross cows at La Cruz: more pregnancies at first service = shorter calving interval = more milk days per year.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Fits our current best answer: FTAI alone gives ~28–59% in Brahman-type cows (Florida, Veracruz); add-ons that fix luteolysis may lift weak programmes.",
+    "Clashes with Pasolini 2014 (eCG to every cow: 63.4 vs 59%, NS) — target add-ons, don't stack them."
+   ],
+   "quiz": [
+    {
+     "q": "What did an extra PGF2α on day 9 do to pregnancy in this trial?",
+     "options": [
+      "41% → 67%",
+      "No change",
+      "67% → 41%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Cost per pregnancy with the extra shot?",
+     "options": [
+      "R$96 vs R$147",
+      "R$147 vs R$96",
+      "Same"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Best number to compare FTAI protocols on the farm?",
+     "options": [
+      "Cost per cow treated",
+      "Cost per pregnancy confirmed",
+      "Price of semen"
+     ],
+     "a": 1
+    }
+   ],
+   "impact": {
+    "input": "Extra PGF2α dose on day 9 of FTAI (+R$3.40/cow, implied by the cost difference)",
+    "result": "Pregnancy 66.7 vs 41.3% (+25 pts); cost per pregnancy −35% (R$96 vs R$147)",
+    "cost": "≈US$1–3/cow for one extra PGF dose in Nicaragua (estimate)",
+    "confidence": "low-medium — significant, but n per group not reported, control rate low (41%), economics simulated"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Directly usable if R runs FTAI in Brahman or dairy-cross cows at either farm; the extra dose is cheap. Test it against the vet's usual protocol on half the cows before adopting; the gain will be smaller if the base programme already gets ~55–60%."
+   },
+   "evidence": "C",
+   "caveat": "The control pregnancy rate (41%) was poor, so the add-on may be fixing a weak programme; the paper does not report how many cows per group, and its money figures are a 100-cow simulation.",
+   "transfer": "medium",
+   "trial": "Next FTAI batch: alternate cows by ear-tag number, half with the extra PGF2α on day 9; scan at 30 d; cost per pregnancy per arm."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, en monte seco sin suplemento ganó la vaca pequeña y fértil: vacas Nguni de 337 kg destetaron 37,6 kg de ternero por cada 100 kg de vaca servida vs 27,6 kg las cruzas Simmental de 486 kg (+36%), porque parió el 85% vs 69%. Además: rotar potreros cada 14 días con la misma carga no dio más ganancia en el Pacífico de México (506 vs 454 kg/ha, NS), y una prostaglandina extra en la IATF subió la preñez Nelore de 41% a 67% (un ensayo, pruébalo en la mitad de tus vacas).",
+   "papers": [
+    {
+     "finding": "134 vacas de cuatro tipos — cruza Simmentaler (SX, 30), cruza Bonsmara (BX, 32), Afrikaner (AF, 34), Nguni (NG, 38) — juntas en monte seco sin suplemento, 1995–2003, monta de 63 días y destete a 205 d. Peso posparto 486/455/431/337 kg. Parición del hato 69/72/55/85% (Cuadro 4; NG la más alta, AF la más baja, P<0,05); terneros destetados de los nacidos 75/85/82/90%. Peso al destete a 205 d 241/213/178/162 kg (Cuadro 6). Eficiencia del hato, kg de ternero destetado por 100 kg de vaca servida (Cuadro 7): SX 27,6, BX 31,0, AF 20,9, NG 37,6 (todas difieren, P<0,05). Sin economía.",
+     "simple": "En monte seco sin suplemento, vacas Nguni pequeñas (337 kg) destetaron 37,6 kg de ternero por cada 100 kg de vaca servida vs 27,6 kg las cruzas Simmental grandes (486 kg) — +36%, porque parió el 85% vs 69%. La fertilidad le ganó al tamaño del ternero.",
+     "analogy": "Como un camión pequeño que hace todos los viajes vs uno grande que falla uno de cada tres: el pequeño mueve más carga por litro.",
+     "chart": {
+      "title": "Kg de ternero destetado por 100 kg de vaca servida",
+      "labels": [
+       "Nguni (337 kg)",
+       "Bonsmara X (455 kg)",
+       "Simmentaler X (486 kg)",
+       "Afrikaner (431 kg)"
+      ]
+     },
+     "apply": {
+      "finca": "Clasifica tus vacas por kg de ternero destetado por 100 kg de vaca expuesta (la vacía cuenta cero). En Aposentillo prefiere vacas tipo Brahman moderadas y fértiles sobre cruzas europeas pesadas que se saltan un año.",
+      "dairy": "",
+      "broker": "El valor de un hato está en sus terneros por año, no en el tamaño de las vacas: pide registros de parición al comprar finca con ganado.",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Williams 2018 Montana (vacas livianas destetaron 56% vs 43% de su peso) y con Namibia (Nguni intervalo entre partos 366 vs 484–487 d).",
+      "Choca en parte con el ensayo sudafricano de toro terminal (Sanga × terminal 52,9 kg/100 kg): el ternero grande paga cuando la vaca es pequeña y fértil — la cruza va por el lado del toro."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto más ternero por 100 kg de vaca servida destetaron las Nguni que las cruzas Simmental?",
+       "options": [
+        "Cerca de +36% (37,6 vs 27,6 kg)",
+        "Casi lo mismo",
+        "−20%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Por qué ganó la vaca pequeña?",
+       "options": [
+        "Terneros más pesados",
+        "Parieron más vacas (85 vs 69%)",
+        "Comieron suplemento"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Qué vaca sale primero en Aposentillo antes del verano?",
+       "options": [
+        "La más grande",
+        "La vacía o la que se saltó un ternero",
+        "La más joven"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Vaca pequeña, fértil y adaptada (337 kg) vs cruza grande (486 kg), mismo monte, sin suplemento",
+      "result": "37,6 vs 27,6 kg destetados por 100 kg de vaca servida (+36%); parición 85 vs 69%; ternero 162 vs 241 kg",
+      "cost": "Sin costo extra; para 45 t de vaca (≈100 × 450 kg), 10 kg/100 kg más = ~4,5 t más de ternero ≈ US$12.000–16.000/año a US$2,7–3,5/kg de repasto (The Buyer, La Chontaleña 17 dic) — estimado",
+      "confidence": "media — 134 vacas en 8 años en una estación; razas sin repetir en otros sitios"
+     },
+     "nicaragua": {
+      "why": "No hay Nguni en Nicaragua, pero la regla sí aplica: en el verano largo de Aposentillo juzga las vacas por ternero destetado por kg de vaca y descarta primero las vacías o tardías. En La Cruz (más pasto) las cruzas grandes pierden menos, pero la fertilidad sigue mandando."
+     },
+     "caveat": "El ternero se vende por cabeza/kg, no por 100 kg de vaca: los terneros SX pesados (241 kg) valen más cada uno, y la ventaja solo se vuelve dinero si cargas más vacas pequeñas por hectárea; no se probaron cruces Brahman (la base de R).",
+     "trial": "Al destete pesa cada vaca y su ternero; calcula kg de ternero por 100 kg de vaca (vacía = 0) por tipo durante 2 años; vende el 10% de abajo."
+    },
+    {
+     "finding": "48 novillas Guzerat (260 kg, 18–20 meses) pastorearon Pangola o Pará 364 días con carga fija de 4 cabezas/ha (≈1.000 kg PV/ha), en rotación (4 potreros, cambio cada 14 d) o continuo; factorial 2×2, 2 repeticiones; fertilizado 150-50-0 y regado en verano. Ganancia diaria (Cuadro 2): rotacional/continuo Pangola 0,332/0,331 kg; Pará 0,347/0,311 kg; ganancia por ha 484/482 y 506/454 kg — todo no significativo. La única ventaja fue menos maleza en los potreros rotados. Contexto: Guevara 1986 (misma estación, 16 becerras Pardo Suizo en estrella africana regada, 7,5/ha): 0,175 vs 0,123 kg/d, 449 vs 314 kg/ha (P<0,05). Loera Sánchez 2025 (Durango, año de sequía): 89,6 vs 90,4 kg, P=0,83, pero 2,4× más pasto en abril en rotación.",
+     "simple": "Mismo pasto, mismas 4 novillas/ha todo un año: moverlas cada 14 días dio 0,33–0,35 kg/día vs 0,31–0,33 kg dejándolas en un solo potrero (454–506 kg/ha, sin diferencia real). La rotación paga solo si te deja cargar más ganado o guardar pasto.",
+     "analogy": "Como ponerle más puertas a un corral: solo paga si después metes más animales.",
+     "chart": {
+      "title": "Ganancia por hectárea en un año, rotacional vs continuo (kg PV/ha)",
+      "labels": [
+       "Pangola rotacional",
+       "Pangola continuo",
+       "Pará rotacional",
+       "Pará continuo"
+      ]
+     },
+     "apply": {
+      "finca": "No dividas potreros esperando más ganancia por animal con la misma carga. Cerca y pon agua solo donde vas a subir la carga (La Cruz en invierno) o a guardar pasto para el verano (Aposentillo).",
+      "dairy": "",
+      "broker": "Al valorar una finca, la división en potreros vale algo solo si cada potrero tiene agua y pasto para cargar más ganado.",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Coppock 2021 (Namibia, ensayo aleatorio: paquete de rotación sin ganancia en ganado) y con Lenzi 2009 Paraná (PRV dio más kg/ha por más animales, pero menos ganancia diaria).",
+      "Guevara 1986 (misma estación, 7,5 becerras/ha) halló +42% de ganancia por rotación — con carga alta la cerca empieza a importar."
+     ],
+     "quiz": [
+      {
+       "q": "Con 4 novillas/ha fijas, ¿cuánto más dio Pará rotacional por hectárea que continuo?",
+       "options": [
+        "Unos +52 kg/ha, no significativo",
+        "+200 kg/ha, significativo",
+        "El doble"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuándo es más probable que pague dividir un potrero en La Cruz?",
+       "options": [
+        "Siempre, el ganado gana más por cabeza",
+        "Cuando te deja cargar más animales o descansar pasto para el verano",
+        "Nunca"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Pastoreo rotacional (4 potreros, cambios cada 14 d) vs continuo, misma carga 4 cab/ha",
+      "result": "+0 a +52 kg PV/ha/año (0,33–0,35 vs 0,31–0,33 kg/d por novilla), no significativo",
+      "cost": "Cerca + agua por potrero (no costeado en el artículo); sin retorno salvo que suba la carga",
+      "confidence": "media — controlado, 48 novillas, 364 d, pero solo 2 repeticiones y verano regado"
+     },
+     "nicaragua": {
+      "why": "Mismo clima de trópico seco del Pacífico y ganado cebuino que Aposentillo, así que la lección se transfiere bien: la cerca sola no agrega kilos. Pero su verano fue regado; en Aposentillo el valor de rotar es descansar/guardar pasto. En La Cruz (húmedo) prueba la rotación solo junto con +25% de carga."
+     },
+     "caveat": "La carga estaba fija en 4 cab/ha, así que la rotación no podía mostrar su ventaja principal (cargar más animales); el riego y el abono quitaron el estrés de verano, donde descansar pasto más importa.",
+     "trial": "La Cruz en invierno: divide un potrero en 4 con cinta eléctrica + 1 bebedero portátil y cárgalo 25% más que un potrero continuo parecido; pesa 10 animales testigo en cada uno a 0/60/120 d; kg/ha y costo de cinta + bebedero."
+    },
+    {
+     "finding": "Dos agregados a un protocolo estándar de IATF en vacas cebuinas (Nelore), cada uno con su control (ensayos 2019 y 2020): P1 = una dosis extra de PGF2α el día 9 → preñez 66,67 vs 41,33%; P2 = butafosfán + vitamina B12 → 61,29 vs 45,45% (ambos P<0,05, Cuadro 2). Economía simulada para 100 vacas (Cuadro 3, precios Araguaína 2021): costo por vaca R$63,98 vs R$60,58 (P1) y R$67,58 (P2); costo por preñez R$95,97 vs R$146,58 (P1) y R$110,26 vs R$133,29 (P2); terneros destetados 62 vs 38 y 57 vs 42; ingreso neto R$150.600 vs R$90.167 (P1). El artículo no dice cuántas vacas había por grupo. Contexto: Pasolini & Ferreira 2014 (148 Nelore) — eCG a todas las vacas dio 63,4 vs 59% (NS) por +R$7,44/vaca.",
+     "simple": "Una inyección extra de prostaglandina (~R$3,40) el día 9 del protocolo de IATF: 67% vs 41% de vacas Nelore preñadas. El costo por preñez bajó de R$147 a R$96. Pero otro agregado (eCG) no hizo nada en otro hato.",
+     "analogy": "Como una segunda mano de pintura en una pared áspera: barata y se nota — pero solo en las paredes que la necesitaban.",
+     "chart": {
+      "title": "Preñez a IATF con y sin el agregado (%)",
+      "labels": [
+       "Control P1",
+       "+ PGF2α día 9",
+       "Control P2",
+       "+ butafosfán/B12"
+      ]
+     },
+     "apply": {
+      "finca": "Si haces IATF en vacas tipo Brahman, pregúntale al veterinario por una PGF2α extra el día 9 — el agregado más barato con el mayor efecto aquí. Mide costo por preñez, no costo por vaca.",
+      "dairy": "Vacas lecheras cruzadas en La Cruz: más preñeces al primer servicio = intervalo entre partos más corto = más días de leche al año.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Encaja con nuestra mejor respuesta actual: la IATF sola da ~28–59% en vacas tipo Brahman (Florida, Veracruz); los agregados que aseguran la luteólisis pueden levantar programas flojos.",
+      "Choca con Pasolini 2014 (eCG a todas: 63,4 vs 59%, NS) — agrega solo lo dirigido, no apiles productos."
+     ],
+     "quiz": [
+      {
+       "q": "¿Qué hizo una PGF2α extra el día 9 en este ensayo?",
+       "options": [
+        "41% → 67%",
+        "Nada",
+        "67% → 41%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Costo por preñez con la dosis extra?",
+       "options": [
+        "R$96 vs R$147",
+        "R$147 vs R$96",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Mejor número para comparar protocolos de IATF en la finca?",
+       "options": [
+        "Costo por vaca tratada",
+        "Costo por preñez confirmada",
+        "Precio del semen"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Dosis extra de PGF2α el día 9 de la IATF (+R$3,40/vaca, según la diferencia de costo)",
+      "result": "Preñez 66,7 vs 41,3% (+25 pts); costo por preñez −35% (R$96 vs R$147)",
+      "cost": "≈US$1–3/vaca por una dosis extra de PGF en Nicaragua (estimado)",
+      "confidence": "baja-media — significativo, pero no se informa el n por grupo, control bajo (41%), economía simulada"
+     },
+     "nicaragua": {
+      "why": "Se puede usar directo si R hace IATF en vacas Brahman o cruzadas lecheras en cualquiera de las dos fincas; la dosis extra es barata. Pruébala contra el protocolo usual del veterinario en la mitad de las vacas antes de adoptarla; la ganancia será menor si el programa ya logra ~55–60%."
+     },
+     "caveat": "La preñez del control (41%) era mala, así que el agregado quizá arregla un programa flojo; el artículo no dice cuántas vacas por grupo, y su plata es una simulación de 100 vacas.",
+     "trial": "Próximo lote de IATF: alterna vacas por número de arete, la mitad con PGF2α extra el día 9; ecografía a 30 d; costo por preñez en cada grupo."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Agua (6) — agua limpia de bebedero vs agua de laguna: ganancia de terneros y vacas en potrero (EN)",
+     "why": "El agua sigue siendo el tema más flaco y Aposentillo toma de lagunas en verano. Las fuentes brasileñas de hoy eran revisiones o estaban bloqueadas.",
+     "found": "Candidatos (sin abrir): página de Manitoba que resume los ensayos de Lardner 2005; artículo JRM 9741.",
+     "next": "Guardar ganancia con agua limpia vs laguna, L/día, n, años, costo de bomba/bebedero."
+    },
+    {
+     "topic": "Venezuela (3) — garrapatas en vacas doble propósito: leche o peso perdido y costo del control (ES)",
+     "why": "Venezuela/Colombia están entre las regiones menos cubiertas y la garrapata pega en La Cruz cada invierno.",
+     "found": "Candidatos (sin abrir): Zootecnia Tropical 28(4) art10; Rev Fac Cienc Vet 53(2) art05.",
+     "next": "Guardar garrapatas/animal, kg de leche o PV perdidos, baños/año, costo por animal."
+    },
+    {
+     "topic": "Texas (5) — ensayos de pasto de Overton: carga, ganancia y costo por kg (EN)",
+     "why": "Texas sigue poco cubierto; Overton trabaja con bermuda/bahía, parecido a La Cruz. La rotación ya se vio hoy, así que buscar economía de forraje o abono.",
+     "found": "Candidatos (sin abrir): informe del Día de Campo Overton 2024; artículo 2229 (2025).",
+     "next": "Guardar ganancia diaria, kg/ha, carga, abono y costo por kg ganado."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, na savana seca sem suplemento venceu a vaca pequena e fértil: vacas Nguni de 337 kg desmamaram 37,6 kg de bezerro por 100 kg de vaca exposta vs 27,6 kg das cruzas Simmental de 486 kg (+36%), porque pariram 85% vs 69%. Também: rotacionar piquetes a cada 14 dias com a mesma lotação não deu mais ganho no Pacífico do México (506 vs 454 kg/ha, NS), e uma prostaglandina extra na IATF subiu a prenhez Nelore de 41% para 67% (um ensaio, teste em metade das vacas).",
+   "papers": [
+    {
+     "finding": "134 vacas de quatro tipos — cruza Simmentaler (SX, 30), cruza Bonsmara (BX, 32), Afrikaner (AF, 34), Nguni (NG, 38) — juntas em savana seca sem suplemento, 1995–2003, estação de monta de 63 dias e desmama aos 205 d. Peso pós-parto 486/455/431/337 kg. Taxa de parição do rebanho 69/72/55/85% (Tabela 4; NG maior, AF menor, P<0,05); bezerros desmamados dos nascidos 75/85/82/90%. Peso à desmama aos 205 d 241/213/178/162 kg (Tabela 6). Eficiência do rebanho, kg de bezerro desmamado por 100 kg de vaca exposta (Tabela 7): SX 27,6, BX 31,0, AF 20,9, NG 37,6 (todas diferem, P<0,05). Sem economia.",
+     "simple": "Em savana seca sem suplemento, vacas Nguni pequenas (337 kg) desmamaram 37,6 kg de bezerro por 100 kg de vaca exposta vs 27,6 kg das cruzas Simmental grandes (486 kg) — +36%, porque pariram 85% vs 69%. A fertilidade venceu o tamanho do bezerro.",
+     "analogy": "Como um caminhão pequeno que faz todas as viagens vs um grande que falta uma em cada três: o pequeno leva mais carga por litro.",
+     "chart": {
+      "title": "Kg de bezerro desmamado por 100 kg de vaca exposta",
+      "labels": [
+       "Nguni (337 kg)",
+       "Bonsmara X (455 kg)",
+       "Simmentaler X (486 kg)",
+       "Afrikaner (431 kg)"
+      ]
+     },
+     "apply": {
+      "finca": "Classifique as vacas por kg de bezerro desmamado por 100 kg de vaca exposta (vazia conta zero). Em Aposentillo prefira vacas tipo Brahman moderadas e férteis às cruzas europeias pesadas que falham um ano.",
+      "dairy": "",
+      "broker": "O valor de um rebanho está nos bezerros por ano, não no tamanho das vacas: peça registros de parição ao comprar fazenda com gado.",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Williams 2018 Montana (vacas leves desmamaram 56% vs 43% do próprio peso) e com a Namíbia (Nguni intervalo entre partos 366 vs 484–487 d).",
+      "Conflita em parte com o ensaio sul-africano de touro terminal (Sanga × terminal 52,9 kg/100 kg): o bezerro grande paga quando a vaca é pequena e fértil — o cruzamento vem pelo touro."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto bezerro a mais por 100 kg de vaca exposta as Nguni desmamaram em relação às cruzas Simmental?",
+       "options": [
+        "Cerca de +36% (37,6 vs 27,6 kg)",
+        "Quase o mesmo",
+        "−20%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Por que a vaca pequena venceu?",
+       "options": [
+        "Bezerros mais pesados",
+        "Mais vacas pariram (85 vs 69%)",
+        "Comeram suplemento"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Qual vaca sai primeiro em Aposentillo antes da seca?",
+       "options": [
+        "A maior",
+        "A vazia ou a que falhou um bezerro",
+        "A mais jovem"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Vaca pequena, fértil e adaptada (337 kg) vs cruza grande (486 kg), mesma savana, sem suplemento",
+      "result": "37,6 vs 27,6 kg desmamados por 100 kg de vaca exposta (+36%); parição 85 vs 69%; bezerro 162 vs 241 kg",
+      "cost": "Sem custo extra; para 45 t de vaca (≈100 × 450 kg), 10 kg/100 kg a mais = ~4,5 t a mais de bezerro ≈ US$12.000–16.000/ano a US$2,7–3,5/kg de garrote (The Buyer, La Chontaleña 17 dez) — estimativa",
+      "confidence": "média — 134 vacas em 8 anos numa estação; raças sem repetição em outros locais"
+     },
+     "nicaragua": {
+      "why": "Não há Nguni na Nicarágua, mas a regra vale: na seca longa de Aposentillo julgue as vacas por bezerro desmamado por kg de vaca e descarte primeiro as vazias ou tardias. Em La Cruz (mais capim) as cruzas grandes perdem menos, mas a fertilidade continua mandando."
+     },
+     "caveat": "O bezerro é vendido por cabeça/kg, não por 100 kg de vaca: os bezerros SX pesados (241 kg) valem mais cada um, e a vantagem só vira dinheiro se você lotar mais vacas pequenas por hectare; cruzas Brahman (a base de R) não foram testadas.",
+     "trial": "Na desmama pese cada vaca e seu bezerro; calcule kg de bezerro por 100 kg de vaca (vazia = 0) por tipo durante 2 anos; venda os 10% piores."
+    },
+    {
+     "finding": "48 novilhas Guzerá (260 kg, 18–20 meses) pastejaram Pangola ou Pará por 364 dias com lotação fixa de 4 cabeças/ha (≈1.000 kg PV/ha), em rotação (4 piquetes, troca a cada 14 d) ou contínuo; fatorial 2×2, 2 repetições; adubado 150-50-0 e irrigado na seca. Ganho diário (Tabela 2): rotacionado/contínuo Pangola 0,332/0,331 kg; Pará 0,347/0,311 kg; ganho por ha 484/482 e 506/454 kg — tudo não significativo. A única vantagem foi menos planta daninha nos piquetes rotacionados. Contexto: Guevara 1986 (mesma estação, 16 bezerras Pardo-Suíço em estrela-africana irrigada, 7,5/ha): 0,175 vs 0,123 kg/d, 449 vs 314 kg/ha (P<0,05). Loera Sánchez 2025 (Durango, ano de seca): 89,6 vs 90,4 kg, P=0,83, mas 2,4× mais pasto em abril na rotação.",
+     "simple": "Mesmo capim, as mesmas 4 novilhas/ha o ano todo: trocar de piquete a cada 14 dias deu 0,33–0,35 kg/dia vs 0,31–0,33 kg num pasto só (454–506 kg/ha, sem diferença real). A rotação só paga se deixa lotar mais ou guardar capim.",
+     "analogy": "Como pôr mais porteiras num curral: só paga se depois você coloca mais animais.",
+     "chart": {
+      "title": "Ganho por hectare em um ano, rotacionado vs contínuo (kg PV/ha)",
+      "labels": [
+       "Pangola rotacionado",
+       "Pangola contínuo",
+       "Pará rotacionado",
+       "Pará contínuo"
+      ]
+     },
+     "apply": {
+      "finca": "Não divida pastos esperando mais ganho por animal com a mesma lotação. Cerque e ponha água só onde vai aumentar a lotação (La Cruz nas chuvas) ou vedar capim para a seca (Aposentillo).",
+      "dairy": "",
+      "broker": "Ao avaliar uma fazenda, a divisão em piquetes só vale se cada piquete tem água e capim para lotar mais.",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Coppock 2021 (Namíbia, ensaio aleatório: pacote de rotação sem ganho no gado) e com Lenzi 2009 Paraná (PRV deu mais kg/ha por mais animais, mas menor GMD).",
+      "Guevara 1986 (mesma estação, 7,5 bezerras/ha) achou +42% de ganho com rotação — com lotação alta a cerca começa a importar."
+     ],
+     "quiz": [
+      {
+       "q": "Com 4 novilhas/ha fixas, quanto a mais o Pará rotacionado deu por hectare que o contínuo?",
+       "options": [
+        "Uns +52 kg/ha, não significativo",
+        "+200 kg/ha, significativo",
+        "O dobro"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quando dividir um pasto em La Cruz tem mais chance de pagar?",
+       "options": [
+        "Sempre, o gado ganha mais por cabeça",
+        "Quando deixa lotar mais ou descansar capim para a seca",
+        "Nunca"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Pastejo rotacionado (4 piquetes, trocas a cada 14 d) vs contínuo, mesma lotação 4 cab/ha",
+      "result": "+0 a +52 kg PV/ha/ano (0,33–0,35 vs 0,31–0,33 kg/d por novilha), não significativo",
+      "cost": "Cerca + água por piquete (não custeado no artigo); sem retorno a não ser que a lotação suba",
+      "confidence": "média — controlado, 48 novilhas, 364 d, mas só 2 repetições e seca irrigada"
+     },
+     "nicaragua": {
+      "why": "Mesmo clima de trópico seco do Pacífico e gado zebuíno de Aposentillo, então a lição se transfere bem: a cerca sozinha não põe quilos. Mas a seca deles foi irrigada; em Aposentillo o valor da rotação é descansar/vedar capim. Em La Cruz (úmido) teste a rotação só junto com +25% de lotação."
+     },
+     "caveat": "A lotação era fixa em 4 cab/ha, então a rotação não podia mostrar sua vantagem principal (lotar mais); irrigação e adubo tiraram o estresse da seca, onde descansar o capim mais importa.",
+     "trial": "La Cruz nas chuvas: divida um pasto em 4 com fita elétrica + 1 bebedouro portátil e lote 25% acima de um pasto contínuo parecido; pese 10 animais testadores em cada um a 0/60/120 d; kg/ha e custo de fita + bebedouro."
+    },
+    {
+     "finding": "Dois acréscimos a um protocolo padrão de IATF em vacas zebuínas (Nelore), cada um com seu controle (ensaios 2019 e 2020): P1 = dose extra de PGF2α no dia 9 → prenhez 66,67 vs 41,33%; P2 = butafosfana + vitamina B12 → 61,29 vs 45,45% (ambos P<0,05, Tabela 2). Economia simulada para 100 vacas (Tabela 3, preços de Araguaína 2021): custo por vaca R$63,98 vs R$60,58 (P1) e R$67,58 (P2; a dose extra de PGF ≈ R$3,40 deduzida da diferença de custo); custo por prenhez R$95,97 vs R$146,58 (P1) e R$110,26 vs R$133,29 (P2); bezerros desmamados 62 vs 38 e 57 vs 42; receita líquida R$150.600 vs R$90.167 (P1). O artigo não informa quantas vacas por grupo. Contexto: Pasolini & Ferreira 2014 (148 Nelore) — eCG para todas deu 63,4 vs 59% (NS) por +R$7,44/vaca.",
+     "simple": "Uma dose extra de prostaglandina (~R$3,40) no dia 9 do protocolo de IATF: 67% vs 41% das vacas Nelore prenhes. O custo por prenhez caiu de R$147 para R$96. Mas outro acréscimo (eCG) não fez nada em outro rebanho.",
+     "analogy": "Como uma segunda demão de tinta numa parede áspera: barata e aparece — mas só nas paredes que precisavam.",
+     "chart": {
+      "title": "Prenhez na IATF com e sem o acréscimo (%)",
+      "labels": [
+       "Controle P1",
+       "+ PGF2α dia 9",
+       "Controle P2",
+       "+ butafosfana/B12"
+      ]
+     },
+     "apply": {
+      "finca": "Se você faz IATF em vacas tipo Brahman, pergunte ao veterinário sobre uma PGF2α extra no dia 9 — o acréscimo mais barato com o maior efeito aqui. Meça custo por prenhez, não custo por vaca.",
+      "dairy": "Vacas leiteiras mestiças em La Cruz: mais prenhezes no primeiro serviço = intervalo entre partos menor = mais dias de leite por ano.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Encaixa na nossa melhor resposta atual: a IATF sozinha dá ~28–59% em vacas tipo Brahman (Flórida, Veracruz); acréscimos que garantem a luteólise podem levantar programas fracos.",
+      "Conflita com Pasolini 2014 (eCG para todas: 63,4 vs 59%, NS) — use acréscimos dirigidos, não empilhe produtos."
+     ],
+     "quiz": [
+      {
+       "q": "O que uma PGF2α extra no dia 9 fez nesse ensaio?",
+       "options": [
+        "41% → 67%",
+        "Nada",
+        "67% → 41%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Custo por prenhez com a dose extra?",
+       "options": [
+        "R$96 vs R$147",
+        "R$147 vs R$96",
+        "Igual"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Melhor número para comparar protocolos de IATF na fazenda?",
+       "options": [
+        "Custo por vaca tratada",
+        "Custo por prenhez confirmada",
+        "Preço do sêmen"
+       ],
+       "a": 1
+      }
+     ],
+     "impact": {
+      "input": "Dose extra de PGF2α no dia 9 da IATF (+R$3,40/vaca, según la diferencia de costo)",
+      "result": "Prenhez 66,7 vs 41,3% (+25 pts); custo por prenhez −35% (R$96 vs R$147)",
+      "cost": "≈US$1–3/vaca por uma dose extra de PGF na Nicarágua (estimativa)",
+      "confidence": "baixa-média — significativo, mas n por grupo não informado, controle baixo (41%), economia simulada"
+     },
+     "nicaragua": {
+      "why": "Pode ser usado direto se R faz IATF em vacas Brahman ou mestiças leiteiras em qualquer das fazendas; a dose extra é barata. Teste contra o protocolo usual do veterinário em metade das vacas antes de adotar; o ganho será menor se o programa já chega a ~55–60%."
+     },
+     "caveat": "A prenhez do controle (41%) era ruim, então o acréscimo talvez conserte um programa fraco; o artigo não diz quantas vacas por grupo, e o dinheiro é uma simulação de 100 vacas.",
+     "trial": "Próximo lote de IATF: alterne vacas pelo número do brinco, metade com PGF2α extra no dia 9; ultrassom aos 30 d; custo por prenhez em cada grupo."
+    }
+   ],
+   "prep": [
+    {
+     "topic": "Água (6) — água limpa de bebedouro vs água de açude: ganho de bezerros e vacas a pasto (EN)",
+     "why": "Água continua o tema mais fraco e Aposentillo bebe de açudes na seca. As fontes brasileiras de hoje eram revisões ou estavam bloqueadas.",
+     "found": "Candidatos (não abertos): página de Manitoba resumindo os ensaios de Lardner 2005; artigo JRM 9741.",
+     "next": "Guardar ganho com água limpa vs açude, L/dia, n, anos, custo de bomba/bebedouro."
+    },
+    {
+     "topic": "Venezuela (3) — carrapatos em vacas de dupla aptidão: leite ou peso perdido e custo do controle (ES)",
+     "why": "Venezuela/Colômbia estão entre as regiões menos cobertas e o carrapato pega em La Cruz em toda estação chuvosa.",
+     "found": "Candidatos (não abertos): Zootecnia Tropical 28(4) art10; Rev Fac Cienc Vet 53(2) art05.",
+     "next": "Guardar carrapatos/animal, kg de leite ou PV perdidos, banhos/ano, custo por animal."
+    },
+    {
+     "topic": "Texas (5) — ensaios de pastagem de Overton: lotação, ganho e custo por kg (EN)",
+     "why": "Texas segue pouco coberto; Overton trabalha com bermuda/batatais, parecido com La Cruz. Rotação já foi vista hoje, então buscar economia de forragem ou adubo.",
+     "found": "Candidatos (não abertos): relatório do Dia de Campo Overton 2024; artigo 2229 (2025).",
+     "next": "Guardar GMD, kg/ha, lotação, adubo e custo por kg ganho."
+    }
+   ]
+  }
+ }
+}
