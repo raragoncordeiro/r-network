@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-29",
+ "hello": "⚠️ The Robot did not scan at 4:25 AM again: its last read was yesterday at 4:02 PM (late, 11,267 active ads, still v2.0.1, and 714 ads of one agency, Tu Casa Nicaragua, vanished at once — maybe a bad read), so The Broker worked on old data and found 0 deals — R, check the Mac is on, plugged in and Chrome open at 4:25, and pick an owner for #41. Hey R, here's what I have for you today: small fertile cows weaned 37.6 kg of calf per 100 kg of cow vs 27.6 kg for big crosses (+36%, because 85% vs 69% calved); one extra prostaglandin shot (≈US$1–3/cow) lifted FTAI pregnancy 41% → 67%, and The Scout found new reproduction and health vets to run it; and on a beach lot no house may stand within 50 m of the high-tide mark (Ley 690) — set the floor above the highest flood mark your old neighbours remember.",
+ "top": [
+  {
+   "agent": "scholar",
+   "title": "Judge cows by kg of calf per 100 kg of cow — the small fertile one won by 36%",
+   "text": "South Africa, 134 cows over 8 years on dry bushveld, no supplement: Nguni (337 kg) weaned 37.6 kg of calf per 100 kg of cow mated vs 27.6 for Simmental crosses (486 kg), because 85% vs 69% calved. The Scholar's estimate: +10 kg per 100 kg of cow on ~100 cows ≈ 4.5 t more calf ≈ US$12–16k/yr at La Chontaleña repasto prices (The Buyer, Dec 17: light animals C$100–127/kg vs finished C$81–90). Action: at weaning weigh every cow and calf, open cows count as zero, sell the bottom 10% before the dry season. Evidence C, one station, Brahman crosses not tested.",
+   "go": "scholar",
+   "ref": "https://scielo.org.za/pdf/sajas/v36n2/03.pdf"
+  },
+  {
+   "agent": "scholar",
+   "title": "FTAI: one extra prostaglandin shot on day 9, 41% → 67% pregnant — test it on half the cows",
+   "text": "Brazil, Nelore cows: an extra PGF2α dose (≈R$3.40, ≈US$1–3/cow in Nicaragua, estimate) raised pregnancy 41.3% → 66.7% and cut cost per pregnancy R$147 → R$96 (−35%). Weak spots: control rate was low and group size not reported — so alternate cows by ear tag and scan at 30 days. Who can run it: The Scout today added Ing. Roonell Carrillo (reproduction, Juigalpa) and Dr. Eveling Cuadra (embryos, Malacatoya), plus Dra. Fredda Ramírez, who led IPSA's health survey in Muelle de los Bueyes (1,030 cattle, no brucellosis/TB) — La Cruz's zone. No phone numbers yet.",
+   "go": "scholar",
+   "ref": "https://core.ac.uk/download/492728131.pdf"
+  },
+  {
+   "agent": "builder",
+   "title": "Beach lot: nothing within 50 m of the high-tide mark, permit for the next 200 m, floor above the highest flood mark",
+   "text": "Ley 690 Art. 19: no dwelling in the 50 m public zone; building without authorization in the next 200 m is a serious offence (Art. 52). The 1992 tsunami reached 9.9 m at El Tránsito with no warning. Cheap win (≈C$2,000, estimate): a 15 m clear hose, a benchmark, three old neighbours' flood marks → floor +0.5 m (Pacific) / +1 m (Caribbean river lot), ground falling 4% for 3 m. Before The Broker's next coastal lot goes to an offer, ask where the 50 m line falls — it can erase half a small lot.",
+   "go": "arq",
+   "ref": "2026-12-29"
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today 10:55 (Ley 690 50 + 200 m, flood marks, 4% grading, plinth vs posts), 15 sources, estimates labelled; notebook 309 → 318 lines; #41 still open with no owner.",
+   "kb_lines": 318
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "Ran 7:10 on the Dec 28 4:02 PM snapshot (no overnight scan): 0 deals/orphanage/fincas; Estelí 'Cabaña Tisey' $10k flagged as suspicious (−85%), 5-bd airport house $100k = market. 2 ad pages blocked again by an unanswered permission prompt.",
+   "kb_lines": 208
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 papers 7:40 (cow size vs herd efficiency, South Africa; rotation without more stocking = no gain, Pacific Mexico; extra PGF in FTAI, Brazil) — genetics, grazing, reproduction; 3 new prep items (water, ticks, Texas pastures).",
+   "kb_lines": 330
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last file Mon Dec 28 (1 day, on schedule; next Thu Dec 31 8:22): CME feeder +3.7%, maize C$1,068/qq, no new auction since Dec 17. Still no milk, feed-urea, molasses, 6% P mineral or lime price → 6-call list for R.",
+   "kb_lines": 46
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Today 8:47: 8 new (127 total) — Dra. Fredda Ramírez (IPSA health, RACCS), 2 water/pump engineers, ET, FTAI, irrigation, whey, feedlot; none with a phone yet.",
+   "kb_lines": 77
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "No 4:25 AM scan today (2nd day); last read Dec 28 4:02 PM (late, ok, 11,267 active, v2.0.1, 874 exits incl. 714 of one agency at once). Mac-side — I can't restart it; #41 (parse.js) still has no owner → R decides.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Wednesday: Broker 7:10 and Scholar 7:40 (prep: clean vs pond water gain, ticks in dual-purpose cows, Texas pastures), Builder 10:55; The Buyer runs Thursday 8:22; robot data only if the Mac scans at 4:25.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ El Robot otra vez no escaneó a las 4:25 AM: su última lectura fue ayer a las 4:02 PM (tarde, 11,267 anuncios activos, todavía v2.0.1, y 714 anuncios de una sola agencia, Tu Casa Nicaragua, desaparecieron de golpe — quizá una mala lectura), así que The Broker trabajó con datos viejos y encontró 0 oportunidades — R, revisa que la Mac esté encendida, conectada y con Chrome abierto a las 4:25, y elige quién se encarga del #41. Hey R, esto es lo que tengo para ti hoy: vacas pequeñas y fértiles destetaron 37.6 kg de ternero por cada 100 kg de vaca vs 27.6 kg las cruzas grandes (+36%, porque parieron 85% vs 69%); una dosis extra de prostaglandina (≈US$1–3/vaca) subió la preñez en IATF de 41% a 67%, y The Scout encontró veterinarios nuevos de reproducción y sanidad para hacerlo; y en un lote de playa no se puede construir casa a menos de 50 m de la marea alta (Ley 690) — pon el piso arriba de la marca de inundación más alta que recuerden tus vecinos viejos.",
+   "top": [
+    {
+     "title": "Juzga las vacas por kg de ternero por cada 100 kg de vaca — la pequeña y fértil ganó por 36%",
+     "text": "Sudáfrica, 134 vacas durante 8 años en monte seco, sin suplemento: Nguni (337 kg) destetaron 37.6 kg de ternero por cada 100 kg de vaca servida vs 27.6 las cruzas Simmental (486 kg), porque parieron 85% vs 69%. Estimado de The Scholar: +10 kg por cada 100 kg de vaca en ~100 vacas ≈ 4.5 t más de ternero ≈ US$12–16 mil/año a precios de repasto de La Chontaleña (The Buyer, 17 dic: liviano C$100–127/kg vs gordo C$81–90). Acción: al destete pesa cada vaca y su ternero, la vaca vacía cuenta cero, vende el 10% de abajo antes del verano. Evidencia C, una sola estación, no probaron cruzas Brahman."
+    },
+    {
+     "title": "IATF: una dosis extra de prostaglandina el día 9, de 41% a 67% preñadas — pruébala en la mitad de las vacas",
+     "text": "Brasil, vacas Nelore: una dosis extra de PGF2α (≈R$3.40, ≈US$1–3/vaca en Nicaragua, estimado) subió la preñez de 41.3% a 66.7% y bajó el costo por preñez de R$147 a R$96 (−35%). Puntos débiles: el control preñó poco y no dicen cuántas vacas por grupo — así que alterna vacas por número de arete y palpa/ecografía a los 30 días. Quién lo puede hacer: The Scout agregó hoy al Ing. Roonell Carrillo (reproducción, Juigalpa) y a la Dra. Eveling Cuadra (embriones, Malacatoya), más la Dra. Fredda Ramírez, que dirigió la vigilancia sanitaria del IPSA en Muelle de los Bueyes (1,030 bovinos, sin brucelosis ni TB) — la zona de La Cruz. Todavía sin teléfonos."
+    },
+    {
+     "title": "Lote de playa: nada a menos de 50 m de la marea alta, permiso para los siguientes 200 m, piso arriba de la marca de inundación más alta",
+     "text": "Ley 690 Art. 19: ninguna vivienda en la zona pública de 50 m; construir sin autorización en los siguientes 200 m es falta grave (Art. 52). El maremoto de 1992 llegó a 9.9 m en El Tránsito sin aviso. Truco barato (≈C$2,000, estimado): manguera transparente de 15 m, un punto fijo, las marcas de inundación de tres vecinos viejos → piso +0.5 m (Pacífico) / +1 m (lote junto al río en el Caribe), terreno que baja 4% en los primeros 3 m. Antes de ofertar por el próximo lote costero de The Broker, pregunta dónde cae la línea de 50 m — puede borrar la mitad de un lote pequeño."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección hoy 10:55 (Ley 690 50 + 200 m, marcas de inundación, pendiente 4%, base alta vs pilotes), 15 fuentes, estimados marcados; cuaderno 309 → 318 líneas; el #41 sigue abierto sin dueño."
+    },
+    {
+     "note": "Corrió 7:10 con la foto del 28 dic 4:02 PM (sin escaneo nocturno): 0 oportunidades/orfanato/fincas; 'Cabaña Tisey' en Estelí a $10k marcada como sospechosa (−85%), casa de 5 hab cerca del aeropuerto $100k = precio de mercado. 2 páginas de anuncios bloqueadas otra vez por un permiso sin responder."
+    },
+    {
+     "note": "3 papers 7:40 (tamaño de vaca vs eficiencia del hato, Sudáfrica; rotación sin subir la carga = sin ganancia, Pacífico de México; PGF extra en IATF, Brasil) — genética, pastoreo, reproducción; 3 temas nuevos de preparación (agua, garrapatas, pastos de Texas)."
+    },
+    {
+     "note": "Último archivo lun 28 dic (1 día, a tiempo; próximo jue 31 dic 8:22): novillo de engorde CME +3.7%, maíz C$1,068/qq, sin subasta nueva desde el 17 dic. Sigue sin precio de leche, urea alimenticia, melaza, sal 6% P ni cal → lista de 6 llamadas para R."
+    },
+    {
+     "note": "Hoy 8:47: 8 nuevos (127 en total) — Dra. Fredda Ramírez (sanidad IPSA, RACCS), 2 ingenieros de agua/bombeo, TE, IATF, riego, suero, feedlot; ninguno con teléfono todavía."
+    },
+    {
+     "note": "Sin escaneo de las 4:25 AM hoy (2º día); última lectura 28 dic 4:02 PM (tarde, ok, 11,267 activos, v2.0.1, 874 salidas incl. 714 de una sola agencia de golpe). Es del lado de la Mac — no lo puedo reiniciar; el #41 (parse.js) sigue sin dueño → decide R."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Miércoles: Broker 7:10 y Scholar 7:40 (preparación: ganancia con agua limpia vs de laguna, garrapatas en doble propósito, pastos de Texas), Builder 10:55; The Buyer corre el jueves 8:22; datos del robot solo si la Mac escanea a las 4:25."
+  },
+  "pt": {
+   "hello": "⚠️ O Robot de novo não escaneou às 4:25 AM: a última leitura foi ontem às 4:02 PM (atrasada, 11,267 anúncios ativos, ainda v2.0.1, e 714 anúncios de uma só imobiliária, Tu Casa Nicaragua, sumiram de uma vez — talvez uma leitura ruim), então The Broker trabalhou com dados velhos e achou 0 oportunidades — R, confira se o Mac está ligado, na tomada e com o Chrome aberto às 4:25, e escolha quem cuida do #41. Hey R, aqui está o que tenho para você hoje: vacas pequenas e férteis desmamaram 37.6 kg de bezerro por 100 kg de vaca vs 27.6 kg das cruzadas grandes (+36%, porque pariram 85% vs 69%); uma dose extra de prostaglandina (≈US$1–3/vaca) subiu a prenhez na IATF de 41% para 67%, e The Scout achou novos veterinários de reprodução e sanidade para fazer isso; e num lote de praia não pode haver casa a menos de 50 m da maré alta (Ley 690) — ponha o piso acima da marca de enchente mais alta que os vizinhos antigos lembram.",
+   "top": [
+    {
+     "title": "Avalie as vacas por kg de bezerro por 100 kg de vaca — a pequena e fértil ganhou por 36%",
+     "text": "África do Sul, 134 vacas por 8 anos em savana seca, sem suplemento: Nguni (337 kg) desmamaram 37.6 kg de bezerro por 100 kg de vaca exposta vs 27.6 das cruzadas Simmental (486 kg), porque pariram 85% vs 69%. Estimativa de The Scholar: +10 kg por 100 kg de vaca em ~100 vacas ≈ 4.5 t a mais de bezerro ≈ US$12–16 mil/ano a preços de recria de La Chontaleña (The Buyer, 17 dez: leve C$100–127/kg vs gordo C$81–90). Ação: na desmama pese cada vaca e bezerro, vaca vazia conta zero, venda os 10% piores antes da seca. Evidência C, uma estação, cruzas Brahman não testadas."
+    },
+    {
+     "title": "IATF: uma dose extra de prostaglandina no dia 9, de 41% para 67% prenhes — teste em metade das vacas",
+     "text": "Brasil, vacas Nelore: uma dose extra de PGF2α (≈R$3.40, ≈US$1–3/vaca na Nicarágua, estimativa) subiu a prenhez de 41.3% para 66.7% e baixou o custo por prenhez de R$147 para R$96 (−35%). Pontos fracos: o controle emprenhou pouco e não informam o tamanho dos grupos — então alterne vacas pelo brinco e faça ultrassom aos 30 dias. Quem pode fazer: The Scout incluiu hoje o Ing. Roonell Carrillo (reprodução, Juigalpa) e a Dra. Eveling Cuadra (embriões, Malacatoya), além da Dra. Fredda Ramírez, que conduziu a vigilância sanitária do IPSA em Muelle de los Bueyes (1,030 bovinos, sem brucelose nem TB) — a região de La Cruz. Ainda sem telefones."
+    },
+    {
+     "title": "Lote de praia: nada a menos de 50 m da maré alta, licença para os 200 m seguintes, piso acima da marca de enchente mais alta",
+     "text": "Ley 690 Art. 19: nenhuma moradia na zona pública de 50 m; construir sem autorização nos 200 m seguintes é infração grave (Art. 52). O tsunami de 1992 chegou a 9.9 m em El Tránsito sem aviso. Ganho barato (≈C$2,000, estimativa): mangueira transparente de 15 m, um marco fixo, as marcas de enchente de três vizinhos antigos → piso +0.5 m (Pacífico) / +1 m (lote de rio no Caribe), terreno caindo 4% nos primeiros 3 m. Antes de ofertar no próximo lote costeiro de The Broker, pergunte onde fica a linha de 50 m — pode apagar metade de um lote pequeno."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição hoje 10:55 (Ley 690 50 + 200 m, marcas de enchente, caimento 4%, base alta vs pilotis), 15 fontes, estimativas marcadas; caderno 309 → 318 linhas; #41 ainda aberto sem dono."
+    },
+    {
+     "note": "Rodou 7:10 com o retrato de 28 dez 4:02 PM (sem escaneamento noturno): 0 oportunidades/orfanato/fazendas; 'Cabaña Tisey' em Estelí a $10k marcada como suspeita (−85%), casa de 5 quartos perto do aeroporto $100k = preço de mercado. 2 páginas de anúncios bloqueadas de novo por uma permissão sem resposta."
+    },
+    {
+     "note": "3 papers 7:40 (tamanho da vaca vs eficiência do rebanho, África do Sul; rotação sem aumentar lotação = sem ganho, Pacífico do México; PGF extra na IATF, Brasil) — genética, pastejo, reprodução; 3 novos temas de preparação (água, carrapatos, pastos do Texas)."
+    },
+    {
+     "note": "Último arquivo seg 28 dez (1 dia, no prazo; próximo qui 31 dez 8:22): boi de reposição CME +3.7%, milho C$1,068/qq, sem leilão novo desde 17 dez. Ainda sem preço de leite, ureia, melaço, sal 6% P nem calcário → lista de 6 ligações para R."
+    },
+    {
+     "note": "Hoje 8:47: 8 novos (127 no total) — Dra. Fredda Ramírez (sanidade IPSA, RACCS), 2 engenheiros de água/bombeamento, TE, IATF, irrigação, soro, confinamento; nenhum com telefone ainda."
+    },
+    {
+     "note": "Sem escaneamento das 4:25 AM hoje (2º dia); última leitura 28 dez 4:02 PM (atrasada, ok, 11,267 ativos, v2.0.1, 874 saídas incl. 714 de uma só imobiliária de uma vez). É do lado do Mac — não consigo reiniciar; o #41 (parse.js) continua sem dono → R decide."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Quarta: Broker 7:10 e Scholar 7:40 (preparação: ganho com água limpa vs de açude, carrapatos em dupla aptidão, pastos do Texas), Builder 10:55; The Buyer roda quinta 8:22; dados do robot só se o Mac escanear às 4:25."
+  }
+ }
+}
