@@ -1,0 +1,598 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "week": 5,
+ "theme": "Lot layout & house form",
+ "title": "Pick the pad before the plan: 50 m behind the tide mark, above the highest flood anyone remembers, and ground that falls 4% away for 3 m",
+ "hook": "Hey Ricardo, Nicaraguan law bans houses within 50 m of the average high-tide mark and requires a permit for the next 200 m, and the 1992 tsunami hit 9.9 m at El Tránsito with half the coast never feeling the quake. Before the floor plan: a hose level, three old neighbours' flood marks, floor 0.5–1 m above the highest one, and ground sloping 4% away from every wall.",
+ "hotspots": [
+  "lot-layout",
+  "drainage",
+  "foundation"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "The law draws your first line: 50 m of nothing, then 200 m of 'ask first'",
+   "text": "Before sun, wind or zones, the beach lot has a legal map. Ley 690 (2009), Art. 19:\n• Zona de uso público = the strip between low and high tide 'más cincuenta metros de la marca de marea máxima promedio hacia tierra firme'. Dwellings are prohibited there ('edificaciones destinadas a residencia o habitación'), and Art. 25 bans any work, fence or wall that blocks access. The Reglamento (Art. 18): 'no se permitirán construcciones de ningún tipo'.\n• Zona de uso restringido = the next 200 m inland. 'La construcción de viviendas de uso recreativo y familiar' is allowed — but building there 'sin autorización' is a serious offence (Art. 52). So the first ~250 m from the average high-tide mark (own sum: 50 + 200) is permit country.\n• Beach-access easements (servidumbre de paso) are at least 10 m wide (Art. 31) and their location is set by the coastal commission — check that none crosses your lot.\n• Who signs: concessions go through the Concejo Municipal with a technical opinion from the coastal commission (CDZC); dwelling concessions need MARENA's environmental approval (Art. 38). Ley 913 (2015) moved CDZC coordination from INTUR to INIFOM; zone widths did not change.\nWhat it means for your plan: the house, the septic field and the fence all sit behind the 50 m line, and the alcaldía permit comes before the first stake.",
+   "sources": [
+    {
+     "t": "Ley 690, Ley para el Desarrollo de las Zonas Costeras (INTUR copy)",
+     "u": "https://www.intur.gob.ni/wp-content/uploads/2017/05/LEY-690-LEY-PARA-EL-DESARROLLO-DE-LAS-ZONAS-COSTERAS.pdf"
+    },
+    {
+     "t": "Decreto 78-2009, Reglamento de la Ley 690 (INTUR)",
+     "u": "https://www.intur.gob.ni/wp-content/uploads/2017/05/DECRETO-78-2009-REGLAMENTO-DE-LA-LEY-No-690.pdf"
+    },
+    {
+     "t": "Ley 913 (2015), reforma a la Ley 690 (Justia Nicaragua)",
+     "u": "https://nicaragua.justia.com/nacionales/leyes/ley-de-reforma-a-la-ley-no-690-ley-para-el-desarrollo-de-las-zonas-costeras-oct-13-2015/gdoc"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Building on the first row: the sea already visits this coast",
+   "text": "Three kinds of water reach Pacific lots near Aposentillo — and a deck on the sand is in the path of all three.\n1) Swell + high tide, almost every year. April 2014: INETER expected waves of '9 a 10 pies' (~2.7–3.0 m); streets closed in Padre Ramos and Jiquilillo, 9 families evacuated in Jiquilillo. May 2015: about 60 homes affected from Miramar to Las Peñitas, one death, a dike at risk in Corinto. May 2026: Corinto tides reported near 9 ft (~2.7 m) and about 25 families relocated.\n2) Tsunami, rarely but violently. 1 Sep 1992: Mw 7.7, waves up to 9.9 m at El Tránsito, where about 80% of the buildings were swept away; ~170 dead; no warning was issued, and 'only about half the coastal residents felt the ground shake' (NOAA NCEI). Observed at Corinto: first wave after 52 min, run-up 2.7–3.9 m (JICA). ThinkHazard rates Chinandega's tsunami hazard High (>20% chance of a damaging tsunami in 50 years).\n3) Erosion of the dune. FEMA calls the primary frontal dune 'the first line of defense against flooding'; flattening it for a view removes your seawall for free.\nWhat survived in 1992: 'open lower floors and houses with breezeways perpendicular to the beach' (Bourgeois, via Eos).\nSkeptic's catch: the 50 m legal line is not a safety distance. A 9.9 m wave ignores it. Your protection is (a) height and distance, (b) an escape route, (c) a house that lets water through below the floor.",
+   "sources": [
+    {
+     "t": "La Prensa 2014 — Continúa fuerte oleaje en el Pacífico",
+     "u": "https://www.laprensani.com/2014/04/28/portada-imp/192326-continua-fuerte-oleaje-en-el-pacifico"
+    },
+    {
+     "t": "La Prensa 2015 — Fuerte oleaje no da tregua",
+     "u": "https://www.laprensani.com/2015/05/05/nacionales/1826661-fuerte-oleaje-no-da-tregua"
+    },
+    {
+     "t": "La Prensa 2026 — Altas mareas golpean barrios de Corinto",
+     "u": "https://www.laprensani.com/2026/05/21/nacionales/3701083-mareas-inundan-barrios-corinto-chinandega-defensa-costa"
+    },
+    {
+     "t": "NOAA NCEI — The 1992 Nicaragua tsunami",
+     "u": "https://www.ncei.noaa.gov/news/day-1992-nicaragua-tsunami"
+    },
+    {
+     "t": "Eos — The legacy of the 1992 Nicaragua tsunami",
+     "u": "https://eos.org/features/the-legacy-of-the-1992-nicaragua-tsunami"
+    },
+    {
+     "t": "JICA — Nicaragua tsunami study (ch. 8)",
+     "u": "https://openjicareport.jica.go.jp/pdf/11838612_17.pdf"
+    },
+    {
+     "t": "ThinkHazard — Chinandega tsunami hazard",
+     "u": "https://www.thinkhazard.org/es/report/2189-nicaragua-chinandega/TS"
+    },
+    {
+     "t": "FEMA — Primary Frontal Dunes fact sheet (2021)",
+     "u": "https://www.fema.gov/sites/default/files/documents/fema_primary-frontal-dunes_fact-sheet_5-24-2021.pdf"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Find the pad in one week: a 15 m hose, the oldest neighbour and a 4% slope",
+   "roi": {
+    "cost": "~C$300 hose + stakes + 3 days of one worker (~C$1,600 at the 2026 construction minimum wage of C$13,848/month, own math) ≈ C$2,000 (estimate)",
+    "result": "Floor level set above the highest water anyone has seen; rain runs away from the walls instead of into them",
+    "avoid": "A floor that floods once in 20 years — wet block, mud, mould, ruined furniture, a house you can't sell",
+    "standout": 3,
+    "verdict": "Always do it, before the plan is final"
+   },
+   "text": "Day 1 — benchmark: drive a steel rod in concrete where no truck will hit it, paint a line: that is your 0.00. Every height on the lot is measured from it with a clear hose full of water (no bubbles), the oldest and most accurate level a crew owns.\nDay 2 — water history: ask at least three of the oldest neighbours, separately, how high the water came in Mitch (1998), in Eta and Iota (2020), or in the worst swell they remember. Ask them to point at a wall or tree; look for mud lines and debris lines. Transfer every mark to your benchmark with the hose and write it down. Take the highest credible mark.\nDay 3 — set the floor: finished floor ≥ highest mark + freeboard. PNNL recommends coastal piers 'at least one foot above the base flood elevation'; Nicaragua has no flood map for your sites, so we use +0.5 m on the Pacific lot and +1 m on the Caribbean river lot (our estimate — memories underestimate).\nThen grade: 'slope permeable surfaces away from the house at least 0.5 inch per foot for 10 feet' (≈4%, 12.5 cm drop over 3 m); hard surfaces within 3 m slope ≥2% (IRC, via PNNL). Where a slope, wall or lot line leaves less than 3 m, dig a swale or drain to carry water past the house. Upslope of the house, a shallow cut-off swale sends hillside water around it.",
+   "sources": [
+    {
+     "t": "PNNL Building America — Final grade slopes away from foundation",
+     "u": "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation"
+    },
+    {
+     "t": "NASA Earth Observatory — Eta floods in Nicaragua (2020)",
+     "u": "https://science.nasa.gov/earth/earth-observatory/eta-floods-nicaragua-147520"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "Caribbean: when the water mark is high, lift the house on posts — don't build an island of fill",
+   "roi": {
+    "cost": "Engineer-designed reinforced-concrete piers with braces/tie-downs: roughly +10–20% of structure cost (estimate; get a local quote)",
+    "result": "Flood water passes under the floor; the floor, walls and furniture stay dry",
+    "avoid": "Rebuilding after a river flood; a fill pad that settles, washes out or pushes water onto neighbours",
+    "standout": 2,
+    "verdict": "Do it at La Cruz if the floor must sit more than ~1 m above ground"
+   },
+   "text": "If the floor needs to be ≤ ~1 m above ground: a tall plinth (45–60 cm for the Caribbean, estimate from lesson 2026-12-05) on a compacted pad is fine.\nIf it needs more: a fill pad gets big fast. House 8×12 m + 1.5 m apron each side = 11×15 m = 165 m²; at 0.6 m high that is ~99 m³ compacted (own math), ≈125–140 m³ of loose fill trucked in (loose factor 1.25–1.4, estimate), placed in 15–20 cm layers (common practice, estimate) and compacted — impossible with wet clay in the rainy season. Every metre of fill in a floodplain also pushes water somewhere else.\nThe alternative the Caribbean coast already uses: a raised floor on posts. Engineered posts give you the height without the fill. Rules (Skeptic): reinforced-concrete or treated-hardwood posts on footings, braced in both directions and tied to the floor beams — tall unbraced posts are a 'soft storey' that falls in an earthquake; keep wood ≥45 cm above ground with termite caps (FAO termite clearance used in lesson 2026-12-13, estimate); the space below stays open (no walls to be pushed by water). An engineer designs it to RNC-07.\nPacific lot: stay on the plinth if your floor mark allows it, keep the ground floor of the beach house simple and tough (stone, tile, no drywall), and put bedrooms on the highest, furthest-back part of the lot.",
+   "sources": [
+    {
+     "t": "PNNL Building America — Final grade slopes away from foundation",
+     "u": "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation"
+    },
+    {
+     "t": "Eos — The legacy of the 1992 Nicaragua tsunami",
+     "u": "https://eos.org/features/the-legacy-of-the-1992-nicaragua-tsunami"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Hose level + benchmark + neighbours' flood marks + 4% grading by hand (~C$2,000, estimate).",
+  "smart": "Same survey + a surveyor's topographic plan tied to the legal high-tide mark (alcaldía/CDZC) + plinth 45–60 cm + perimeter swale.",
+  "premium": "Topographic survey + engineer-designed raised floor on braced concrete posts (Caribbean) or plinth on the highest ground with a tsunami escape route (Pacific) + lawyer-checked title and coastal permits."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Adapt",
+   "why": "Beach lot: nothing inside 50 m of the average high-tide mark (Ley 690), permits for anything within the next 200 m, dune left alone, floor above the highest swell mark + 0.5 m (estimate). Tsunami hazard is High and 1992 reached 9.9 m at El Tránsito, so no plan is 'safe' by distance alone: bedrooms on the highest, furthest-back ground and a walking route to high ground."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "River town with no flood map: the neighbours' highest flood mark + 1 m (estimate) sets the floor. Up to ~1 m use a tall plinth; above that, engineer-designed braced posts with open space below, not a fill pad. Also check the land title first: the Caribbean has communal-property regimes (Ley 445) that a lawyer must clear."
+  }
+ },
+ "safety": "Tsunami: the 1992 wave came with no warning and only about half the coast felt the quake, so don't rely on feeling it. ThinkHazard: if shaking lasts more than a minute or it is hard to stand, walk to high ground at once without waiting for an alert; also go on any official INETER/SINAPRED alert, and — general tsunami guidance, not from today's sources — if the sea suddenly pulls back or roars. Plan and walk the route to high ground from the beach house before you build; at Corinto the first wave came after 52 min in 1992, a closer quake can be faster. Earthquake: tall posts without bracing are a soft storey — any raised floor above ~1 m is engineered to RNC-07. If walking to high ground takes too long, ThinkHazard advises planning vertical evacuation into strong reinforced-concrete buildings on deep foundations — find out which exist near the lot. Fill: compact in 15–20 cm layers (estimate) in the dry season; never build on uncompacted fill. Legal: in the 50 m public zone no dwelling is allowed, and building without authorization in the next 200 m is a serious offence (Ley 690 Art. 52) — get title and permits checked by a Nicaraguan lawyer before the survey.",
+ "steps": [
+  "Lawyer first: confirm title, any communal-land claim, and where the legal average high-tide mark lies (alcaldía/CDZC); mark the 50 m line on the lot.",
+  "Set a benchmark: steel rod in concrete, painted line = 0.00; all heights from it with a bubble-free clear hose.",
+  "Interview ≥3 old neighbours separately; transfer every flood or swell mark to the benchmark; keep the highest credible one.",
+  "Floor level = highest mark + 0.5 m (Pacific) or + 1 m (Caribbean river lot) — our estimates.",
+  "Choose the base: ≤ ~1 m → plinth 45–60 cm on compacted ground; > ~1 m → engineer-designed braced posts, open below.",
+  "Place the house on the highest, furthest-back ground; leave the dune and the beach strip untouched; walk the tsunami escape route.",
+  "Grade: 4% away from the walls for 3 m on soil, ≥2% on hard surfaces; swale or drain where there's less than 3 m; cut-off swale uphill.",
+  "Check after the first big rain: no puddle within 3 m of a wall; fix the grade before you plant."
+ ],
+ "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Pick the pad: law line, dune, high ground, 4% fall</text><path d=\"M0 168 L60 168\" stroke=\"#5b9bd5\" stroke-width=\"2\"/><path d=\"M0 172 L70 172 L110 166 L130 150 L145 152 L360 140\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><path d=\"M0 176 L360 176\" stroke=\"none\"/><text x=\"30\" y=\"162\" text-anchor=\"middle\" fill=\"#5b9bd5\">sea</text><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"200\" stroke=\"#ecebe4\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.6\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"200\" stroke=\"#d9774a\" stroke-dasharray=\"3 3\"/><line x1=\"350\" y1=\"30\" x2=\"350\" y2=\"200\" stroke=\"#ecebe4\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.6\"/><text x=\"105\" y=\"40\" text-anchor=\"middle\" fill=\"#d9774a\" font-weight=\"bold\">PUBLIC ZONE</text><text x=\"105\" y=\"50\" text-anchor=\"middle\" fill=\"#d9774a\">no house, no wall</text><text x=\"245\" y=\"40\" text-anchor=\"middle\" fill=\"#6fbf73\" font-weight=\"bold\">RESTRICTED</text><text x=\"245\" y=\"50\" text-anchor=\"middle\" fill=\"#6fbf73\">house OK with permit</text><text x=\"105\" y=\"140\" text-anchor=\"middle\">dune: keep it</text><rect x=\"225\" y=\"110\" width=\"60\" height=\"26\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.5\"/><path d=\"M215 110 L255 92 L295 110\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.5\"/><rect x=\"222\" y=\"136\" width=\"66\" height=\"7\" fill=\"#ecebe4\" fill-opacity=\"0.35\"/><path d=\"M222 143 L196 146\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M288 143 L314 140.5\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"200\" y=\"158\" text-anchor=\"middle\" fill=\"#d9774a\">4% for 3 m</text><line x1=\"292\" y1=\"150\" x2=\"350\" y2=\"150\" stroke=\"#5b9bd5\" stroke-dasharray=\"2 2\"/><line x1=\"296\" y1=\"149\" x2=\"296\" y2=\"137\" stroke=\"#ecebe4\"/><path d=\"M293 140 L296 136 L299 140\" fill=\"none\" stroke=\"#ecebe4\"/><text x=\"322\" y=\"162\" text-anchor=\"middle\" fill=\"#5b9bd5\">flood mark</text><text x=\"325\" y=\"134\" text-anchor=\"middle\">+0.5–1 m</text><line x1=\"70\" y1=\"190\" x2=\"140\" y2=\"190\" stroke=\"#d9774a\"/><line x1=\"140\" y1=\"190\" x2=\"350\" y2=\"190\" stroke=\"#6fbf73\"/><text x=\"105\" y=\"200\" text-anchor=\"middle\" fill=\"#d9774a\">50 m</text><text x=\"245\" y=\"200\" text-anchor=\"middle\" fill=\"#6fbf73\">200 m</text><text x=\"70\" y=\"212\" text-anchor=\"middle\">high-tide mark</text><text x=\"245\" y=\"212\" text-anchor=\"middle\">Ley 690 Art. 19 (≈250 m total)</text></svg>",
+ "videos": [
+  {
+   "t": "¿Cómo nivelar el terreno con manguera?",
+   "u": "https://www.youtube.com/watch?v=bJZ7FyJ-jO4"
+  },
+  {
+   "t": "Como tomar nivel con manguera y agua",
+   "u": "https://www.youtube.com/watch?v=brMKwRD2kuM"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Ley 690, Ley para el Desarrollo de las Zonas Costeras (INTUR copy)",
+   "u": "https://www.intur.gob.ni/wp-content/uploads/2017/05/LEY-690-LEY-PARA-EL-DESARROLLO-DE-LAS-ZONAS-COSTERAS.pdf"
+  },
+  {
+   "t": "JICA — Nicaragua tsunami study (ch. 8)",
+   "u": "https://openjicareport.jica.go.jp/pdf/11838612_17.pdf"
+  },
+  {
+   "t": "FEMA — Primary Frontal Dunes fact sheet (2021)",
+   "u": "https://www.fema.gov/sites/default/files/documents/fema_primary-frontal-dunes_fact-sheet_5-24-2021.pdf"
+  }
+ ],
+ "crew_es": [
+  "Primero el patrón confirma con la alcaldía dónde está la marca de marea alta; nadie construye nada en los primeros 50 m.",
+  "Hagan un punto fijo: varilla en concreto con una raya pintada. Ese es el 0.00 de toda la obra.",
+  "Llenen la manguera transparente sin burbujas y pasen niveles desde el punto fijo; anoten cada altura.",
+  "Pregunten a los vecinos más viejos hasta dónde llegó el agua en el Mitch o en Eta e Iota; pasen esa marca con la manguera.",
+  "El piso va arriba de la marca más alta: +0.5 m en la playa, +1 m junto al río.",
+  "Relleno en capas de 15–20 cm (estimado), mojado y compactado, solo en verano. Nunca sobre relleno flojo.",
+  "La tierra baja alejándose de la casa: 12–13 cm en los primeros 3 m. Ningún charco junto a una pared.",
+  "No toquen la duna ni la vegetación de la playa: es el muro que nos protege del mar."
+ ],
+ "materials": [
+  {
+   "name": "Clear level hose (manguera transparente), 15 m",
+   "cost": "~C$300 (estimate)",
+   "life": "Years, if kept out of the sun (estimate)",
+   "use": "Benchmarks, floor level, falls — every site"
+  },
+  {
+   "name": "Compacted fill (material selecto)",
+   "cost": "Get a local quote; 125–140 m³ loose for an 11×15 m pad 0.6 m high (estimate)",
+   "life": "Permanent if compacted in 15–20 cm layers (estimate) and protected from scour",
+   "use": "Low pads ≤ ~1 m; dry season only"
+  },
+  {
+   "name": "Reinforced-concrete posts on footings (engineered)",
+   "cost": "Roughly +10–20% of structure cost (estimate)",
+   "life": "50+ yrs with cover and salt-resistant detailing (estimate)",
+   "use": "Caribbean floors needed > ~1 m above ground"
+  },
+  {
+   "name": "Gravel-lined swale / French drain",
+   "cost": "Gravel C$800–1,300/m³ (reference range, COSTS.md)",
+   "life": "Decades if kept clear of silt (estimate)",
+   "use": "Where less than 3 m of fall is available, and uphill of the house"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/303/30332.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/256/25611.jpg.htm",
+   "author": "United States Geological Survey",
+   "license": "Public domain (US Government work)",
+   "license_url": "https://www.usgs.gov/information-policy-and-instructions/copyrights-and-credits",
+   "caption": "Tegucigalpa, Honduras, after Hurricane Mitch (1998): river water finds the low ground. The neighbours who lived through Mitch are your flood map — ask them where the water came."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324987.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324986.jpg.htm",
+   "author": "Iain Mill",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Damaged homes in the Bahamas after Hurricane Wilma (2005): the first row of houses takes wind, waves and water together. Build behind the dune, not on it."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/06/80/25/6802543_3a87776f.jpg",
+   "page": "https://www.geograph.org.uk/photo/6802543",
+   "author": "Philip Halling",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "A granary lifted on staddle stones: the oldest way to keep a floor out of water and pests. At La Cruz the same idea becomes braced, engineered posts with open space below."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/JapanHomes006_FOUNDATION_STONE.jpg?width=600",
+   "page": "https://commons.wikimedia.org/wiki/File:JapanHomes006_FOUNDATION_STONE.jpg",
+   "author": "Edward S. Morse",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "caption": "Japan, 1886 (Morse's drawing): posts on stones above the ground in a wet, seismic country. Height above water first; then the bracing that keeps posts standing in a quake."
+  },
+  {
+   "src": "https://s0.geograph.org.uk/geophotos/06/20/12/6201233_72833387.jpg",
+   "page": "https://www.geograph.org.uk/photo/6201233",
+   "author": "Robin Stott",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Paving that falls to a channel and grate: every hard surface near the house slopes away (≥2%) and ends in a drain or swale, never at the wall."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "¿Cómo nivelar el terreno con manguera?",
+   "u": "https://www.youtube.com/watch?v=bJZ7FyJ-jO4"
+  },
+  {
+   "t": "Como tomar nivel con manguera y agua",
+   "u": "https://www.youtube.com/watch?v=brMKwRD2kuM"
+  },
+  {
+   "t": "5 Pasos para hacer el dren francés y conducir aguas pluviales",
+   "u": "https://www.youtube.com/watch?v=In946Woyey8"
+  },
+  {
+   "t": "A 30 años del maremoto de 1992, sobrevivientes recuerdan lo que el mar se llevó",
+   "u": "https://www.youtube.com/watch?v=Qa4e0wH62Jg"
+  },
+  {
+   "t": "Stilt Houses: Surviving Hurricane Country",
+   "u": "https://www.youtube.com/watch?v=Vh1zd1JSMn0"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Ley 690, Ley para el Desarrollo de las Zonas Costeras (INTUR copy)",
+   "u": "https://www.intur.gob.ni/wp-content/uploads/2017/05/LEY-690-LEY-PARA-EL-DESARROLLO-DE-LAS-ZONAS-COSTERAS.pdf"
+  },
+  {
+   "t": "Decreto 78-2009, Reglamento de la Ley 690 (INTUR)",
+   "u": "https://www.intur.gob.ni/wp-content/uploads/2017/05/DECRETO-78-2009-REGLAMENTO-DE-LA-LEY-No-690.pdf"
+  },
+  {
+   "t": "Ley 913 (2015), reforma a la Ley 690 (Justia Nicaragua)",
+   "u": "https://nicaragua.justia.com/nacionales/leyes/ley-de-reforma-a-la-ley-no-690-ley-para-el-desarrollo-de-las-zonas-costeras-oct-13-2015/gdoc"
+  },
+  {
+   "t": "NOAA NCEI — The 1992 Nicaragua tsunami",
+   "u": "https://www.ncei.noaa.gov/news/day-1992-nicaragua-tsunami"
+  },
+  {
+   "t": "Eos — The legacy of the 1992 Nicaragua tsunami",
+   "u": "https://eos.org/features/the-legacy-of-the-1992-nicaragua-tsunami"
+  },
+  {
+   "t": "JICA — Nicaragua tsunami study (ch. 8)",
+   "u": "https://openjicareport.jica.go.jp/pdf/11838612_17.pdf"
+  },
+  {
+   "t": "ThinkHazard — Chinandega tsunami hazard",
+   "u": "https://www.thinkhazard.org/es/report/2189-nicaragua-chinandega/TS"
+  },
+  {
+   "t": "FEMA — Primary Frontal Dunes fact sheet (2021)",
+   "u": "https://www.fema.gov/sites/default/files/documents/fema_primary-frontal-dunes_fact-sheet_5-24-2021.pdf"
+  },
+  {
+   "t": "PNNL Building America — Final grade slopes away from foundation",
+   "u": "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation"
+  },
+  {
+   "t": "La Prensa 2014 — Continúa fuerte oleaje en el Pacífico",
+   "u": "https://www.laprensani.com/2014/04/28/portada-imp/192326-continua-fuerte-oleaje-en-el-pacifico"
+  },
+  {
+   "t": "La Prensa 2015 — Fuerte oleaje no da tregua",
+   "u": "https://www.laprensani.com/2015/05/05/nacionales/1826661-fuerte-oleaje-no-da-tregua"
+  },
+  {
+   "t": "La Prensa 2026 — Altas mareas golpean barrios de Corinto",
+   "u": "https://www.laprensani.com/2026/05/21/nacionales/3701083-mareas-inundan-barrios-corinto-chinandega-defensa-costa"
+  },
+  {
+   "t": "La Prensa 2017 — No sintieron el temblor que provocó aquel maremoto",
+   "u": "https://www.laprensani.com/2017/09/02/nacionales/2290485-no-sintieron-temblor-provoco-aquel-maremoto"
+  },
+  {
+   "t": "NASA Earth Observatory — Eta floods in Nicaragua (2020)",
+   "u": "https://science.nasa.gov/earth/earth-observatory/eta-floods-nicaragua-147520"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Distribución del lote y forma de la casa",
+   "title": "Escoge la plataforma antes del plano: 50 m detrás de la marea, arriba de la crecida más alta que alguien recuerde, y terreno que baja 4% en 3 m",
+   "hook": "Hola Ricardo, la ley nicaragüense prohíbe viviendas a menos de 50 m de la marca de marea alta promedio y exige permiso en los siguientes 200 m, y el tsunami de 1992 llegó a 9.9 m en El Tránsito sin que la mitad de la costa sintiera el temblor. Antes del plano: nivel de manguera, las marcas de agua de tres vecinos viejos, piso 0.5–1 m arriba de la más alta y terreno que baja 4% alejándose de cada pared.",
+   "segments": [
+    {
+     "title": "La ley dibuja tu primera línea: 50 m de nada y luego 200 m de 'pide permiso'",
+     "text": "Antes del sol, el viento o las zonas, el lote de playa tiene un mapa legal. Ley 690 (2009), Art. 19:\n• Zona de uso público = la franja entre bajamar y pleamar 'más cincuenta metros de la marca de marea máxima promedio hacia tierra firme'. Ahí están prohibidas las viviendas ('edificaciones destinadas a residencia o habitación'), y el Art. 25 prohíbe obras, cercas o muros que bloqueen el acceso. El Reglamento (Art. 18): 'no se permitirán construcciones de ningún tipo'.\n• Zona de uso restringido = los siguientes 200 m tierra adentro. Se permite 'la construcción de viviendas de uso recreativo y familiar' — pero construir ahí 'sin autorización' es falta grave (Art. 52). O sea, los primeros ~250 m desde la marca de marea alta promedio (suma propia: 50 + 200) son zona de permisos.\n• Las servidumbres de paso a la playa miden al menos 10 m de ancho (Art. 31) y su ubicación la fija la comisión costera — revisa que ninguna cruce tu lote.\n• Quién firma: las concesiones pasan por el Concejo Municipal con dictamen técnico de la comisión costera (CDZC); las de vivienda necesitan la aprobación ambiental de MARENA (Art. 38). La Ley 913 (2015) pasó la coordinación de la CDZC de INTUR a INIFOM; los anchos de las zonas no cambiaron.\nQué significa para tu plano: la casa, el drenaje séptico y la cerca quedan detrás de la línea de 50 m, y el permiso de la alcaldía va antes de la primera estaca."
+    },
+    {
+     "title": "Construir en primera fila: el mar ya visita esta costa",
+     "text": "Tres tipos de agua llegan a los lotes del Pacífico cerca de Aposentillo — y una terraza sobre la arena está en el camino de las tres.\n1) Oleaje + marea alta, casi cada año. Abril 2014: INETER esperaba olas de '9 a 10 pies' (~2.7–3.0 m); calles cerradas en Padre Ramos y Jiquilillo, 9 familias evacuadas en Jiquilillo. Mayo 2015: unas 60 viviendas afectadas de Miramar a Las Peñitas, un muerto, un dique en riesgo en Corinto. Mayo 2026: mareas en Corinto reportadas cerca de 9 pies (~2.7 m) y unas 25 familias reubicadas.\n2) Tsunami, raro pero violento. 1 de septiembre de 1992: Mw 7.7, olas de hasta 9.9 m en El Tránsito, donde cerca del 80% de los edificios fue arrasado; ~170 muertos; no hubo alerta y 'solo cerca de la mitad de los residentes costeros sintió temblar el suelo' (NOAA NCEI). Observado en Corinto: primera ola a los 52 min, subida 2.7–3.9 m (JICA). ThinkHazard califica el peligro de tsunami de Chinandega como Alto (>20% de probabilidad de un tsunami dañino en 50 años).\n3) Erosión de la duna. FEMA llama a la duna frontal 'la primera línea de defensa contra inundaciones'; aplanarla por la vista te quita un muro marino gratis.\nLo que sobrevivió en 1992: 'casas con planta baja abierta y pasillos perpendiculares a la playa' (Bourgeois, vía Eos).\nLa trampa según The Skeptic: la línea legal de 50 m no es una distancia de seguridad. Una ola de 9.9 m la ignora. Tu protección es (a) altura y distancia, (b) una ruta de escape, (c) una casa que deja pasar el agua debajo del piso."
+    },
+    {
+     "title": "Encuentra la plataforma en una semana: una manguera de 15 m, el vecino más viejo y una pendiente de 4%",
+     "roi": {
+      "cost": "~C$300 manguera + estacas + 3 días de un trabajador (~C$1,600 al salario mínimo de construcción 2026, C$13,848/mes, cálculo propio) ≈ C$2,000 (estimado)",
+      "result": "Nivel de piso arriba del agua más alta que alguien ha visto; la lluvia corre lejos de las paredes en vez de meterse en ellas",
+      "avoid": "Un piso que se inunda una vez cada 20 años — bloque mojado, lodo, moho, muebles arruinados, una casa que no vendes",
+      "verdict": "Siempre hazlo, antes de cerrar el plano"
+     },
+     "text": "Día 1 — punto fijo (banco de nivel): clava una varilla en concreto donde ningún camión la golpee y pinta una raya: ese es tu 0.00. Toda altura del lote se mide desde ahí con una manguera transparente llena de agua (sin burbujas), el nivel más viejo y exacto que tiene una cuadrilla.\nDía 2 — historia del agua: pregunta por separado a al menos tres de los vecinos más viejos hasta dónde llegó el agua en el Mitch (1998), en Eta e Iota (2020) o en el peor oleaje que recuerden. Pídeles que señalen una pared o un árbol; busca marcas de lodo y de basura. Pasa cada marca a tu punto fijo con la manguera y anótala. Toma la marca creíble más alta.\nDía 3 — fija el piso: piso terminado ≥ marca más alta + margen. PNNL recomienda pilotes costeros 'al menos un pie sobre la elevación de inundación base'; Nicaragua no tiene mapa de inundación para tus sitios, así que usamos +0.5 m en el lote del Pacífico y +1 m en el lote junto al río en el Caribe (estimado nuestro — la memoria se queda corta).\nLuego la pendiente: el terreno natural baja alejándose de la casa al menos 0.5 pulgada por pie en 10 pies (≈4%, 12.5 cm de caída en 3 m); superficies duras a menos de 3 m con ≥2% (IRC, vía PNNL). Donde una cuesta, muro o lindero deja menos de 3 m, haz una cuneta o drenaje que lleve el agua más allá de la casa. Arriba de la casa, una cuneta de corte poco profunda desvía el agua de la loma."
+    },
+    {
+     "title": "Caribe: si la marca de agua es alta, sube la casa en pilotes — no hagas una isla de relleno",
+     "roi": {
+      "cost": "Pilotes de concreto reforzado diseñados por ingeniero, con riostras y anclajes: más o menos +10–20% del costo de estructura (estimado; pide cotización local)",
+      "result": "El agua de la crecida pasa debajo del piso; piso, paredes y muebles quedan secos",
+      "avoid": "Reconstruir después de una crecida; una plataforma de relleno que se asienta, se lava o empuja el agua a los vecinos",
+      "verdict": "Hazlo en La Cruz si el piso debe quedar a más de ~1 m del suelo"
+     },
+     "text": "Si el piso necesita quedar a ≤ ~1 m del suelo: un sobrecimiento alto (45–60 cm para el Caribe, estimado de la lección 2026-12-05) sobre una plataforma compactada está bien.\nSi necesita más: la plataforma de relleno crece rápido. Casa 8×12 m + 1.5 m de acera a cada lado = 11×15 m = 165 m²; a 0.6 m de alto son ~99 m³ compactados (cálculo propio), ≈125–140 m³ de relleno suelto acarreado (factor de abundamiento 1.25–1.4, estimado), puesto en capas de 15–20 cm (práctica común, estimado) y compactado — imposible con barro mojado en invierno. Y cada metro de relleno en una zona inundable empuja el agua hacia otro lado.\nLa alternativa que la costa Caribe ya usa: piso elevado sobre pilotes. Pilotes con ingeniería te dan la altura sin el relleno. Reglas (The Skeptic): pilotes de concreto reforzado o madera dura tratada sobre zapatas, arriostrados en las dos direcciones y amarrados a las vigas del piso — pilotes altos sin riostras son un 'piso blando' que se cae en un terremoto; madera ≥45 cm sobre el suelo con escudos contra comején (holgura FAO usada en la lección 2026-12-13, estimado); el espacio de abajo queda abierto (sin paredes que el agua empuje). Un ingeniero lo diseña según el RNC-07.\nLote del Pacífico: quédate con el sobrecimiento si tu marca de piso lo permite, haz la planta baja de la casa de playa sencilla y resistente (piedra, ladrillo, nada de tabla yeso) y pon los cuartos en la parte más alta y más atrás del lote."
+    }
+   ],
+   "tiers": {
+    "cheap": "Nivel de manguera + punto fijo + marcas de agua de los vecinos + pendiente de 4% a mano (~C$2,000, estimado).",
+    "smart": "La misma revisión + plano topográfico de un topógrafo amarrado a la marca legal de marea alta (alcaldía/CDZC) + sobrecimiento de 45–60 cm + cuneta perimetral.",
+    "premium": "Levantamiento topográfico + piso elevado sobre pilotes de concreto arriostrados diseñados por ingeniero (Caribe) o sobrecimiento en la parte más alta con ruta de escape de tsunami (Pacífico) + título y permisos costeros revisados por abogado."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Lote de playa: nada dentro de 50 m de la marca de marea alta promedio (Ley 690), permisos para cualquier cosa en los siguientes 200 m, la duna intacta, piso arriba de la marca de oleaje más alta + 0.5 m (estimado). El peligro de tsunami es Alto y en 1992 llegó a 9.9 m en El Tránsito, así que ningún plano es 'seguro' solo por distancia: cuartos en la parte más alta y más atrás, y una ruta a pie hacia tierra alta."
+    },
+    "caribbean": {
+     "why": "Pueblo de río sin mapa de inundación: la marca de crecida más alta de los vecinos + 1 m (estimado) fija el piso. Hasta ~1 m usa sobrecimiento alto; más arriba, pilotes arriostrados diseñados por ingeniero con espacio abierto abajo, no una plataforma de relleno. Y revisa primero el título: en el Caribe hay régimen de propiedad comunal (Ley 445) que un abogado debe aclarar."
+    }
+   },
+   "safety": "Tsunami: la ola de 1992 llegó sin alerta y solo cerca de la mitad de la costa sintió el temblor, así que no confíes en sentirlo. ThinkHazard: si el temblor dura más de un minuto o cuesta mantenerse de pie, camina a tierra alta de inmediato sin esperar alerta; vete también con cualquier alerta oficial de INETER/SINAPRED y — guía general de tsunami, no de las fuentes de hoy — si el mar se recoge de golpe o ruge. Planea y camina la ruta a tierra alta desde la casa de playa antes de construir; en Corinto la primera ola llegó a los 52 min en 1992, un sismo más cercano puede ser más rápido. Terremoto: pilotes altos sin riostras son un piso blando — cualquier piso elevado a más de ~1 m lleva diseño de ingeniero según el RNC-07. Si caminar a tierra alta toma demasiado, ThinkHazard aconseja planear evacuación vertical a edificios fuertes de concreto reforzado con cimientos profundos — averigua cuáles hay cerca del lote. Relleno: compacta en capas de 15–20 cm (estimado) en verano; nunca construyas sobre relleno sin compactar. Legal: en la zona pública de 50 m no se permite vivienda, y construir sin autorización en los siguientes 200 m es falta grave (Ley 690 Art. 52) — que un abogado nicaragüense revise título y permisos antes del levantamiento.",
+   "steps": [
+    "Primero el abogado: confirma el título, cualquier reclamo de tierra comunal y dónde está la marca legal de marea alta promedio (alcaldía/CDZC); marca la línea de 50 m en el lote.",
+    "Pon un punto fijo: varilla en concreto, raya pintada = 0.00; toda altura desde ahí con manguera transparente sin burbujas.",
+    "Entrevista a ≥3 vecinos viejos por separado; pasa cada marca de crecida u oleaje al punto fijo; quédate con la más alta creíble.",
+    "Nivel de piso = marca más alta + 0.5 m (Pacífico) o + 1 m (lote junto al río en el Caribe) — estimados nuestros.",
+    "Escoge la base: ≤ ~1 m → sobrecimiento de 45–60 cm sobre terreno compactado; > ~1 m → pilotes arriostrados diseñados por ingeniero, abiertos abajo.",
+    "Pon la casa en la parte más alta y más atrás; deja la duna y la franja de playa intactas; camina la ruta de escape de tsunami.",
+    "Pendiente: 4% alejándose de las paredes por 3 m en tierra, ≥2% en superficies duras; cuneta o drenaje donde haya menos de 3 m; cuneta de corte arriba.",
+    "Revisa después del primer aguacero: ningún charco a menos de 3 m de una pared; corrige la pendiente antes de sembrar."
+   ],
+   "materials": [
+    {
+     "name": "Manguera transparente de nivel, 15 m",
+     "cost": "~C$300 (estimado)",
+     "life": "Años, si se guarda lejos del sol (estimado)",
+     "use": "Punto fijo, nivel de piso, pendientes — en toda obra"
+    },
+    {
+     "name": "Relleno compactado (material selecto)",
+     "cost": "Pide cotización local; 125–140 m³ suelto para una plataforma de 11×15 m de 0.6 m de alto (estimado)",
+     "life": "Permanente si se compacta en capas de 15–20 cm (estimado) y se protege de la socavación",
+     "use": "Plataformas bajas ≤ ~1 m; solo en verano"
+    },
+    {
+     "name": "Pilotes de concreto reforzado sobre zapatas (con ingeniería)",
+     "cost": "Más o menos +10–20% del costo de estructura (estimado)",
+     "life": "50+ años con buen recubrimiento y detalles contra la sal (estimado)",
+     "use": "Pisos en el Caribe que deben quedar a > ~1 m del suelo"
+    },
+    {
+     "name": "Cuneta con grava / drenaje francés",
+     "cost": "Grava C$800–1,300/m³ (rango de referencia, COSTS.md)",
+     "life": "Décadas si se limpia de lodo (estimado)",
+     "use": "Donde no hay 3 m para la pendiente, y arriba de la casa"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Tegucigalpa, Honduras, después del huracán Mitch (1998): el agua del río busca lo bajo. Los vecinos que vivieron el Mitch son tu mapa de inundación — pregúntales hasta dónde llegó."
+    },
+    {
+     "caption": "Casas dañadas en Bahamas tras el huracán Wilma (2005): la primera fila recibe viento, olas y agua juntos. Construye detrás de la duna, no encima."
+    },
+    {
+     "caption": "Un granero levantado sobre piedras: la forma más vieja de sacar un piso del agua y de las plagas. En La Cruz la misma idea son pilotes arriostrados con ingeniería y espacio abierto abajo."
+    },
+    {
+     "caption": "Japón, 1886 (dibujo de Morse): postes sobre piedras arriba del suelo en un país húmedo y sísmico. Primero altura sobre el agua; luego las riostras que mantienen los postes de pie en un terremoto."
+    },
+    {
+     "caption": "Pavimento que cae hacia un canal y rejilla: toda superficie dura junto a la casa baja alejándose (≥2%) y termina en un drenaje o cuneta, nunca contra la pared."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "¿Cómo nivelar el terreno con manguera?"
+    },
+    {
+     "t": "Cómo tomar nivel con manguera y agua"
+    },
+    {
+     "t": "5 pasos para hacer el dren francés y conducir aguas pluviales"
+    },
+    {
+     "t": "A 30 años del maremoto de 1992, sobrevivientes recuerdan lo que el mar se llevó"
+    },
+    {
+     "t": "Casas sobre pilotes: sobrevivir en tierra de huracanes (en inglés)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Escoge la plataforma: línea legal, duna, tierra alta, 4%</text><path d=\"M0 168 L60 168\" stroke=\"#5b9bd5\" stroke-width=\"2\"/><path d=\"M0 172 L70 172 L110 166 L130 150 L145 152 L360 140\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><path d=\"M0 176 L360 176\" stroke=\"none\"/><text x=\"30\" y=\"162\" text-anchor=\"middle\" fill=\"#5b9bd5\">mar</text><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"200\" stroke=\"#ecebe4\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.6\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"200\" stroke=\"#d9774a\" stroke-dasharray=\"3 3\"/><line x1=\"350\" y1=\"30\" x2=\"350\" y2=\"200\" stroke=\"#ecebe4\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.6\"/><text x=\"105\" y=\"40\" text-anchor=\"middle\" fill=\"#d9774a\" font-weight=\"bold\">ZONA PÚBLICA</text><text x=\"105\" y=\"50\" text-anchor=\"middle\" fill=\"#d9774a\">sin casa, sin muro</text><text x=\"245\" y=\"40\" text-anchor=\"middle\" fill=\"#6fbf73\" font-weight=\"bold\">RESTRINGIDA</text><text x=\"245\" y=\"50\" text-anchor=\"middle\" fill=\"#6fbf73\">casa con permiso</text><text x=\"105\" y=\"140\" text-anchor=\"middle\">duna: no tocar</text><rect x=\"225\" y=\"110\" width=\"60\" height=\"26\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.5\"/><path d=\"M215 110 L255 92 L295 110\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.5\"/><rect x=\"222\" y=\"136\" width=\"66\" height=\"7\" fill=\"#ecebe4\" fill-opacity=\"0.35\"/><path d=\"M222 143 L196 146\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M288 143 L314 140.5\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"200\" y=\"158\" text-anchor=\"middle\" fill=\"#d9774a\">4% en 3 m</text><line x1=\"292\" y1=\"150\" x2=\"350\" y2=\"150\" stroke=\"#5b9bd5\" stroke-dasharray=\"2 2\"/><line x1=\"296\" y1=\"149\" x2=\"296\" y2=\"137\" stroke=\"#ecebe4\"/><path d=\"M293 140 L296 136 L299 140\" fill=\"none\" stroke=\"#ecebe4\"/><text x=\"322\" y=\"162\" text-anchor=\"middle\" fill=\"#5b9bd5\">marca de agua</text><text x=\"325\" y=\"134\" text-anchor=\"middle\">+0.5–1 m</text><line x1=\"70\" y1=\"190\" x2=\"140\" y2=\"190\" stroke=\"#d9774a\"/><line x1=\"140\" y1=\"190\" x2=\"350\" y2=\"190\" stroke=\"#6fbf73\"/><text x=\"105\" y=\"200\" text-anchor=\"middle\" fill=\"#d9774a\">50 m</text><text x=\"245\" y=\"200\" text-anchor=\"middle\" fill=\"#6fbf73\">200 m</text><text x=\"70\" y=\"212\" text-anchor=\"middle\">marca marea alta</text><text x=\"245\" y=\"212\" text-anchor=\"middle\">Ley 690 Art. 19 (≈250 m total)</text></svg>"
+  },
+  "pt": {
+   "theme": "Implantação no lote e forma da casa",
+   "title": "Escolha o platô antes da planta: 50 m atrás da maré, acima da maior cheia de que alguém se lembra, e terreno caindo 4% por 3 m",
+   "hook": "Oi Ricardo, a lei nicaraguense proíbe moradias a menos de 50 m da marca média de maré alta e exige licença nos 200 m seguintes, e o tsunami de 1992 chegou a 9,9 m em El Tránsito sem que metade da costa sentisse o tremor. Antes da planta: nível de mangueira, as marcas d'água de três vizinhos antigos, piso 0,5–1 m acima da mais alta e terreno caindo 4% para longe de cada parede.",
+   "segments": [
+    {
+     "title": "A lei desenha sua primeira linha: 50 m de nada, depois 200 m de 'peça licença'",
+     "text": "Antes do sol, do vento ou das zonas, o lote de praia tem um mapa legal. Lei 690 (2009), Art. 19:\n• Zona de uso público = a faixa entre a maré baixa e a alta 'más cincuenta metros de la marca de marea máxima promedio hacia tierra firme' (mais 50 m da marca média de maré máxima terra adentro). Moradias são proibidas ali, e o Art. 25 proíbe obras, cercas ou muros que bloqueiem o acesso. O Regulamento (Art. 18): nenhuma construção de qualquer tipo.\n• Zona de uso restrito = os 200 m seguintes terra adentro. A construção de casas de uso recreativo e familiar é permitida — mas construir ali sem autorização é infração grave (Art. 52). Ou seja, os primeiros ~250 m da marca média de maré alta (soma própria: 50 + 200) são zona de licenças.\n• As servidões de passagem à praia têm pelo menos 10 m de largura (Art. 31) e a localização é definida pela comissão costeira — confira se nenhuma cruza seu lote.\n• Quem assina: as concessões passam pelo Conselho Municipal com parecer técnico da comissão costeira (CDZC); as de moradia precisam da aprovação ambiental do MARENA (Art. 38). A Lei 913 (2015) passou a coordenação da CDZC do INTUR para o INIFOM; as larguras das zonas não mudaram.\nO que significa para sua planta: a casa, o sumidouro e a cerca ficam atrás da linha de 50 m, e a licença da prefeitura vem antes da primeira estaca."
+    },
+    {
+     "title": "Construir na primeira fila: o mar já visita esta costa",
+     "text": "Três tipos de água chegam aos lotes do Pacífico perto de Aposentillo — e um deck sobre a areia está no caminho dos três.\n1) Ressaca + maré alta, quase todo ano. Abril 2014: o INETER esperava ondas de 9 a 10 pés (~2,7–3,0 m); ruas fechadas em Padre Ramos e Jiquilillo, 9 famílias evacuadas em Jiquilillo. Maio 2015: cerca de 60 casas afetadas de Miramar a Las Peñitas, uma morte, um dique em risco em Corinto. Maio 2026: marés em Corinto perto de 9 pés (~2,7 m) e cerca de 25 famílias realocadas.\n2) Tsunami, raro mas violento. 1º de setembro de 1992: Mw 7,7, ondas de até 9,9 m em El Tránsito, onde 80% das construções foram varridas; ~170 mortos; nenhum alerta foi emitido e só cerca de metade dos moradores da costa sentiu o chão tremer (NOAA NCEI). Observado em Corinto: primeira onda após 52 min, subida 2,7–3,9 m (JICA). O ThinkHazard classifica o perigo de tsunami de Chinandega como Alto (>20% de chance de um tsunami danoso em 50 anos).\n3) Erosão da duna. A FEMA chama a duna frontal de 'primeira linha de defesa contra inundações'; aplainá-la pela vista tira de você um quebra-mar grátis.\nO que sobreviveu em 1992: casas com térreo aberto e corredores perpendiculares à praia (Bourgeois, via Eos).\nA armadilha segundo The Skeptic: a linha legal de 50 m não é distância de segurança. Uma onda de 9,9 m a ignora. Sua proteção é (a) altura e distância, (b) uma rota de fuga, (c) uma casa que deixa a água passar por baixo do piso."
+    },
+    {
+     "title": "Ache o platô em uma semana: uma mangueira de 15 m, o vizinho mais velho e um caimento de 4%",
+     "roi": {
+      "cost": "~C$300 mangueira + estacas + 3 dias de um trabalhador (~C$1.600 pelo salário mínimo da construção 2026, C$13.848/mês, conta própria) ≈ C$2.000 (estimativa)",
+      "result": "Nível do piso acima da água mais alta que alguém já viu; a chuva escorre para longe das paredes em vez de entrar nelas",
+      "avoid": "Um piso que inunda uma vez a cada 20 anos — bloco molhado, lama, mofo, móveis perdidos, uma casa que não se vende",
+      "verdict": "Sempre faça, antes de fechar a planta"
+     },
+     "text": "Dia 1 — referência de nível: crave um vergalhão em concreto onde nenhum caminhão bata e pinte um traço: esse é seu 0,00. Toda altura do lote se mede a partir dele com uma mangueira transparente cheia d'água (sem bolhas), o nível mais antigo e preciso de uma equipe.\nDia 2 — história da água: pergunte separadamente a pelo menos três dos vizinhos mais velhos até onde a água chegou no Mitch (1998), no Eta e no Iota (2020) ou na pior ressaca de que lembram. Peça que apontem uma parede ou árvore; procure marcas de lama e de detritos. Passe cada marca para sua referência com a mangueira e anote. Fique com a marca crível mais alta.\nDia 3 — defina o piso: piso acabado ≥ marca mais alta + folga. A PNNL recomenda pilares costeiros pelo menos um pé acima da cota de inundação de projeto; a Nicarágua não tem mapa de inundação para seus terrenos, então usamos +0,5 m no lote do Pacífico e +1 m no lote junto ao rio no Caribe (estimativa nossa — a memória subestima).\nDepois o caimento: terreno permeável caindo para longe da casa pelo menos 0,5 polegada por pé em 10 pés (≈4%, 12,5 cm de queda em 3 m); superfícies duras a menos de 3 m com ≥2% (IRC, via PNNL). Onde uma encosta, muro ou divisa deixa menos de 3 m, faça uma valeta ou dreno que leve a água para além da casa. Acima da casa, uma valeta de desvio rasa contorna a água do morro."
+    },
+    {
+     "title": "Caribe: se a marca d'água é alta, levante a casa sobre pilares — não faça uma ilha de aterro",
+     "roi": {
+      "cost": "Pilares de concreto armado projetados por engenheiro, com contraventamento e ancoragem: cerca de +10–20% do custo da estrutura (estimativa; peça orçamento local)",
+      "result": "A água da cheia passa por baixo do piso; piso, paredes e móveis ficam secos",
+      "avoid": "Reconstruir depois de uma cheia; um aterro que recalca, é lavado ou empurra água para os vizinhos",
+      "verdict": "Faça em La Cruz se o piso precisar ficar a mais de ~1 m do chão"
+     },
+     "text": "Se o piso precisa ficar a ≤ ~1 m do chão: um embasamento alto (45–60 cm para o Caribe, estimativa da lição 2026-12-05) sobre um platô compactado resolve.\nSe precisa de mais: o aterro cresce rápido. Casa 8×12 m + 1,5 m de calçada em cada lado = 11×15 m = 165 m²; com 0,6 m de altura são ~99 m³ compactados (conta própria), ≈125–140 m³ de aterro solto trazido de caminhão (fator de empolamento 1,25–1,4, estimativa), lançado em camadas de 15–20 cm (prática comum, estimativa) e compactado — impossível com argila molhada na estação chuvosa. E cada metro de aterro numa várzea empurra a água para outro lugar.\nA alternativa que a costa caribenha já usa: piso elevado sobre pilares. Pilares projetados dão a altura sem o aterro. Regras (The Skeptic): pilares de concreto armado ou madeira dura tratada sobre sapatas, contraventados nas duas direções e amarrados às vigas do piso — pilares altos sem contraventamento são um 'andar mole' que cai no terremoto; madeira ≥45 cm acima do chão com proteção contra cupins (folga da FAO usada na lição 2026-12-13, estimativa); o vão de baixo fica aberto (sem paredes para a água empurrar). Um engenheiro projeta conforme o RNC-07.\nLote do Pacífico: fique no embasamento se a marca do piso permitir, faça o térreo da casa de praia simples e resistente (pedra, cerâmica, nada de drywall) e coloque os quartos na parte mais alta e mais recuada do lote."
+    }
+   ],
+   "tiers": {
+    "cheap": "Nível de mangueira + referência + marcas d'água dos vizinhos + caimento de 4% à mão (~C$2.000, estimativa).",
+    "smart": "O mesmo levantamento + planta topográfica de um agrimensor amarrada à marca legal de maré alta (prefeitura/CDZC) + embasamento de 45–60 cm + valeta perimetral.",
+    "premium": "Levantamento topográfico + piso elevado sobre pilares de concreto contraventados projetados por engenheiro (Caribe) ou embasamento no ponto mais alto com rota de fuga de tsunami (Pacífico) + título e licenças costeiras checados por advogado."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Lote de praia: nada a menos de 50 m da marca média de maré alta (Lei 690), licença para qualquer coisa nos 200 m seguintes, a duna intacta, piso acima da marca de ressaca mais alta + 0,5 m (estimativa). O perigo de tsunami é Alto e em 1992 chegou a 9,9 m em El Tránsito, então nenhuma planta é 'segura' só pela distância: quartos no ponto mais alto e mais recuado, e uma rota a pé para terreno alto."
+    },
+    "caribbean": {
+     "why": "Cidade de rio sem mapa de inundação: a marca de cheia mais alta dos vizinhos + 1 m (estimativa) define o piso. Até ~1 m use embasamento alto; acima disso, pilares contraventados projetados por engenheiro com vão aberto embaixo, não aterro. E confira o título primeiro: no Caribe há regime de propriedade comunal (Lei 445) que um advogado precisa liberar."
+    }
+   },
+   "safety": "Tsunami: a onda de 1992 veio sem alerta e só cerca de metade da costa sentiu o tremor, então não confie em senti-lo. ThinkHazard: se o tremor durar mais de um minuto ou for difícil ficar de pé, caminhe para terreno alto na hora sem esperar alerta; vá também com qualquer alerta oficial do INETER/SINAPRED e — orientação geral de tsunami, não das fontes de hoje — se o mar recuar de repente ou rugir. Planeje e percorra a rota para terreno alto a partir da casa de praia antes de construir; em Corinto a primeira onda chegou após 52 min em 1992, um sismo mais próximo pode ser mais rápido. Terremoto: pilares altos sem contraventamento são um andar mole — qualquer piso elevado acima de ~1 m tem projeto de engenheiro conforme o RNC-07. Se caminhar até terreno alto demorar demais, o ThinkHazard recomenda planejar evacuação vertical para prédios fortes de concreto armado com fundações profundas — descubra quais existem perto do lote. Aterro: compacte em camadas de 15–20 cm (estimativa) na estação seca; nunca construa sobre aterro não compactado. Legal: na zona pública de 50 m não se permite moradia, e construir sem autorização nos 200 m seguintes é infração grave (Lei 690 Art. 52) — peça a um advogado nicaraguense para checar título e licenças antes do levantamento.",
+   "steps": [
+    "Primeiro o advogado: confirme o título, qualquer reivindicação de terra comunal e onde fica a marca legal média de maré alta (prefeitura/CDZC); marque a linha de 50 m no lote.",
+    "Crie uma referência: vergalhão em concreto, traço pintado = 0,00; todas as alturas a partir dele com mangueira transparente sem bolhas.",
+    "Entreviste ≥3 vizinhos antigos separadamente; passe cada marca de cheia ou ressaca para a referência; fique com a mais alta crível.",
+    "Nível do piso = marca mais alta + 0,5 m (Pacífico) ou + 1 m (lote junto ao rio no Caribe) — estimativas nossas.",
+    "Escolha a base: ≤ ~1 m → embasamento de 45–60 cm em solo compactado; > ~1 m → pilares contraventados projetados por engenheiro, abertos embaixo.",
+    "Coloque a casa no ponto mais alto e mais recuado; deixe a duna e a faixa de praia intactas; percorra a rota de fuga de tsunami.",
+    "Caimento: 4% para longe das paredes por 3 m em terra, ≥2% em superfícies duras; valeta ou dreno onde houver menos de 3 m; valeta de desvio acima.",
+    "Confira depois da primeira chuva forte: nenhuma poça a menos de 3 m de uma parede; corrija o caimento antes de plantar."
+   ],
+   "materials": [
+    {
+     "name": "Mangueira transparente de nível, 15 m",
+     "cost": "~C$300 (estimativa)",
+     "life": "Anos, se guardada longe do sol (estimativa)",
+     "use": "Referência, nível do piso, caimentos — em toda obra"
+    },
+    {
+     "name": "Aterro compactado (material selecionado)",
+     "cost": "Peça orçamento local; 125–140 m³ solto para um platô de 11×15 m com 0,6 m de altura (estimativa)",
+     "life": "Permanente se compactado em camadas de 15–20 cm (estimativa) e protegido da erosão",
+     "use": "Platôs baixos ≤ ~1 m; só na estação seca"
+    },
+    {
+     "name": "Pilares de concreto armado sobre sapatas (com projeto)",
+     "cost": "Cerca de +10–20% do custo da estrutura (estimativa)",
+     "life": "50+ anos com bom cobrimento e detalhes contra o sal (estimativa)",
+     "use": "Pisos no Caribe que precisam ficar a > ~1 m do chão"
+    },
+    {
+     "name": "Valeta com brita / dreno francês",
+     "cost": "Brita C$800–1.300/m³ (faixa de referência, COSTS.md)",
+     "life": "Décadas se mantida sem lodo (estimativa)",
+     "use": "Onde não há 3 m para o caimento, e acima da casa"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Tegucigalpa, Honduras, depois do furacão Mitch (1998): a água do rio procura o ponto baixo. Os vizinhos que viveram o Mitch são seu mapa de inundação — pergunte até onde a água chegou."
+    },
+    {
+     "caption": "Casas danificadas nas Bahamas após o furacão Wilma (2005): a primeira fila recebe vento, ondas e água juntos. Construa atrás da duna, não em cima."
+    },
+    {
+     "caption": "Um celeiro erguido sobre pedras: o jeito mais antigo de tirar um piso da água e das pragas. Em La Cruz a mesma ideia vira pilares contraventados com projeto e vão aberto embaixo."
+    },
+    {
+     "caption": "Japão, 1886 (desenho de Morse): pilares sobre pedras acima do chão num país úmido e sísmico. Primeiro altura sobre a água; depois o contraventamento que mantém os pilares de pé no terremoto."
+    },
+    {
+     "caption": "Piso que cai para uma canaleta com grelha: toda superfície dura junto à casa cai para longe (≥2%) e termina num dreno ou valeta, nunca na parede."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Como nivelar o terreno com mangueira (em espanhol)"
+    },
+    {
+     "t": "Como tirar nível com mangueira e água (em espanhol)"
+    },
+    {
+     "t": "5 passos para fazer o dreno francês e conduzir água de chuva (em espanhol)"
+    },
+    {
+     "t": "30 anos do maremoto de 1992: sobreviventes lembram o que o mar levou (em espanhol)"
+    },
+    {
+     "t": "Casas sobre palafitas: sobreviver em terra de furacões (em inglês)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Escolha o platô: linha legal, duna, terreno alto, 4%</text><path d=\"M0 168 L60 168\" stroke=\"#5b9bd5\" stroke-width=\"2\"/><path d=\"M0 172 L70 172 L110 166 L130 150 L145 152 L360 140\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"1.5\"/><path d=\"M0 176 L360 176\" stroke=\"none\"/><text x=\"30\" y=\"162\" text-anchor=\"middle\" fill=\"#5b9bd5\">mar</text><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"200\" stroke=\"#ecebe4\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.6\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"200\" stroke=\"#d9774a\" stroke-dasharray=\"3 3\"/><line x1=\"350\" y1=\"30\" x2=\"350\" y2=\"200\" stroke=\"#ecebe4\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.6\"/><text x=\"105\" y=\"40\" text-anchor=\"middle\" fill=\"#d9774a\" font-weight=\"bold\">ZONA PÚBLICA</text><text x=\"105\" y=\"50\" text-anchor=\"middle\" fill=\"#d9774a\">sem casa, sem muro</text><text x=\"245\" y=\"40\" text-anchor=\"middle\" fill=\"#6fbf73\" font-weight=\"bold\">RESTRITA</text><text x=\"245\" y=\"50\" text-anchor=\"middle\" fill=\"#6fbf73\">casa com licença</text><text x=\"105\" y=\"140\" text-anchor=\"middle\">duna: não mexer</text><rect x=\"225\" y=\"110\" width=\"60\" height=\"26\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.5\"/><path d=\"M215 110 L255 92 L295 110\" fill=\"none\" stroke=\"#6fbf73\" stroke-width=\"1.5\"/><rect x=\"222\" y=\"136\" width=\"66\" height=\"7\" fill=\"#ecebe4\" fill-opacity=\"0.35\"/><path d=\"M222 143 L196 146\" stroke=\"#d9774a\" stroke-width=\"2\"/><path d=\"M288 143 L314 140.5\" stroke=\"#d9774a\" stroke-width=\"2\"/><text x=\"200\" y=\"158\" text-anchor=\"middle\" fill=\"#d9774a\">4% em 3 m</text><line x1=\"292\" y1=\"150\" x2=\"350\" y2=\"150\" stroke=\"#5b9bd5\" stroke-dasharray=\"2 2\"/><line x1=\"296\" y1=\"149\" x2=\"296\" y2=\"137\" stroke=\"#ecebe4\"/><path d=\"M293 140 L296 136 L299 140\" fill=\"none\" stroke=\"#ecebe4\"/><text x=\"322\" y=\"162\" text-anchor=\"middle\" fill=\"#5b9bd5\">marca d'água</text><text x=\"325\" y=\"134\" text-anchor=\"middle\">+0,5–1 m</text><line x1=\"70\" y1=\"190\" x2=\"140\" y2=\"190\" stroke=\"#d9774a\"/><line x1=\"140\" y1=\"190\" x2=\"350\" y2=\"190\" stroke=\"#6fbf73\"/><text x=\"105\" y=\"200\" text-anchor=\"middle\" fill=\"#d9774a\">50 m</text><text x=\"245\" y=\"200\" text-anchor=\"middle\" fill=\"#6fbf73\">200 m</text><text x=\"70\" y=\"212\" text-anchor=\"middle\">marca maré alta</text><text x=\"245\" y=\"212\" text-anchor=\"middle\">Lei 690 Art. 19 (≈250 m total)</text></svg>"
+  }
+ },
+ "prep": [
+  {
+   "topic": "Week-5 weekly (2027-01-01)",
+   "why": "Friday weekly merges 2026-12-25…29",
+   "found": "Add today's link at the START of the chain: legal line (Ley 690 50 m + 200 m) → flood/swell marks + freeboard → plinth vs posts → 4%/3 m grading; then orientation → two-box L → zones → honest form. Quiz numbers: 50 m / 200 m, 9.9 m El Tránsito, 52 min Corinto, 0.5 in/ft for 10 ft, 2% hard surfaces.",
+   "links": [
+    "https://www.intur.gob.ni/wp-content/uploads/2017/05/LEY-690-LEY-PARA-EL-DESARROLLO-DE-LAS-ZONAS-COSTERAS.pdf",
+    "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation"
+   ]
+  },
+  {
+   "topic": "La Cruz de Río Grande flood history",
+   "why": "No flood map or measured flood level found for the Caribbean site",
+   "found": "NASA only gives Eta 2020 rain (~100 mm/24 h over NE Nicaragua). Next: SINAPRED/INETER reports on Río Grande de Matagalpa crests (Mitch 1998, Felix 2007, Eta/Iota 2020), Copernicus EMSR482 maps.",
+   "links": [
+    "https://science.nasa.gov/earth/earth-observatory/eta-floods-nicaragua-147520",
+    "https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR482/EMSR482_AOI02_DEL_PRODUCT_r1_RTP01_v1.pdf"
+   ]
+  },
+  {
+   "topic": "Tsunami evacuation height/time for the Chinandega coast",
+   "why": "ThinkHazard and JICA give no safe elevation or arrival time for Aposentillo",
+   "found": "JICA: Corinto first wave 52 min, run-up 2.7–3.9 m (1992). Next: INETER tsunami inundation maps for El Viejo/Jiquilillo, SINAPRED evacuation routes, ITIC guidance.",
+   "links": [
+    "https://openjicareport.jica.go.jp/pdf/11838612_17.pdf",
+    "https://www.thinkhazard.org/es/report/2189-nicaragua-chinandega/TS"
+   ]
+  }
+ ],
+ "inspected": true
+}
