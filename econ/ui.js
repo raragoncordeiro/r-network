@@ -42,19 +42,28 @@ let lim = 6;
 const posts = () => { const h = hid(), a = mine().concat((SEED || []).filter(p => !mine().some(m => m.id === p.id))).filter(p => /^\d{8,25}$/.test(p.id) && !h.includes(p.id)); return a.sort((x, y) => BigInt(x.id) < BigInt(y.id) ? 1 : -1); };
 const tabs = () => `<div class="e-tb">${[['te', '𝕏 Trading Economics'], ['my', '📊 ' + T('Mis 3 gráficos', 'My 3 charts', 'Meus 3 gráficos')]].map(t => `<button data-tb="${t[0]}" class="${tab === t[0] ? 'on' : ''}">${t[1]}</button>`).join('')}</div>`;
 const bindTabs = box => box.querySelectorAll('[data-tb]').forEach(b => b.onclick = () => { tab = b.dataset.tb; render(); });
+// Whole @tEconomics timeline through X's official timeline embed (widgets.js): new posts show up by themselves, nothing to paste.
+// If X does not show the timeline (blocked, offline, X down), fall back to the saved posts + a button to open their profile.
+let wjs = null;
+const widgets = () => wjs || (wjs = new Promise((ok, no) => { if (window.twttr && twttr.widgets) return ok(twttr); const s = document.createElement('script'); s.src = 'https://platform.twitter.com/widgets.js'; s.async = true; s.charset = 'utf-8';
+  s.onload = () => (window.twttr && twttr.ready ? twttr.ready(ok) : no()); s.onerror = () => { wjs = null; no(); }; document.head.appendChild(s); }));
 async function renderTE(box, links){
-  if (!SEED) { try { const r = await fetch('data/econ/posts.json?t=' + Math.floor(Date.now() / 3e5)); SEED = r.ok ? (await r.json()).posts : []; } catch(e) { SEED = []; } }
   if (tab !== 'te') return;
-  const A = posts(), dark = (() => { const m = getComputedStyle(document.body).backgroundColor.match(/\d+/g) || [0, 0, 0]; return +m[0] + +m[1] + +m[2] < 380; })();
-  box.innerHTML = tabs() + `<div class="e-c"><h3>${T('Agregar una publicación', 'Add a post', 'Adicionar uma publicação')}</h3><small>${T('En X: Compartir → Copiar enlace. Luego toca Pegar.', 'On X: Share → Copy link. Then tap Paste.', 'No X: Compartilhar → Copiar link. Depois toque em Colar.')}</small>
-    <div class="e-ad"><input id="eUrl" inputmode="url" placeholder="https://x.com/tEconomics/status/…"><button id="ePst">📋 ${T('Pegar', 'Paste', 'Colar')}</button></div><div id="eMsg"></div><div class="e-ln"><a href="https://x.com/tEconomics" target="_blank" rel="noopener">𝕏 ${T('Abrir Trading Economics en X', 'Open Trading Economics on X', 'Abrir Trading Economics no X')}</a></div></div>` +
-    A.slice(0, lim).map(p => `<div class="e-tw"><button data-rm="${p.id}" aria-label="${T('Quitar', 'Remove', 'Remover')}">✕</button><iframe data-tw="${p.id}" loading="lazy" title="Trading Economics · X" src="https://platform.twitter.com/embed/Tweet.html?id=${p.id}&theme=${dark ? 'dark' : 'light'}&dnt=true&lang=${LG()}" allowfullscreen></iframe></div>`).join('') + (A.length > lim ? `<button class="e-mo">${T('Ver más', 'See more', 'Ver mais')} (${A.length - lim})</button>` : '') + links;
-  bindTabs(box); if (box.querySelector('.e-mo')) box.querySelector('.e-mo').onclick = () => { lim += 6; render(); };
-  const add = t => { const id = pid(t); if (!id) { $('eMsg').textContent = T('Ese no es un enlace de una publicación de X.', 'That is not a link to an X post.', 'Esse não é um link de publicação do X.'); return; }
-    keep([{id, d:new Date().toISOString().slice(0, 10)}].concat(mine().filter(p => p.id !== id))); try { localStorage.setItem('econ.hide', JSON.stringify(hid().filter(x => x !== id))); } catch(e) {} render(); };
-  $('ePst').onclick = async () => { let v = $('eUrl').value.trim(); if (!v) try { v = await navigator.clipboard.readText(); } catch(e) {} add(v); };
-  $('eUrl').onchange = e => { if (pid(e.target.value)) add(e.target.value); };
-  box.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { const id = b.dataset.rm; keep(mine().filter(p => p.id !== id)); try { localStorage.setItem('econ.hide', JSON.stringify(hid().concat(id).slice(-200))); } catch(e) {} render(); });
+  const dark = (() => { const m = getComputedStyle(document.body).backgroundColor.match(/\d+/g) || [0, 0, 0]; return +m[0] + +m[1] + +m[2] < 380; })();
+  const open = `<div class="e-ln"><a href="https://x.com/tEconomics" target="_blank" rel="noopener">𝕏 ${T('Abrir Trading Economics en X', 'Open Trading Economics on X', 'Abrir Trading Economics no X')}</a></div>`;
+  box.innerHTML = tabs() + `<div class="e-c e-tl"><div id="eTl"><small>${T('Cargando las publicaciones de Trading Economics…', 'Loading Trading Economics posts…', 'Carregando as publicações da Trading Economics…')}</small></div>${open}</div>` + links;
+  bindTabs(box);
+  const el = $('eTl'); let done = false;
+  const fallback = async () => { if (done || tab !== 'te' || !el.isConnected) return; done = true;
+    if (!SEED) { try { const r = await fetch('data/econ/posts.json?t=' + Math.floor(Date.now() / 3e5)); SEED = r.ok ? (await r.json()).posts : []; } catch(e) { SEED = []; } }
+    if (!el.isConnected) return; const A = posts();
+    el.innerHTML = `<small>${T('X no mostró la lista en vivo ahora. Toca el botón de abajo para verla en X. Mientras, las últimas guardadas:', 'X did not show the live list right now. Tap the button below to see it on X. Meanwhile, the last saved ones:', 'O X não mostrou a lista ao vivo agora. Toque no botão abaixo para ver no X. Enquanto isso, as últimas salvas:')}</small>` +
+      A.slice(0, lim).map(p => `<div class="e-tw"><iframe data-tw="${p.id}" loading="lazy" title="Trading Economics · X" src="https://platform.twitter.com/embed/Tweet.html?id=${p.id}&theme=${dark ? 'dark' : 'light'}&dnt=true&lang=${LG()}" allowfullscreen></iframe></div>`).join(''); };
+  const timer = setTimeout(fallback, 12000);
+  try { const tw = await widgets(); if (done || !el.isConnected) return;
+    const w = await tw.widgets.createTimeline({sourceType:'profile', screenName:'tEconomics'}, el, {theme:dark ? 'dark' : 'light', dnt:true, chrome:'noheader nofooter noborders transparent', lang:LG(), height:Math.max(500, Math.round(innerHeight * .8))});
+    if (done) return; if (w) { done = true; clearTimeout(timer); [...el.childNodes].forEach(n => { if (n !== w) n.remove(); }); } else { clearTimeout(timer); fallback(); }
+  } catch(e) { clearTimeout(timer); fallback(); }
 }
 window.addEventListener('message', e => { if (e.origin !== 'https://platform.twitter.com') return; let m = e.data; if (typeof m === 'string') try { m = JSON.parse(m); } catch(x) { return; } m = m && m['twttr.embed']; if (!m || m.method !== 'twttr.private.resize') return;
   const h = m.params && m.params[0] && +m.params[0].height; document.querySelectorAll('#econApp [data-tw]').forEach(f => { if (f.contentWindow === e.source && h > 50 && h < 4000) f.style.height = Math.ceil(h) + 'px'; }); });
