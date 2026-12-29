@@ -597,7 +597,7 @@ body:not(.ideas) #ideasApp{display:none!important}
 .i-notes{width:100%;min-height:70px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font-size:14px;padding:8px;margin-top:8px;font-family:inherit}
 #drawer{position:fixed;inset:0;z-index:2000;display:none}
 #drawer .dim{position:absolute;inset:0;background:rgba(0,0,0,.6)}
-#drawer .pane{position:absolute;top:0;bottom:0;left:0;width:78%;max-width:300px;background:var(--card);padding:calc(20px + env(safe-area-inset-top)) 16px 20px;border-right:1px solid var(--line)}
+#drawer .pane{position:absolute;top:0;bottom:0;left:0;width:78%;max-width:300px;background:var(--card);padding:calc(20px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));border-right:1px solid var(--line);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y}
 #drawer .pane h2{font-size:13px;color:var(--mut);letter-spacing:1px;margin:0 0 14px}
 #drawer .item{display:flex;align-items:center;gap:12px;width:100%;background:none;border:none;color:var(--txt);font-size:17px;padding:14px 10px;border-radius:10px;text-align:left}
 #drawer .item.on{background:var(--line);font-weight:700}
@@ -1163,7 +1163,7 @@ body:not(.cmd) #cmdNav,body:not(.cmd) .cview{display:none!important}
 <script>
 // ---- auto-actualización: si hay una versión nueva en GitHub, la app se recarga sola ----
 (function(){
-  const APP_VER = '2026-12-28-1';
+  const APP_VER = '2026-12-29-1';
   async function check(){
     try {
       const r = await fetch('version.json?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) return;
