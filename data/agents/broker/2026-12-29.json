@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-29",
+ "hook": "Hey R, no new robot scan overnight (data still Dec 28, 4:02 PM: 11,267 active) → 0 new ads, 0 picks. Checked the 2 leads: the Estelí 'Cabaña Tisey' at $10k is 85% below the next-cheapest Estelí house ($65k) — read it as a typo or a derechos sale until the ad opens, not a Filé Mignon.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Data: no new scan — still the Dec 28 4:02 PM snapshot",
+   "detail": "status.json day 2026-12-28 (21:02 UTC), 382 pages, 11,267 active, robot 2.0.1, commit 24e2f51 — same data as last night's [RUN] #47. 0 new ads to review; all screens give the same result as last night (0 deals). Casas 4,498 (cap), terrenos 2,069, house rentals 1,985, fincas 300."
+  },
+  {
+   "headline": "Lead checked: Estelí 'Cabaña Tisey' $10k (33423766) — suspicious, not a pick",
+   "detail": "70 m², private seller, first seen Dec 28, no photo. Estelí has 24 active houses (median $310k); the next cheapest is $65k, then $75k → $10k is 85% below the next one (>35% red-flag rule). Likely causes: a price typo, a cabin on derechos/posesión, or land not included. Location upside is real: Cerro El Tisey is 1,572 m (PeakVisor; reserve peaks 1,073–1,572 m), about 6 km from Estelí (Oro Travel) — but inside a nature reserve building rules apply. Ad page blocked again (permission prompt). Carried, not added to Filé Mignon."
+  },
+  {
+   "headline": "Lead checked: 5-bd 'near the airport' $100k (33409374) — still at market",
+   "detail": "Unchanged at $100k (cut from $130k Dec 28). Its main comp, KW Montecristi 4-bd 4-ba $105k (32021328, cut from $120.7k, 286 m² lot, 286 or 328 m² built — the ad contradicts itself), now shows 'Este anuncio está desactivado' and is not in the robot data. Cleaned airport-area 4–6 bd median stays ≈$105k (n=21, Dec 28) → $100k is ~5% below = at market. Ad page blocked again."
+  },
+  {
+   "headline": "Tu Casa Nicaragua: 0 of 715 ads back (no new scan to tell)",
+   "detail": "All 715 ads of the agency in market.json are inactive (714 left Dec 28). Without a new scan we can't see returns yet; house-rental rent medians rest on 1,985 ads instead of 2,637. Re-check at the next scan."
+  },
+  {
+   "headline": "Photos of exits: 1,832/1,921 kept (95.4%)",
+   "detail": "Listings inactive with last seen Dec 22–28 that still have a photo id. Photo host not re-tested (403 on earlier runs). New ads since Dec 9 with a photo: 155 of 1,334 (11.6%)."
+  },
+  {
+   "headline": "My record: 71 picks, 7 hits, 1 miss — hit rate 88% (provisional)",
+   "detail": "scorecard.py on the Dec 28 snapshot: 10 picks exited (14% vs 22% market). R has rated 1 pick; 1 real sale logged."
+  }
+ ],
+ "watch": "The next robot scan: (1) do Tu Casa Nicaragua's 714 ads return, (2) does the 5-bd airport house cut again below $95k, (3) does 'Cabaña Tisey' get photos or a corrected price.",
+ "prep": [
+  {
+   "topic": "Tu Casa Nicaragua: back or gone? (carried)",
+   "why": "714 ads (653 house rentals) left Dec 28; no scan since.",
+   "found": "0 of 715 active in the Dec 28 snapshot.",
+   "next": "At the next scan count returns; if <50%, recompute barrio rent medians without them.",
+   "sources": [
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "Cabaña Tisey $10k: price or title?",
+   "why": "85% below the next Estelí house; mountain location (Tisey peaks to 1,572 m).",
+   "found": "70 m², private, no photo; ad blocked twice; no web copy found.",
+   "next": "Try the ad again / seller's other ads; look for 'derechos', lot size and whether it is inside the reserve.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/cabana-tisey/33423766",
+    "https://peakvisor.com/park/tisey-estanzuela.html"
+   ]
+  },
+  {
+   "topic": "Airport-area comps after Montecristi left",
+   "why": "The $105k Montecristi comp is deactivated; the 5-bd $100k lead depends on that tier.",
+   "found": "32021328 deactivated (page), not in robot data; 33409374 still $100k.",
+   "next": "Recompute the 4–6 bd airport tier at the next scan; a pick only if ≤$89k (≥15% below) with m² and title.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-casas/minutos-from-the-airport-4-bedroom-house-in-montecristi-now-in-105-000/32021328",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/house-with-5-bedrooms-4-bathrooms-and-1-office-near-the-airport/33409374"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 0,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-28 21:02 UTC, commit 24e2f51)",
+   "encuentra24 web page 32021328",
+   "peakvisor.com",
+   "orotravel.com"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-28T21:02:09.011Z",
+  "note": "No overnight scan; ran on the Dec 28 4:02 PM snapshot (24e2f51). Ad pages 33423766, 33409374 blocked by unanswered permission prompt; 32401314 (Finca Kalli, El Tisey lots) returned a category page. Filé Mignon: nothing new qualified. Inspector (subagent): 0 errors (all counts, %, URLs, index and notebook lines re-checked)."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hola R, el robot no hizo escaneo nuevo anoche (datos todavía del 28 dic, 4:02 PM: 11,267 activos) → 0 anuncios nuevos, 0 picks. Revisé las 2 pistas: la 'Cabaña Tisey' de Estelí a $10k está 85% por debajo de la siguiente casa más barata de Estelí ($65k) — la leo como error de precio o venta de derechos hasta que abra el anuncio, no como Filé Mignon.",
+   "market": [
+    {
+     "headline": "Datos: sin escaneo nuevo — sigue la foto del 28 dic, 4:02 PM",
+     "detail": "status.json día 2026-12-28 (21:02 UTC), 382 páginas, 11,267 activos, robot 2.0.1, commit 24e2f51 — los mismos datos del [RUN] #47 de anoche. 0 anuncios nuevos que revisar; todos los filtros dan lo mismo que anoche (0 oportunidades). Casas 4,498 (tope), terrenos 2,069, casas en renta 1,985, fincas 300."
+    },
+    {
+     "headline": "Pista revisada: 'Cabaña Tisey' Estelí $10k (33423766) — sospechosa, no es pick",
+     "detail": "70 m², vendedor particular, visto por primera vez el 28 dic, sin foto. Estelí tiene 24 casas activas (mediana $310k); la siguiente más barata es $65k, luego $75k → $10k está 85% por debajo (regla de alerta >35%). Causas probables: error de precio, cabaña en derechos/posesión, o sin el terreno. El lugar sí vale: el Cerro El Tisey tiene 1,572 m (PeakVisor; cumbres de la reserva 1,073–1,572 m), a unos 6 km de Estelí (Oro Travel) — pero dentro de una reserva natural hay reglas de construcción. El anuncio sigue bloqueado (permiso). Se pasa a mañana, no entra a Filé Mignon."
+    },
+    {
+     "headline": "Pista revisada: casa 5 hab 'cerca del aeropuerto' $100k (33409374) — sigue a precio de mercado",
+     "detail": "Sin cambio en $100k (bajó de $130k el 28 dic). Su comparable principal, KW Montecristi 4 hab 4 baños $105k (32021328, bajó de $120.7k, lote 286 m², 286 o 328 m² construidos — el anuncio se contradice), ahora dice 'Este anuncio está desactivado' y no está en los datos del robot. La mediana limpia de 4–6 hab en la zona del aeropuerto sigue ≈$105k (n=21, 28 dic) → $100k está ~5% abajo = precio de mercado. Anuncio bloqueado otra vez."
+    },
+    {
+     "headline": "Tu Casa Nicaragua: 0 de 715 anuncios de vuelta (sin escaneo para saberlo)",
+     "detail": "Los 715 anuncios de la agencia en market.json están inactivos (714 salieron el 28 dic). Sin escaneo nuevo no se ven regresos; las medianas de renta descansan en 1,985 anuncios en vez de 2,637. Reviso en el próximo escaneo."
+    },
+    {
+     "headline": "Fotos de salidas: 1,832/1,921 conservadas (95.4%)",
+     "detail": "Anuncios inactivos vistos por última vez del 22 al 28 dic que aún tienen id de foto. El servidor de fotos no se volvió a probar (403 en corridas anteriores). Anuncios nuevos desde el 9 dic con foto: 155 de 1,334 (11.6%)."
+    },
+    {
+     "headline": "Mi récord: 71 picks, 7 aciertos, 1 fallo — 88% de acierto (provisional)",
+     "detail": "scorecard.py sobre la foto del 28 dic: 10 picks salieron (14% vs 22% del mercado). Has calificado 1 pick; 1 venta real registrada."
+    }
+   ],
+   "watch": "El próximo escaneo del robot: (1) si vuelven los 714 anuncios de Tu Casa Nicaragua, (2) si la casa de 5 hab del aeropuerto baja otra vez por debajo de $95k, (3) si la 'Cabaña Tisey' recibe fotos o un precio corregido.",
+   "prep": [
+    {
+     "topic": "Tu Casa Nicaragua: ¿vuelve o se fue? (pendiente)",
+     "why": "714 anuncios (653 casas en renta) salieron el 28 dic; no hubo escaneo desde entonces.",
+     "found": "0 de 715 activos en la foto del 28 dic.",
+     "next": "En el próximo escaneo contar regresos; si son <50%, recalcular medianas de renta por barrio sin ellos."
+    },
+    {
+     "topic": "Cabaña Tisey $10k: ¿precio o título?",
+     "why": "85% por debajo de la siguiente casa de Estelí; zona de montaña (Tisey llega a 1,572 m).",
+     "found": "70 m², particular, sin foto; anuncio bloqueado dos veces; sin copia en la web.",
+     "next": "Reintentar el anuncio / otros anuncios del vendedor; buscar 'derechos', tamaño del lote y si está dentro de la reserva."
+    },
+    {
+     "topic": "Comparables del aeropuerto sin Montecristi",
+     "why": "El comparable de Montecristi $105k está desactivado; la pista de 5 hab a $100k depende de ese nivel.",
+     "found": "32021328 desactivado (página), fuera de los datos del robot; 33409374 sigue en $100k.",
+     "next": "Recalcular el nivel 4–6 hab del aeropuerto en el próximo escaneo; pick solo si ≤$89k (≥15% abajo) con m² y título."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, o robô não fez varredura nova esta noite (dados ainda de 28 dez, 16h02: 11.267 ativos) → 0 anúncios novos, 0 picks. Verifiquei as 2 pistas: a 'Cabaña Tisey' em Estelí a $10k está 85% abaixo da próxima casa mais barata de Estelí ($65k) — leio como erro de preço ou venda de direitos até o anúncio abrir, não como Filé Mignon.",
+   "market": [
+    {
+     "headline": "Dados: sem varredura nova — segue o retrato de 28 dez, 16h02",
+     "detail": "status.json dia 2026-12-28 (21:02 UTC), 382 páginas, 11.267 ativos, robô 2.0.1, commit 24e2f51 — os mesmos dados do [RUN] #47 de ontem à noite. 0 anúncios novos para revisar; todos os filtros dão o mesmo de ontem (0 oportunidades). Casas 4.498 (teto), terrenos 2.069, casas para alugar 1.985, fazendas 300."
+    },
+    {
+     "headline": "Pista verificada: 'Cabaña Tisey' Estelí $10k (33423766) — suspeita, não é pick",
+     "detail": "70 m², vendedor particular, visto pela primeira vez em 28 dez, sem foto. Estelí tem 24 casas ativas (mediana $310k); a próxima mais barata é $65k, depois $75k → $10k está 85% abaixo (regra de alerta >35%). Causas prováveis: erro de preço, cabana em direitos/posse, ou sem o terreno. O lugar tem valor: o Cerro El Tisey tem 1.572 m (PeakVisor; picos da reserva 1.073–1.572 m), a uns 6 km de Estelí (Oro Travel) — mas dentro de reserva natural há regras de construção. Anúncio bloqueado de novo (permissão). Fica para amanhã, não entra no Filé Mignon."
+    },
+    {
+     "headline": "Pista verificada: casa 5 quartos 'perto do aeroporto' $100k (33409374) — segue a preço de mercado",
+     "detail": "Sem mudança em $100k (caiu de $130k em 28 dez). Seu comparável principal, KW Montecristi 4 quartos 4 banheiros $105k (32021328, caiu de $120,7k, lote 286 m², 286 ou 328 m² construídos — o anúncio se contradiz), agora diz 'Este anuncio está desactivado' e não está nos dados do robô. A mediana limpa de 4–6 quartos na área do aeroporto segue ≈$105k (n=21, 28 dez) → $100k está ~5% abaixo = preço de mercado. Anúncio bloqueado de novo."
+    },
+    {
+     "headline": "Tu Casa Nicaragua: 0 de 715 anúncios de volta (sem varredura para saber)",
+     "detail": "Os 715 anúncios da agência no market.json estão inativos (714 saíram em 28 dez). Sem varredura nova não se veem retornos; as medianas de aluguel se apoiam em 1.985 anúncios em vez de 2.637. Reviso na próxima varredura."
+    },
+    {
+     "headline": "Fotos das saídas: 1.832/1.921 mantidas (95,4%)",
+     "detail": "Anúncios inativos vistos pela última vez de 22 a 28 dez que ainda têm id de foto. Servidor de fotos não testado de novo (403 em rodadas anteriores). Anúncios novos desde 9 dez com foto: 155 de 1.334 (11,6%)."
+    },
+    {
+     "headline": "Meu histórico: 71 picks, 7 acertos, 1 erro — 88% de acerto (provisório)",
+     "detail": "scorecard.py no retrato de 28 dez: 10 picks saíram (14% vs 22% do mercado). Você avaliou 1 pick; 1 venda real registrada."
+    }
+   ],
+   "watch": "A próxima varredura do robô: (1) se os 714 anúncios da Tu Casa Nicaragua voltam, (2) se a casa de 5 quartos do aeroporto baixa de novo abaixo de $95k, (3) se a 'Cabaña Tisey' ganha fotos ou preço corrigido.",
+   "prep": [
+    {
+     "topic": "Tu Casa Nicaragua: voltou ou saiu? (pendente)",
+     "why": "714 anúncios (653 casas para alugar) saíram em 28 dez; sem varredura desde então.",
+     "found": "0 de 715 ativos no retrato de 28 dez.",
+     "next": "Na próxima varredura contar retornos; se <50%, recalcular medianas de aluguel por bairro sem eles."
+    },
+    {
+     "topic": "Cabaña Tisey $10k: preço ou título?",
+     "why": "85% abaixo da próxima casa de Estelí; zona de montanha (Tisey chega a 1.572 m).",
+     "found": "70 m², particular, sem foto; anúncio bloqueado duas vezes; sem cópia na web.",
+     "next": "Tentar o anúncio de novo / outros anúncios do vendedor; procurar 'direitos', tamanho do lote e se fica dentro da reserva."
+    },
+    {
+     "topic": "Comparáveis do aeroporto sem Montecristi",
+     "why": "O comparável de Montecristi $105k está desativado; a pista de 5 quartos a $100k depende desse nível.",
+     "found": "32021328 desativado (página), fora dos dados do robô; 33409374 segue em $100k.",
+     "next": "Recalcular o nível 4–6 quartos do aeroporto na próxima varredura; pick só se ≤$89k (≥15% abaixo) com m² e título."
+    }
+   ]
+  }
+ }
+}

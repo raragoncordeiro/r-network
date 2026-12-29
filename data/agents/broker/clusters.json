@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "market_updated": "2026-12-27T21:13:41.033Z",
+ "date": "2026-12-28",
+ "market_updated": "2026-12-28T21:02:09.010Z",
  "rule": "exact = cat + price $1k + m2/10 + bd; near = same cat & bd, m2 ±3%, price ±15%",
  "summary": {
   "apartamentos": {
@@ -10,13 +10,13 @@
    "dup_share_pct": 18.9
   },
   "casas": {
-   "with_m2": 4006,
-   "clusters": 524,
-   "extra_copies": 1806,
-   "dup_share_pct": 45.1
+   "with_m2": 3980,
+   "clusters": 515,
+   "extra_copies": 1797,
+   "dup_share_pct": 45.2
   },
   "comercial": {
-   "with_m2": 320,
+   "with_m2": 319,
    "clusters": 31,
    "extra_copies": 47,
    "dup_share_pct": 14.7
@@ -28,10 +28,10 @@
    "dup_share_pct": 3.3
   },
   "fincas": {
-   "with_m2": 257,
+   "with_m2": 255,
    "clusters": 24,
    "extra_copies": 38,
-   "dup_share_pct": 14.8
+   "dup_share_pct": 14.9
   },
   "islas": {
    "with_m2": 17,
@@ -58,54 +58,35 @@
    "dup_share_pct": 16.6
   },
   "renta_aptos": {
-   "with_m2": 184,
-   "clusters": 19,
-   "extra_copies": 120,
-   "dup_share_pct": 65.2
+   "with_m2": 176,
+   "clusters": 18,
+   "extra_copies": 112,
+   "dup_share_pct": 63.6
   },
   "renta_casas": {
-   "with_m2": 1317,
-   "clusters": 143,
-   "extra_copies": 1030,
-   "dup_share_pct": 78.2
+   "with_m2": 1071,
+   "clusters": 108,
+   "extra_copies": 833,
+   "dup_share_pct": 77.8
   },
   "renta_local": {
-   "with_m2": 753,
-   "clusters": 131,
-   "extra_copies": 372,
-   "dup_share_pct": 49.4
+   "with_m2": 747,
+   "clusters": 128,
+   "extra_copies": 367,
+   "dup_share_pct": 49.1
   },
   "renta_ofic": {
-   "with_m2": 285,
+   "with_m2": 282,
    "clusters": 49,
-   "extra_copies": 124,
-   "dup_share_pct": 43.5
+   "extra_copies": 123,
+   "dup_share_pct": 43.6
   },
   "terrenos": {
-   "with_m2": 1768,
+   "with_m2": 1762,
    "clusters": 209,
    "extra_copies": 465,
-   "dup_share_pct": 26.3
+   "dup_share_pct": 26.4
   }
  },
- "picks": [
-  {
-   "id": "33418267",
-   "section": "fincas",
-   "loc": "Rama",
-   "price": 468000,
-   "m2": 913380,
-   "bd": null,
-   "ba": null,
-   "sel": "Rachel",
-   "exact_copies": [],
-   "near_same_loc": [],
-   "near_other_loc": 0,
-   "cluster_price_range": [
-    468000,
-    468000
-   ],
-   "is_cheapest_copy": true
-  }
- ]
+ "picks": []
 }
