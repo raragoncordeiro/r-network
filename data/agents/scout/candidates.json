@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "candidates": [
   {
    "id": "nica-drilling",
@@ -2159,6 +2159,91 @@
    "contact_url": "",
    "first_seen": "2026-12-29",
    "last_checked": "2026-12-29"
+  },
+  {
+   "id": "multiservicios-mendieta",
+   "role": "pintor",
+   "type": "persona",
+   "name": "Manuel Mendieta — Multiservicios Mendieta",
+   "title": "Técnico multiservicios (electricista + pintura)",
+   "org": "Multiservicios Mendieta (atendido por él mismo)",
+   "where": "Granada, Managua, Masaya, Carazo, Rivas (otros departamentos: consultar)",
+   "fit": "Persona individual que atiende a domicilio y ofrece 'Pintura de casas' y mantenimiento de acabados interiores/exteriores — el más rápido para pintar tus puertas si están en el Pacífico sur (Granada–Rivas).",
+   "evidence": "Su web: 'Atención personal de Manuel Mendieta', 'Trabajos de pintura y mantenimiento de acabados en espacios interiores y exteriores', 'experiencia desde el año 2000'. Su oficio principal es electricista; pintura es un servicio más. Sin precios publicados (visita puede tener costo, 'se informa antes').",
+   "score": 4,
+   "source": "https://multiserviciosmendieta.com/",
+   "contact": "WhatsApp/Tel +505 8878-4670 (publicado en su web de servicios)",
+   "contact_url": "https://multiserviciosmendieta.com/",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30"
+  },
+  {
+   "id": "te-lo-reparo-managua",
+   "role": "pintor",
+   "type": "empresa",
+   "name": "Te Lo Reparo",
+   "title": "Mantenimiento y remodelaciones",
+   "org": "Te Lo Reparo",
+   "where": "Managua",
+   "fit": "Servicio de mantenimiento para viviendas con 'Pintura y acabados: interiores, exteriores y restauraciones' — sirve para restaurar y pintar puertas en Managua.",
+   "evidence": "Web 2026: servicios de pintura y acabados, verjas y portones, construcción y remodelación para 'viviendas, oficinas y comercios en Managua'. No nombra a ninguna persona ni publica precios.",
+   "score": 3,
+   "source": "https://teloreparo.net/",
+   "contact": "WhatsApp +505 8257-9926",
+   "contact_url": "https://teloreparo.net/",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30"
+  },
+  {
+   "id": "nicaser-pintura",
+   "role": "pintor",
+   "type": "empresa",
+   "name": "Nicaser — División de obras",
+   "title": "Pintura, repello y enchapes",
+   "org": "Nicaser",
+   "where": "Managua",
+   "fit": "Pintura interior/exterior y detalles finales; alternativa en Managua si Te Lo Reparo no tiene fecha.",
+   "evidence": "Página de servicio 2026: 'Pintura interior y exterior, repellos, enchapes y detalles finales'; 'Interiores, fachadas y pintura industrial'. Sin precios ni nombres.",
+   "score": 3,
+   "source": "https://nicaser.com/construccion/pintura-repello-enchapes.html",
+   "contact": "Tel/WhatsApp +505 5819 1495",
+   "contact_url": "https://nicaser.com/construccion/pintura-repello-enchapes.html",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30"
+  },
+  {
+   "id": "ej-reparaciones-masaya",
+   "role": "pintor",
+   "type": "empresa",
+   "name": "EJ Reparaciones",
+   "title": "Carpintería y reparaciones a domicilio",
+   "org": "EJ Reparaciones (taller en Masaya)",
+   "where": "Managua y Masaya (dice cubrir todo Nicaragua)",
+   "fit": "Si tus puertas necesitan reparación de madera (bisagras, marcos, piezas) antes de pintar: hacen 'muebles, puertas, ventanas y estructuras de madera'. No anuncian pintura/barniz — pregúntales.",
+   "evidence": "Web: 'Desde 2009 trabajando en Managua y Masaya', '15+ años', taller en Masaya, presupuesto gratis. No menciona pintura, barniz ni laca. Sin nombres.",
+   "score": 3,
+   "source": "https://www.ej-reparaciones.com/",
+   "contact": "WhatsApp +505 5752-7904 · info@ejreparaciones.com",
+   "contact_url": "https://www.ej-reparaciones.com/",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30"
+  },
+  {
+   "id": "carpinteria-ordonez-managua",
+   "role": "carpintero",
+   "type": "empresa",
+   "name": "Carpintería Ordoñez",
+   "title": "Carpintería fina a la medida",
+   "org": "Carpintería Ordoñez",
+   "where": "Managua (atiende todo Nicaragua)",
+   "fit": "Fabrica puertas a la medida — útil si alguna puerta ya no se puede reparar y hay que reemplazarla.",
+   "evidence": "Web: 'Puertas, muebles de cocina, closets y muebles personalizados', '30 años de oficio'. La página de contacto dice cotizar por WhatsApp/teléfono pero no se vio ningún número.",
+   "score": 2,
+   "source": "https://www.leonelcarpintero.me/",
+   "contact": "",
+   "contact_url": "https://www.leonelcarpintero.me/contacto",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30"
   }
  ],
  "channels": [
@@ -2304,10 +2389,10 @@
   }
  ],
  "removed": [],
- "hook": "Hey R, hallé a la Dra. Fredda Ramírez (MV, UNA), que asesoró la vigilancia sanitaria IPSA en Muelle de los Bueyes (1,030 bovinos muestreados, sin brucelosis ni TB) — la zona de tu rancho del Caribe. Más 2 ingenieros tutores de diseños pozo → bomba → tanque → tubería (uno en El Chagüe, León) y 5 perfiles más (TE, IATF, riego 15 ha, suero de quesería, feedlot).",
+ "hook": "Hey R, para tus puertas: Manuel Mendieta pinta casas a domicilio (Granada, Managua, Masaya, Carazo, Rivas) — WhatsApp +505 8878-4670. En Managua también Te Lo Reparo (+505 8257-9926) y Nicaser (+505 5819 1495); si hay que reparar madera, EJ Reparaciones (+505 5752-7904).",
  "tr": {
   "pt": {
-   "hook": "Hey R, encontrei a Dra. Fredda Ramírez (MV, UNA), que orientou a vigilância sanitária do IPSA em Muelle de los Bueyes (1.030 bovinos amostrados, sem brucelose nem TB) — a região do seu rancho do Caribe. Mais 2 engenheiros orientadores de projetos poço → bomba → tanque → tubulação (um em El Chagüe, León) e mais 5 perfis (TE, IATF, irrigação de 15 ha, soro de queijaria, confinamento)."
+   "hook": "Hey R, para suas portas: Manuel Mendieta pinta casas a domicílio (Granada, Manágua, Masaya, Carazo, Rivas) — WhatsApp +505 8878-4670. Em Manágua também Te Lo Reparo (+505 8257-9926) e Nicaser (+505 5819 1495); se precisar consertar a madeira, EJ Reparaciones (+505 5752-7904)."
   },
   "en": {
    "hook": "Hey R, I found Dr. Fredda Ramírez (DVM, UNA), who advised IPSA's health surveillance in Muelle de los Bueyes (1,030 cattle sampled, no brucellosis or TB) — your Caribbean ranch's area. Plus 2 engineers who supervised well → pump → tank → pipe designs (one in El Chagüe, León) and 5 more profiles (ET, TAI, 15 ha irrigation, cheese whey, feedlot)."
