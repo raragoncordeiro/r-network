@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-30",
+ "hello": "⚠️ The Robot missed its 4:25 AM scan for the 2nd morning: the last good read is Dec 28 4:02 PM, and yesterday's 2:29 PM retry read only 2,668 of 11,959 ads and was rejected — so The Broker found 0 deals on old data. R, check the Mac is on, plugged in and Chrome open at 4:25, and pick an owner for #41 (open 4 days). Hey R, here's what I have for you today: feeding calves concentrate pays only when the grass is short — 2.6–3.3 kg of feed per extra kg of calf pays at today's prices (≈C$62–99 per kg gained vs calf C$100–127/kg), 5.6 kg loses; weaning dairy-cross heifers at 4 months instead of 8 saved ~490 L of milk per calf (≈US$178 net, estimate) with the same weight at 2 years; and for your doors, The Scout found 4 painters/repairers with WhatsApp — Manuel Mendieta +505 8878-4670 first.",
+ "top": [
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://core.ac.uk/download/230929468.pdf",
+   "title": "Creep feed calves only when the grass is short — conversion decides, and the line is ~3.5 kg feed per kg",
+   "text": "Colombia, dry season, suckling zebu calves: 0.5 kg/day of 22% concentrate gave +175 g/day (570 vs 395), +17 kg in 13 weeks from ~45 kg of feed (2.6 kg per extra kg). Texas (Brahman-cross calves): supplement converted at 3.3 kg per kg on grazed-down pasture vs 5.6–6.2 on lush pasture. My math with The Buyer's prices (maize C$1,068/qq = C$23.5/kg; 22% concentrate ≈C$24–30/kg, estimate; repasto C$100–127/kg, La Chontaleña Dec 17): 2.6 kg → ≈C$62–78 per kg gained (pays, ≈C$350–1,100 net per calf); 5.6 kg → ≈C$134–168 (loses — same as the Dec 22 creep result). Breakeven ≈3.3–5.3 kg feed/kg. Action: at Aposentillo feed calves 0.5 kg/day only from when paddocks are grazed down; half the calves first, weigh at start and 90 days."
+  },
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/406836/1/BoletimPD21AMAZORIENTAL.pdf",
+   "title": "Wean dairy-cross heifers at 4 months, not 8: ~490 L of milk to the tank per calf, same weight at 2 years",
+   "text": "Embrapa Pará, ½–¾ dairy heifers, 15 per group: stepped milk 3→2→1 kg + concentrate 100→500 g, weaned at 120 d vs 3 kg milk to 240 d. Weight at 24 months 355 vs 348 kg, 0 deaths, feed cost R$103 vs R$280 (2.7× cheaper). The Scholar's estimate: ~490 L × US$0.40 ≈ US$196 minus ~US$18 concentrate ≈ US$178 per heifer (≈US$1,800 per 10 heifers). Catch: only for bucket-fed, ≥½ Holstein cows — Gyr-cross cows need the calf for let-down. No current milk price yet (The Buyer gap since Dec 4). Trial: 10 cows, 5 calves weaned at 4 months, record milk sold before/after."
+  },
+  {
+   "agent": "builder",
+   "go": "arq",
+   "ref": "2026-12-30",
+   "title": "Worker village: stagger the rows, 17.5 m to the house upwind, well high and septic low (>30 m)",
+   "text": "A 3.5 m-tall house leaves dead air up to 5× its height behind it (17.5 m; MIL-HDBK-1011/2). Rows across the east trade wind, 6–8 m gaps, row 2 ~9 m back and shifted half a step behind the gaps → 10 houses fit in ~1,600 m², ~15% less land than straight rows spaced 5H (Builder's math). Cost: C$0 — it's only where you put the stakes. Well on the high ground, septic downhill and >30 m away (same rule as the Dec 27 lesson). Do this on paper before any worker house goes up at Aposentillo or La Cruz."
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson today 10:55 (worker village: 5H = 17.5 m wind shadow, staggered rows, ~1,600 m² for 10 houses, well high/septic low), sources + own math labelled; notebook 318 → 327 lines; #41 still has no owner.",
+   "kb_lines": 327
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "Ran 7:10 on the Dec 28 4:02 PM snapshot (2nd morning without a scan): 0 deals/orphanage/fincas; Granada 5-bd $145k = exactly market (ordinary tier median $145k, n=9); RE/MAX La Calzada 5-bd $161k 'motivated owner' on watch. 1 ad page blocked by the permission prompt. Notebook 208 → 212.",
+   "kb_lines": 212
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 papers 7:40 (early weaning dairy heifers, Brazil; dry-season calf concentrate, Colombia; supplement × stocking, Texas) — all three on calf feeding, and the water prep was carried over again → FEEDBACK: do the water paper tomorrow. Notebook 330 → 336.",
+   "kb_lines": 336
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last file Mon Dec 28 (2 days, on schedule; next Thu Dec 31 8:22): CME feeder +3.7%, maize C$1,068/qq, no auction since Dec 17. Still no milk, feed-urea, molasses, P mineral or lime price; notebook frozen at 46 lines.",
+   "kb_lines": 46
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Tue Dec 29 run (8 new) + today's [RUN] #50/#51 answered and closed in ~8 min: new Talent folder 🎨 painters/doors — Manuel Mendieta (+505 8878-4670), Te Lo Reparo, Nicaser, EJ Reparaciones (wood repair), all with WhatsApp. 132 candidates; next run Fri Jan 1.",
+   "kb_lines": 79
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "No 4:25 AM scan Dec 29 or Dec 30; Dec 29 2:29 PM retry read 2,668 of 11,959 ads → rejected (status ok=false); market.json still Dec 28, v2.0.1. Mac-side — I can't restart it; #41 (parse.js) 4 days with no owner → R decides.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Thursday Dec 31: Broker 7:10 (fresh deals only if the Mac scans at 4:25), Scholar 7:40 (water paper owed), Buyer 8:22 (first post-Christmas auction + feed prices), Builder 10:55; The Scout runs Fri Jan 1.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ El Robot no escaneó a las 4:25 AM por 2ª mañana: la última lectura buena es del 28 dic a las 4:02 PM, y el reintento de ayer a las 2:29 PM leyó solo 2,668 de 11,959 anuncios y fue rechazado — por eso The Broker encontró 0 oportunidades con datos viejos. R, revisa que la Mac esté encendida, conectada y con Chrome abierto a las 4:25, y elige quién se encarga del #41 (lleva 4 días abierto). Hey R, esto es lo que tengo para ti hoy: darle concentrado a los terneros solo paga cuando el pasto está corto — 2.6–3.3 kg de alimento por kg extra de ternero paga a precios de hoy (≈C$62–99 por kg ganado vs ternero C$100–127/kg), con 5.6 kg pierdes; destetar terneras lecheras cruzadas a los 4 meses en vez de 8 ahorró ~490 L de leche por ternera (≈US$178 netos, estimado) con el mismo peso a los 2 años; y para tus puertas, The Scout encontró 4 pintores/reparadores con WhatsApp — primero Manuel Mendieta +505 8878-4670.",
+   "top": [
+    {
+     "title": "Dale concentrado a los terneros solo cuando el pasto está corto — manda la conversión, y la raya es ~3.5 kg de alimento por kg",
+     "text": "Colombia, época seca, terneros cebú mamando: 0.5 kg/día de concentrado al 22% dio +175 g/día (570 vs 395), +17 kg en 13 semanas con ~45 kg de alimento (2.6 kg por kg extra). Texas (terneros cruce Brahman): el suplemento convirtió a 3.3 kg por kg en potrero pelado vs 5.6–6.2 en pasto abundante. Mis cuentas con los precios de The Buyer (maíz C$1,068/qq = C$23.5/kg; concentrado 22% ≈C$24–30/kg, estimado; repasto C$100–127/kg, La Chontaleña 17 dic): 2.6 kg → ≈C$62–78 por kg ganado (paga, ≈C$350–1,100 netos por ternero); 5.6 kg → ≈C$134–168 (pierde — igual que el resultado de creep del 22 dic). Punto de equilibrio ≈3.3–5.3 kg de alimento por kg. Acción: en Aposentillo dale 0.5 kg/día a los terneros solo desde que los potreros estén pelados; primero a la mitad, pésalos al inicio y a los 90 días."
+    },
+    {
+     "title": "Desteta las terneras lecheras cruzadas a los 4 meses, no a los 8: ~490 L de leche al tanque por ternera, mismo peso a los 2 años",
+     "text": "Embrapa Pará, terneras ½–¾ lecheras, 15 por grupo: leche escalonada 3→2→1 kg + concentrado 100→500 g, destete a 120 d vs 3 kg de leche hasta 240 d. Peso a los 24 meses 355 vs 348 kg, 0 muertes, costo de alimento R$103 vs R$280 (2.7× más barato). Estimado de The Scholar: ~490 L × US$0.40 ≈ US$196 menos ~US$18 de concentrado ≈ US$178 por ternera (≈US$1,800 por 10 terneras). Ojo: solo para vacas ≥½ Holstein con ternera a balde — las cruzas Gyr necesitan el ternero para bajar la leche. Todavía no hay precio actual de la leche (hueco de The Buyer desde el 4 dic). Prueba: 10 vacas, destetar 5 terneras a los 4 meses, anotar la leche vendida antes y después."
+    },
+    {
+     "title": "Aldea de trabajadores: filas escalonadas, 17.5 m hasta la casa de barlovento, pozo arriba y fosa abajo (>30 m)",
+     "text": "Una casa de 3.5 m de alto deja aire muerto detrás hasta 5 veces su altura (17.5 m; MIL-HDBK-1011/2). Filas atravesadas al alisio del este, huecos de 6–8 m, la fila 2 a ~9 m y corrida medio paso detrás de los huecos → 10 casas caben en ~1,600 m², ~15% menos terreno que filas rectas a 5H (cuentas de The Builder). Costo: C$0 — es solo dónde pones las estacas. Pozo en lo alto, fosa séptica abajo y a más de 30 m (misma regla de la lección del 27 dic). Hazlo en papel antes de levantar cualquier casa de trabajadores en Aposentillo o La Cruz."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lección hoy 10:55 (aldea de trabajadores: sombra de viento 5H = 17.5 m, filas escalonadas, ~1,600 m² para 10 casas, pozo arriba/fosa abajo), con fuentes y cuentas propias marcadas; cuaderno 318 → 327 líneas; el #41 sigue sin dueño."
+    },
+    {
+     "note": "Corrió 7:10 con la foto del 28 dic 4:02 PM (2ª mañana sin escaneo): 0 oportunidades/orfanato/fincas; Granada 5 hab $145k = justo a mercado (mediana del nivel común $145k, n=9); RE/MAX La Calzada 5 hab $161k 'dueño motivado' en vigilancia. 1 página bloqueada por el aviso de permiso. Cuaderno 208 → 212."
+    },
+    {
+     "note": "3 papers 7:40 (destete precoz de terneras lecheras, Brasil; concentrado a terneros en seca, Colombia; suplemento × carga, Texas) — los tres sobre alimentación de terneros, y el prep de agua se volvió a pasar → FEEDBACK: mañana el paper de agua. Cuaderno 330 → 336."
+    },
+    {
+     "note": "Último archivo lun 28 dic (2 días, a tiempo; próximo jue 31 dic 8:22): novillo de engorde CME +3.7%, maíz C$1,068/qq, sin subasta desde el 17 dic. Sigue sin precio de leche, urea forrajera, melaza, mineral con P ni cal; cuaderno congelado en 46 líneas."
+    },
+    {
+     "note": "Corrida del mar 29 dic (8 nuevos) + los [RUN] #50/#51 de hoy contestados y cerrados en ~8 min: carpeta nueva en Talento 🎨 pintores/puertas — Manuel Mendieta (+505 8878-4670), Te Lo Reparo, Nicaser, EJ Reparaciones (reparación de madera), todos con WhatsApp. 132 candidatos; próxima corrida vie 1 ene."
+    },
+    {
+     "note": "Sin escaneo de 4:25 AM el 29 ni el 30 dic; el reintento del 29 a las 2:29 PM leyó 2,668 de 11,959 anuncios → rechazado (status ok=false); market.json sigue en el 28 dic, v2.0.1. Es del lado de la Mac — no lo puedo reiniciar; el #41 (parse.js) lleva 4 días sin dueño → decide R."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Jueves 31 dic: Broker 7:10 (oportunidades nuevas solo si la Mac escanea a las 4:25), Scholar 7:40 (debe el paper de agua), Buyer 8:22 (primera subasta después de Navidad + precios de alimento), Builder 10:55; The Scout corre el vie 1 ene."
+  },
+  "pt": {
+   "hello": "⚠️ O Robot não escaneou às 4:25 AM pela 2ª manhã: a última leitura boa é de 28 dez às 4:02 PM, e a nova tentativa de ontem às 2:29 PM leu só 2.668 de 11.959 anúncios e foi rejeitada — por isso The Broker achou 0 oportunidades com dados velhos. R, confira se o Mac está ligado, na tomada e com o Chrome aberto às 4:25, e escolha quem cuida do #41 (aberto há 4 dias). Hey R, aqui está o que tenho para você hoje: dar concentrado aos bezerros só paga quando o pasto está curto — 2,6–3,3 kg de ração por kg extra de bezerro paga aos preços de hoje (≈C$62–99 por kg ganho vs bezerro C$100–127/kg), com 5,6 kg perde; desmamar bezerras leiteiras mestiças aos 4 meses em vez de 8 economizou ~490 L de leite por bezerra (≈US$178 líquidos, estimativa) com o mesmo peso aos 2 anos; e para suas portas, The Scout achou 4 pintores/reparadores com WhatsApp — primeiro Manuel Mendieta +505 8878-4670.",
+   "top": [
+    {
+     "title": "Dê concentrado aos bezerros só quando o pasto está curto — quem manda é a conversão, e a linha é ~3,5 kg de ração por kg",
+     "text": "Colômbia, época seca, bezerros zebu mamando: 0,5 kg/dia de concentrado 22% deu +175 g/dia (570 vs 395), +17 kg em 13 semanas com ~45 kg de ração (2,6 kg por kg extra). Texas (bezerros cruza Brahman): o suplemento converteu 3,3 kg por kg em pasto rapado vs 5,6–6,2 em pasto farto. Minhas contas com os preços de The Buyer (milho C$1.068/qq = C$23,5/kg; concentrado 22% ≈C$24–30/kg, estimativa; recria C$100–127/kg, La Chontaleña 17 dez): 2,6 kg → ≈C$62–78 por kg ganho (paga, ≈C$350–1.100 líquidos por bezerro); 5,6 kg → ≈C$134–168 (perde — igual ao resultado de creep de 22 dez). Ponto de equilíbrio ≈3,3–5,3 kg de ração por kg. Ação: em Aposentillo dê 0,5 kg/dia aos bezerros só quando os piquetes estiverem rapados; primeiro em metade, pese no início e aos 90 dias."
+    },
+    {
+     "title": "Desmame as bezerras leiteiras mestiças aos 4 meses, não aos 8: ~490 L de leite para o tanque por bezerra, mesmo peso aos 2 anos",
+     "text": "Embrapa Pará, bezerras ½–¾ leiteiras, 15 por grupo: leite escalonado 3→2→1 kg + concentrado 100→500 g, desmame aos 120 d vs 3 kg de leite até 240 d. Peso aos 24 meses 355 vs 348 kg, 0 mortes, custo de alimento R$103 vs R$280 (2,7× mais barato). Estimativa de The Scholar: ~490 L × US$0,40 ≈ US$196 menos ~US$18 de concentrado ≈ US$178 por bezerra (≈US$1.800 por 10 bezerras). Atenção: só para vacas ≥½ Holandês com bezerra no balde — as cruzas Gir precisam do bezerro para soltar o leite. Ainda sem preço atual do leite (lacuna de The Buyer desde 4 dez). Teste: 10 vacas, desmamar 5 bezerras aos 4 meses, anotar o leite vendido antes e depois."
+    },
+    {
+     "title": "Vila de trabalhadores: fileiras escalonadas, 17,5 m até a casa a barlavento, poço no alto e fossa embaixo (>30 m)",
+     "text": "Uma casa de 3,5 m de altura deixa ar parado atrás por até 5 vezes a altura (17,5 m; MIL-HDBK-1011/2). Fileiras atravessadas ao alísio de leste, vãos de 6–8 m, a fileira 2 a ~9 m e deslocada meio passo atrás dos vãos → 10 casas cabem em ~1.600 m², ~15% menos terreno que fileiras retas a 5H (contas de The Builder). Custo: C$0 — é só onde você crava as estacas. Poço no alto, fossa séptica embaixo e a mais de 30 m (mesma regra da lição de 27 dez). Faça isso no papel antes de levantar qualquer casa de trabalhadores em Aposentillo ou La Cruz."
+    }
+   ],
+   "team": [
+    {
+     "note": "Lição hoje 10:55 (vila de trabalhadores: sombra de vento 5H = 17,5 m, fileiras escalonadas, ~1.600 m² para 10 casas, poço no alto/fossa embaixo), com fontes e contas próprias marcadas; caderno 318 → 327 linhas; o #41 continua sem dono."
+    },
+    {
+     "note": "Rodou 7:10 com a foto de 28 dez 4:02 PM (2ª manhã sem escaneamento): 0 oportunidades/orfanato/fazendas; Granada 5 quartos $145k = exatamente mercado (mediana do nível comum $145k, n=9); RE/MAX La Calzada 5 quartos $161k 'dono motivado' em observação. 1 página bloqueada pelo aviso de permissão. Caderno 208 → 212."
+    },
+    {
+     "note": "3 papers 7:40 (desmame precoce de bezerras leiteiras, Brasil; concentrado para bezerros na seca, Colômbia; suplemento × lotação, Texas) — os três sobre alimentação de bezerros, e o prep de água foi adiado de novo → FEEDBACK: amanhã o paper de água. Caderno 330 → 336."
+    },
+    {
+     "note": "Último arquivo seg 28 dez (2 dias, no prazo; próximo qui 31 dez 8:22): boi magro CME +3,7%, milho C$1.068/qq, sem leilão desde 17 dez. Ainda sem preço de leite, ureia, melaço, mineral com P ou calcário; caderno parado em 46 linhas."
+    },
+    {
+     "note": "Rodada de ter 29 dez (8 novos) + os [RUN] #50/#51 de hoje respondidos e fechados em ~8 min: pasta nova em Talentos 🎨 pintores/portas — Manuel Mendieta (+505 8878-4670), Te Lo Reparo, Nicaser, EJ Reparaciones (reparo de madeira), todos com WhatsApp. 132 candidatos; próxima rodada sex 1 jan."
+    },
+    {
+     "note": "Sem escaneamento das 4:25 AM em 29 e 30 dez; a nova tentativa de 29 às 2:29 PM leu 2.668 de 11.959 anúncios → rejeitada (status ok=false); market.json continua em 28 dez, v2.0.1. É do lado do Mac — não consigo reiniciar; o #41 (parse.js) está há 4 dias sem dono → R decide."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Quinta 31 dez: Broker 7:10 (oportunidades novas só se o Mac escanear às 4:25), Scholar 7:40 (deve o paper de água), Buyer 8:22 (primeiro leilão pós-Natal + preços de ração), Builder 10:55; The Scout roda sex 1 jan."
+  }
+ }
+}

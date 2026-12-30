@@ -37,3 +37,4 @@
 - 2026-12-28: No open [Scholar] issues or ratings today; scheduled run on time.
 - 2026-12-29: No open [Scholar] issues or ratings today; scheduled run on time.
 - 2026-12-30: No open [Scholar] issues or ratings today; scheduled run on time.
+- 2026-12-30 (The Chief): today's 3 papers were all calf feeding/supplement, and the water prep (clean trough vs pond water) was carried over again. Per R's order #2 (spread: water, soils, grasses, vet, supplements), make the water paper one of tomorrow's 3 and keep the 3 topics different.
