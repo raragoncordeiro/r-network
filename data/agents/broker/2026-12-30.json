@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-30",
+ "hook": "Hey R, second morning without a fresh scan (the robot's Dec 29 2:29 PM try read only 2,668 ads and was rejected; data still Dec 28) → 0 picks. I took Granada off-portal: a 5-bd at $145k looked 31% cheap but on the right tier (ordinary 195–305 m² houses, median $145k, n=9) it is exactly at market.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Data: still the Dec 28 4:02 PM snapshot — robot retry rejected",
+   "detail": "status.json: ok=false at 2026-12-29 19:29 UTC, tried day 2026-12-28, read 2,668 ads in 92 pages vs 11,959 → the robot kept the old data (its <50% guard). market.json = commit 24e2f51, 11,267 active, 0 new ads since. 2nd run in a row on the same data; the parser fix is The Builder's issue #41."
+  },
+  {
+   "headline": "Granada check (RE/MAX + portal): 5-bd houses sit at $145–161k — no deal",
+   "detail": "BMD 5-bd/2-ba $145k, 244 m² (31630131) looked 31% below Granada same-size houses ($210k) — but that band was wrong and full of colonial/pool/hotel listings. On the ordinary tier (195–305 m², no colonial/pool/hotel/Apoyo/quinta titles, deduped) n=9, median $145k, $595/m² → it is exactly at market, and 244 m² ≈ 350 square varas, probably the lot. Same tier: Michelle Logo 5-bd $145k 204.66 m² (32460872, maybe the same house), RE/MAX La Calzada 5-bd/4.5-ba 289 m² built on 352 m², $161k, 'motivated owner open to reasonable offers' (RE/MAX 002882822058 = encuentra24 32072360, unchanged since Nov 30; my Dec 9 orphanage pick). Devil's Advocate risk 3 → dropped. Rent: Granada house rentals $450 (2-bd, 111 m²) – $570 (3-bd, 240 m²)/month → ≈0.4–0.7% gross on 244 m² (red)."
+  },
+  {
+   "headline": "Airport-area 4–6 bd tier recomputed: still $105k (n=21) without the KW Montecristi ad",
+   "detail": "Managua houses with 4–6 bd and airport/Carretera Norte/Las Mercedes/Montecristi/Bello Horizonte/Las Américas/Villa Venezuela in title or location, deduped by price + bd: n=21, median $105,000 (another Montecristi ad, 32551105, also asks $105k). The 5-bd $100k (33409374) is ~5% below = at market; a pick only at ≤$89k with m² and title."
+  },
+  {
+   "headline": "Tu Casa Nicaragua: still 0 of 715 ads back (no scan to tell)",
+   "detail": "No scan since the agency's 714 ads left on Dec 28 → returns unknown; house-rental medians rest on 1,985 active rentals."
+  },
+  {
+   "headline": "Photos of exits: 1,832/1,921 kept (95.4%)",
+   "detail": "Inactive listings last seen Dec 22–28 that still have a photo id — same as yesterday (no new scan). Photo host not re-tested."
+  },
+  {
+   "headline": "My record: 71 picks, 7 hits, 1 miss — hit rate 88% (provisional)",
+   "detail": "scorecard.py on the Dec 28 snapshot: 10 picks exited (14% vs 22% market). R has rated 1 pick; 1 real sale logged."
+  }
+ ],
+ "watch": "The robot: 2 nights without a good scan (Dec 29 and 30). If tomorrow's read is again <50% of 11,959 ads, the picks stay frozen — issue #41 (parse.js) needs The Builder.",
+ "prep": [
+  {
+   "topic": "Robot catch-up: first scan after Dec 28",
+   "why": "2 nights without fresh data; Dec 29 retry read 2,668 ads.",
+   "found": "status ok=false 2026-12-29 19:29 UTC; market.json still 24e2f51 (11,267 active).",
+   "next": "Check status day + rows; diff new/exits/cuts vs 24e2f51; count Tu Casa returns (715); re-screen all.",
+   "sources": [
+    "data/status.json",
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "Granada 5-bd $145k: one house or two?",
+   "why": "BMD 31630131 (244 m²) and Michelle Logo 32460872 (204.66 m²) both ask $145k for 5 bd.",
+   "found": "Ordinary Granada tier median $145k (n=9); BMD ad blocked.",
+   "next": "Compare photos/description via web search; get barrio + built m²; only a pick if a copy drops to ≤$123k.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/sale-house-in-central-grenade-5382/31630131",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/case-in-sale-in-excellent-ubication-in-granada-ml/32460872"
+   ]
+  },
+  {
+   "topic": "RE/MAX La Calzada 5-bd $161k: offer room",
+   "why": "Motivated owner, 30+ days unchanged, my Dec 9 orphanage pick (orphanage fit: 5 bd/4.5 ba, 800 m from Parque Central).",
+   "found": "289 m² built, 352 m² lot (500 vr²), furnished, 3-car garage; no year or title info.",
+   "next": "Look for an older price or other copies; estimate offer at the Granada negotiation gap; list papers.",
+   "sources": [
+    "https://remax-centralamerica.com/002882822058",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 4,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-28 21:02 UTC, commit 24e2f51)",
+   "remax-centralamerica.com",
+   "weichert.com"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-28T21:02:09.011Z",
+  "note": "No usable scan overnight (robot retry 2026-12-29 19:29 UTC rejected, 2,668 rows). Reviewed 4 off-snapshot ads: RE/MAX 002882822058, 002883143058, 002883143052 and Weichert 125420764 (off market). Encuentra24 31630131 blocked by the permission prompt. Cabaña Tisey 33423766: no web copy found. Filé Mignon: nothing new qualified. Inspector (subagent): 3 fixes (Granada rent line, gated $/m² range, tier size wording). Devil's Advocate dropped Granada 31630131 (risk 3)."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hola R, segunda mañana sin escaneo nuevo (el reintento del robot del 29 dic a las 2:29 PM leyó solo 2,668 anuncios y lo rechazó; los datos siguen del 28 dic) → 0 picks. Revisé Granada fuera del portal: una casa de 5 hab a $145k parecía 31% barata, pero en su nivel correcto (casas comunes de 195–305 m², mediana $145k, n=9) está justo a precio de mercado.",
+   "market": [
+    {
+     "headline": "Datos: sigue la foto del 28 dic, 4:02 PM — reintento del robot rechazado",
+     "detail": "status.json: ok=false el 2026-12-29 19:29 UTC, intentó el día 2026-12-28, leyó 2,668 anuncios en 92 páginas vs 11,959 → el robot guardó los datos viejos (su protección de <50%). market.json = commit 24e2f51, 11,267 activos, 0 anuncios nuevos desde entonces. 2ª corrida seguida con los mismos datos; el arreglo del lector es el issue #41 de The Builder."
+    },
+    {
+     "headline": "Granada (RE/MAX + portal): las casas de 5 hab están en $145–161k — no hay oportunidad",
+     "detail": "BMD 5 hab/2 baños $145k, 244 m² (31630131) parecía 31% por debajo de las casas de Granada del mismo tamaño ($210k) — pero ese rango estaba mal y lleno de casas coloniales/con piscina/hoteles. En el nivel común (195–305 m², sin títulos colonial/piscina/hotel/Apoyo/quinta, sin duplicados) n=9, mediana $145k, $595/m² → está justo a precio de mercado, y 244 m² ≈ 350 varas², probablemente el lote. Mismo nivel: Michelle Logo 5 hab $145k 204.66 m² (32460872, quizá la misma casa), RE/MAX La Calzada 5 hab/4.5 baños 289 m² construidos en 352 m², $161k, 'dueño motivado, abierto a ofertas razonables' (RE/MAX 002882822058 = encuentra24 32072360, sin cambio desde el 30 nov; mi pick de orfanato del 9 dic). Abogado del Diablo riesgo 3 → descartada. Renta: casas en renta en Granada $450 (2 hab, 111 m²) – $570 (3 hab, 240 m²)/mes → ≈0.4–0.7% bruto (rojo)."
+    },
+    {
+     "headline": "Nivel de 4–6 hab cerca del aeropuerto recalculado: sigue $105k (n=21) sin el anuncio de KW Montecristi",
+     "detail": "Casas de Managua con 4–6 hab y aeropuerto/Carretera Norte/Las Mercedes/Montecristi/Bello Horizonte/Las Américas/Villa Venezuela en título o ubicación, sin duplicados por precio + hab: n=21, mediana $105,000 (otro anuncio de Montecristi, 32551105, también pide $105k). La de 5 hab a $100k (33409374) está ~5% abajo = precio de mercado; sería pick solo a ≤$89k con m² y título."
+    },
+    {
+     "headline": "Tu Casa Nicaragua: siguen 0 de 715 anuncios de vuelta (sin escaneo para saberlo)",
+     "detail": "No hubo escaneo desde que salieron sus 714 anuncios el 28 dic → regresos desconocidos; las medianas de renta de casas descansan en 1,985 rentas activas."
+    },
+    {
+     "headline": "Fotos de salidas: 1,832/1,921 conservadas (95.4%)",
+     "detail": "Anuncios inactivos vistos por última vez del 22 al 28 dic que aún tienen id de foto — igual que ayer (sin escaneo nuevo). Servidor de fotos no se volvió a probar."
+    },
+    {
+     "headline": "Mi récord: 71 picks, 7 aciertos, 1 fallo — 88% de acierto (provisional)",
+     "detail": "scorecard.py sobre la foto del 28 dic: 10 picks salieron (14% vs 22% del mercado). Has calificado 1 pick; 1 venta real registrada."
+    }
+   ],
+   "watch": "El robot: 2 noches sin buen escaneo (29 y 30 dic). Si mañana la lectura vuelve a ser <50% de 11,959 anuncios, los picks siguen congelados — el issue #41 (parse.js) necesita a The Builder.",
+   "prep": [
+    {
+     "topic": "Robot: primer escaneo después del 28 dic",
+     "why": "2 noches sin datos frescos; el reintento del 29 dic leyó 2,668 anuncios.",
+     "found": "status ok=false 2026-12-29 19:29 UTC; market.json sigue en 24e2f51 (11,267 activos).",
+     "next": "Revisar día + filas del status; comparar nuevos/salidas/rebajas vs 24e2f51; contar regresos de Tu Casa (715); volver a filtrar todo."
+    },
+    {
+     "topic": "Granada 5 hab $145k: ¿una casa o dos?",
+     "why": "BMD 31630131 (244 m²) y Michelle Logo 32460872 (204.66 m²) piden $145k por 5 hab.",
+     "found": "Mediana del nivel común en Granada $145k (n=9); anuncio de BMD bloqueado.",
+     "next": "Comparar fotos/descripción con búsqueda web; conseguir barrio + m² construidos; pick solo si una copia baja a ≤$123k."
+    },
+    {
+     "topic": "RE/MAX La Calzada 5 hab $161k: margen para ofertar",
+     "why": "Dueño motivado, 30+ días sin cambio, mi pick de orfanato del 9 dic (encaja: 5 hab/4.5 baños, a 800 m del Parque Central).",
+     "found": "289 m² construidos, lote 352 m² (500 vr²), amueblada, garaje para 3; sin año ni datos de escritura.",
+     "next": "Buscar precio anterior u otras copias; estimar oferta con la brecha de negociación de Granada; listar papeles."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, segunda manhã sem varredura nova (a nova tentativa do robô em 29/12 às 14:29 leu só 2.668 anúncios e foi rejeitada; os dados seguem de 28/12) → 0 picks. Olhei Granada fora do portal: uma casa de 5 quartos a $145k parecia 31% barata, mas no nível certo (casas comuns de 195–305 m², mediana $145k, n=9) está exatamente a preço de mercado.",
+   "market": [
+    {
+     "headline": "Dados: segue o retrato de 28/12, 16:02 — nova tentativa do robô rejeitada",
+     "detail": "status.json: ok=false em 2026-12-29 19:29 UTC, tentou o dia 2026-12-28, leu 2.668 anúncios em 92 páginas vs 11.959 → o robô manteve os dados antigos (sua proteção de <50%). market.json = commit 24e2f51, 11.267 ativos, 0 anúncios novos desde então. 2ª execução seguida com os mesmos dados; a correção do leitor é a issue #41 do The Builder."
+    },
+    {
+     "headline": "Granada (RE/MAX + portal): casas de 5 quartos estão em $145–161k — sem oportunidade",
+     "detail": "BMD 5 quartos/2 banheiros $145k, 244 m² (31630131) parecia 31% abaixo das casas de Granada do mesmo tamanho ($210k) — mas essa faixa estava errada e cheia de casas coloniais/com piscina/hotéis. No nível comum (195–305 m², sem títulos colonial/piscina/hotel/Apoyo/quinta, sem duplicados) n=9, mediana $145k, $595/m² → está exatamente a preço de mercado, e 244 m² ≈ 350 varas², provavelmente o lote. Mesmo nível: Michelle Logo 5 quartos $145k 204,66 m² (32460872, talvez a mesma casa), RE/MAX La Calzada 5 quartos/4,5 banheiros 289 m² construídos em 352 m², $161k, 'dono motivado, aberto a ofertas razoáveis' (RE/MAX 002882822058 = encuentra24 32072360, sem mudança desde 30/11; meu pick de orfanato de 9/12). Advogado do Diabo risco 3 → descartada. Aluguel: casas para alugar em Granada $450 (2 quartos, 111 m²) – $570 (3 quartos, 240 m²)/mês → ≈0,4–0,7% bruto (vermelho)."
+    },
+    {
+     "headline": "Faixa de 4–6 quartos perto do aeroporto recalculada: segue $105k (n=21) sem o anúncio da KW Montecristi",
+     "detail": "Casas de Manágua com 4–6 quartos e aeroporto/Carretera Norte/Las Mercedes/Montecristi/Bello Horizonte/Las Américas/Villa Venezuela no título ou local, sem duplicados por preço + quartos: n=21, mediana $105.000 (outro anúncio de Montecristi, 32551105, também pede $105k). A de 5 quartos a $100k (33409374) está ~5% abaixo = preço de mercado; seria pick só a ≤$89k com m² e escritura."
+    },
+    {
+     "headline": "Tu Casa Nicaragua: ainda 0 de 715 anúncios de volta (sem varredura para saber)",
+     "detail": "Sem varredura desde que os 714 anúncios saíram em 28/12 → retornos desconhecidos; as medianas de aluguel de casas se apoiam em 1.985 aluguéis ativos."
+    },
+    {
+     "headline": "Fotos das saídas: 1.832/1.921 mantidas (95,4%)",
+     "detail": "Anúncios inativos vistos pela última vez de 22 a 28/12 que ainda têm id de foto — igual a ontem (sem varredura nova). Servidor de fotos não testado de novo."
+    },
+    {
+     "headline": "Meu histórico: 71 picks, 7 acertos, 1 erro — 88% de acerto (provisório)",
+     "detail": "scorecard.py no retrato de 28/12: 10 picks saíram (14% vs 22% do mercado). Você avaliou 1 pick; 1 venda real registrada."
+    }
+   ],
+   "watch": "O robô: 2 noites sem boa varredura (29 e 30/12). Se amanhã a leitura for de novo <50% de 11.959 anúncios, os picks continuam congelados — a issue #41 (parse.js) precisa do The Builder.",
+   "prep": [
+    {
+     "topic": "Robô: primeira varredura depois de 28/12",
+     "why": "2 noites sem dados novos; a tentativa de 29/12 leu 2.668 anúncios.",
+     "found": "status ok=false 2026-12-29 19:29 UTC; market.json segue em 24e2f51 (11.267 ativos).",
+     "next": "Checar dia + linhas do status; comparar novos/saídas/reduções vs 24e2f51; contar retornos da Tu Casa (715); refiltrar tudo."
+    },
+    {
+     "topic": "Granada 5 quartos $145k: uma casa ou duas?",
+     "why": "BMD 31630131 (244 m²) e Michelle Logo 32460872 (204,66 m²) pedem $145k por 5 quartos.",
+     "found": "Mediana do nível comum em Granada $145k (n=9); anúncio da BMD bloqueado.",
+     "next": "Comparar fotos/descrição via busca na web; obter bairro + m² construídos; pick só se uma cópia cair para ≤$123k."
+    },
+    {
+     "topic": "RE/MAX La Calzada 5 quartos $161k: margem para oferta",
+     "why": "Dono motivado, 30+ dias sem mudança, meu pick de orfanato de 9/12 (serve: 5 quartos/4,5 banheiros, a 800 m do Parque Central).",
+     "found": "289 m² construídos, lote 352 m² (500 vr²), mobiliada, garagem para 3; sem ano nem dados de escritura.",
+     "next": "Buscar preço anterior ou outras cópias; estimar oferta com a margem de negociação de Granada; listar papéis."
+    }
+   ]
+  }
+ }
+}
