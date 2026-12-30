@@ -1,0 +1,611 @@
+{
+ "id": "2026-12-30",
+ "date": "2026-12-30",
+ "week": 5,
+ "theme": "Lot layout & house form",
+ "title": "Ten worker houses, none in the wind shadow: staggered rows, 5 heights to the house in front, and the well on the high ground",
+ "hook": "Hey Ricardo, behind every house there's dead air for up to 5 times its height: at 3.5 m tall, that's 17.5 m. Stagger the rows so each house looks at a gap, not a wall — 10 houses fit in ~1,600 m² — and put the well on high ground and the septic down low, more than 30 m away.",
+ "hotspots": [
+  "lot-layout",
+  "cross-vent",
+  "septic"
+ ],
+ "segments": [
+  {
+   "type": "didyouknow",
+   "title": "A house steals the wind for 5 times its height behind it",
+   "text": "The US military's natural-ventilation handbook (MIL-HDBK-1011/2, §4.2.2.2) gives the rule that decides your whole worker village:\n• Behind a building the wind forms a 'roller' of dead air. At a clear spacing of less than 1.5H (1.5 × the height of the upwind building) that roller is stable — the house behind sits in still air.\n• Between 1.5H and 5H the flow 'oscillates' and ventilation in the downwind house is 'sporadic and much less effective'.\n• Good ventilation needs 'a clear spacing of at least 5H'.\nYour worker house: eave ~2.4 m + hip rise → H ≈ 3.5 m (estimate). So 1.5H ≈ 5 m and 5H ≈ 17.5 m (own math).\nWhat crowding costs, measured in models: in a Malaysian terrace with only 2 m to the next row downstream, most of the living area got under 5% of the outside wind speed; studies cited there found surrounding buildings cut airflow by about 30% (Yang et al. 2026). In Bangkok townhouse rows, a street narrower than about 1.5 × the building height makes the wind skim over the roofs; the authors suggest H:W below 1:3.3 (Prajongsan et al. 2026).\nThe lesson: ten good houses in a bad layout become ten hot houses.",
+   "sources": [
+    {
+     "t": "MIL-HDBK-1011/2 Cooling Buildings by Natural Ventilation, §4.2.2.2 Obstructions (in UFC 3-440-06N)",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060039.htm"
+    },
+    {
+     "t": "MIL-HDBK-1011/2 §4.2.2.5 Dimensions of the obstructions",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060041.htm"
+    },
+    {
+     "t": "Yang, Muhammad Yazid et al. (2026), CFD of wind-driven ventilation in a terraced house sheltered by adjacent buildings, J. Mech. Eng. Sci. 20(1)",
+     "u": "https://journal.ump.edu.my/index.php/jmes/article/download/12935/3951/58071"
+    },
+    {
+     "t": "Prajongsan, Panyakeow & Silawatanawongse (2026), Optimizing comfort ventilation in tropical townhouses, J. Architecture, Design and Construction 8(3)",
+     "u": "https://so02.tci-thaijo.org/index.php/Jadc/article/download/286732/190391/1356109"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Stagger the rows: every house looks through a gap, not at a wall",
+   "text": "You don't need 17.5 m of empty land behind every house. You need 17.5 m to the house that is directly upwind. Staggering does that on ~15% less land (own math):\n• Row 1 runs north–south, across the east trade wind (E ~70% of hours in January at Chinandega, WeatherSpark). Houses 6 m wide with gaps of at least the house width — 6 m minimum, 8 m better (estimate).\n• Row 2 sits ~9 m behind (≈2.6H, own math), shifted half a step so each house stands behind a GAP of row 1. Row 2 now has no house directly upwind. Add a row 3 and it sits directly behind row 1: 9 + 9 + 9 = 27 m clear ≈ 7.7H (own math) — well past 5H. Caveat: once the rows are turned 20–30°, row-2 houses partly see row-1 houses at ~9 m (≈2.6H, inside the 1.5–5H band) — another reason for 8 m gaps.\n• Ten houses (2 rows of 5), each 6 × 9 m with corredor: block ≈ 60 × 27 m ≈ 1,600 m² (own math). The same ten lined up straight at a full 5H: ≈ 54 × 35.5 m ≈ 1,900 m² (own math) — more land and every second house still behind a wall if the wind swings.\n• Turn the rows 20–30° oblique to the wind rather than dead square (UN-Habitat's hot-humid street rule) — oblique wind gets into more houses.\nStake it out with string before you dig a single footing, then watch a ribbon on a stick at each house plot on a windy afternoon (Dec–Mar).",
+   "roi": {
+    "cost": "Stakes, string, ribbons ~C$500 + 1 day for 2 workers (estimate)",
+    "result": "Every house gets free wind from upwind; ~15% less land than a straight 5H grid (own math)",
+    "avoid": "Back-row houses sitting in the dead-air 'roller' for the life of the house",
+    "standout": 3,
+    "verdict": "Always do it"
+   },
+   "sources": [
+    {
+     "t": "MIL-HDBK-1011/2 Cooling Buildings by Natural Ventilation, §4.2.2.2 Obstructions (in UFC 3-440-06N)",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060039.htm"
+    },
+    {
+     "t": "UN-Habitat, Sustainable Building Designs, Journal of Affordable Housing No. 4 (2014), site planning pp. 6–7, 10–12",
+     "u": "https://unhabitat.org/sites/default/files/2020/06/gh055e.pdf"
+    },
+    {
+     "t": "WeatherSpark — Chinandega average weather (wind direction by month)",
+     "u": "https://de.weatherspark.com/y/13640/Durchschnittswetter-in-Chinandega-Nicaragua-das-ganze-Jahr-%C3%BCber"
+    },
+    {
+     "t": "Prajongsan, Panyakeow & Silawatanawongse (2026), Optimizing comfort ventilation in tropical townhouses, J. Architecture, Design and Construction 8(3)",
+     "u": "https://so02.tci-thaijo.org/index.php/Jadc/article/download/286732/190391/1356109"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "One water point uphill, one sanitation zone downhill — then measure the rooms",
+   "text": "A village is a water system before it is a set of houses. Ten wells and ten septic tanks will never fit Nicaragua's setbacks (tank ≥20 m from any water source, drain field ≥30 m, tank ≥2 m from buildings — NTON, unofficial copy).\nDo this instead:\n• ONE drilled well or tank, on the HIGH side of the lot (by slope and groundwater first, wind second — see the warning below), piped to every house (estimate: ~150–200 m of ½–¾\" PVC for 10 houses).\n• Each house gets its own toilet and shower (dignity, and no night walks), all draining to treatment on the LOW, downwind side, beyond 30 m from the well.\n• One shared roofed wash-house (lavaderos) downwind: the US farm-labour rule is 1 washer per 20 occupants (7 CFR 1924 Exh. I).\nSize the rooms with real worker-housing standards, not guesswork: IFC/EBRD (via MCC): 4–5.5 m² floor per sleeper, ceiling ≥2.10 m, 1 m between beds, window area 5–10% of floor, toilets/showers 1 per 6–15 people, water 80–180 L per person per day. US rule: 400 ft² (~37 m²) for 4 people + 60 ft² (~5.6 m²) per extra person (own conversion). → A family of 5 needs ~43 m²: a 40–50 m² worker house (Week-10 target size) is right on standard.\nWater math: 10 houses × 5 people × 80 L = 4,000 L/day minimum (own math) → that sizes the well pump and tank.",
+   "roi": {
+    "cost": "Engineered water + sanitation plan + piping: ~US$1,500–4,000 for 10 houses (estimate, get quotes)",
+    "result": "One clean water source for 50 people; houses sized to international worker standards",
+    "avoid": "Wells poisoned by neighbours' tanks; 10 failing drain fields; cramped rooms",
+    "standout": 3,
+    "verdict": "Worth it"
+   },
+   "sources": [
+    {
+     "t": "Nicaragua NTON septic/sanitation setbacks (FAOLEX nic23118, unofficial scan)",
+     "u": "https://faolex.fao.org/docs/pdf/nic23118.pdf"
+    },
+    {
+     "t": "MCC (2018), Guidance on accommodation and welfare for staff and labor (from IFC/EBRD Workers' accommodation 2009)",
+     "u": "https://www.mcc.gov/resources/doc/guidance-accommodation-welfare-staff-and-labor"
+    },
+    {
+     "t": "7 CFR Part 1924 Subpart A, Exhibit I — Guidelines for Seasonal Farm Labor Housing (US)",
+     "u": "https://www.law.cornell.edu/cfr/text/7/appendix-Exhibit_I_to_subpart_A_of_part_1924"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "title": "Dar es Salaam and Bangkok: loose villages, oblique streets, no windbreaks",
+   "text": "UN-Habitat's hot-humid site rules (Journal of Affordable Housing No. 4, Dar es Salaam case): 'Buildings are scattered, vegetation is arranged to provide maximum shade without hindering natural ventilation'; 'loose urban patterns should be preferred'; orient streets 20–30° oblique to the summer wind; and 'when cooling is the priority, windbreaks should be avoided'. Tall trees shade the north and south façades while the air passes under them.\nThe military handbook explains why hedges hurt: a windbreak shelters the area from 1.5 to 5 of its heights behind it (§4.3.2). That's what you want on a cold farm, and exactly what you don't want in front of a worker house on a hot afternoon.\nBangkok's 2026 townhouse study adds the room-level rule: cross-ventilated rooms 7–8 m deep still reached 0.3–0.9 m/s; single-sided living rooms got air only 1.5–2 m in. Village layout gives the wind; the house plan has to let it through.\nSteal: mango, guanacaste or almendro with a high canopy on the sunny sides; nothing dense and low on the east (upwind) edge.",
+   "sources": [
+    {
+     "t": "UN-Habitat, Sustainable Building Designs, Journal of Affordable Housing No. 4 (2014), site planning pp. 6–7, 10–12",
+     "u": "https://unhabitat.org/sites/default/files/2020/06/gh055e.pdf"
+    },
+    {
+     "t": "MIL-HDBK-1011/2 §4.3.2 Windbreaks (wind incidence, recommendations)",
+     "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060044.htm"
+    },
+    {
+     "t": "Prajongsan, Panyakeow & Silawatanawongse (2026), Optimizing comfort ventilation in tropical townhouses, J. Architecture, Design and Construction 8(3)",
+     "u": "https://so02.tci-thaijo.org/index.php/Jadc/article/download/286732/190391/1356109"
+    },
+    {
+     "t": "McPherson & Rowntree (1993), Energy conservation potential of urban tree planting (USDA Forest Service)",
+     "u": "https://www.fs.usda.gov/psw/publications/mcpherson/psw_1993_mcpherson002.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "The Skeptic: the wind places the houses — the WATER places the well",
+   "text": "The Skeptic's strongest point: 'Smells move with the wind, but sewage moves with the water.' At La Cruz the ground stays soaked and floods; a tank 20 m from a well that is perfectly 'upwind' can still poison it if the well is downhill. Drain fields often don't work at all in saturated soil. At Aposentillo, a well close to the beach pumped hard can pull in salt water.\nSecond point: the 70% east wind is a January (dry-season) figure; in the rainy season winds weaken and turn, and the beach gets an afternoon sea breeze from the west/southwest (unmeasured). So:\n• Well: highest ground, uphill of every tank and field — hire a well driller and ask the depth to water at the END of the rainy season.\n• Wash-house and treatment: low AND downwind; if those two disagree, the water wins.\n• Don't over-trust spacing: cross-vent windows, eave/ridge vents and the light roof (Week 4) still do most of the cooling.\n• Light the paths and keep the farthest house within a short walk of the wash-house — people will cut their own paths and fence their own plots; plan the paths first.",
+   "sources": [
+    {
+     "t": "Nicaragua NTON septic/sanitation setbacks (FAOLEX nic23118, unofficial scan)",
+     "u": "https://faolex.fao.org/docs/pdf/nic23118.pdf"
+    },
+    {
+     "t": "WeatherSpark — Chinandega average weather (wind direction by month)",
+     "u": "https://de.weatherspark.com/y/13640/Durchschnittswetter-in-Chinandega-Nicaragua-das-ganze-Jahr-%C3%BCber"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "One straight row of houses across the east wind, 6 m gaps, string-staked on site; shared well and one wash-house; each house its own toilet to a shared treatment area downhill. Best air of all if the lot is long north–south (~114 m for 10 houses, own math).",
+  "smart": "Two staggered rows (2 × 5) turned 20–30° to the wind, ~9 m between rows, 6–8 m gaps; one well uphill, piped; engineered shared septic/treatment ≥30 m downhill; high-canopy shade trees on the sun sides; lit gravel paths laid out before the houses.",
+  "premium": "Smart plan + a topographic survey and percolation/water-table test by an engineer, an elevated water tank for gravity pressure, a roofed community corredor at the downwind end (wash-house + shade + children's space), and a one-week ribbon/anemometer wind log at the site in both seasons before staking."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Build",
+   "why": "Steady east trade wind most of the dry season → staggered rows across it work. Keep the village behind the 50 m legal line (Ley 690, lesson 2026-12-29) and away from the beach well risk (salt intrusion if pumped hard). Watch the afternoon sea breeze from W/SW: put the wash-house and treatment on the low side, not just the west."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Wetter, weaker and more variable wind, flood risk and saturated soils. Keep the loose staggered layout (air is even more precious in humid heat), but let drainage and flood level decide the rows: every house on the high ground, raised floors, swales between rows, and sanitation designed by an engineer (drain fields may not work — consider raised mounds or a constructed wetland). Hurricane: clear space between houses also means flying debris has room to travel — strap every roof (Week 4)."
+  }
+ },
+ "safety": "Earthquakes: keep at least 2 m between houses (estimate) and between a house and any tank (NTON) so walls never pound each other, and never build on uncompacted fill for the 'level' row. Hurricanes (Caribbean): widely spaced houses are each exposed to full wind — engineer the roof ties (Week 4) and do not plant tall trees within mature-height distance of a roof (estimate). Water: site the well by slope and groundwater, not wind; test the water before people drink it. Night safety: light paths to the wash-house.",
+ "steps": [
+  "Get a slope map: hose level + stakes every 10 m, or a surveyor. Mark the high and low ground and the flood/swell marks (yesterday's lesson).",
+  "Place the well first on the high ground; draw circles of 20 m (tanks) and 30 m (drain field) around it — nothing sanitary inside.",
+  "Log the wind with a ribbon on a 3 m pole at the plot for a week (windy season ~4 Dec–27 Mar per WeatherSpark).",
+  "Lay out row 1 across the wind, turned 20–30°: string lines, houses 6 m wide, gaps 6–8 m.",
+  "Lay out row 2 about 9 m behind, each house centred behind a gap of row 1. Check: to the house directly upwind ≥ 5 × 3.5 m = 17.5 m clear.",
+  "Put the wash-house and sanitation treatment downhill and downwind; run paths in straight lines from every door; mark tree spots on the sun sides (not upwind).",
+  "Walk the layout with the crew and two future residents; adjust paths, then pour the first footing."
+ ],
+ "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Worker village: stagger the rows across the wind</text><g stroke=\"#d9774a\" stroke-width=\"1.5\" fill=\"none\"><path d=\"M340 70 L310 70 M316 66 L310 70 L316 74\"/><path d=\"M340 110 L310 110 M316 106 L310 110 L316 114\"/><path d=\"M340 160 L310 160 M316 156 L310 160 L316 164\"/></g><text x=\"325\" y=\"50\" text-anchor=\"middle\" fill=\"#d9774a\">E wind</text><g fill=\"#3a3a36\" stroke=\"#ecebe4\"><rect x=\"250\" y=\"28\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"62\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"96\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"130\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"164\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"45\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"79\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"113\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"147\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"181\" width=\"30\" height=\"16\"/></g><text x=\"265\" y=\"25\" text-anchor=\"middle\">Row 1</text><text x=\"185\" y=\"40\" text-anchor=\"middle\">Row 2</text><line x1=\"200\" y1=\"121\" x2=\"250\" y2=\"121\" stroke=\"#6fbf73\" stroke-dasharray=\"3 2\"/><text x=\"225\" y=\"117\" text-anchor=\"middle\" fill=\"#6fbf73\">~9 m</text><line x1=\"284\" y1=\"44\" x2=\"284\" y2=\"62\" stroke=\"#6fbf73\"/><text x=\"287\" y=\"58\" fill=\"#6fbf73\">6–8 m</text><path d=\"M310 121 L205 121\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\" fill=\"none\"/><text x=\"165\" y=\"135\" text-anchor=\"end\" fill=\"#6fbf73\">each house behind a GAP</text><circle cx=\"330\" cy=\"200\" r=\"7\" fill=\"none\" stroke=\"#5b9bd5\"/><text x=\"330\" y=\"203\" text-anchor=\"middle\" fill=\"#5b9bd5\">W</text><text x=\"330\" y=\"188\" text-anchor=\"middle\" fill=\"#5b9bd5\">well (high)</text><rect x=\"40\" y=\"150\" width=\"50\" height=\"22\" fill=\"none\" stroke=\"#ecebe4\" stroke-dasharray=\"3 2\"/><text x=\"65\" y=\"164\" text-anchor=\"middle\">wash-house</text><text x=\"65\" y=\"185\" text-anchor=\"middle\">septic ≥30 m, low side</text><text x=\"20\" y=\"40\">5H ≈ 17.5 m to the</text><text x=\"20\" y=\"52\">house directly upwind</text></svg>",
+ "videos": [
+  {
+   "t": "¿Cómo funciona la VENTILACIÓN CRUZADA? (Cómo conseguirla, ventajas y desventajas)",
+   "u": "https://www.youtube.com/watch?v=V7kMqFlrySU"
+  },
+  {
+   "t": "Ventilação Natural: Conceitos e Funções — Arquitetura UFSC",
+   "u": "https://www.youtube.com/watch?v=mghaDfRtzaE"
+  },
+  {
+   "t": "Flow visualisation around buildings (in English)",
+   "u": "https://www.youtube.com/watch?v=lJ-cBPONIl4"
+  }
+ ],
+ "refs": [
+  {
+   "t": "MIL-HDBK-1011/2 Cooling Buildings by Natural Ventilation, §4.2.2.2 Obstructions (in UFC 3-440-06N)",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060039.htm"
+  },
+  {
+   "t": "UN-Habitat, Sustainable Building Designs, Journal of Affordable Housing No. 4 (2014), site planning pp. 6–7, 10–12",
+   "u": "https://unhabitat.org/sites/default/files/2020/06/gh055e.pdf"
+  },
+  {
+   "t": "MCC (2018), Guidance on accommodation and welfare for staff and labor (from IFC/EBRD Workers' accommodation 2009)",
+   "u": "https://www.mcc.gov/resources/doc/guidance-accommodation-welfare-staff-and-labor"
+  }
+ ],
+ "crew_es": [
+  "Primero sacamos el nivel del terreno con manguera: dónde está lo alto y dónde lo bajo.",
+  "El pozo va en lo alto. Desde el pozo medimos 20 m y 30 m: ahí adentro no va ninguna fosa ni drenaje.",
+  "Ponemos una cinta en un palo de 3 m y miramos de dónde viene el viento varios días.",
+  "Primera fila de casas atravesada al viento. Entre casa y casa dejamos 6 a 8 m libres.",
+  "Segunda fila a unos 9 m detrás, cada casa en el hueco de la primera fila, no detrás de una casa.",
+  "Lavaderos y fosas van abajo y del lado donde se va el viento.",
+  "Todo se marca con estacas y cuerda antes de excavar. Nadie excava hasta que el patrón revise."
+ ],
+ "materials": [
+  {
+   "name": "Stakes + nylon string + flagging tape",
+   "cost": "~C$500 for a 10-house layout (estimate)",
+   "life": "One season",
+   "use": "Staking the whole village before footings"
+  },
+  {
+   "name": "PVC pressure pipe ½–¾\" (water main + laterals)",
+   "cost": "~150–200 m for 10 houses; local price not found (estimate)",
+   "life": "25+ years buried, out of sun (estimate)",
+   "use": "One well/tank to every house"
+  },
+  {
+   "name": "Gravel for paths (piedra triturada)",
+   "cost": "~0.1 m³ per m² at 10 cm (own math); price in COSTS.md",
+   "life": "Decades with top-ups",
+   "use": "Lit, draining paths between rows and to the wash-house"
+  },
+  {
+   "name": "High-canopy shade trees (mango, guanacaste, almendro)",
+   "cost": "Seedlings cheap; time is the cost (estimate)",
+   "life": "50+ years (estimate)",
+   "use": "Sun sides (N/S/W) of rows — never as a dense upwind hedge"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1632/163289.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1632/163287.jpg.htm",
+   "author": "NASA Astronauts (ISS Expedition 23)",
+   "license": "Public domain (NASA, US Government work)",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "caption": "Managua from the International Space Station, 2010 (file 'Managua, Nicaragua.JPG'): from above, a town is a pattern of roofs and gaps — the gaps are where the wind gets in."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300225.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184968.jpg.htm",
+   "author": "H Dragon",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "León, Nicaragua (file 'León, Nicaragua 2.jpg'): roof touching roof. The old city cools itself through courtyards; a worker village with no courtyards needs the gaps between houses instead."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3246/324614.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3246/324613.jpg.htm",
+   "author": "Dedon Johashen",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "Thatched-roof houses in Guyana (file 'Thatched roof houses in Guyana-.jpg'): the loose, scattered village UN-Habitat recommends for hot-humid places — every house in its own breeze."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3002/300223.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1849/184956.jpg.htm",
+   "author": "Neil Palmer (CIAT)",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "A Nicaraguan farmer with a stored-rainwater pilot project (file 'Farmer, Nicaragua.jpg'): water is the first line on the village plan — the well or tank goes on the high ground, before any house."
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_caymanian_home_east_end.jpg?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_caymanian_home_east_end.jpg",
+   "author": "Lhb1239",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A traditional Caymanian home (file 'Traditional caymanian home east end.jpg'): a small, raised, free-standing Caribbean house with space all around — the unit your staggered rows are made of."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "¿Cómo funciona la VENTILACIÓN CRUZADA? (Cómo conseguirla, ventajas y desventajas)",
+   "u": "https://www.youtube.com/watch?v=V7kMqFlrySU"
+  },
+  {
+   "t": "Ventilação Natural: Conceitos e Funções — Arquitetura UFSC",
+   "u": "https://www.youtube.com/watch?v=mghaDfRtzaE"
+  },
+  {
+   "t": "Flow visualisation around buildings (in English)",
+   "u": "https://www.youtube.com/watch?v=lJ-cBPONIl4"
+  },
+  {
+   "t": "Cómo REPLANTEAR una CASA paso a paso",
+   "u": "https://www.youtube.com/watch?v=9oQ1Ejc-_Ks"
+  },
+  {
+   "t": "Cómo sacar escuadras de muros en obra, sin aparatos, método 3-4-5",
+   "u": "https://www.youtube.com/watch?v=nq-nZwD3dfM"
+  }
+ ],
+ "sources": [
+  {
+   "t": "MIL-HDBK-1011/2 Cooling Buildings by Natural Ventilation, §4.2.2.2 Obstructions (in UFC 3-440-06N)",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060039.htm"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 §4.2.2.5 Dimensions of the obstructions",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060041.htm"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 §4.3.2 Windbreaks (wind incidence, recommendations)",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060044.htm"
+  },
+  {
+   "t": "UFC 3-440-06N (2004, inactive) Cooling Buildings by Natural Ventilation — full PDF",
+   "u": "https://www.wbdg.org/FFC/DOD/UFC/INACTIVE/ufc_3_440_06n_2004.pdf"
+  },
+  {
+   "t": "UN-Habitat, Sustainable Building Designs, Journal of Affordable Housing No. 4 (2014), site planning pp. 6–7, 10–12",
+   "u": "https://unhabitat.org/sites/default/files/2020/06/gh055e.pdf"
+  },
+  {
+   "t": "Yang, Muhammad Yazid et al. (2026), CFD of wind-driven ventilation in a terraced house sheltered by adjacent buildings, J. Mech. Eng. Sci. 20(1)",
+   "u": "https://journal.ump.edu.my/index.php/jmes/article/download/12935/3951/58071"
+  },
+  {
+   "t": "Prajongsan, Panyakeow & Silawatanawongse (2026), Optimizing comfort ventilation in tropical townhouses, J. Architecture, Design and Construction 8(3)",
+   "u": "https://so02.tci-thaijo.org/index.php/Jadc/article/download/286732/190391/1356109"
+  },
+  {
+   "t": "MCC (2018), Guidance on accommodation and welfare for staff and labor (from IFC/EBRD Workers' accommodation 2009)",
+   "u": "https://www.mcc.gov/resources/doc/guidance-accommodation-welfare-staff-and-labor"
+  },
+  {
+   "t": "7 CFR Part 1924 Subpart A, Exhibit I — Guidelines for Seasonal Farm Labor Housing (US)",
+   "u": "https://www.law.cornell.edu/cfr/text/7/appendix-Exhibit_I_to_subpart_A_of_part_1924"
+  },
+  {
+   "t": "Nicaragua NTON septic/sanitation setbacks (FAOLEX nic23118, unofficial scan)",
+   "u": "https://faolex.fao.org/docs/pdf/nic23118.pdf"
+  },
+  {
+   "t": "WeatherSpark — Chinandega average weather (wind direction by month)",
+   "u": "https://de.weatherspark.com/y/13640/Durchschnittswetter-in-Chinandega-Nicaragua-das-ganze-Jahr-%C3%BCber"
+  },
+  {
+   "t": "McPherson & Rowntree (1993), Energy conservation potential of urban tree planting (USDA Forest Service)",
+   "u": "https://www.fs.usda.gov/psw/publications/mcpherson/psw_1993_mcpherson002.pdf"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Distribución del lote y forma de la casa",
+   "title": "Diez casas de trabajadores, ni una en la sombra del viento: filas escalonadas, 5 veces la altura hasta la casa de adelante, y el pozo en lo alto",
+   "hook": "Hola Ricardo, detrás de cada casa queda aire muerto hasta 5 veces su altura: con 3.5 m de alto, eso son 17.5 m. Escalona las filas para que cada casa mire a un hueco y no a una pared — 10 casas caben en ~1,600 m² — y pon el pozo en lo alto y las fosas abajo, a más de 30 m.",
+   "segments": [
+    {
+     "title": "Una casa le roba el viento a lo que tiene detrás, hasta 5 veces su altura",
+     "text": "El manual militar de EE.UU. sobre ventilación natural (MIL-HDBK-1011/2, §4.2.2.2) da la regla que decide toda tu aldea de trabajadores:\n• Detrás de un edificio el viento forma un 'rodillo' de aire muerto. Con un espacio libre menor de 1.5H (1.5 × la altura del edificio de adelante) ese rodillo es estable: la casa de atrás queda en aire quieto.\n• Entre 1.5H y 5H el flujo 'oscila' y la ventilación de la casa de atrás es 'esporádica y mucho menos efectiva'.\n• La buena ventilación necesita 'un espacio libre de al menos 5H'.\nTu casa de trabajadores: alero ~2.4 m + subida del techo → H ≈ 3.5 m (estimado). Entonces 1.5H ≈ 5 m y 5H ≈ 17.5 m (cálculo propio).\nLo que cuesta amontonar, medido en modelos: en una fila de casas en Malasia con solo 2 m hasta la fila de atrás, casi toda la sala recibía menos del 5% de la velocidad del viento de afuera; estudios citados ahí encontraron que los edificios alrededor reducen el aire cerca de 30% (Yang et al. 2026). En filas de casas de Bangkok, una calle más angosta que ~1.5 veces la altura hace que el viento pase por encima de los techos; los autores sugieren H:W menor de 1:3.3 (Prajongsan et al. 2026).\nLa lección: diez casas buenas en mala distribución son diez casas calientes."
+    },
+    {
+     "title": "Escalona las filas: cada casa mira a un hueco, no a una pared",
+     "text": "No necesitas 17.5 m de terreno vacío detrás de cada casa. Necesitas 17.5 m hasta la casa que está justo delante en el viento. Escalonar lo logra con ~15% menos terreno (cálculo propio):\n• La fila 1 va de norte a sur, atravesada al viento alisio del este (E ~70% de las horas en enero en Chinandega, WeatherSpark). Casas de 6 m de ancho con huecos de al menos el ancho de la casa — 6 m mínimo, 8 m mejor (estimado).\n• La fila 2 va ~9 m detrás (≈2.6H, cálculo propio), corrida medio paso para que cada casa quede detrás de un HUECO de la fila 1. La fila 2 ya no tiene ninguna casa justo delante. Si agregas una fila 3, queda justo detrás de la fila 1: 9 + 9 + 9 = 27 m libres ≈ 7.7H (cálculo propio) — mucho más que 5H. Ojo: al girar las filas 20–30°, las casas de la fila 2 ven en parte a las de la fila 1 a ~9 m (≈2.6H, dentro de la franja 1.5–5H) — otra razón para huecos de 8 m.\n• Diez casas (2 filas de 5), cada una de 6 × 9 m con corredor: bloque ≈ 60 × 27 m ≈ 1,600 m² (cálculo propio). Las mismas diez alineadas a 5H completo: ≈ 54 × 35.5 m ≈ 1,900 m² (cálculo propio) — más terreno, y cada segunda casa sigue detrás de una pared si el viento gira.\n• Gira las filas 20–30° en diagonal al viento en vez de ponerlas en ángulo recto (regla de calles de ONU-Hábitat para clima cálido húmedo): el viento diagonal entra en más casas.\nMárcalo con cuerda antes de excavar una sola zapata, y mira una cinta en un palo en cada lote en una tarde de viento (dic–mar).",
+     "roi": {
+      "cost": "Estacas, cuerda, cintas ~C$500 + 1 día de 2 trabajadores (estimado)",
+      "result": "Cada casa recibe viento libre; ~15% menos terreno que una cuadrícula recta a 5H (cálculo propio)",
+      "avoid": "Casas de la fila de atrás metidas en el 'rodillo' de aire muerto toda la vida de la casa",
+      "verdict": "Hazlo siempre"
+     }
+    },
+    {
+     "title": "Un punto de agua arriba, una zona sanitaria abajo — y luego mide los cuartos",
+     "text": "Una aldea es primero un sistema de agua y después un grupo de casas. Diez pozos y diez fosas nunca caben con las distancias de Nicaragua (fosa ≥20 m de cualquier fuente de agua, drenaje ≥30 m, fosa ≥2 m de los edificios — NTON, copia no oficial).\nHaz esto:\n• UN pozo perforado o tanque, en el lado ALTO del lote (primero por pendiente y agua subterránea, después por viento — mira la advertencia abajo), con tubería a cada casa (estimado: ~150–200 m de PVC de ½–¾\" para 10 casas).\n• Cada casa tiene su propio inodoro y ducha (dignidad, y nadie camina de noche), todo a un tratamiento en el lado BAJO y a sotavento, a más de 30 m del pozo.\n• Un lavadero techado compartido a sotavento: la regla de EE.UU. para trabajadores agrícolas es 1 lavadora por cada 20 ocupantes (7 CFR 1924 Anexo I).\nDimensiona los cuartos con normas reales de vivienda para trabajadores: IFC/BERD (vía MCC): 4–5.5 m² de piso por persona que duerme, techo ≥2.10 m, 1 m entre camas, ventanas 5–10% del piso, inodoros/duchas 1 por cada 6–15 personas, agua 80–180 L por persona por día. Regla de EE.UU.: 400 pies² (~37 m²) para 4 personas + 60 pies² (~5.6 m²) por persona extra (conversión propia). → Una familia de 5 necesita ~43 m²: una casa de 40–50 m² (tamaño meta de la Semana 10) está justo en la norma.\nCuenta del agua: 10 casas × 5 personas × 80 L = 4,000 L/día mínimo (cálculo propio) → eso dimensiona la bomba y el tanque.",
+     "roi": {
+      "cost": "Plan de agua + saneamiento con ingeniero + tubería: ~US$1,500–4,000 para 10 casas (estimado, pide cotizaciones)",
+      "result": "Una sola fuente de agua limpia para 50 personas; casas del tamaño de la norma internacional",
+      "avoid": "Pozos contaminados por las fosas vecinas; 10 drenajes que fallan; cuartos apretados",
+      "verdict": "Vale la pena"
+     }
+    },
+    {
+     "title": "Dar es Salaam y Bangkok: aldeas sueltas, calles en diagonal, sin barreras de viento",
+     "text": "Las reglas de ONU-Hábitat para clima cálido húmedo (Journal of Affordable Housing n.º 4, caso Dar es Salaam): 'los edificios están dispersos, la vegetación se acomoda para dar máxima sombra sin estorbar la ventilación natural'; 'se prefieren patrones urbanos sueltos'; calles orientadas 20–30° en diagonal al viento de verano; y 'cuando la prioridad es enfriar, hay que evitar las barreras de viento'. Árboles altos dan sombra a las fachadas norte y sur mientras el aire pasa por debajo.\nEl manual militar explica por qué los setos hacen daño: una barrera protege del viento el área de 1.5 a 5 veces su altura detrás de ella (§4.3.2). Eso sirve en una finca fría, y es justo lo que no quieres delante de una casa de trabajadores en una tarde de calor.\nEl estudio de Bangkok de 2026 agrega la regla del cuarto: cuartos con ventilación cruzada de 7–8 m de fondo todavía llegaron a 0.3–0.9 m/s; salas con ventanas de un solo lado recibían aire solo 1.5–2 m adentro. La distribución de la aldea da el viento; el plano de la casa tiene que dejarlo pasar.\nCopia esto: mango, guanacaste o almendro de copa alta en los lados del sol; nada denso y bajo en el borde este (de donde viene el viento)."
+    },
+    {
+     "title": "The Skeptic: el viento ubica las casas — el AGUA ubica el pozo",
+     "text": "El punto más fuerte de The Skeptic: 'Los olores siguen al viento, pero las aguas negras siguen al agua.' En La Cruz el suelo se mantiene empapado y se inunda; una fosa a 20 m de un pozo perfectamente 'a barlovento' igual lo puede contaminar si el pozo está más abajo. Los drenajes muchas veces no funcionan en suelo saturado. En Aposentillo, un pozo cerca de la playa bombeado fuerte puede jalar agua salada.\nSegundo punto: el 70% de viento del este es un dato de enero (verano); en invierno el viento se debilita y cambia, y en la playa entra una brisa de mar por la tarde del oeste/suroeste (sin medir). Entonces:\n• Pozo: en lo más alto, arriba de cada fosa y drenaje — contrata un perforador y pregunta la profundidad del agua al FINAL del invierno.\n• Lavadero y tratamiento: abajo Y a sotavento; si las dos cosas no coinciden, manda el agua.\n• No confíes de más en la separación: ventanas cruzadas, ventilas de alero y cumbrera y el techo claro (Semana 4) siguen haciendo la mayor parte del enfriamiento.\n• Ilumina los caminos y deja la casa más lejana a poca distancia del lavadero — la gente hace sus propios caminos y cerca sus propios patios; traza los caminos primero."
+    }
+   ],
+   "tiers": {
+    "cheap": "Una sola fila de casas atravesada al viento del este, huecos de 6 m, marcada con cuerda en el sitio; pozo compartido y un lavadero; cada casa con su inodoro a una zona de tratamiento compartida abajo. El mejor aire de todos si el lote es largo de norte a sur (~114 m para 10 casas, cálculo propio).",
+    "smart": "Dos filas escalonadas (2 × 5) giradas 20–30° al viento, ~9 m entre filas, huecos de 6–8 m; un pozo arriba, con tubería; fosa/tratamiento compartido diseñado por ingeniero a ≥30 m abajo; árboles de copa alta en los lados del sol; caminos de grava iluminados trazados antes que las casas.",
+    "premium": "El plan inteligente + levantamiento topográfico y prueba de percolación/nivel freático por un ingeniero, tanque elevado para presión por gravedad, un corredor comunitario techado al lado de sotavento (lavadero + sombra + espacio para niños) y una semana de registro de viento con cinta/anemómetro en el sitio en las dos estaciones antes de marcar."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Viento alisio del este constante casi todo el verano → las filas escalonadas atravesadas funcionan. Deja la aldea detrás de la línea legal de 50 m (Ley 690, lección 2026-12-29) y cuida el pozo cerca de la playa (agua salada si se bombea fuerte). Ojo con la brisa de mar de la tarde del O/SO: pon lavadero y tratamiento en el lado bajo, no solo al oeste."
+    },
+    "caribbean": {
+     "why": "Más húmedo, viento más débil y variable, riesgo de inundación y suelos saturados. Mantén la distribución suelta y escalonada (el aire vale aún más en calor húmedo), pero que el drenaje y el nivel de inundación decidan las filas: cada casa en lo alto, pisos elevados, zanjas entre filas, y saneamiento diseñado por ingeniero (los drenajes pueden no funcionar — considera montículos elevados o humedal artificial). Huracán: el espacio entre casas también deja volar escombros — amarra cada techo (Semana 4)."
+    }
+   },
+   "safety": "Terremotos: deja al menos 2 m entre casas (estimado) y entre una casa y cualquier fosa (NTON) para que las paredes nunca choquen entre sí, y nunca construyas sobre relleno sin compactar para 'nivelar' una fila. Huracanes (Caribe): las casas separadas reciben todo el viento — que un ingeniero diseñe los amarres del techo (Semana 4) y no siembres árboles altos a menos de su altura adulta de un techo (estimado). Agua: ubica el pozo por pendiente y agua subterránea, no por viento; analiza el agua antes de que la gente la tome. Seguridad de noche: ilumina los caminos al lavadero.",
+   "steps": [
+    "Saca un mapa de pendientes: nivel de manguera + estacas cada 10 m, o un topógrafo. Marca lo alto, lo bajo y las marcas de inundación/marejada (lección de ayer).",
+    "Ubica primero el pozo en lo alto; dibuja círculos de 20 m (fosas) y 30 m (drenaje) alrededor — nada sanitario adentro.",
+    "Registra el viento con una cinta en un palo de 3 m en el lote durante una semana (temporada de viento ~4 dic–27 mar según WeatherSpark).",
+    "Traza la fila 1 atravesada al viento, girada 20–30°: cuerdas, casas de 6 m de ancho, huecos de 6–8 m.",
+    "Traza la fila 2 unos 9 m detrás, cada casa centrada detrás de un hueco de la fila 1. Revisa: hasta la casa justo delante ≥ 5 × 3.5 m = 17.5 m libres.",
+    "Pon lavadero y tratamiento abajo y a sotavento; caminos rectos desde cada puerta; marca los árboles en los lados del sol (no al lado del viento).",
+    "Recorre el trazo con la cuadrilla y dos futuros residentes; ajusta caminos y luego echa la primera zapata."
+   ],
+   "materials": [
+    {
+     "name": "Estacas + cuerda de nylon + cinta de señalizar",
+     "cost": "~C$500 para trazar 10 casas (estimado)",
+     "life": "Una temporada",
+     "use": "Marcar toda la aldea antes de las zapatas"
+    },
+    {
+     "name": "Tubo PVC de presión ½–¾\" (principal + ramales)",
+     "cost": "~150–200 m para 10 casas; precio local no encontrado (estimado)",
+     "life": "25+ años enterrado, lejos del sol (estimado)",
+     "use": "Del pozo/tanque a cada casa"
+    },
+    {
+     "name": "Grava para caminos (piedra triturada)",
+     "cost": "~0.1 m³ por m² a 10 cm (cálculo propio); precio en COSTS.md",
+     "life": "Décadas, reponiendo",
+     "use": "Caminos iluminados que drenan, entre filas y al lavadero"
+    },
+    {
+     "name": "Árboles de sombra de copa alta (mango, guanacaste, almendro)",
+     "cost": "Plantas baratas; el costo es el tiempo (estimado)",
+     "life": "50+ años (estimado)",
+     "use": "Lados del sol (N/S/O) de las filas — nunca como seto denso al lado del viento"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Managua desde la Estación Espacial Internacional, 2010 (archivo 'Managua, Nicaragua.JPG'): desde arriba, un pueblo es un patrón de techos y huecos — los huecos son por donde entra el viento."
+    },
+    {
+     "caption": "León, Nicaragua (archivo 'León, Nicaragua 2.jpg'): techo pegado a techo. La ciudad vieja se enfría con patios; una aldea de trabajadores sin patios necesita los huecos entre casas."
+    },
+    {
+     "caption": "Casas con techo de paja en Guyana (archivo 'Thatched roof houses in Guyana-.jpg'): la aldea suelta y dispersa que recomienda ONU-Hábitat para clima cálido húmedo — cada casa con su propia brisa."
+    },
+    {
+     "caption": "Un agricultor nicaragüense con un proyecto piloto de agua de lluvia almacenada (archivo 'Farmer, Nicaragua.jpg'): el agua es la primera línea del plano — el pozo o tanque va en lo alto, antes de cualquier casa."
+    },
+    {
+     "caption": "Una casa tradicional de las Islas Caimán (archivo 'Traditional caymanian home east end.jpg'): una casa caribeña pequeña, elevada y suelta, con espacio alrededor — la pieza con la que se arman tus filas escalonadas."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "¿Cómo funciona la VENTILACIÓN CRUZADA? (Cómo conseguirla, ventajas y desventajas)"
+    },
+    {
+     "t": "Ventilación natural: conceptos y funciones — Arquitectura UFSC (en portugués)"
+    },
+    {
+     "t": "Visualización del flujo alrededor de edificios (en inglés)"
+    },
+    {
+     "t": "Cómo REPLANTEAR una CASA paso a paso"
+    },
+    {
+     "t": "Cómo sacar escuadras de muros en obra, sin aparatos, método 3-4-5"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Aldea de trabajadores: filas escalonadas al viento</text><g stroke=\"#d9774a\" stroke-width=\"1.5\" fill=\"none\"><path d=\"M340 70 L310 70 M316 66 L310 70 L316 74\"/><path d=\"M340 110 L310 110 M316 106 L310 110 L316 114\"/><path d=\"M340 160 L310 160 M316 156 L310 160 L316 164\"/></g><text x=\"325\" y=\"50\" text-anchor=\"middle\" fill=\"#d9774a\">viento E</text><g fill=\"#3a3a36\" stroke=\"#ecebe4\"><rect x=\"250\" y=\"28\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"62\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"96\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"130\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"164\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"45\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"79\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"113\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"147\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"181\" width=\"30\" height=\"16\"/></g><text x=\"265\" y=\"25\" text-anchor=\"middle\">Fila 1</text><text x=\"185\" y=\"40\" text-anchor=\"middle\">Fila 2</text><line x1=\"200\" y1=\"121\" x2=\"250\" y2=\"121\" stroke=\"#6fbf73\" stroke-dasharray=\"3 2\"/><text x=\"225\" y=\"117\" text-anchor=\"middle\" fill=\"#6fbf73\">~9 m</text><line x1=\"284\" y1=\"44\" x2=\"284\" y2=\"62\" stroke=\"#6fbf73\"/><text x=\"287\" y=\"58\" fill=\"#6fbf73\">6–8 m</text><path d=\"M310 121 L205 121\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\" fill=\"none\"/><text x=\"165\" y=\"135\" text-anchor=\"end\" fill=\"#6fbf73\">cada casa detrás de un HUECO</text><circle cx=\"330\" cy=\"200\" r=\"7\" fill=\"none\" stroke=\"#5b9bd5\"/><text x=\"330\" y=\"203\" text-anchor=\"middle\" fill=\"#5b9bd5\">W</text><text x=\"330\" y=\"188\" text-anchor=\"middle\" fill=\"#5b9bd5\">pozo (alto)</text><rect x=\"40\" y=\"150\" width=\"50\" height=\"22\" fill=\"none\" stroke=\"#ecebe4\" stroke-dasharray=\"3 2\"/><text x=\"65\" y=\"164\" text-anchor=\"middle\">lavaderos</text><text x=\"65\" y=\"185\" text-anchor=\"middle\">fosa ≥30 m, lado bajo</text><text x=\"20\" y=\"40\">5H ≈ 17.5 m a la casa</text><text x=\"20\" y=\"52\">que está justo delante</text></svg>"
+  },
+  "pt": {
+   "theme": "Implantação no lote e forma da casa",
+   "title": "Dez casas de trabalhadores, nenhuma na sombra do vento: fileiras escalonadas, 5 vezes a altura até a casa da frente, e o poço no alto",
+   "hook": "Oi Ricardo, atrás de cada casa fica ar parado por até 5 vezes a sua altura: com 3,5 m de altura, são 17,5 m. Escalone as fileiras para que cada casa olhe para um vão e não para uma parede — 10 casas cabem em ~1.600 m² — e ponha o poço no alto e as fossas embaixo, a mais de 30 m.",
+   "segments": [
+    {
+     "title": "Uma casa rouba o vento do que está atrás dela, por até 5 vezes a sua altura",
+     "text": "O manual militar dos EUA sobre ventilação natural (MIL-HDBK-1011/2, §4.2.2.2) dá a regra que decide toda a sua vila de trabalhadores:\n• Atrás de um edifício o vento forma um 'rolo' de ar parado. Com espaço livre menor que 1,5H (1,5 × a altura do edifício da frente) esse rolo é estável: a casa de trás fica em ar parado.\n• Entre 1,5H e 5H o fluxo 'oscila' e a ventilação da casa de trás é 'esporádica e muito menos eficaz'.\n• Boa ventilação exige 'um espaço livre de pelo menos 5H'.\nSua casa de trabalhadores: beiral ~2,4 m + subida do telhado → H ≈ 3,5 m (estimativa). Então 1,5H ≈ 5 m e 5H ≈ 17,5 m (cálculo próprio).\nO custo de amontoar, medido em modelos: numa fileira de casas na Malásia com só 2 m até a fileira de trás, quase toda a sala recebia menos de 5% da velocidade do vento externo; estudos citados ali acharam que os edifícios ao redor reduzem o fluxo em cerca de 30% (Yang et al. 2026). Em fileiras de sobrados de Bangkok, uma rua mais estreita que ~1,5 vez a altura faz o vento passar por cima dos telhados; os autores sugerem H:W abaixo de 1:3,3 (Prajongsan et al. 2026).\nA lição: dez casas boas num mau arranjo viram dez casas quentes."
+    },
+    {
+     "title": "Escalone as fileiras: cada casa olha para um vão, não para uma parede",
+     "text": "Você não precisa de 17,5 m de terreno vazio atrás de cada casa. Precisa de 17,5 m até a casa que está logo à frente no vento. Escalonar resolve isso com ~15% menos terreno (cálculo próprio):\n• A fileira 1 corre de norte a sul, atravessada ao vento alísio de leste (L ~70% das horas em janeiro em Chinandega, WeatherSpark). Casas de 6 m de largura com vãos de pelo menos a largura da casa — 6 m no mínimo, 8 m melhor (estimativa).\n• A fileira 2 fica ~9 m atrás (≈2,6H, cálculo próprio), deslocada meio passo para que cada casa fique atrás de um VÃO da fileira 1. A fileira 2 agora não tem nenhuma casa logo à frente. Se você acrescentar uma fileira 3, ela fica logo atrás da fileira 1: 9 + 9 + 9 = 27 m livres ≈ 7,7H (cálculo próprio) — bem além de 5H. Atenção: ao girar as fileiras 20–30°, as casas da fileira 2 veem em parte as da fileira 1 a ~9 m (≈2,6H, dentro da faixa 1,5–5H) — mais um motivo para vãos de 8 m.\n• Dez casas (2 fileiras de 5), cada uma de 6 × 9 m com varanda: bloco ≈ 60 × 27 m ≈ 1.600 m² (cálculo próprio). As mesmas dez alinhadas a 5H completo: ≈ 54 × 35,5 m ≈ 1.900 m² (cálculo próprio) — mais terreno, e cada segunda casa continua atrás de uma parede se o vento virar.\n• Gire as fileiras 20–30° em diagonal ao vento em vez de em ângulo reto (regra de ruas da ONU-Habitat para clima quente-úmido): o vento oblíquo entra em mais casas.\nMarque tudo com linha antes de escavar uma única sapata, e observe uma fita num pau em cada lote numa tarde de vento (dez–mar).",
+     "roi": {
+      "cost": "Estacas, linha, fitas ~C$500 + 1 dia de 2 trabalhadores (estimativa)",
+      "result": "Cada casa recebe vento livre; ~15% menos terreno que uma grade reta a 5H (cálculo próprio)",
+      "avoid": "Casas da fileira de trás presas no 'rolo' de ar parado por toda a vida da casa",
+      "verdict": "Sempre faça"
+     }
+    },
+    {
+     "title": "Um ponto de água no alto, uma zona sanitária embaixo — e depois meça os quartos",
+     "text": "Uma vila é primeiro um sistema de água e depois um conjunto de casas. Dez poços e dez fossas nunca cabem nos afastamentos da Nicarágua (fossa ≥20 m de qualquer fonte de água, campo de infiltração ≥30 m, fossa ≥2 m dos edifícios — NTON, cópia não oficial).\nFaça assim:\n• UM poço perfurado ou tanque, no lado ALTO do lote (primeiro por declive e água subterrânea, depois por vento — veja o alerta abaixo), com tubulação até cada casa (estimativa: ~150–200 m de PVC de ½–¾\" para 10 casas).\n• Cada casa tem seu próprio vaso e chuveiro (dignidade, e ninguém anda à noite), tudo para um tratamento no lado BAIXO e a sotavento, a mais de 30 m do poço.\n• Uma lavanderia coberta compartilhada a sotavento: a regra dos EUA para trabalhadores rurais é 1 lavadora por 20 ocupantes (7 CFR 1924 Anexo I).\nDimensione os quartos com normas reais de alojamento de trabalhadores: IFC/BERD (via MCC): 4–5,5 m² de piso por pessoa que dorme, pé-direito ≥2,10 m, 1 m entre camas, janelas 5–10% do piso, vasos/chuveiros 1 para cada 6–15 pessoas, água 80–180 L por pessoa por dia. Regra dos EUA: 400 pés² (~37 m²) para 4 pessoas + 60 pés² (~5,6 m²) por pessoa extra (conversão própria). → Uma família de 5 precisa de ~43 m²: uma casa de 40–50 m² (tamanho-alvo da Semana 10) está bem na norma.\nConta da água: 10 casas × 5 pessoas × 80 L = 4.000 L/dia no mínimo (cálculo próprio) → isso dimensiona a bomba e o tanque.",
+     "roi": {
+      "cost": "Projeto de água + saneamento com engenheiro + tubulação: ~US$1.500–4.000 para 10 casas (estimativa, peça orçamentos)",
+      "result": "Uma única fonte de água limpa para 50 pessoas; casas do tamanho da norma internacional",
+      "avoid": "Poços contaminados pelas fossas vizinhas; 10 campos de infiltração falhando; quartos apertados",
+      "verdict": "Vale a pena"
+     }
+    },
+    {
+     "title": "Dar es Salaam e Bangkok: vilas soltas, ruas em diagonal, sem quebra-ventos",
+     "text": "As regras da ONU-Habitat para clima quente-úmido (Journal of Affordable Housing n.º 4, caso Dar es Salaam): 'os edifícios são dispersos, a vegetação é arranjada para dar o máximo de sombra sem atrapalhar a ventilação natural'; 'padrões urbanos soltos devem ser preferidos'; ruas orientadas 20–30° em diagonal ao vento de verão; e 'quando a prioridade é resfriar, quebra-ventos devem ser evitados'. Árvores altas sombreiam as fachadas norte e sul enquanto o ar passa por baixo.\nO manual militar explica por que as cercas vivas atrapalham: um quebra-vento abriga a área de 1,5 a 5 vezes a sua altura atrás dele (§4.3.2). Isso serve numa fazenda fria, e é exatamente o que você não quer na frente de uma casa de trabalhadores numa tarde quente.\nO estudo de Bangkok de 2026 acrescenta a regra do cômodo: cômodos com ventilação cruzada de 7–8 m de profundidade ainda chegaram a 0,3–0,9 m/s; salas com janela de um lado só recebiam ar apenas 1,5–2 m para dentro. O arranjo da vila traz o vento; a planta da casa tem que deixá-lo passar.\nCopie isto: mangueira, guanacaste ou amendoeira de copa alta nos lados do sol; nada denso e baixo na borda leste (de onde vem o vento)."
+    },
+    {
+     "title": "The Skeptic: o vento posiciona as casas — a ÁGUA posiciona o poço",
+     "text": "O ponto mais forte do The Skeptic: 'Os cheiros seguem o vento, mas o esgoto segue a água.' Em La Cruz o solo fica encharcado e alaga; uma fossa a 20 m de um poço perfeitamente 'a barlavento' ainda pode contaminá-lo se o poço estiver mais baixo. Campos de infiltração muitas vezes não funcionam em solo saturado. Em Aposentillo, um poço perto da praia bombeado forte pode puxar água salgada.\nSegundo ponto: os 70% de vento leste são um dado de janeiro (estação seca); na estação chuvosa o vento enfraquece e muda, e na praia entra uma brisa marinha à tarde de oeste/sudoeste (não medida). Então:\n• Poço: no ponto mais alto, acima de cada fossa e campo — contrate um perfurador e pergunte a profundidade da água no FIM da estação chuvosa.\n• Lavanderia e tratamento: embaixo E a sotavento; se os dois não coincidirem, a água manda.\n• Não confie demais no espaçamento: janelas cruzadas, ventilação de beiral e cumeeira e o telhado claro (Semana 4) ainda fazem a maior parte do resfriamento.\n• Ilumine os caminhos e deixe a casa mais distante a pouca distância da lavanderia — as pessoas abrem seus próprios caminhos e cercam seus próprios quintais; trace os caminhos primeiro."
+    }
+   ],
+   "tiers": {
+    "cheap": "Uma única fileira de casas atravessada ao vento leste, vãos de 6 m, marcada com linha no local; poço compartilhado e uma lavanderia; cada casa com seu vaso para uma área de tratamento compartilhada embaixo. O melhor ar de todos se o lote for comprido de norte a sul (~114 m para 10 casas, cálculo próprio).",
+    "smart": "Duas fileiras escalonadas (2 × 5) giradas 20–30° ao vento, ~9 m entre fileiras, vãos de 6–8 m; um poço no alto, com tubulação; fossa/tratamento compartilhado projetado por engenheiro a ≥30 m abaixo; árvores de copa alta nos lados do sol; caminhos de brita iluminados traçados antes das casas.",
+    "premium": "O plano inteligente + levantamento topográfico e teste de percolação/lençol freático por engenheiro, caixa d'água elevada para pressão por gravidade, uma varanda comunitária coberta no lado de sotavento (lavanderia + sombra + espaço para crianças) e uma semana de registro de vento com fita/anemômetro no local nas duas estações antes de marcar."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Vento alísio de leste constante quase toda a estação seca → fileiras escalonadas atravessadas funcionam. Mantenha a vila atrás da linha legal de 50 m (Ley 690, lição 2026-12-29) e cuide do poço perto da praia (água salgada se bombeado forte). Atenção à brisa marinha da tarde de O/SO: ponha lavanderia e tratamento no lado baixo, não só a oeste."
+    },
+    "caribbean": {
+     "why": "Mais úmido, vento mais fraco e variável, risco de enchente e solos saturados. Mantenha o arranjo solto e escalonado (o ar vale ainda mais no calor úmido), mas deixe a drenagem e o nível de cheia decidirem as fileiras: cada casa no alto, pisos elevados, valas entre fileiras, e saneamento projetado por engenheiro (campos de infiltração podem não funcionar — considere montes elevados ou wetland construído). Furacão: o espaço entre casas também deixa os destroços voarem — amarre cada telhado (Semana 4)."
+    }
+   },
+   "safety": "Terremotos: deixe pelo menos 2 m entre casas (estimativa) e entre uma casa e qualquer fossa (NTON) para que as paredes nunca se choquem, e nunca construa sobre aterro não compactado para 'nivelar' uma fileira. Furacões (Caribe): casas afastadas recebem todo o vento — um engenheiro deve projetar as amarrações do telhado (Semana 4) e não plante árvores altas a menos da sua altura adulta de um telhado (estimativa). Água: posicione o poço por declive e água subterrânea, não por vento; analise a água antes de as pessoas beberem. Segurança à noite: ilumine os caminhos até a lavanderia.",
+   "steps": [
+    "Faça um mapa de declives: nível de mangueira + estacas a cada 10 m, ou um topógrafo. Marque o alto, o baixo e as marcas de cheia/ressaca (lição de ontem).",
+    "Posicione primeiro o poço no alto; desenhe círculos de 20 m (fossas) e 30 m (infiltração) ao redor — nada sanitário dentro.",
+    "Registre o vento com uma fita num pau de 3 m no lote durante uma semana (estação de vento ~4 dez–27 mar segundo WeatherSpark).",
+    "Trace a fileira 1 atravessada ao vento, girada 20–30°: linhas, casas de 6 m de largura, vãos de 6–8 m.",
+    "Trace a fileira 2 uns 9 m atrás, cada casa centrada atrás de um vão da fileira 1. Confira: até a casa logo à frente ≥ 5 × 3,5 m = 17,5 m livres.",
+    "Ponha lavanderia e tratamento embaixo e a sotavento; caminhos retos desde cada porta; marque as árvores nos lados do sol (não do lado do vento).",
+    "Percorra o traçado com a equipe e dois futuros moradores; ajuste os caminhos e só então concrete a primeira sapata."
+   ],
+   "materials": [
+    {
+     "name": "Estacas + linha de náilon + fita de sinalização",
+     "cost": "~C$500 para traçar 10 casas (estimativa)",
+     "life": "Uma temporada",
+     "use": "Marcar toda a vila antes das sapatas"
+    },
+    {
+     "name": "Tubo PVC de pressão ½–¾\" (rede principal + ramais)",
+     "cost": "~150–200 m para 10 casas; preço local não encontrado (estimativa)",
+     "life": "25+ anos enterrado, longe do sol (estimativa)",
+     "use": "Do poço/tanque a cada casa"
+    },
+    {
+     "name": "Brita para caminhos (pedra britada)",
+     "cost": "~0,1 m³ por m² a 10 cm (cálculo próprio); preço em COSTS.md",
+     "life": "Décadas, repondo",
+     "use": "Caminhos iluminados que drenam, entre fileiras e até a lavanderia"
+    },
+    {
+     "name": "Árvores de sombra de copa alta (mangueira, guanacaste, amendoeira)",
+     "cost": "Mudas baratas; o custo é o tempo (estimativa)",
+     "life": "50+ anos (estimativa)",
+     "use": "Lados do sol (N/S/O) das fileiras — nunca como cerca viva densa do lado do vento"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Manágua vista da Estação Espacial Internacional, 2010 (arquivo 'Managua, Nicaragua.JPG'): de cima, uma cidade é um padrão de telhados e vãos — os vãos são por onde entra o vento."
+    },
+    {
+     "caption": "León, Nicarágua (arquivo 'León, Nicaragua 2.jpg'): telhado colado em telhado. A cidade antiga se resfria pelos pátios; uma vila de trabalhadores sem pátios precisa dos vãos entre as casas."
+    },
+    {
+     "caption": "Casas de telhado de palha na Guiana (arquivo 'Thatched roof houses in Guyana-.jpg'): a vila solta e dispersa que a ONU-Habitat recomenda para clima quente-úmido — cada casa com sua própria brisa."
+    },
+    {
+     "caption": "Um agricultor nicaraguense com um projeto-piloto de água de chuva armazenada (arquivo 'Farmer, Nicaragua.jpg'): a água é a primeira linha da planta — o poço ou tanque vai no alto, antes de qualquer casa."
+    },
+    {
+     "caption": "Uma casa tradicional das Ilhas Cayman (arquivo 'Traditional caymanian home east end.jpg'): uma casa caribenha pequena, elevada e solta, com espaço ao redor — a peça com que se montam suas fileiras escalonadas."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Como funciona a VENTILAÇÃO CRUZADA? (em espanhol)"
+    },
+    {
+     "t": "Ventilação Natural: Conceitos e Funções — Arquitetura UFSC"
+    },
+    {
+     "t": "Visualização do fluxo ao redor de edifícios (em inglês)"
+    },
+    {
+     "t": "Como fazer a locação (gabarito) de uma CASA passo a passo (em espanhol)"
+    },
+    {
+     "t": "Como tirar o esquadro das paredes na obra, sem aparelhos, método 3-4-5 (em espanhol)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#ecebe4\"><text x=\"180\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\">Vila de trabalhadores: fileiras escalonadas ao vento</text><g stroke=\"#d9774a\" stroke-width=\"1.5\" fill=\"none\"><path d=\"M340 70 L310 70 M316 66 L310 70 L316 74\"/><path d=\"M340 110 L310 110 M316 106 L310 110 L316 114\"/><path d=\"M340 160 L310 160 M316 156 L310 160 L316 164\"/></g><text x=\"325\" y=\"50\" text-anchor=\"middle\" fill=\"#d9774a\">vento L</text><g fill=\"#3a3a36\" stroke=\"#ecebe4\"><rect x=\"250\" y=\"28\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"62\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"96\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"130\" width=\"30\" height=\"16\"/><rect x=\"250\" y=\"164\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"45\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"79\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"113\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"147\" width=\"30\" height=\"16\"/><rect x=\"170\" y=\"181\" width=\"30\" height=\"16\"/></g><text x=\"265\" y=\"25\" text-anchor=\"middle\">Fileira 1</text><text x=\"185\" y=\"40\" text-anchor=\"middle\">Fileira 2</text><line x1=\"200\" y1=\"121\" x2=\"250\" y2=\"121\" stroke=\"#6fbf73\" stroke-dasharray=\"3 2\"/><text x=\"225\" y=\"117\" text-anchor=\"middle\" fill=\"#6fbf73\">~9 m</text><line x1=\"284\" y1=\"44\" x2=\"284\" y2=\"62\" stroke=\"#6fbf73\"/><text x=\"287\" y=\"58\" fill=\"#6fbf73\">6–8 m</text><path d=\"M310 121 L205 121\" stroke=\"#d9774a\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\" fill=\"none\"/><text x=\"165\" y=\"135\" text-anchor=\"end\" fill=\"#6fbf73\">cada casa atrás de um VÃO</text><circle cx=\"330\" cy=\"200\" r=\"7\" fill=\"none\" stroke=\"#5b9bd5\"/><text x=\"330\" y=\"203\" text-anchor=\"middle\" fill=\"#5b9bd5\">W</text><text x=\"330\" y=\"188\" text-anchor=\"middle\" fill=\"#5b9bd5\">poço (alto)</text><rect x=\"40\" y=\"150\" width=\"50\" height=\"22\" fill=\"none\" stroke=\"#ecebe4\" stroke-dasharray=\"3 2\"/><text x=\"65\" y=\"164\" text-anchor=\"middle\">lavanderia</text><text x=\"65\" y=\"185\" text-anchor=\"middle\">fossa ≥30 m, lado baixo</text><text x=\"20\" y=\"40\">5H ≈ 17,5 m até a casa</text><text x=\"20\" y=\"52\">logo a barlavento</text></svg>"
+  }
+ },
+ "prep": [
+  {
+   "topic": "Week-5 weekly (2027-01-01)",
+   "why": "Friday weekly merges 2026-12-25…30",
+   "found": "Add today's village link at the END of the chain (after honest form): 5H ≈ 17.5 m to the house directly upwind, <1.5H dead roller, stagger rows behind gaps (27 m ≈ 7.7H), rows 20–30° oblique, one well uphill + 20/30 m circles, IFC 4–5.5 m²/sleeper, 1 toilet/6–15, 80–180 L/p/d. Quiz numbers: 5H, 1.5H, <5% of outside wind in a 2 m terrace, ~1,600 vs ~1,900 m², 4,000 L/day.",
+   "links": [
+    "https://ufgscriteria.tpub.com/3_440_06/3_440_060039.htm",
+    "https://www.mcc.gov/resources/doc/guidance-accommodation-welfare-staff-and-labor"
+   ]
+  },
+  {
+   "topic": "Week 6 — Master architects",
+   "why": "Week 6 starts after the weekly",
+   "found": "Still unsourced: Laurie Baker rat-trap bond (% brick saved), filler slab; Kéré Gando double roof; Lelé Sarah hospital sheds; Severiano Porto Amazon roofs; open-licence photos of each (Commons mirrors only).",
+   "links": [
+    "https://unhabitat.org/sites/default/files/2020/06/gh055e.pdf"
+   ]
+  },
+  {
+   "topic": "Week 10 — Shared treatment for 10 worker houses",
+   "why": "Today's layout needs a sanitation system the setbacks allow",
+   "found": "Need: constructed wetland / raised mound sizing per person (m²/p), cost per house, which Nicaraguan norm (NTON/ENACAL) governs shared systems, water-table depth at both sites at end of rainy season.",
+   "links": [
+    "https://faolex.fao.org/docs/pdf/nic23118.pdf"
+   ]
+  }
+ ],
+ "inspected": true
+}
