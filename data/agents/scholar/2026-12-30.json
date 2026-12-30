@@ -1,0 +1,745 @@
+{
+ "date": "2026-12-30",
+ "hook": "Hey R, weaning dairy-cross heifers at 4 months instead of 8 used ~490 fewer litres of milk per calf (feed bill R$103 vs 280, 2.7× cheaper) and the heifers still weighed the same at 2 years (355 vs 348 kg, Embrapa Pará). Also: 0.5 kg/day of concentrate to suckling zebu calves in the Colombian dry season gave +175 g/day (570 vs 395), and in Texas a supplement converts best (3.3 kg per extra kg) exactly when the grass runs short.",
+ "prep": [
+  {
+   "topic": "Water (6) — clean trough water vs pond/dugout water: weight gain on pasture (EN), carried over",
+   "why": "Still the thinnest topic and Aposentillo drinks from ponds in the dry season; the Brazilian sources tried today were news pieces citing an unnamed Canadian study (+225 to +790 g/day claims) — find the original trials.",
+   "found": "Candidates found by search (not opened): Manitoba page summarising Lardner 2005 trials; JRM article 9741.",
+   "next": "Keep ADG clean vs pond, L/day, n, years, pump/trough cost.",
+   "sources": [
+    {
+     "t": "Manitoba — providing water on pasture (candidate)",
+     "u": "https://www.manitoba.ca/agriculture/livestock/beef/providing-water-on-pasture.html"
+    },
+    {
+     "t": "JRM 9741 (candidate)",
+     "u": "https://journals.uair.arizona.edu/index.php/jrm/article/viewFile/9741/9353"
+    }
+   ]
+  },
+  {
+   "topic": "Central America (9) — heat stress and milk yield in Costa Rican dairy herds (ES)",
+   "why": "R's dual-purpose cows at Aposentillo face high THI; Costa Rica data is the closest dairy climate.",
+   "found": "Candidates found by search (not opened): UNA repository 'Efecto del estrés calórico sobre la producción del ganado lechero en Costa Rica'; Agronomía Mesoamericana article 11537.",
+   "next": "Keep kg milk lost per THI unit, breed, hours of heat, cost of shade/sprinklers.",
+   "sources": [
+    {
+     "t": "UNA — Efecto del estrés calórico (candidate)",
+     "u": "https://repositorio.una.ac.cr/items/653d44e6-932c-4bb3-9bf3-e58eaabebd8a/full"
+    },
+    {
+     "t": "Agronomía Mesoamericana 11537 (candidate)",
+     "u": "https://revistas.ucr.ac.cr/index.php/ragromeso/article/view/11537/18913"
+    }
+   ]
+  },
+  {
+   "topic": "Brazil – tropical (PT) — rotational grazing for milk: litres/ha and cost per litre (Embrapa)",
+   "why": "Base for R's dairy plan: how many litres per hectare a well-managed tropical pasture gives and at what cost.",
+   "found": "Candidates found by search (not opened): Embrapa 'Pastejo rotativo: viabilidade econômica na produção de leite'; Embrapa Comunicado Técnico 92.",
+   "next": "Keep L/ha/yr, cows/ha, fertilizer, cost per litre vs confinement.",
+   "sources": [
+    {
+     "t": "Embrapa Alice 594768 (candidate)",
+     "u": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/594768/1/Pastejo-rotativo-viabilidade-economica-na-producao-de-leite.pdf"
+    },
+    {
+     "t": "Embrapa COT 92 (candidate)",
+     "u": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098899/1/COT92Manejosistemaintensivo.pdf"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Desaleitamento precoce e convencional de bezerras de origem leiteira no Nordeste Paraense",
+   "authors": "Gonçalves CA, Rodrigues Filho JA, Camarão AP, Dutra S",
+   "year": 2003,
+   "journal": "Embrapa Amazônia Oriental — Boletim de Pesquisa e Desenvolvimento 21 (+ companion conference paper NUR-017 for ADG and prices)",
+   "lang": "pt",
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/406836/1/BoletimPD21AMAZORIENTAL.pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (Amazon, Terra Alta, NE Pará)",
+   "climate": "tropical humid",
+   "topic": "calf rearing (weaning age)",
+   "finding": "Dairy-cross heifer calves (½–¾ dairy blood), 15 per treatment, 1995–98. Early weaning at 120 days: 3 kg milk + 100 g concentrate (days 8–42), 2 kg + 300 g (43–70), 1 kg + 500 g (71–120). Conventional: 3 kg milk/day to 240 days. Then both 1 kg concentrate/day to 12 months on Marandu pasture. Weight at 24 months 355 vs 348 kg; no deaths. Feed cost R$102.83 vs R$279.60 per calf (2.74× cheaper). Companion paper (Quadro 1): ADG 0–4 months 608 vs 583 g/d (NS), 4–8 months 775 vs 700 g/d (P<0.05); milk R$0.40/L, concentrate R$0.35/kg.",
+   "simple": "Weaning dairy-cross heifers at 4 months instead of 8 used ~490 kg less milk per calf (derived: ~211 vs ~699 kg), cost 2.7× less, and they weighed the same at 2 years (355 vs 348 kg). No deaths.",
+   "analogy": "Like taking the training wheels off earlier: the calf learns to eat grain sooner and the milk goes to the tank.",
+   "chart": {
+    "type": "bars",
+    "title": "Feed cost per heifer to weaning (R$, 1995–98)",
+    "labels": [
+     "Weaned at 120 d",
+     "Weaned at 240 d"
+    ],
+    "values": [
+     102.83,
+     279.6
+    ],
+    "unit": "R$/calf",
+    "highlight": 0,
+    "note": "BPD 21 text/Tabela 2"
+   },
+   "apply": {
+    "finca": "For bucket-fed or high-Holstein calves: drop milk in steps (3 → 2 → 1 kg) and raise concentrate (100 → 300 → 500 g) to wean at 120 days.",
+    "dairy": "~490 kg more milk to sell per heifer ≈ US$196 at ~US$0.40/L (estimate) — milk for the processing plant instead of the calf.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Peña Revuelta 2025 (Coahuila): less milk + starter weaned calves as heavy and cheaper.",
+    "Context: Drescher 2009 (Venezuela) — in dual-purpose cows the calf drinks ~2.8 kg/day; Gyr-type cows need the calf for let-down."
+   ],
+   "quiz": [
+    {
+     "q": "Weight at 24 months, early (120 d) vs conventional (240 d) weaning?",
+     "options": [
+      "355 vs 348 kg",
+      "250 vs 348 kg",
+      "300 vs 400 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much cheaper was early weaning per calf?",
+     "options": [
+      "About 2.7×",
+      "About 10%",
+      "It cost more"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What makes the switch work?",
+     "options": [
+      "Concentrate rising as milk drops",
+      "More milk",
+      "Weaning at 30 days"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Wean dairy-cross heifers at 120 d (stepped milk 3→2→1 kg + concentrate 100→500 g) instead of 240 d on 3 kg milk",
+    "result": "Same weight at 24 months (355 vs 348 kg), ADG 4–8 mo 775 vs 700 g/d, 0 deaths; ~490 kg milk saved per calf (derived)",
+    "cost": "Feed R$102.83 vs 279.60/calf (1995–98); estimate today ~US$196 milk saved per heifer at US$0.40/L minus ~40 kg concentrate (~US$18)",
+    "confidence": "medium-low — 15 per group, one station, bucket-fed calves, tables partly illegible in the PDF; companion paper for ADG"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Best for cows ½ Holstein or more with bucket-fed calves (future dairy herd). Gyr-heavy cows that need the calf for let-down may give less milk if the calf goes early — test first. La Cruz (wet): watch diarrhoea, ticks and tick fever in early-weaned calves."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: in Pará the calves were bucket-fed; R's Gyr-cross cows need the calf for let-down, so weaning early may cut milk or dry the cow off sooner, and the 'saved' 490 kg may never reach the tank. 15 per group is too few for 'no deaths' to mean much.",
+   "transfer": "medium",
+   "trial": "10 cows ≥½ Holstein: wean 5 calves at 4 months, leave 5 on the cow; record each cow's milk sold 2 weeks before and 6 weeks after; weigh calves to 12 months."
+  },
+  {
+   "title": "Efecto de la suplementación con concentrado sobre el desempeño de terneras en pastoreo durante la época seca en trópico bajo",
+   "authors": "Maza AL, Cardona J, Montes D",
+   "year": 2015,
+   "journal": "Revista Colombiana de Ciencia Animal 7(2):179–184",
+   "lang": "es",
+   "url": "https://core.ac.uk/download/230929468.pdf",
+   "open_access": true,
+   "region": "Colombia – Caribbean lowland (Ciénaga de Oro, Córdoba)",
+   "climate": "tropical (dry season Feb–Apr, 13 m a.s.l.)",
+   "topic": "calf rearing & supplementation",
+   "finding": "20 suckling dual-purpose heifer calves (~¾ zebu × ¼ taurus, ~5 months, ~101–105 kg) grazing in the dry season: 10 got a 22% CP commercial concentrate (ramped from 100 g to 0.5 kg/day), 10 got none, for 13 weeks. ADG 570 vs 395 g/day (P≤0.05), total gain 56.4 vs 39.1 kg, final weight 157.6 vs 144.1 kg. Partial budget: supplement COP 35,392/calf, incremental income COP 84,580, benefit:cost 2.4 — but calves were valued at COP 2,200/kg (control) vs 2,500/kg (supplemented) at auction, so part of the return is price, not weight.",
+   "simple": "Half a kilo of concentrate a day for suckling zebu calves in the dry season: +175 g/day (570 vs 395), +17 kg in 13 weeks, from ~45 kg of feed (≈2.6 kg feed per extra kg, derived).",
+   "analogy": "A small lunch box for the calf when the cow's milk and grass both drop.",
+   "chart": {
+    "type": "bars",
+    "title": "Daily gain of suckling calves, dry season (g/day)",
+    "labels": [
+     "No concentrate",
+     "0.5 kg/day concentrate"
+    ],
+    "values": [
+     395,
+     570
+    ],
+    "unit": "g/day",
+    "highlight": 1,
+    "note": "Results text; total gain Table 2"
+   },
+   "apply": {
+    "finca": "Aposentillo, dry season: give 0.5 kg/day of concentrate to calves from ~5 months while they still suckle (a bucket at milking time). With ~2.6 kg feed per extra kg and calf ~6× the price of feed in Nicaragua (estimate), it should pay; check it on half the calves first.",
+    "dairy": "Helps replacement heifers keep growing through the dry season when cows give less milk.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Contrasts with creep feeding in Oklahoma (Mayo 2002, 6.8–7.1 kg creep per extra kg): small, dry-season dose here converts ~2.6:1.",
+    "Agrees with Overton RCTR 2005-1: supplement pays best when forage is short."
+   ],
+   "quiz": [
+    {
+     "q": "How much faster did supplemented calves grow?",
+     "options": [
+      "+175 g/day (570 vs 395)",
+      "+20 g/day",
+      "No difference"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much concentrate per calf per day?",
+     "options": [
+      "0.5 kg",
+      "2 kg",
+      "5 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why is the 2.4 benefit:cost too optimistic?",
+     "options": [
+      "Supplemented calves were sold at a higher price per kg",
+      "Feed was free",
+      "The calves died"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "0.5 kg/day 22% CP concentrate to suckling zebu-cross heifer calves, 91 days, dry season",
+    "result": "+175 g/day (570 vs 395 g/d), +17.3 kg per calf in 13 weeks",
+    "cost": "COP 35,392/calf (~45 kg concentrate); at equal sale price B:C ≈ 1.1 (derived: 17.3 kg × COP 2,200 = 38,060 vs 35,392). Nicaragua estimate: 45 kg × ~US$0.45 = ~US$20 vs 17 kg × ~US$3 = ~US$52",
+    "confidence": "low-medium — 10 vs 10, one season, internal table inconsistencies (cost uses 99 days, weights ≠ ADG exactly), price premium inflates B:C"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Closest match to R: zebu-cross dual-purpose calves, Caribbean coastal dry season. Aposentillo: test in the dry season. La Cruz: only if grass is short. Feed:calf price ratio in Nicaragua is better than in the paper (calf ~6× feed vs ~3× in Colombia), so margin should be wider (estimate)."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic + Inspector: tiny sample (10 vs 10), one season, and the B:C of 2.4 counts a higher sale price per kg for supplemented calves; at the same price it is ~1.1 in Colombia. Unfed calves may catch up after weaning (compensatory gain).",
+   "transfer": "high",
+   "trial": "Bucket-feed 0.5 kg/day to odd-numbered ear tags, nothing to even tags; weigh at 0, 45 and 90 days and again 6 months after weaning to see if the advantage lasts."
+  },
+  {
+   "title": "Soybean meal-corn supplement and stocking rate effects on performance of fall-born calves stocked on Tifton 85 bermudagrass",
+   "authors": "Rouquette FM Jr, Kerby JL, Nimr GH, Norman KD",
+   "year": 2005,
+   "journal": "Texas A&M AgriLife Research, Overton — Research Center Technical Report RCTR 2005-1 (no year printed; year inferred from the report number; costs projected at 2010 prices)",
+   "lang": "en",
+   "url": "https://overton.tamu.edu/files/2024/05/article2208.pdf",
+   "open_access": true,
+   "region": "Texas – Overton (East Texas, humid subtropical)",
+   "climate": "humid subtropical",
+   "topic": "supplementation & stocking rate",
+   "finding": "Fall-born ½ Simmental × ¼ Angus × ¼ Brahman calves grazed fertilized Tifton 85 bermudagrass in summer, with or without 0.4% of body weight of a 2:1 soybean meal:corn supplement (36% CP, with Rumensin). Over 3 years (2003–05) the supplement lifted ADG from 1.23 to 1.84 lb/d (0.56 → 0.83 kg/d) and gain per acre from 523 to 831 lb (586 → 931 kg/ha), eating 3.30 lb/d (1.5 kg) — 5.6 kg supplement per extra kg (Table 1). In a stocking trial (Table 5) unsupplemented ADG collapsed from 1.39 to 0.66 and 0.26 lb/d as stocking rose from ~4.8 to ~7 and ~8.9 head/acre, while supplemented calves held 1.88 / 1.63 / 1.15 lb/d; conversion improved from 6.2:1 to 3.3–3.4:1, and supplemented medium stocking gave 1,161 lb/acre (1,301 kg/ha) vs 613 lb (687 kg/ha) best unsupplemented. Fertilizer cost per lb gain ~$0.16 without vs ~$0.10 with supplement (2010 prices, 136-0-0 years).",
+   "simple": "Supplement pays best when grass is short: 3.3 kg feed per extra kg of calf at heavy stocking vs 5.6–6.2 kg at light stocking. With supplement the pasture made 1,301 kg/ha vs 687 kg/ha at best without (Texas, Brahman-cross calves).",
+   "analogy": "Like a pump on a half-empty tank: it adds most when the tank (grass) is running low, little when it's full.",
+   "chart": {
+    "type": "bars",
+    "title": "Calf ADG by stocking rate, grass only vs supplement (kg/day)",
+    "labels": [
+     "Low – grass",
+     "Low – supp.",
+     "Medium – grass",
+     "Medium – supp.",
+     "High – grass",
+     "High – supp."
+    ],
+    "values": [
+     0.63,
+     0.85,
+     0.3,
+     0.74,
+     0.12,
+     0.52
+    ],
+    "unit": "kg/day",
+    "highlight": 3,
+    "note": "Table 5 (one year), lb/d × 0.4536"
+   },
+   "apply": {
+    "finca": "At Aposentillo in the dry season grass is the limit: supplement weaned calves only when pasture is short (that's when 1 kg of feed buys ~0.3 kg of calf); in the rains on green grass, skip it. Supplement also lets you carry more head per hectare — but watch the grass.",
+    "dairy": "Same logic for heifers: feed protein when the paddock is grazed down, not when it's lush.",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Mijares-López 2012 (Tabasco), Moriel 2017 (Florida) and Bicalho 2014: no supplement on green grass; it pays in the poor-grass season.",
+    "Agrees with Rouquette & Smith 2022 (same station): stocking has a ceiling — here the supplement moves it up."
+   ],
+   "quiz": [
+    {
+     "q": "When did the supplement convert best into calf weight?",
+     "options": [
+      "Light stocking, plenty of grass",
+      "Heavy stocking, short grass",
+      "It was always the same"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much supplement per extra kg of calf at medium stocking?",
+     "options": [
+      "About 3.3 kg",
+      "About 10 kg",
+      "About 1 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Kg of gain per hectare: best grass-only vs supplemented medium stocking?",
+     "options": [
+      "687 vs 1,301 kg/ha",
+      "900 vs 950 kg/ha",
+      "1,300 vs 687 kg/ha"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "0.4% BW soybean meal:corn (~1.5 kg/calf/day) on fertilized bermudagrass",
+    "result": "+0.27 kg/day ADG at light stocking (5.6:1); +0.44 kg/day at medium stocking (3.3:1); gain/ha 931 vs 586 (3-yr) and up to 1,301 vs 687 kg/ha",
+    "cost": "Estimate: at ~US$0.45/kg feed, 5.6 kg = ~US$2.5 per extra kg (≈ breakeven with calf ~US$3/kg); 3.3 kg = ~US$1.5 per extra kg (pays). Fertilizer ~$0.10–0.16/lb gain (2010).",
+    "confidence": "medium — 2–3 pastures per treatment, stocking trial only one year, technical report (not peer-reviewed)"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo dry season: test protein supplement on weaned calves when paddocks are short — the conversion is what decides. La Cruz on green grass: skip. Soybean meal is imported and pricey; look at local protein (cottonseed meal, legume banks)."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: the big result needs fertilized Tifton 85 carrying 17–22 head/ha, which R's pastures can't; at normal stocking 5.6:1 is roughly breakeven at R's prices, and calves were only ¼ Brahman (may respond more than zebu calves).",
+   "transfer": "medium",
+   "trial": "Aposentillo dry season: 20 weaned calves of similar weight, 10/10 in the same paddocks, one group 1–1.5 kg/day protein supplement; weigh every 28 d for 84 d; keep it only if ≤4 kg feed per extra kg."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, destetar terneras de cruce lechero a los 4 meses en vez de 8 gastó ~490 litros de leche menos por ternera (alimento R$103 vs 280, 2,7× más barato) y a los 2 años pesaban lo mismo (355 vs 348 kg, Embrapa Pará). Además: 0,5 kg/día de concentrado a terneras cebú lactantes en la seca de Colombia dio +175 g/día (570 vs 395), y en Texas el suplemento convierte mejor (3,3 kg por kg extra) justo cuando el pasto escasea.",
+   "prep": [
+    {
+     "topic": "Agua (6) — agua limpia de bebedero vs agua de laguna/represa: ganancia de peso en pastoreo (EN), arrastrado",
+     "why": "Sigue siendo el tema más flaco y Aposentillo bebe de lagunas en la seca; las fuentes brasileñas de hoy eran notas de prensa que citan un estudio canadiense sin nombre (+225 a +790 g/día) — buscar los ensayos originales.",
+     "found": "Candidatos encontrados (sin abrir): página de Manitoba que resume los ensayos de Lardner 2005; artículo JRM 9741.",
+     "next": "Guardar GDP agua limpia vs laguna, L/día, n, años, costo de bomba/bebedero."
+    },
+    {
+     "topic": "Centroamérica (9) — estrés calórico y producción de leche en Costa Rica (ES)",
+     "why": "Las vacas doble propósito de R en Aposentillo sufren ITH alto; Costa Rica es el clima lechero más parecido.",
+     "found": "Candidatos (sin abrir): repositorio UNA 'Efecto del estrés calórico…'; Agronomía Mesoamericana 11537.",
+     "next": "Guardar kg de leche perdidos por unidad de ITH, raza, horas de calor, costo de sombra/aspersión."
+    },
+    {
+     "topic": "Brasil tropical (PT) — pastoreo rotativo para leche: litros/ha y costo por litro (Embrapa)",
+     "why": "Base del plan lechero de R: cuántos litros por hectárea da un pasto tropical bien manejado y a qué costo.",
+     "found": "Candidatos (sin abrir): Embrapa 'Pastejo rotativo: viabilidade econômica'; Comunicado Técnico 92.",
+     "next": "Guardar L/ha/año, vacas/ha, fertilizante, costo por litro vs confinamiento."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "Terneras de cruce lechero (½–¾ de sangre lechera), 15 por tratamiento, 1995–98. Destete precoz a 120 días: 3 kg de leche + 100 g de concentrado (días 8–42), 2 kg + 300 g (43–70), 1 kg + 500 g (71–120). Convencional: 3 kg de leche/día hasta 240 días. Luego ambos 1 kg de concentrado/día hasta 12 meses en Marandú. Peso a los 24 meses 355 vs 348 kg; sin muertes. Costo de alimento R$102,83 vs R$279,60 por ternera (2,74× más barato). Trabajo complementario (Cuadro 1): GDP 0–4 meses 608 vs 583 g/d (NS), 4–8 meses 775 vs 700 g/d (P<0,05); leche R$0,40/L, concentrado R$0,35/kg.",
+     "simple": "Destetar terneras de cruce lechero a los 4 meses en vez de 8 usó ~490 kg menos de leche por ternera (derivado: ~211 vs ~699 kg), costó 2,7× menos, y pesaban lo mismo a los 2 años (355 vs 348 kg). Sin muertes.",
+     "analogy": "Como quitarle antes las rueditas a la bici: la ternera aprende a comer grano antes y la leche va al tanque.",
+     "chart": {
+      "title": "Costo de alimento por ternera hasta el destete (R$, 1995–98)",
+      "labels": [
+       "Destete a 120 d",
+       "Destete a 240 d"
+      ]
+     },
+     "apply": {
+      "finca": "Para terneras a balde o con mucho Holstein: baja la leche por escalones (3 → 2 → 1 kg) y sube el concentrado (100 → 300 → 500 g) para destetar a 120 días.",
+      "dairy": "~490 kg más de leche para vender por novilla ≈ US$196 a ~US$0,40/L (estimado) — leche para la planta en vez de para la ternera.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Peña Revuelta 2025 (Coahuila): menos leche + iniciador destetó terneras igual de pesadas y más baratas.",
+      "Contexto: Drescher 2009 (Venezuela) — en vacas doble propósito la cría toma ~2,8 kg/día; las vacas tipo Gyr necesitan la cría para bajar la leche."
+     ],
+     "quiz": [
+      {
+       "q": "Peso a los 24 meses, destete precoz (120 d) vs convencional (240 d)",
+       "options": [
+        "355 vs 348 kg",
+        "250 vs 348 kg",
+        "300 vs 400 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuánto más barato fue el destete precoz por ternera?",
+       "options": [
+        "Unas 2,7×",
+        "Alrededor de 10%",
+        "Costó más"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué hace que el cambio funcione?",
+       "options": [
+        "Subir el concentrado mientras baja la leche",
+        "Más leche",
+        "Destetar a los 30 días"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Destetar terneras de cruce lechero a 120 d (leche 3→2→1 kg + concentrado 100→500 g) en vez de 240 d con 3 kg de leche",
+      "result": "Mismo peso a los 24 meses (355 vs 348 kg), GDP 4–8 meses 775 vs 700 g/d, 0 muertes; ~490 kg de leche ahorrados por ternera (derivado)",
+      "cost": "Alimento R$102,83 vs 279,60/ternera (1995–98); estimado hoy ~US$196 de leche ahorrada por novilla a US$0,40/L menos ~40 kg de concentrado (~US$18)",
+      "confidence": "media-baja — 15 por grupo, una estación, terneras a balde, cuadros en parte ilegibles en el PDF; GDP del trabajo complementario"
+     },
+     "nicaragua": {
+      "why": "Mejor para vacas ½ Holstein o más con terneras a balde (futuro hato lechero). Las vacas con mucho Gyr que necesitan la cría para bajar la leche pueden dar menos si la cría se va antes — prueba primero. La Cruz (húmedo): cuida diarreas, garrapatas y fiebre de garrapata en terneras destetadas temprano."
+     },
+     "caveat": "The Skeptic: en Pará las terneras se criaban a balde; las vacas cruce Gyr de R necesitan la cría para bajar la leche, así que destetar antes puede bajar la leche o secar antes a la vaca, y los 490 kg 'ahorrados' quizás nunca lleguen al tanque. 15 por grupo es muy poco para que 'sin muertes' signifique mucho.",
+     "trial": "10 vacas ≥½ Holstein: destetar 5 crías a los 4 meses, dejar 5 con la vaca; registrar la leche vendida de cada vaca 2 semanas antes y 6 semanas después; pesar las terneras hasta los 12 meses."
+    },
+    {
+     "finding": "20 terneras doble propósito lactantes (~¾ cebú × ¼ taurino, ~5 meses, ~101–105 kg) en pastoreo en la seca: 10 recibieron concentrado comercial 22% PC (subiendo de 100 g a 0,5 kg/día), 10 nada, durante 13 semanas. GDP 570 vs 395 g/día (P≤0,05), ganancia total 56,4 vs 39,1 kg, peso final 157,6 vs 144,1 kg. Presupuesto parcial: suplemento COP 35.392/ternera, ingreso incremental COP 84.580, beneficio:costo 2,4 — pero las terneras se valoraron a COP 2.200/kg (control) vs 2.500/kg (suplementadas) en subasta, así que parte del retorno es precio, no peso.",
+     "simple": "Medio kilo de concentrado al día a terneras cebú lactantes en la seca: +175 g/día (570 vs 395), +17 kg en 13 semanas, con ~45 kg de alimento (≈2,6 kg de alimento por kg extra, derivado).",
+     "analogy": "Una lonchera pequeña para la ternera cuando bajan a la vez la leche de la vaca y el pasto.",
+     "chart": {
+      "title": "Ganancia diaria de terneras lactantes, época seca (g/día)",
+      "labels": [
+       "Sin concentrado",
+       "0,5 kg/día de concentrado"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo, seca: dale 0,5 kg/día de concentrado a las terneras desde ~5 meses mientras maman (un balde a la hora del ordeño). Con ~2,6 kg de alimento por kg extra y el ternero ~6× el precio del alimento en Nicaragua (estimado), debería pagar; pruébalo primero en la mitad de las terneras.",
+      "dairy": "Ayuda a que las novillas de reemplazo sigan creciendo en la seca cuando las vacas dan menos leche.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Contrasta con el creep feeding de Oklahoma (Mayo 2002, 6,8–7,1 kg por kg extra): aquí una dosis pequeña en la seca convierte ~2,6:1.",
+      "Coincide con Overton RCTR 2005-1: el suplemento paga mejor cuando falta forraje."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto más rápido crecieron las terneras suplementadas?",
+       "options": [
+        "+175 g/día (570 vs 395)",
+        "+20 g/día",
+        "Sin diferencia"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuánto concentrado por ternera al día?",
+       "options": [
+        "0,5 kg",
+        "2 kg",
+        "5 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Por qué el beneficio:costo de 2,4 es demasiado optimista?",
+       "options": [
+        "Las suplementadas se vendieron a mayor precio por kg",
+        "El alimento era gratis",
+        "Las terneras murieron"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "0,5 kg/día de concentrado 22% PC a terneras cruce cebú lactantes, 91 días, seca",
+      "result": "+175 g/día (570 vs 395 g/d), +17,3 kg por ternera en 13 semanas",
+      "cost": "COP 35.392/ternera (~45 kg de concentrado); al mismo precio de venta B:C ≈ 1,1 (derivado: 17,3 kg × COP 2.200 = 38.060 vs 35.392). Estimado Nicaragua: 45 kg × ~US$0,45 = ~US$20 vs 17 kg × ~US$3 = ~US$52",
+      "confidence": "baja-media — 10 vs 10, una temporada, inconsistencias en los cuadros (el costo usa 99 días, pesos ≠ GDP exacta), el sobreprecio infla el B:C"
+     },
+     "nicaragua": {
+      "why": "Lo más parecido a R: terneras doble propósito cruce cebú, seca de costa caribeña. Aposentillo: probar en la seca. La Cruz: solo si el pasto está corto. En Nicaragua la relación precio ternero:alimento es mejor que en el paper (ternero ~6× el alimento vs ~3× en Colombia), así que el margen debería ser mayor (estimado)."
+     },
+     "caveat": "The Skeptic + The Inspector: muestra mínima (10 vs 10), una temporada, y el B:C de 2,4 cuenta un precio por kg más alto para las suplementadas; al mismo precio es ~1,1 en Colombia. Las no suplementadas pueden alcanzarlas después del destete (ganancia compensatoria).",
+     "trial": "Balde con 0,5 kg/día a los aretes impares, nada a los pares; pesar a los 0, 45 y 90 días y otra vez 6 meses después del destete para ver si la ventaja se mantiene."
+    },
+    {
+     "finding": "Terneros de otoño ½ Simmental × ¼ Angus × ¼ Brahman en Tifton 85 fertilizado, con o sin 0,4% del peso vivo de harina de soya:maíz 2:1 (36% PC, con Rumensin). En 3 años (2003–05) el suplemento subió la GDP de 0,56 a 0,83 kg/d y la ganancia por hectárea de 586 a 931 kg, comiendo 1,5 kg/d — 5,6 kg de suplemento por kg extra (Cuadro 1). En la prueba de carga (Cuadro 5) la GDP sin suplemento se desplomó de 0,63 a 0,30 y 0,12 kg/d al subir la carga de ~12 a ~17 y ~22 cab/ha, mientras los suplementados mantuvieron 0,85 / 0,74 / 0,52; la conversión mejoró de 6,2:1 a 3,3–3,4:1, y la carga media suplementada dio 1.301 kg/ha vs 687 kg/ha lo mejor sin suplemento. Costo de fertilizante por libra ganada ~US$0,16 sin vs ~0,10 con suplemento (precios 2010).",
+     "simple": "El suplemento paga mejor cuando falta pasto: 3,3 kg de alimento por kg extra de ternero con carga alta vs 5,6–6,2 kg con carga baja. Con suplemento el potrero dio 1.301 kg/ha vs 687 kg/ha lo mejor sin él (Texas, terneros cruce Brahman).",
+     "analogy": "Como una bomba en un tanque medio vacío: ayuda más cuando el tanque (pasto) está bajo, poco cuando está lleno.",
+     "chart": {
+      "title": "GDP de terneros por carga, solo pasto vs suplemento (kg/día)",
+      "labels": [
+       "Baja – pasto",
+       "Baja – supl.",
+       "Media – pasto",
+       "Media – supl.",
+       "Alta – pasto",
+       "Alta – supl."
+      ]
+     },
+     "apply": {
+      "finca": "En Aposentillo en la seca el pasto es el límite: suplementa a los destetados solo cuando el potrero está corto (ahí 1 kg de alimento da ~0,3 kg de ternero); en lluvias con pasto verde, no. El suplemento también te deja cargar más cabezas por hectárea — pero cuida el pasto.",
+      "dairy": "Misma lógica para novillas: proteína cuando el potrero está comido, no cuando está alto.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Mijares-López 2012 (Tabasco), Moriel 2017 (Florida) y Bicalho 2014: no suplementar en pasto verde; paga en la época de pasto pobre.",
+      "Coincide con Rouquette & Smith 2022 (misma estación): la carga tiene techo — aquí el suplemento lo sube."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuándo convirtió mejor el suplemento en peso de ternero?",
+       "options": [
+        "Carga baja, mucho pasto",
+        "Carga alta, pasto escaso",
+        "Siempre igual"
+       ],
+       "a": 1
+      },
+      {
+       "q": "¿Cuánto suplemento por kg extra de ternero con carga media?",
+       "options": [
+        "Unos 3,3 kg",
+        "Unos 10 kg",
+        "Alrededor de 1 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Kg ganados por hectárea: mejor solo pasto vs carga media suplementada",
+       "options": [
+        "687 vs 1.301 kg/ha",
+        "900 vs 950 kg/ha",
+        "1.300 vs 687 kg/ha"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "0,4% del PV de harina de soya:maíz (~1,5 kg/ternero/día) en bermuda fertilizada",
+      "result": "+0,27 kg/día con carga baja (5,6:1); +0,44 kg/día con carga media (3,3:1); ganancia/ha 931 vs 586 (3 años) y hasta 1.301 vs 687 kg/ha",
+      "cost": "Estimado: a ~US$0,45/kg de alimento, 5,6 kg = ~US$2,5 por kg extra (≈ punto de equilibrio con ternero a ~US$3/kg); 3,3 kg = ~US$1,5 por kg extra (paga). Fertilizante ~US$0,10–0,16/lb ganada (2010).",
+      "confidence": "media — 2–3 potreros por tratamiento, prueba de carga de un solo año, informe técnico (sin revisión por pares)"
+     },
+     "nicaragua": {
+      "why": "Aposentillo en la seca: prueba suplemento proteico en destetados cuando los potreros están cortos — la conversión decide. La Cruz con pasto verde: no. La harina de soya es importada y cara; mira proteína local (harina de semilla de algodón, bancos de leguminosas)."
+     },
+     "caveat": "The Skeptic: el gran resultado necesita Tifton 85 fertilizado con 17–22 cab/ha, algo que los potreros de R no aguantan; con carga normal 5,6:1 queda casi en equilibrio a tus precios, y los terneros eran solo ¼ Brahman (pueden responder más que terneros cebú).",
+     "trial": "Aposentillo en la seca: 20 destetados de peso parecido, 10/10 en los mismos potreros, un grupo con 1–1,5 kg/día de suplemento proteico; pesar cada 28 días por 84 días; seguir solo si es ≤4 kg de alimento por kg extra."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, desaleitar bezerras mestiças leiteiras aos 4 meses em vez de 8 gastou ~490 litros de leite a menos por bezerra (alimento R$103 vs 280, 2,7× mais barato) e aos 2 anos pesavam o mesmo (355 vs 348 kg, Embrapa Pará). E mais: 0,5 kg/dia de concentrado para bezerras zebuínas ao pé da vaca na seca da Colômbia deu +175 g/dia (570 vs 395), e no Texas o suplemento converte melhor (3,3 kg por kg extra) justamente quando o pasto falta.",
+   "prep": [
+    {
+     "topic": "Água (6) — água limpa de bebedouro vs açude: ganho de peso a pasto (EN), transferido",
+     "why": "Ainda é o tema mais fraco e Aposentillo bebe de açude na seca; as fontes brasileiras de hoje eram matérias que citam um estudo canadense sem nome (+225 a +790 g/dia) — buscar os ensaios originais.",
+     "found": "Candidatos (não abertos): página de Manitoba resumindo Lardner 2005; artigo JRM 9741.",
+     "next": "Guardar GMD água limpa vs açude, L/dia, n, anos, custo de bomba/bebedouro."
+    },
+    {
+     "topic": "América Central (9) — estresse calórico e produção de leite na Costa Rica (ES)",
+     "why": "As vacas de dupla aptidão de R em Aposentillo enfrentam ITU alto; a Costa Rica é o clima leiteiro mais parecido.",
+     "found": "Candidatos (não abertos): repositório UNA 'Efecto del estrés calórico…'; Agronomía Mesoamericana 11537.",
+     "next": "Guardar kg de leite perdidos por unidade de ITU, raça, horas de calor, custo de sombra/aspersão."
+    },
+    {
+     "topic": "Brasil tropical (PT) — pastejo rotacionado para leite: litros/ha e custo por litro (Embrapa)",
+     "why": "Base do plano leiteiro de R: quantos litros por hectare um pasto tropical bem manejado dá e a que custo.",
+     "found": "Candidatos (não abertos): Embrapa 'Pastejo rotativo: viabilidade econômica'; Comunicado Técnico 92.",
+     "next": "Guardar L/ha/ano, vacas/ha, adubo, custo por litro vs confinamento."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "Bezerras mestiças leiteiras (½–¾ de sangue leiteiro), 15 por tratamento, 1995–98. Desaleitamento precoce aos 120 dias: 3 kg de leite + 100 g de concentrado (dias 8–42), 2 kg + 300 g (43–70), 1 kg + 500 g (71–120). Convencional: 3 kg de leite/dia até 240 dias. Depois ambos 1 kg de concentrado/dia até 12 meses em Marandu. Peso aos 24 meses 355 vs 348 kg; nenhuma morte. Custo de alimentação R$102,83 vs R$279,60 por bezerra (2,74× mais econômico). Trabalho complementar (Quadro 1): GMD 0–4 meses 608 vs 583 g/d (NS), 4–8 meses 775 vs 700 g/d (P<0,05); leite R$0,40/L, concentrado R$0,35/kg.",
+     "simple": "Desaleitar bezerras mestiças leiteiras aos 4 meses em vez de 8 usou ~490 kg a menos de leite por bezerra (derivado: ~211 vs ~699 kg), custou 2,7× menos, e pesavam o mesmo aos 2 anos (355 vs 348 kg). Nenhuma morte.",
+     "analogy": "Como tirar as rodinhas da bicicleta mais cedo: a bezerra aprende a comer grão antes e o leite vai para o tanque.",
+     "chart": {
+      "title": "Custo de alimentação por bezerra até o desaleitamento (R$, 1995–98)",
+      "labels": [
+       "Desaleitada aos 120 d",
+       "Desaleitada aos 240 d"
+      ]
+     },
+     "apply": {
+      "finca": "Para bezerras no balde ou com muito Holandês: baixe o leite por degraus (3 → 2 → 1 kg) e suba o concentrado (100 → 300 → 500 g) para desaleitar aos 120 dias.",
+      "dairy": "~490 kg a mais de leite para vender por novilha ≈ US$196 a ~US$0,40/L (estimativa) — leite para o laticínio em vez da bezerra.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Peña Revuelta 2025 (Coahuila): menos leite + concentrado inicial desmamou bezerras tão pesadas e mais baratas.",
+      "Contexto: Drescher 2009 (Venezuela) — em vacas de dupla aptidão o bezerro mama ~2,8 kg/dia; vacas tipo Gir precisam do bezerro para soltar o leite."
+     ],
+     "quiz": [
+      {
+       "q": "Peso aos 24 meses, desaleitamento precoce (120 d) vs convencional (240 d)",
+       "options": [
+        "355 vs 348 kg",
+        "250 vs 348 kg",
+        "300 vs 400 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quanto mais barato foi o desaleitamento precoce por bezerra?",
+       "options": [
+        "Cerca de 2,7×",
+        "Cerca de 10%",
+        "Custou mais"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que faz a troca funcionar?",
+       "options": [
+        "Subir o concentrado enquanto o leite cai",
+        "Mais leite",
+        "Desaleitar aos 30 dias"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Desaleitar bezerras mestiças leiteiras aos 120 d (leite 3→2→1 kg + concentrado 100→500 g) em vez de 240 d com 3 kg de leite",
+      "result": "Mesmo peso aos 24 meses (355 vs 348 kg), GMD 4–8 meses 775 vs 700 g/d, 0 mortes; ~490 kg de leite poupados por bezerra (derivado)",
+      "cost": "Alimentação R$102,83 vs 279,60/bezerra (1995–98); estimativa hoje ~US$196 de leite poupado por novilha a US$0,40/L menos ~40 kg de concentrado (~US$18)",
+      "confidence": "média-baixa — 15 por grupo, uma estação, bezerras no balde, tabelas em parte ilegíveis no PDF; GMD do trabalho complementar"
+     },
+     "nicaragua": {
+      "why": "Melhor para vacas ½ Holandês ou mais com bezerras no balde (futuro rebanho leiteiro). Vacas com muito Gir que precisam do bezerro para soltar o leite podem dar menos se o bezerro sair cedo — teste antes. La Cruz (úmido): cuide de diarreias, carrapatos e tristeza parasitária nas bezerras desaleitadas cedo."
+     },
+     "caveat": "The Skeptic: no Pará as bezerras eram criadas no balde; as vacas cruza Gir de R precisam do bezerro para soltar o leite, então desaleitar cedo pode baixar o leite ou secar a vaca antes, e os 490 kg 'poupados' talvez nunca cheguem ao tanque. 15 por grupo é pouco para 'nenhuma morte' significar muito.",
+     "trial": "10 vacas ≥½ Holandês: desaleitar 5 bezerros aos 4 meses, deixar 5 com a vaca; registrar o leite vendido de cada vaca 2 semanas antes e 6 semanas depois; pesar as bezerras até 12 meses."
+    },
+    {
+     "finding": "20 bezerras de dupla aptidão ao pé da vaca (~¾ zebu × ¼ taurino, ~5 meses, ~101–105 kg) em pastejo na seca: 10 receberam concentrado comercial 22% PB (subindo de 100 g para 0,5 kg/dia), 10 nada, por 13 semanas. GMD 570 vs 395 g/dia (P≤0,05), ganho total 56,4 vs 39,1 kg, peso final 157,6 vs 144,1 kg. Orçamento parcial: suplemento COP 35.392/bezerra, receita incremental COP 84.580, benefício:custo 2,4 — mas as bezerras foram avaliadas a COP 2.200/kg (controle) vs 2.500/kg (suplementadas) no leilão, então parte do retorno é preço, não peso.",
+     "simple": "Meio quilo de concentrado por dia para bezerras zebuínas ao pé da vaca na seca: +175 g/dia (570 vs 395), +17 kg em 13 semanas, com ~45 kg de ração (≈2,6 kg de ração por kg extra, derivado).",
+     "analogy": "Uma marmita pequena para a bezerra quando o leite da vaca e o pasto caem juntos.",
+     "chart": {
+      "title": "Ganho diário de bezerras ao pé, época seca (g/dia)",
+      "labels": [
+       "Sem concentrado",
+       "0,5 kg/dia de concentrado"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo, seca: dê 0,5 kg/dia de concentrado às bezerras a partir de ~5 meses enquanto mamam (um balde na hora da ordenha). Com ~2,6 kg de ração por kg extra e o bezerro ~6× o preço da ração na Nicarágua (estimativa), deve pagar; teste primeiro em metade das bezerras.",
+      "dairy": "Ajuda as novilhas de reposição a continuar crescendo na seca quando as vacas dão menos leite.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Contrasta com o creep feeding de Oklahoma (Mayo 2002, 6,8–7,1 kg por kg extra): aqui uma dose pequena na seca converte ~2,6:1.",
+      "Concorda com Overton RCTR 2005-1: o suplemento paga melhor quando falta forragem."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto mais rápido cresceram as bezerras suplementadas?",
+       "options": [
+        "+175 g/dia (570 vs 395)",
+        "+20 g/dia",
+        "Sem diferença"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quanto concentrado por bezerra por dia?",
+       "options": [
+        "0,5 kg",
+        "2 kg",
+        "5 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Por que o benefício:custo de 2,4 é otimista demais?",
+       "options": [
+        "As suplementadas foram vendidas a preço maior por kg",
+        "A ração era grátis",
+        "As bezerras morreram"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "0,5 kg/dia de concentrado 22% PB para bezerras cruza zebu ao pé, 91 dias, seca",
+      "result": "+175 g/dia (570 vs 395 g/d), +17,3 kg por bezerra em 13 semanas",
+      "cost": "COP 35.392/bezerra (~45 kg de concentrado); ao mesmo preço de venda B:C ≈ 1,1 (derivado: 17,3 kg × COP 2.200 = 38.060 vs 35.392). Estimativa Nicarágua: 45 kg × ~US$0,45 = ~US$20 vs 17 kg × ~US$3 = ~US$52",
+      "confidence": "baixa-média — 10 vs 10, uma estação, inconsistências nas tabelas (custo usa 99 dias, pesos ≠ GMD exato), o ágio de preço infla o B:C"
+     },
+     "nicaragua": {
+      "why": "O mais parecido com R: bezerras de dupla aptidão cruza zebu, seca de costa caribenha. Aposentillo: testar na seca. La Cruz: só se o pasto estiver curto. Na Nicarágua a relação preço bezerro:ração é melhor que no artigo (bezerro ~6× a ração vs ~3× na Colômbia), então a margem deve ser maior (estimativa)."
+     },
+     "caveat": "The Skeptic + The Inspector: amostra mínima (10 vs 10), uma estação, e o B:C de 2,4 conta um preço por kg maior para as suplementadas; ao mesmo preço é ~1,1 na Colômbia. As não suplementadas podem alcançá-las depois da desmama (ganho compensatório).",
+     "trial": "Balde com 0,5 kg/dia para os brincos ímpares, nada para os pares; pesar aos 0, 45 e 90 dias e de novo 6 meses depois da desmama para ver se a vantagem se mantém."
+    },
+    {
+     "finding": "Bezerros de outono ½ Simental × ¼ Angus × ¼ Brahman em Tifton 85 adubado, com ou sem 0,4% do peso vivo de farelo de soja:milho 2:1 (36% PB, com Rumensin). Em 3 anos (2003–05) o suplemento subiu o GMD de 0,56 para 0,83 kg/d e o ganho por hectare de 586 para 931 kg, consumindo 1,5 kg/d — 5,6 kg de suplemento por kg extra (Tabela 1). No ensaio de lotação (Tabela 5) o GMD sem suplemento despencou de 0,63 para 0,30 e 0,12 kg/d com a lotação subindo de ~12 para ~17 e ~22 cab/ha, enquanto os suplementados mantiveram 0,85 / 0,74 / 0,52; a conversão melhorou de 6,2:1 para 3,3–3,4:1, e a lotação média suplementada deu 1.301 kg/ha vs 687 kg/ha o melhor sem suplemento. Custo de adubo por libra ganha ~US$0,16 sem vs ~0,10 com suplemento (preços 2010).",
+     "simple": "O suplemento paga melhor quando falta pasto: 3,3 kg de ração por kg extra de bezerro com lotação alta vs 5,6–6,2 kg com lotação baixa. Com suplemento o pasto deu 1.301 kg/ha vs 687 kg/ha o melhor sem (Texas, bezerros cruza Brahman).",
+     "analogy": "Como uma bomba numa caixa d'água meio vazia: ajuda mais quando a caixa (pasto) está baixa, pouco quando está cheia.",
+     "chart": {
+      "title": "GMD de bezerros por lotação, só pasto vs suplemento (kg/dia)",
+      "labels": [
+       "Baixa – pasto",
+       "Baixa – supl.",
+       "Média – pasto",
+       "Média – supl.",
+       "Alta – pasto",
+       "Alta – supl."
+      ]
+     },
+     "apply": {
+      "finca": "Em Aposentillo na seca o pasto é o limite: suplemente os desmamados só quando o piquete está rapado (aí 1 kg de ração dá ~0,3 kg de bezerro); nas águas com pasto verde, não. O suplemento também deixa você pôr mais cabeças por hectare — mas cuide do pasto.",
+      "dairy": "Mesma lógica para novilhas: proteína quando o piquete está rapado, não quando está alto.",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Mijares-López 2012 (Tabasco), Moriel 2017 (Flórida) e Bicalho 2014: não suplementar em pasto verde; paga na época de pasto pobre.",
+      "Concorda com Rouquette & Smith 2022 (mesma estação): a lotação tem teto — aqui o suplemento o eleva."
+     ],
+     "quiz": [
+      {
+       "q": "Quando o suplemento converteu melhor em peso de bezerro?",
+       "options": [
+        "Lotação baixa, muito pasto",
+        "Lotação alta, pasto escasso",
+        "Sempre igual"
+       ],
+       "a": 1
+      },
+      {
+       "q": "Quanto suplemento por kg extra de bezerro na lotação média?",
+       "options": [
+        "Cerca de 3,3 kg",
+        "Cerca de 10 kg",
+        "Cerca de 1 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Kg ganhos por hectare: melhor só pasto vs lotação média suplementada",
+       "options": [
+        "687 vs 1.301 kg/ha",
+        "900 vs 950 kg/ha",
+        "1.300 vs 687 kg/ha"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "0,4% do PV de farelo de soja:milho (~1,5 kg/bezerro/dia) em bermuda adubada",
+      "result": "+0,27 kg/dia com lotação baixa (5,6:1); +0,44 kg/dia com lotação média (3,3:1); ganho/ha 931 vs 586 (3 anos) e até 1.301 vs 687 kg/ha",
+      "cost": "Estimativa: a ~US$0,45/kg de ração, 5,6 kg = ~US$2,5 por kg extra (≈ empate com bezerro a ~US$3/kg); 3,3 kg = ~US$1,5 por kg extra (paga). Adubo ~US$0,10–0,16/lb ganha (2010).",
+      "confidence": "média — 2–3 piquetes por tratamento, ensaio de lotação de um só ano, relatório técnico (sem revisão por pares)"
+     },
+     "nicaragua": {
+      "why": "Aposentillo na seca: teste suplemento proteico em desmamados quando os piquetes estão rapados — a conversão decide. La Cruz com pasto verde: não. O farelo de soja é importado e caro; veja proteína local (farelo de algodão, bancos de leguminosas)."
+     },
+     "caveat": "The Skeptic: o grande resultado precisa de Tifton 85 adubado com 17–22 cab/ha, que os pastos de R não aguentam; com lotação normal 5,6:1 fica quase no empate aos seus preços, e os bezerros eram só ¼ Brahman (podem responder mais que bezerros zebuínos).",
+     "trial": "Aposentillo na seca: 20 desmamados de peso parecido, 10/10 nos mesmos piquetes, um grupo com 1–1,5 kg/dia de suplemento proteico; pesar a cada 28 dias por 84 dias; manter só se for ≤4 kg de ração por kg extra."
+    }
+   ]
+  }
+ }
+}
