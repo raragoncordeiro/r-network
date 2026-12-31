@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-31",
+ "hook": "Hey R, third morning on the Dec 28 data (the robot hasn't tried again since its rejected Dec 29 read) → 0 picks. Off-portal in San Juan del Sur: new 2-bd 'starter homes' near Playa Yankee ask $125k for 67 m² ($1,866/m² built) — 14% under the town's small-house median ($145k, n=13), short of my 15% bar, and land-heavy.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Data: still the Dec 28 4:02 PM snapshot — no robot try since Dec 29",
+   "detail": "status.json unchanged: ok=false at 2026-12-29 19:29 UTC (2,668 ads in 92 pages vs 11,959 → rejected by its <50% guard). market.json updated 2026-12-28 21:02 UTC, 11,267 active, 0 new ads since the last run. 3rd run in a row on the same data; screens give the same flags as Dec 29–30, all already rejected."
+  },
+  {
+   "headline": "San Juan del Sur starter homes: $105–125k for ~67 m² new builds — no deal",
+   "detail": "Off-portal copy 32983853 (Invest Nicaragua): $125k, 2 bd/1 ba, 66.89 m² built on a 1,401 m² lot, finished 2026, solar + community well, 17 min south of town, 5 min to Playa Yankee, 'two identical units'. The robot has the twin 33215552 at $125k (filed as 120 m²) and a 1-bd 66.52 m² at $105k (33280302), same seller (Leslie Wallace Stewart IV on the portal / Invest Nicaragua). SJDS 1–2 bd houses 40–140 m²: median $145k, $1,611/m² (n=13) → $125k is 14% below by price but 16% above by built m² ($1,866). Land + build: 67 m² × $450 = $30k + 1,401 m² lot → the price is mostly the lot (≈$68/m², estimate). Not a pick: under 15%, shared well, no rental history."
+  },
+  {
+   "headline": "Aurora Beachfront: 4 of 4 SJDS ads I opened are deactivated",
+   "detail": "Encuentra24 pages say 'Este anuncio está desactivado': 9-acre ocean-view villa (32349856) now $675k after a −4% cut from $703,125 (slug still says $950k → $705k), 4.5-acre home $279k, in-town house $285k, Villa San Juan 3-bd $200k. Fits the snapshot: only 42 of 301 Aurora Beachfront ads still active. Removed ≠ sold."
+  },
+  {
+   "headline": "Granada: RE/MAX La Calzada 5-bd $161k — offer room ≈$137–145k (estimate)",
+   "detail": "RE/MAX 002882822058 = encuentra24 32072360 (only copy): Los Mangos, La Calzada, 800 m from Parque Central, 289 m² built, 352 m² lot, furnished, 3-car garage, 'motivated owner, open to reasonable offers', 4,468 views, $161k unchanged since Nov 30. $557/built m² vs Granada ordinary tier $595 (n=9) → 6% below. My 15% bar = $137k; a first offer at $137–145k fits a motivated seller (estimate — I have only 1 logged sale for negotiation gaps). Water source, year and title not in the ad."
+  },
+  {
+   "headline": "Granada 5-bd $145k pair: probably two different houses",
+   "detail": "BMD 31630131 (244 m², 2 ba, photo id 94b957) vs Michelle Logo 32460872 (204.66 m², 1 ba, photo 6275bef): different size, baths, seller and photos → not one house. Both pages stopped by the permission prompt again. Both at the ordinary-tier median ($145k) → no deal; only interesting below $123k."
+  },
+  {
+   "headline": "Photos of exits: 1,832/1,921 kept (95.4%)",
+   "detail": "Inactive listings last seen Dec 22–28 that still have a photo id — unchanged (no new scan). Photo host not re-tested."
+  },
+  {
+   "headline": "My record: 71 picks, 7 hits, 1 miss — hit rate 88% (provisional)",
+   "detail": "scorecard.py on the Dec 28 snapshot: 10 picks exited (14% vs 22% market). R has rated 1 pick; 1 real sale logged."
+  }
+ ],
+ "watch": "The robot: no good scan since Dec 28 and no new try since Dec 29 (holidays: Jan 1 may be skipped too). Until a read passes, picks stay frozen — issue #41 (parse.js) needs The Builder.",
+ "prep": [
+  {
+   "topic": "Robot catch-up: first scan after Dec 28",
+   "why": "3 runs on the same data; last try Dec 29 (2,668 ads, rejected).",
+   "found": "status.json unchanged since 2026-12-29 19:29 UTC; market.json 11,267 active.",
+   "next": "Check status day + rows; diff new/exits/cuts vs the Dec 28 snapshot; Tu Casa returns (715); Aurora Beachfront count (42 of 301 active); re-screen all.",
+   "sources": [
+    "data/status.json",
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "SJDS starter homes: can they rent?",
+   "why": "Invest Nicaragua twins near Playa Yankee $125k (67 m², 1,401 m² lot) and a 1-bd $105k — cheapest new builds in SJDS.",
+   "found": "14% below SJDS small-house median by price, 16% above by built m²; community well; built 2026.",
+   "next": "Nightly/monthly rents for 1–2 bd near Yankee/Escamequita; 1% rule needs ≈$1,250/month; who owns the well; lot title.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-casas/starter-home-near-playa-yankee-in-san-juan-del-sur-nicaragua/32983853",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/starter-home-near-playa-yankee-in-san-juan-del-sur-nicaragua/33215552",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/new-one-bedroom-home-near-escamequita-in-san-juan-del-sur-nicaragua/33280302"
+   ]
+  },
+  {
+   "topic": "La Calzada 5-bd $161k: offer plan",
+   "why": "Motivated owner, 31 days unchanged, 4,468 views, my Dec 9 orphanage pick.",
+   "found": "$557/built m² vs Granada tier $595 (n=9); 15% bar = $137k.",
+   "next": "Watch for a cut; find water source, year, escritura status; rent check vs Granada 4–5 bd rentals.",
+   "sources": [
+    "https://remax-centralamerica.com/002882822058",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 9,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-28 21:02 UTC)",
+   "encuentra24 ad pages via web search (32983853, 32349856, 32349179, 32437335, 32349883)",
+   "remax-centralamerica.com"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-28T21:02:09.010Z",
+  "note": "No robot attempt since 2026-12-29 19:29 UTC (rejected). Opened: encuentra24 32983853 (live, stored copy), 32349856/32349179/32437335/32349883 (deactivated, Aurora), RE/MAX 002882822058. Granada 32740947 and 32802640 gone; 32741021 client error; 31630131 + 32460872 stopped by the permission prompt. Filé Mignon: nothing new (0 new ads since last run). Inspector (subagent): 1 error fixed (Aurora Beachfront 42/301 active, not 543/974 all 'Aurora' sellers) + 2 wording fixes (0 new since last run; seller name). No picks → no Devil's Advocate run."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, tercera mañana con los datos del 28/12 (el robot no ha vuelto a intentar desde su lectura rechazada del 29/12) → 0 picks. Fuera del portal en San Juan del Sur: 'casas de inicio' nuevas de 2 hab cerca de Playa Yankee piden $125k por 67 m² ($1,866/m² construido) — 14% bajo la mediana de casas pequeñas del pueblo ($145k, n=13), no llega a mi 15% y el valor está en el terreno.",
+   "market": [
+    {
+     "headline": "Datos: sigue la foto del 28/12 a las 4:02 PM — el robot no intenta desde el 29/12",
+     "detail": "status.json sin cambios: ok=false el 2026-12-29 19:29 UTC (2,668 anuncios en 92 páginas vs 11,959 → rechazado por su regla de <50%). market.json actualizado 2026-12-28 21:02 UTC, 11,267 activos, 0 anuncios nuevos desde la última corrida. Tercera corrida seguida con los mismos datos; los filtros dan las mismas alertas del 29–30/12, todas ya descartadas."
+    },
+    {
+     "headline": "Casas de inicio en San Juan del Sur: $105–125k por ~67 m² nuevas — no es ganga",
+     "detail": "Copia fuera del robot 32983853 (Invest Nicaragua): $125k, 2 hab/1 baño, 66.89 m² construidos en lote de 1,401 m², terminada en 2026, solar + pozo comunitario, 17 min al sur del pueblo, 5 min de Playa Yankee, 'dos unidades idénticas'. El robot tiene la gemela 33215552 a $125k (registrada con 120 m²) y una de 1 hab de 66.52 m² a $105k (33280302), mismo vendedor (Leslie Wallace Stewart IV en el portal / Invest Nicaragua). Casas de 1–2 hab de 40–140 m² en SJDS: mediana $145k, $1,611/m² (n=13) → $125k está 14% abajo por precio pero 16% arriba por m² construido ($1,866). Terreno + construcción: 67 m² × $450 = $30k + lote de 1,401 m² → el precio es casi todo el lote (≈$68/m², estimado). No es pick: menos de 15%, pozo compartido, sin historial de renta."
+    },
+    {
+     "headline": "Aurora Beachfront: los 4 anuncios de SJDS que abrí están desactivados",
+     "detail": "Las páginas de Encuentra24 dicen 'Este anuncio está desactivado': villa con vista al mar en 9 acres (32349856) ahora a $675k tras rebaja de −4% desde $703,125 (la URL todavía dice $950k → $705k), casa en 4.5 acres $279k, casa en el pueblo $285k, Villa San Juan 3 hab $200k. Cuadra con la foto: solo 42 de 301 anuncios de Aurora Beachfront siguen activos. Retirado ≠ vendido."
+    },
+    {
+     "headline": "Granada: casa RE/MAX en La Calzada 5 hab $161k — margen de oferta ≈$137–145k (estimado)",
+     "detail": "RE/MAX 002882822058 = encuentra24 32072360 (única copia): Los Mangos, La Calzada, a 800 m del Parque Central, 289 m² construidos, lote de 352 m², amueblada, garaje para 3 carros, 'dueño motivado, abierto a ofertas razonables', 4,468 vistas, $161k sin cambio desde el 30/11. $557/m² construido vs nivel común de Granada $595 (n=9) → 6% abajo. Mi barra de 15% = $137k; una primera oferta de $137–145k encaja con un vendedor motivado (estimado — solo tengo 1 venta real registrada para medir el margen de negociación). Fuente de agua, año y escritura no están en el anuncio."
+    },
+    {
+     "headline": "El par de 5 hab a $145k en Granada: probablemente dos casas distintas",
+     "detail": "BMD 31630131 (244 m², 2 baños, foto 94b957) vs Michelle Logo 32460872 (204.66 m², 1 baño, foto 6275bef): distinto tamaño, baños, vendedor y fotos → no es la misma casa. Ambas páginas volvieron a quedar frenadas por el aviso de permiso. Las dos en la mediana del nivel común ($145k) → no es ganga; solo interesa por debajo de $123k."
+    },
+    {
+     "headline": "Fotos de las salidas: 1,832/1,921 conservadas (95.4%)",
+     "detail": "Anuncios inactivos vistos por última vez el 22–28/12 que aún tienen id de foto — sin cambio (no hay escaneo nuevo). Servidor de fotos no reprobado."
+    },
+    {
+     "headline": "Mi récord: 71 picks, 7 aciertos, 1 fallo — tasa de acierto 88% (provisional)",
+     "detail": "scorecard.py sobre la foto del 28/12: 10 picks salieron (14% vs 22% del mercado). R ha calificado 1 pick; 1 venta real registrada."
+    }
+   ],
+   "watch": "El robot: sin escaneo bueno desde el 28/12 y sin nuevo intento desde el 29/12 (feriados: el 1/1 también podría saltarse). Hasta que una lectura pase, los picks siguen congelados — el issue #41 (parse.js) necesita a The Builder.",
+   "prep": [
+    {
+     "topic": "Robot al día: primer escaneo después del 28/12",
+     "why": "3 corridas con los mismos datos; último intento el 29/12 (2,668 anuncios, rechazado).",
+     "found": "status.json sin cambio desde 2026-12-29 19:29 UTC; market.json 11,267 activos.",
+     "next": "Revisar día + filas del status; comparar nuevos/salidas/rebajas vs la foto del 28/12; regresos de Tu Casa (715); conteo de Aurora Beachfront (42 de 301 activos); volver a filtrar todo.",
+     "sources": [
+      "data/status.json",
+      "data/market.json"
+     ]
+    },
+    {
+     "topic": "Casas de inicio en SJDS: ¿se pueden rentar?",
+     "why": "Gemelas de Invest Nicaragua cerca de Playa Yankee a $125k (67 m², lote 1,401 m²) y una de 1 hab a $105k — las construcciones nuevas más baratas de SJDS.",
+     "found": "14% bajo la mediana de casas pequeñas de SJDS por precio, 16% arriba por m² construido; pozo comunitario; construidas en 2026.",
+     "next": "Rentas por noche/mes de 1–2 hab cerca de Yankee/Escamequita; la regla del 1% pide ≈$1,250/mes; de quién es el pozo; escritura del lote.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-casas/starter-home-near-playa-yankee-in-san-juan-del-sur-nicaragua/32983853",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/starter-home-near-playa-yankee-in-san-juan-del-sur-nicaragua/33215552",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/new-one-bedroom-home-near-escamequita-in-san-juan-del-sur-nicaragua/33280302"
+     ]
+    },
+    {
+     "topic": "La Calzada 5 hab $161k: plan de oferta",
+     "why": "Dueño motivado, 31 días sin cambio, 4,468 vistas, mi pick de orfanato del 9/12.",
+     "found": "$557/m² construido vs nivel de Granada $595 (n=9); barra de 15% = $137k.",
+     "next": "Vigilar rebaja; averiguar fuente de agua, año y estado de la escritura; prueba de renta vs rentas de 4–5 hab en Granada.",
+     "sources": [
+      "https://remax-centralamerica.com/002882822058",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, terceira manhã com os dados de 28/12 (o robô não tentou de novo desde a leitura rejeitada de 29/12) → 0 picks. Fora do portal em San Juan del Sur: 'casas de entrada' novas de 2 quartos perto da Playa Yankee pedem $125k por 67 m² ($1.866/m² construído) — 14% abaixo da mediana de casas pequenas da cidade ($145k, n=13), não chega ao meu corte de 15% e o valor está no terreno.",
+   "market": [
+    {
+     "headline": "Dados: segue o retrato de 28/12 às 16:02 — o robô não tenta desde 29/12",
+     "detail": "status.json sem mudança: ok=false em 2026-12-29 19:29 UTC (2.668 anúncios em 92 páginas vs 11.959 → rejeitado pela regra de <50%). market.json atualizado em 2026-12-28 21:02 UTC, 11.267 ativos, 0 anúncios novos desde a última rodada. Terceira rodada seguida com os mesmos dados; os filtros dão os mesmos alertas de 29–30/12, todos já descartados."
+    },
+    {
+     "headline": "Casas de entrada em San Juan del Sur: $105–125k por ~67 m² novas — não é pechincha",
+     "detail": "Cópia fora do robô 32983853 (Invest Nicaragua): $125k, 2 quartos/1 banheiro, 66,89 m² construídos em lote de 1.401 m², concluída em 2026, solar + poço comunitário, 17 min ao sul da cidade, 5 min da Playa Yankee, 'duas unidades idênticas'. O robô tem a gêmea 33215552 a $125k (registrada com 120 m²) e uma de 1 quarto de 66,52 m² a $105k (33280302), mesmo vendedor (Leslie Wallace Stewart IV no portal / Invest Nicaragua). Casas de 1–2 quartos de 40–140 m² em SJDS: mediana $145k, $1.611/m² (n=13) → $125k está 14% abaixo pelo preço, mas 16% acima por m² construído ($1.866). Terreno + obra: 67 m² × $450 = $30k + lote de 1.401 m² → o preço é quase todo o lote (≈$68/m², estimativa). Não é pick: abaixo de 15%, poço compartilhado, sem histórico de aluguel."
+    },
+    {
+     "headline": "Aurora Beachfront: os 4 anúncios de SJDS que abri estão desativados",
+     "detail": "As páginas da Encuentra24 dizem 'Este anuncio está desactivado': villa com vista para o mar em 9 acres (32349856) agora a $675k após corte de −4% de $703.125 (a URL ainda diz $950k → $705k), casa em 4,5 acres $279k, casa na cidade $285k, Villa San Juan 3 quartos $200k. Bate com o retrato: só 42 de 301 anúncios da Aurora Beachfront seguem ativos. Retirado ≠ vendido."
+    },
+    {
+     "headline": "Granada: casa RE/MAX em La Calzada 5 quartos $161k — margem de oferta ≈$137–145k (estimativa)",
+     "detail": "RE/MAX 002882822058 = encuentra24 32072360 (única cópia): Los Mangos, La Calzada, a 800 m do Parque Central, 289 m² construídos, lote de 352 m², mobiliada, garagem para 3 carros, 'dono motivado, aberto a ofertas razoáveis', 4.468 visualizações, $161k sem mudança desde 30/11. $557/m² construído vs nível comum de Granada $595 (n=9) → 6% abaixo. Meu corte de 15% = $137k; uma primeira oferta de $137–145k combina com um vendedor motivado (estimativa — tenho só 1 venda real registrada para medir a margem de negociação). Fonte de água, ano e escritura não constam do anúncio."
+    },
+    {
+     "headline": "O par de 5 quartos a $145k em Granada: provavelmente duas casas diferentes",
+     "detail": "BMD 31630131 (244 m², 2 banheiros, foto 94b957) vs Michelle Logo 32460872 (204,66 m², 1 banheiro, foto 6275bef): tamanho, banheiros, vendedor e fotos diferentes → não é a mesma casa. As duas páginas foram barradas de novo pelo aviso de permissão. Ambas na mediana do nível comum ($145k) → não é pechincha; só interessa abaixo de $123k."
+    },
+    {
+     "headline": "Fotos das saídas: 1.832/1.921 mantidas (95,4%)",
+     "detail": "Anúncios inativos vistos pela última vez em 22–28/12 que ainda têm id de foto — sem mudança (sem varredura nova). Servidor de fotos não retestado."
+    },
+    {
+     "headline": "Meu histórico: 71 picks, 7 acertos, 1 erro — taxa de acerto 88% (provisória)",
+     "detail": "scorecard.py sobre o retrato de 28/12: 10 picks saíram (14% vs 22% do mercado). R avaliou 1 pick; 1 venda real registrada."
+    }
+   ],
+   "watch": "O robô: sem varredura boa desde 28/12 e sem nova tentativa desde 29/12 (feriados: 1/1 também pode ficar sem). Até uma leitura passar, os picks ficam congelados — a issue #41 (parse.js) precisa do The Builder.",
+   "prep": [
+    {
+     "topic": "Robô em dia: primeira varredura depois de 28/12",
+     "why": "3 rodadas com os mesmos dados; última tentativa em 29/12 (2.668 anúncios, rejeitada).",
+     "found": "status.json sem mudança desde 2026-12-29 19:29 UTC; market.json 11.267 ativos.",
+     "next": "Ver dia + linhas do status; comparar novos/saídas/cortes vs o retrato de 28/12; retornos da Tu Casa (715); contagem da Aurora Beachfront (42 de 301 ativos); refiltrar tudo.",
+     "sources": [
+      "data/status.json",
+      "data/market.json"
+     ]
+    },
+    {
+     "topic": "Casas de entrada em SJDS: dá para alugar?",
+     "why": "Gêmeas da Invest Nicaragua perto da Playa Yankee a $125k (67 m², lote 1.401 m²) e uma de 1 quarto a $105k — as construções novas mais baratas de SJDS.",
+     "found": "14% abaixo da mediana de casas pequenas de SJDS pelo preço, 16% acima por m² construído; poço comunitário; construídas em 2026.",
+     "next": "Aluguéis por noite/mês de 1–2 quartos perto de Yankee/Escamequita; a regra de 1% pede ≈$1.250/mês; de quem é o poço; escritura do lote.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-es/bienes-raices-venta-de-propiedades-casas/starter-home-near-playa-yankee-in-san-juan-del-sur-nicaragua/32983853",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/starter-home-near-playa-yankee-in-san-juan-del-sur-nicaragua/33215552",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/new-one-bedroom-home-near-escamequita-in-san-juan-del-sur-nicaragua/33280302"
+     ]
+    },
+    {
+     "topic": "La Calzada 5 quartos $161k: plano de oferta",
+     "why": "Dono motivado, 31 dias sem mudança, 4.468 visualizações, meu pick de orfanato de 9/12.",
+     "found": "$557/m² construído vs nível de Granada $595 (n=9); corte de 15% = $137k.",
+     "next": "Acompanhar corte; descobrir fonte de água, ano e situação da escritura; teste de aluguel vs aluguéis de 4–5 quartos em Granada.",
+     "sources": [
+      "https://remax-centralamerica.com/002882822058",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+     ]
+    }
+   ]
+  }
+ }
+}
