@@ -1,0 +1,737 @@
+{
+ "date": "2026-12-31",
+ "hook": "Hey R, above a heat index of ~72 every extra point costs a Holstein 0.41 kg of milk a day (Jersey 0.29) — 6.5 million records from Costa Rica; keep the high-Holstein cows cool and the zebu crosses at Aposentillo. Also: fencing the pond and pumping to a trough gave +9–10% gain in 90 days (Saskatchewan), and rotated Napier gave 14,553 kg milk/ha on the station but only 2,095 L/ha on the 44 farms that copied it.",
+ "prep": [
+  {
+   "topic": "Florida (6) — soils: bahiagrass nitrogen fertilization vs cost of fertilizer: stocking and kg calf/ha (EN)",
+   "why": "Soils is a thin topic and fertilizer is R's biggest pasture bill; Florida bahiagrass on sandy acid soils is close to the Nicaraguan lowlands.",
+   "found": "Candidates found by search (not opened): UF/IFAS EDIS 108754; Ona 2022 report on fertilizer price (Vendramini).",
+   "next": "Keep kg N/ha, forage t DM/ha, stocking or gain/ha with vs without N, $ per kg N and per extra kg gain.",
+   "sources": [
+    {
+     "t": "UF/IFAS EDIS 108754 (candidate)",
+     "u": "https://journals.flvc.org/edis/article/download/108754/103919/151246"
+    },
+    {
+     "t": "Ona 2022 fertilizer price report (candidate)",
+     "u": "https://rcrec-ona.ifas.ufl.edu/media/rcrec-onaifasufledu/pdf/2022----Sept----Ona-Report---Fert-Price----Vendramini.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Namibia (6) — lick supplementation of beef cattle in tree-and-shrub savanna: weight and nutritional status (EN)",
+   "why": "Namibia is under-covered; a semi-arid savanna with a long dry season is Aposentillo's closest analog for dry-season licks.",
+   "found": "Candidates found by search (not opened): University of Pretoria thesis 2263/29621; Meatco dry-season feeding note.",
+   "next": "Keep lick intake g/day, weight change with vs without, calving %, lick cost per head per season.",
+   "sources": [
+    {
+     "t": "UP thesis 2263/29621 (candidate)",
+     "u": "https://repository.up.ac.za/handle/2263/29621"
+    },
+    {
+     "t": "Meatco — dry-season feeding (candidate)",
+     "u": "https://www.meatco.com.na/news/435/Dry-season-feeding-strategies-in-Namibia/"
+    }
+   ]
+  },
+  {
+   "topic": "Texas (6) — animal health: deworming stocker/young cattle on pasture, kg gained vs cost (EN)",
+   "why": "Health/parasites + Texas both under-covered; R's weaners at La Cruz carry worms in the rains.",
+   "found": "Candidates found by search (not opened): TAMU 'Beef Cattle Browsing' March 2005; Bovine Practitioner article 2855.",
+   "next": "Keep ADG dewormed vs control, egg counts, days, product cost, $ per extra kg.",
+   "sources": [
+    {
+     "t": "TAMU Beef Cattle Browsing Mar 2005 (candidate)",
+     "u": "https://animalscience.tamu.edu/?p=22466"
+    },
+    {
+     "t": "Bovine Practitioner 2855 (candidate)",
+     "u": "https://bovine-ojs-tamu.tdl.org/bovine/article/view/2855/2845"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Efecto del estrés calórico sobre la producción del ganado lechero en Costa Rica",
+   "authors": "Ruiz-Jaramillo JI, Vargas-Leitón B, Abarca-Monge S, Hidalgo HG",
+   "year": 2019,
+   "journal": "Agronomía Mesoamericana 30(3):733–750 (doi 10.15517/am.v30i3.35984)",
+   "lang": "es",
+   "url": "https://www.scielo.sa.cr/pdf/am/v30n3/2215-3608-am-30-03-00733.pdf",
+   "open_access": true,
+   "region": "Central America – Costa Rica (Central + Northern dairy regions)",
+   "climate": "tropical",
+   "topic": "heat stress",
+   "finding": "6.48 million daily milk records from 123,869 cows in 418 specialized dairy herds (49% of records Holstein, 34% Jersey, 17% Holstein×Jersey), 1990–2015, with THI from monthly maximum temperature/humidity interpolated from 17 weather stations. Below THI ~72 no significant loss. From THI 74 to 88 each extra THI unit cost −0.41 (Holstein), −0.36 (H×J) and −0.29 kg milk/cow/day (Jersey); overall −0.26 kg/unit, from 19.7 kg at THI 60–64 to ~13.3 kg at 88. Moderate (THI 75) vs severe (85) stress = 1,261 / 1,087 / 884 kg per lactation, '$680 / 577 / 477' per lactation (Discussion; currency not stated; abstract gives $587 for H×J). Northern lowland herds reached maximum THI ~85–89.",
+   "simple": "Above a heat index of ~72, every extra point cost 0.41 kg milk/day in Holsteins, 0.36 in Holstein×Jersey, 0.29 in Jerseys. Hot lowlands vs cool highlands: ~1,260 kg less milk per Holstein lactation. 6.5 million records.",
+   "analogy": "Like a truck that loses a little power for every degree the engine runs hot — the more Holstein in the motor, the more it loses.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk lost per extra heat-index point above ~74 (kg/cow/day)",
+    "labels": [
+     "Holstein",
+     "Holstein×Jersey",
+     "Jersey"
+    ],
+    "values": [
+     0.41,
+     0.36,
+     0.29
+    ],
+    "unit": "kg/cow/day per THI unit",
+    "highlight": 0,
+    "note": "Results text / Fig. 9, THI 74–88"
+   },
+   "apply": {
+    "finca": "Aposentillo sits in the 'severe' range (THI ~80–88 at midday, estimate): keep high-Holstein cows at La Cruz or give them shade + water near the milking pen; heat-tolerant fractions (½ or less Holstein + zebu) at Aposentillo.",
+    "dairy": "For milk supply planning, expect 3–5 kg/cow/day less in the hottest months from high-Holstein cows on the Pacific side (derived from slopes); buy milk where cows are cooler or more zebu.",
+    "broker": "",
+    "msc": "Clean dose-response dataset (6.5 M records, GLMM) — a good template for an MSc on THI × zebu fraction in Nicaragua."
+   },
+   "links": [
+    "Agrees with Rodrigues 2010 (Uberlândia): cooling milking cows gave +2.33 kg milk/day.",
+    "Fits Ferro 2016: Brahman tolerate heat better than dairy crosses — this paper had no zebu, so it is the worst case."
+   ],
+   "quiz": [
+    {
+     "q": "Above THI ~74, how much milk does a Holstein lose per extra THI point?",
+     "options": [
+      "≈0.41 kg/day",
+      "≈2 kg/day",
+      "≈0.01 kg/day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "At what THI did losses start to show?",
+     "options": [
+      "≈72",
+      "≈50",
+      "≈95"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where should R keep his highest-Holstein cows?",
+     "options": [
+      "Cooler place or with shade + water; heat-tolerant crosses at Aposentillo",
+      "Full sun at Aposentillo",
+      "It makes no difference"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Heat load: each THI unit above ~74 (no cooling)",
+    "result": "−0.41 / −0.36 / −0.29 kg milk/cow/day (Holstein / H×J / Jersey); severe vs moderate heat ≈ −1,261 / −1,087 / −884 kg per lactation",
+    "cost": "'$680 / 577 / 477' per cow per lactation (currency not stated in paper); estimate at US$0.45/L ≈ US$570 per Holstein lactation",
+    "confidence": "high for specialized taurus dairy (6.5 M records, 26 yr); low as an exact number for zebu crosses — observational, monthly maximum THI from stations, no shade data"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Use as a rule: the more Holstein, the more milk the heat steals. Aposentillo (Pacific, hot) suits ½ or less Holstein with zebu, plus shade and water near the pen; La Cruz is wet and hot too, so humidity counts. Measure your own THI with a ~US$20 thermo-hygrometer."
+   },
+   "evidence": "D",
+   "caveat": "The Skeptic: no zebu crosses in the data — Brahman/Gyr blood flattens the heat slope, so R's loss per THI point is likely smaller; THI is from monthly station maxima, and heat is confounded with region, feed and management.",
+   "transfer": "medium",
+   "trial": "Thermo-hygrometer at Aposentillo's milking pen: log 2 pm THI daily for 2 months next to each cow group's litres; compare ½ vs ¾ Holstein."
+  },
+  {
+   "title": "The effect of water quality on cattle performance on pasture",
+   "authors": "Lardner HA, Kirychuk BD, Braul L, Willms WD, Yarotski J",
+   "year": 2005,
+   "journal": "Australian Journal of Agricultural Research 56(1):97–104 (abstract only; per-day figure from NDSU Extension news release 31 May 2007)",
+   "lang": "en",
+   "url": "https://publish.csiro.au/AR/AR04086",
+   "open_access": false,
+   "region": "Canada – Saskatchewan (cold climate)",
+   "climate": "cold",
+   "topic": "water",
+   "finding": "Western Beef Development Centre, Saskatchewan, 1999–2003: 44 Hereford yearling steers over 5 years and 40 Angus cow–calf pairs over 3 years. Four treatments: direct access to the dugout (pond) vs dugout water pumped to a trough untreated, aerated, or coagulated + chlorinated. Aerated or coagulated water tended to improve steer gains over untreated dugout water (P<0.05) in 3 of 5 years; pumping alone improved gains slightly; aerated water gave heavier calves in early summer. Authors' headline: +9–10% gain over a 90-day grazing period in most years. NDSU 2007 (Saskatchewan trials at Termuende farm, '3 trials over 4 years', Lardner not named): +0.33 lb/day (~0.15 kg/day) vs drinking straight from the dugout, and more grazing, less loafing. Water chemistry did not differ significantly among treatments. No costs.",
+   "simple": "Fence the pond and pump its water to a trough (better still, aerated): +9–10% weight gain in 90 days, about +0.15 kg/day, and cattle grazed more. Worked in 3 of 5 years. Canada, beef breeds, abstract only.",
+   "analogy": "Like giving the crew a clean water cooler instead of the muddy ditch: they don't drink much more, but they work longer in the field.",
+   "chart": {
+    "type": "bars",
+    "title": "Extra gain vs drinking straight from the pond (90-day season)",
+    "labels": [
+     "Direct pond access",
+     "Pumped/aerated to trough"
+    ],
+    "values": [
+     0,
+     9.5
+    ],
+    "unit": "% extra gain",
+    "highlight": 1,
+    "note": "abstract: +9–10% (midpoint 9.5 shown); NDSU 2007: ≈ +0.15 kg/d"
+   },
+   "apply": {
+    "finca": "Aposentillo dry season: fence the main pond, pump to a 500–1,000 L trough with a float valve; put the young stock (weaners, heifers) on it first.",
+    "dairy": "Cleaner drinking water also cuts mud and manure on udders — fewer dirty teats at milking (not measured here).",
+    "broker": "A farm with fenced ponds + troughs and a pump is worth more than one where cattle walk into the water.",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with Willms 2002 (Alberta/BC, same team): clean trough water +20–23% heifer gain vs pond.",
+    "Agrees with Bica 2021 (Rio Grande do Sul): trough from the same pond 0.44 vs 0.34 kg/d."
+   ],
+   "quiz": [
+    {
+     "q": "How much extra gain did pumping/aerating pond water to a trough give over 90 days?",
+     "options": [
+      "+9–10%",
+      "+40%",
+      "Nothing"
+     ],
+     "a": 0
+    },
+    {
+     "q": "About how many kg/day is that (NDSU)?",
+     "options": [
+      "≈ +0.15 kg/day",
+      "≈ +1 kg/day",
+      "≈ +0.01 kg/day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where would R try it first?",
+     "options": [
+      "Aposentillo pond, weaners, dry season",
+      "La Cruz river in the rains",
+      "Milking parlour"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Fence the dugout/pond and pump its water to a trough (aerated or treated) instead of direct access",
+    "result": "+9–10% gain over 90 days (≈ +0.15 kg/day, NDSU); more grazing time; calves heavier in early summer (aerated)",
+    "cost": "Not reported. Estimate for Nicaragua: solar pump + 1,000 L trough + fence ≈ US$800–1,500 per water point; at +0.15 kg/d × 30 weaners × 120 d ≈ 540 kg (~US$1,100 at US$2/kg) → payback ~1–2 dry seasons (estimate)",
+    "confidence": "medium-low — peer-reviewed, 5 years, but abstract only; effect in 3 of 5 years; small groups; Hereford/Angus in Canada"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: yes — ponds shrink and get muddy in the dry season, exactly when this matters; start with weaners/heifers. La Cruz: lower priority (plenty of running water), but fencing stops trampling of banks."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: water chemistry did not differ, so the gain may come from the trough itself (no mud, no trampling, shorter drinking bouts) rather than cleaner water — a trough without aeration may give most of it. Effect only in 3 of 5 years; no zebu, no costs.",
+   "transfer": "medium",
+   "trial": "Aposentillo dry season: 15 weaners on fenced pond → pumped trough vs 15 drinking from the pond; weigh 0/60/120 d; log pump + trough + fence cost."
+  },
+  {
+   "title": "Pastejo rotativo: viabilidade econômica na produção de leite",
+   "authors": "Yamaguchi LCT, Cóser AC, Martins CE, Deresz F, Carneiro AV (eds.); chapters by Cóser, Martins, Deresz; Alves, Yamaguchi, Martins PC, Assis AG",
+   "year": 2002,
+   "journal": "Embrapa Gado de Leite, Juiz de Fora (book, 73 p., ISBN 85-85748-36-2)",
+   "lang": "pt",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/594768/1/Pastejo-rotativo-viabilidade-economica-na-producao-de-leite.pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (Minas Gerais)",
+   "climate": "tropical",
+   "topic": "pasture & grazing systems (rotational, dairy economics)",
+   "finding": "Embrapa station trials (Juiz de Fora, MG): Napier (capim-elefante) grazed 3 days, rested 30 days, ~200 kg N + 200 kg K2O/ha/yr, Holstein×Zebu cows: 5 / 6 / 7 cows/ha gave 10,785 / 12,870 / 14,553 kg milk/ha in the rainy season at 12.0 / 12.0 / 11.6 kg/cow/day (Deresz 1994); 2 kg concentrate added +1.1 kg/cow/day (13.5 vs 14.6). Survey of 44 dairy farms that adopted it (CCPR-MG, 1999): average only 0.7 cows/ha, 8.2 L/cow/day, 2,095 L/ha/yr (median 1,695), milk R$0.28/L; mean long-term net income R$3,645/yr with 56.9% of farms (25 of 44, Table 2) negative (median negative); 6 of 44 quit. Napier was only 8.4 of 173 ha per farm.",
+   "simple": "On the research station, rotated Napier carried 7 cows/ha and gave 14,553 kg milk/ha in one rainy season. The 44 farms that copied it got only 0.7 cows/ha and 2,095 L/ha/yr — more than half lost money. The system works; the execution failed.",
+   "analogy": "Like buying a racing engine and running it on dirty fuel with no mechanic: the engine is fine, the shop wasn't ready.",
+   "chart": {
+    "type": "bars",
+    "title": "Milk per hectare: research station vs real farms (Napier rotation, MG)",
+    "labels": [
+     "Station 5 cows/ha (rains)",
+     "Station 7 cows/ha (rains)",
+     "44 farms (whole year)"
+    ],
+    "values": [
+     10785,
+     14553,
+     2095
+    ],
+    "unit": "kg or L milk/ha",
+    "highlight": 2,
+    "note": "Deresz 1994 table + Ch.3 Table 1"
+   },
+   "apply": {
+    "finca": "La Cruz: start with ONE small Napier block (2–5 ha), 3 days in / 30 out, fertilized, close to the milking pen — not the whole farm. Track cows/ha and litres/ha monthly.",
+    "dairy": "Milk per hectare is the number the plant should ask suppliers for: station 10–15 t/ha in the rains vs 2 t/ha on real farms — a 5–7× gap to close with technical support.",
+    "broker": "",
+    "msc": "Gap between station and farm results (adoption, management) is a classic MSc topic — 44-farm survey design is a template."
+   },
+   "links": [
+    "Agrees with Peres Netto 2011 (São Carlos): grazed pasture cut cost per litre 21% vs confinement — if managed well.",
+    "Clashes in spirit with Aguirre 1984 (Nayarit): rotation alone, at fixed stocking, gave no gain — the profit comes from stocking more, which needs fertilizer and management."
+   ],
+   "quiz": [
+    {
+     "q": "Station Napier rotation at 7 cows/ha produced how much milk per ha in the rainy season?",
+     "options": [
+      "≈14,500 kg",
+      "≈2,000 kg",
+      "≈50,000 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the 44 adopting farms average per ha per year?",
+     "options": [
+      "≈2,100 L",
+      "≈14,500 L",
+      "≈8,000 L"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Best first step for R at La Cruz?",
+     "options": [
+      "One small fertilized Napier block near the pen, measured monthly",
+      "Convert the whole farm at once",
+      "Rotate without fertilizer at the same stocking"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Rotational Napier grazing (3 d in / 30 d rest) + ~200 kg N and K2O/ha/yr, Holstein×Zebu cows",
+    "result": "Station: 5–7 cows/ha, 10,785–14,553 kg milk/ha per rainy season, ~12 kg/cow/day; real farms: 0.7 cows/ha, 2,095 L/ha/yr, 56.9% with negative long-term income",
+    "cost": "Station planning budget (Table 8, 5 cows/ha): costs 7,093 vs revenue 18,250 litres-equivalent/ha/yr; formation ranged across farms R$312–2,223/ha (1999); fertilizer today ≈ US$400–600/ha/yr for 200 kg N + K (estimate)",
+    "confidence": "medium — station trials replicated but rainy season only; farm survey of one cooperative, 1999, OCR-scanned tables"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz (rain all year) is where Napier rotation can run near station numbers — start with a small block. Aposentillo: Napier stops in the 5–6 month dry season without irrigation; use it for cut-and-carry or silage instead."
+   },
+   "evidence": "C",
+   "caveat": "The Skeptic: station numbers are rainy-season only with heavy fertilizer; the 44 farms that adopted it averaged 0.7 cows/ha and a negative median income — dry-season feed and management decide profit, not the paddocks.",
+   "transfer": "medium",
+   "trial": "La Cruz: 3 ha Napier into 11 paddocks (polywire, one trough), 3 d in / 30 d out, fertilized per soil test; 10 milking cows; litres/cow daily and cows/ha monthly for one rainy season vs the usual pasture."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, por encima de un índice de calor de ~72 cada punto extra le cuesta a una Holstein 0,41 kg de leche al día (Jersey 0,29) — 6,5 millones de registros de Costa Rica; mantén frescas las vacas más Holstein y los cruces cebú en Aposentillo. Además: cercar la laguna y bombear a un bebedero dio +9–10% de ganancia en 90 días (Saskatchewan), y el pasto elefante rotado dio 14.553 kg de leche/ha en la estación pero solo 2.095 L/ha en las 44 fincas que lo copiaron.",
+   "prep": [
+    {
+     "topic": "Florida (6) — suelos: fertilización nitrogenada de bahiagrass vs costo del fertilizante: carga y kg de ternero/ha (EN)",
+     "why": "Suelos es un tema flaco y el fertilizante es tu mayor gasto en pasto; el bahiagrass de Florida en suelos arenosos ácidos se parece a las tierras bajas de Nicaragua.",
+     "found": "Candidatos (sin abrir): UF/IFAS EDIS 108754; informe Ona 2022 sobre precio del fertilizante (Vendramini).",
+     "next": "Guardar kg N/ha, t MS/ha, carga o ganancia/ha con vs sin N, $ por kg N y por kg extra ganado."
+    },
+    {
+     "topic": "Namibia (6) — suplementación con sales/licks en sabana arbustiva: peso y estado nutricional (EN)",
+     "why": "Namibia está poco cubierta; una sabana semiárida con seca larga es lo más parecido a Aposentillo para suplementos de seca.",
+     "found": "Candidatos (sin abrir): tesis Universidad de Pretoria 2263/29621; nota de Meatco sobre alimentación en la seca.",
+     "next": "Guardar consumo g/día, cambio de peso con vs sin, % de paridos, costo del suplemento por cabeza por temporada."
+    },
+    {
+     "topic": "Texas (6) — sanidad: desparasitar novillos/jóvenes en pastoreo, kg ganados vs costo (EN)",
+     "why": "Sanidad/parásitos y Texas están poco cubiertos; tus destetes en La Cruz cargan parásitos en lluvias.",
+     "found": "Candidatos (sin abrir): TAMU 'Beef Cattle Browsing' marzo 2005; artículo Bovine Practitioner 2855.",
+     "next": "Guardar GDP desparasitados vs control, conteo de huevos, días, costo del producto, $ por kg extra."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "6,48 millones de registros diarios de leche de 123.869 vacas en 418 hatos lecheros especializados (49% Holstein, 34% Jersey, 17% Holstein×Jersey), 1990–2015, con ITH de temperatura/humedad máximas mensuales interpoladas de 17 estaciones. Por debajo de ITH ~72 no hubo pérdida significativa. De ITH 74 a 88 cada punto extra costó −0,41 (Holstein), −0,36 (H×J) y −0,29 kg leche/vaca/día (Jersey); en general −0,26 kg/punto, de 19,7 kg con ITH 60–64 a ~13,3 kg con 88. Estrés moderado (ITH 75) vs severo (85) = 1.261 / 1.087 / 884 kg por lactancia, '$680 / 577 / 477' por lactancia (Discusión; moneda no indicada; el resumen da $587 para H×J). Los hatos de la zona Norte llegaron a ITH máximo ~85–89.",
+     "simple": "Por encima de un índice de calor de ~72, cada punto extra costó 0,41 kg de leche/día en Holstein, 0,36 en Holstein×Jersey y 0,29 en Jersey. Tierras bajas calientes vs altura fresca: ~1.260 kg menos por lactancia Holstein. 6,5 millones de registros.",
+     "analogy": "Como un camión que pierde un poco de fuerza por cada grado que se calienta el motor — mientras más Holstein lleva el motor, más pierde.",
+     "chart": {
+      "title": "Leche perdida por cada punto de ITH sobre ~74 (kg/vaca/día)",
+      "labels": [
+       "Holstein",
+       "Holstein×Jersey",
+       "Jersey"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo está en rango 'severo' (ITH ~80–88 al mediodía, estimación): deja las vacas más Holstein en La Cruz o dales sombra + agua cerca del corral de ordeño; en Aposentillo, fracciones tolerantes (½ o menos Holstein + cebú).",
+      "dairy": "Para planear el acopio, espera 3–5 kg/vaca/día menos en los meses más calientes de vacas muy Holstein en el Pacífico (derivado de las pendientes); compra leche donde las vacas estén más frescas o sean más cebú.",
+      "broker": "",
+      "msc": "Buen conjunto dosis-respuesta (6,5 M registros, GLMM) — plantilla para una maestría sobre ITH × fracción cebú en Nicaragua."
+     },
+     "links": [
+      "Coincide con Rodrigues 2010 (Uberlândia): enfriar vacas en ordeño dio +2,33 kg leche/día.",
+      "Encaja con Ferro 2016: el Brahman tolera mejor el calor que los cruces lecheros — este paper no tenía cebú, así que es el peor caso."
+     ],
+     "quiz": [
+      {
+       "q": "Por encima de ITH ~74, ¿cuánta leche pierde una Holstein por cada punto extra?",
+       "options": [
+        "≈0,41 kg/día",
+        "≈2 kg/día",
+        "≈0,01 kg/día"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Desde qué ITH empezaron a notarse las pérdidas?",
+       "options": [
+        "≈72",
+        "≈50",
+        "≈95"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Dónde deberías tener tus vacas más Holstein?",
+       "options": [
+        "En lugar más fresco o con sombra + agua; cruces tolerantes en Aposentillo",
+        "A pleno sol en Aposentillo",
+        "Da igual"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Carga de calor: cada punto de ITH sobre ~74 (sin enfriamiento)",
+      "result": "−0,41 / −0,36 / −0,29 kg leche/vaca/día (Holstein / H×J / Jersey); calor severo vs moderado ≈ −1.261 / −1.087 / −884 kg por lactancia",
+      "cost": "'$680 / 577 / 477' por vaca por lactancia (moneda no indicada); estimación a US$0,45/L ≈ US$570 por lactancia Holstein",
+      "confidence": "alta para lecherías taurinas especializadas (6,5 M registros, 26 años); baja como número exacto para cruces cebú — observacional, ITH máximo mensual de estaciones, sin datos de sombra"
+     },
+     "nicaragua": {
+      "why": "Úsalo como regla: mientras más Holstein, más leche roba el calor. Aposentillo (Pacífico, caliente) va con ½ o menos Holstein con cebú, más sombra y agua cerca del corral; La Cruz también es caliente y húmeda, así que la humedad cuenta. Mide tu propio ITH con un termohigrómetro de ~US$20."
+     },
+     "caveat": "The Skeptic: no hay cruces cebú en los datos — la sangre Brahman/Gyr aplana la curva de calor, así que tu pérdida por punto de ITH probablemente es menor; el ITH viene de máximos mensuales de estaciones, y el calor se confunde con región, alimentación y manejo.",
+     "trial": "Termohigrómetro en el corral de ordeño de Aposentillo: anota el ITH de las 2 pm cada día por 2 meses junto a los litros de cada grupo; compara ½ vs ¾ Holstein."
+    },
+    {
+     "finding": "Western Beef Development Centre, Saskatchewan, 1999–2003: 44 novillos Hereford en 5 años y 40 pares vaca-ternero Angus en 3 años. Cuatro tratamientos: acceso directo al reservorio (laguna) vs agua bombeada a bebedero sin tratar, aireada, o coagulada + clorada. El agua aireada o coagulada tendió a mejorar la ganancia de los novillos frente al agua sin tratar (P<0,05) en 3 de 5 años; solo bombear mejoró un poco; el agua aireada dio terneros más pesados a inicios del verano. Titular de los autores: +9–10% de ganancia en 90 días de pastoreo en la mayoría de los años. NDSU 2007 (ensayos de Saskatchewan en la finca Termuende, '3 ensayos en 4 años', sin nombrar a Lardner): +0,33 lb/día (~0,15 kg/día) frente a beber directo de la laguna, y más pastoreo, menos descanso. La química del agua no difirió significativamente. Sin costos.",
+     "simple": "Cerca la laguna y bombea su agua a un bebedero (mejor si está aireada): +9–10% de ganancia en 90 días, unos +0,15 kg/día, y el ganado pastoreó más. Funcionó en 3 de 5 años. Canadá, razas de carne, solo resumen.",
+     "analogy": "Como darle a la cuadrilla un botellón de agua limpia en vez de la zanja con lodo: no toman mucho más, pero trabajan más tiempo en el campo.",
+     "chart": {
+      "title": "Ganancia extra vs beber directo de la laguna (temporada de 90 días)",
+      "labels": [
+       "Acceso directo a la laguna",
+       "Bombeada/aireada a bebedero"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo en la seca: cerca la laguna principal, bombea a un bebedero de 500–1.000 L con flotador; pon primero a los jóvenes (destetes, novillas).",
+      "dairy": "Agua limpia también reduce lodo y estiércol en las ubres — pezones más limpios al ordeño (no medido aquí).",
+      "broker": "Una finca con lagunas cercadas + bebederos y bomba vale más que una donde el ganado entra al agua.",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con Willms 2002 (Alberta/BC, mismo equipo): agua limpia en bebedero +20–23% de ganancia en novillas vs laguna.",
+      "Coincide con Bica 2021 (Rio Grande do Sul): bebedero de la misma laguna 0,44 vs 0,34 kg/d."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta ganancia extra dio bombear/airear el agua de la laguna a un bebedero en 90 días?",
+       "options": [
+        "+9–10%",
+        "+40%",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuántos kg/día son aproximadamente (NDSU)?",
+       "options": [
+        "≈ +0,15 kg/día",
+        "≈ +1 kg/día",
+        "≈ +0,01 kg/día"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Dónde lo probarías primero?",
+       "options": [
+        "Laguna de Aposentillo, destetes, en la seca",
+        "Río de La Cruz en lluvias",
+        "Sala de ordeño"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Cercar la laguna y bombear su agua a un bebedero (aireada o tratada) en vez de acceso directo",
+      "result": "+9–10% de ganancia en 90 días (≈ +0,15 kg/día, NDSU); más tiempo pastoreando; terneros más pesados a inicios del verano (aireada)",
+      "cost": "No reportado. Estimación para Nicaragua: bomba solar + bebedero de 1.000 L + cerca ≈ US$800–1.500 por punto de agua; con +0,15 kg/d × 30 destetes × 120 d ≈ 540 kg (~US$1.100 a US$2/kg) → se paga en ~1–2 secas (estimación)",
+      "confidence": "media-baja — revisado por pares, 5 años, pero solo el resumen; efecto en 3 de 5 años; grupos pequeños; Hereford/Angus en Canadá"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: sí — las lagunas bajan y se enlodan en la seca, justo cuando importa; empieza con destetes/novillas. La Cruz: menos prioridad (mucha agua corriente), pero cercar evita que pisoteen las orillas."
+     },
+     "caveat": "The Skeptic: la química del agua no cambió, así que la ganancia puede venir del bebedero mismo (sin lodo, sin pisoteo) más que del agua limpia — un bebedero sin aireación quizá dé casi todo. Efecto solo en 3 de 5 años; sin cebú, sin costos.",
+     "trial": "Aposentillo en la seca: 15 destetes con laguna cercada → bebedero bombeado vs 15 bebiendo de la laguna; pesar 0/60/120 d; anotar costo de bomba + bebedero + cerca."
+    },
+    {
+     "finding": "Ensayos de estación de Embrapa (Juiz de Fora, MG): pasto elefante pastoreado 3 días, descanso 30 días, ~200 kg N + 200 kg K2O/ha/año, vacas Holstein×Cebú: 5 / 6 / 7 vacas/ha dieron 10.785 / 12.870 / 14.553 kg leche/ha en la época de lluvias con 12,0 / 12,0 / 11,6 kg/vaca/día (Deresz 1994); 2 kg de concentrado añadieron +1,1 kg/vaca/día (13,5 vs 14,6). Encuesta de 44 lecherías que lo adoptaron (CCPR-MG, 1999): promedio de solo 0,7 vacas/ha, 8,2 L/vaca/día, 2.095 L/ha/año (mediana 1.695), leche R$0,28/L; ingreso neto de largo plazo medio R$3.645/año con 56,9% de las fincas (25 de 44, Tabla 2) en negativo (mediana negativa); 6 de 44 abandonaron. El elefante ocupaba solo 8,4 de 173 ha por finca.",
+     "simple": "En la estación, el pasto elefante rotado cargó 7 vacas/ha y dio 14.553 kg de leche/ha en una época de lluvias. Las 44 fincas que lo copiaron lograron solo 0,7 vacas/ha y 2.095 L/ha/año — más de la mitad perdió plata. El sistema funciona; falló la ejecución.",
+     "analogy": "Como comprar un motor de carreras y ponerle combustible sucio sin mecánico: el motor está bien, el taller no estaba listo.",
+     "chart": {
+      "title": "Leche por hectárea: estación vs fincas reales (rotación de elefante, MG)",
+      "labels": [
+       "Estación 5 vacas/ha (lluvias)",
+       "Estación 7 vacas/ha (lluvias)",
+       "44 fincas (año completo)"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz: empieza con UN bloque pequeño de elefante (2–5 ha), 3 días dentro / 30 fuera, fertilizado, cerca del corral de ordeño — no toda la finca. Mide vacas/ha y litros/ha cada mes.",
+      "dairy": "Leche por hectárea es el número que la planta debe pedir a sus proveedores: estación 10–15 t/ha en lluvias vs 2 t/ha en fincas reales — una brecha de 5–7× que se cierra con asistencia técnica.",
+      "broker": "",
+      "msc": "La brecha entre estación y finca (adopción, manejo) es un tema clásico de maestría — la encuesta de 44 fincas sirve de plantilla."
+     },
+     "links": [
+      "Coincide con Peres Netto 2011 (São Carlos): pasto pastoreado bajó el costo por litro 21% vs confinamiento — si se maneja bien.",
+      "Choca en espíritu con Aguirre 1984 (Nayarit): rotar solo, con la misma carga, no dio ganancia — la plata viene de cargar más, y eso pide fertilizante y manejo."
+     ],
+     "quiz": [
+      {
+       "q": "La rotación de elefante en la estación con 7 vacas/ha, ¿cuánta leche/ha dio en lluvias?",
+       "options": [
+        "≈14.500 kg",
+        "≈2.000 kg",
+        "≈50.000 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuánto promediaron por ha/año las 44 fincas que lo adoptaron?",
+       "options": [
+        "≈2.100 L",
+        "≈14.500 L",
+        "≈8.000 L"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Mejor primer paso para ti en La Cruz?",
+       "options": [
+        "Un bloque pequeño de elefante fertilizado cerca del corral, medido cada mes",
+        "Convertir toda la finca de una vez",
+        "Rotar sin fertilizar con la misma carga"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Pastoreo rotativo de elefante (3 d dentro / 30 d descanso) + ~200 kg N y K2O/ha/año, vacas Holstein×Cebú",
+      "result": "Estación: 5–7 vacas/ha, 10.785–14.553 kg leche/ha por época de lluvias, ~12 kg/vaca/día; fincas reales: 0,7 vacas/ha, 2.095 L/ha/año, 56,9% con ingreso de largo plazo negativo",
+      "cost": "Presupuesto de estación (Tabla 8, 5 vacas/ha): costos 7.093 vs ingreso 18.250 litros-equivalente/ha/año; formación entre R$312 y 2.223/ha según la finca (1999); fertilizante hoy ≈ US$400–600/ha/año para 200 kg N + K (estimación)",
+      "confidence": "media — ensayos de estación con repeticiones pero solo en lluvias; encuesta de una cooperativa, 1999, tablas escaneadas"
+     },
+     "nicaragua": {
+      "why": "La Cruz (llueve todo el año) es donde la rotación de elefante puede acercarse a los números de estación — empieza con un bloque pequeño. Aposentillo: el elefante se para en los 5–6 meses de seca sin riego; úsalo para corte y acarreo o ensilaje."
+     },
+     "caveat": "The Skeptic: los números de estación son solo de lluvias con mucho fertilizante; las 44 fincas que lo adoptaron promediaron 0,7 vacas/ha y un ingreso mediano negativo — la comida de la seca y el manejo deciden la ganancia, no los potreros.",
+     "trial": "La Cruz: 3 ha de elefante en 11 potreros (cinta eléctrica, un bebedero), 3 d dentro / 30 fuera, fertilizado según análisis de suelo; 10 vacas en ordeño; litros/vaca diario y vacas/ha mensual por una época de lluvias vs el potrero de siempre."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, acima de um índice de calor de ~72 cada ponto extra custa a uma Holandesa 0,41 kg de leite por dia (Jersey 0,29) — 6,5 milhões de registros da Costa Rica; mantenha as vacas mais Holandesas frescas e as mestiças zebu em Aposentillo. E mais: cercar o açude e bombear para um bebedouro deu +9–10% de ganho em 90 dias (Saskatchewan), e o capim-elefante rotacionado deu 14.553 kg de leite/ha na estação mas só 2.095 L/ha nas 44 fazendas que copiaram.",
+   "prep": [
+    {
+     "topic": "Flórida (6) — solos: adubação nitrogenada de bahiagrass vs custo do adubo: lotação e kg de bezerro/ha (EN)",
+     "why": "Solos é tema pouco coberto e o adubo é seu maior gasto com pasto; o bahiagrass da Flórida em solos arenosos ácidos parece as baixadas da Nicarágua.",
+     "found": "Candidatos (não abertos): UF/IFAS EDIS 108754; relatório Ona 2022 sobre preço do adubo (Vendramini).",
+     "next": "Guardar kg N/ha, t MS/ha, lotação ou ganho/ha com vs sem N, $ por kg N e por kg extra ganho."
+    },
+    {
+     "topic": "Namíbia (6) — suplementação com sal mineral/proteinado em savana arbustiva: peso e estado nutricional (EN)",
+     "why": "Namíbia está pouco coberta; savana semiárida com seca longa é o mais parecido com Aposentillo para suplemento de seca.",
+     "found": "Candidatos (não abertos): tese Universidade de Pretória 2263/29621; nota da Meatco sobre alimentação na seca.",
+     "next": "Guardar consumo g/dia, mudança de peso com vs sem, % de parição, custo do suplemento por cabeça por temporada."
+    },
+    {
+     "topic": "Texas (6) — sanidade: vermifugar garrotes/jovens no pasto, kg ganhos vs custo (EN)",
+     "why": "Sanidade/parasitas e Texas pouco cobertos; seus desmamados em La Cruz carregam vermes nas chuvas.",
+     "found": "Candidatos (não abertos): TAMU 'Beef Cattle Browsing' março 2005; artigo Bovine Practitioner 2855.",
+     "next": "Guardar GMD vermifugados vs controle, OPG, dias, custo do produto, $ por kg extra."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "6,48 milhões de registros diários de leite de 123.869 vacas em 418 rebanhos leiteiros especializados (49% Holandês, 34% Jersey, 17% Holandês×Jersey), 1990–2015, com ITU de temperatura/umidade máximas mensais interpoladas de 17 estações. Abaixo de ITU ~72 não houve perda significativa. De ITU 74 a 88 cada ponto extra custou −0,41 (Holandês), −0,36 (H×J) e −0,29 kg leite/vaca/dia (Jersey); no geral −0,26 kg/ponto, de 19,7 kg com ITU 60–64 a ~13,3 kg com 88. Estresse moderado (ITU 75) vs severo (85) = 1.261 / 1.087 / 884 kg por lactação, '$680 / 577 / 477' por lactação (Discussão; moeda não informada; o resumo dá $587 para H×J). Rebanhos da região Norte chegaram a ITU máximo ~85–89.",
+     "simple": "Acima de um índice de calor de ~72, cada ponto extra custou 0,41 kg de leite/dia na Holandesa, 0,36 na Holandês×Jersey e 0,29 na Jersey. Baixada quente vs altitude fresca: ~1.260 kg a menos por lactação Holandesa. 6,5 milhões de registros.",
+     "analogy": "Como um caminhão que perde um pouco de força a cada grau que o motor esquenta — quanto mais Holandês no motor, mais perde.",
+     "chart": {
+      "title": "Leite perdido por ponto de ITU acima de ~74 (kg/vaca/dia)",
+      "labels": [
+       "Holandês",
+       "Holandês×Jersey",
+       "Jersey"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo está na faixa 'severa' (ITU ~80–88 ao meio-dia, estimativa): deixe as vacas mais Holandesas em La Cruz ou dê sombra + água perto do curral de ordenha; em Aposentillo, frações tolerantes (½ ou menos Holandês + zebu).",
+      "dairy": "Para planejar a captação, espere 3–5 kg/vaca/dia a menos nos meses mais quentes de vacas muito Holandesas no Pacífico (derivado das inclinações); compre leite onde as vacas estão mais frescas ou são mais zebu.",
+      "broker": "",
+      "msc": "Bom conjunto dose-resposta (6,5 M registros, GLMM) — modelo para um mestrado sobre ITU × fração zebu na Nicarágua."
+     },
+     "links": [
+      "Concorda com Rodrigues 2010 (Uberlândia): resfriar vacas em lactação deu +2,33 kg leite/dia.",
+      "Encaixa com Ferro 2016: o Brahman tolera melhor o calor que os mestiços leiteiros — este artigo não tinha zebu, então é o pior caso."
+     ],
+     "quiz": [
+      {
+       "q": "Acima de ITU ~74, quanto leite uma Holandesa perde por ponto extra?",
+       "options": [
+        "≈0,41 kg/dia",
+        "≈2 kg/dia",
+        "≈0,01 kg/dia"
+       ],
+       "a": 0
+      },
+      {
+       "q": "A partir de qual ITU as perdas apareceram?",
+       "options": [
+        "≈72",
+        "≈50",
+        "≈95"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Onde você deve manter suas vacas mais Holandesas?",
+       "options": [
+        "Em lugar mais fresco ou com sombra + água; mestiças tolerantes em Aposentillo",
+        "A pleno sol em Aposentillo",
+        "Tanto faz"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Carga de calor: cada ponto de ITU acima de ~74 (sem resfriamento)",
+      "result": "−0,41 / −0,36 / −0,29 kg leite/vaca/dia (Holandês / H×J / Jersey); calor severo vs moderado ≈ −1.261 / −1.087 / −884 kg por lactação",
+      "cost": "'$680 / 577 / 477' por vaca por lactação (moeda não informada); estimativa a US$0,45/L ≈ US$570 por lactação Holandesa",
+      "confidence": "alta para leiteiras taurinas especializadas (6,5 M registros, 26 anos); baixa como número exato para mestiças zebu — observacional, ITU máximo mensal de estações, sem dados de sombra"
+     },
+     "nicaragua": {
+      "why": "Use como regra: quanto mais Holandês, mais leite o calor rouba. Aposentillo (Pacífico, quente) combina com ½ ou menos Holandês com zebu, mais sombra e água perto do curral; La Cruz também é quente e úmida, então a umidade conta. Meça seu próprio ITU com um termo-higrômetro de ~US$20."
+     },
+     "caveat": "The Skeptic: não há mestiças zebu nos dados — o sangue Brahman/Gir achata a curva de calor, então sua perda por ponto de ITU provavelmente é menor; o ITU vem de máximas mensais de estações, e o calor se confunde com região, alimentação e manejo.",
+     "trial": "Termo-higrômetro no curral de ordenha de Aposentillo: anote o ITU das 14h por 2 meses junto aos litros de cada grupo; compare ½ vs ¾ Holandês."
+    },
+    {
+     "finding": "Western Beef Development Centre, Saskatchewan, 1999–2003: 44 novilhos Hereford em 5 anos e 40 pares vaca-bezerro Angus em 3 anos. Quatro tratamentos: acesso direto ao açude vs água bombeada para bebedouro sem tratamento, aerada, ou coagulada + clorada. A água aerada ou coagulada tendeu a melhorar o ganho dos novilhos sobre a água sem tratamento (P<0,05) em 3 de 5 anos; só bombear melhorou um pouco; a água aerada deu bezerros mais pesados no início do verão. Manchete dos autores: +9–10% de ganho em 90 dias de pastejo na maioria dos anos. NDSU 2007 (ensaios de Saskatchewan na fazenda Termuende, '3 ensaios em 4 anos', sem citar Lardner): +0,33 lb/dia (~0,15 kg/dia) vs beber direto do açude, e mais pastejo, menos ócio. A química da água não diferiu significativamente. Sem custos.",
+     "simple": "Cerque o açude e bombeie a água para um bebedouro (melhor se aerada): +9–10% de ganho em 90 dias, cerca de +0,15 kg/dia, e o gado pastejou mais. Funcionou em 3 de 5 anos. Canadá, raças de corte, só o resumo.",
+     "analogy": "Como dar à turma um galão de água limpa em vez da vala com barro: não bebem muito mais, mas trabalham mais tempo no campo.",
+     "chart": {
+      "title": "Ganho extra vs beber direto do açude (temporada de 90 dias)",
+      "labels": [
+       "Acesso direto ao açude",
+       "Bombeada/aerada ao bebedouro"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo na seca: cerque o açude principal, bombeie para um bebedouro de 500–1.000 L com boia; coloque primeiro os jovens (desmamados, novilhas).",
+      "dairy": "Água limpa também reduz barro e esterco no úbere — tetos mais limpos na ordenha (não medido aqui).",
+      "broker": "Uma fazenda com açudes cercados + bebedouros e bomba vale mais que uma onde o gado entra na água.",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com Willms 2002 (Alberta/BC, mesma equipe): água limpa no bebedouro +20–23% de ganho em novilhas vs açude.",
+      "Concorda com Bica 2021 (Rio Grande do Sul): bebedouro do mesmo açude 0,44 vs 0,34 kg/d."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto ganho extra deu bombear/aerar a água do açude para um bebedouro em 90 dias?",
+       "options": [
+        "+9–10%",
+        "+40%",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quantos kg/dia são aproximadamente (NDSU)?",
+       "options": [
+        "≈ +0,15 kg/dia",
+        "≈ +1 kg/dia",
+        "≈ +0,01 kg/dia"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Onde você testaria primeiro?",
+       "options": [
+        "Açude de Aposentillo, desmamados, na seca",
+        "Rio de La Cruz nas chuvas",
+        "Sala de ordenha"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Cercar o açude e bombear a água para bebedouro (aerada ou tratada) em vez de acesso direto",
+      "result": "+9–10% de ganho em 90 dias (≈ +0,15 kg/dia, NDSU); mais tempo pastejando; bezerros mais pesados no início do verão (aerada)",
+      "cost": "Não informado. Estimativa para a Nicarágua: bomba solar + bebedouro de 1.000 L + cerca ≈ US$800–1.500 por ponto de água; com +0,15 kg/d × 30 desmamados × 120 d ≈ 540 kg (~US$1.100 a US$2/kg) → paga em ~1–2 secas (estimativa)",
+      "confidence": "média-baixa — revisado por pares, 5 anos, mas só o resumo; efeito em 3 de 5 anos; grupos pequenos; Hereford/Angus no Canadá"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: sim — os açudes baixam e viram barro na seca, justamente quando importa; comece com desmamados/novilhas. La Cruz: menos prioridade (muita água corrente), mas cercar evita pisoteio das margens."
+     },
+     "caveat": "The Skeptic: a química da água não mudou, então o ganho pode vir do próprio bebedouro (sem barro, sem pisoteio) mais que da água limpa — um bebedouro sem aeração talvez dê quase tudo. Efeito só em 3 de 5 anos; sem zebu, sem custos.",
+     "trial": "Aposentillo na seca: 15 desmamados com açude cercado → bebedouro bombeado vs 15 bebendo do açude; pesar 0/60/120 d; anotar custo de bomba + bebedouro + cerca."
+    },
+    {
+     "finding": "Ensaios de estação da Embrapa (Juiz de Fora, MG): capim-elefante pastejado 3 dias, descanso 30 dias, ~200 kg N + 200 kg K2O/ha/ano, vacas Holandês×Zebu: 5 / 6 / 7 vacas/ha deram 10.785 / 12.870 / 14.553 kg leite/ha na época das águas com 12,0 / 12,0 / 11,6 kg/vaca/dia (Deresz 1994); 2 kg de concentrado somaram +1,1 kg/vaca/dia (13,5 vs 14,6). Levantamento de 44 fazendas que adotaram (CCPR-MG, 1999): média de só 0,7 vaca/ha, 8,2 L/vaca/dia, 2.095 L/ha/ano (mediana 1.695), leite R$0,28/L; renda líquida de longo prazo média R$3.645/ano com 56,9% das fazendas (25 de 44, Tabela 2) negativa (mediana negativa); 6 de 44 desistiram. O capim-elefante ocupava só 8,4 de 173 ha por fazenda.",
+     "simple": "Na estação, o capim-elefante rotacionado suportou 7 vacas/ha e deu 14.553 kg de leite/ha em uma época das águas. As 44 fazendas que copiaram conseguiram só 0,7 vaca/ha e 2.095 L/ha/ano — mais da metade perdeu dinheiro. O sistema funciona; faltou execução.",
+     "analogy": "Como comprar um motor de corrida e usar combustível sujo sem mecânico: o motor é bom, a oficina não estava pronta.",
+     "chart": {
+      "title": "Leite por hectare: estação vs fazendas reais (rotação de capim-elefante, MG)",
+      "labels": [
+       "Estação 5 vacas/ha (águas)",
+       "Estação 7 vacas/ha (águas)",
+       "44 fazendas (ano todo)"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz: comece com UM bloco pequeno de capim-elefante (2–5 ha), 3 dias dentro / 30 fora, adubado, perto do curral de ordenha — não a fazenda inteira. Meça vacas/ha e litros/ha todo mês.",
+      "dairy": "Leite por hectare é o número que o laticínio deve pedir aos fornecedores: estação 10–15 t/ha nas águas vs 2 t/ha nas fazendas reais — uma diferença de 5–7× para fechar com assistência técnica.",
+      "broker": "",
+      "msc": "A diferença entre estação e fazenda (adoção, manejo) é tema clássico de mestrado — o levantamento de 44 fazendas serve de modelo."
+     },
+     "links": [
+      "Concorda com Peres Netto 2011 (São Carlos): pasto pastejado baixou o custo por litro 21% vs confinamento — se bem manejado.",
+      "Contrasta com Aguirre 1984 (Nayarit): só rotacionar, com a mesma lotação, não deu ganho — o lucro vem de lotar mais, e isso pede adubo e manejo."
+     ],
+     "quiz": [
+      {
+       "q": "A rotação de capim-elefante na estação com 7 vacas/ha deu quanto leite/ha nas águas?",
+       "options": [
+        "≈14.500 kg",
+        "≈2.000 kg",
+        "≈50.000 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quanto as 44 fazendas que adotaram fizeram por ha/ano?",
+       "options": [
+        "≈2.100 L",
+        "≈14.500 L",
+        "≈8.000 L"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Melhor primeiro passo para você em La Cruz?",
+       "options": [
+        "Um bloco pequeno de capim-elefante adubado perto do curral, medido todo mês",
+        "Converter a fazenda inteira de uma vez",
+        "Rotacionar sem adubo com a mesma lotação"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Pastejo rotacionado de capim-elefante (3 d dentro / 30 d descanso) + ~200 kg N e K2O/ha/ano, vacas Holandês×Zebu",
+      "result": "Estação: 5–7 vacas/ha, 10.785–14.553 kg leite/ha por época das águas, ~12 kg/vaca/dia; fazendas reais: 0,7 vaca/ha, 2.095 L/ha/ano, 56,9% com renda de longo prazo negativa",
+      "cost": "Orçamento de estação (Tabela 8, 5 vacas/ha): custos 7.093 vs receita 18.250 litros-equivalente/ha/ano; formação entre R$312 e 2.223/ha conforme a fazenda (1999); adubo hoje ≈ US$400–600/ha/ano para 200 kg N + K (estimativa)",
+      "confidence": "média — ensaios de estação com repetições mas só nas águas; levantamento de uma cooperativa, 1999, tabelas escaneadas"
+     },
+     "nicaragua": {
+      "why": "La Cruz (chove o ano todo) é onde a rotação de capim-elefante pode chegar perto dos números de estação — comece com um bloco pequeno. Aposentillo: o capim-elefante para nos 5–6 meses de seca sem irrigação; use para corte e trato no cocho ou silagem."
+     },
+     "caveat": "The Skeptic: os números de estação são só das águas com muito adubo; as 44 fazendas que adotaram tiveram 0,7 vaca/ha e renda mediana negativa — a comida da seca e o manejo decidem o lucro, não os piquetes.",
+     "trial": "La Cruz: 3 ha de capim-elefante em 11 piquetes (fita elétrica, um bebedouro), 3 d dentro / 30 fora, adubado conforme análise de solo; 10 vacas em lactação; litros/vaca diário e vacas/ha mensal por uma época das águas vs o pasto de sempre."
+    }
+   ]
+  }
+ }
+}
