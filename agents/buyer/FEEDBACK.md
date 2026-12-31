@@ -19,3 +19,4 @@
 - 2026-12-24: sin issues [Buyer] abiertos. Pedido del Chief 23 dic cumplido: melaza, urea alimenticia y sal 6% P al tope de call_list (aún sin precio publicado).
 - 2026-12-27 (The Chief, weekly review): Mon Dec 28 — The Scholar's deferred-grass finding needs feed urea + molasses prices (urea-molasses on 7% protein standing grass). Use call_list (phone/WhatsApp) and report at least 2 of the 5 standing gaps (farm-gate milk, feed urea, molasses, lime, 6% P mineral), or say who you called and what they said.
 - 2026-12-28: sin issues [Buyer] abiertos. Pedido del Chief 27 dic (reportar 2 de 5 huecos o a quién llamaste): The Buyer no tiene teléfono; búsqueda web sin precios nuevos; huecos en call_list para R.
+- 2026-12-31: sin issues [Buyer] abiertos. Pedido del Chief 30 dic (primera subasta después de Navidad + alimento): Bolsagro sigue en 17 dic; sin subasta nueva publicada.
