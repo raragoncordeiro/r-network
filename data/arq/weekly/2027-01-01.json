@@ -1,0 +1,769 @@
+{
+ "id": "2027-01-01",
+ "date": "2027-01-01",
+ "week": 5,
+ "theme": "Lot layout & house form",
+ "summary": "Hey Ricardo, this week in one line: the cheapest cooling, quake and flood protection you will ever buy is drawn with string and a pencil before the first footing — and none of it can be added later. Read the lot in this order: the law and the water first (nothing within 50 m of the average high-tide mark under Ley 690; floor above the highest flood three old neighbours remember + 0.5–1 m, our estimate), then the sun (long axis east–west: in June an east or west wall takes ~3× the sun of a south wall, CIBSE), then the wind (a house steals the breeze for up to 5× its height behind it — ~17.5 m for a worker house, MIL-HDBK-1011/2). Then keep the form dumb and strong: rectangles no longer than 2:1, an L built as two boxes with a clear 5 cm gap (or a ≥1 m breezeway on the Caribbean), one hip roof per box, zero ornament — a jagged plan cost 4–12% more per m² in a cost study. Zone by the wind — bedrooms upwind, fogón and septic downwind, tank ≥20 m and drain field ≥30 m from the well by Nicaraguan norm — and finish the edges with a living fence at ~C$20 a stake instead of C$100 a post (2019 farm record).",
+ "wins": [
+  "Turn the house before you pour: long axis east–west (±15°, MSF), one room deep, west end for bathroom/storage. Cost C$0 + ~C$200 of string and poles (estimate). In June an E/W wall gets ~3× the sun of a south wall (CIBSE, latitude 10°); cross-ventilated rooms get 30–40% of outdoor wind speed vs 5–15% for one-sided rooms (MIL-HDBK-1011/2).",
+  "One week of site reading before the plan: ribbons on 3 m poles logged 3× a day for 2–3 weeks, a steel benchmark, a clear-hose level and ≥3 neighbours' flood marks. ≈ C$2,000 (estimate at the 2026 construction minimum wage). Floor = highest credible mark + 0.5 m Pacific / + 1 m Caribbean (our estimate; PNNL asks ≥1 ft above the base flood for coastal piers), ground falling ≥4% for 3 m (IRC via PNNL).",
+  "Leave the courtyard open on two sides, toward the east wind: C$0. In a hot-humid Dhaka simulation the fully enclosed court stalled at ~0.15 m/s and the open court ran ~6 °C lower felt temperature (PET) most of the day (Sharmin & Steemers). Steal León's ratio: corredor depth = ½ the room depth (Estrada-Castillo 2021).",
+  "Zone by the wind on paper: bedrooms upwind, living + corredor in the middle, kitchen/laundry/baths downwind on ONE wet wall — in the worker houses that is also the hot west, so the service rooms double as the sun shield (UN-Habitat, energy.gov.au). C$0; moving a kitchen after the slab costs a rebuild.",
+  "Stagger the worker rows: houses 6 m wide with 6–8 m gaps, the second row ~9 m back and shifted half a step so every house faces a gap; rows turned 20–30° to the wind (UN-Habitat). 10 houses ≈ 1,600 m² vs ≈ 1,900 m² for a straight 5H grid (own math). Cost: ~C$500 of stakes and ribbon + 1 day for 2 workers (estimate).",
+  "Delete the McMansion: one rectangle, one hip roof, no cornice, parapet or fake column. A 96 m² house as 8 × 12 m has 40 m of wall; the same area with two bump-outs has 44 m (+10%) ≈ 130 more blocks ≈ C$4,200 in block alone (own math at C$32/block); a cost study found +4–12% per m² for irregular plans (Ibrahim 2007). Spend it on the door, the corredor and R's tiles.",
+  "Plant the boundary: 2 m stakes of madero negro / jiñocuabo every 2 m at the first rains. 100 m ≈ C$1,000 in living stakes vs ≈ C$5,000 in dead posts (2019 Dipilto prices, own math); untreated posts lasted 4–4.5 years in a wet-tropics test (USDA PSW-171). Bonus: fodder (18–30% crude protein, fed wilted, as 20–40% of the diet — Tropical Forages) and firewood."
+ ],
+ "investments": [
+  "Build every L, T or U as separate rectangles ≤2:1: own tie columns, bond beam and roof per box, a clear 5 cm gap from roof to plinth (Nicaragua's 1983 minimum; IS 4326 accepts 25 mm for one storey) cast against compressible board. ≈ C$12,000–18,000 per house (estimate). At La Cruz use a roofed ≥1 m breezeway instead — a hurricane peels the flashing over a 5 cm gap. Avoids cracking at the inside corner and the leaky roof valley.",
+  "Kitchen pavilion with a Justa chimney stove, downwind or crosswind, ≥6–8 m from bedrooms (estimate), zinc roof strapped like the corredor: stove C$6,462.5 ≈ US$196 (WOCAT, Dipilto 2019) + C$15–30k pavilion and walkway (estimate). In a Honduran study kitchen PM2.5 fell 62% (360 → 137 µg/m³, Young 2018) — still ~5.5× the WHO 2005 guideline, so distance and wind matter. Wood saved ≈ 1.8 t per family per year (own math, estimate).",
+  "One water point uphill, one sanitation zone downhill: a single sealed well or tank on the high side piped to every house, own toilet + shower per house, treatment on the low side beyond 30 m (NTON, unofficial copy). ≈ US$1,500–4,000 engineered plan + piping for 10 houses (estimate). Sizes: ≥80 L/person/day → 4,000 L/day for 50 people (IFC/EBRD minimum via MCC, own math).",
+  "La Cruz, if the flood mark puts the floor more than ~1 m up: engineer-designed, braced reinforced-concrete or treated-hardwood posts with open space below, not a fill pad (a 165 m² pad 0.6 m high ≈ 99 m³ compacted, 125–140 m³ loose — own math/estimate). Roughly +10–20% of structure cost (estimate). Unbraced tall posts are a soft storey.",
+  "Wing walls where the east wind runs along the house: a full-height ~1 m block fin on the downwind side of each windward window, or let the bathroom block stick out to do it. ≈ C$2–4k per wall (estimate). Up to +15% indoor air speed at oblique wind and up to +100% in rooms that open on one side only (MIL-HDBK-1011/2).",
+  "Choose and place trees for the hurricane: jiñocuabo (gumbo limbo) in UF's highest wind-resistance group; mango, malinche and almendro medium-low; Casuarina and Ficus benjamina lowest (UF/IFAS FOR 118). Give each >7 m² of soil (survival 64% → 91% after Georges), plant in groups, prune yearly, never cut roots closer than 5× trunk diameter, and keep big trees their mature height from the roof on the Caribbean (estimate). Seedlings ~C$15 (WOCAT 2019)."
+ ],
+ "guide": [
+  "1 · Paper before the pad. Before you stake anything, clear three papers. (a) Title: a lawyer checks the deed and, on the Caribbean side, the communal-property regime of Ley 445. (b) The coast: Ley 690 Art. 19 bans dwellings in the public zone — the foreshore plus 50 m inland from the 'marca de marea máxima promedio' — and Art. 25 bans fences or walls that block access; the next 200 m is a restricted zone where family houses are allowed only with authorization (Art. 52), so the first ~250 m is permit country (own sum). (c) The alcaldía: UNI's 2017 safe-housing guide (COSUDE) tells owners to go to the Alcaldía 'para que aprueben el permiso de construcción', check the municipal land-use zoning, and present architectural, structural, hydro-sanitary and electrical plans. The same guide says build at least 15 m from rivers, lakes, gullies and streams and 'ubicarse en zonas altas' — a floor, not a safety distance.",
+  "2 · Read the water history and set the floor. Day 1: drive a steel rod in concrete where no truck will hit it and paint 0.00 on it. Day 2: ask at least three of the oldest neighbours, separately, how high the water reached in Mitch (1998), Eta/Iota (2020) or the worst swell; look for mud and debris lines; carry each mark to your benchmark with a clear hose level. Day 3: finished floor ≥ highest credible mark + 0.5 m on the Pacific lot and + 1 m on the Caribbean river lot (our estimate — memories underestimate; PNNL asks coastal piers ≥1 ft above base flood). On the Pacific remember the two rare but big waters: the 1992 tsunami reached 9.9 m at El Tránsito with no warning, and only about half the coast felt the quake (NOAA NCEI) — so plan and walk the route to high ground too. ThinkHazard rates Chinandega's tsunami hazard High.",
+  "3 · Test the ground and ask for the seismic numbers. UNI's guide gives a crew-level soil test: scrape off the first 50 cm of organic soil, drive a 1 m #3 rebar with a 90° hook: 1–10 blows sinking 5–10 cm = FLOJO ('no es recomendable para construir'), 10–50 blows sinking 1–4 cm = MEDIO (build with caution, improve the soil), 50+ blows with no penetration = DURO. It is a screen, not a lab test. Then ask your engineer for the site's RNC-07 numbers: zone coefficient a0 = 0.1 / 0.2 / 0.3 (zones A / B / C) and soil amplification S up to 2.4 on medium soil (type III, Vs 180–360 m/s) in zone A, 2.0 in zone C, with soft soil needing a special study (IISEE tables). ThinkHazard: Chinandega earthquake hazard High — more than a 20% chance of potentially damaging shaking in 50 years. Confined masonry carries a ductility factor of only Q = 1.5 in RNC-07 (vs 4 for reinforced walls), so it is designed for higher forces — one more reason to keep the plan simple (our judgement).",
+  "4 · Log the wind, don't assume it. Inland Chinandega data say east wind ~12 months, ~70% of the time in early January, mean hourly speed ~15.7 km/h in January falling to ~10.3 km/h in October (WeatherSpark); Bluefields averages ENE ~6 kt (Windfinder). But the beach may get an afternoon sea breeze from the SW/W that those stations don't show, and rainy-season winds weaken and turn. So: ribbons on 3 m poles at the lot corners, logged at 6 am, noon, 4 pm and 7 pm for 2–3 weeks in the dry season, and one week in the rains if you can (~C$200, estimate). This one log decides orientation, zoning, the courtyard opening and the worker rows.",
+  "5 · Orient for the sun, then catch the wind. At 12.6°N the noon sun is south from late August to late April and north of overhead from about 24 April to 18 August, but it always rises and sets within ±24° of due east and west (own math). CIBSE clear-sky data at 10° latitude: in June an E/W wall takes ~166 W/m² daily mean vs ~54 for a south wall (~3×); the roof takes ~318 — more than any wall, so Week-4 foil and vents still come first. Rule: long axis east–west (±15° is fine, MSF), windows mostly north and south, small or louvred east and west. Because the east trade wind then runs ALONG the house, catch it with wing walls: full-height fins ~1 m long on the downwind side of windward windows, or the projecting bathroom block (MIL-HDBK-1011/2: up to +15% indoor speed at oblique wind, up to +100% in one-sided rooms). Turning the house 15–20° alone won't do it.",
+  "6 · Keep it one room deep and size the openings. Cross-ventilated rooms get 30–40% of outdoor wind speed, one-sided rooms 5–15% (MIL-HDBK-1011/2). The ASHRAE rules of thumb under review by UC Berkeley's CBE: cross-ventilation works to about 5 ceiling heights deep, single-sided only to about 2 — 'inherited from historical practices with little supporting data', so treat them as upper limits. With a 2.7 m ceiling that is ~13.5 m cross vs ~5.4 m single-sided (own math). The US code floor is openable area ≥4% of floor area (IMC 402.2, via Phoenix guideline) — a cold-climate minimum; in R's heat aim far higher (our judgement: ~15–25% of floor as openable, louvred, screened area, estimate). Structure limits you too: every door and window opening gets columns and beams, and at least 0.6 m of wall between an opening and a corner (UNI/COSUDE guide p. 45).",
+  "7 · Choose the form: rectangles, not shapes. Each box ≤2:1 long-to-wide (Nicaragua's 1983 simplified method; IS 4326 prefers ≤3:1; Meli's wall-density check only holds at ≤2:1). An L, T or U is two or three boxes split by a clear gap — ≥5 cm from roof to plinth, filled with compressible board, nothing rigid crossing it (no bond beam, tile, slab or concrete gutter); footings and plinth beam may stay continuous below (IS 4326 cl. 5.1.3). HOLD POINT: inspect the gap before casting the second bond beam. At La Cruz, where wind beats shaking, use a roofed breezeway ≥1 m instead of a flashed gap. Wall check per box: a 72 m² box in hollow block needs roughly 6–16 m of solid wall in EACH direction depending on zone (own math from Meli Table 6). Cost of the split ≈ C$12–18k (estimate).",
+  "8 · One hip roof per box, zero ornament. Each rectangle gets one hip roof at 25–30° (Week 4), the corredor its own lean-to, and the drawing shows no valley — leaks 'are most likely to occur in valleys' and hips saw up to 50% lower peak wind pressure than gables in wind tunnels (PNNL). Hip ridge = long side − short side, so a 6 × 6 box is a pyramid with no ridge: add a gablet or vented hip caps to keep the 1/300 vent rule. Delete parapets and cornices (FEMA E-74: high life-safety risk in moderate shaking), foam trims (termite highways, ORNL) and fake concrete columns (~0.5 t per 2.5 m, own math). Nicaragua's own minifalda house (6 × 6 m basic module) shows honest rectangles survive; its weak point is the heavy tile roof (WHE 148).",
+  "9 · Zone by the wind and gather the water. Private (bedrooms) upwind, social (living, corredor) in the middle, service (kitchen, laundry, baths) downwind — in the worker houses that also puts service on the hot west. Bathroom, sink and laundry on ONE wet wall → one drain line. The fogón lives in a roofed pavilion with a Justa chimney stove, ≥6–8 m from bedrooms (estimate), zinc roof never palm, chimney sleeved through the sheet and ending above the ridge, pavilion strapped and separated from the house; small LPG kitchen inside for coffee and rainy nights. Beach house exception: the W/SW is the sea view and maybe the sea breeze — living and corredor face the sea, service goes crosswind (north or south).",
+  "10 · Draw the sanitation circles, then the well. By Nicaraguan norm (unofficial copies — confirm with ENACAL/MINSA): septic tank ≥20 m from any water source, ≥2 m from buildings and lot lines, ≥5 m from a neighbour's building; drain field ≥30 m from water sources, ≥3 m from buildings and big trees, ≥1.5 m from lot lines; latrine pit bottom ≥3 m above the water table. Dig a test pit at the END of the rainy season where the tank and field will go. 'Smells move with the wind, but sewage moves with the water' (The Skeptic): the well goes on the highest ground and upstream of groundwater flow; if wind and slope disagree, the water wins. Ten wells and ten tanks will not fit these circles — plan one sealed well and one engineered shared system.",
+  "11 · Grade the pad, open the courtyard, deepen the corredor. Ground slopes away from every wall ≥0.5 in per ft for 10 ft (≈4%, 12.5 cm over 3 m) and hard surfaces ≥2% (IRC via PNNL); less room → a swale; a cut-off swale upslope. The L is the cheapest courtyard: two sides built, two open to the east wind, west wing shading the afternoon, a 1 m gap or louvred door at the inside corner so air can leave. Courtyard in soil or gravel with one tree and a drain, not paving (León patio study lists paving as a threat). Corredor depth ≈ half the room depth facing the patio (León/Granada 1:2 — a 5 m room → 2.5 m corredor). On the Pacific beach house, the west/sea side is a deep corredor on its own roof + removable louvres or lattice at its edge + screened louvred openings — never a big fixed glass wall (15:30 peak ~720–750 W/m², CIBSE).",
+  "12 · The worker village and the edges. Row 1 across the east wind, houses 6 m wide with 6–8 m gaps; row 2 ~9 m back, shifted half a step so each house faces a gap; a row directly behind another needs ≥5H clear (~17.5 m for H ≈ 3.5 m, own math) — below 1.5H the downwind house sits in dead air (MIL-HDBK-1011/2). Rooms sized to standard: IFC/EBRD 4–5.5 m² per sleeper, ceiling ≥2.10 m; UNI's guide: main bedroom ≥9 m² and ≥3 m wide, second bedroom ≥7.5 m², living-dining ≥18 m², base module 36 m² growing to 48–60 m² → a 40–50 m² house for a family of 5. Edges: living fence on the legal line (never in the 50 m beach zone), pruned to 1–2 m on the windward side because a dense hedge shelters 1.5–5 of its heights behind it; a firebreak along it each dry season on the Pacific; madero negro kept away from poultry and rabbits (toxic); coconuts de-nutted near paths and checked every 6 months (NT WorkSafe)."
+ ],
+ "sites": {
+  "pacific": {
+   "verdict": "Adapt",
+   "why": "Aposentillo is where layout pays twice: high earthquake hazard (ThinkHazard: >20% chance of damaging shaking in 50 years) and a long, sunny dry season. So the two-box rule, one hip roof per box and zero ornament apply in full; the E–W axis with a west service block works for the worker houses, which sit in a steady dry-season east wind (staggered rows, ≥5H behind any house directly upwind). Adapt for the beach house: the W/SW is at once the view, the worst afternoon sun and maybe the sea breeze — log the wind first, face living and corredor to the sea behind a deep corredor with removable louvres, put service and the fogón pavilion crosswind. Nothing within 50 m of the average high-tide mark (Ley 690), permits for the next 200 m, dune untouched, floor ≥ highest swell mark + 0.5 m (estimate) and a walked route to high ground for a tsunami. Sandy soil: an engineer's percolation test before any drain field, and no well near the beach pumped hard (salt)."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "La Cruz de Río Grande is a wet river town where water, not sun, draws the plan: 2,500–6,500 mm of rain a year on the Caribbean lowlands (Library of Congress), no flood map, likely high water table. Stay ≥15 m from the river bank as a bare minimum and on the high ground (UNI/COSUDE 2017). Floor = neighbours' highest flood mark + 1 m (estimate); above ~1 m use engineered braced posts, not fill. Sun matters less under clouds, moving air more: keep one-room-deep plans, cross-ventilation and wing walls first, orientation as tie-breaker. Replace the flashed 5 cm gap between boxes with a roofed breezeway ≥1 m (hurricanes peel flashings). The sanitation circles may not fit a saturated site: test pit at the end of the rains, one sealed community well uphill, a raised or engineered shared system downhill. Plant madero negro only on mounds or high ground (it dislikes waterlogging and its branches are brittle), jiñocuabo near buildings, big trees at least their mature height from any roof, everything pruned before hurricane season. Clear the title against Ley 445 communal land first."
+  }
+ },
+ "quiz": [
+  {
+   "q": "At Aposentillo (12.6°N) on 21 June, how much daily sun does an east or west wall receive compared with a south wall (CIBSE clear-sky data for 10° latitude)?",
+   "options": [
+    "About the same",
+    "About 1.6×",
+    "About 3×",
+    "About 10×"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Under Ley 690, how far inland from the average high-tide mark is building a dwelling prohibited?",
+   "options": [
+    "10 m",
+    "50 m",
+    "200 m",
+    "500 m"
+   ],
+   "a": 1
+  },
+  {
+   "q": "A worker house is about 3.5 m tall. How much clear space does the house directly downwind need for good ventilation (MIL-HDBK-1011/2, 5 × height)?",
+   "options": [
+    "About 3.5 m",
+    "About 5 m",
+    "About 17.5 m",
+    "About 50 m"
+   ],
+   "a": 2
+  },
+  {
+   "q": "By the Nicaraguan sanitation norm we read, how far must a septic tank and a drain field be from a well?",
+   "options": [
+    "5 m and 10 m",
+    "10 m and 15 m",
+    "20 m and 30 m",
+    "50 m and 100 m"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Drawing the same 96 m² as an 8 × 12 m rectangle instead of a box with two bump-outs saves roughly how much wall and block money (own math, C$32 block)?",
+   "options": [
+    "About 1% of wall, ~C$400",
+    "About 10% of wall, ~130 blocks ≈ C$4,200",
+    "About 50% of wall, ~C$20,000",
+    "Nothing — shape doesn't change cost"
+   ],
+   "a": 1
+  },
+  {
+   "q": "For 100 m of fence at the 2019 Dipilto farm prices, what does a living fence of 2 m stakes every 2 m cost in stakes versus dead posts?",
+   "options": [
+    "C$1,000 vs C$5,000",
+    "C$5,000 vs C$1,000",
+    "C$3,000 vs C$3,500",
+    "C$10,000 vs C$12,000"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Big picture — the beach house: the sea view, the worst afternoon sun and maybe the sea breeze all come from the west/south-west. What is the right west side?",
+   "options": [
+    "A big fixed glass wall for the view",
+    "A blind wall with no openings",
+    "A deep corredor on its own roof, removable louvres at its edge and screened louvred openings behind",
+    "Turn the whole house north–south so the long wall faces the sea"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Big picture — you want an L-shaped house at Aposentillo (high seismic hazard). How do you build it?",
+   "options": [
+    "One monolithic L — a single box is stronger",
+    "Two rectangles ≤2:1, each with its own columns, bond beam and roof, split by a clear gap ≥5 cm from roof to plinth",
+    "An L with a valley roof and a decorative column at the inside corner",
+    "An L with the 5 cm gap filled with mortar so it looks clean"
+   ],
+   "a": 1
+  }
+ ],
+ "next_theme": "Week 6 — Master architects: what to steal from Geoffrey Bawa, Francis Kéré, Laurie Baker, João Filgueiras Lima (Lelé), Severiano Porto and Lina Bo Bardi — corredores, roofs that float, cheap brick and local craft, judged against R's beach house and worker houses.",
+ "lessons": [
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31"
+ ],
+ "sources": [
+  {
+   "t": "UNI / COSUDE 2017 — Guía 1: Buenas prácticas para la construcción de una vivienda segura (permit, 15 m from rivers, soil rebar test, 0.6 m openings from corners, room minimums)",
+   "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+  },
+  {
+   "t": "IISEE — Nicaragua seismic code tables (RNC-07): a0 by zone, soil amplification S, ductility Q",
+   "u": "https://iisee.kenken.go.jp/net/seismic_design_code/nicaragua/nicaragua-table_figure.htm"
+  },
+  {
+   "t": "ThinkHazard — Chinandega earthquake hazard (High, >20% in 50 years)",
+   "u": "https://www.thinkhazard.org/en/report/2189-nicaragua-chinandega/EQ"
+  },
+  {
+   "t": "UC Berkeley CBE — Evidence-based natural ventilation guidelines (2H / 5H depth, 4% rule under review)",
+   "u": "https://cbe.berkeley.edu/research/evidence-based-natural-ventilation-guidelines/"
+  },
+  {
+   "t": "City of Phoenix — Natural ventilation guideline (IMC 402.2: openable area ≥4% of floor)",
+   "u": "https://www.phoenix.gov/pddsite/Documents/TRT/dsd_trt_pdf_00299.pdf"
+  },
+  {
+   "t": "CIBSE Guide A, Table 2.33(b) — clear-day irradiance on vertical and horizontal surfaces, latitude 10° (J K Page)",
+   "u": "https://www.cibse.org/media/jijhiijo/latitude-10.pdf"
+  },
+  {
+   "t": "YourHome (Australian Government) — Orientation",
+   "u": "https://www.yourhome.gov.au/passive-design/orientation"
+  },
+  {
+   "t": "Kamaruddin 2021 — Impact of building orientation on cooling loads, office tower, Jakarta (JSTVC 1(1))",
+   "u": "https://journal.itera.ac.id/index.php/jstvc/article/view/546"
+  },
+  {
+   "t": "UN-Habitat — climate-responsive building design case studies for Kenya's climate zones",
+   "u": "https://unhabitat.org/sites/default/files/2020/06/gh057e.pdf"
+  },
+  {
+   "t": "MSF OCBA — Passive Design Guide v2 (2024)",
+   "u": "https://www.msf.org/sites/default/files/2025-02/Passive-Design-Guide_VERSION-02_MSF-OCBA_2024.pdf"
+  },
+  {
+   "t": "Architropics — 7 strategies for designing a house in the tropics",
+   "u": "https://architropics.com/designing-a-house-in-the-tropics/"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 — Windows: inlets, outlets and indoor air speed",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060058.htm"
+  },
+  {
+   "t": "WeatherSpark — Average weather in Chinandega (wind section)",
+   "u": "https://de.weatherspark.com/y/13640/Durchschnittswetter-in-Chinandega-Nicaragua-das-ganze-Jahr-%C3%BCber"
+  },
+  {
+   "t": "Windfinder — Wind statistics, Chinandega Airport (2011–2026)",
+   "u": "https://www.windfinder.com/windstatistics/chinandega"
+  },
+  {
+   "t": "Windfinder — Wind statistics, Bluefields Airport (2009–2026)",
+   "u": "https://www.windfinder.com/windstatistics/bluefields"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 (US DoD) — Natural ventilation: orientation and wind incidence",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060050.htm"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 — Wingwalls",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060056.htm"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 — Wingwalls: placement and size",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060057.htm"
+  },
+  {
+   "t": "McPherson & Rowntree 1993 — Energy conservation potential of urban tree planting (J. Arboriculture 19(6))",
+   "u": "https://www.fs.usda.gov/psw/publications/mcpherson/psw_1993_mcpherson002.pdf"
+  },
+  {
+   "t": "PNNL Building America Solution Center — Landscaping to reduce cooling load",
+   "u": "https://basc.pnnl.gov/resource-guides/landscaping-reduce-cooling-load"
+  },
+  {
+   "t": "GEM / OpenQuake building taxonomy — Re-entrant corner (REC)",
+   "u": "https://taxonomy.openquake.org/terms/re-entrant-corner-rec"
+  },
+  {
+   "t": "FEMA P-749 — Earthquake-Resistant Design Concepts (re-entrant corners, torsion)",
+   "u": "https://www.fema.gov/sites/default/files/2020-10/earthquake-resistant-design-concepts_nehrp-seismic-provisions.pdf"
+  },
+  {
+   "t": "IS 4326:1993 — Earthquake resistant design and construction of buildings (Bureau of Indian Standards), cl. 4.4, 5.1, Table 1, Table 4",
+   "u": "https://law.resource.org/pub/in/bis/S03/is.4326.1993.pdf"
+  },
+  {
+   "t": "IIT Kanpur Earthquake Tip 13 — Box action in masonry buildings (L, T, E, Y plans)",
+   "u": "https://ddma.delhi.gov.in/sites/default/files/ddma/EQT/eqtip13.pdf"
+  },
+  {
+   "t": "Santana — Evaluación del Reglamento de Construcción de Nicaragua (1983): Art. 29, Art. 38 separación ≥5 cm y ≥4δ′",
+   "u": "https://www.eird.org/cd/acs/Espanol/EvalCodi/HablaEsp/Sismos/NICARecs.pdf"
+  },
+  {
+   "t": "Meli et al. (EERI/IAEE 2011) — Seismic Design Guide for Low-Rise Confined Masonry Buildings",
+   "u": "https://www.world-housing.net/wp-content/uploads/2011/08/ConfinedMasonryDesignGuide82011.pdf"
+  },
+  {
+   "t": "Sharmin & Steemers — Urban block types in tropical Dhaka: courtyard wind and PET (ENVI-met)",
+   "u": "https://orca.cardiff.ac.uk/126757/1/IC2UHI-012-Sharmin_updated.pdf"
+  },
+  {
+   "t": "Ok, Yasa & Özgunler 2008 — Effects of surface openings on wind airflow in courtyard buildings (Architectural Science Review 51:3, abstract)",
+   "u": "https://research.itu.edu.tr/en/publications/an-experimental-study-of-the-effects-of-surface-openings-on-air-f/"
+  },
+  {
+   "t": "University of Moratuwa — Indoor airflow behavior and thermal comfort in a courtyard house in warm humid tropics (abstract)",
+   "u": "https://dl.lib.uom.lk/items/7a0aac9e-16f0-45bb-ba57-52f451998045"
+  },
+  {
+   "t": "Nugroho et al. 2020 — Courtyard as tropical hot-humid passive design strategy (Surabaya), JDBE 20(2)",
+   "u": "https://ejournal.um.edu.my/index.php/jdbe/article/download/25905/12155"
+  },
+  {
+   "t": "Estrada-Castillo 2021 — Sistemas constructivos en la tipología doméstica virreinal de León y Granada, Nicaragua (Arquitectura+ 6:11)",
+   "u": "https://revistasnicaragua.cnu.edu.ni/index.php/arquitectura/article/view/6930/8409"
+  },
+  {
+   "t": "Gómez Sal et al. 2006 — Private patios, a valuable hidden heritage in León, Nicaragua (WIT Trans. 97, abstract)",
+   "u": "https://witpress.com/elibrary/wit-transactions-on-ecology-and-the-environment/97/17039"
+  },
+  {
+   "t": "Al-Hafith et al. 2017 — The impact of courtyard parameters on its shading level (Baghdad), Energy Procedia 134",
+   "u": "https://orca.cardiff.ac.uk/157330/1/2017%20The%20Impact%20of%20Courtyard%20parameters%20on%20its%20shading%20level.pdf"
+  },
+  {
+   "t": "Al-Hafith et al. 2019 — The impact of courtyard geometry on its mean radiant temperature (CISBAT)",
+   "u": "https://orca.cardiff.ac.uk/157063/1/2019%20The%20impact%20of%20courtyard%20Geometry%20on%20its%20Mean%20Radiant.pdf"
+  },
+  {
+   "t": "IITK-BMTPC Earthquake Tip 29 — Essential features of confined masonry houses",
+   "u": "https://www.bmtpc.org/DataFiles/CMS/file/EQTIPS_PDFFiles/EQTip29.pdf"
+  },
+  {
+   "t": "Library of Congress Country Studies — Nicaragua: climate (Caribbean lowlands rainfall)",
+   "u": "http://countrystudies.us/nicaragua/21.htm"
+  },
+  {
+   "t": "WHO — Household air pollution and health (fact sheet, Dec 2025)",
+   "u": "https://www.who.int/en/news-room/fact-sheets/detail/household-air-pollution-and-health"
+  },
+  {
+   "t": "PAHO — Contaminación del aire en el hogar: perfil de Nicaragua (53% leña; 2,805 muertes 2012)",
+   "u": "https://paho.org/sites/default/files/HAP-Nicaragua-Perfil-spa.pdf"
+  },
+  {
+   "t": "PAHO — Nicaragua indoor air quality slides (Encuesta Nacional de Leña 2007: 91.8% rural, 2 kg/person/day, 5.2% improved stoves)",
+   "u": "https://paho.org/sites/default/files/iaqg-nicaragua.pdf"
+  },
+  {
+   "t": "Young et al. 2018, Indoor Air — Justa vs traditional stoves, rural Honduras (kitchen PM2.5 360 vs 137 µg/m³)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6301093"
+  },
+  {
+   "t": "energy.gov.au — Design for your climate and keep cool (northern Australia)",
+   "u": "https://www.energy.gov.au/households/household-guides/energy-saving-guide-northern-australia/design-your-climate-and-keeping-cool"
+  },
+  {
+   "t": "WOCAT — Ecofogón Modelo Justa, Dipilto, Nicaragua (C$6,462.5 ≈ US$195.83; 3 m of 4\" pipe)",
+   "u": "https://qcat.wocat.net/en/wocat/technologies/view/permalink/5601"
+  },
+  {
+   "t": "Ashden — Prolena / Ecostove, Nicaragua (50% less wood, US$40 subsidised)",
+   "u": "https://ashden.org/winners/prolena/"
+  },
+  {
+   "t": "Norma técnica obligatoria nicaragüense — sistemas de tratamiento de aguas residuales domésticas (FAOLEX scan; tanque 20 m / campo de absorción 30 m)",
+   "u": "https://faolex.fao.org/docs/pdf/nic23118.pdf"
+  },
+  {
+   "t": "Normas técnicas … saneamiento básico rural (La Gaceta 46–48, 2001) — letrinas: 20 m pozo, 5 m vivienda, 3 m sobre nivel freático",
+   "u": "https://nicaragua.justia.com/nacionales/normas-tecnicas/normas-tecnicas-para-disenos-de-sistemas-de-abastecimiento-de-agua-potable-en-el-medio-rural-y-saneamiento-basico-rural-mar/gdoc"
+  },
+  {
+   "t": "Walker et al. 2019 — same Honduras cohort, kitchen PM2.5 medians 181 vs 71 µg/m³",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692243"
+  },
+  {
+   "t": "Ibrahim 2007 — Effect of Changes in Layout Shape on Unit Construction Cost of Residential Buildings (Samaru J. Inf. Studies 7(1))",
+   "u": "https://core.ac.uk/download/478405312.pdf"
+  },
+  {
+   "t": "BuildingGreen (A. Wilson) — Small is Beautiful: House Size, Resource Use, and the Environment",
+   "u": "https://buildinggreen.com/feature/small-beautiful-house-size-resource-use-and-environment"
+  },
+  {
+   "t": "Wilson & Boehland 2005 — Small is Beautiful: U.S. House Size, Resource Use, and the Environment (J. Industrial Ecology 9(1–2), abstract)",
+   "u": "https://ideas.repec.org/a/bla/inecol/v9y2005i1-2p277-287.html"
+  },
+  {
+   "t": "PNNL Building America Solution Center — Hip roof vs gable roof",
+   "u": "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof?view=full"
+  },
+  {
+   "t": "Hábitat para la Humanidad 2017 — Viviendas de madera resistentes a huracanes (guía, Jamaica/LAC)",
+   "u": "https://www.habitat.org/sites/default/files/20171011_VIVIENDAS%20RESISTENTES%20A%20HURACANES.compressed.pdf"
+  },
+  {
+   "t": "FEMA E-74 — Reducing the Risks of Nonstructural Earthquake Damage, Appendix E (parapets, cornices, decoration)",
+   "u": "https://femae74.atcouncil.org/appendices/appendix-e"
+  },
+  {
+   "t": "FEMA P-774 — Unreinforced Masonry Buildings and Earthquakes",
+   "u": "https://mitigation.eeri.org/wp-content/uploads/femap774.pdf"
+  },
+  {
+   "t": "ORNL Builder's Foundation Handbook — Termite and wood decay control (foam insulation)",
+   "u": "https://foundationhandbook.ornl.gov/handbook/section4-1-termite.shtml"
+  },
+  {
+   "t": "BuildBlock (ICF maker) — Termite Prevention Strategies (vendor document)",
+   "u": "https://buildblock.com/wp-content/uploads/Termite-Prevention-Strategies.pdf"
+  },
+  {
+   "t": "World Housing Encyclopedia Report 148 — Vivienda de minifalda, Nicaragua (Lang et al.)",
+   "u": "https://world-housing.net/wp-content/uploads/2024/09/record_148.pdf"
+  },
+  {
+   "t": "E&N, 30 Sep 2025 — El precio por metro cuadrado en Honduras casi llega a los US$500 (BCH survey)",
+   "u": "https://www.revistaeyn.com/empresasymanagement/el-precio-por-metro-cuadrado-en-honduras-casi-llega-a-los-us-500-OH27572419"
+  },
+  {
+   "t": "La Prensa, 15 Jul 2026 — La arena y los bloques suben de precio en Nicaragua (INIDE IPMC)",
+   "u": "https://www.laprensani.com/2026/07/15/economia/3738747-la-arena-y-los-bloques-suben-de-precios-en-nicaragua-en-careciendo-el-costo-de-construccion"
+  },
+  {
+   "t": "GreenBuildingAdvisor (A. Wilson, 2010) — Green Building Priority #5: Build Smaller",
+   "u": "https://www.greenbuildingadvisor.com/blogs/dept/energy-solutions/green-building-priority-5-build-smaller"
+  },
+  {
+   "t": "Stevenson, Kopp & El Ansary 2018 — Framing Failures in Wood-Frame Hip Roofs under Extreme Wind Loads (Frontiers in Built Environment 4:6)",
+   "u": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2018.00006/pdf"
+  },
+  {
+   "t": "FEMA E-74 — Chapter 4 (parapet bracing ordinances, non-engineered fixes)",
+   "u": "https://femae74.atcouncil.org/chapters-1-5/chapter-4"
+  },
+  {
+   "t": "Ley 690, Ley para el Desarrollo de las Zonas Costeras (INTUR copy)",
+   "u": "https://www.intur.gob.ni/wp-content/uploads/2017/05/LEY-690-LEY-PARA-EL-DESARROLLO-DE-LAS-ZONAS-COSTERAS.pdf"
+  },
+  {
+   "t": "Decreto 78-2009, Reglamento de la Ley 690 (INTUR)",
+   "u": "https://www.intur.gob.ni/wp-content/uploads/2017/05/DECRETO-78-2009-REGLAMENTO-DE-LA-LEY-No-690.pdf"
+  },
+  {
+   "t": "Ley 913 (2015), reforma a la Ley 690 (Justia Nicaragua)",
+   "u": "https://nicaragua.justia.com/nacionales/leyes/ley-de-reforma-a-la-ley-no-690-ley-para-el-desarrollo-de-las-zonas-costeras-oct-13-2015/gdoc"
+  },
+  {
+   "t": "La Prensa 2014 — Continúa fuerte oleaje en el Pacífico",
+   "u": "https://www.laprensani.com/2014/04/28/portada-imp/192326-continua-fuerte-oleaje-en-el-pacifico"
+  },
+  {
+   "t": "La Prensa 2015 — Fuerte oleaje no da tregua",
+   "u": "https://www.laprensani.com/2015/05/05/nacionales/1826661-fuerte-oleaje-no-da-tregua"
+  },
+  {
+   "t": "La Prensa 2026 — Altas mareas golpean barrios de Corinto",
+   "u": "https://www.laprensani.com/2026/05/21/nacionales/3701083-mareas-inundan-barrios-corinto-chinandega-defensa-costa"
+  },
+  {
+   "t": "NOAA NCEI — The 1992 Nicaragua tsunami",
+   "u": "https://www.ncei.noaa.gov/news/day-1992-nicaragua-tsunami"
+  },
+  {
+   "t": "Eos — The legacy of the 1992 Nicaragua tsunami",
+   "u": "https://eos.org/features/the-legacy-of-the-1992-nicaragua-tsunami"
+  },
+  {
+   "t": "JICA — Nicaragua tsunami study (ch. 8)",
+   "u": "https://openjicareport.jica.go.jp/pdf/11838612_17.pdf"
+  },
+  {
+   "t": "ThinkHazard — Chinandega tsunami hazard",
+   "u": "https://www.thinkhazard.org/es/report/2189-nicaragua-chinandega/TS"
+  },
+  {
+   "t": "FEMA — Primary Frontal Dunes fact sheet (2021)",
+   "u": "https://www.fema.gov/sites/default/files/documents/fema_primary-frontal-dunes_fact-sheet_5-24-2021.pdf"
+  },
+  {
+   "t": "PNNL Building America — Final grade slopes away from foundation",
+   "u": "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation"
+  },
+  {
+   "t": "NASA Earth Observatory — Eta floods in Nicaragua (2020)",
+   "u": "https://science.nasa.gov/earth/earth-observatory/eta-floods-nicaragua-147520"
+  },
+  {
+   "t": "La Prensa 2017 — No sintieron el temblor que provocó aquel maremoto",
+   "u": "https://www.laprensani.com/2017/09/02/nacionales/2290485-no-sintieron-temblor-provoco-aquel-maremoto"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 Cooling Buildings by Natural Ventilation, §4.2.2.2 Obstructions (in UFC 3-440-06N)",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060039.htm"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 §4.2.2.5 Dimensions of the obstructions",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060041.htm"
+  },
+  {
+   "t": "Yang, Muhammad Yazid et al. (2026), CFD of wind-driven ventilation in a terraced house sheltered by adjacent buildings, J. Mech. Eng. Sci. 20(1)",
+   "u": "https://journal.ump.edu.my/index.php/jmes/article/download/12935/3951/58071"
+  },
+  {
+   "t": "Prajongsan, Panyakeow & Silawatanawongse (2026), Optimizing comfort ventilation in tropical townhouses, J. Architecture, Design and Construction 8(3)",
+   "u": "https://so02.tci-thaijo.org/index.php/Jadc/article/download/286732/190391/1356109"
+  },
+  {
+   "t": "UN-Habitat, Sustainable Building Designs, Journal of Affordable Housing No. 4 (2014), site planning pp. 6–7, 10–12",
+   "u": "https://unhabitat.org/sites/default/files/2020/06/gh055e.pdf"
+  },
+  {
+   "t": "MCC (2018), Guidance on accommodation and welfare for staff and labor (from IFC/EBRD Workers' accommodation 2009)",
+   "u": "https://www.mcc.gov/resources/doc/guidance-accommodation-welfare-staff-and-labor"
+  },
+  {
+   "t": "7 CFR Part 1924 Subpart A, Exhibit I — Guidelines for Seasonal Farm Labor Housing (US)",
+   "u": "https://www.law.cornell.edu/cfr/text/7/appendix-Exhibit_I_to_subpart_A_of_part_1924"
+  },
+  {
+   "t": "MIL-HDBK-1011/2 §4.3.2 Windbreaks (wind incidence, recommendations)",
+   "u": "https://ufgscriteria.tpub.com/3_440_06/3_440_060044.htm"
+  },
+  {
+   "t": "UFC 3-440-06N (2004, inactive) Cooling Buildings by Natural Ventilation — full PDF",
+   "u": "https://www.wbdg.org/FFC/DOD/UFC/INACTIVE/ufc_3_440_06n_2004.pdf"
+  },
+  {
+   "t": "Skolmen, USDA FS Research Note PSW-171 — fence-post service life, Honolulu",
+   "u": "https://fs.usda.gov/psw/publications/documents/psw_rn171/psw_rn171.pdf"
+  },
+  {
+   "t": "WOCAT/QCAT — Cercas vivas, Dipilto, Nueva Segovia, Nicaragua (2019): species, spacing, costs per 100 m",
+   "u": "https://qcat.wocat.net/en/wocat/technologies/view/permalink/5659"
+  },
+  {
+   "t": "Tropical Forages — Gliricidia sepium (stakes 1.5–2.5 m, 5–10 cm, 1.5–5 m apart, 20 cm deep; toxicity; fodder)",
+   "u": "https://apps.lucidcentral.org/tropical_forages/pdf/gliricidia_sepium.pdf"
+  },
+  {
+   "t": "Parrotta, USDA FS SO-ITF-SM-50 — Gliricidia sepium (madre de cacao), Árboles de Puerto Rico",
+   "u": "https://npn.rngr.net/publications/arboles-de-puerto-rico/gliricidia-sepium/at_download/file"
+  },
+  {
+   "t": "Duryea & Kampf, UF/IFAS FOR 118 — Wind and Trees: Lessons Learned from Hurricanes",
+   "u": "https://hort.ifas.ufl.edu/woody/documents/FR173.pdf"
+  },
+  {
+   "t": "UF/IFAS — Trees and hurricanes: lessons learned (summary)",
+   "u": "https://ffgs.ifas.ufl.edu/trees-and-hurricanes/more-tree-solutions/lessons-learned/"
+  },
+  {
+   "t": "Misni 2024, IRSPSD 12(1) — Strategic landscaping in tropical residences (Malaysia)",
+   "u": "https://www.jstage.jst.go.jp/article/irspsd/12/1/12_1/_html/-char/en"
+  },
+  {
+   "t": "NT WorkSafe (Australia) — Maintenance and risk management of large trees and palms",
+   "u": "https://worksafe.nt.gov.au/forms-and-resources/safety-alerts/maintenance-and-risk-management-of-large-trees-and-palms"
+  },
+  {
+   "t": "FAO Forest Genetic Resources No. 14 — Gliricidia sepium seed collection in Central America (CATIE)",
+   "u": "https://www.fao.org/4/r4968e/R4968E10.htm"
+  }
+ ],
+ "tr": {
+  "es": {
+   "theme": "Lote y forma de la casa",
+   "summary": "Hola Ricardo, la semana en una línea: el enfriamiento, la protección contra sismos y contra inundaciones más baratos que vas a comprar se dibujan con cabuya y lápiz antes de la primera zapata — y nada de eso se puede agregar después. Lee el lote en este orden: primero la ley y el agua (nada a menos de 50 m de la marca de marea máxima promedio por la Ley 690; piso por encima de la inundación más alta que recuerden tres vecinos viejos + 0.5–1 m, estimado nuestro), después el sol (eje largo este–oeste: en junio una pared este u oeste recibe ~3 veces el sol de una pared sur, CIBSE), después el viento (una casa le roba la brisa hasta 5 veces su altura detrás — ~17.5 m para una casa de trabajador, MIL-HDBK-1011/2). Luego mantén la forma simple y fuerte: rectángulos de no más de 2:1, una L construida como dos cajas con una junta libre de 5 cm (o un pasillo techado de ≥1 m en el Caribe), un techo a cuatro aguas por caja, cero adornos — una planta quebrada costó 4–12% más por m² en un estudio de costos. Zonifica por el viento — cuartos a barlovento, fogón y séptico a sotavento, tanque a ≥20 m y campo de absorción a ≥30 m del pozo según la norma nicaragüense — y termina los bordes con cerca viva a ~C$20 la estaca en vez de C$100 el poste (registro de finca de 2019).",
+   "wins": [
+    "Gira la casa antes de colar: eje largo este–oeste (±15°, MSF), un cuarto de fondo, el extremo oeste para baño y bodega. Costo C$0 + ~C$200 de cabuya y varas (estimado). En junio una pared E/O recibe ~3 veces el sol de una pared sur (CIBSE, latitud 10°); los cuartos con ventilación cruzada reciben 30–40% de la velocidad del viento exterior contra 5–15% los de un solo lado (MIL-HDBK-1011/2).",
+    "Una semana leyendo el sitio antes del plano: cintas en varas de 3 m anotadas 3 veces al día por 2–3 semanas, un punto de referencia de acero, nivel de manguera transparente y ≥3 marcas de inundación de vecinos. ≈ C$2,000 (estimado con el salario mínimo de construcción 2026). Piso = marca creíble más alta + 0.5 m en el Pacífico / + 1 m en el Caribe (estimado nuestro; PNNL pide pilotes costeros ≥1 pie sobre la inundación base), terreno que cae ≥4% por 3 m (IRC vía PNNL).",
+    "Deja el patio abierto por dos lados, hacia el viento del este: C$0. En una simulación cálido-húmeda de Dhaka el patio cerrado quedó en ~0.15 m/s y el patio abierto tuvo ~6 °C menos de temperatura sentida (PET) casi todo el día (Sharmin y Steemers). Copia la proporción de León: fondo del corredor = ½ del fondo del cuarto (Estrada-Castillo 2021).",
+    "Zonifica por el viento en papel: cuartos a barlovento, sala + corredor en el medio, cocina/lavandería/baños a sotavento en UNA sola pared húmeda — en las casas de trabajadores eso también es el oeste caliente, así que los cuartos de servicio sirven de escudo contra el sol (ONU-Hábitat, energy.gov.au). C$0; mover una cocina después de la losa cuesta una reconstrucción.",
+    "Escalona las filas de trabajadores: casas de 6 m de ancho con espacios de 6–8 m, la segunda fila ~9 m atrás y corrida medio paso para que cada casa mire a un hueco; filas giradas 20–30° respecto al viento (ONU-Hábitat). 10 casas ≈ 1,600 m² contra ≈ 1,900 m² en una cuadrícula recta a 5H (cálculo propio). Costo: ~C$500 de estacas y cinta + 1 día de 2 trabajadores (estimado).",
+    "Borra la McMansión: un rectángulo, un techo a cuatro aguas, sin cornisa, pretil ni columna falsa. Una casa de 96 m² de 8 × 12 m tiene 40 m de pared; la misma área con dos salientes tiene 44 m (+10%) ≈ 130 bloques más ≈ C$4,200 solo en bloque (cálculo propio a C$32/bloque); un estudio de costos encontró +4–12% por m² en plantas irregulares (Ibrahim 2007). Gástalo en la puerta, el corredor y tus azulejos.",
+    "Siembra el lindero: estacas de 2 m de madero negro / jiñocuabo cada 2 m con las primeras lluvias. 100 m ≈ C$1,000 en estacas vivas contra ≈ C$5,000 en postes muertos (precios de Dipilto 2019, cálculo propio); los postes sin tratar duraron 4–4.5 años en una prueba en trópico húmedo (USDA PSW-171). Extra: forraje (18–30% de proteína cruda, dado oreado, como 20–40% de la dieta — Tropical Forages) y leña."
+   ],
+   "investments": [
+    "Construye toda L, T o U como rectángulos separados ≤2:1: columnas, viga corona y techo propios por caja, una junta libre de 5 cm desde el techo hasta el sobrecimiento (mínimo nicaragüense de 1983; la IS 4326 acepta 25 mm en un piso) colada contra una plancha compresible. ≈ C$12,000–18,000 por casa (estimado). En La Cruz usa un pasillo techado de ≥1 m — un huracán arranca el tapajuntas sobre una junta de 5 cm. Evitas grietas en la esquina interior y la limahoya que gotea.",
+    "Pabellón de cocina con fogón mejorado Justa con chimenea, a sotavento o de lado, a ≥6–8 m de los cuartos (estimado), techo de zinc amarrado como el corredor: fogón C$6,462.5 ≈ US$196 (WOCAT, Dipilto 2019) + C$15–30 mil el pabellón y el pasillo (estimado). En un estudio en Honduras el PM2.5 de la cocina bajó 62% (360 → 137 µg/m³, Young 2018) — todavía ~5.5 veces la guía OMS 2005, así que la distancia y el viento cuentan. Leña ahorrada ≈ 1.8 t por familia al año (cálculo propio, estimado).",
+    "Un punto de agua arriba, una zona de saneamiento abajo: un solo pozo o tanque sellado en la parte alta con tubería a cada casa, inodoro + ducha propios por casa, tratamiento en la parte baja a más de 30 m (NTON, copia no oficial). ≈ US$1,500–4,000 el diseño de ingeniería + tubería para 10 casas (estimado). Tamaño: ≥80 L/persona/día → 4,000 L/día para 50 personas (mínimo IFC/BERD vía MCC, cálculo propio).",
+    "En La Cruz, si la marca de inundación pone el piso a más de ~1 m de altura: postes arriostrados de concreto reforzado o madera dura tratada diseñados por un ingeniero, con el espacio de abajo abierto, no un relleno (una terraza de 165 m² y 0.6 m de alto ≈ 99 m³ compactados, 125–140 m³ sueltos — cálculo propio/estimado). Más o menos +10–20% del costo de la estructura (estimado). Postes altos sin arriostrar son un piso blando.",
+    "Muros aleta donde el viento del este corre a lo largo de la casa: una aleta de bloque de ~1 m a toda altura en el lado de sotavento de cada ventana de barlovento, o deja que el bloque del baño sobresalga para hacerlo. ≈ C$2–4 mil por muro (estimado). Hasta +15% de velocidad del aire adentro con viento oblicuo y hasta +100% en cuartos que abren por un solo lado (MIL-HDBK-1011/2).",
+    "Escoge y ubica los árboles pensando en el huracán: el jiñocuabo está en el grupo de mayor resistencia al viento de la UF; mango, malinche y almendro medio-bajo; casuarina y Ficus benjamina lo más bajo (UF/IFAS FOR 118). Dale a cada uno >7 m² de suelo (sobrevivencia 64% → 91% tras Georges), siémbralos en grupos, pódalos cada año, nunca cortes raíces a menos de 5 veces el diámetro del tronco, y en el Caribe deja los árboles grandes a su altura adulta del techo (estimado). Plántulas ~C$15 (WOCAT 2019)."
+   ],
+   "guide": [
+    "1 · Papeles antes que la terraza. Antes de estacar nada, resuelve tres papeles. (a) El título: un abogado revisa la escritura y, del lado Caribe, el régimen de propiedad comunal de la Ley 445. (b) La costa: la Ley 690 Art. 19 prohíbe viviendas en la zona de uso público — la playa más 50 m tierra adentro desde la 'marca de marea máxima promedio' — y el Art. 25 prohíbe cercas o muros que bloqueen el acceso; los siguientes 200 m son zona de uso restringido donde se permiten casas familiares solo con autorización (Art. 52), así que los primeros ~250 m son zona de permisos (suma propia). (c) La alcaldía: la guía de vivienda segura de la UNI de 2017 (COSUDE) le dice al dueño que vaya a la Alcaldía 'para que aprueben el permiso de construcción', que revise la zonificación municipal de uso de suelo y que presente planos arquitectónicos, estructurales, hidrosanitarios y eléctricos. La misma guía dice construir a mínimo 15 m de ríos, lagos, quebradas y cauces y 'ubicarse en zonas altas' — es un mínimo, no una distancia segura.",
+    "2 · Lee la historia del agua y fija el piso. Día 1: clava una varilla de acero en concreto donde ningún camión la pegue y píntale 0.00. Día 2: pregunta por separado a por lo menos tres de los vecinos más viejos hasta dónde llegó el agua en el Mitch (1998), Eta/Iota (2020) o el peor oleaje; busca líneas de lodo y de basura; lleva cada marca a tu referencia con nivel de manguera transparente. Día 3: piso terminado ≥ marca creíble más alta + 0.5 m en el lote del Pacífico y + 1 m en el lote de río del Caribe (estimado nuestro — la memoria se queda corta; PNNL pide pilotes costeros ≥1 pie sobre la inundación base). En el Pacífico acuérdate de las dos aguas raras pero grandes: el tsunami de 1992 llegó a 9.9 m en El Tránsito sin alerta, y solo como la mitad de la costa sintió el sismo (NOAA NCEI) — así que planifica y camina también la ruta a lo alto. ThinkHazard califica Alta la amenaza de tsunami en Chinandega.",
+    "3 · Prueba el suelo y pide los números sísmicos. La guía de la UNI da una prueba de suelo para la cuadrilla: quita los primeros 50 cm de tierra orgánica y clava una varilla #3 de 1 m con gancho a 90°: 1–10 golpes que entran 5–10 cm = FLOJO ('no es recomendable para construir'), 10–50 golpes que entran 1–4 cm = MEDIO (construir con precaución, mejorar el suelo), 50+ golpes sin penetración = DURO. Es un filtro, no un ensayo de laboratorio. Luego pídele a tu ingeniero los números RNC-07 del sitio: coeficiente de zona a0 = 0.1 / 0.2 / 0.3 (zonas A / B / C) y amplificación del suelo S hasta 2.4 en suelo medio (tipo III, Vs 180–360 m/s) en la zona A, 2.0 en la zona C, y el suelo blando necesita un estudio especial (tablas IISEE). ThinkHazard: amenaza sísmica Alta en Chinandega — más de 20% de probabilidad de un sismo potencialmente dañino en 50 años. La mampostería confinada lleva un factor de ductilidad de solo Q = 1.5 en el RNC-07 (contra 4 para muros reforzados), así que se diseña para fuerzas mayores — una razón más para mantener la planta simple (criterio nuestro).",
+    "4 · Anota el viento, no lo supongas. Los datos de Chinandega tierra adentro dicen viento del este ~12 meses, ~70% del tiempo a inicios de enero, velocidad media horaria ~15.7 km/h en enero bajando a ~10.3 km/h en octubre (WeatherSpark); Bluefields promedia ENE ~6 nudos (Windfinder). Pero la playa puede tener una brisa marina de tarde del SO/O que esas estaciones no muestran, y en invierno el viento se debilita y cambia. Entonces: cintas en varas de 3 m en las esquinas del lote, anotadas a las 6 am, mediodía, 4 pm y 7 pm por 2–3 semanas en verano, y una semana en invierno si puedes (~C$200, estimado). Esta sola libreta decide la orientación, las zonas, la apertura del patio y las filas de trabajadores.",
+    "5 · Orienta para el sol y luego atrapa el viento. A 12.6°N el sol del mediodía está al sur de fines de agosto a fines de abril y al norte del cenit de ~24 de abril a 18 de agosto, pero siempre sale y se pone a ±24° del este y del oeste (cálculo propio). Datos de cielo despejado CIBSE a 10° de latitud: en junio una pared E/O recibe ~166 W/m² de media diaria contra ~54 una pared sur (~3 veces); el techo recibe ~318 — más que cualquier pared, así que el foil y las ventilas de la Semana 4 van primero. Regla: eje largo este–oeste (±15° está bien, MSF), ventanas sobre todo al norte y al sur, pequeñas o con celosía al este y oeste. Como el alisio del este corre entonces A LO LARGO de la casa, atrápalo con muros aleta: aletas a toda altura de ~1 m en el lado de sotavento de las ventanas de barlovento, o el bloque del baño que sobresale (MIL-HDBK-1011/2: hasta +15% de velocidad adentro con viento oblicuo, hasta +100% en cuartos de un solo lado). Girar la casa 15–20° por sí solo no lo logra.",
+    "6 · Un cuarto de fondo y aberturas bien medidas. Los cuartos con ventilación cruzada reciben 30–40% de la velocidad del viento exterior, los de un solo lado 5–15% (MIL-HDBK-1011/2). Las reglas prácticas de ASHRAE que revisa el CBE de UC Berkeley: la ventilación cruzada funciona hasta unas 5 alturas de cielo de fondo, la de un solo lado solo hasta unas 2 — 'heredadas de prácticas históricas con pocos datos', así que tómalas como límites máximos. Con cielo de 2.7 m eso es ~13.5 m cruzada contra ~5.4 m de un solo lado (cálculo propio). El mínimo del código de EE. UU. es área abrible ≥4% del área de piso (IMC 402.2, vía guía de Phoenix) — un mínimo de clima frío; con tu calor apunta mucho más alto (criterio nuestro: ~15–25% del piso en área abrible con celosía y cedazo, estimado). La estructura también limita: todo vano de puerta y ventana lleva columnas y vigas, y por lo menos 0.6 m de pared entre un vano y una esquina (guía UNI/COSUDE p. 45).",
+    "7 · Escoge la forma: rectángulos, no figuras. Cada caja ≤2:1 de largo a ancho (método simplificado nicaragüense de 1983; la IS 4326 prefiere ≤3:1; la revisión de densidad de muros de Meli solo vale a ≤2:1). Una L, T o U son dos o tres cajas separadas por una junta libre — ≥5 cm desde el techo hasta el sobrecimiento, rellena con plancha compresible, nada rígido cruzándola (ni viga corona, ni cerámica, ni losa, ni canal de concreto); las zapatas y la viga sísmica pueden seguir continuas abajo (IS 4326 cl. 5.1.3). PUNTO DE CONTROL: inspecciona la junta antes de colar la segunda viga corona. En La Cruz, donde el viento pesa más que el sismo, usa un pasillo techado de ≥1 m en vez de una junta con tapajuntas. Revisión de muros por caja: una caja de 72 m² en bloque hueco necesita más o menos 6–16 m de muro sólido en CADA dirección según la zona (cálculo propio con la Tabla 6 de Meli). Costo de separar ≈ C$12–18 mil (estimado).",
+    "8 · Un techo a cuatro aguas por caja, cero adornos. Cada rectángulo lleva un techo a cuatro aguas a 25–30° (Semana 4), el corredor su propio techo de un agua, y el plano no muestra ninguna limahoya — las goteras 'son más probables en las limahoyas' y en túnel de viento el cuatro aguas tuvo hasta 50% menos presión pico que el de dos aguas (PNNL). Cumbrera del cuatro aguas = lado largo − lado corto, así que una caja de 6 × 6 es una pirámide sin cumbrera: agrégale un frontoncito o caballetes ventilados para cumplir la regla de ventilación 1/300. Borra pretiles y cornisas (FEMA E-74: riesgo alto para la vida en sismo moderado), molduras de espuma (autopistas de comején, ORNL) y columnas falsas de concreto (~0.5 t por 2.5 m, cálculo propio). La casa minifalda nicaragüense (módulo básico 6 × 6 m) muestra que los rectángulos honestos sobreviven; su punto débil es el techo pesado de teja (WHE 148).",
+    "9 · Zonifica por el viento y junta el agua. Lo privado (cuartos) a barlovento, lo social (sala, corredor) en el medio, el servicio (cocina, lavandería, baños) a sotavento — en las casas de trabajadores eso también pone el servicio en el oeste caliente. Baño, lavatrastos y lavandería en UNA sola pared húmeda → una sola línea de drenaje. El fogón vive en un pabellón techado con fogón mejorado Justa con chimenea, a ≥6–8 m de los cuartos (estimado), techo de zinc y nunca de palma, chimenea con camisa al pasar la lámina y que termine arriba de la cumbrera, pabellón amarrado y separado de la casa; una cocinita de gas adentro para el café y las noches de lluvia. Excepción de la casa de playa: el O/SO es la vista al mar y quizás la brisa marina — sala y corredor miran al mar, el servicio va de lado (norte o sur).",
+    "10 · Dibuja los círculos de saneamiento y después el pozo. Según la norma nicaragüense (copias no oficiales — confírmalo con ENACAL/MINSA): tanque séptico a ≥20 m de cualquier fuente de agua, ≥2 m de edificios y linderos, ≥5 m del edificio del vecino; campo de absorción a ≥30 m de fuentes de agua, ≥3 m de edificios y árboles grandes, ≥1.5 m de linderos; fondo de la letrina ≥3 m sobre el nivel freático. Cava un pozo de prueba al FINAL del invierno donde irán el tanque y el campo. 'Los olores se mueven con el viento, pero las aguas negras se mueven con el agua' (The Skeptic): el pozo va en lo más alto y aguas arriba del flujo subterráneo; si el viento y la pendiente no coinciden, gana el agua. Diez pozos y diez tanques no caben en estos círculos — planifica un solo pozo sellado y un sistema compartido diseñado por un ingeniero.",
+    "11 · Nivela la terraza, abre el patio, profundiza el corredor. El terreno cae desde cada pared ≥0.5 pulgada por pie por 10 pies (≈4%, 12.5 cm en 3 m) y las superficies duras ≥2% (IRC vía PNNL); con menos espacio → una cuneta; una cuneta de coronación arriba de la pendiente. La L es el patio más barato: dos lados construidos, dos abiertos al viento del este, el ala oeste dando sombra en la tarde, un hueco de 1 m o una puerta de celosía en la esquina interior para que el aire salga. Patio de tierra o grava con un árbol y un drenaje, no de piso duro (el estudio de patios de León menciona el piso duro como amenaza). Fondo del corredor ≈ la mitad del fondo del cuarto, mirando al patio (León/Granada 1:2 — cuarto de 5 m → corredor de 2.5 m). En la casa de playa del Pacífico, el lado oeste/del mar es un corredor profundo con techo propio + celosías o enrejado removibles en su borde + aberturas de celosía con cedazo — nunca una gran pared de vidrio fijo (pico de las 15:30 ~720–750 W/m², CIBSE).",
+    "12 · El caserío de trabajadores y los bordes. Fila 1 atravesada al viento del este, casas de 6 m de ancho con huecos de 6–8 m; fila 2 ~9 m atrás, corrida medio paso para que cada casa mire a un hueco; una fila justo detrás de otra necesita ≥5H libres (~17.5 m para H ≈ 3.5 m, cálculo propio) — a menos de 1.5H la casa de sotavento queda en aire muerto (MIL-HDBK-1011/2). Cuartos según norma: IFC/BERD 4–5.5 m² por persona que duerme, cielo ≥2.10 m; guía de la UNI: cuarto principal ≥9 m² y ≥3 m de ancho, segundo cuarto ≥7.5 m², sala-comedor ≥18 m², módulo base de 36 m² que crece a 48–60 m² → una casa de 40–50 m² para una familia de 5. Bordes: cerca viva en la línea legal (nunca en la zona de playa de 50 m), podada a 1–2 m del lado de barlovento porque un seto denso da abrigo de 1.5 a 5 veces su altura detrás; una ronda cortafuego a lo largo cada verano en el Pacífico; madero negro lejos de gallinas y conejos (tóxico); cocos bajados cerca de los caminos y revisados cada 6 meses (NT WorkSafe)."
+   ],
+   "sites": {
+    "pacific": {
+     "why": "En Aposentillo el diseño del lote paga doble: amenaza sísmica alta (ThinkHazard: >20% de probabilidad de un sismo dañino en 50 años) y un verano largo y soleado. Así que la regla de las dos cajas, un techo a cuatro aguas por caja y cero adornos aplican completas; el eje E–O con bloque de servicio al oeste funciona para las casas de trabajadores, que tienen un viento del este constante en verano (filas escalonadas, ≥5H detrás de cualquier casa que esté justo a barlovento). Adapta la casa de playa: el O/SO es a la vez la vista, el peor sol de la tarde y quizás la brisa marina — anota el viento primero, pon sala y corredor mirando al mar detrás de un corredor profundo con celosías removibles, y el servicio y el pabellón del fogón de lado. Nada a menos de 50 m de la marca de marea máxima promedio (Ley 690), permisos para los siguientes 200 m, la duna intacta, piso ≥ marca de oleaje más alta + 0.5 m (estimado) y una ruta a lo alto ya caminada para un tsunami. Suelo arenoso: prueba de percolación de un ingeniero antes de cualquier campo de absorción, y ningún pozo cerca de la playa bombeado fuerte (sal)."
+    },
+    "caribbean": {
+     "why": "La Cruz de Río Grande es un pueblo de río mojado donde el agua, no el sol, dibuja el plano: 2,500–6,500 mm de lluvia al año en las tierras bajas del Caribe (Library of Congress), sin mapa de inundación, nivel freático probablemente alto. Quédate a ≥15 m de la orilla del río como mínimo absoluto y en lo alto (UNI/COSUDE 2017). Piso = marca de inundación más alta de los vecinos + 1 m (estimado); por encima de ~1 m usa postes arriostrados diseñados por un ingeniero, no relleno. Bajo las nubes el sol pesa menos y el aire en movimiento más: primero plantas de un cuarto de fondo, ventilación cruzada y muros aleta, la orientación como desempate. Cambia la junta de 5 cm con tapajuntas entre cajas por un pasillo techado de ≥1 m (los huracanes arrancan los tapajuntas). Los círculos de saneamiento pueden no caber en un sitio saturado: pozo de prueba al final del invierno, un solo pozo comunitario sellado arriba, un sistema compartido elevado o de ingeniería abajo. Siembra madero negro solo en montículos o partes altas (no le gusta el encharcamiento y sus ramas son quebradizas), jiñocuabo cerca de las casas, árboles grandes a por lo menos su altura adulta de cualquier techo, todo podado antes de la temporada de huracanes. Primero aclara el título frente a la tierra comunal de la Ley 445."
+    }
+   },
+   "quiz": [
+    {
+     "q": "En Aposentillo (12.6°N) el 21 de junio, ¿cuánto sol diario recibe una pared este u oeste comparada con una pared sur (datos de cielo despejado CIBSE para 10° de latitud)?",
+     "options": [
+      "Más o menos lo mismo",
+      "Como 1.6 veces",
+      "Como 3 veces",
+      "Como 10 veces"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Según la Ley 690, ¿hasta qué distancia tierra adentro desde la marca de marea máxima promedio está prohibido construir una vivienda?",
+     "options": [
+      "10 m",
+      "50 m",
+      "200 m",
+      "500 m"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Una casa de trabajador mide unos 3.5 m de alto. ¿Cuánto espacio libre necesita la casa que está justo a sotavento para ventilar bien (MIL-HDBK-1011/2, 5 × altura)?",
+     "options": [
+      "Como 3.5 m",
+      "Como 5 m",
+      "Como 17.5 m",
+      "Como 50 m"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Según la norma nicaragüense de saneamiento que leímos, ¿a qué distancia del pozo deben quedar el tanque séptico y el campo de absorción?",
+     "options": [
+      "5 m y 10 m",
+      "10 m y 15 m",
+      "20 m y 30 m",
+      "50 m y 100 m"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Dibujar los mismos 96 m² como un rectángulo de 8 × 12 m en vez de una caja con dos salientes ahorra más o menos cuánta pared y cuánto en bloque (cálculo propio, bloque a C$32)?",
+     "options": [
+      "Como 1% de pared, ~C$400",
+      "Como 10% de pared, ~130 bloques ≈ C$4,200",
+      "Como 50% de pared, ~C$20,000",
+      "Nada — la forma no cambia el costo"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Para 100 m de cerca a los precios de la finca de Dipilto en 2019, ¿cuánto cuesta una cerca viva de estacas de 2 m cada 2 m en estacas contra postes muertos?",
+     "options": [
+      "C$1,000 contra C$5,000",
+      "C$5,000 contra C$1,000",
+      "C$3,000 contra C$3,500",
+      "C$10,000 contra C$12,000"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Visión general — la casa de playa: la vista al mar, el peor sol de la tarde y quizás la brisa marina vienen todos del oeste/suroeste. ¿Cuál es el lado oeste correcto?",
+     "options": [
+      "Una gran pared de vidrio fijo para la vista",
+      "Una pared ciega sin aberturas",
+      "Un corredor profundo con techo propio, celosías removibles en su borde y aberturas de celosía con cedazo detrás",
+      "Girar toda la casa norte–sur para que la pared larga mire al mar"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Visión general — quieres una casa en L en Aposentillo (amenaza sísmica alta). ¿Cómo la construyes?",
+     "options": [
+      "Una sola L monolítica — una caja es más fuerte",
+      "Dos rectángulos ≤2:1, cada uno con sus columnas, viga corona y techo, separados por una junta libre ≥5 cm del techo al sobrecimiento",
+      "Una L con limahoya y una columna decorativa en la esquina interior",
+      "Una L con la junta de 5 cm rellena de mezcla para que se vea limpia"
+     ],
+     "a": 1
+    }
+   ],
+   "next_theme": "Semana 6 — Maestros de la arquitectura: qué copiarle a Geoffrey Bawa, Francis Kéré, Laurie Baker, João Filgueiras Lima (Lelé), Severiano Porto y Lina Bo Bardi — corredores, techos que flotan, ladrillo barato y oficio local, juzgados frente a tu casa de playa y tus casas de trabajadores."
+  },
+  "pt": {
+   "theme": "Terreno e forma da casa",
+   "summary": "Oi Ricardo, a semana numa linha: o resfriamento, a proteção contra terremotos e contra enchentes mais baratos que você vai comprar são desenhados com barbante e lápis antes da primeira sapata — e nada disso pode ser acrescentado depois. Leia o terreno nesta ordem: primeiro a lei e a água (nada a menos de 50 m da marca da maré máxima média pela Ley 690; piso acima da enchente mais alta que três vizinhos antigos lembrem + 0,5–1 m, estimativa nossa), depois o sol (eixo longo leste–oeste: em junho uma parede leste ou oeste recebe ~3 vezes o sol de uma parede sul, CIBSE), depois o vento (uma casa rouba a brisa por até 5 vezes a sua altura atrás dela — ~17,5 m para uma casa de trabalhador, MIL-HDBK-1011/2). Depois mantenha a forma simples e forte: retângulos de no máximo 2:1, um L construído como duas caixas com uma junta livre de 5 cm (ou uma passagem coberta de ≥1 m no Caribe), um telhado de quatro águas por caixa, zero enfeites — uma planta recortada custou 4–12% mais por m² num estudo de custos. Zoneie pelo vento — quartos a barlavento, fogão a lenha e fossa a sotavento, tanque séptico a ≥20 m e campo de infiltração a ≥30 m do poço pela norma nicaraguense — e termine as divisas com cerca viva a ~C$20 a estaca em vez de C$100 o mourão (registro de fazenda de 2019).",
+   "wins": [
+    "Gire a casa antes de concretar: eixo longo leste–oeste (±15°, MSF), um cômodo de profundidade, a ponta oeste para banheiro e depósito. Custo C$0 + ~C$200 de barbante e varas (estimativa). Em junho uma parede L/O recebe ~3 vezes o sol de uma parede sul (CIBSE, latitude 10°); cômodos com ventilação cruzada recebem 30–40% da velocidade do vento externo contra 5–15% nos de um só lado (MIL-HDBK-1011/2).",
+    "Uma semana lendo o terreno antes da planta: fitas em varas de 3 m anotadas 3 vezes por dia por 2–3 semanas, um marco de referência de aço, nível de mangueira transparente e ≥3 marcas de enchente de vizinhos. ≈ C$2.000 (estimativa com o salário mínimo da construção 2026). Piso = marca confiável mais alta + 0,5 m no Pacífico / + 1 m no Caribe (estimativa nossa; o PNNL pede pilares costeiros ≥1 pé acima da cheia de projeto), terreno caindo ≥4% por 3 m (IRC via PNNL).",
+    "Deixe o pátio aberto em dois lados, virado para o vento leste: C$0. Numa simulação quente-úmida de Dhaka o pátio fechado parou em ~0,15 m/s e o pátio aberto teve ~6 °C a menos de temperatura sentida (PET) quase o dia todo (Sharmin e Steemers). Copie a proporção de León: profundidade da varanda = ½ da profundidade do cômodo (Estrada-Castillo 2021).",
+    "Zoneie pelo vento no papel: quartos a barlavento, sala + varanda no meio, cozinha/lavanderia/banheiros a sotavento numa ÚNICA parede hidráulica — nas casas de trabalhadores isso também é o oeste quente, então os cômodos de serviço viram escudo contra o sol (ONU-Habitat, energy.gov.au). C$0; mudar uma cozinha depois da laje custa uma reconstrução.",
+    "Escalone as fileiras de trabalhadores: casas de 6 m de largura com vãos de 6–8 m, a segunda fileira ~9 m atrás e deslocada meio passo para que cada casa olhe para um vão; fileiras giradas 20–30° em relação ao vento (ONU-Habitat). 10 casas ≈ 1.600 m² contra ≈ 1.900 m² numa grade reta a 5H (cálculo próprio). Custo: ~C$500 de estacas e fita + 1 dia de 2 trabalhadores (estimativa).",
+    "Apague a McMansão: um retângulo, um telhado de quatro águas, sem cornija, platibanda ou coluna falsa. Uma casa de 96 m² em 8 × 12 m tem 40 m de parede; a mesma área com dois ressaltos tem 44 m (+10%) ≈ 130 blocos a mais ≈ C$4.200 só em bloco (cálculo próprio a C$32/bloco); um estudo de custos achou +4–12% por m² em plantas irregulares (Ibrahim 2007). Gaste isso na porta, na varanda e nos seus azulejos.",
+    "Plante a divisa: estacas de 2 m de madero negro (gliricídia) / jiñocuabo a cada 2 m nas primeiras chuvas. 100 m ≈ C$1.000 em estacas vivas contra ≈ C$5.000 em mourões mortos (preços de Dipilto 2019, cálculo próprio); mourões sem tratamento duraram 4–4,5 anos num teste em trópico úmido (USDA PSW-171). Bônus: forragem (18–30% de proteína bruta, dada murcha, como 20–40% da dieta — Tropical Forages) e lenha."
+   ],
+   "investments": [
+    "Construa todo L, T ou U como retângulos separados ≤2:1: pilares, cinta de amarração e telhado próprios por caixa, uma junta livre de 5 cm do telhado até o embasamento (mínimo nicaraguense de 1983; a IS 4326 aceita 25 mm para um pavimento) concretada contra uma placa compressível. ≈ C$12.000–18.000 por casa (estimativa). Em La Cruz use uma passagem coberta de ≥1 m — um furacão arranca o rufo sobre uma junta de 5 cm. Evita trincas no canto interno e a água-furtada que vaza.",
+    "Pavilhão de cozinha com fogão melhorado Justa com chaminé, a sotavento ou de lado, a ≥6–8 m dos quartos (estimativa), telhado de zinco amarrado como a varanda: fogão C$6.462,5 ≈ US$196 (WOCAT, Dipilto 2019) + C$15–30 mil pelo pavilhão e a passagem (estimativa). Num estudo em Honduras o PM2,5 da cozinha caiu 62% (360 → 137 µg/m³, Young 2018) — ainda ~5,5 vezes a diretriz OMS 2005, então distância e vento importam. Lenha economizada ≈ 1,8 t por família por ano (cálculo próprio, estimativa).",
+    "Um ponto de água no alto, uma zona de saneamento embaixo: um único poço ou tanque vedado no lado alto com tubulação para cada casa, vaso + chuveiro próprios por casa, tratamento no lado baixo a mais de 30 m (NTON, cópia não oficial). ≈ US$1.500–4.000 o projeto de engenharia + tubulação para 10 casas (estimativa). Dimensão: ≥80 L/pessoa/dia → 4.000 L/dia para 50 pessoas (mínimo IFC/BERD via MCC, cálculo próprio).",
+    "Em La Cruz, se a marca de enchente põe o piso a mais de ~1 m de altura: pilares contraventados de concreto armado ou madeira dura tratada projetados por engenheiro, com o espaço de baixo aberto, não um aterro (um platô de 165 m² e 0,6 m de altura ≈ 99 m³ compactados, 125–140 m³ soltos — cálculo próprio/estimativa). Mais ou menos +10–20% do custo da estrutura (estimativa). Pilares altos sem contraventamento são um pavimento flexível.",
+    "Paredes-aleta onde o vento leste corre ao longo da casa: uma aleta de bloco de ~1 m de altura total no lado de sotavento de cada janela de barlavento, ou deixe o bloco do banheiro sobressair para fazer isso. ≈ C$2–4 mil por parede (estimativa). Até +15% de velocidade do ar dentro com vento oblíquo e até +100% em cômodos que abrem por um só lado (MIL-HDBK-1011/2).",
+    "Escolha e posicione as árvores pensando no furacão: o jiñocuabo (almécega) está no grupo de maior resistência ao vento da UF; manga, flamboyant e amendoeira médio-baixa; casuarina e Ficus benjamina a mais baixa (UF/IFAS FOR 118). Dê a cada uma >7 m² de solo (sobrevivência 64% → 91% depois do Georges), plante em grupos, pode todo ano, nunca corte raízes a menos de 5 vezes o diâmetro do tronco, e no Caribe deixe as árvores grandes à sua altura adulta do telhado (estimativa). Mudas ~C$15 (WOCAT 2019)."
+   ],
+   "guide": [
+    "1 · Papéis antes do platô. Antes de estaquear qualquer coisa, resolva três papéis. (a) O título: um advogado confere a escritura e, do lado do Caribe, o regime de propriedade comunal da Ley 445. (b) A costa: a Ley 690 Art. 19 proíbe moradias na zona de uso público — a faixa de praia mais 50 m terra adentro a partir da 'marca de marea máxima promedio' — e o Art. 25 proíbe cercas ou muros que bloqueiem o acesso; os 200 m seguintes são zona de uso restrito onde casas familiares só são permitidas com autorização (Art. 52), então os primeiros ~250 m são zona de licenças (soma própria). (c) A prefeitura: o guia de moradia segura da UNI de 2017 (COSUDE) diz ao dono que vá à Alcaldía 'para que aprueben el permiso de construcción', que confira o zoneamento municipal de uso do solo e apresente projetos arquitetônico, estrutural, hidrossanitário e elétrico. O mesmo guia manda construir a no mínimo 15 m de rios, lagos, córregos e leitos e 'ubicarse en zonas altas' — é um mínimo, não uma distância segura.",
+    "2 · Leia a história da água e defina o piso. Dia 1: crave uma barra de aço no concreto onde nenhum caminhão bata e pinte 0,00 nela. Dia 2: pergunte separadamente a pelo menos três dos vizinhos mais antigos até onde a água chegou no Mitch (1998), Eta/Iota (2020) ou na pior ressaca; procure linhas de lama e de detritos; leve cada marca ao seu marco com nível de mangueira transparente. Dia 3: piso acabado ≥ marca confiável mais alta + 0,5 m no terreno do Pacífico e + 1 m no terreno de rio do Caribe (estimativa nossa — a memória subestima; o PNNL pede pilares costeiros ≥1 pé acima da cheia de projeto). No Pacífico lembre das duas águas raras mas grandes: o tsunami de 1992 chegou a 9,9 m em El Tránsito sem alerta, e só cerca de metade da costa sentiu o terremoto (NOAA NCEI) — então planeje e percorra também a rota para o alto. O ThinkHazard classifica como Alta a ameaça de tsunami em Chinandega.",
+    "3 · Teste o solo e peça os números sísmicos. O guia da UNI traz um teste de solo para a equipe: tire os primeiros 50 cm de terra orgânica e crave uma barra #3 de 1 m com gancho a 90°: 1–10 golpes entrando 5–10 cm = FLOJO ('no es recomendable para construir'), 10–50 golpes entrando 1–4 cm = MEDIO (construir com cautela, melhorar o solo), 50+ golpes sem penetração = DURO. É uma triagem, não um ensaio de laboratório. Depois peça ao seu engenheiro os números RNC-07 do terreno: coeficiente de zona a0 = 0,1 / 0,2 / 0,3 (zonas A / B / C) e amplificação do solo S até 2,4 em solo médio (tipo III, Vs 180–360 m/s) na zona A, 2,0 na zona C, e solo mole exige estudo especial (tabelas IISEE). ThinkHazard: ameaça sísmica Alta em Chinandega — mais de 20% de chance de um tremor potencialmente danoso em 50 anos. A alvenaria confinada leva um fator de ductilidade de só Q = 1,5 no RNC-07 (contra 4 para paredes armadas), então é projetada para forças maiores — mais um motivo para manter a planta simples (critério nosso).",
+    "4 · Anote o vento, não suponha. Os dados de Chinandega no interior dizem vento leste ~12 meses, ~70% do tempo no início de janeiro, velocidade média horária ~15,7 km/h em janeiro caindo para ~10,3 km/h em outubro (WeatherSpark); Bluefields tem média ENE ~6 nós (Windfinder). Mas a praia pode ter uma brisa marinha à tarde de SO/O que essas estações não mostram, e na estação chuvosa o vento enfraquece e muda. Então: fitas em varas de 3 m nos cantos do terreno, anotadas às 6 h, meio-dia, 16 h e 19 h por 2–3 semanas na seca, e uma semana nas chuvas se der (~C$200, estimativa). Esse único caderno decide a orientação, as zonas, a abertura do pátio e as fileiras de trabalhadores.",
+    "5 · Oriente para o sol e depois capture o vento. A 12,6°N o sol do meio-dia fica ao sul do fim de agosto ao fim de abril e ao norte do zênite de ~24 de abril a 18 de agosto, mas sempre nasce e se põe a ±24° do leste e do oeste (cálculo próprio). Dados de céu limpo CIBSE a 10° de latitude: em junho uma parede L/O recebe ~166 W/m² de média diária contra ~54 numa parede sul (~3 vezes); o telhado recebe ~318 — mais que qualquer parede, então o foil e as ventilações da Semana 4 vêm primeiro. Regra: eixo longo leste–oeste (±15° está bem, MSF), janelas sobretudo ao norte e ao sul, pequenas ou com venezianas a leste e oeste. Como o alísio de leste então corre AO LONGO da casa, capture-o com paredes-aleta: aletas de altura total de ~1 m no lado de sotavento das janelas de barlavento, ou o bloco do banheiro sobressaindo (MIL-HDBK-1011/2: até +15% de velocidade dentro com vento oblíquo, até +100% em cômodos de um só lado). Girar a casa 15–20° sozinho não resolve.",
+    "6 · Um cômodo de profundidade e aberturas bem dimensionadas. Cômodos com ventilação cruzada recebem 30–40% da velocidade do vento externo, os de um só lado 5–15% (MIL-HDBK-1011/2). As regras práticas da ASHRAE em revisão pelo CBE da UC Berkeley: a ventilação cruzada funciona até umas 5 alturas de pé-direito de profundidade, a de um só lado só até umas 2 — 'herdadas de práticas históricas com poucos dados', então trate-as como limites máximos. Com pé-direito de 2,7 m isso dá ~13,5 m cruzada contra ~5,4 m de um só lado (cálculo próprio). O mínimo do código dos EUA é área de abertura ≥4% da área de piso (IMC 402.2, via guia de Phoenix) — um mínimo de clima frio; no seu calor mire bem mais alto (critério nosso: ~15–25% do piso em área de abertura com venezianas e tela, estimativa). A estrutura também limita: todo vão de porta e janela leva pilares e vergas, e pelo menos 0,6 m de parede entre um vão e um canto (guia UNI/COSUDE p. 45).",
+    "7 · Escolha a forma: retângulos, não figuras. Cada caixa ≤2:1 de comprimento para largura (método simplificado nicaraguense de 1983; a IS 4326 prefere ≤3:1; a verificação de densidade de paredes de Meli só vale a ≤2:1). Um L, T ou U são duas ou três caixas separadas por uma junta livre — ≥5 cm do telhado ao embasamento, preenchida com placa compressível, nada rígido atravessando (nem cinta, nem cerâmica, nem laje, nem calha de concreto); as sapatas e a viga baldrame podem seguir contínuas embaixo (IS 4326 cl. 5.1.3). PONTO DE CONTROLE: inspecione a junta antes de concretar a segunda cinta. Em La Cruz, onde o vento pesa mais que o terremoto, use uma passagem coberta de ≥1 m em vez de uma junta com rufo. Verificação de paredes por caixa: uma caixa de 72 m² em bloco vazado precisa de uns 6–16 m de parede cheia em CADA direção conforme a zona (cálculo próprio com a Tabela 6 de Meli). Custo de separar ≈ C$12–18 mil (estimativa).",
+    "8 · Um telhado de quatro águas por caixa, zero enfeites. Cada retângulo leva um telhado de quatro águas a 25–30° (Semana 4), a varanda seu próprio telhado de uma água, e o desenho não mostra nenhuma água-furtada — vazamentos 'são mais prováveis nas águas-furtadas' e em túnel de vento o quatro águas teve até 50% menos pressão de pico que o de duas águas (PNNL). Cumeeira do quatro águas = lado longo − lado curto, então uma caixa de 6 × 6 é uma pirâmide sem cumeeira: acrescente um pequeno oitão ventilado ou cumeeiras ventiladas para cumprir a regra de ventilação 1/300. Apague platibandas e cornijas (FEMA E-74: risco alto à vida em tremor moderado), molduras de isopor (rodovias de cupim, ORNL) e colunas falsas de concreto (~0,5 t por 2,5 m, cálculo próprio). A casa 'minifalda' nicaraguense (módulo básico 6 × 6 m) mostra que retângulos honestos sobrevivem; seu ponto fraco é o telhado pesado de telha (WHE 148).",
+    "9 · Zoneie pelo vento e junte a parte hidráulica. O privado (quartos) a barlavento, o social (sala, varanda) no meio, o serviço (cozinha, lavanderia, banheiros) a sotavento — nas casas de trabalhadores isso também põe o serviço no oeste quente. Banheiro, pia e lavanderia numa ÚNICA parede hidráulica → uma só linha de esgoto. O fogão a lenha fica num pavilhão coberto com fogão melhorado Justa com chaminé, a ≥6–8 m dos quartos (estimativa), telhado de zinco e nunca de palha, chaminé com luva ao atravessar a telha e terminando acima da cumeeira, pavilhão amarrado e separado da casa; uma cozinha pequena a gás dentro para o café e as noites de chuva. Exceção da casa de praia: o O/SO é a vista do mar e talvez a brisa marinha — sala e varanda viradas para o mar, o serviço vai de lado (norte ou sul).",
+    "10 · Desenhe os círculos de saneamento e depois o poço. Pela norma nicaraguense (cópias não oficiais — confirme com ENACAL/MINSA): tanque séptico a ≥20 m de qualquer fonte de água, ≥2 m de edificações e divisas, ≥5 m da edificação do vizinho; campo de infiltração a ≥30 m de fontes de água, ≥3 m de edificações e árvores grandes, ≥1,5 m das divisas; fundo da latrina ≥3 m acima do lençol freático. Cave um poço de teste no FIM da estação chuvosa onde ficarão o tanque e o campo. 'O cheiro anda com o vento, mas o esgoto anda com a água' (The Skeptic): o poço vai no ponto mais alto e a montante do fluxo subterrâneo; se vento e declive discordarem, a água ganha. Dez poços e dez fossas não cabem nesses círculos — planeje um único poço vedado e um sistema compartilhado projetado por engenheiro.",
+    "11 · Nivele o platô, abra o pátio, aprofunde a varanda. O terreno cai a partir de cada parede ≥0,5 polegada por pé por 10 pés (≈4%, 12,5 cm em 3 m) e superfícies duras ≥2% (IRC via PNNL); com menos espaço → uma valeta; uma valeta de coroamento acima do declive. O L é o pátio mais barato: dois lados construídos, dois abertos ao vento leste, a ala oeste fazendo sombra à tarde, um vão de 1 m ou uma porta de veneziana no canto interno para o ar sair. Pátio de terra ou cascalho com uma árvore e um dreno, não pavimentado (o estudo de pátios de León cita o pavimento como ameaça). Profundidade da varanda ≈ metade da profundidade do cômodo, virada para o pátio (León/Granada 1:2 — cômodo de 5 m → varanda de 2,5 m). Na casa de praia do Pacífico, o lado oeste/do mar é uma varanda funda com telhado próprio + venezianas ou treliça removíveis na borda + aberturas de veneziana com tela — nunca uma grande parede de vidro fixo (pico das 15h30 ~720–750 W/m², CIBSE).",
+    "12 · A vila de trabalhadores e as divisas. Fileira 1 atravessada ao vento leste, casas de 6 m de largura com vãos de 6–8 m; fileira 2 ~9 m atrás, deslocada meio passo para que cada casa olhe para um vão; uma fileira bem atrás de outra precisa de ≥5H livres (~17,5 m para H ≈ 3,5 m, cálculo próprio) — abaixo de 1,5H a casa a sotavento fica em ar parado (MIL-HDBK-1011/2). Cômodos dimensionados pela norma: IFC/BERD 4–5,5 m² por pessoa que dorme, pé-direito ≥2,10 m; guia da UNI: quarto principal ≥9 m² e ≥3 m de largura, segundo quarto ≥7,5 m², sala-jantar ≥18 m², módulo base de 36 m² crescendo para 48–60 m² → uma casa de 40–50 m² para uma família de 5. Divisas: cerca viva na linha legal (nunca na zona de praia de 50 m), podada a 1–2 m no lado de barlavento porque uma sebe densa abriga de 1,5 a 5 vezes a sua altura atrás; um aceiro ao longo dela a cada estação seca no Pacífico; madero negro longe de galinhas e coelhos (tóxico); cocos retirados perto dos caminhos e inspecionados a cada 6 meses (NT WorkSafe)."
+   ],
+   "sites": {
+    "pacific": {
+     "why": "Em Aposentillo o desenho do terreno paga duas vezes: ameaça sísmica alta (ThinkHazard: >20% de chance de tremor danoso em 50 anos) e uma estação seca longa e ensolarada. Então a regra das duas caixas, um telhado de quatro águas por caixa e zero enfeites valem por inteiro; o eixo L–O com bloco de serviço a oeste funciona para as casas de trabalhadores, que têm vento leste constante na seca (fileiras escalonadas, ≥5H atrás de qualquer casa bem a barlavento). Adapte a casa de praia: o O/SO é ao mesmo tempo a vista, o pior sol da tarde e talvez a brisa marinha — anote o vento primeiro, ponha sala e varanda viradas para o mar atrás de uma varanda funda com venezianas removíveis, e o serviço e o pavilhão do fogão de lado. Nada a menos de 50 m da marca da maré máxima média (Ley 690), licenças para os 200 m seguintes, duna intocada, piso ≥ marca de ressaca mais alta + 0,5 m (estimativa) e uma rota para o alto já percorrida para tsunami. Solo arenoso: teste de percolação de um engenheiro antes de qualquer campo de infiltração, e nenhum poço perto da praia bombeado forte (sal)."
+    },
+    "caribbean": {
+     "why": "La Cruz de Río Grande é uma cidade de rio molhada onde a água, não o sol, desenha a planta: 2.500–6.500 mm de chuva por ano nas terras baixas do Caribe (Library of Congress), sem mapa de enchente, lençol freático provavelmente alto. Fique a ≥15 m da margem do rio como mínimo absoluto e no alto (UNI/COSUDE 2017). Piso = marca de enchente mais alta dos vizinhos + 1 m (estimativa); acima de ~1 m use pilares contraventados projetados por engenheiro, não aterro. Sob as nuvens o sol pesa menos e o ar em movimento mais: primeiro plantas de um cômodo de profundidade, ventilação cruzada e paredes-aleta, a orientação como desempate. Troque a junta de 5 cm com rufo entre caixas por uma passagem coberta de ≥1 m (furacões arrancam rufos). Os círculos de saneamento podem não caber num terreno saturado: poço de teste no fim das chuvas, um único poço comunitário vedado no alto, um sistema compartilhado elevado ou de engenharia embaixo. Plante madero negro só em montículos ou partes altas (não gosta de encharcamento e seus galhos são quebradiços), jiñocuabo perto das casas, árvores grandes a pelo menos sua altura adulta de qualquer telhado, tudo podado antes da temporada de furacões. Primeiro esclareça o título frente à terra comunal da Ley 445."
+    }
+   },
+   "quiz": [
+    {
+     "q": "Em Aposentillo (12,6°N) em 21 de junho, quanto sol diário uma parede leste ou oeste recebe comparada com uma parede sul (dados de céu limpo CIBSE para 10° de latitude)?",
+     "options": [
+      "Mais ou menos o mesmo",
+      "Cerca de 1,6 vez",
+      "Cerca de 3 vezes",
+      "Cerca de 10 vezes"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Pela Ley 690, até que distância terra adentro a partir da marca da maré máxima média é proibido construir uma moradia?",
+     "options": [
+      "10 m",
+      "50 m",
+      "200 m",
+      "500 m"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Uma casa de trabalhador tem uns 3,5 m de altura. Quanto espaço livre a casa logo a sotavento precisa para ventilar bem (MIL-HDBK-1011/2, 5 × altura)?",
+     "options": [
+      "Cerca de 3,5 m",
+      "Cerca de 5 m",
+      "Cerca de 17,5 m",
+      "Cerca de 50 m"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Pela norma nicaraguense de saneamento que lemos, a que distância do poço devem ficar o tanque séptico e o campo de infiltração?",
+     "options": [
+      "5 m e 10 m",
+      "10 m e 15 m",
+      "20 m e 30 m",
+      "50 m e 100 m"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Desenhar os mesmos 96 m² como um retângulo de 8 × 12 m em vez de uma caixa com dois ressaltos economiza mais ou menos quanta parede e quanto em bloco (cálculo próprio, bloco a C$32)?",
+     "options": [
+      "Cerca de 1% de parede, ~C$400",
+      "Cerca de 10% de parede, ~130 blocos ≈ C$4.200",
+      "Cerca de 50% de parede, ~C$20.000",
+      "Nada — a forma não muda o custo"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Para 100 m de cerca aos preços da fazenda de Dipilto em 2019, quanto custa uma cerca viva de estacas de 2 m a cada 2 m em estacas contra mourões mortos?",
+     "options": [
+      "C$1.000 contra C$5.000",
+      "C$5.000 contra C$1.000",
+      "C$3.000 contra C$3.500",
+      "C$10.000 contra C$12.000"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Visão geral — a casa de praia: a vista do mar, o pior sol da tarde e talvez a brisa marinha vêm todos do oeste/sudoeste. Qual é o lado oeste certo?",
+     "options": [
+      "Uma grande parede de vidro fixo para a vista",
+      "Uma parede cega sem aberturas",
+      "Uma varanda funda com telhado próprio, venezianas removíveis na borda e aberturas de veneziana com tela atrás",
+      "Girar a casa toda norte–sul para que a parede longa olhe para o mar"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Visão geral — você quer uma casa em L em Aposentillo (ameaça sísmica alta). Como construí-la?",
+     "options": [
+      "Um único L monolítico — uma caixa só é mais forte",
+      "Dois retângulos ≤2:1, cada um com seus pilares, cinta e telhado, separados por uma junta livre ≥5 cm do telhado ao embasamento",
+      "Um L com água-furtada e uma coluna decorativa no canto interno",
+      "Um L com a junta de 5 cm preenchida com argamassa para ficar bonito"
+     ],
+     "a": 1
+    }
+   ],
+   "next_theme": "Semana 6 — Mestres da arquitetura: o que copiar de Geoffrey Bawa, Francis Kéré, Laurie Baker, João Filgueiras Lima (Lelé), Severiano Porto e Lina Bo Bardi — varandas, telhados que flutuam, tijolo barato e ofício local, julgados frente à sua casa de praia e às suas casas de trabalhadores."
+  }
+ },
+ "inspected": true
+}
