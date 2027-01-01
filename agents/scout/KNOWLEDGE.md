@@ -41,6 +41,8 @@
 
 - **2026-12-29 (Tue):** core.ac.uk mirrors many UNI theses (MABE pumped water: tutors Henry Javier Vílchez Pérez — Madriz; Juan Carlos Mendoza — El Chagüe, León). UNA Ciencia Animal pasantías name commercial-farm 'tutores institucionales' (Finca El Gallo/Matadero Central: Roonell Carrillo Romero; feedlots GINSA/Sukarne and El Ancla). Dra. Fredda Ramírez Gutiérrez (MV, UNA) = asesora of IPSA zoonosis surveillance in Muelle de los Bueyes, RACCS (Caribbean). El Higo journal (UNI RUACS Estelí) has whey/suero work (biogás, yogur) → quimico. UNA 2011 TE thesis (CIDR, Malacatoya) asesores López Flores + Dr. Eveling Cuadra PhD. Searches for agronomo (bebederos design) and agricola (galera/sala de ordeño) again found only drinking-water or crop theses — these two folders need a different route (CATIE/GAMMA staff, dealers, or R's own referrals).
 
+- **2027-01-01 (Fri):** agronomo (bebederos) finally has a route: CATIE Cosecha de Agua (COSUDE/MEFCCA) — coordinator Bayardo Quintero; diplomado 2023 (45 funcionarios + docentes) covers water for livestock; Serie Técnica Vol. 5 (2018) uses 30 L/bovino/día and sizes abrevaderos by herd (hosted on bundesreisezentrale.admin.ch — prefer an eda.admin.ch copy; Vol. 2 URL redirects). agricola: UNA Ingeniería Agrícola theses → hydrogeology asesores (Raquel Izabá Ruiz, Harvin Bonilla Escoto: acuífero Las Sierras 2025) and El Plantel 15 ha well/irrigation (David López Campos, with Duarte Canales + Méndez Zelaya). hidraulico: more UNI MABE tutors (Noé Hernández Durán — Cuapa, Chontales 2019; Roger Juárez Gómez — Ciudad Darío 2026). pastos: UNA Camoapa 2025 dry-season feeding in 25 Boaco farms (Edwin Ortega Torrez). Dead ends: synara.ar, facebook.com, chinandega.clasini.com refuse our fetcher (robots); cnicrea.com and urmanagua are HUMAN fertility clinics (never add); em-la.com lists EM bio-input resellers (Agro Soluciones Chinandega), not semen. Still no cattle vet with business phone in León/Chinandega and no painter outside Managua–Rivas.
+
 ## Privacy lessons (Inspector)
 - Source PDFs (La Calera, URACCAN, UAM) print authors' personal yahoo/gmail — never copy them; Engormix shows street addresses — never copy.
 - Don't upgrade titles ("Dr. MV", "doctorado") beyond what the page says; check partnership status (La Campesina's Rikolto alliance had ENDED).
@@ -55,6 +57,7 @@
 - Engormix contact tool is for paying clients only → contact_url empty.
 - Engormix servicios.htm can include personal address/phones/emails in 'Personal details' — never say 'no contact published'; say 'only personal data shown, not copied'.
 - A tutor institucional in a pasantía ≠ employee of that farm (say 'cargo no indicado'). Abstract vs body can disagree (per litre vs per day; 63% vs 64%; 209 vs 177 fincas) — cite both or the body.
+- Say "asesoró la tesis que diseñó…", not "participó en diseñar". A diplomado "topic" is not a "course". Check conclusions for the currency before writing "moneda no impresa".
 - WebFetch summaries of long PDFs contradict the verbatim text — trust only verbatim parts; label summary-only numbers 'aprox.'.
 
 ## What R likes (from ratings)
