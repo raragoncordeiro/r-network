@@ -1,0 +1,208 @@
+{
+ "date": "2027-01-01",
+ "hook": "Hey R, happy New Year. Fourth morning on the Dec 28 data (no robot try since Dec 29) → 0 picks. Rent test on the new San Juan del Sur starter homes ($125k, 2 bd): long-term houses there rent for ≈$475/month (n=4, deduped) → 0.4% a month, red. They're a lifestyle buy, not an income buy.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Data: still the Dec 28 4:02 PM snapshot — 4th run, no robot try since Dec 29",
+   "detail": "status.json unchanged: ok=false at 2026-12-29 19:29 UTC (2,668 ads in 92 pages vs 11,959, rejected by its <50% guard). market.json updated 2026-12-28 21:02 UTC, 11,267 active, 0 new ads since the last run. Screens give the same flags as Dec 29–31, all already rejected. Jan 1 is a holiday: the next good scan may come Jan 2."
+  },
+  {
+   "headline": "SJDS starter homes $105–125k: rent test red (≈0.38%/month)",
+   "detail": "Long-term house rentals in San Juan del Sur on the portal: 3-bd $450, $450, $500, $750/month (n=4 houses; the $500 one is posted twice and a $750 downtown apartment is left out; median $475; 87–125 m² where given). A 2-bd 67 m² near Playa Yankee (17 min out of town) should rent for at most that → $475 ÷ $125k = 0.38%/month (red; 1% rule needs $1,250). Even an in-town 2-bd/2-ba condo in a gated community two blocks from the beach asked $850–950/month (BVN ad, last updated May 2024) = 0.68–0.76% if this house earned that — yellow at best, and it won't (farther out). Short-term: a 2-bd beachfront condo in town has 4.61★/31 reviews but shows no price without dates. Verdict: buy it to live in or as a holiday base; not for income."
+  },
+  {
+   "headline": "Granada La Calzada 5-bd $161k: rent test yellow (estimate, thin data)",
+   "detail": "Granada 3+ bd house rentals: 3 unique ($570 quinta 240 m², $950 pool house Palmanova 220 m², $1,500 city house 180 m²; the 7-bd $2,000 quinta is one house posted 4×). Median ≈$4.3/m²/month × 289 m² ≈ $1,250/month → 0.78% on $161k (yellow). At a $137k offer it would be 0.91%. n=3 → label it an estimate. Still $161k, no cut (no new scan since Dec 28)."
+  },
+  {
+   "headline": "Ometepe off-portal: RE/MAX 1-mz tourism lot near Playa Santo Domingo $80k = $80k/mz",
+   "detail": "RE/MAX Capital 002883465078: Altagracia, 10,000 vr² (1 mz), flat, main-road access, views of Concepción and Maderas, 'tourism or commercial project', 23 views; water and title not stated. Compare: Altagracia farmland on the portal $32.8–32.9k/mz (10.6 mz lot 31006371; 2.55 mz plantain finca 31012603 — the same finca is RE/MAX 002883465044 at $84,084, i.e. one property, two sites). Ometepe land <20 mz: 4 ads, median ≈$55k/mz (mixes small road lots; I left out a 300 m² 'Altagracia' lot that may be Colonia Altagracia in Managua). The Santo Domingo lot pays ≈2.4× farmland for the beach-area location — not a deal, a location premium."
+  },
+  {
+   "headline": "Photos of exits: 1,832/1,921 kept (95.4%)",
+   "detail": "Inactive listings last seen Dec 22–28 that still have a photo id — unchanged (no new scan). Photo host not re-tested."
+  },
+  {
+   "headline": "My record: 71 picks, 7 hits, 1 miss — hit rate 88% (provisional)",
+   "detail": "scorecard.py on the Dec 28 snapshot: 10 picks exited (14% vs 22% market). R has rated 1 pick; 1 real sale logged."
+  }
+ ],
+ "watch": "The robot: no good scan since Dec 28 and no try since Dec 29; a holiday Jan 1 may mean the first new data lands Jan 2. Picks stay frozen until a read passes — issue #41 (parse.js) is with The Builder.",
+ "prep": [
+  {
+   "topic": "Robot catch-up: first scan after Dec 28",
+   "why": "4 runs on the same data; last try Dec 29 (2,668 ads, rejected).",
+   "found": "status.json unchanged since 2026-12-29 19:29 UTC; market.json 11,267 active.",
+   "next": "Check status day + rows; diff new/exits/cuts vs the Dec 28 snapshot; Tu Casa returns (715); Aurora Beachfront (42 of 301); La Calzada 32072360 cut?; re-screen all.",
+   "sources": [
+    "data/status.json",
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "Ometepe Playa Santo Domingo 1-mz lot $80k",
+   "why": "Only beach-area tourism lot I found on Ometepe near $80k; RE/MAX only (23 views = fresh).",
+   "found": "10,000 vr², flat, main road, two-volcano view; water/title not stated; $80k/mz vs Altagracia farmland $33k/mz.",
+   "next": "Is it on encuentra24 under another id? Distance to the beach, water/power on site, escritura vs derechos, biosphere-reserve building rules.",
+   "sources": [
+    "https://www.remax-centralamerica.com/002883465078",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-island-properties/115-acres-lakefront-land-in-ometepe-island/32333875"
+   ]
+  },
+  {
+   "topic": "Granada 3–5 bd rents off the portal",
+   "why": "La Calzada rent test rests on n=3 portal rentals.",
+   "found": "$570 / $950 / $1,500 (3-bd); median ≈$4.3/m² → ≈$1,250 for 289 m² (estimate).",
+   "next": "Find 5+ Granada long-term rents (Airbnb monthly, Facebook, rental agencies) for 4–5 bd near the centre; redo the 1% test.",
+   "sources": [
+    "https://remax-centralamerica.com/002882822058",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 14,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-28 21:02 UTC)",
+   "remax-centralamerica.com (002883465078, 002883465044)",
+   "airbnb.ca (914520249284870822)",
+   "realting.com (2227159, BVN)"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-28T21:02:09.010Z",
+  "note": "No robot attempt since 2026-12-29 19:29 UTC (rejected). Reviewed: 8 SJDS rentals + 7 Granada 3+ bd rentals on the portal (4 unique), 7 Ometepe land ads (incl. 2 over 20 mz); opened Airbnb 914520249284870822, realting 2227159 (stored copy, updated 2024-05-13), RE/MAX 002883465044 and 002883465078 (stored copy). Filé Mignon: nothing new (0 new ads since last run). No picks → no Devil's Advocate run. Inspector (subagent): 2 fixes (SJDS sample had an apartment + a duplicate → n=4, $475; Ometepe band note on the excluded Managua-like lot) + run-note count."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, feliz Año Nuevo. Cuarta mañana con los datos del 28/12 (el robot no intenta desde el 29/12) → 0 picks. Prueba de renta a las casas de inicio nuevas de San Juan del Sur ($125k, 2 hab): las casas en renta larga allá se alquilan a ≈$475/mes (n=4, sin duplicados) → 0.4% al mes, rojo. Son compra de estilo de vida, no de renta.",
+   "market": [
+    {
+     "headline": "Datos: sigue la foto del 28/12 a las 4:02 PM — 4ª corrida, el robot no intenta desde el 29/12",
+     "detail": "status.json sin cambios: ok=false el 2026-12-29 19:29 UTC (2,668 anuncios en 92 páginas vs 11,959, rechazado por su regla de <50%). market.json actualizado 2026-12-28 21:02 UTC, 11,267 activos, 0 anuncios nuevos desde la última corrida. Los filtros dan las mismas alertas del 29–31/12, todas ya descartadas. El 1 de enero es feriado: la próxima lectura buena puede llegar el 2/1."
+    },
+    {
+     "headline": "Casas de inicio en SJDS $105–125k: prueba de renta en rojo (≈0.38%/mes)",
+     "detail": "Casas en renta larga en San Juan del Sur en el portal: 3 hab a $450, $450, $500, $750/mes (n=4 casas; la de $500 está publicada dos veces y dejé fuera un apartamento de $750 en el centro; mediana $475; 87–125 m² donde lo dicen). Una de 2 hab y 67 m² cerca de Playa Yankee (17 min del pueblo) se alquilaría a eso como mucho → $475 ÷ $125k = 0.38%/mes (rojo; la regla del 1% pide $1,250). Hasta un condo de 2 hab/2 baños en residencial cerrado a dos cuadras de la playa, en el pueblo, pedía $850–950/mes (anuncio de BVN, actualizado en mayo 2024) = 0.68–0.76% si esta casa ganara eso — amarillo como mucho, y no lo ganará (está más lejos). Corto plazo: un condo de 2 hab frente a la playa en el pueblo tiene 4.61★/31 reseñas pero no muestra precio sin fechas. Veredicto: cómprala para vivir o de base de vacaciones; no para renta."
+    },
+    {
+     "headline": "Granada La Calzada 5 hab $161k: prueba de renta amarilla (estimado, pocos datos)",
+     "detail": "Casas de 3+ hab en renta en Granada: 3 únicas ($570 quinta 240 m², $950 casa con piscina en Palmanova 220 m², $1,500 casa en la ciudad 180 m²; la quinta de 7 hab a $2,000 es una sola casa publicada 4 veces). Mediana ≈$4.3/m²/mes × 289 m² ≈ $1,250/mes → 0.78% sobre $161k (amarillo). Con una oferta de $137k sería 0.91%. n=3 → es un estimado. Sigue en $161k, sin rebaja (no hay lectura nueva desde el 28/12)."
+    },
+    {
+     "headline": "Ometepe fuera del portal: lote turístico de 1 mz de RE/MAX cerca de Playa Santo Domingo $80k = $80k/mz",
+     "detail": "RE/MAX Capital 002883465078: Altagracia, 10,000 vr² (1 mz), plano, acceso por la carretera principal, vista al Concepción y al Maderas, 'proyecto turístico o comercial', 23 vistas; agua y escritura no se mencionan. Compara: terreno agrícola en Altagracia en el portal $32.8–32.9k/mz (lote de 10.6 mz 31006371; finca de plátano de 2.55 mz 31012603 — la misma finca es RE/MAX 002883465044 a $84,084, o sea una propiedad en dos sitios). Terreno en Ometepe <20 mz: 4 anuncios, mediana ≈$55k/mz (mezcla lotes pequeños de carretera; dejé fuera un lote de 300 m² 'Altagracia' que puede ser la Colonia Altagracia de Managua). El lote de Santo Domingo paga ≈2.4× el terreno agrícola por estar en la zona de playa — no es ganga, es prima de ubicación."
+    },
+    {
+     "headline": "Fotos de salidas: 1,832/1,921 conservadas (95.4%)",
+     "detail": "Anuncios inactivos vistos por última vez del 22 al 28/12 que aún tienen foto — sin cambios (no hay lectura nueva). No volví a probar el servidor de fotos."
+    },
+    {
+     "headline": "Mi récord: 71 picks, 7 aciertos, 1 fallo — 88% (provisional)",
+     "detail": "scorecard.py con la foto del 28/12: 10 picks salieron (14% vs 22% del mercado). R ha calificado 1 pick; 1 venta real registrada."
+    }
+   ],
+   "watch": "El robot: sin lectura buena desde el 28/12 y sin intento desde el 29/12; con el feriado del 1/1 los primeros datos nuevos pueden llegar el 2/1. Los picks siguen congelados hasta que pase una lectura — el issue #41 (parse.js) lo tiene The Builder.",
+   "prep": [
+    {
+     "topic": "Robot: primera lectura después del 28/12",
+     "why": "4 corridas con los mismos datos; último intento el 29/12 (2,668 anuncios, rechazado).",
+     "found": "status.json sin cambios desde el 2026-12-29 19:29 UTC; market.json 11,267 activos.",
+     "next": "Revisar día + filas del status; comparar nuevos/salidas/rebajas vs la foto del 28/12; regresos de Tu Casa (715); Aurora Beachfront (42 de 301); ¿rebaja en La Calzada 32072360?; volver a filtrar todo.",
+     "sources": [
+      "data/status.json",
+      "data/market.json"
+     ]
+    },
+    {
+     "topic": "Lote de 1 mz en Playa Santo Domingo, Ometepe, $80k",
+     "why": "Único lote turístico en zona de playa en Ometepe cerca de $80k que encontré; solo en RE/MAX (23 vistas = reciente).",
+     "found": "10,000 vr², plano, carretera principal, vista a los dos volcanes; agua/escritura no dicen; $80k/mz vs $33k/mz del terreno agrícola en Altagracia.",
+     "next": "¿Está en encuentra24 con otro id? Distancia a la playa, agua/luz en el lote, escritura vs derechos, reglas de construcción de la reserva de biosfera.",
+     "sources": [
+      "https://www.remax-centralamerica.com/002883465078",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-island-properties/115-acres-lakefront-land-in-ometepe-island/32333875"
+     ]
+    },
+    {
+     "topic": "Rentas en Granada de 3–5 hab fuera del portal",
+     "why": "La prueba de renta de La Calzada se basa en solo 3 rentas del portal.",
+     "found": "$570 / $950 / $1,500 (3 hab); mediana ≈$4.3/m² → ≈$1,250 por 289 m² (estimado).",
+     "next": "Encontrar 5+ rentas largas en Granada (Airbnb mensual, Facebook, agencias) de 4–5 hab cerca del centro; rehacer la prueba del 1%.",
+     "sources": [
+      "https://remax-centralamerica.com/002882822058",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, feliz Ano Novo. Quarta manhã com os dados de 28/12 (o robô não tenta desde 29/12) → 0 picks. Teste de aluguel nas casas de entrada novas de San Juan del Sur ($125k, 2 quartos): casas de aluguel longo lá saem por ≈$475/mês (n=4, sem duplicatas) → 0,4% ao mês, vermelho. É compra de estilo de vida, não de renda.",
+   "market": [
+    {
+     "headline": "Dados: ainda a foto de 28/12 às 4:02 PM — 4ª rodada, o robô não tenta desde 29/12",
+     "detail": "status.json sem mudança: ok=false em 2026-12-29 19:29 UTC (2.668 anúncios em 92 páginas vs 11.959, rejeitado pela regra de <50%). market.json atualizado 2026-12-28 21:02 UTC, 11.267 ativos, 0 anúncios novos desde a última rodada. Os filtros dão os mesmos alertas de 29–31/12, todos já descartados. 1º de janeiro é feriado: a próxima leitura boa pode vir em 2/1."
+    },
+    {
+     "headline": "Casas de entrada em SJDS $105–125k: teste de aluguel vermelho (≈0,38%/mês)",
+     "detail": "Casas de aluguel longo em San Juan del Sur no portal: 3 quartos a $450, $450, $500, $750/mês (n=4 casas; a de $500 está publicada duas vezes e deixei de fora um apartamento de $750 no centro; mediana $475; 87–125 m² quando informado). Uma de 2 quartos e 67 m² perto da Playa Yankee (17 min da cidade) alugaria por isso no máximo → $475 ÷ $125k = 0,38%/mês (vermelho; a regra de 1% pede $1.250). Até um condo de 2 quartos/2 banheiros em condomínio fechado a duas quadras da praia, na cidade, pedia $850–950/mês (anúncio da BVN, atualizado em maio de 2024) = 0,68–0,76% se esta casa rendesse isso — amarelo no máximo, e não vai render (fica mais longe). Curto prazo: um condo de 2 quartos de frente para a praia na cidade tem 4,61★/31 avaliações mas não mostra preço sem datas. Veredito: compre para morar ou como base de férias; não para renda."
+    },
+    {
+     "headline": "Granada La Calzada 5 quartos $161k: teste de aluguel amarelo (estimativa, poucos dados)",
+     "detail": "Casas de 3+ quartos para alugar em Granada: 3 únicas ($570 quinta 240 m², $950 casa com piscina em Palmanova 220 m², $1.500 casa na cidade 180 m²; a quinta de 7 quartos a $2.000 é uma casa só publicada 4 vezes). Mediana ≈$4,3/m²/mês × 289 m² ≈ $1.250/mês → 0,78% sobre $161k (amarelo). Com uma oferta de $137k seria 0,91%. n=3 → é estimativa. Continua em $161k, sem corte (sem leitura nova desde 28/12)."
+    },
+    {
+     "headline": "Ometepe fora do portal: lote turístico de 1 mz da RE/MAX perto da Playa Santo Domingo $80k = $80k/mz",
+     "detail": "RE/MAX Capital 002883465078: Altagracia, 10.000 vr² (1 mz), plano, acesso pela estrada principal, vista para o Concepción e o Maderas, 'projeto turístico ou comercial', 23 visualizações; água e escritura não informadas. Compare: terra agrícola em Altagracia no portal $32,8–32,9k/mz (lote de 10,6 mz 31006371; finca de banana-da-terra de 2,55 mz 31012603 — a mesma finca é a RE/MAX 002883465044 a $84.084, ou seja, um imóvel em dois sites). Terra em Ometepe <20 mz: 4 anúncios, mediana ≈$55k/mz (mistura lotes pequenos de estrada; deixei de fora um lote de 300 m² 'Altagracia' que pode ser a Colonia Altagracia de Manágua). O lote de Santo Domingo paga ≈2,4× a terra agrícola pela localização de praia — não é pechincha, é prêmio de localização."
+    },
+    {
+     "headline": "Fotos das saídas: 1.832/1.921 mantidas (95,4%)",
+     "detail": "Anúncios inativos vistos pela última vez de 22 a 28/12 que ainda têm foto — sem mudança (sem leitura nova). Servidor de fotos não testado de novo."
+    },
+    {
+     "headline": "Meu placar: 71 picks, 7 acertos, 1 erro — 88% (provisório)",
+     "detail": "scorecard.py com a foto de 28/12: 10 picks saíram (14% vs 22% do mercado). R avaliou 1 pick; 1 venda real registrada."
+    }
+   ],
+   "watch": "O robô: sem leitura boa desde 28/12 e sem tentativa desde 29/12; com o feriado de 1/1 os primeiros dados novos podem chegar em 2/1. Os picks ficam congelados até uma leitura passar — a issue #41 (parse.js) está com The Builder.",
+   "prep": [
+    {
+     "topic": "Robô: primeira leitura depois de 28/12",
+     "why": "4 rodadas com os mesmos dados; última tentativa em 29/12 (2.668 anúncios, rejeitada).",
+     "found": "status.json sem mudança desde 2026-12-29 19:29 UTC; market.json 11.267 ativos.",
+     "next": "Conferir dia + linhas do status; comparar novos/saídas/cortes vs a foto de 28/12; retornos da Tu Casa (715); Aurora Beachfront (42 de 301); corte em La Calzada 32072360?; refazer todos os filtros.",
+     "sources": [
+      "data/status.json",
+      "data/market.json"
+     ]
+    },
+    {
+     "topic": "Lote de 1 mz na Playa Santo Domingo, Ometepe, $80k",
+     "why": "Único lote turístico em área de praia em Ometepe perto de $80k que achei; só na RE/MAX (23 visualizações = recente).",
+     "found": "10.000 vr², plano, estrada principal, vista para os dois vulcões; água/escritura não informadas; $80k/mz vs $33k/mz da terra agrícola em Altagracia.",
+     "next": "Está no encuentra24 com outro id? Distância da praia, água/luz no lote, escritura vs direitos, regras de construção da reserva da biosfera.",
+     "sources": [
+      "https://www.remax-centralamerica.com/002883465078",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-island-properties/115-acres-lakefront-land-in-ometepe-island/32333875"
+     ]
+    },
+    {
+     "topic": "Aluguéis em Granada de 3–5 quartos fora do portal",
+     "why": "O teste de aluguel de La Calzada se apoia em só 3 aluguéis do portal.",
+     "found": "$570 / $950 / $1.500 (3 quartos); mediana ≈$4,3/m² → ≈$1.250 para 289 m² (estimativa).",
+     "next": "Achar 5+ aluguéis longos em Granada (Airbnb mensal, Facebook, agências) de 4–5 quartos perto do centro; refazer o teste de 1%.",
+     "sources": [
+      "https://remax-centralamerica.com/002882822058",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+     ]
+    }
+   ]
+  }
+ }
+}
