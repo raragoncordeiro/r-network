@@ -1,0 +1,749 @@
+{
+ "date": "2027-01-01",
+ "hook": "Hey R, a protein salt with 10% urea (~300 g/steer/day) on dry-season grass gave 0.87 vs 0.58 kg/day on plain mineral salt — +50% gain for R$0.05 a day extra, net +R$0.41/day (Paraná). Also: one long-acting dewormer shot at weaning gave +30.7 kg in 90 days in Chiapas (but a zebu-cross trial in Yucatán found no difference — test resistance first), and spring N on bahiagrass added ~1.1 t DM/ha only when it rained.",
+ "prep": [
+  {
+   "topic": "Namibia (6) — lick supplementation of beef cattle in tree-and-shrub savanna (EN), carried over: Roodt 2012 thesis abstract read, full PDF not reached",
+   "why": "Namibia is under-covered and its long dry season is Aposentillo's closest analog; the thesis tests rock salt vs P vs P+protein vs energy licks over 15 months.",
+   "found": "Roodt 2012 UP MSc (abstract only: MTT = optimum, rock salt alone = financial ruin); Botswana rumen-stimulatory lick trial (Animal Science, Cambridge) found by search.",
+   "next": "Find the thesis PDF (or the Botswana trial full text); keep kg live weight per treatment, lick g/day, calving %, lick cost per head.",
+   "sources": [
+    {
+     "t": "Roodt 2012, UP thesis 2263/29621",
+     "u": "https://repository.up.ac.za/handle/2263/29621"
+    },
+    {
+     "t": "Rumen-stimulatory licks, Botswana (candidate)",
+     "u": "https://resolve.cambridge.org/core/journals/animal-science/article/effects-of-rumen-stimulatory-licks-on-reproductive-performance-and-liveweight-gain-of-beef-cattle-in-botswana/AEDDA7C12C10AFB3C714143564C9AB34"
+    }
+   ]
+  },
+  {
+   "topic": "Cold-climate (6) — water: can wintering cows use snow instead of water? Weight and BCS (EN)",
+   "why": "Water is still thin; the lesson that transfers is how much water access (distance, source) really costs in weight.",
+   "found": "Candidates by search (not opened): USDA-ARS JAS 2016 94:4297; Manitoba snow-as-water factsheet; USU 'Can cows eat snow'.",
+   "next": "Keep weight/BCS snow vs water, intake, n, days, cost of heated waterers vs hauling.",
+   "sources": [
+    {
+     "t": "USDA-ARS JAS 2016 94:4297 (candidate)",
+     "u": "https://ars.usda.gov/ARSUserFiles/30300500/Publications/Uploaded1272012/2016 JAS 94 4297–4306.pdf"
+    },
+    {
+     "t": "Manitoba — snow as water source (candidate)",
+     "u": "https://www.manitoba.ca/agriculture/livestock/beef/pubs/snow-water-source-wintering-cattle.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Argentina (7) — soils: phosphorus fertilization of pastures and kg beef/ha (ES)",
+   "why": "Soils has few numbers on P; Argentina has long-run INTA trials with kg carne/ha.",
+   "found": "Candidates by search (not opened): produccion-animal.com.ar '21 fósforo en pasturas'; UNNE Agrotecnia 420.",
+   "next": "Keep kg P/ha, forage t DM/ha, kg beef/ha with vs without P, fertilizer cost and kg beef per kg P.",
+   "sources": [
+    {
+     "t": "Fósforo en pasturas (candidate)",
+     "u": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_fertilizacion/21-fosforo_en_pasturas.pdf"
+    },
+    {
+     "t": "UNNE Agrotecnia 420 (candidate)",
+     "u": "https://revistas.unne.edu.ar/index.php/agr/article/view/420/358"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Níveis de uréia em suplementos protéicos para novilhos mantidos em pastagem de capim Mombaça no inverno",
+   "authors": "Moreira FB, Mizubuti IY, do Prado IN, da Rocha MA, Ribeiro ELA, Matsubara MT",
+   "year": 2006,
+   "journal": "Acta Scientiarum. Animal Sciences 28(1):63–70",
+   "lang": "pt",
+   "url": "https://www.redalyc.org/pdf/3031/303126479010.pdf",
+   "open_access": true,
+   "region": "Brazil – South (north Paraná)",
+   "climate": "tropical",
+   "topic": "supplementation",
+   "finding": "36 F1 Limousin×Nelore steers (347 kg, 9/treatment) on deferred Mombaça grass (4.83% CP, 0.88 AU/ha), 84 days May–Aug 2002. Mineral salt (intake 0.03 kg/d) vs protein-mineral salts (cassava by-product + cottonseed meal) with 5, 10 or 15% urea (intake 0.42 / 0.30 / 0.24 kg/d). Total ADG 0.58 / 0.63 / 0.87 / 0.56 kg/d; only 10% urea beat mineral salt (P<0.01), final weight 420 vs 401 kg, 84 vs 57 kg gain/ha. Urea slowed gain in the first 28 days (15% urea 0.86 vs 1.40). Table 6: 10% urea cost R$0.053/d more for +0.29 kg/d, extra net margin R$0.406/steer/day (2002, R$1.58/kg live weight); 15% urea lost R$0.079/d.",
+   "simple": "On dry-season grass with under 5% protein, a salt with 10% urea (300 g/day) gave 0.87 kg/day vs 0.58 on mineral salt — +0.29 kg for R$0.05 a day. 5% and 15% urea gave nothing extra.",
+   "analogy": "Like a bit of starter fluid on a wet woodpile — the right dose lights it up; too little does nothing, too much smothers it.",
+   "chart": {
+    "type": "bars",
+    "title": "Steer gain on dry-season grass by supplement (kg/day, 84 d)",
+    "labels": [
+     "Mineral salt",
+     "Protein salt 5% urea",
+     "Protein salt 10% urea",
+     "Protein salt 15% urea"
+    ],
+    "values": [
+     0.58,
+     0.63,
+     0.87,
+     0.56
+    ],
+    "unit": "kg/day",
+    "highlight": 2,
+    "note": "Table 2; only 10% urea differs from mineral salt (P<0.01)"
+   },
+   "apply": {
+    "finca": "Aposentillo, Jan–Apr: swap plain mineral salt for a protein salt with ~10% urea for steers and heifers on standing dry grass; target ~300 g/head/day, adapt over 2–3 weeks, keep it dry under a roof.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Clean dose-response (0/5/10/15% urea) with a partial budget — a template for an on-farm trial with local molasses or cassava."
+   },
+   "links": [
+    "Agrees with Mijares-López 2012 / Moriel 2017: supplements pay on poor dry-season grass, not on green grass.",
+    "Cheaper route than Rouquette (Overton): 0.3 kg salt vs 1.5 kg soybean/corn for a similar +0.27–0.29 kg/d."
+   ],
+   "quiz": [
+    {
+     "q": "How much extra gain did the 10% urea protein salt give over mineral salt?",
+     "options": [
+      "+0.29 kg/day",
+      "+1.5 kg/day",
+      "None"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What happened with 15% urea?",
+     "options": [
+      "No extra gain and it lost money",
+      "The best gain",
+      "Twice the gain of 10%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When should R use a urea protein salt?",
+     "options": [
+      "Dry season on standing, low-protein grass",
+      "Rainy season on green grass",
+      "Only in the feedlot"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Protein-mineral salt with 10% urea (~0.30 kg/head/day) instead of plain mineral salt, dry season",
+    "result": "+0.29 kg/day (0.87 vs 0.58), +19 kg in 84 days, 84 vs 57 kg gain/ha",
+    "cost": "+R$0.053/head/day (2002) → ≈R$0.18 per extra kg (derived); extra net margin R$0.41/head/day; Nicaragua estimate ~US$0.04–0.08/head/day at today's urea + meal prices",
+    "confidence": "medium — 9 steers/trt, one season, pasture not replicated, group intake; 5% and 15% gave nothing, so dose matters"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Aposentillo's dry season is exactly the case (standing grass, protein <6%); try 10% urea on one group. La Cruz: skip — green grass all year, little protein gap. Keep urea dry (rain cakes it, toxic if gorged)."
+   },
+   "evidence": "C",
+   "caveat": "Pasture not replicated and the dose-response was erratic (5% and 15% gave no gain), so part of the +0.29 kg/d may be a paddock effect.",
+   "transfer": "medium",
+   "trial": "Aposentillo, Feb–Apr: two similar groups of 15 steers, one on mineral salt, one on 10%-urea protein salt; weigh day 0/45/90, log salt eaten per group per week."
+  },
+  {
+   "title": "Efecto de una nueva formulación de ivermectina + abamectina de larga duración contra nematodos gastrointestinales y la diferencia en ganancia de peso en bovinos",
+   "authors": "Quiroz Romero H, Chavarría Martínez B, Hernández Suárez A, Ochoa Galván P, Cruz Pérez J, Cruz Mendoza I",
+   "year": 2009,
+   "journal": "Veterinaria México 40(2):157–165",
+   "lang": "es",
+   "url": "https://www.medigraphic.com/pdfs/vetmex/vm-2009/vm092e.pdf",
+   "open_access": true,
+   "region": "Mexico – Chiapas (humid tropics)",
+   "climate": "tropical",
+   "topic": "health & parasites",
+   "finding": "24 weaned Santa Gertrudis calves (7–9 months), 12 per group, grazing African star + native grass at Tecpatán, Chiapas (150 m, 3,200 mm rain), 90 days (2004). One SC injection of long-acting ivermectin 2.25% + abamectin 1.25% (700 µg/kg, 1 mL/50 kg) vs placebo. Gain 37.6 kg (0.428 kg/d) vs 6.9 kg (0.078 kg/d), P<0.05 → +30.7 kg. Eggs per gram day 0 717 vs 821; day 45 58 vs 271; day 90 70 vs 130 (NS). Control started 17 kg lighter (174.5 vs 157.6) and ended with 10 calves. No costs; trial co-authored by the drug company. Context: Rodríguez-Vivas 2014 (Tizimín, Yucatán, ¾ zebu heifers, 11/group, 98 d, with concentrate) — ivermectin 3.15% or moxidectin 10% vs none: weight gain NS (final 303 / 307.5 / 285.3 kg), efficacy 0% from day 84. Encalada-Mena 2008: ivermectin resistance on 5 of 5 ranches in Campeche.",
+   "simple": "One long-acting dewormer shot at weaning: +30.7 kg in 90 days vs untreated calves (0.43 vs 0.08 kg/day) in wet Chiapas. But in a zebu-cross trial in Yucatán the difference was not significant, and worms resisted ivermectin on 5 of 5 ranches in Campeche.",
+   "analogy": "Like changing the fuel filter on a truck that was choking — a big jump if it was clogged, nothing if it was clean, and useless if the new filter is the wrong size (resistant worms).",
+   "chart": {
+    "type": "bars",
+    "title": "Calf weight gain in 90 days after weaning (kg)",
+    "labels": [
+     "Long-acting dewormer",
+     "Placebo"
+    ],
+    "values": [
+     37.6,
+     6.9
+    ],
+    "unit": "kg in 90 days",
+    "highlight": 0,
+    "note": "Table 1 (Cuadro 1), Chiapas; Yucatán 2014 found no significant difference"
+   },
+   "apply": {
+    "finca": "La Cruz (wet, high worm pressure): fecal egg count on 10 weaned calves; if >200 eggs/g, one long-acting dose at weaning and recount at day 14 (resistance check). Aposentillo: only at the start of the rains.",
+    "dairy": "",
+    "broker": "",
+    "msc": "Good MSc topic: FECRT + weight in weaned calves on both coasts — nobody has the Nicaraguan number."
+   },
+   "links": [
+    "Agrees with Catto 2004 (Brazil): deworm calves, not cows — long-acting ivermectin +7.1 kg at weaning.",
+    "Clashes with Rodríguez-Vivas 2014 and Muchenje 2007: no significant gain in adapted/zebu cattle with low egg counts."
+   ],
+   "quiz": [
+    {
+     "q": "How many extra kg did the dewormed weaned calves gain in 90 days in Chiapas?",
+     "options": [
+      "≈31 kg",
+      "≈3 kg",
+      "≈100 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What should R do before buying long-acting dewormer for the whole herd?",
+     "options": [
+      "Count eggs before and 14 days after (resistance test)",
+      "Double the dose",
+      "Treat the cows only"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which animals pay the most to deworm?",
+     "options": [
+      "Weaned calves in the wet season",
+      "Adult cows in the dry season",
+      "Bulls"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "One long-acting ivermectin + abamectin injection (700 µg/kg) to weaned calves, rainy season",
+    "result": "+30.7 kg in 90 days (0.428 vs 0.078 kg/day); eggs −90% for 45–90 days",
+    "cost": "Not reported; estimate US$2–4 per 175-kg calf → if the gain holds, ~US$50–60 of calf for US$3 (estimate at ~US$2/kg live); zero if worms are resistant",
+    "confidence": "low-medium — 12 vs 12, control lighter and lost 2, drug-company co-authors; a zebu trial found no significant gain"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "La Cruz is the Chiapas match (wet, worms all year) — test there first with egg counts; Aposentillo has low worm pressure for 5–6 dry months. Brahman crosses carry fewer worms than Santa Gertrudis; ivermectin resistance is common in the region."
+   },
+   "evidence": "C",
+   "caveat": "Control started 17 kg lighter, lost animals and barely grew; the zebu-cross Yucatán trial found nothing, so the true effect may be small, especially where worms are resistant.",
+   "transfer": "medium",
+   "trial": "La Cruz: 20 weaned calves, egg count all; 10 get long-acting dose, 10 nothing; recount day 14 (needs ≥95% reduction) and weigh day 0/90."
+  },
+  {
+   "title": "Value of Spring Fertilization of Bahiagrass",
+   "authors": "Kalmbacher R, Wade M",
+   "year": 2003,
+   "journal": "EDIS FE348, UF/IFAS Florida Cooperative Extension",
+   "lang": "en",
+   "url": "https://journals.flvc.org/edis/article/download/108754/103919/151246",
+   "open_access": true,
+   "region": "Florida (Ona + 9 central Florida ranches)",
+   "climate": "tropical",
+   "topic": "soils & pasture fertilization",
+   "finding": "Spring N on Pensacola bahiagrass. Nine ranches 1987–89, 60 lb N/acre (~67 kg N/ha) in March → extra Apr–Jun yield 630 / 1,350 / 950 lb DM/acre in springs with 9.6 / 11.4 / 6.9 in of rain; average 980 lb (≈1,100 kg DM/ha). Ona 2000–01 (record dry springs), 50 lb N/acre (~56 kg N/ha): 1,660 vs 1,390 lb DM/acre (+270 lb ≈ +300 kg/ha, P=0.07). April CP 12–15% fertilized vs 9–12%. Economics (2003): 50 lb N = $15.30/acre (ammonium nitrate $205/ton); the extra grass replaces $66.20 of hay + molasses per cow over 60 days; with performance value, net ≈ $50/cow after fertilizer (1 acre/cow, 1,000 lb extra DM). No animal weights measured.",
+   "simple": "About 60 kg N/ha in spring added ~1.1 t of grass/ha on 9 ranches — but only ~0.3 t in dry springs. At 2003 prices the extra grass was worth ~$66 of hay per cow for $15 of fertilizer. N pays only with moisture.",
+   "analogy": "Like putting more diesel in a tractor with no water in the radiator — without rain the fertilizer just sits there.",
+   "chart": {
+    "type": "bars",
+    "title": "Extra bahiagrass from spring N (kg DM/ha, Apr–Jun)",
+    "labels": [
+     "Ona 2000–01 (dry)",
+     "Ranches 1987",
+     "Ranches 1988 (wettest)",
+     "Ranches 1989 (driest)",
+     "Ranch average"
+    ],
+    "values": [
+     303,
+     706,
+     1513,
+     1065,
+     1098
+    ],
+    "unit": "kg DM/ha",
+    "highlight": 4,
+    "note": "Tables 1–2 converted from lb/acre (×1.12)"
+   },
+   "apply": {
+    "finca": "Aposentillo: put N only once the rains are set (June), never in the dry season. La Cruz: split small doses (rain leaches N); soil-test P, K and pH first.",
+    "dairy": "",
+    "broker": "",
+    "msc": ""
+   },
+   "links": [
+    "Agrees with da Silva 2026 review and Pereira 2020: N raises grass per hectare, pays only if stocking rises.",
+    "Adds the rain condition: dry springs cut the response to ~¼ (300 vs 1,100 kg/ha)."
+   ],
+   "quiz": [
+    {
+     "q": "How much extra grass did ~60 kg N/ha give on average on the 9 ranches?",
+     "options": [
+      "≈1,100 kg DM/ha",
+      "≈10,000 kg DM/ha",
+      "Nothing"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What happened in the dry springs?",
+     "options": [
+      "Only ≈300 kg/ha extra, not significant",
+      "Double the response",
+      "Grass died"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When should R fertilize at Aposentillo?",
+     "options": [
+      "Once the rains are established",
+      "In February",
+      "Any month"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "~56–67 kg N/ha (ammonium nitrate) on bahiagrass in spring",
+    "result": "+1,100 kg DM/ha average (range 700–1,500) with normal rain; +300 kg (NS) in dry springs; CP +3 points in April",
+    "cost": "US$15.30/acre = ~US$38/ha (2003); today in Nicaragua ≈ 120–145 kg urea/ha ≈ US$80–110/ha (estimate) → ≈US$0.08–0.10 per extra kg DM with rain, ~US$0.30 when dry",
+    "confidence": "low-medium — extension report, on-ranch strips over 3 years, yield only, no animal gain; $ at 2003 prices"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "Aposentillo: worth it only at the start of the rains, and only if the extra grass is grazed (more animals or hay saved). La Cruz: rain is there but N washes out — smaller split doses and a soil test first."
+   },
+   "evidence": "D",
+   "caveat": "The response disappears when dry, no weight gain was measured, and the economics assume the grass replaces bought hay at 2003 prices.",
+   "transfer": "medium",
+   "trial": "La Cruz or Aposentillo at the start of rains: 1 ha with 130 kg urea/ha vs 1 ha without; clip 4 × 0.25 m² squares at 30 and 60 days, weigh dry."
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, una sal proteinada con 10% de urea (~300 g/novillo/día) en pasto de seca dio 0,87 vs 0,58 kg/día con sal mineral sola — +50% de ganancia por R$0,05 más al día, margen neto +R$0,41/día (Paraná). Además: una sola inyección de desparasitante de larga acción al destete dio +30,7 kg en 90 días en Chiapas (pero un ensayo con cruces cebú en Yucatán no encontró diferencia — primero prueba resistencia), y el N de primavera en bahiagrass sumó ~1,1 t MS/ha solo cuando llovió.",
+   "prep": [
+    {
+     "topic": "Namibia (6) — suplementación con sales/licks en sabana arbustiva (EN), arrastrado: leí el resumen de la tesis de Roodt 2012, no el PDF",
+     "why": "Namibia está poco cubierta y su seca larga es lo más parecido a Aposentillo; la tesis compara sal de roca vs P vs P+proteína vs energía durante 15 meses.",
+     "found": "Roodt 2012 (solo resumen: MTT = óptimo, sal de roca sola = ruina financiera); ensayo de licks estimulantes del rumen en Botsuana (Cambridge).",
+     "next": "Encontrar el PDF de la tesis (o el ensayo de Botsuana); guardar kg por tratamiento, g/día de lick, % de parición y costo por cabeza."
+    },
+    {
+     "topic": "Clima frío (6) — agua: ¿pueden las vacas en invierno usar nieve en vez de agua? Peso y condición (EN)",
+     "why": "Agua sigue flaca; lo que se transfiere es cuánto cuesta en peso el acceso al agua (distancia, fuente).",
+     "found": "Candidatos (sin abrir): USDA-ARS JAS 2016 94:4297; ficha de Manitoba; USU.",
+     "next": "Guardar peso/CC nieve vs agua, consumo, n, días, costo de bebederos calefaccionados vs acarreo."
+    },
+    {
+     "topic": "Argentina (7) — suelos: fertilización fosforada de pasturas y kg de carne/ha (ES)",
+     "why": "Suelos tiene pocos números de P; Argentina tiene ensayos largos del INTA con kg carne/ha.",
+     "found": "Candidatos (sin abrir): produccion-animal.com.ar '21 fósforo en pasturas'; UNNE Agrotecnia 420.",
+     "next": "Guardar kg P/ha, t MS/ha, kg carne/ha con vs sin P, costo del fertilizante y kg carne por kg P."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "36 novillos F1 Limousin×Nelore (347 kg, 9/tratamiento) en Mombaça diferido (4,83% PC, 0,88 UA/ha), 84 días may–ago 2002. Sal mineral (consumo 0,03 kg/d) vs sales mineral-proteicas (subproducto de yuca + harina de semilla de algodón) con 5, 10 o 15% de urea (consumo 0,42 / 0,30 / 0,24 kg/d). GMD total 0,58 / 0,63 / 0,87 / 0,56 kg/d; solo el 10% de urea superó a la sal mineral (P<0,01), peso final 420 vs 401 kg, 84 vs 57 kg de ganancia/ha. La urea frenó la ganancia los primeros 28 días (15% urea 0,86 vs 1,40). Cuadro 6: el 10% de urea costó R$0,053/d más por +0,29 kg/d, margen neto extra R$0,406/novillo/día (2002, R$1,58/kg de peso vivo); el 15% perdió R$0,079/d.",
+     "simple": "En pasto de seca con menos de 5% de proteína, una sal con 10% de urea (300 g/día) dio 0,87 kg/día vs 0,58 con sal mineral — +0,29 kg por R$0,05 al día. Con 5% y 15% de urea no hubo ganancia extra.",
+     "analogy": "Como un poco de gasolina en leña húmeda — la dosis justa la prende; poca no hace nada, mucha la ahoga.",
+     "chart": {
+      "title": "Ganancia de novillos en pasto de seca según el suplemento (kg/día, 84 d)",
+      "labels": [
+       "Sal mineral",
+       "Sal proteinada 5% urea",
+       "Sal proteinada 10% urea",
+       "Sal proteinada 15% urea"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo, ene–abr: cambia la sal mineral sola por una sal proteinada con ~10% de urea para novillos y novillas en pasto seco en pie; meta ~300 g/cabeza/día, adapta en 2–3 semanas y mantenla seca bajo techo.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Dosis-respuesta limpia (0/5/10/15% urea) con presupuesto parcial — plantilla para un ensayo en finca con melaza o yuca local."
+     },
+     "links": [
+      "Coincide con Mijares-López 2012 / Moriel 2017: el suplemento paga en pasto pobre de seca, no en pasto verde.",
+      "Ruta más barata que Rouquette (Overton): 0,3 kg de sal vs 1,5 kg de soya/maíz para un +0,27–0,29 kg/d parecido."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánta ganancia extra dio la sal proteinada con 10% de urea sobre la sal mineral?",
+       "options": [
+        "+0,29 kg/día",
+        "+1,5 kg/día",
+        "Ninguna"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué pasó con 15% de urea?",
+       "options": [
+        "Sin ganancia extra y perdió dinero",
+        "La mejor ganancia",
+        "El doble que con 10%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuándo conviene usar sal proteinada con urea?",
+       "options": [
+        "En seca, con pasto en pie pobre en proteína",
+        "En lluvias con pasto verde",
+        "Solo en corral de engorde"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Sal mineral-proteica con 10% de urea (~0,30 kg/cabeza/día) en lugar de sal mineral sola, en seca",
+      "result": "+0,29 kg/día (0,87 vs 0,58), +19 kg en 84 días, 84 vs 57 kg de ganancia/ha",
+      "cost": "+R$0,053/cabeza/día (2002) → ≈R$0,18 por kg extra (derivado); margen neto extra R$0,41/cabeza/día; estimación Nicaragua ~US$0,04–0,08/cabeza/día con precios actuales de urea y harinas",
+      "confidence": "media — 9 novillos/trat, una temporada, potreros sin repetición, consumo por grupo; 5% y 15% no dieron nada, la dosis importa"
+     },
+     "nicaragua": {
+      "why": "La seca de Aposentillo es justo el caso (pasto en pie, proteína <6%); prueba 10% de urea en un lote. La Cruz: no — pasto verde todo el año, poca falta de proteína. Mantén la urea seca (la lluvia la apelmaza; tóxica si se atiborran)."
+     },
+     "caveat": "Potreros sin repetición y respuesta errática (5% y 15% no dieron ganancia), así que parte del +0,29 kg/d puede ser efecto del potrero.",
+     "trial": "Aposentillo, feb–abr: dos lotes parecidos de 15 novillos, uno con sal mineral y otro con sal proteinada al 10% de urea; pesa día 0/45/90 y anota la sal consumida por lote cada semana."
+    },
+    {
+     "finding": "24 terneros Santa Gertrudis destetados (7–9 meses), 12 por grupo, en estrella africana + pasto nativo en Tecpatán, Chiapas (150 m, 3.200 mm de lluvia), 90 días (2004). Una inyección SC de ivermectina 2,25% + abamectina 1,25% de larga acción (700 µg/kg, 1 mL/50 kg) vs placebo. Ganancia 37,6 kg (0,428 kg/d) vs 6,9 kg (0,078 kg/d), P<0,05 → +30,7 kg. Huevos por gramo día 0 717 vs 821; día 45 58 vs 271; día 90 70 vs 130 (NS). El control empezó 17 kg más liviano (174,5 vs 157,6) y terminó con 10 terneros. Sin costos; coautores de la empresa del fármaco. Contexto: Rodríguez-Vivas 2014 (Tizimín, Yucatán, novillas ¾ cebú, 11/grupo, 98 d, con concentrado) — ivermectina 3,15% o moxidectina 10% vs nada: ganancia NS (finales 303 / 307,5 / 285,3 kg), eficacia 0% desde el día 84. Encalada-Mena 2008: resistencia a ivermectina en 5 de 5 ranchos de Campeche.",
+     "simple": "Una sola inyección de desparasitante de larga acción al destete: +30,7 kg en 90 días vs terneros sin tratar (0,43 vs 0,08 kg/día) en el Chiapas húmedo. Pero en un ensayo con cruces cebú en Yucatán la diferencia no fue significativa, y los parásitos resistían la ivermectina en 5 de 5 ranchos de Campeche.",
+     "analogy": "Como cambiar el filtro de combustible a un camión que se ahogaba — gran salto si estaba tapado, nada si estaba limpio, e inútil si el filtro nuevo no sirve (parásitos resistentes).",
+     "chart": {
+      "title": "Ganancia de peso de terneros en 90 días tras el destete (kg)",
+      "labels": [
+       "Desparasitante larga acción",
+       "Placebo"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz (húmedo, mucha carga parasitaria): conteo de huevos en 10 terneros destetados; si >200 huevos/g, una dosis de larga acción al destete y reconteo al día 14 (prueba de resistencia). Aposentillo: solo al entrar las lluvias.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Buen tema de maestría: FECRT + peso en terneros destetados en ambas costas — nadie tiene el número nicaragüense."
+     },
+     "links": [
+      "Coincide con Catto 2004 (Brasil): desparasitar terneros, no vacas — ivermectina de larga acción +7,1 kg al destete.",
+      "Choca con Rodríguez-Vivas 2014 y Muchenje 2007: sin ganancia significativa en ganado adaptado/cebú con pocos huevos."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuántos kg extra ganaron en 90 días los terneros desparasitados en Chiapas?",
+       "options": [
+        "≈31 kg",
+        "≈3 kg",
+        "≈100 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué deberías hacer antes de comprar desparasitante de larga acción para todo el hato?",
+       "options": [
+        "Contar huevos antes y 14 días después (prueba de resistencia)",
+        "Duplicar la dosis",
+        "Tratar solo las vacas"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué animales pagan más al desparasitarlos?",
+       "options": [
+        "Terneros destetados en lluvias",
+        "Vacas adultas en seca",
+        "Toros"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Una inyección de ivermectina + abamectina de larga acción (700 µg/kg) a terneros destetados, en lluvias",
+      "result": "+30,7 kg en 90 días (0,428 vs 0,078 kg/día); huevos −90% durante 45–90 días",
+      "cost": "No reportado; estimación US$2–4 por ternero de 175 kg → si la ganancia se sostiene, ~US$50–60 de ternero por US$3 (estimación a ~US$2/kg en pie); cero si hay resistencia",
+      "confidence": "baja-media — 12 vs 12, control más liviano y perdió 2, coautores de la farmacéutica; un ensayo con cebú no halló ganancia significativa"
+     },
+     "nicaragua": {
+      "why": "La Cruz es el equivalente de Chiapas (húmedo, parásitos todo el año) — prueba ahí primero con conteo de huevos; Aposentillo tiene poca carga 5–6 meses de seca. Los cruces Brahman cargan menos parásitos que el Santa Gertrudis; la resistencia a ivermectina es común en la región."
+     },
+     "caveat": "El control empezó 17 kg más liviano, perdió animales y casi no creció; el ensayo con cruces cebú de Yucatán no halló nada, así que el efecto real puede ser pequeño, sobre todo con resistencia.",
+     "trial": "La Cruz: 20 terneros destetados, conteo de huevos a todos; 10 reciben la dosis de larga acción y 10 nada; reconteo al día 14 (debe bajar ≥95%) y pesaje día 0/90."
+    },
+    {
+     "finding": "N de primavera en bahiagrass Pensacola. Nueve ranchos 1987–89, 60 lb N/acre (~67 kg N/ha) en marzo → rendimiento extra abr–jun 630 / 1.350 / 950 lb MS/acre con 9,6 / 11,4 / 6,9 pulgadas de lluvia; promedio 980 lb (≈1.100 kg MS/ha). Ona 2000–01 (primaveras récord de secas), 50 lb N/acre (~56 kg N/ha): 1.660 vs 1.390 lb MS/acre (+270 lb ≈ +300 kg/ha, P=0,07). PC en abril 12–15% fertilizado vs 9–12%. Economía (2003): 50 lb N = US$15,30/acre (nitrato de amonio US$205/t); el pasto extra reemplaza US$66,20 de heno + melaza por vaca en 60 días; con el valor del desempeño, neto ≈ US$50/vaca tras el fertilizante (1 acre/vaca, 1.000 lb MS extra). No se pesaron animales.",
+     "simple": "Unos 60 kg N/ha en primavera sumaron ~1,1 t de pasto/ha en 9 ranchos — pero solo ~0,3 t en primaveras secas. A precios de 2003 el pasto extra valía ~US$66 de heno por vaca por US$15 de fertilizante. El N solo paga con humedad.",
+     "analogy": "Como echarle más diésel a un tractor sin agua en el radiador — sin lluvia el fertilizante se queda ahí.",
+     "chart": {
+      "title": "Pasto extra de bahiagrass por N de primavera (kg MS/ha, abr–jun)",
+      "labels": [
+       "Ona 2000–01 (seco)",
+       "Ranchos 1987",
+       "Ranchos 1988 (más lluvioso)",
+       "Ranchos 1989 (más seco)",
+       "Promedio ranchos"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: echa N solo cuando las lluvias estén establecidas (junio), nunca en seca. La Cruz: dosis pequeñas fraccionadas (la lluvia lava el N); primero análisis de suelo de P, K y pH.",
+      "dairy": "",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Coincide con la revisión da Silva 2026 y Pereira 2020: el N sube el pasto por hectárea y paga solo si sube la carga.",
+      "Añade la condición de la lluvia: primaveras secas bajan la respuesta a ~¼ (300 vs 1.100 kg/ha)."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto pasto extra dieron ~60 kg N/ha en promedio en los 9 ranchos?",
+       "options": [
+        "≈1.100 kg MS/ha",
+        "≈10.000 kg MS/ha",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué pasó en las primaveras secas?",
+       "options": [
+        "Solo ≈300 kg/ha extra, no significativo",
+        "El doble de respuesta",
+        "El pasto murió"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuándo deberías fertilizar en Aposentillo?",
+       "options": [
+        "Cuando las lluvias estén establecidas",
+        "En febrero",
+        "Cualquier mes"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "~56–67 kg N/ha (nitrato de amonio) en bahiagrass en primavera",
+      "result": "+1.100 kg MS/ha promedio (rango 700–1.500) con lluvia normal; +300 kg (NS) en primaveras secas; +3 puntos de PC en abril",
+      "cost": "US$15,30/acre = ~US$38/ha (2003); hoy en Nicaragua ≈ 120–145 kg urea/ha ≈ US$80–110/ha (estimación) → ≈US$0,08–0,10 por kg MS extra con lluvia, ~US$0,30 en seco",
+      "confidence": "baja-media — informe de extensión, franjas en ranchos durante 3 años, solo rendimiento, sin ganancia animal; US$ a precios de 2003"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: vale solo al inicio de las lluvias, y solo si el pasto extra se aprovecha (más animales o heno ahorrado). La Cruz: hay lluvia pero el N se lava — dosis más pequeñas fraccionadas y análisis de suelo primero."
+     },
+     "caveat": "La respuesta desaparece en seco, no se midió ganancia de peso y la economía supone que el pasto reemplaza heno comprado a precios de 2003.",
+     "trial": "La Cruz o Aposentillo al inicio de lluvias: 1 ha con 130 kg urea/ha vs 1 ha sin; corta 4 cuadros de 0,25 m² a los 30 y 60 días y pesa en seco."
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, um sal proteinado com 10% de ureia (~300 g/novilho/dia) no pasto da seca deu 0,87 vs 0,58 kg/dia com sal mineral só — +50% de ganho por R$0,05 a mais por dia, margem líquida +R$0,41/dia (Paraná). E mais: uma única dose de vermífugo de longa ação na desmama deu +30,7 kg em 90 dias em Chiapas (mas um ensaio com mestiços zebu em Yucatán não achou diferença — teste resistência antes), e o N de primavera na bahiagrass somou ~1,1 t MS/ha só quando choveu.",
+   "prep": [
+    {
+     "topic": "Namíbia (6) — suplementação com sal/lick em savana arbustiva (EN), carregado: li o resumo da tese de Roodt 2012, não o PDF",
+     "why": "A Namíbia está pouco coberta e sua seca longa é o mais parecido com Aposentillo; a tese compara sal-gema vs P vs P+proteína vs energia por 15 meses.",
+     "found": "Roodt 2012 (só resumo: MTT = ótimo, sal-gema só = ruína financeira); ensaio de licks estimulantes do rúmen em Botsuana (Cambridge).",
+     "next": "Achar o PDF da tese (ou o ensaio de Botsuana); guardar kg por tratamento, g/dia de lick, % de parição e custo por cabeça."
+    },
+    {
+     "topic": "Clima frio (6) — água: vacas no inverno podem usar neve em vez de água? Peso e condição (EN)",
+     "why": "Água ainda está fraca; o que se transfere é quanto custa em peso o acesso à água (distância, fonte).",
+     "found": "Candidatos (não abertos): USDA-ARS JAS 2016 94:4297; ficha de Manitoba; USU.",
+     "next": "Guardar peso/ECC neve vs água, consumo, n, dias, custo de bebedouro aquecido vs transporte."
+    },
+    {
+     "topic": "Argentina (7) — solos: adubação fosfatada de pastagens e kg de carne/ha (ES)",
+     "why": "Solos tem poucos números de P; a Argentina tem ensaios longos do INTA com kg carne/ha.",
+     "found": "Candidatos (não abertos): produccion-animal.com.ar '21 fósforo en pasturas'; UNNE Agrotecnia 420.",
+     "next": "Guardar kg P/ha, t MS/ha, kg carne/ha com vs sem P, custo do adubo e kg carne por kg P."
+    }
+   ],
+   "papers": [
+    {
+     "finding": "36 novilhos F1 Limousin×Nelore (347 kg, 9/tratamento) em Mombaça diferido (4,83% PB, 0,88 UA/ha), 84 dias mai–ago 2002. Sal mineral (consumo 0,03 kg/d) vs sais mineral-proteicos (resíduo de mandioca + farelo de algodão) com 5, 10 ou 15% de ureia (consumo 0,42 / 0,30 / 0,24 kg/d). GMD total 0,58 / 0,63 / 0,87 / 0,56 kg/d; só 10% de ureia superou o sal mineral (P<0,01), peso final 420 vs 401 kg, 84 vs 57 kg de ganho/ha. A ureia freou o ganho nos primeiros 28 dias (15% ureia 0,86 vs 1,40). Tabela 6: 10% de ureia custou R$0,053/d a mais por +0,29 kg/d, margem líquida extra R$0,406/novilho/dia (2002, R$1,58/kg de peso vivo); 15% perdeu R$0,079/d.",
+     "simple": "No pasto da seca com menos de 5% de proteína, um sal com 10% de ureia (300 g/dia) deu 0,87 kg/dia vs 0,58 com sal mineral — +0,29 kg por R$0,05 por dia. Com 5% e 15% de ureia não houve ganho extra.",
+     "analogy": "Como um pouco de álcool na lenha molhada — a dose certa acende; pouco não faz nada, muito abafa.",
+     "chart": {
+      "title": "Ganho de novilhos no pasto da seca por suplemento (kg/dia, 84 d)",
+      "labels": [
+       "Sal mineral",
+       "Sal proteinado 5% ureia",
+       "Sal proteinado 10% ureia",
+       "Sal proteinado 15% ureia"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo, jan–abr: troque o sal mineral puro por um sal proteinado com ~10% de ureia para novilhos e novilhas no pasto seco em pé; meta ~300 g/cabeça/dia, adapte em 2–3 semanas e mantenha seco sob telhado.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Dose-resposta limpa (0/5/10/15% ureia) com orçamento parcial — modelo para um ensaio na fazenda com melaço ou mandioca local."
+     },
+     "links": [
+      "Concorda com Mijares-López 2012 / Moriel 2017: suplemento paga no pasto pobre da seca, não no pasto verde.",
+      "Caminho mais barato que Rouquette (Overton): 0,3 kg de sal vs 1,5 kg de soja/milho para um +0,27–0,29 kg/d parecido."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto ganho extra deu o sal proteinado com 10% de ureia sobre o sal mineral?",
+       "options": [
+        "+0,29 kg/dia",
+        "+1,5 kg/dia",
+        "Nenhum"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que aconteceu com 15% de ureia?",
+       "options": [
+        "Sem ganho extra e perdeu dinheiro",
+        "O melhor ganho",
+        "O dobro de 10%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quando vale usar sal proteinado com ureia?",
+       "options": [
+        "Na seca, com pasto em pé pobre em proteína",
+        "Nas águas com pasto verde",
+        "Só no confinamento"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Sal mineral-proteico com 10% de ureia (~0,30 kg/cabeça/dia) no lugar do sal mineral puro, na seca",
+      "result": "+0,29 kg/dia (0,87 vs 0,58), +19 kg em 84 dias, 84 vs 57 kg de ganho/ha",
+      "cost": "+R$0,053/cabeça/dia (2002) → ≈R$0,18 por kg extra (derivado); margem líquida extra R$0,41/cabeça/dia; estimativa Nicarágua ~US$0,04–0,08/cabeça/dia com preços atuais de ureia e farelos",
+      "confidence": "média — 9 novilhos/trat, uma estação, piquetes sem repetição, consumo por grupo; 5% e 15% não deram nada, a dose importa"
+     },
+     "nicaragua": {
+      "why": "A seca de Aposentillo é exatamente o caso (pasto em pé, proteína <6%); teste 10% de ureia num lote. La Cruz: não — pasto verde o ano todo, pouca falta de proteína. Mantenha a ureia seca (a chuva empedra; tóxica se comerem demais)."
+     },
+     "caveat": "Piquetes sem repetição e resposta errática (5% e 15% sem ganho), então parte do +0,29 kg/d pode ser efeito do piquete.",
+     "trial": "Aposentillo, fev–abr: dois lotes parecidos de 15 novilhos, um com sal mineral e outro com sal proteinado 10% ureia; pese dia 0/45/90 e anote o sal consumido por lote por semana."
+    },
+    {
+     "finding": "24 bezerros Santa Gertrudis desmamados (7–9 meses), 12 por grupo, em estrela-africana + pasto nativo em Tecpatán, Chiapas (150 m, 3.200 mm de chuva), 90 dias (2004). Uma injeção SC de ivermectina 2,25% + abamectina 1,25% de longa ação (700 µg/kg, 1 mL/50 kg) vs placebo. Ganho 37,6 kg (0,428 kg/d) vs 6,9 kg (0,078 kg/d), P<0,05 → +30,7 kg. Ovos por grama dia 0 717 vs 821; dia 45 58 vs 271; dia 90 70 vs 130 (NS). O controle começou 17 kg mais leve (174,5 vs 157,6) e terminou com 10 bezerros. Sem custos; coautores da empresa do produto. Contexto: Rodríguez-Vivas 2014 (Tizimín, Yucatán, novilhas ¾ zebu, 11/grupo, 98 d, com concentrado) — ivermectina 3,15% ou moxidectina 10% vs nada: ganho NS (finais 303 / 307,5 / 285,3 kg), eficácia 0% a partir do dia 84. Encalada-Mena 2008: resistência à ivermectina em 5 de 5 fazendas de Campeche.",
+     "simple": "Uma única dose de vermífugo de longa ação na desmama: +30,7 kg em 90 dias vs bezerros não tratados (0,43 vs 0,08 kg/dia) no Chiapas úmido. Mas num ensaio com mestiços zebu em Yucatán a diferença não foi significativa, e os vermes resistiam à ivermectina em 5 de 5 fazendas de Campeche.",
+     "analogy": "Como trocar o filtro de combustível de um caminhão que engasgava — grande salto se estava entupido, nada se estava limpo, e inútil se o filtro novo não serve (vermes resistentes).",
+     "chart": {
+      "title": "Ganho de peso de bezerros em 90 dias após a desmama (kg)",
+      "labels": [
+       "Vermífugo longa ação",
+       "Placebo"
+      ]
+     },
+     "apply": {
+      "finca": "La Cruz (úmido, muita verminose): OPG em 10 bezerros desmamados; se >200 ovos/g, uma dose de longa ação na desmama e nova contagem no dia 14 (teste de resistência). Aposentillo: só na entrada das águas.",
+      "dairy": "",
+      "broker": "",
+      "msc": "Bom tema de mestrado: FECRT + peso em bezerros desmamados nas duas costas — ninguém tem o número nicaraguense."
+     },
+     "links": [
+      "Concorda com Catto 2004 (Brasil): vermifugar bezerros, não vacas — ivermectina de longa ação +7,1 kg na desmama.",
+      "Contradiz Rodríguez-Vivas 2014 e Muchenje 2007: sem ganho significativo em gado adaptado/zebu com OPG baixo."
+     ],
+     "quiz": [
+      {
+       "q": "Quantos kg a mais ganharam em 90 dias os bezerros vermifugados em Chiapas?",
+       "options": [
+        "≈31 kg",
+        "≈3 kg",
+        "≈100 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que você deve fazer antes de comprar vermífugo de longa ação para o rebanho todo?",
+       "options": [
+        "Contar ovos antes e 14 dias depois (teste de resistência)",
+        "Dobrar a dose",
+        "Tratar só as vacas"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quais animais pagam mais ao vermifugar?",
+       "options": [
+        "Bezerros desmamados nas águas",
+        "Vacas adultas na seca",
+        "Touros"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Uma injeção de ivermectina + abamectina de longa ação (700 µg/kg) em bezerros desmamados, nas águas",
+      "result": "+30,7 kg em 90 dias (0,428 vs 0,078 kg/dia); ovos −90% por 45–90 dias",
+      "cost": "Não informado; estimativa US$2–4 por bezerro de 175 kg → se o ganho se mantiver, ~US$50–60 de bezerro por US$3 (estimativa a ~US$2/kg vivo); zero se houver resistência",
+      "confidence": "baixa-média — 12 vs 12, controle mais leve e perdeu 2, coautores da indústria; um ensaio com zebu não achou ganho significativo"
+     },
+     "nicaragua": {
+      "why": "La Cruz é o equivalente de Chiapas (úmido, vermes o ano todo) — teste lá primeiro com OPG; Aposentillo tem pouca verminose nos 5–6 meses secos. Mestiços Brahman carregam menos vermes que Santa Gertrudis; resistência à ivermectina é comum na região."
+     },
+     "caveat": "O controle começou 17 kg mais leve, perdeu animais e quase não cresceu; o ensaio com mestiços zebu de Yucatán não achou nada, então o efeito real pode ser pequeno, ainda mais com resistência.",
+     "trial": "La Cruz: 20 bezerros desmamados, OPG em todos; 10 recebem a dose de longa ação e 10 nada; nova contagem no dia 14 (deve cair ≥95%) e pesagem dia 0/90."
+    },
+    {
+     "finding": "N de primavera em bahiagrass Pensacola. Nove fazendas 1987–89, 60 lb N/acre (~67 kg N/ha) em março → produção extra abr–jun 630 / 1.350 / 950 lb MS/acre com 9,6 / 11,4 / 6,9 polegadas de chuva; média 980 lb (≈1.100 kg MS/ha). Ona 2000–01 (primaveras recordes de seca), 50 lb N/acre (~56 kg N/ha): 1.660 vs 1.390 lb MS/acre (+270 lb ≈ +300 kg/ha, P=0,07). PB em abril 12–15% adubado vs 9–12%. Economia (2003): 50 lb N = US$15,30/acre (nitrato de amônio US$205/t); o pasto extra substitui US$66,20 de feno + melaço por vaca em 60 dias; com o valor do desempenho, líquido ≈ US$50/vaca após o adubo (1 acre/vaca, 1.000 lb MS extra). Animais não foram pesados.",
+     "simple": "Uns 60 kg N/ha na primavera somaram ~1,1 t de pasto/ha em 9 fazendas — mas só ~0,3 t em primaveras secas. A preços de 2003 o pasto extra valia ~US$66 de feno por vaca por US$15 de adubo. N só paga com umidade.",
+     "analogy": "Como pôr mais diesel num trator sem água no radiador — sem chuva o adubo fica parado.",
+     "chart": {
+      "title": "Pasto extra de bahiagrass com N de primavera (kg MS/ha, abr–jun)",
+      "labels": [
+       "Ona 2000–01 (seco)",
+       "Fazendas 1987",
+       "Fazendas 1988 (mais chuvoso)",
+       "Fazendas 1989 (mais seco)",
+       "Média fazendas"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: aplique N só quando as águas estiverem firmes (junho), nunca na seca. La Cruz: doses pequenas parceladas (a chuva lava o N); antes, análise de solo de P, K e pH.",
+      "dairy": "",
+      "broker": "",
+      "msc": ""
+     },
+     "links": [
+      "Concorda com a revisão da Silva 2026 e Pereira 2020: N aumenta pasto por hectare e só paga se a lotação subir.",
+      "Acrescenta a condição da chuva: primaveras secas cortam a resposta para ~¼ (300 vs 1.100 kg/ha)."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto pasto extra deram ~60 kg N/ha em média nas 9 fazendas?",
+       "options": [
+        "≈1.100 kg MS/ha",
+        "≈10.000 kg MS/ha",
+        "Nada"
+       ],
+       "a": 0
+      },
+      {
+       "q": "O que aconteceu nas primaveras secas?",
+       "options": [
+        "Só ≈300 kg/ha extra, não significativo",
+        "O dobro de resposta",
+        "O pasto morreu"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quando você deve adubar em Aposentillo?",
+       "options": [
+        "Quando as águas estiverem firmes",
+        "Em fevereiro",
+        "Qualquer mês"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "~56–67 kg N/ha (nitrato de amônio) em bahiagrass na primavera",
+      "result": "+1.100 kg MS/ha em média (faixa 700–1.500) com chuva normal; +300 kg (NS) em primaveras secas; +3 pontos de PB em abril",
+      "cost": "US$15,30/acre = ~US$38/ha (2003); hoje na Nicarágua ≈ 120–145 kg ureia/ha ≈ US$80–110/ha (estimativa) → ≈US$0,08–0,10 por kg MS extra com chuva, ~US$0,30 no seco",
+      "confidence": "baixa-média — boletim de extensão, faixas em fazendas por 3 anos, só produção, sem ganho animal; US$ a preços de 2003"
+     },
+     "nicaragua": {
+      "why": "Aposentillo: só vale no início das águas, e só se o pasto extra for aproveitado (mais animais ou feno poupado). La Cruz: chuva tem, mas o N é lavado — doses menores parceladas e análise de solo antes."
+     },
+     "caveat": "A resposta some no seco, não se mediu ganho de peso e a economia supõe que o pasto substitui feno comprado a preços de 2003.",
+     "trial": "La Cruz ou Aposentillo no início das águas: 1 ha com 130 kg ureia/ha vs 1 ha sem; corte 4 quadros de 0,25 m² aos 30 e 60 dias e pese seco."
+    }
+   ]
+  }
+ }
+}
