@@ -110,3 +110,6 @@ Living fences & trees (added 2026-12-31):
 | Fence staples (grapas) | 1 lb | C$30 | qcat.wocat.net 5659 (2019) | 2026-12-31 |
 | Living fence, built (labour 7 days + tools + stakes + plants + wire + 10 posts) | 100 m | C$6,160 (US$186); upkeep C$810/yr | qcat.wocat.net 5659 (2019) | 2026-12-31 |
 | Rural day wage (Nueva Segovia) | 1 day | C$190 | qcat.wocat.net 5659 (2019) | 2026-12-31 |
+| Aluminium + glass window, supply & install (Guatemala public contracts, reference only) | per m² | Q1,965–2,654 (≈US$255–345 at ~Q7.7/US$, estimate) | livinginguatemala.com vidriero (Guatecompras, updated 2026-12-29) | 2027-01-01 |
+
+Still to find (2027-01-01): wooden louvred shutters (postigos/celosías) per m² in Nicaragua; stainless vs fibreglass insect mesh per m²; welded window grille per m².
