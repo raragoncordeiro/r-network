@@ -113,3 +113,5 @@ Living fences & trees (added 2026-12-31):
 | Aluminium + glass window, supply & install (Guatemala public contracts, reference only) | per m² | Q1,965–2,654 (≈US$255–345 at ~Q7.7/US$, estimate) | livinginguatemala.com vidriero (Guatecompras, updated 2026-12-29) | 2027-01-01 |
 
 Still to find (2027-01-01): wooden louvred shutters (postigos/celosías) per m² in Nicaragua; stainless vs fibreglass insect mesh per m²; welded window grille per m².
+
+Still to find (2027-01-02): asbestos-free fibre-cement ceiling board (Plycem) and galvanized ceiling framing per m² in Nicaragua — the Kéré lesson used estimates (C$200–300 + C$150–250/m²).

@@ -1,0 +1,573 @@
+{
+ "id": "2027-01-02",
+ "date": "2027-01-02",
+ "week": 6,
+ "theme": "Master architects",
+ "title": "Steal from Kéré: a second roof that floats over a light ceiling — let the heat blow out between them, and keep the bricks off your head",
+ "hook": "Hey Ricardo, in 2001 Francis Kéré and the villagers of Gando (Burkina Faso) built a 3-classroom school with the zinc roof lifted off the ceiling so hot air blows out between the two — the Aga Khan Award says up to 6 °C cooler than tin alone, and a Niger school using the same trick logged 7–8 °C below outdoors. Steal the floating roof and the village-trains-the-crew method. Leave his brick ceiling in the Sahel: Chinandega shakes.",
+ "hotspots": [
+  "roofing",
+  "ceilings",
+  "high-vents"
+ ],
+ "segments": [
+  {
+   "type": "world",
+   "title": "Gando in numbers: the school that made a Pritzker winner",
+   "text": "Francis Kéré (Pritzker Prize 2022) grew up in Gando, a village of about 3,000 people some 200 km from Ouagadougou. His first building, the primary school, went up from October 2000 to July 2001 (Archnet): three classrooms, each for about 50 pupils (Arquitectura Viva), in a row, separated by covered outdoor spaces. Sources disagree on the area (216 m² built in Arquitectura Viva, 520 m² in Dezeen) — so don't quote a cost per m²; none of the pages we read gives a cost at all.\nHow it is built (Archnet, MoMA): load-bearing compressed-earth-block walls with 'a small admixture of cement'; a ceiling of earth blocks laid on steel bars between concrete beams; and ABOVE it a separate corrugated metal roof on a truss welded from standard rebar — built without cranes — lifted so air flows freely between roof and ceiling, overhanging to shade the walls. Typical Burkina classrooms of cinder block and tin hit 'up to 40 °C' inside (MoMA). It won the Aga Khan Award in 2004.\nWho built it: 'largely by the village's men, women and children', with brickmakers trained by LOCOMAT; villagers learned the trade on the job (Archnet, MoMA). That second idea is worth as much to you as the roof: house #1 of your 10 worker houses is the school for your crew.",
+   "sources": [
+    {
+     "t": "Archnet — Primary School at Gando",
+     "u": "https://archnet.org/sites/4363"
+    },
+    {
+     "t": "MoMA, Small Scale Big Change (2010) — Primary School, Gando",
+     "u": "https://www.moma.org/interactives/exhibitions/2010/smallscalebigchange/projects/primary_school.html"
+    },
+    {
+     "t": "Arquitectura Viva — Primary School, Gando",
+     "u": "https://arquitecturaviva.com/works/escuela-primaria-de-gando-10"
+    },
+    {
+     "t": "Dezeen (2025) — Kéré's Gando Primary School",
+     "u": "https://www.dezeen.com/2025/01/07/francis-kere-gando-primary-school-25-buildings/"
+    },
+    {
+     "t": "Aga Khan Award for Architecture — Primary School, Gando (2004 Award)",
+     "u": "https://the.akdn/en/architecture/project/primary-school"
+    }
+   ]
+  },
+  {
+   "type": "didyouknow",
+   "title": "What the °C really measure — and what to expect in Nicaragua",
+   "text": "Three numbers, three kinds of evidence:\n• 'Up to six degrees cooler than it would be with tin alone' — the Aga Khan Award page for Gando. A claim, no test method given.\n• 7–8 °C below outdoors at the hottest time of day — Collège Amadou Hampâté Bâ, Niamey (Niger, 2022, Article 25 with Max Fordham): earth-brick vaults under a light steel 'fly roof', laterite walls, louvres and high vents. Sensors in several classrooms for 3 months; when outdoors passed 40 °C, rooms stayed 'in the low 30s', even with up to 40 students (GlobalABC case study; raw data not published).\n• The cleanest test: Thailand, March 2025, scale models under 0.7 mm metal sheet — a ventilated double ceiling (50 mm cavity) cut the ceiling's room-side temperature by about 3.5 °C and room air by up to 2.75 °C versus a plain ceiling; average ceiling heat gain 14.61 → 5.25 W/m² (IIETA).\nThe catch: Gando and Niamey are dry, with big day–night swings, and their heavy earth ceilings store the night's cool. You will NOT copy the heavy ceiling (see the mistake below), and Nicaragua's humid nights stay warm. Our Skeptic's guess for R: 1–3 °C at the ceiling on top of the foil you already put under the purlins (estimate — measure it on house #1).",
+   "sources": [
+    {
+     "t": "Aga Khan Award for Architecture — Primary School, Gando (2004 Award)",
+     "u": "https://the.akdn/en/architecture/project/primary-school"
+    },
+    {
+     "t": "GlobalABC / Cool Coalition — Collège Amadou Hampâté Bâ, Niamey: passive cooling case study (2025)",
+     "u": "https://globalabc.org/sites/default/files/2025-11/Revised_251104%20Niger%20College%20Case%20Study%20_%20Passive%20Cooling%20WG%20%281%29.pdf"
+    },
+    {
+     "t": "IIETA (2025) — Ventilated double ceiling under a metal roof, scale-model test in Thailand",
+     "u": "https://www.iieta.org/download/file/fid/203995"
+    }
+   ]
+  },
+  {
+   "type": "cheapwin",
+   "title": "Keep the air path open from eave to ridge — the free half of Kéré's roof",
+   "text": "Kéré's roof works because the sheet never touches the ceiling and air runs unbroken from the low edge to the high edge (Archnet: 'cooling air to flow freely between the roof and the ceiling'; Gaczoł notes vents in the gable walls for hot air). The common Nicaraguan mistake kills this for free: the mason fills the space between the wall top and the roof sheet with block and mortar ('cerrar el alero'), so the roof space becomes an oven with no inlet.\nDo this instead, on every house: (1) stop the wall at the ring beam and leave the eave open, closed only with insect mesh (aluminium or fibreglass, not plain steel near salt); (2) keep the foil under the purlins (lesson 2026-12-21) so the gap sits between foil and ceiling; (3) give the hot air a way out at the top — the baffled ridge from lesson 2026-12-22, 1/300 net vent area, half low, half high; (4) Pacific only: a screened louvre high in the gable, under the eave, is fine. Caribbean: NO gable openings — eave + ridge only (IBHS/FEMA, same rule as 2026-12-22).",
+   "roi": {
+    "cost": "≈ C$500–1,500 per house for mesh and a little labour (estimate)",
+    "result": "The roof space can breathe: it dumps the heat the zinc soaks up instead of radiating it down all afternoon",
+    "avoid": "A sealed, oven-hot roof space over the bedrooms and a ceiling that stays warm until midnight",
+    "standout": 2,
+    "verdict": "Always do it"
+   },
+   "sources": [
+    {
+     "t": "Archnet — Primary School at Gando",
+     "u": "https://archnet.org/sites/4363"
+    },
+    {
+     "t": "Gaczoł, 'School buildings in Gando, Burkina Faso', Technical Transactions 7-A/2014",
+     "u": "https://ejournals.eu/en/journal_article_files/full_text/018ecec1-4a50-731a-8232-f2c22cfb258a/download"
+    }
+   ]
+  },
+  {
+   "type": "invest",
+   "title": "The ceiling IS the second roof: light board on steel, not bricks on bars",
+   "text": "Kéré's second layer is heavy earth block. Yours should be light: asbestos-free fibre-cement board (or PVC panel) screwed to galvanized steel ceiling framing, hung from the ring beam and trusses, with the foil staying under the purlins above. Why this wins: (a) seismic — nothing heavy overhead (Chinandega's earthquake hazard is 'high', lesson 2027-01-01); (b) termites and mould — no plywood, no untreated wood at La Cruz; (c) it closes the room off from the hot roof space, which is what the Thai test measured (−3.5 °C ceiling, −2.75 °C air with a ventilated cavity).\nAdd: an access hatch 60 × 60 cm (estimate) for the yearly inspection of straps and screws; stainless screws; a slight fall so any drip from the sheet runs to the eave, not into one spot. Leave the top of the board bare — the foil above is already the radiant and vapour barrier (Skeptic: foil on both layers traps condensation between them).\nCompare: no ceiling (cheapest; fine for the open corredor and kitchen pavilion) vs plywood (cheaper, fails in Caribbean humidity) vs fibre-cement on steel (ours). Price the board before you commit: we found no Nicaraguan price today.",
+   "roi": {
+    "cost": "≈ C$14,000–22,000 for a 40 m² worker house (board + steel framing + labour, estimate — get 3 quotes)",
+    "result": "A cooler ceiling in the bedrooms (up to −3.5 °C ceiling / −2.75 °C air in the Thai scale test; expect less with foil already installed, estimate)",
+    "avoid": "Heavy brick or earth ceilings that fall in an earthquake; plywood that rots or feeds termites",
+    "standout": 2,
+    "verdict": "Do it in bedrooms; skip in corredor and kitchen"
+   },
+   "sources": [
+    {
+     "t": "IIETA (2025) — Ventilated double ceiling under a metal roof, scale-model test in Thailand",
+     "u": "https://www.iieta.org/download/file/fid/203995"
+    },
+    {
+     "t": "COSUDE / UNI — Guía de construcción segura, Tomo 1 (Nicaragua)",
+     "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+    }
+   ]
+  },
+  {
+   "type": "mistake",
+   "title": "Don't steal the bones: dry-stacked earth overhead + open gables in a hurricane",
+   "text": "Two things that work in Gando would hurt you:\n1. The heavy ceiling and unconfined earth walls. A ceiling of earth blocks laid on steel bars is mass over your head — fine in the Sahel, dangerous where the ground shakes. Compressed earth block CAN survive quakes when reinforced: after the M6.4 Jajarkot earthquake in Nepal (3 Nov 2023), Build up Nepal inspected 16 CSEB buildings, with vertical rebar through the block holes tied to seismic bands, and listed several with no damage (3 of 4 schools completely intact) — but it is the block maker's own report, it gives no overall damage percentage for CSEB, and it says the result depends on 'strict adherence to building codes'. For R: confined masonry per the UNI/COSUDE guide now; earth blocks properly in Week 7.\n2. Open gables at La Cruz. A gap open at both ends of the house is a gable vent. In a Felix-class storm wind drives into it, pressurises the roof space and helps peel the zinc; sideways rain soaks the ceiling. Caribbean: close the gables; vent only through screened eaves and the baffled ridge; keep every rafter strapped to the ring beam (Week 4).\nAnd a general wind rule to remember when you admire Kéré's big overhangs: overhangs catch uplift. Keep the house eaves short (≤45 cm, lesson 2026-12-19) and get the deep shade from a separate corredor roof.",
+   "sources": [
+    {
+     "t": "Build up Nepal (2024) — CSEB damage assessment after the 3 Nov 2023 M6.4 Jajarkot earthquake",
+     "u": "https://detroit2nepal.org/site/assets/files/2061/cseb-damage-assessment-build-up-nepal-2024.pdf"
+    },
+    {
+     "t": "COSUDE / UNI — Guía de construcción segura, Tomo 1 (Nicaragua)",
+     "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+    },
+    {
+     "t": "Archnet — Primary School at Gando",
+     "u": "https://archnet.org/sites/4363"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "cheap": "Worker houses with no ceiling: foil foam under the purlins + eaves left open with mesh + baffled ridge (1/300) — the free half of Kéré's roof.",
+  "smart": "Same + fibre-cement ceiling on galvanized steel in the bedrooms, access hatch, stainless screws, and two cheap temperature loggers on house #1 (gap vs no gap) before repeating on the other nine.",
+  "premium": "Beach house, Pacific: an engineer-designed, independent steel 'fly roof' over the whole house and corredor (Kéré/Niamey style), posts and connectors sized for uplift, light ceiling below. Caribbean: only with a structural engineer, gables closed."
+ },
+ "sites": {
+  "pacific": {
+   "verdict": "Adapt",
+   "why": "Hot, dry season much like Gando's: the open air path and light ceiling pay off most here. Screened gable louvres under the eave are fine. Salt air: aluminium or fibreglass mesh and stainless screws, not plain steel."
+  },
+  "caribbean": {
+   "verdict": "Adapt",
+   "why": "Humid all year, so expect a smaller °C gain, and hurricanes: no gable openings, eave + baffled ridge only, gap kept modest, every rafter strapped. Fibre-cement on steel, never plywood (termites, mould)."
+  }
+ },
+ "safety": "Nicaragua is seismic: never put brick, earth-block or tile ceilings on bars over rooms unless an engineer designs them — use light board on steel framing. Walls in confined masonry (UNI/COSUDE guide), not unreinforced earth block. Caribbean hurricanes: no open gables; strap every rafter to the ring beam; big overhangs only as a separate, engineered corredor roof. Fibre-cement: buy asbestos-free board, cut it wet or outdoors with a dust mask (silica dust). Work on the roof with a harness or ladder tied off; never stand on the ceiling board.",
+ "steps": [
+  "Before ordering, draw one section of the house: zinc, purlins, foil under purlins, open air gap, ceiling line, ring beam — mark where air enters and leaves.",
+  "Stop the walls at the ring beam; leave the eave gap open and close it only with aluminium or fibreglass insect mesh.",
+  "Fix the foil foam under the purlins (not between sheet and purlin), shingle laps 100 mm, taped.",
+  "Build the baffled ridge vent; Pacific: add a screened louvre high in each gable; Caribbean: keep gables closed.",
+  "Hang galvanized steel ceiling framing from the ring beam and trusses; screw fibre-cement board with stainless screws; leave a 60 × 60 cm access hatch.",
+  "Strap every rafter/truss to the ring beam before the ceiling closes anything up (inspection hold point).",
+  "House #1 is the prototype: photograph each step for a checklist, keep 2–3 lead hands for all ten houses, and log the ceiling temperature gap vs no gap for a week before copying."
+ ],
+ "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\"><text x=\"8\" y=\"16\" fill=\"#ecebe4\" font-size=\"11\" font-weight=\"bold\">Kéré's double roof, Nicaraguan version</text><polyline points=\"30,110 180,40 330,110\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"3\"/><polyline points=\"48,110 180,50 312,110\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><text x=\"214\" y=\"58\" fill=\"#ecebe4\" font-size=\"8\">zinc + foil under purlins</text><line x1=\"60\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"180\" y=\"133\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">light ceiling (fibre-cement)</text><text x=\"180\" y=\"92\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">air gap: eave → ridge</text><path d=\"M40 116 Q110 100 172 66\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><defs><marker id=\"a\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"#d9774a\"/></marker></defs><line x1=\"180\" y1=\"52\" x2=\"180\" y2=\"28\" stroke=\"#d9774a\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"186\" y=\"30\" fill=\"#d9774a\" font-size=\"8\">hot air out (ridge vent)</text><text x=\"8\" y=\"106\" fill=\"#d9774a\" font-size=\"7\">cool air in (screened eave)</text><rect x=\"60\" y=\"120\" width=\"8\" height=\"70\" fill=\"#ecebe4\"/><rect x=\"292\" y=\"120\" width=\"8\" height=\"70\" fill=\"#ecebe4\"/><text x=\"180\" y=\"165\" fill=\"#ecebe4\" font-size=\"10\" text-anchor=\"middle\">room</text><text x=\"180\" y=\"180\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">confined block walls · no bricks overhead</text><line x1=\"40\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"8\" y=\"206\" fill=\"#6fbf73\" font-size=\"8\">Pacific: screened gable louvre OK</text><text x=\"8\" y=\"217\" fill=\"#d9774a\" font-size=\"8\">Caribbean: gables closed</text></svg>",
+ "videos": [
+  {
+   "t": "Francis Kéré interview: the architect's hometown school launched his career (Dezeen, in English)",
+   "u": "https://www.youtube.com/watch?v=j2zQjZTzpK8"
+  },
+  {
+   "t": "Francis Kéré en 3 minutos (Premio Pritzker 2022) — Arquitextura",
+   "u": "https://www.youtube.com/watch?v=ma8Ra7bDjRY"
+  }
+ ],
+ "refs": [
+  {
+   "t": "Archnet — Primary School at Gando",
+   "u": "https://archnet.org/sites/4363"
+  },
+  {
+   "t": "GlobalABC / Cool Coalition — Collège Amadou Hampâté Bâ, Niamey: passive cooling case study (2025)",
+   "u": "https://globalabc.org/sites/default/files/2025-11/Revised_251104%20Niger%20College%20Case%20Study%20_%20Passive%20Cooling%20WG%20%281%29.pdf"
+  },
+  {
+   "t": "IIETA (2025) — Ventilated double ceiling under a metal roof, scale-model test in Thailand",
+   "u": "https://www.iieta.org/download/file/fid/203995"
+  }
+ ],
+ "crew_es": [
+  "La pared termina en la viga corona. El alero NO se cierra con bloque: se cierra solo con cedazo de aluminio o fibra de vidrio.",
+  "El foil va DEBAJO de las clavadoras, nunca entre el zinc y la clavadora. Traslape 10 cm y cinta.",
+  "Arriba, en la cumbrera, una salida para el aire caliente con deflector para que no entre la lluvia.",
+  "En el Caribe las culatas van cerradas. En el Pacífico se puede poner persiana con cedazo arriba en la culata.",
+  "El cielo es liviano: fibrocemento sin asbesto sobre perfiles galvanizados. Nada de ladrillo ni bloque arriba de la cabeza.",
+  "Corta el fibrocemento mojado o afuera, con mascarilla.",
+  "Antes de cerrar el cielo, el jefe revisa que cada viga del techo tenga su fleje a la viga corona.",
+  "Deja una tapa de 60 × 60 cm para revisar el techo cada año. Nunca te pares sobre el cielo."
+ ],
+ "materials": [
+  {
+   "name": "Fibre-cement ceiling board (asbestos-free)",
+   "cost": "No Nicaraguan price found today — get 3 quotes (C$200–300/m² is our estimate)",
+   "life": "Decades if kept dry; does not rot or feed termites (estimate)",
+   "use": "Bedroom ceilings under zinc; not needed in open corredors"
+  },
+  {
+   "name": "Galvanized steel ceiling framing",
+   "cost": "Estimate C$150–250/m² installed — quote locally",
+   "life": "Long inland; near the sea keep it inside the ceiling, away from salt spray (estimate)",
+   "use": "Carrying the ceiling board; hung from ring beam and trusses"
+  },
+  {
+   "name": "Double-faced foil foam (Prodex AD10)",
+   "cost": "C$7,360 per 24.4 m² roll ≈ C$302/m² (SINSA, COSTS.md)",
+   "life": "As long as it stays dry and the foil faces an air space (estimate)",
+   "use": "Under the purlins — the radiant barrier of the double roof"
+  },
+  {
+   "name": "Aluminium or fibreglass insect mesh",
+   "cost": "Estimate C$500–1,500 per house for eaves",
+   "life": "Fibreglass/aluminium resist salt far better than plain steel (estimate)",
+   "use": "Open eaves, gable louvres (Pacific only), ridge vent"
+  }
+ ],
+ "photos": [
+  {
+   "src": "https://live.staticflickr.com/8172/29123200595_d7ab6f64f7_b.jpg",
+   "page": "https://www.flickr.com/photos/sasha-india/29123200595/",
+   "author": "Sasha India",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "A roof at the 'El Jardín de la Vida' project on Ometepe, Nicaragua (the photo page gives only the title). Before copying any roof, look for the Kéré test: does the sheet sit apart from the ceiling, and can air get in low and out high?"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_caymanian_home_east_end.jpg?width=900",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_caymanian_home_east_end.jpg",
+   "author": "Lhb1239",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "A traditional Caymanian home, East End, Grand Cayman: a Caribbean hurricane-coast house. Look at where its roof could breathe — eaves and ridge, not big open gables: that is the version of Kéré's gap for La Cruz."
+  },
+  {
+   "src": "https://dlab.epfl.ch/wikispeedia/wpcd/images/184/18406.jpg",
+   "page": "https://dlab.epfl.ch/wikispeedia/wpcd/images/238/23877.jpg.htm",
+   "author": "Figaro",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "caption": "First Government House, Brisbane (Queensland): builders there released the heat under corrugated iron with roof ventilators and eave and gable vents — the same 'let the roof space breathe' idea Kéré made famous."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3246/324614.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3246/324613.jpg.htm",
+   "author": "Dedon Johashen",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "caption": "Thatched houses in Guyana: thatch is a roof and a ventilated, shaded layer in one. Kéré's zinc-over-ceiling is the modern, fireproof way to get the same two layers."
+  },
+  {
+   "src": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324987.jpg",
+   "page": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/images/3249/324986.jpg.htm",
+   "author": "Iain Mill",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "caption": "Homes in the Bahamas after Hurricane Wilma (2005): the sheeting goes first. General rule, not shown in the photo: a roof lifted high with big overhangs and open ends catches more wind — on the Caribbean side, close the gables and strap every rafter."
+  }
+ ],
+ "youtube": [
+  {
+   "t": "Francis Kéré interview: the architect's hometown school launched his career (Dezeen)",
+   "u": "https://www.youtube.com/watch?v=j2zQjZTzpK8"
+  },
+  {
+   "t": "Francis Kéré en 3 minutos (Premio Pritzker 2022) — Arquitextura",
+   "u": "https://www.youtube.com/watch?v=ma8Ra7bDjRY"
+  },
+  {
+   "t": "Francis Keré: ¿arquitectura para pobres? El mejor arquitecto de África",
+   "u": "https://www.youtube.com/watch?v=5kFazaI5UbY"
+  },
+  {
+   "t": "Diébédo Francis Kéré e seus incríveis projetos sustentáveis",
+   "u": "https://www.youtube.com/watch?v=8eGf4VAO9vU"
+  },
+  {
+   "t": "Así se hace un bloque de tierra comprimida",
+   "u": "https://www.youtube.com/watch?v=r1dPHScmHNY"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Aga Khan Award for Architecture — Primary School, Gando (2004 Award)",
+   "u": "https://the.akdn/en/architecture/project/primary-school"
+  },
+  {
+   "t": "Archnet — Primary School at Gando",
+   "u": "https://archnet.org/sites/4363"
+  },
+  {
+   "t": "MoMA, Small Scale Big Change (2010) — Primary School, Gando",
+   "u": "https://www.moma.org/interactives/exhibitions/2010/smallscalebigchange/projects/primary_school.html"
+  },
+  {
+   "t": "Arquitectura Viva — Primary School, Gando",
+   "u": "https://arquitecturaviva.com/works/escuela-primaria-de-gando-10"
+  },
+  {
+   "t": "Dezeen (2025) — Kéré's Gando Primary School",
+   "u": "https://www.dezeen.com/2025/01/07/francis-kere-gando-primary-school-25-buildings/"
+  },
+  {
+   "t": "ArchDaily — How does Francis Kéré use materials to respond to local climate?",
+   "u": "https://www.archdaily.com/978851/how-does-francis-kere-use-materials-to-respond-to-local-climate-conditions"
+  },
+  {
+   "t": "GlobalABC / Cool Coalition — Collège Amadou Hampâté Bâ, Niamey: passive cooling case study (2025)",
+   "u": "https://globalabc.org/sites/default/files/2025-11/Revised_251104%20Niger%20College%20Case%20Study%20_%20Passive%20Cooling%20WG%20%281%29.pdf"
+  },
+  {
+   "t": "Gaczoł, 'School buildings in Gando, Burkina Faso', Technical Transactions 7-A/2014",
+   "u": "https://ejournals.eu/en/journal_article_files/full_text/018ecec1-4a50-731a-8232-f2c22cfb258a/download"
+  },
+  {
+   "t": "IIETA (2025) — Ventilated double ceiling under a metal roof, scale-model test in Thailand",
+   "u": "https://www.iieta.org/download/file/fid/203995"
+  },
+  {
+   "t": "Build up Nepal (2024) — CSEB damage assessment after the 3 Nov 2023 M6.4 Jajarkot earthquake",
+   "u": "https://detroit2nepal.org/site/assets/files/2061/cseb-damage-assessment-build-up-nepal-2024.pdf"
+  },
+  {
+   "t": "COSUDE / UNI — Guía de construcción segura, Tomo 1 (Nicaragua)",
+   "u": "https://www.eda.admin.ch/dam/countries/countries-content/nicaragua/es/Guia%20Construccion%20segura%20Tomo%201.pdf"
+  },
+  {
+   "t": "The Guardian via Yahoo (2024) — 'We don't need air con': how Burkina Faso builds schools that stay cool",
+   "u": "https://uk.news.yahoo.com/don-t-air-con-burkina-124305229.html"
+  }
+ ],
+ "inspected": true,
+ "tr": {
+  "es": {
+   "theme": "Maestros de la arquitectura",
+   "title": "Roba de Kéré: un segundo techo que flota sobre un cielo liviano — que el calor salga entre los dos, y nada de ladrillos sobre tu cabeza",
+   "hook": "Hola Ricardo, en 2001 Francis Kéré y la gente de Gando (Burkina Faso) construyeron una escuela de 3 aulas con el techo de zinc separado del cielo para que el aire caliente salga entre los dos — el Premio Aga Khan dice que queda hasta 6 °C más fresca que con solo zinc, y una escuela en Níger con el mismo truco midió 7–8 °C menos que afuera. Róbate el techo flotante y el método de 'el pueblo entrena a la cuadrilla'. Deja su cielo de ladrillo en el Sahel: Chinandega tiembla.",
+   "segments": [
+    {
+     "title": "Gando en números: la escuela que hizo a un ganador del Pritzker",
+     "text": "Francis Kéré (Premio Pritzker 2022) creció en Gando, un pueblo de unas 3,000 personas a unos 200 km de Uagadugú. Su primer edificio, la escuela primaria, se construyó de octubre 2000 a julio 2001 (Archnet): tres aulas, cada una para unos 50 alumnos (Arquitectura Viva), en fila, separadas por espacios techados al aire libre. Las fuentes no coinciden en el área (216 m² construidos según Arquitectura Viva, 520 m² según Dezeen) — así que no cites un costo por m²; ninguna de las páginas que leímos da un costo.\nCómo está hecha (Archnet, MoMA): paredes portantes de bloque de tierra comprimida con 'una pequeña mezcla de cemento'; un cielo de bloques de tierra sobre barras de acero entre vigas de concreto; y ENCIMA un techo de lámina ondulada aparte, sobre una cercha soldada con varilla corriente — hecha sin grúa — levantado para que el aire corra libre entre techo y cielo, con alero que da sombra a las paredes. Las aulas típicas de bloque y zinc en Burkina llegan a 'hasta 40 °C' adentro (MoMA). Ganó el Premio Aga Khan en 2004.\nQuién la construyó: 'en gran parte los hombres, mujeres y niños del pueblo', con bloqueros entrenados por LOCOMAT; la gente aprendió el oficio en la obra (Archnet, MoMA). Esa segunda idea vale tanto como el techo: la casa #1 de tus 10 casas de trabajadores es la escuela de tu cuadrilla."
+    },
+    {
+     "title": "Qué miden de verdad esos °C — y qué esperar en Nicaragua",
+     "text": "Tres números, tres tipos de evidencia:\n• 'Hasta seis grados más fresca que con solo lámina' — página del Premio Aga Khan para Gando. Una afirmación, sin método de prueba.\n• 7–8 °C menos que afuera en la hora más caliente — Collège Amadou Hampâté Bâ, Niamey (Níger, 2022, Article 25 con Max Fordham): bóvedas de ladrillo de tierra bajo un 'techo volador' liviano de acero, paredes de laterita, persianas y ventilas altas. Sensores en varias aulas por 3 meses; cuando afuera pasaba de 40 °C, adentro quedaba 'en los 30 y pico bajos', aun con hasta 40 alumnos (estudio de caso GlobalABC; no publican los datos crudos).\n• La prueba más limpia: Tailandia, marzo 2025, modelos a escala bajo lámina de metal de 0.7 mm — un cielo doble ventilado (cámara de 50 mm) bajó la temperatura de la cara interior del cielo unos 3.5 °C y el aire del cuarto hasta 2.75 °C frente a un cielo simple; ganancia de calor media del cielo 14.61 → 5.25 W/m² (IIETA).\nLa trampa: Gando y Niamey son secos, con mucha diferencia entre día y noche, y sus cielos pesados de tierra guardan el fresco de la noche. Tú NO vas a copiar el cielo pesado (ver el error abajo), y las noches húmedas de Nicaragua siguen calientes. Lo que calcula nuestro Escéptico para ti: 1–3 °C en el cielo, además del foil que ya pones bajo las clavadoras (estimado — mídelo en la casa #1)."
+    },
+    {
+     "title": "Deja libre el paso del aire de alero a cumbrera — la mitad gratis del techo de Kéré",
+     "text": "El techo de Kéré funciona porque la lámina nunca toca el cielo y el aire corre sin cortes del borde bajo al borde alto (Archnet: 'el aire fresco fluye libre entre el techo y el cielo'; Gaczoł menciona ventilas en las culatas para el aire caliente). El error nica común mata esto gratis: el albañil rellena con bloque y mezcla el espacio entre el remate de la pared y el zinc ('cerrar el alero'), y el espacio del techo se vuelve un horno sin entrada de aire.\nHaz esto en cada casa: (1) la pared termina en la viga corona y el alero queda abierto, cerrado solo con cedazo (de aluminio o fibra de vidrio, no de acero simple cerca del mar); (2) el foil sigue bajo las clavadoras (lección 2026-12-21) para que la cámara quede entre el foil y el cielo; (3) dale salida arriba al aire caliente — la cumbrera con deflector de la lección 2026-12-22, área de ventila neta 1/300, mitad abajo y mitad arriba; (4) solo Pacífico: una persiana con cedazo alta en la culata, bajo el alero, está bien. Caribe: NADA de aberturas en la culata — solo alero + cumbrera (IBHS/FEMA, misma regla del 2026-12-22).",
+     "roi": {
+      "cost": "≈ C$500–1,500 por casa en cedazo y un poco de mano de obra (estimado)",
+      "result": "El espacio del techo respira: bota el calor que chupa el zinc en vez de tirarlo hacia abajo toda la tarde",
+      "avoid": "Un techo cerrado, caliente como horno, encima de los cuartos, y un cielo que sigue caliente hasta medianoche",
+      "verdict": "Hazlo siempre"
+     }
+    },
+    {
+     "title": "El cielo ES el segundo techo: lámina liviana sobre acero, no ladrillos sobre barras",
+     "text": "La segunda capa de Kéré es bloque de tierra pesado. La tuya debe ser liviana: lámina de fibrocemento sin asbesto (o panel de PVC) atornillada a perfiles galvanizados de cielo, colgados de la viga corona y las cerchas, con el foil que sigue bajo las clavadoras arriba. Por qué gana: (a) sismo — nada pesado sobre la cabeza (la amenaza sísmica de Chinandega es 'alta', lección 2027-01-01); (b) comején y moho — nada de plywood ni madera sin tratar en La Cruz; (c) separa el cuarto del espacio caliente del techo, que es justo lo que midió la prueba de Tailandia (−3.5 °C en el cielo, −2.75 °C en el aire con cámara ventilada).\nAgrega: una tapa de acceso de 60 × 60 cm (estimado) para la revisión anual de flejes y tornillos; tornillos inoxidables; una leve caída para que cualquier goteo de la lámina corra al alero y no a un solo punto. Deja la cara de arriba de la lámina sin foil — el foil de arriba ya es la barrera radiante y de vapor (Escéptico: foil en las dos capas atrapa condensación entre ellas).\nCompara: sin cielo (lo más barato; bien para el corredor abierto y la cocina de pabellón) vs plywood (más barato, falla con la humedad del Caribe) vs fibrocemento sobre acero (el nuestro). Cotiza la lámina antes de decidir: hoy no encontramos precio nicaragüense.",
+     "roi": {
+      "cost": "≈ C$14,000–22,000 para una casa de trabajador de 40 m² (lámina + perfiles + mano de obra, estimado — pide 3 cotizaciones)",
+      "result": "Un cielo más fresco en los cuartos (hasta −3.5 °C en el cielo / −2.75 °C en el aire en la prueba a escala de Tailandia; espera menos con el foil ya puesto, estimado)",
+      "avoid": "Cielos pesados de ladrillo o tierra que caen en un terremoto; plywood que se pudre o alimenta al comején",
+      "verdict": "Hazlo en los cuartos; no hace falta en corredor y cocina"
+     }
+    },
+    {
+     "title": "No te robes los huesos: tierra apilada sobre la cabeza + culatas abiertas en un huracán",
+     "text": "Dos cosas que funcionan en Gando te harían daño:\n1. El cielo pesado y las paredes de tierra sin confinar. Un cielo de bloques de tierra sobre barras de acero es peso sobre tu cabeza — bien en el Sahel, peligroso donde la tierra tiembla. El bloque de tierra comprimida SÍ puede aguantar sismos si está reforzado: después del sismo M6.4 de Jajarkot en Nepal (3 nov 2023), Build up Nepal revisó 16 edificios de BTC, con varilla vertical por los huecos del bloque amarrada a vigas sísmicas, y listó varios sin daño (3 de 4 escuelas completamente intactas) — pero es el informe del mismo fabricante de bloques, no da un porcentaje general de daño para el BTC, y dice que el resultado depende de 'cumplir estrictamente los códigos de construcción'. Para ti: mampostería confinada según la guía UNI/COSUDE ahora; los bloques de tierra a fondo en la Semana 7.\n2. Culatas abiertas en La Cruz. Una cámara abierta en los dos extremos de la casa es una ventila de culata. En una tormenta tipo Félix el viento entra, presuriza el espacio del techo y ayuda a arrancar el zinc; la lluvia de lado moja el cielo. Caribe: cierra las culatas; ventila solo por aleros con cedazo y la cumbrera con deflector; cada viga del techo con fleje a la viga corona (Semana 4).\nY una regla general de viento para cuando admires los aleros grandes de Kéré: los aleros agarran succión. Mantén cortos los aleros de la casa (≤45 cm, lección 2026-12-19) y saca la sombra honda de un techo de corredor aparte."
+    }
+   ],
+   "tiers": {
+    "cheap": "Casas de trabajadores sin cielo: foil bajo las clavadoras + aleros abiertos con cedazo + cumbrera con deflector (1/300) — la mitad gratis del techo de Kéré.",
+    "smart": "Lo mismo + cielo de fibrocemento sobre perfiles galvanizados en los cuartos, tapa de acceso, tornillos inoxidables, y dos registradores de temperatura baratos en la casa #1 (con cámara vs sin cámara) antes de repetir en las otras nueve.",
+    "premium": "Casa de playa, Pacífico: un 'techo volador' de acero independiente, diseñado por ingeniero, sobre toda la casa y el corredor (estilo Kéré/Niamey), postes y conectores calculados para la succión, cielo liviano abajo. Caribe: solo con ingeniero estructural, culatas cerradas."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Calor y verano seco parecidos a Gando: aquí es donde más rinden el paso de aire abierto y el cielo liviano. Persianas con cedazo en la culata, bajo el alero, están bien. Aire salino: cedazo de aluminio o fibra de vidrio y tornillos inoxidables, no acero simple."
+    },
+    "caribbean": {
+     "why": "Húmedo todo el año, así que espera menos °C de ganancia, y hay huracanes: nada de aberturas en culatas, solo alero + cumbrera con deflector, cámara moderada, cada viga con fleje. Fibrocemento sobre acero, nunca plywood (comején, moho)."
+    }
+   },
+   "safety": "Nicaragua es sísmica: nunca pongas cielos de ladrillo, bloque de tierra o teja sobre barras encima de los cuartos sin diseño de ingeniero — usa lámina liviana sobre perfiles de acero. Paredes en mampostería confinada (guía UNI/COSUDE), no bloque de tierra sin refuerzo. Huracanes en el Caribe: nada de culatas abiertas; fleje en cada viga a la viga corona; aleros grandes solo como techo de corredor aparte y calculado. Fibrocemento: compra lámina sin asbesto, córtala mojada o afuera con mascarilla (polvo de sílice). Trabaja en el techo con arnés o escalera amarrada; nunca te pares sobre la lámina del cielo.",
+   "steps": [
+    "Antes de comprar, dibuja un corte de la casa: zinc, clavadoras, foil bajo las clavadoras, cámara de aire abierta, línea del cielo, viga corona — marca por dónde entra y sale el aire.",
+    "Termina las paredes en la viga corona; deja abierto el espacio del alero y ciérralo solo con cedazo de aluminio o fibra de vidrio.",
+    "Fija el foil bajo las clavadoras (no entre lámina y clavadora), traslapes de 100 mm como tejas, con cinta.",
+    "Haz la cumbrera ventilada con deflector; Pacífico: agrega una persiana con cedazo alta en cada culata; Caribe: culatas cerradas.",
+    "Cuelga los perfiles galvanizados del cielo de la viga corona y las cerchas; atornilla el fibrocemento con tornillos inoxidables; deja una tapa de acceso de 60 × 60 cm.",
+    "Pon fleje a cada viga/cercha del techo contra la viga corona antes de que el cielo tape nada (punto de inspección).",
+    "La casa #1 es el prototipo: fotografía cada paso para una lista de chequeo, mantén 2–3 maestros de obra para las diez casas, y registra la temperatura del cielo con cámara vs sin cámara una semana antes de copiar."
+   ],
+   "materials": [
+    {
+     "name": "Lámina de fibrocemento para cielo (sin asbesto)",
+     "cost": "Hoy no encontramos precio nicaragüense — pide 3 cotizaciones (C$200–300/m² es nuestro estimado)",
+     "life": "Décadas si se mantiene seca; no se pudre ni alimenta comején (estimado)",
+     "use": "Cielos de cuartos bajo zinc; no hace falta en corredores abiertos"
+    },
+    {
+     "name": "Perfiles galvanizados para cielo",
+     "cost": "Estimado C$150–250/m² instalado — cotiza local",
+     "life": "Larga tierra adentro; cerca del mar mantenlos dentro del cielo, lejos de la brisa salina (estimado)",
+     "use": "Cargan la lámina del cielo; colgados de la viga corona y las cerchas"
+    },
+    {
+     "name": "Espuma con foil de dos caras (Prodex AD10)",
+     "cost": "C$7,360 por rollo de 24.4 m² ≈ C$302/m² (SINSA, COSTS.md)",
+     "life": "Mientras se mantenga seca y el foil dé a una cámara de aire (estimado)",
+     "use": "Bajo las clavadoras — la barrera radiante del techo doble"
+    },
+    {
+     "name": "Cedazo de aluminio o fibra de vidrio",
+     "cost": "Estimado C$500–1,500 por casa para los aleros",
+     "life": "La fibra de vidrio y el aluminio aguantan la sal mucho mejor que el acero simple (estimado)",
+     "use": "Aleros abiertos, persianas de culata (solo Pacífico), cumbrera ventilada"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Un techo del proyecto 'El Jardín de la Vida' en Ometepe, Nicaragua (la página de la foto solo da el título). Antes de copiar cualquier techo, haz la prueba Kéré: ¿la lámina está separada del cielo, y puede el aire entrar abajo y salir arriba?"
+    },
+    {
+     "caption": "Casa tradicional caimanesa, East End, Gran Caimán: una casa de costa de huracanes en el Caribe. Fíjate por dónde podría respirar su techo — aleros y cumbrera, no culatas abiertas: esa es la versión de la cámara de Kéré para La Cruz."
+    },
+    {
+     "caption": "Primera Casa de Gobierno, Brisbane (Queensland): allí los constructores sacaban el calor bajo la lámina ondulada con ventiladores de techo y ventilas en aleros y culatas — la misma idea de 'que el techo respire' que hizo famosa Kéré."
+    },
+    {
+     "caption": "Casas con techo de paja en Guyana: la paja es techo y capa ventilada y sombreada a la vez. El zinc sobre cielo de Kéré es la forma moderna, y que no se quema, de tener esas dos capas."
+    },
+    {
+     "caption": "Casas en Bahamas después del huracán Wilma (2005): la lámina se va primero. Regla general, no se ve en la foto: un techo muy levantado, con aleros grandes y extremos abiertos agarra más viento — en el Caribe cierra las culatas y pon fleje a cada viga."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Entrevista a Francis Kéré: la escuela de su pueblo lanzó su carrera (Dezeen, en inglés)"
+    },
+    {
+     "t": "Francis Kéré en 3 minutos (Premio Pritzker 2022) — Arquitextura"
+    },
+    {
+     "t": "Francis Keré: ¿arquitectura para pobres? El mejor arquitecto de África"
+    },
+    {
+     "t": "Diébédo Francis Kéré y sus increíbles proyectos sostenibles (en portugués)"
+    },
+    {
+     "t": "Así se hace un bloque de tierra comprimida"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\"><text x=\"8\" y=\"16\" fill=\"#ecebe4\" font-size=\"11\" font-weight=\"bold\">Techo doble de Kéré, versión Nica</text><polyline points=\"30,110 180,40 330,110\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"3\"/><polyline points=\"48,110 180,50 312,110\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><text x=\"214\" y=\"58\" fill=\"#ecebe4\" font-size=\"8\">zinc + foil bajo clavadoras</text><line x1=\"60\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"180\" y=\"133\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">cielo liviano (fibrocemento)</text><text x=\"180\" y=\"92\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">cámara de aire: alero → cumbrera</text><path d=\"M40 116 Q110 100 172 66\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><defs><marker id=\"a\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"#d9774a\"/></marker></defs><line x1=\"180\" y1=\"52\" x2=\"180\" y2=\"28\" stroke=\"#d9774a\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"186\" y=\"30\" fill=\"#d9774a\" font-size=\"8\">sale aire caliente (cumbrera)</text><text x=\"8\" y=\"106\" fill=\"#d9774a\" font-size=\"7\">entra aire fresco (alero con cedazo)</text><rect x=\"60\" y=\"120\" width=\"8\" height=\"70\" fill=\"#ecebe4\"/><rect x=\"292\" y=\"120\" width=\"8\" height=\"70\" fill=\"#ecebe4\"/><text x=\"180\" y=\"165\" fill=\"#ecebe4\" font-size=\"10\" text-anchor=\"middle\">cuarto</text><text x=\"180\" y=\"180\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">paredes de bloque confinado · nada de ladrillos arriba</text><line x1=\"40\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"8\" y=\"206\" fill=\"#6fbf73\" font-size=\"8\">Pacífico: persiana en culata con cedazo OK</text><text x=\"8\" y=\"217\" fill=\"#d9774a\" font-size=\"8\">Caribe: culatas cerradas</text></svg>"
+  },
+  "pt": {
+   "theme": "Mestres da arquitetura",
+   "title": "Copie o Kéré: um segundo telhado que flutua sobre um forro leve — deixe o calor sair entre os dois, e nada de tijolo sobre a sua cabeça",
+   "hook": "Oi Ricardo, em 2001 Francis Kéré e o povo de Gando (Burkina Faso) construíram uma escola de 3 salas com o telhado de zinco afastado do forro para o ar quente sair entre os dois — o Prêmio Aga Khan diz que fica até 6 °C mais fresca do que só com zinco, e uma escola no Níger com o mesmo truque mediu 7–8 °C abaixo de fora. Copie o telhado flutuante e o método 'a aldeia treina a equipe'. Deixe o forro de tijolo dele no Sahel: Chinandega treme.",
+   "segments": [
+    {
+     "title": "Gando em números: a escola que fez um vencedor do Pritzker",
+     "text": "Francis Kéré (Prêmio Pritzker 2022) cresceu em Gando, uma aldeia de umas 3.000 pessoas a uns 200 km de Uagadugu. Seu primeiro prédio, a escola primária, foi construído de outubro de 2000 a julho de 2001 (Archnet): três salas, cada uma para uns 50 alunos (Arquitectura Viva), em fila, separadas por espaços cobertos ao ar livre. As fontes discordam na área (216 m² construídos segundo a Arquitectura Viva, 520 m² segundo a Dezeen) — então não cite custo por m²; nenhuma das páginas que lemos dá custo.\nComo é feita (Archnet, MoMA): paredes portantes de bloco de terra comprimida com 'uma pequena mistura de cimento'; um forro de blocos de terra sobre barras de aço entre vigas de concreto; e EM CIMA um telhado de telha ondulada separado, sobre uma treliça soldada com vergalhão comum — feita sem guindaste — erguido para o ar correr livre entre telhado e forro, com beiral que sombreia as paredes. Salas típicas de bloco e zinco em Burkina chegam a 'até 40 °C' por dentro (MoMA). Ganhou o Prêmio Aga Khan em 2004.\nQuem construiu: 'em grande parte os homens, mulheres e crianças da aldeia', com blocadores treinados pela LOCOMAT; o povo aprendeu o ofício na obra (Archnet, MoMA). Essa segunda ideia vale tanto quanto o telhado: a casa nº 1 das suas 10 casas de trabalhadores é a escola da sua equipe."
+    },
+    {
+     "title": "O que esses °C medem de verdade — e o que esperar na Nicarágua",
+     "text": "Três números, três tipos de evidência:\n• 'Até seis graus mais fresca do que só com telha metálica' — página do Prêmio Aga Khan sobre Gando. Uma afirmação, sem método de teste.\n• 7–8 °C abaixo de fora na hora mais quente — Collège Amadou Hampâté Bâ, Niamey (Níger, 2022, Article 25 com Max Fordham): abóbadas de tijolo de terra sob um 'telhado voador' leve de aço, paredes de laterita, venezianas e ventilações altas. Sensores em várias salas por 3 meses; quando fora passava de 40 °C, dentro ficava 'na casa dos 30 e poucos', mesmo com até 40 alunos (estudo de caso GlobalABC; dados brutos não publicados).\n• O teste mais limpo: Tailândia, março de 2025, modelos em escala sob telha metálica de 0,7 mm — um forro duplo ventilado (colchão de 50 mm) baixou a temperatura da face interna do forro uns 3,5 °C e o ar do cômodo até 2,75 °C frente a um forro simples; ganho de calor médio do forro 14,61 → 5,25 W/m² (IIETA).\nO porém: Gando e Niamey são secos, com grande diferença entre dia e noite, e seus forros pesados de terra guardam o frescor da noite. Você NÃO vai copiar o forro pesado (veja o erro abaixo), e as noites úmidas da Nicarágua continuam quentes. O palpite do nosso Cético para você: 1–3 °C no forro, além do foil que você já põe sob as terças (estimativa — meça na casa nº 1)."
+    },
+    {
+     "title": "Deixe livre o caminho do ar do beiral à cumeeira — a metade grátis do telhado de Kéré",
+     "text": "O telhado de Kéré funciona porque a telha nunca toca o forro e o ar corre sem cortes da borda baixa à borda alta (Archnet: 'o ar fresco flui livre entre o telhado e o forro'; Gaczoł cita ventilações nos oitões para o ar quente). O erro nicaraguense comum mata isso de graça: o pedreiro enche com bloco e argamassa o espaço entre o topo da parede e o zinco ('fechar o beiral'), e o espaço do telhado vira um forno sem entrada de ar.\nFaça isto em cada casa: (1) a parede termina na cinta (viga de amarração) e o beiral fica aberto, fechado só com tela (de alumínio ou fibra de vidro, não de aço simples perto do mar); (2) o foil continua sob as terças (lição 2026-12-21) para o colchão de ar ficar entre o foil e o forro; (3) dê saída em cima ao ar quente — a cumeeira com defletor da lição 2026-12-22, área de ventilação líquida 1/300, metade embaixo e metade em cima; (4) só Pacífico: uma veneziana com tela alta no oitão, sob o beiral, tudo bem. Caribe: NADA de aberturas no oitão — só beiral + cumeeira (IBHS/FEMA, mesma regra de 2026-12-22).",
+     "roi": {
+      "cost": "≈ C$500–1.500 por casa em tela e um pouco de mão de obra (estimativa)",
+      "result": "O espaço do telhado respira: joga fora o calor que o zinco absorve em vez de irradiá-lo para baixo a tarde toda",
+      "avoid": "Um telhado fechado, quente como forno, sobre os quartos, e um forro que continua quente até meia-noite",
+      "verdict": "Faça sempre"
+     }
+    },
+    {
+     "title": "O forro É o segundo telhado: placa leve sobre aço, não tijolo sobre barras",
+     "text": "A segunda camada de Kéré é bloco de terra pesado. A sua deve ser leve: placa de fibrocimento sem amianto (ou painel de PVC) parafusada em perfis galvanizados de forro, pendurados na cinta e nas treliças, com o foil continuando sob as terças lá em cima. Por que ganha: (a) sismo — nada pesado sobre a cabeça (o risco sísmico de Chinandega é 'alto', lição 2027-01-01); (b) cupim e mofo — nada de compensado nem madeira sem tratamento em La Cruz; (c) separa o cômodo do espaço quente do telhado, que é justamente o que o teste da Tailândia mediu (−3,5 °C no forro, −2,75 °C no ar com colchão ventilado).\nAcrescente: um alçapão de 60 × 60 cm (estimativa) para a inspeção anual de fitas e parafusos; parafusos inox; um leve caimento para qualquer gota da telha correr para o beiral e não para um ponto só. Deixe a face de cima da placa sem foil — o foil lá em cima já é a barreira radiante e de vapor (Cético: foil nas duas camadas prende condensação entre elas).\nCompare: sem forro (o mais barato; bom para a varanda aberta e a cozinha-pavilhão) vs compensado (mais barato, falha na umidade do Caribe) vs fibrocimento sobre aço (o nosso). Cote a placa antes de decidir: hoje não achamos preço nicaraguense.",
+     "roi": {
+      "cost": "≈ C$14.000–22.000 para uma casa de trabalhador de 40 m² (placa + perfis + mão de obra, estimativa — peça 3 orçamentos)",
+      "result": "Um forro mais fresco nos quartos (até −3,5 °C no forro / −2,75 °C no ar no teste em escala da Tailândia; espere menos com o foil já instalado, estimativa)",
+      "avoid": "Forros pesados de tijolo ou terra que caem num terremoto; compensado que apodrece ou alimenta cupim",
+      "verdict": "Faça nos quartos; dispense na varanda e na cozinha"
+     }
+    },
+    {
+     "title": "Não copie os ossos: terra empilhada sobre a cabeça + oitões abertos num furacão",
+     "text": "Duas coisas que funcionam em Gando fariam mal a você:\n1. O forro pesado e as paredes de terra sem confinamento. Um forro de blocos de terra sobre barras de aço é peso sobre a sua cabeça — bom no Sahel, perigoso onde a terra treme. O bloco de terra comprimida PODE aguentar sismos se for armado: depois do sismo M6.4 de Jajarkot no Nepal (3 nov 2023), a Build up Nepal inspecionou 16 prédios de BTC, com vergalhão vertical pelos furos do bloco amarrado a cintas sísmicas, e listou vários sem dano (3 de 4 escolas completamente intactas) — mas é o relatório do próprio fabricante de blocos, não dá uma porcentagem geral de dano para o BTC, e diz que o resultado depende de 'seguir estritamente as normas'. Para você: alvenaria confinada conforme o guia UNI/COSUDE agora; blocos de terra a fundo na Semana 7.\n2. Oitões abertos em La Cruz. Um colchão de ar aberto nas duas pontas da casa é uma ventilação de oitão. Numa tempestade tipo Felix o vento entra, pressuriza o espaço do telhado e ajuda a arrancar o zinco; a chuva de lado molha o forro. Caribe: feche os oitões; ventile só por beirais com tela e pela cumeeira com defletor; cada caibro com fita de aço amarrada à cinta (Semana 4).\nE uma regra geral de vento para quando admirar os beirais grandes de Kéré: beirais pegam sucção. Mantenha curtos os beirais da casa (≤45 cm, lição 2026-12-19) e tire a sombra funda de um telhado de varanda separado."
+    }
+   ],
+   "tiers": {
+    "cheap": "Casas de trabalhadores sem forro: foil sob as terças + beirais abertos com tela + cumeeira com defletor (1/300) — a metade grátis do telhado de Kéré.",
+    "smart": "O mesmo + forro de fibrocimento sobre perfis galvanizados nos quartos, alçapão, parafusos inox, e dois registradores de temperatura baratos na casa nº 1 (com colchão vs sem) antes de repetir nas outras nove.",
+    "premium": "Casa de praia, Pacífico: um 'telhado voador' de aço independente, projetado por engenheiro, sobre toda a casa e a varanda (estilo Kéré/Niamey), pilares e conectores dimensionados para a sucção, forro leve embaixo. Caribe: só com engenheiro estrutural, oitões fechados."
+   },
+   "sites": {
+    "pacific": {
+     "why": "Calor e estação seca parecidos com Gando: é aqui que o caminho de ar aberto e o forro leve mais rendem. Venezianas com tela no oitão, sob o beiral, tudo bem. Maresia: tela de alumínio ou fibra de vidro e parafusos inox, não aço simples."
+    },
+    "caribbean": {
+     "why": "Úmido o ano todo, então espere menos ganho em °C, e há furacões: nada de aberturas nos oitões, só beiral + cumeeira com defletor, colchão moderado, cada caibro com fita. Fibrocimento sobre aço, nunca compensado (cupim, mofo)."
+    }
+   },
+   "safety": "A Nicarágua é sísmica: nunca ponha forros de tijolo, bloco de terra ou telha sobre barras acima dos cômodos sem projeto de engenheiro — use placa leve sobre perfis de aço. Paredes em alvenaria confinada (guia UNI/COSUDE), não bloco de terra sem armadura. Furacões no Caribe: nada de oitões abertos; fita em cada caibro até a cinta; beirais grandes só como telhado de varanda separado e calculado. Fibrocimento: compre placa sem amianto, corte molhada ou ao ar livre com máscara (pó de sílica). Trabalhe no telhado com cinto de segurança ou escada amarrada; nunca pise na placa do forro.",
+   "steps": [
+    "Antes de comprar, desenhe um corte da casa: zinco, terças, foil sob as terças, colchão de ar aberto, linha do forro, cinta — marque por onde o ar entra e sai.",
+    "Termine as paredes na cinta; deixe aberto o espaço do beiral e feche só com tela de alumínio ou fibra de vidro.",
+    "Fixe o foil sob as terças (não entre telha e terça), sobreposições de 100 mm como telhas, com fita.",
+    "Faça a cumeeira ventilada com defletor; Pacífico: acrescente uma veneziana com tela alta em cada oitão; Caribe: oitões fechados.",
+    "Pendure os perfis galvanizados do forro na cinta e nas treliças; parafuse o fibrocimento com parafusos inox; deixe um alçapão de 60 × 60 cm.",
+    "Amarre cada caibro/treliça à cinta com fita de aço antes de o forro esconder qualquer coisa (ponto de inspeção).",
+    "A casa nº 1 é o protótipo: fotografe cada passo para uma lista de verificação, mantenha 2–3 mestres para as dez casas e registre a temperatura do forro com colchão vs sem por uma semana antes de copiar."
+   ],
+   "materials": [
+    {
+     "name": "Placa de fibrocimento para forro (sem amianto)",
+     "cost": "Hoje não achamos preço nicaraguense — peça 3 orçamentos (C$200–300/m² é nossa estimativa)",
+     "life": "Décadas se ficar seca; não apodrece nem alimenta cupim (estimativa)",
+     "use": "Forros de quartos sob zinco; dispensável em varandas abertas"
+    },
+    {
+     "name": "Perfis galvanizados para forro",
+     "cost": "Estimativa C$150–250/m² instalado — cote localmente",
+     "life": "Longa no interior; perto do mar mantenha dentro do forro, longe da maresia (estimativa)",
+     "use": "Carregam a placa do forro; pendurados na cinta e nas treliças"
+    },
+    {
+     "name": "Espuma com foil dupla face (Prodex AD10)",
+     "cost": "C$7.360 por rolo de 24,4 m² ≈ C$302/m² (SINSA, COSTS.md)",
+     "life": "Enquanto ficar seca e o foil der para um colchão de ar (estimativa)",
+     "use": "Sob as terças — a barreira radiante do telhado duplo"
+    },
+    {
+     "name": "Tela de alumínio ou fibra de vidro",
+     "cost": "Estimativa C$500–1.500 por casa para os beirais",
+     "life": "Fibra de vidro e alumínio aguentam o sal muito melhor que aço simples (estimativa)",
+     "use": "Beirais abertos, venezianas de oitão (só Pacífico), cumeeira ventilada"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Um telhado do projeto 'El Jardín de la Vida' em Ometepe, Nicarágua (a página da foto dá só o título). Antes de copiar qualquer telhado, faça o teste Kéré: a telha está separada do forro, e o ar consegue entrar embaixo e sair em cima?"
+    },
+    {
+     "caption": "Casa tradicional caimanesa, East End, Grand Cayman: uma casa de costa de furacões no Caribe. Repare por onde o telhado poderia respirar — beirais e cumeeira, não oitões abertos: essa é a versão do colchão de Kéré para La Cruz."
+    },
+    {
+     "caption": "Primeira Casa do Governo, Brisbane (Queensland): lá os construtores tiravam o calor sob a telha ondulada com ventiladores de telhado e ventilações em beirais e oitões — a mesma ideia de 'deixar o telhado respirar' que Kéré tornou famosa."
+    },
+    {
+     "caption": "Casas com telhado de palha na Guiana: a palha é telhado e camada ventilada e sombreada ao mesmo tempo. O zinco sobre forro de Kéré é o jeito moderno, e que não pega fogo, de ter essas duas camadas."
+    },
+    {
+     "caption": "Casas nas Bahamas depois do furacão Wilma (2005): a telha vai primeiro. Regra geral, não aparece na foto: um telhado muito erguido, com beirais grandes e pontas abertas pega mais vento — no Caribe feche os oitões e amarre cada caibro."
+    }
+   ],
+   "youtube": [
+    {
+     "t": "Entrevista com Francis Kéré: a escola da sua aldeia lançou sua carreira (Dezeen, em inglês)"
+    },
+    {
+     "t": "Francis Kéré em 3 minutos (Prêmio Pritzker 2022) — Arquitextura (em espanhol)"
+    },
+    {
+     "t": "Francis Keré: arquitetura para pobres? O melhor arquiteto da África (em espanhol)"
+    },
+    {
+     "t": "Diébédo Francis Kéré e seus incríveis projetos sustentáveis"
+    },
+    {
+     "t": "Assim se faz um bloco de terra comprimida (em espanhol)"
+    }
+   ],
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\"><text x=\"8\" y=\"16\" fill=\"#ecebe4\" font-size=\"11\" font-weight=\"bold\">Telhado duplo de Kéré, versão Nica</text><polyline points=\"30,110 180,40 330,110\" fill=\"none\" stroke=\"#ecebe4\" stroke-width=\"3\"/><polyline points=\"48,110 180,50 312,110\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><text x=\"214\" y=\"58\" fill=\"#ecebe4\" font-size=\"8\">zinco + foil sob as terças</text><line x1=\"60\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#6fbf73\" stroke-width=\"3\"/><text x=\"180\" y=\"133\" fill=\"#6fbf73\" font-size=\"8\" text-anchor=\"middle\">forro leve (fibrocimento)</text><text x=\"180\" y=\"92\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">colchão de ar: beiral → cumeeira</text><path d=\"M40 116 Q110 100 172 66\" fill=\"none\" stroke=\"#d9774a\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><defs><marker id=\"a\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"#d9774a\"/></marker></defs><line x1=\"180\" y1=\"52\" x2=\"180\" y2=\"28\" stroke=\"#d9774a\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"186\" y=\"30\" fill=\"#d9774a\" font-size=\"8\">sai ar quente (cumeeira)</text><text x=\"8\" y=\"106\" fill=\"#d9774a\" font-size=\"7\">entra ar fresco (beiral com tela)</text><rect x=\"60\" y=\"120\" width=\"8\" height=\"70\" fill=\"#ecebe4\"/><rect x=\"292\" y=\"120\" width=\"8\" height=\"70\" fill=\"#ecebe4\"/><text x=\"180\" y=\"165\" fill=\"#ecebe4\" font-size=\"10\" text-anchor=\"middle\">cômodo</text><text x=\"180\" y=\"180\" fill=\"#ecebe4\" font-size=\"8\" text-anchor=\"middle\">paredes de bloco confinado · nada de tijolo lá em cima</text><line x1=\"40\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#ecebe4\" stroke-width=\"1\"/><text x=\"8\" y=\"206\" fill=\"#6fbf73\" font-size=\"8\">Pacífico: veneziana no oitão com tela OK</text><text x=\"8\" y=\"217\" fill=\"#d9774a\" font-size=\"8\">Caribe: oitões fechados</text></svg>"
+  }
+ }
+}
