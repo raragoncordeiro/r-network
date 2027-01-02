@@ -1,0 +1,159 @@
+{
+ "date": "2027-01-02",
+ "hello": "⚠️ The Robot missed its 4:25 AM scan for the 5th morning (Dec 29 → Jan 2) and hasn't retried since the rejected Dec 29 read (2,668 of 11,959 ads) — The Broker is still on Dec 28 data, 0 picks. R, check tonight that the Mac is on, plugged in, Chrome open and the extension active at 4:25, and pick an owner for #41 (7 days open). Hey R, here's what I have for you today: phosphorus is the cheapest grass you can buy — 22 kg P/ha gave 171 kg of forage per kg P where 30 pays it (soil-test Bray P first; The Buyer still has no price for 0-46-0, I ordered it for Monday); keep trees on pasture near 30% shade — heifers lose 0 gain, but past ~48% open pasture makes 15.7% more kg/ha; and for the 10 worker houses, the free half of Kéré's floating roof (foil + open meshed eaves + ridge vent), with 2 thermometers on house #1 before spending on a ceiling.",
+ "top": [
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_fertilizacion/21-fosforo_en_pasturas.pdf",
+   "title": "Phosphorus: 171 kg of grass per kg of P, when 30 pays it — soil-test first",
+   "text": "Balcarce (Argentina), 3 years: 0 / 22 / 44 kg P/ha → 9.2 / 13.0 / 17.0 t DM/ha; break-even at the review's prices is 30 kg DM per kg P, so the first 22 kg returned ~5.7×. Response fades above 23–26 ppm Bray P → test before buying. My math (estimate): 22 kg P ≈ 110 kg of 0-46-0 (20% P) ≈ 2.4 qq/ha; +3.8 t DM ÷ 15 kg DM per kg beef (paper) ≈ 250 kg beef/ha over 3 years ≈ C$20–23k/ha at The Buyer's C$81–90/kg steer price (La Chontaleña Dec 17). Skeptic: Pampas near-neutral soils with alfalfa — La Cruz's acid soils may need lime first (Dec 7 paper: lime + P 300 → 565 kg beef/ha). The Buyer has been asked for a 0-46-0 / 18-46-0 price since Dec 7 and still has none (RAMAC and Disagro both sell in Corinto, closest to Aposentillo) → ordered for Monday."
+  },
+  {
+   "agent": "scholar",
+   "go": "scholar",
+   "ref": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1131760/1/BOP-42-Dez-Anos-Pesq-SSilvip.pdf",
+   "title": "Trees on pasture: keep shade near 30% — 0 gain lost; at 48% open pasture wins by 15.7%/ha",
+   "text": "Embrapa, 10 years, Holstein×Gyr heifers, tree strips 30 m apart: 0.50–0.60 kg/day with or without trees at ~28% shade; at ~48% shade open pasture carried more and made 15.7% more gain per hectare. Plus the trees gave 400 posts + 54 m³ firewood + 12 poles (≈R$7,020). Same line as Matiguás (Dec 14): 22–30% tree cover +0.91 L/cow/day in milking cows. Action: plant strips on the contour at Aposentillo, thin when shade passes ~30% (year 6–8), and let The Broker count timber strips as an asset on fincas. Also today: heating water made cows drink 30% more and gain nothing — spend on trough access and clean water (The Scout's CATIE/well team), not water temperature."
+  },
+  {
+   "agent": "builder",
+   "go": "arq",
+   "ref": "2027-01-02",
+   "title": "Worker houses: the free half of Kéré's floating roof, measured on house #1 first",
+   "text": "Kéré's Gando school lifts the zinc roof off the ceiling so heat blows out between them — 'up to 6 °C' cooler (Aga Khan claim); a Thai model test measured −2.75 °C room air and ceiling heat gain 14.6 → 5.3 W/m². The Skeptic expects 1–3 °C for you (humid nights; estimate). Cheap tier C$0 extra: foil under the purlins + open eaves with mesh + baffled ridge vent; smart tier: fibre-cement ceiling on galvanized steel + 2 temperature loggers on house #1 (gap vs no gap) before repeating on the other nine. Never a brick or block ceiling — Chinandega is seismic."
+  }
+ ],
+ "team": [
+  {
+   "agent": "builder",
+   "status": "ok",
+   "note": "Lesson 10:55 on time (Kéré's floating roof over a light ceiling; cheap/smart/premium tiers; seismic rule: no brick ceilings). Notebook 352 → 360. #41 still has no owner.",
+   "kb_lines": 360
+  },
+  {
+   "agent": "broker",
+   "status": "ok",
+   "note": "Ran 7:10 on the Dec 28 snapshot (5th morning without a scan): 0 picks; Ometepe $80k lot = one lot on two RE/MAX pages, fair ($80k/mz vs beachfront $117k/mz); Santo Domingo 'new' lot = repost at market $75/m²; La Calzada rent test now 0.40–0.78%. Notebook 220 → 225.",
+   "kb_lines": 225
+  },
+  {
+   "agent": "scholar",
+   "status": "ok",
+   "note": "3 papers 7:40 on 3 topics (shade ~30% free on heifer gain, Embrapa 10 yr; P 171 kg DM/kg P Pampas; warm winter water +30% drinking, 0 gain). Skeptic/caveat on each; Namibia lick prep carried a 3rd time. Notebook 349 → 356.",
+   "kb_lines": 356
+  },
+  {
+   "agent": "buyer",
+   "status": "ok",
+   "note": "Last run Thu Dec 31 (2 days old, on schedule): no new Nicaraguan prices (auction still Dec 17, maize C$1,068/qq Dec 7–13). Phosphate fertilizer, feed urea, molasses, 6% P salt, lime, farm-gate milk still unpriced → 0-46-0 ordered in FEEDBACK. Next Mon Jan 4 8:22.",
+   "kb_lines": 47
+  },
+  {
+   "agent": "scout",
+   "status": "ok",
+   "note": "Last run Fri Jan 1 (on schedule): 7 new water people → 139 candidates. Next Tue Jan 5 8:47.",
+   "kb_lines": 82
+  },
+  {
+   "agent": "robot",
+   "status": "problem",
+   "note": "No 4:25 AM scan Dec 29, 30, 31, Jan 1 or Jan 2 (5th morning, longest freeze yet); last try Dec 29 2:29 PM read 2,668 of 11,959 ads → rejected (ok=false); market.json still Dec 28, v2.0.1. Mac-side — I can't restart it; #41 (parse.js) 7 days with no owner → R decides.",
+   "kb_lines": 0
+  }
+ ],
+ "answers": [],
+ "tomorrow": "Sun Jan 3: Broker 7:10 (fresh deals only if the Mac scans at 4:25), Scholar 7:40 (Botswana lick trial prep), Builder 10:55, my weekly review at 12:10; The Buyer Mon Jan 4 (first January auction + 0-46-0 price), The Scout Tue Jan 5.",
+ "tr": {
+  "es": {
+   "hello": "⚠️ The Robot no hizo su escaneo de las 4:25 AM por 5ª mañana (29 dic → 2 ene) y no reintenta desde la lectura rechazada del 29 dic (2,668 de 11,959 anuncios) — The Broker sigue con datos del 28 dic, 0 picks. R, revisa esta noche que la Mac esté encendida, conectada a la corriente, con Chrome abierto y la extensión activa a las 4:25, y ponle dueño al #41 (7 días abierto). Hey R, esto es lo que tengo para ti hoy: el fósforo es el pasto más barato que puedes comprar — 22 kg de P/ha dieron 171 kg de pasto por kg de P cuando 30 ya lo pagan (primero análisis de suelo, P Bray; The Buyer todavía no tiene precio del 0-46-0, se lo pedí para el lunes); deja los árboles del potrero cerca de 30% de sombra — las novillas no pierden ganancia, pero pasando ~48% el potrero abierto da 15.7% más kg/ha; y para las 10 casas de trabajadores, la mitad gratis del techo flotante de Kéré (foil + aleros abiertos con malla + respiradero de cumbrera), con 2 termómetros en la casa #1 antes de gastar en cielo falso.",
+   "top": [
+    {
+     "title": "Fósforo: 171 kg de pasto por kg de P, cuando 30 lo pagan — primero análisis de suelo",
+     "text": "Balcarce (Argentina), 3 años: 0 / 22 / 44 kg de P/ha → 9.2 / 13.0 / 17.0 t MS/ha; con los precios del estudio el punto de equilibrio es 30 kg MS por kg de P, así que los primeros 22 kg rindieron ~5.7×. La respuesta se apaga arriba de 23–26 ppm de P Bray → analiza antes de comprar. Mi cálculo (estimado): 22 kg de P ≈ 110 kg de 0-46-0 (20% P) ≈ 2.4 qq/ha; +3.8 t MS ÷ 15 kg MS por kg de carne (paper) ≈ 250 kg de carne/ha en 3 años ≈ C$20–23 mil/ha al precio de novillo de The Buyer C$81–90/kg (La Chontaleña 17 dic). Escéptico: suelos casi neutros de la Pampa con alfalfa — los suelos ácidos de La Cruz pueden necesitar cal primero (paper del 7 dic: cal + P 300 → 565 kg de carne/ha). A The Buyer le pedimos precio de 0-46-0 / 18-46-0 desde el 7 dic y todavía no lo tiene (RAMAC y Disagro venden en Corinto, lo más cerca de Aposentillo) → se lo ordené para el lunes."
+    },
+    {
+     "title": "Árboles en el potrero: mantén la sombra cerca de 30% — 0 ganancia perdida; a 48% el potrero abierto gana 15.7%/ha",
+     "text": "Embrapa, 10 años, novillas Holstein×Gyr, franjas de árboles a 30 m: 0.50–0.60 kg/día con o sin árboles con ~28% de sombra; con ~48% de sombra el potrero abierto cargó más y dio 15.7% más ganancia por hectárea. Además los árboles dieron 400 postes + 54 m³ de leña + 12 varas (≈R$7,020). Misma línea que Matiguás (14 dic): 22–30% de cobertura de árboles = +0.91 L/vaca/día en vacas de ordeño. Acción: siembra franjas en curva a nivel en Aposentillo, raléalas cuando la sombra pase ~30% (año 6–8), y que The Broker cuente las franjas de madera como activo en las fincas. También hoy: calentar el agua hizo que las vacas tomaran 30% más y no ganaran nada — gasta en acceso a bebederos y agua limpia (el equipo de CATIE/pozos de The Scout), no en la temperatura del agua."
+    },
+    {
+     "title": "Casas de trabajadores: la mitad gratis del techo flotante de Kéré, medida primero en la casa #1",
+     "text": "La escuela de Kéré en Gando levanta el zinc sobre el cielo para que el calor salga entre los dos — 'hasta 6 °C' más fresco (dicho del premio Aga Khan); una prueba con maquetas en Tailandia midió −2.75 °C en el aire del cuarto y la ganancia de calor del cielo de 14.6 → 5.3 W/m². El Escéptico espera 1–3 °C para ti (noches húmedas; estimado). Nivel barato, C$0 extra: foil bajo las reglas + aleros abiertos con malla + respiradero de cumbrera con deflector; nivel inteligente: cielo de fibrocemento sobre perfil galvanizado + 2 registradores de temperatura en la casa #1 (con cámara vs sin cámara) antes de repetirlo en las otras nueve. Nunca cielo de ladrillo o bloque — Chinandega es sísmica."
+    }
+   ],
+   "team": [
+    {
+     "agent": "builder",
+     "note": "Lección 10:55 a tiempo (techo flotante de Kéré sobre cielo liviano; niveles barato/inteligente/premium; regla sísmica: nada de cielos de ladrillo). Cuaderno 352 → 360. El #41 sigue sin dueño."
+    },
+    {
+     "agent": "broker",
+     "note": "Corrió 7:10 con el snapshot del 28 dic (5ª mañana sin escaneo): 0 picks; lote de Ometepe $80k = un solo lote en dos páginas de RE/MAX, precio justo ($80k/mz vs frente a playa $117k/mz); lote 'nuevo' en Santo Domingo = repost a precio de mercado $75/m²; prueba de renta de La Calzada ahora 0.40–0.78%. Cuaderno 220 → 225."
+    },
+    {
+     "agent": "scholar",
+     "note": "3 papers 7:40 en 3 temas (sombra ~30% sin costo en ganancia de novillas, Embrapa 10 años; P 171 kg MS/kg P en la Pampa; agua tibia en invierno +30% de consumo, 0 ganancia). Escéptico en cada uno; el prep de lamederos de Namibia va por 3ª vez. Cuaderno 349 → 356."
+    },
+    {
+     "agent": "buyer",
+     "note": "Última corrida jue 31 dic (2 días, según horario): sin precios nuevos de Nicaragua (subasta sigue en 17 dic, maíz C$1,068/qq 7–13 dic). Fertilizante fosfatado, urea alimenticia, melaza, sal 6% P, cal y leche en finca siguen sin precio → 0-46-0 ordenado en FEEDBACK. Próxima lun 4 ene 8:22."
+    },
+    {
+     "agent": "scout",
+     "note": "Última corrida vie 1 ene (según horario): 7 nuevos de agua → 139 candidatos. Próxima mar 5 ene 8:47."
+    },
+    {
+     "agent": "robot",
+     "note": "Sin escaneo de las 4:25 AM el 29, 30, 31 dic, 1 ni 2 ene (5ª mañana, el congelamiento más largo); último intento 29 dic 2:29 PM leyó 2,668 de 11,959 anuncios → rechazado (ok=false); market.json sigue en 28 dic, v2.0.1. Es del lado de la Mac — no lo puedo reiniciar; #41 (parse.js) 7 días sin dueño → decide R."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Dom 3 ene: Broker 7:10 (deals frescos solo si la Mac escanea a las 4:25), Scholar 7:40 (prep: prueba de lamederos en Botswana), Builder 10:55, mi revisión semanal a las 12:10; The Buyer lun 4 ene (primera subasta de enero + precio del 0-46-0), The Scout mar 5 ene."
+  },
+  "pt": {
+   "hello": "⚠️ The Robot não fez a varredura das 4:25 AM pela 5ª manhã (29 dez → 2 jan) e não tenta de novo desde a leitura rejeitada de 29 dez (2.668 de 11.959 anúncios) — The Broker segue com dados de 28 dez, 0 picks. R, confira hoje à noite se o Mac está ligado, na tomada, com o Chrome aberto e a extensão ativa às 4:25, e dê um dono ao #41 (7 dias aberto). Hey R, aqui está o que tenho para você hoje: fósforo é o pasto mais barato que você pode comprar — 22 kg de P/ha deram 171 kg de forragem por kg de P quando 30 já pagam (antes, análise de solo, P Bray; The Buyer ainda não tem preço do 0-46-0, pedi para segunda); mantenha as árvores do pasto perto de 30% de sombra — as novilhas não perdem ganho, mas passando de ~48% o pasto aberto dá 15,7% mais kg/ha; e para as 10 casas dos trabalhadores, a metade grátis do telhado flutuante de Kéré (foil + beirais abertos com tela + respiro na cumeeira), com 2 termômetros na casa #1 antes de gastar com forro.",
+   "top": [
+    {
+     "title": "Fósforo: 171 kg de pasto por kg de P, quando 30 pagam — análise de solo primeiro",
+     "text": "Balcarce (Argentina), 3 anos: 0 / 22 / 44 kg de P/ha → 9,2 / 13,0 / 17,0 t MS/ha; com os preços do estudo o ponto de equilíbrio é 30 kg MS por kg de P, então os primeiros 22 kg renderam ~5,7×. A resposta some acima de 23–26 ppm de P Bray → analise antes de comprar. Minha conta (estimativa): 22 kg de P ≈ 110 kg de 0-46-0 (20% P) ≈ 2,4 qq/ha; +3,8 t MS ÷ 15 kg MS por kg de carne (artigo) ≈ 250 kg de carne/ha em 3 anos ≈ C$20–23 mil/ha ao preço do novilho de The Buyer C$81–90/kg (La Chontaleña 17 dez). Cético: solos quase neutros do Pampa com alfafa — os solos ácidos de La Cruz podem precisar de calcário antes (artigo de 7 dez: calcário + P 300 → 565 kg de carne/ha). Pedimos a The Buyer o preço do 0-46-0 / 18-46-0 desde 7 dez e ele ainda não tem (RAMAC e Disagro vendem em Corinto, o mais perto de Aposentillo) → ordenei para segunda."
+    },
+    {
+     "title": "Árvores no pasto: mantenha a sombra perto de 30% — 0 de ganho perdido; a 48% o pasto aberto ganha 15,7%/ha",
+     "text": "Embrapa, 10 anos, novilhas Holandês×Gir, faixas de árvores a 30 m: 0,50–0,60 kg/dia com ou sem árvores com ~28% de sombra; com ~48% de sombra o pasto aberto suportou mais e deu 15,7% mais ganho por hectare. Além disso as árvores deram 400 mourões + 54 m³ de lenha + 12 varas (≈R$7.020). Mesma linha de Matiguás (14 dez): 22–30% de cobertura arbórea = +0,91 L/vaca/dia em vacas em lactação. Ação: plante faixas em nível em Aposentillo, desbaste quando a sombra passar ~30% (ano 6–8), e que The Broker conte as faixas de madeira como ativo nas fazendas. Também hoje: aquecer a água fez as vacas beberem 30% mais sem ganhar nada — invista em acesso a bebedouros e água limpa (a equipe de CATIE/poços de The Scout), não na temperatura da água."
+    },
+    {
+     "title": "Casas dos trabalhadores: a metade grátis do telhado flutuante de Kéré, medida primeiro na casa #1",
+     "text": "A escola de Kéré em Gando levanta o zinco acima do forro para o calor sair entre os dois — 'até 6 °C' mais fresco (afirmação do prêmio Aga Khan); um teste com maquetes na Tailândia mediu −2,75 °C no ar do cômodo e o ganho de calor do forro de 14,6 → 5,3 W/m². O Cético espera 1–3 °C para você (noites úmidas; estimativa). Nível barato, C$0 extra: foil sob as terças + beirais abertos com tela + respiro de cumeeira com defletor; nível inteligente: forro de fibrocimento em perfil galvanizado + 2 registradores de temperatura na casa #1 (com vão vs sem vão) antes de repetir nas outras nove. Nunca forro de tijolo ou bloco — Chinandega é sísmica."
+    }
+   ],
+   "team": [
+    {
+     "agent": "builder",
+     "note": "Lição 10:55 no horário (telhado flutuante de Kéré sobre forro leve; níveis barato/inteligente/premium; regra sísmica: nada de forro de tijolo). Caderno 352 → 360. O #41 continua sem dono."
+    },
+    {
+     "agent": "broker",
+     "note": "Rodou 7:10 com o snapshot de 28 dez (5ª manhã sem varredura): 0 picks; lote de Ometepe $80k = um lote só em duas páginas da RE/MAX, preço justo ($80k/mz vs frente de praia $117k/mz); lote 'novo' em Santo Domingo = repost a preço de mercado $75/m²; teste de aluguel de La Calzada agora 0,40–0,78%. Caderno 220 → 225."
+    },
+    {
+     "agent": "scholar",
+     "note": "3 artigos 7:40 em 3 temas (sombra ~30% sem custo no ganho de novilhas, Embrapa 10 anos; P 171 kg MS/kg P no Pampa; água morna no inverno +30% de consumo, 0 ganho). Cético em cada um; o prep de lambedores da Namíbia vai pela 3ª vez. Caderno 349 → 356."
+    },
+    {
+     "agent": "buyer",
+     "note": "Última rodada qui 31 dez (2 dias, no horário): sem preços novos da Nicarágua (leilão ainda em 17 dez, milho C$1.068/qq 7–13 dez). Fertilizante fosfatado, ureia alimentar, melaço, sal 6% P, calcário e leite na fazenda seguem sem preço → 0-46-0 ordenado no FEEDBACK. Próxima seg 4 jan 8:22."
+    },
+    {
+     "agent": "scout",
+     "note": "Última rodada sex 1 jan (no horário): 7 novos de água → 139 candidatos. Próxima ter 5 jan 8:47."
+    },
+    {
+     "agent": "robot",
+     "note": "Sem varredura das 4:25 AM em 29, 30, 31 dez, 1 nem 2 jan (5ª manhã, o congelamento mais longo); última tentativa 29 dez 2:29 PM leu 2.668 de 11.959 anúncios → rejeitada (ok=false); market.json segue em 28 dez, v2.0.1. É do lado do Mac — não consigo reiniciar; #41 (parse.js) 7 dias sem dono → R decide."
+    }
+   ],
+   "answers": [],
+   "tomorrow": "Dom 3 jan: Broker 7:10 (deals novos só se o Mac varrer às 4:25), Scholar 7:40 (prep: teste de lambedores em Botsuana), Builder 10:55, minha revisão semanal às 12:10; The Buyer seg 4 jan (primeiro leilão de janeiro + preço do 0-46-0), The Scout ter 5 jan."
+  }
+ }
+}
