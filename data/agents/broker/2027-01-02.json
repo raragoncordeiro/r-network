@@ -1,0 +1,208 @@
+{
+ "date": "2027-01-02",
+ "hook": "Hey R, 5th morning on the Dec 28 data (robot silent since Dec 29) → 0 picks. I closed the Ometepe $80k lot near Playa Santo Domingo: it's one lot posted twice by the same RE/MAX agent, and the beachfront lot next door asks $117k/mz (2.3 mz, $270k) — so $80k/mz off the beach is fair, not a deal.",
+ "deals": [],
+ "orphanage": [],
+ "fincas": [],
+ "market": [
+  {
+   "headline": "Data: still the Dec 28 4:02 PM snapshot — 5th run, no robot try since Dec 29",
+   "detail": "status.json unchanged: ok=false at 2026-12-29 19:29 UTC (2,668 rows, rejected by its <50% guard; day 2026-12-27). market.json updated 2026-12-28 21:02 UTC, 11,267 active, 0 new ads since the last run → screens give the same flags as Dec 29–Jan 1, all already rejected. Proof the portal kept moving: encuentra24 33426324 was published Dec 28 and is not in our data."
+  },
+  {
+   "headline": "Ometepe Playa Santo Domingo: the $80k 1-mz lot is one lot on two RE/MAX pages; beachfront next door = $117k/mz",
+   "detail": "RE/MAX 002883465078 (23 views) and 002883465041 (205 views) = same agent (Sonia Estrada, RE/MAX Capital), same $80,000, same 10,000 vr² (1 mz), same text (flat, main-road access, 'minutes from Playa Santo Domingo', view of both volcanoes) → one lot, not fresh (yesterday I read the 23-view copy as new; corrected). Water, power and title not stated. Benchmark: RE/MAX 002883465019, 2.3 mz with 100 m of beach at Playa Santo Domingo, $270,000 'negotiable' = $117k/mz, 'legal documentation in order'. Ladder (estimate): Altagracia farmland $33k/mz → road lot near the beach $80k/mz → beachfront $117k/mz. The $80k lot sits where it should → fair, closed. The beachfront lot is raw land (you 👎 raw land on Filé Mignon) → not added."
+  },
+  {
+   "headline": "Managua Santo Domingo 'new' lot 33426324 = Edmundo repost of 32457085 at the same $509,656",
+   "detail": "Published Dec 28 (after our snapshot): 6,779.5 m² (ad text 9,616 vr², its own conversion), $509,656 = $75.2/m², titled, services in place, 500 m from Camino Viejo a Santo Domingo. Our data already has Edmundo Delgadillo's 32457085, same price, 6,772 m². Santo Domingo lots 3,390–13,559 m² (½×–2×): median $75.3/m² (n=27 deduped by price+size, $95 typo 29090050 left out, range $12–215) → exactly at market. A repost resets 'days on market'; it is not new supply."
+  },
+  {
+   "headline": "Granada La Calzada 5-bd $161k: rent test now a range 0.40–0.78% (estimate)",
+   "detail": "Off-portal check found no posted monthly rent for a 3–5 bd Granada house: longtermlettings.com has 1 listing (a room, $435/month) and an AI-generated 'snapshot' (Jul 2026) giving $650 for an unfurnished 3-bd house — an average, not a listing. Airbnb 3-bd houses in the centre (3868024, 4.81★/156; 12384034, 4.75★/644) show no price without dates. So: $650 → 0.40% (red) vs my portal estimate $1,250 → 0.78% (yellow). Treat La Calzada as a home or orphanage option, not an income buy, unless a real 4–5 bd lease ≥$1,100/month turns up."
+  },
+  {
+   "headline": "Photos of exits: 1,832/1,921 kept (95.4%)",
+   "detail": "Inactive listings last seen Dec 22–28 that still have a photo id — unchanged (no new scan). Photo host not re-tested."
+  },
+  {
+   "headline": "My record: 71 picks, 7 hits, 1 miss — hit rate 88% (provisional)",
+   "detail": "scorecard.py re-run on the Dec 28 snapshot: 10 picks exited (14% vs 22% market). R has rated 1 pick; 1 real sale logged."
+  }
+ ],
+ "watch": "The robot: 5 mornings on the Dec 28 data, no try since Dec 29 19:29 UTC — longest freeze since the app started. Picks stay frozen until a read passes; issue #41 (parser) is with The Builder. The Chief should ask R to check the robot's schedule.",
+ "prep": [
+  {
+   "topic": "Robot catch-up: first scan after Dec 28",
+   "why": "5 runs on the same data; last try Dec 29 (2,668 rows, rejected).",
+   "found": "status.json unchanged since 2026-12-29 19:29 UTC; 11,267 active; portal has ads published Dec 28 we don't have.",
+   "next": "Check status day + rows; diff new/exits/cuts vs the Dec 28 snapshot; Tu Casa (715); Aurora Beachfront (42/301); La Calzada 32072360 cut?; re-screen all.",
+   "sources": [
+    "data/status.json",
+    "data/market.json"
+   ]
+  },
+  {
+   "topic": "Reposts vs real new supply",
+   "why": "33426324 is a same-price repost of 32457085 (Edmundo); after the Dec 24–26 gap 73 of 132 'new' were reposts.",
+   "found": "Reposts reset days on market and inflate 'new' counts.",
+   "next": "At the next scan, tag each new id that matches an active/past ad on seller + price (±1%) + m² (±2%); report true new supply in scan.new.",
+   "sources": [
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/land-for-sale-in-santo-domingo/33426324",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/land-for-sale-in-santo-domingo/32457085"
+   ]
+  },
+  {
+   "topic": "Granada 4–5 bd lease: one real number",
+   "why": "La Calzada rent test spans 0.40–0.78% on an AI average and n=3 portal rents.",
+   "found": "No posted monthly price for a 3–5 bd house off the portal (longtermlettings, Airbnb without dates).",
+   "next": "Search Facebook/Granada rental agencies and expat groups for a posted 4–5 bd long-term lease; if none, drop the rent angle and keep La Calzada as a home/orphanage option.",
+   "sources": [
+    "https://www.longtermlettings.com/rent/monthly/nicaragua/granada/granada/",
+    "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+   ]
+  }
+ ],
+ "filet": [],
+ "scan": {
+  "reviewed": 9,
+  "new": 0,
+  "filete": 0,
+  "sources": [
+   "encuentra24 (robot snapshot 2026-12-28 21:02 UTC + ad 33426324)",
+   "remax-centralamerica.com (002883465078, 002883465041, 002883465019)",
+   "longtermlettings.com",
+   "airbnb.com (3868024, 12384034, 11873093, Granada monthly)"
+  ]
+ },
+ "run": {
+  "data_snapshot": "2026-12-28T21:02:09.010Z",
+  "note": "No robot attempt since 2026-12-29 19:29 UTC (rejected). Used PREP: robot catch-up → carried; Ometepe $80k lot → duplicate of RE/MAX 002883465041, fair vs beachfront $117k/mz → closed; Granada off-portal rents → no posted 3–5 bd lease, AI average $650 → range 0.40–0.78%, carried once more. Pages opened: RE/MAX ×3, encuentra24 33426324, longtermlettings, Airbnb ×4 (incl. monthly search page, stored copy 2026-11-15). Filé Mignon: nothing new (0 new ads; Playa Santo Domingo beachfront = raw land). No picks → no Devil's Advocate run. Inspector (subagent): 1 error fixed (Santo Domingo comps included a $95 typo → n=27, median $75.3) + 3 wording fixes."
+ },
+ "tr": {
+  "es": {
+   "hook": "Hey R, 5ª mañana con los datos del 28/12 (el robot no intenta desde el 29/12) → 0 picks. Cerré el lote de $80k en Ometepe cerca de Playa Santo Domingo: es un solo lote publicado dos veces por la misma agente de RE/MAX, y el lote frente a la playa de al lado pide $117k/mz (2.3 mz, $270k) — así que $80k/mz fuera de la playa es precio justo, no ganga.",
+   "market": [
+    {
+     "headline": "Datos: sigue la foto del 28/12 a las 4:02 PM ET — 5ª corrida, el robot no intenta desde el 29/12",
+     "detail": "status.json sin cambios: ok=false el 2026-12-29 19:29 UTC (2,668 filas, rechazado por su regla de <50%; day 2026-12-27). market.json actualizado 2026-12-28 21:02 UTC, 11,267 activos, 0 anuncios nuevos desde la última corrida → los filtros dan las mismas alertas del 29/12 al 1/1, todas ya descartadas. Prueba de que el portal siguió moviéndose: encuentra24 33426324 se publicó el 28/12 y no está en nuestros datos."
+    },
+    {
+     "headline": "Ometepe Playa Santo Domingo: el lote de 1 mz a $80k es un solo lote en dos páginas de RE/MAX; frente a la playa al lado = $117k/mz",
+     "detail": "RE/MAX 002883465078 (23 vistas) y 002883465041 (205 vistas) = misma agente (Sonia Estrada, RE/MAX Capital), mismos $80,000, mismas 10,000 vr² (1 mz), mismo texto (plano, acceso por carretera principal, 'a minutos de Playa Santo Domingo', vista a los dos volcanes) → un solo lote, no es nuevo (ayer tomé la copia de 23 vistas como nueva; corregido). No dice agua, luz ni tipo de título. Referencia: RE/MAX 002883465019, 2.3 mz con 100 m de playa en Playa Santo Domingo, $270,000 'negociable' = $117k/mz, 'documentación legal en orden'. Escalera (estimado): tierra agrícola en Altagracia $33k/mz → lote en carretera cerca de la playa $80k/mz → frente a la playa $117k/mz. El lote de $80k está donde debe → precio justo, cerrado. El de playa es terreno pelado (le diste 👎 a terreno pelado en Filé Mignon) → no lo agregué."
+    },
+    {
+     "headline": "Lote 'nuevo' en Santo Domingo (Managua) 33426324 = republicación de Edmundo del 32457085 al mismo $509,656",
+     "detail": "Publicado el 28/12 (después de nuestra foto): 6,779.5 m² (el texto dice 9,616 vr²), $509,656 = $75.2/m², con título, servicios instalados, a 500 m del Camino Viejo a Santo Domingo. Ya teníamos el 32457085 de Edmundo Delgadillo, mismo precio, 6,772 m². Lotes en Santo Domingo de 3,390–13,559 m² (½×–2×): mediana $75.3/m² (n=27 sin duplicados por precio+tamaño, sin el error de $95 del 29090050, rango $12–215) → exactamente a precio de mercado. Republicar reinicia los 'días en el mercado'; no es oferta nueva."
+    },
+    {
+     "headline": "Granada La Calzada 5 hab $161k: la prueba de renta ahora es un rango 0.40–0.78% (estimado)",
+     "detail": "Fuera del portal no encontré ninguna renta mensual publicada para una casa de 3–5 hab en Granada: longtermlettings.com tiene 1 anuncio (un cuarto, $435/mes) y un 'resumen' generado por IA (jul 2026) que da $650 para una casa de 3 hab sin amueblar — es un promedio, no un anuncio. Las casas de 3 hab de Airbnb en el centro (3868024, 4.81★/156; 12384034, 4.75★/644) no muestran precio sin fechas. Entonces: $650 → 0.40% (rojo) vs mi estimado del portal $1,250 → 0.78% (amarillo). Considera La Calzada como casa para vivir u opción de orfanato, no como inversión de renta, salvo que aparezca un contrato real de 4–5 hab ≥$1,100/mes."
+    },
+    {
+     "headline": "Fotos de los que salieron: 1,832/1,921 conservadas (95.4%)",
+     "detail": "Anuncios inactivos vistos por última vez del 22 al 28/12 que aún tienen foto — sin cambios (no hay lectura nueva). No volví a probar el servidor de fotos."
+    },
+    {
+     "headline": "Mi récord: 71 picks, 7 aciertos, 1 fallo — tasa de acierto 88% (provisional)",
+     "detail": "scorecard.py sobre la foto del 28/12: 10 picks salieron (14% vs 22% del mercado). Has calificado 1 pick; 1 venta real registrada."
+    }
+   ],
+   "watch": "El robot: 5 mañanas con los datos del 28/12, sin intento desde el 29/12 19:29 UTC — el congelamiento más largo desde que existe la app. Los picks siguen congelados hasta que pase una lectura; el issue #41 (parser) lo tiene The Builder. The Chief debería pedirte revisar el horario del robot.",
+   "prep": [
+    {
+     "topic": "Robot: primera lectura después del 28/12",
+     "why": "5 corridas con los mismos datos; último intento el 29/12 (2,668 filas, rechazado).",
+     "found": "status.json sin cambios desde el 2026-12-29 19:29 UTC; 11,267 activos; el portal tiene anuncios del 28/12 que no tenemos.",
+     "next": "Revisar day + filas; comparar nuevos/salidas/rebajas vs la foto del 28/12; Tu Casa (715); Aurora Beachfront (42/301); ¿rebaja en La Calzada 32072360?; volver a filtrar todo.",
+     "sources": [
+      "data/status.json",
+      "data/market.json"
+     ]
+    },
+    {
+     "topic": "Republicaciones vs oferta realmente nueva",
+     "why": "33426324 es republicación al mismo precio del 32457085 (Edmundo); tras el hueco del 24–26/12, 73 de 132 'nuevos' eran republicaciones.",
+     "found": "Las republicaciones reinician los días en el mercado e inflan los 'nuevos'.",
+     "next": "En la próxima lectura, marcar cada id nuevo que coincida con un anuncio activo/pasado en vendedor + precio (±1%) + m² (±2%); reportar la oferta nueva real en scan.new.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/land-for-sale-in-santo-domingo/33426324",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/land-for-sale-in-santo-domingo/32457085"
+     ]
+    },
+    {
+     "topic": "Granada 4–5 hab: una renta real",
+     "why": "La prueba de renta de La Calzada va de 0.40% a 0.78% sobre un promedio de IA y n=3 rentas del portal.",
+     "found": "Ningún precio mensual publicado para casa de 3–5 hab fuera del portal (longtermlettings, Airbnb sin fechas).",
+     "next": "Buscar en Facebook, agencias de renta de Granada y grupos de expats un alquiler largo publicado de 4–5 hab; si no hay, dejar el ángulo de renta y mantener La Calzada como opción de casa/orfanato.",
+     "sources": [
+      "https://www.longtermlettings.com/rent/monthly/nicaragua/granada/granada/",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Oi R, 5ª manhã com os dados de 28/12 (o robô não tenta desde 29/12) → 0 picks. Fechei o lote de $80k em Ometepe perto da Playa Santo Domingo: é um lote só, anunciado duas vezes pela mesma corretora da RE/MAX, e o lote de frente para a praia ao lado pede $117k/mz (2,3 mz, $270k) — então $80k/mz fora da praia é preço justo, não pechincha.",
+   "market": [
+    {
+     "headline": "Dados: ainda a foto de 28/12 às 4:02 PM ET — 5ª rodada, o robô não tenta desde 29/12",
+     "detail": "status.json sem mudança: ok=false em 2026-12-29 19:29 UTC (2.668 linhas, rejeitado pela regra de <50%; day 2026-12-27). market.json atualizado 2026-12-28 21:02 UTC, 11.267 ativos, 0 anúncios novos desde a última rodada → os filtros dão os mesmos alertas de 29/12 a 1/1, todos já descartados. Prova de que o portal continuou mexendo: encuentra24 33426324 foi publicado em 28/12 e não está nos nossos dados."
+    },
+    {
+     "headline": "Ometepe Playa Santo Domingo: o lote de 1 mz a $80k é um só em duas páginas da RE/MAX; frente para a praia ao lado = $117k/mz",
+     "detail": "RE/MAX 002883465078 (23 visitas) e 002883465041 (205 visitas) = mesma corretora (Sonia Estrada, RE/MAX Capital), mesmos $80.000, mesmas 10.000 vr² (1 mz), mesmo texto (plano, acesso pela estrada principal, 'a minutos da Playa Santo Domingo', vista dos dois vulcões) → um lote só, não é novo (ontem li a cópia de 23 visitas como nova; corrigido). Não diz água, luz nem tipo de título. Referência: RE/MAX 002883465019, 2,3 mz com 100 m de praia na Playa Santo Domingo, $270.000 'negociável' = $117k/mz, 'documentação legal em ordem'. Escada (estimativa): terra agrícola em Altagracia $33k/mz → lote na estrada perto da praia $80k/mz → frente para a praia $117k/mz. O lote de $80k está onde deveria → preço justo, fechado. O de praia é terra nua (você deu 👎 para terra nua no Filé Mignon) → não entrou."
+    },
+    {
+     "headline": "Lote 'novo' em Santo Domingo (Manágua) 33426324 = republicação do Edmundo do 32457085 pelo mesmo $509.656",
+     "detail": "Publicado em 28/12 (depois da nossa foto): 6.779,5 m² (o texto diz 9.616 vr²), $509.656 = $75,2/m², com título, serviços instalados, a 500 m do Camino Viejo a Santo Domingo. Já tínhamos o 32457085 do Edmundo Delgadillo, mesmo preço, 6.772 m². Lotes em Santo Domingo de 3.390–13.559 m² (½×–2×): mediana $75,3/m² (n=27 sem duplicatas por preço+tamanho, sem o erro de $95 do 29090050, faixa $12–215) → exatamente no preço de mercado. Republicar zera os 'dias no mercado'; não é oferta nova."
+    },
+    {
+     "headline": "Granada La Calzada 5 quartos $161k: teste de aluguel agora é uma faixa 0,40–0,78% (estimativa)",
+     "detail": "Fora do portal não achei nenhum aluguel mensal publicado para casa de 3–5 quartos em Granada: longtermlettings.com tem 1 anúncio (um quarto, $435/mês) e um 'resumo' gerado por IA (jul 2026) que dá $650 para casa de 3 quartos sem mobília — é uma média, não um anúncio. As casas de 3 quartos do Airbnb no centro (3868024, 4,81★/156; 12384034, 4,75★/644) não mostram preço sem datas. Então: $650 → 0,40% (vermelho) vs minha estimativa do portal $1.250 → 0,78% (amarelo). Veja La Calzada como casa para morar ou opção de orfanato, não como investimento de renda, a menos que apareça um contrato real de 4–5 quartos ≥$1.100/mês."
+    },
+    {
+     "headline": "Fotos das saídas: 1.832/1.921 mantidas (95,4%)",
+     "detail": "Anúncios inativos vistos pela última vez de 22 a 28/12 que ainda têm foto — sem mudança (sem leitura nova). Servidor de fotos não testado de novo."
+    },
+    {
+     "headline": "Meu histórico: 71 picks, 7 acertos, 1 erro — taxa de acerto 88% (provisória)",
+     "detail": "scorecard.py sobre a foto de 28/12: 10 picks saíram (14% vs 22% do mercado). Você avaliou 1 pick; 1 venda real registrada."
+    }
+   ],
+   "watch": "O robô: 5 manhãs com os dados de 28/12, sem tentativa desde 29/12 19:29 UTC — o congelamento mais longo desde que o app existe. Os picks seguem congelados até uma leitura passar; o issue #41 (parser) está com The Builder. The Chief deveria pedir para você checar o agendamento do robô.",
+   "prep": [
+    {
+     "topic": "Robô: primeira leitura depois de 28/12",
+     "why": "5 rodadas com os mesmos dados; última tentativa em 29/12 (2.668 linhas, rejeitada).",
+     "found": "status.json sem mudança desde 2026-12-29 19:29 UTC; 11.267 ativos; o portal tem anúncios de 28/12 que não temos.",
+     "next": "Checar day + linhas; comparar novos/saídas/cortes vs a foto de 28/12; Tu Casa (715); Aurora Beachfront (42/301); corte em La Calzada 32072360?; refiltrar tudo.",
+     "sources": [
+      "data/status.json",
+      "data/market.json"
+     ]
+    },
+    {
+     "topic": "Republicações vs oferta realmente nova",
+     "why": "33426324 é republicação pelo mesmo preço do 32457085 (Edmundo); depois do buraco de 24–26/12, 73 de 132 'novos' eram republicações.",
+     "found": "Republicações zeram os dias no mercado e inflam os 'novos'.",
+     "next": "Na próxima leitura, marcar cada id novo que bata com um anúncio ativo/antigo em vendedor + preço (±1%) + m² (±2%); reportar a oferta nova real em scan.new.",
+     "sources": [
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/land-for-sale-in-santo-domingo/33426324",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-lots-land/land-for-sale-in-santo-domingo/32457085"
+     ]
+    },
+    {
+     "topic": "Granada 4–5 quartos: um aluguel real",
+     "why": "O teste de aluguel de La Calzada vai de 0,40% a 0,78% sobre uma média de IA e n=3 aluguéis do portal.",
+     "found": "Nenhum preço mensal publicado para casa de 3–5 quartos fora do portal (longtermlettings, Airbnb sem datas).",
+     "next": "Procurar no Facebook, imobiliárias de aluguel de Granada e grupos de expats um aluguel longo publicado de 4–5 quartos; se não houver, largar o ângulo de renda e manter La Calzada como opção de casa/orfanato.",
+     "sources": [
+      "https://www.longtermlettings.com/rent/monthly/nicaragua/granada/granada/",
+      "https://www.encuentra24.com/nicaragua-en/real-estate-for-sale-houses-homes/abroad-house-for-sale-in-granada/32072360"
+     ]
+    }
+   ]
+  }
+ }
+}
