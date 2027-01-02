@@ -1,0 +1,817 @@
+{
+ "date": "2027-01-02",
+ "hook": "Hey R, trees in strips 30 m apart cost your heifers zero gain (0.50–0.60 kg/day either way, 10 years, Embrapa) — until the canopy passed ~48% shade; then open pasture made 15.7% more kg/ha. Thin to ~30% shade and sell the posts. Also: on P-poor soil, 22 kg P/ha gave 171 kg grass per kg P (30 pays it — soil-test first), and heating winter water made cows drink 30% more but gain nothing.",
+ "prep": [
+  {
+   "topic": "Namibia/Botswana (6) — lick supplementation in dry savanna (EN), third carry-over: switch to the Botswana rumen-stimulatory lick trial",
+   "why": "Long dry season = Aposentillo's closest analog; supplementation with calving % and weight is what R can act on.",
+   "found": "Cambridge (Animal Science) record of the Botswana lick trial found by search; Roodt 2012 thesis still abstract only.",
+   "next": "Open the Botswana trial (or its abstract); keep lick g/day, calving %, kg LW with vs without, lick cost per head. Drop if only an abstract without numbers.",
+   "sources": [
+    {
+     "t": "Rumen-stimulatory licks, Botswana (Animal Science)",
+     "u": "https://cambridge.org/core/journals/animal-science/article/effects-of-rumen-stimulatory-licks-on-reproductive-performance-and-liveweight-gain-of-beef-cattle-in-botswana/AEDDA7C12C10AFB3C714143564C9AB34"
+    },
+    {
+     "t": "Roodt 2012, UP thesis",
+     "u": "https://repository.up.ac.za/handle/2263/29621"
+    }
+   ]
+  },
+  {
+   "topic": "South Africa (7) — bush encroachment: thinning/clearing and grazing capacity or cattle gain (EN)",
+   "why": "Rangeland & bush control is the least-covered topic (4 lines); Aposentillo's dry pastures also fight woody regrowth.",
+   "found": "BMC Ecology 2005 paper and UFS repository thesis on bush encroachment found by search.",
+   "next": "Keep grass DM/ha or grazing capacity (ha/LSU) before vs after thinning, cattle gain if any, cost per ha of clearing.",
+   "sources": [
+    {
+     "t": "BMC Ecology 5:4 (2005)",
+     "u": "https://bmcecol.biomedcentral.com/counter/pdf/10.1186/1472-6785-5-4"
+    },
+    {
+     "t": "UFS scholar bitstream 6c595ca7",
+     "u": "https://scholar.ufs.ac.za/bitstreams/6c595ca7-07a5-42c9-8a98-c3a369dff909/download"
+    }
+   ]
+  },
+  {
+   "topic": "Mexico (10) — drinking-water quality and cattle gain in the dry tropics (ES), still uncovered in cattle",
+   "why": "Water is 7 lines and none from the Latin American dry tropics; Aposentillo's wells/ponds in the dry season are the real question.",
+   "found": "UNAM thesis repository hits (ru.dgb.unam.mx) and the UAS Ureña Zatarain thesis found by search.",
+   "next": "Keep TDS/salts or contamination, L/animal/day, ADG or milk with clean vs dirty water, cost of cleaning/treatment.",
+   "sources": [
+    {
+     "t": "UAS thesis Ureña Zatarain",
+     "u": "https://cca.uas.edu.mx/images/posgrado/Tesis/COHORTE%202020-2022/TESIS%20MCA-URE%C3%91A%20ZATARAIN%20MAR%C3%8DA%20FERNANDA.pdf"
+    },
+    {
+     "t": "UNAM thesis 0605918",
+     "u": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000605918/3/0605918.pdf"
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "Dez anos de pesquisa em um sistema silvipastoril para recria de novilhas leiteiras em áreas montanhosas",
+   "authors": "Paciullo DSC, Castro CRT, Pires MFA, Müller MD, Xavier DF, Morenz MJF, Gomide CAM, Lima MA",
+   "year": 2021,
+   "journal": "Embrapa Gado de Leite, Boletim de Pesquisa e Desenvolvimento 42",
+   "lang": "pt",
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1131760/1/BOP-42-Dez-Anos-Pesq-SSilvip.pdf",
+   "open_access": true,
+   "region": "Brazil – tropical (Zona da Mata, Minas Gerais)",
+   "climate": "tropical",
+   "topic": "silvopastoral systems",
+   "finding": "Tree strips (4 rows at 3×3 m, strips 30 m apart, 342 trees/ha planted 1997; thinned to 81 trees/ha by 2016, mostly Eucalyptus grandis + Acacia mangium + Mimosa artemisiana) in Brachiaria decumbens vs open Brachiaria, on a 30% slope, acid low-P soil. Holstein×Gyr heifers (~200 kg), no supplement, rainy seasons 2002–2007 (shade ~28%) and 2011–2016 (shade ~48%), randomized blocks, 3 paddock reps, 9 tester heifers/system. Heifer ADG 0.502–0.601 kg/d with no system difference in either period; forage mass equal at 28% shade, but at 48% shade open pasture had more forage, more stocking and 15.7% more gain per hectare; CP of the grass was higher under the trees in 2011–16 only (similar in 2002–07). Earlier report on the same site (Paciullo & Castro 2006, BOP 20, 2003–04): 467 g/d mean, 309 dry / 625 rainy, 637 vs 612 g/d rainy SSP vs open (NS), stocking 0.87 vs 0.89 AU/ha dry; trees gave 400 fence posts + 54 m³ firewood + 12 poles ≈ R$7,020.",
+   "simple": "Trees in strips 30 m apart didn't change heifer gain (0.50–0.60 kg/day either way). When the canopy passed ~48% shade, the open pasture made 16% more kg per hectare. Keep shade near 30% by thinning — and sell the posts.",
+   "analogy": "Like a roof over a patio: a pergola keeps the heat off without killing the plants; a solid roof does.",
+   "chart": {
+    "type": "bars",
+    "title": "Gain per hectare, trees vs open pasture, by shade level (open = 100)",
+    "labels": [
+     "~28% shade: trees",
+     "~28% shade: open",
+     "~48% shade: trees",
+     "~48% shade: open"
+    ],
+    "values": [
+     100,
+     100,
+     86,
+     100
+    ],
+    "unit": "index",
+    "highlight": 2,
+    "note": "derived from text: similar in 2002–07; open +15.7% in 2011–16 (Figs 4C–D); per-heifer ADG equal in both periods"
+   },
+   "apply": {
+    "finca": "Aposentillo: plant timber/legume trees in strips ~30 m apart along the contour; thin when shade over the grass passes ~30% (by ~year 6–8); posts and firewood pay part of the fencing.",
+    "dairy": "Rearing heifers on treed pasture costs no gain per head, so shade for heifers is free on gain; milking cows are where the Matiguás result (+0.9 L) showed the upside.",
+    "broker": "A farm with well-spaced timber strips carries the same cattle plus a wood asset — count it when valuing land.",
+    "msc": "Ten years, randomized blocks, two shade levels on the same site — a clean dose-response for shade."
+   },
+   "links": [
+    "Agrees with Carneiro 2023 (Paraná): dense eucalyptus (238 trees/ha) cut gain/ha 41% — here the loss appeared only when shade reached ~48%.",
+    "Fits Matiguás (Nicaragua): 22–30% tree cover raised milk in the dry season — both point to moderate shade, not a closed canopy."
+   ],
+   "quiz": [
+    {
+     "q": "How much did heifer daily gain change under the tree strips?",
+     "options": [
+      "No significant change (0.50–0.60 kg/day both)",
+      "+25%",
+      "−30%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "At ~48% shade, how much more gain per hectare did the open pasture give?",
+     "options": [
+      "+15.7%",
+      "+2%",
+      "+60%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the farm decision this points to?",
+     "options": [
+      "Thin trees to keep shade near 30%",
+      "Plant as many trees as possible",
+      "Remove all trees"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Timber/legume tree strips (342 → 81 trees/ha over 19 yr) in Brachiaria, shade kept ~30%",
+    "result": "Same heifer gain (0.50–0.60 kg/d); gain/ha equal at ~28% shade, −15.7% at ~48% shade; wood: 400 posts + 54 m³ firewood + 12 poles (R$7,020, 2006)",
+    "cost": "Tree establishment not reported; NI estimate US$300–600/ha for seedlings, planting and protection (estimate)",
+    "confidence": "medium (lowered by The Skeptic) — randomized blocks, 3 reps, 10 rainy seasons; but rainy season only, numbers partly read from figures, one hillside site"
+   },
+   "nicaragua": {
+    "fit": "Use",
+    "why": "Aposentillo (long dry season): strips of trees give shade and posts with no loss of gain if thinned; choose drought-hardy species (Acacia, Gliricidia, native timber). La Cruz (very wet, cloudy): grass loses light faster — keep shade even lower (~20–25%) and wider strips."
+   },
+   "evidence": "B",
+   "caveat": "Rainy-season-only trial on a cool hillside (17–24 °C) with dairy-cross heifers: dry-season water competition between trees and grass at Aposentillo, and mud/parasites under shade at La Cruz, were never tested — the 30% target is unvalidated locally.",
+   "transfer": "medium",
+   "trial": "Measure shade with a phone light-meter app in each treed paddock every March; thin where it passes ~30%, and weigh 10 heifers in treed vs open paddocks every 30 days."
+  },
+  {
+   "title": "El rol del fósforo en la producción de pasturas de la Región Pampeana",
+   "authors": "García FO",
+   "year": 2006,
+   "journal": "INPOFOS Cono Sur (review, reposted by Sitio Argentino de Producción Animal)",
+   "lang": "es",
+   "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_fertilizacion/21-fosforo_en_pasturas.pdf",
+   "open_access": true,
+   "region": "Argentina – Pampas (Buenos Aires, Entre Ríos, La Pampa)",
+   "climate": "temperate",
+   "topic": "soils & pasture fertilization",
+   "finding": "Review of replicated Pampas trials on legume-based pastures (alfalfa, lotus, clovers with fescue). Balcarce, 3 years: 0 / 22 / 44 kg P/ha → 9,200 / 12,970 / 17,039 kg DM/ha accumulated, 171 and 178 kg DM per kg P (Table 4); Entre Ríos alfalfa base: 0 vs 32 kg P → 4,094 vs 7,321 kg DM/ha; across trials ~70–410 kg DM/kg P (higher at low doses). Critical soil P: 26 ppm Bray-1 for alfalfa, 23 ppm for 90% of max yield in mixed pastures (Quintero 1995). Economics: with P at US$1.60/kg and beef at US$0.80/kg (15 kg DM per kg beef), P pays when response exceeds 30 kg DM per kg P. 400 kg beef/ha removes only ~3 kg P/ha (6.8 g P/kg beef).",
+   "simple": "On P-poor Pampas soils, 22 kg of phosphorus per hectare gave +3.8 t of forage over 3 years — 171 kg of grass per kg of P, when only 30 were needed to pay for it. Test soil first: response fades above ~23–26 ppm.",
+   "analogy": "Like fixing the weakest link in a chain — on P-poor soil every other input waits for phosphorus.",
+   "chart": {
+    "type": "bars",
+    "title": "Forage over 3 years by P dose (Balcarce, kg DM/ha)",
+    "labels": [
+     "0 kg P",
+     "22 kg P",
+     "44 kg P"
+    ],
+    "values": [
+     9200,
+     12970,
+     17039
+    ],
+    "unit": "kg DM/ha",
+    "highlight": 1,
+    "note": "Table 4 (García 2006, citing Balcarce trials); break-even = 30 kg DM per kg P"
+   },
+   "apply": {
+    "finca": "Soil-test Bray P in the paddocks you plan to improve at both farms; where P is very low and you sow legumes (e.g., Arachis, Cratylia, Leucaena), put P at sowing first — it's the input with the biggest payback per dollar.",
+    "dairy": "Legume pastures with P = cheaper protein for milking cows (a companion Uruguay article, Morón/INIA, gives ~1 L milk per 1–1.2 kg legume DM — not in this review, context).",
+    "broker": "Bray-P and pH in a soil test tell you whether cheap land is cheap for a fixable reason.",
+    "msc": "Shows the break-even method: kg DM per kg nutrient vs price ratio — reusable for N, K or lime."
+   },
+   "links": [
+    "Agrees with Euclides 1997 (Campo Grande): lime + P on very low-P soil (1.7–7 ppm) raised LW/ha 43% — P pays most where it's lowest.",
+    "Complements Lenzi 2009: legumes replace N, but only if P is there for the legume."
+   ],
+   "quiz": [
+    {
+     "q": "How many kg of forage per kg of P did 22 kg P/ha give at Balcarce?",
+     "options": [
+      "171 kg DM",
+      "30 kg DM",
+      "1,000 kg DM"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Above what soil P (Bray-1) does alfalfa stop responding much?",
+     "options": [
+      "~26 ppm",
+      "~5 ppm",
+      "~80 ppm"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Before buying P for a paddock, what do you do first?",
+     "options": [
+      "Soil test Bray P",
+      "Double the stocking",
+      "Buy urea"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "22 kg P/ha (~110 kg triple superphosphate) at sowing on low-P soil (<12 ppm Bray)",
+    "result": "+3,770 kg DM/ha over 3 yr (+41%); 171 kg DM/kg P vs 30 needed to break even; ≈ +250 kg beef/ha over 3 yr if all eaten at 15 kg DM/kg beef (estimate)",
+    "cost": "US$1.60/kg P (2006) ≈ US$35/ha; NI estimate ~US$90–120/ha for 110 kg TSP delivered (estimate)",
+    "confidence": "low-medium — extension review (E) quoting replicated Argentine trials; temperate legume pastures; no animals weighed; table partly ambiguous"
+   },
+   "nicaragua": {
+    "fit": "Test",
+    "why": "The rule transfers (soil-test, P first on very low-P soils, especially with legumes), but the numbers come from temperate alfalfa/clover pastures with higher P needs than Brachiaria. La Cruz: acid, leached Caribbean soils are likely P-poor — test before sowing legumes. Aposentillo: volcanic Pacific soils can be P-fixing — test first."
+   },
+   "evidence": "E",
+   "caveat": "Calibrated on near-neutral Pampas soils with alfalfa: La Cruz's acid, P-fixing soils may need lime first and respond far less — and no live weight or profit was measured.",
+   "transfer": "medium",
+   "trial": "Soil-test 4 paddocks; in the lowest-P one, fertilize half with 100 kg TSP/ha and leave half bare; clip 4 × 1 m² quadrats per half after 45 and 90 days of rain."
+  },
+  {
+   "title": "Water temperature impacts water consumption by range cattle in winter",
+   "authors": "Petersen MK, Muscha JM, Mulliniks JT, Roberts AJ",
+   "year": 2016,
+   "journal": "Journal of Animal Science 94:4297–4306",
+   "lang": "en",
+   "url": "https://ars.usda.gov/ARSUserFiles/30300500/Publications/Uploaded1272012/2016%20JAS%2094%204297%E2%80%934306.pdf",
+   "open_access": true,
+   "region": "Montana (Fort Keogh, Miles City)",
+   "climate": "cold",
+   "topic": "water",
+   "finding": "Pregnant crossbred Angus cows (~510 kg) on native winter range, 3 winters (2009–12), 3 paddocks per treatment (65–75 cows/yr), drinking cold (8.2 °C) or propane-heated warm water (31.1 °C). Warm-water cows drank more in 2 of 3 winters (21.4 vs 14.7 and 26.2 vs 17.8 L/d; year 3 22.4 vs 26.0; abstract: +30%), but cow weight change (5.1 vs 9.4 kg, P=0.11), BCS (4.6 both), calf birth weight (38 vs 36 kg), weaning weight (185 vs 186 kg), calving interval and pregnancy (92 vs 89%) did not differ (Table 9). Cold water dropped rumen temperature more often (below 38 °C 9.4 vs 1.5% of readings) but fiber digestion in the rumen was the same (58.9 vs 57.5%).",
+   "simple": "Heating winter water to 31 °C made cows drink up to 30% more — and gain nothing: same cow weight, body condition, calf weight and pregnancy over 3 winters. Drinking more is not the goal; enough clean water is.",
+   "analogy": "Like filling a truck's tank fuller — if it already had enough fuel for the trip, it doesn't arrive any faster.",
+   "chart": {
+    "type": "bars",
+    "title": "Cold (8 °C) vs heated (31 °C) water, 3 winters",
+    "labels": [
+     "Water L/d cold",
+     "Water L/d warm",
+     "Calf weaning kg cold",
+     "Calf weaning kg warm",
+     "Pregnancy % cold",
+     "Pregnancy % warm"
+    ],
+    "values": [
+     19.5,
+     23.3,
+     186,
+     185,
+     89,
+     92
+    ],
+    "unit": "mixed",
+    "highlight": 1,
+    "note": "Table 3 (3-yr mean of yearly values, derived), Table 9, text; only water intake differs"
+   },
+   "apply": {
+    "finca": "Don't pay to change water temperature; spend on access (troughs near forage) and quality (Willms, Bica) — those moved gain, temperature did not.",
+    "dairy": "For milking cows intake does matter more (milk is ~87% water) — this beef-cow result doesn't cover them.",
+    "broker": "",
+    "msc": "Good example of a 'significant' intermediate (intake +30%) with no production effect — always check the outcome that pays."
+   },
+   "links": [
+    "Clashes with the easy reading of Willms 2002/Lardner 2005 (more drinking → more gain): there, access and cleanliness moved gain; here, more drinking from warmth gave nothing.",
+    "Agrees with Lopez 2016 (salty water cut intake 22% with no ADG loss): intake changes alone don't predict performance."
+   ],
+   "quiz": [
+    {
+     "q": "What happened to calf weaning weight when cows drank heated water?",
+     "options": [
+      "Nothing (185 vs 186 kg)",
+      "+20 kg",
+      "−15 kg"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much more did warm-water cows drink (abstract)?",
+     "options": [
+      "+30%",
+      "+5%",
+      "+100%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where should R's water money go first?",
+     "options": [
+      "Access and clean source",
+      "Heating or cooling the water",
+      "Nothing"
+     ],
+     "a": 0
+    }
+   ],
+   "impact": {
+    "input": "Heat drinking water from 8 to 31 °C with a propane heater (winter)",
+    "result": "+30% water intake; 0 change in cow weight, BCS, calf weight, calving interval or pregnancy",
+    "cost": "Heater + propane not reported; result says the gain is zero, so any cost is a loss",
+    "confidence": "medium — 3 winters, 3 paddocks/treatment (paddock = unit), published JAS; cold climate and Angus only; intake rise not consistent (year 3 reversed)"
+   },
+   "nicaragua": {
+    "fit": "Skip",
+    "why": "Heating water is irrelevant in Nicaragua; the transferable lesson is negative: don't invest in changing water temperature (chilling it either) for beef cows — put the money into troughs, distance and clean sources at Aposentillo; La Cruz rarely lacks water."
+   },
+   "evidence": "C",
+   "caveat": "Cold-climate Angus study (mean daily lows −19 to −10 °C) with only 3 paddocks per treatment: 'no change' is low-power, and the +30% intake hints that hot-season trough temperature/shade at Aposentillo could matter — untested.",
+   "transfer": "low",
+   "trial": ""
+  }
+ ],
+ "tr": {
+  "es": {
+   "hook": "Hola R, árboles en fajas a 30 m no le costaron ni un gramo de ganancia a las novillas (0,50–0,60 kg/día igual, 10 años, Embrapa) — hasta que la copa pasó ~48% de sombra; ahí el potrero abierto hizo 15,7% más kg/ha. Ralea a ~30% de sombra y vende los postes. Además: en suelo pobre en P, 22 kg P/ha dieron 171 kg de pasto por kg de P (con 30 se paga — analiza el suelo primero), y calentar el agua en invierno hizo que las vacas bebieran 30% más sin ganar nada.",
+   "prep": [
+    {
+     "topic": "Namibia/Botsuana (6) — sales/lamederos en sabana seca (EN), tercera vez: paso al ensayo de lamederos estimulantes del rumen de Botsuana",
+     "why": "Seca larga = lo más parecido a Aposentillo; suplementación con % de parición y peso es accionable para R.",
+     "found": "Ficha en Cambridge (Animal Science) del ensayo de Botsuana; tesis Roodt 2012 sigue solo con resumen.",
+     "next": "Abrir el ensayo de Botsuana; guardar g/día de lamedero, % de parición, kg PV con vs sin, costo por cabeza. Descartar si solo hay resumen sin números.",
+     "sources": [
+      {
+       "t": "Rumen-stimulatory licks, Botswana (Animal Science)",
+       "u": "https://cambridge.org/core/journals/animal-science/article/effects-of-rumen-stimulatory-licks-on-reproductive-performance-and-liveweight-gain-of-beef-cattle-in-botswana/AEDDA7C12C10AFB3C714143564C9AB34"
+      },
+      {
+       "t": "Roodt 2012, UP thesis",
+       "u": "https://repository.up.ac.za/handle/2263/29621"
+      }
+     ]
+    },
+    {
+     "topic": "Sudáfrica (7) — embastecimiento (monte): raleo/limpieza y capacidad de carga o ganancia del ganado (EN)",
+     "why": "Pastizales y control de monte es el tema menos cubierto (4 líneas); los potreros secos de Aposentillo también pelean con el rebrote leñoso.",
+     "found": "Artículo BMC Ecology 2005 y tesis de la UFS encontrados en la búsqueda.",
+     "next": "Guardar MS de pasto/ha o capacidad de carga (ha/UA) antes vs después del raleo, ganancia si hay, costo por ha de limpieza.",
+     "sources": [
+      {
+       "t": "BMC Ecology 5:4 (2005)",
+       "u": "https://bmcecol.biomedcentral.com/counter/pdf/10.1186/1472-6785-5-4"
+      },
+      {
+       "t": "UFS scholar bitstream 6c595ca7",
+       "u": "https://scholar.ufs.ac.za/bitstreams/6c595ca7-07a5-42c9-8a98-c3a369dff909/download"
+      }
+     ]
+    },
+    {
+     "topic": "México (10) — calidad del agua de bebida y ganancia en trópico seco (ES), aún sin cubrir en bovinos",
+     "why": "Agua tiene 7 líneas y ninguna del trópico seco latino; los pozos y lagunas de Aposentillo en seca son la pregunta real.",
+     "found": "Tesis en el repositorio UNAM y tesis UAS Ureña Zatarain encontradas en la búsqueda.",
+     "next": "Guardar SDT/sales o contaminación, L/animal/día, GMD o leche con agua limpia vs sucia, costo de limpieza/tratamiento.",
+     "sources": [
+      {
+       "t": "UAS thesis Ureña Zatarain",
+       "u": "https://cca.uas.edu.mx/images/posgrado/Tesis/COHORTE%202020-2022/TESIS%20MCA-URE%C3%91A%20ZATARAIN%20MAR%C3%8DA%20FERNANDA.pdf"
+      },
+      {
+       "t": "UNAM thesis 0605918",
+       "u": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000605918/3/0605918.pdf"
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "finding": "Fajas de árboles (4 hileras a 3×3 m, fajas a 30 m, 342 árboles/ha plantados en 1997; raleados a 81 árboles/ha en 2016, sobre todo Eucalyptus grandis + Acacia mangium + Mimosa artemisiana) en Brachiaria decumbens vs Brachiaria a cielo abierto, ladera de 30%, suelo ácido y pobre en P. Novillas Holstein×Gyr (~200 kg), sin suplemento, lluvias 2002–2007 (sombra ~28%) y 2011–2016 (sombra ~48%), bloques al azar, 3 repeticiones de potrero, 9 novillas testigo/sistema. GMD 0,502–0,601 kg/d sin diferencia entre sistemas en ningún periodo; con 28% de sombra la masa de forraje fue igual, pero con 48% el potrero abierto tuvo más forraje, más carga y 15,7% más ganancia por hectárea; la PC del pasto fue mayor bajo árboles solo en 2011–16 (igual en 2002–07). Informe previo en el mismo sitio (Paciullo y Castro 2006, BOP 20, 2003–04): 467 g/d promedio, 309 seca / 625 lluvias, 637 vs 612 g/d en lluvias SSP vs abierto (NS), carga 0,87 vs 0,89 UA/ha en seca; los árboles dieron 400 postes + 54 m³ de leña + 12 postes grandes ≈ R$7.020.",
+     "simple": "Árboles en fajas a 30 m no cambiaron la ganancia de las novillas (0,50–0,60 kg/día igual). Cuando la copa pasó ~48% de sombra, el potrero abierto produjo 16% más kilos por hectárea. Mantén la sombra cerca de 30% raleando — y vende los postes.",
+     "analogy": "Como un techo en un patio: una pérgola quita el calor sin matar las plantas; un techo sólido sí las mata.",
+     "chart": {
+      "title": "Ganancia por hectárea, árboles vs potrero abierto, según sombra (abierto = 100)",
+      "labels": [
+       "~28% sombra: árboles",
+       "~28% sombra: abierto",
+       "~48% sombra: árboles",
+       "~48% sombra: abierto"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: siembra árboles maderables/leguminosos en fajas a ~30 m en curva de nivel; ralea cuando la sombra sobre el pasto pase ~30% (hacia el año 6–8); postes y leña pagan parte de las cercas.",
+      "dairy": "Criar novillas en potrero con árboles no cuesta ganancia por cabeza, así que la sombra para novillas sale gratis; donde se vio la ganancia es en vacas en ordeño (Matiguás, +0,9 L).",
+      "broker": "Una finca con fajas maderables bien espaciadas carga el mismo ganado más un activo de madera — cuéntalo al valorar la tierra.",
+      "msc": "Diez años, bloques al azar, dos niveles de sombra en el mismo sitio — una dosis-respuesta limpia de sombra."
+     },
+     "links": [
+      "Coincide con Carneiro 2023 (Paraná): eucalipto denso (238 árboles/ha) bajó la ganancia/ha 41% — aquí la pérdida apareció solo con ~48% de sombra.",
+      "Encaja con Matiguás (Nicaragua): 22–30% de cobertura arbórea subió la leche en seca — ambos apuntan a sombra moderada, no a dosel cerrado."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuánto cambió la ganancia diaria de las novillas bajo las fajas de árboles?",
+       "options": [
+        "Sin cambio significativo (0,50–0,60 kg/día en ambos)",
+        "+25%",
+        "−30%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Con ~48% de sombra, ¿cuánta más ganancia por hectárea dio el potrero abierto?",
+       "options": [
+        "+15,7%",
+        "+2%",
+        "+60%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Qué decisión de finca sale de esto?",
+       "options": [
+        "Ralear para mantener la sombra cerca de 30%",
+        "Sembrar todos los árboles posibles",
+        "Quitar todos los árboles"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Fajas de árboles maderables/leguminosos (342 → 81 árboles/ha en 19 años) en Brachiaria, sombra ~30%",
+      "result": "Misma ganancia de novillas (0,50–0,60 kg/d); ganancia/ha igual con ~28% de sombra, −15,7% con ~48%; madera: 400 postes + 54 m³ de leña + 12 postes grandes (R$7.020, 2006)",
+      "cost": "Costo de los árboles no reportado; estimado NI US$300–600/ha en plantas, siembra y protección (estimado)",
+      "confidence": "media (bajada por The Skeptic) — bloques al azar, 3 repeticiones, 10 épocas de lluvia; pero solo lluvias, números en parte leídos de figuras, una sola ladera"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (seca larga): fajas de árboles dan sombra y postes sin perder ganancia si se ralea; elige especies resistentes a sequía (acacia, madero negro, maderables nativos). La Cruz (muy húmeda, nublada): el pasto pierde luz más rápido — mantén la sombra aún más baja (~20–25%) y fajas más anchas."
+     },
+     "caveat": "Ensayo solo de lluvias en una ladera fresca (17–24 °C) con novillas lecheras cruzadas: la competencia por agua entre árboles y pasto en la seca de Aposentillo, y el barro/parásitos bajo sombra en La Cruz, nunca se probaron — la meta de 30% no está validada aquí.",
+     "trial": "Mide la sombra con una app de luxómetro en cada potrero con árboles cada marzo; ralea donde pase ~30%, y pesa 10 novillas en potreros con árboles vs abiertos cada 30 días."
+    },
+    {
+     "finding": "Revisión de ensayos replicados en la Pampa sobre pasturas con leguminosas (alfalfa, lotus, tréboles con festuca). Balcarce, 3 años: 0 / 22 / 44 kg P/ha → 9.200 / 12.970 / 17.039 kg MS/ha acumulados, 171 y 178 kg MS por kg de P (Tabla 4); Entre Ríos base alfalfa: 0 vs 32 kg P → 4.094 vs 7.321 kg MS/ha; entre ensayos ~70–410 kg MS/kg P (más alto con dosis bajas). P crítico en suelo: 26 ppm Bray-1 para alfalfa, 23 ppm para 90% del máximo en pasturas consociadas (Quintero 1995). Economía: con P a US$1,60/kg y carne a US$0,80/kg (15 kg MS por kg de carne), el P paga cuando la respuesta supera 30 kg MS por kg de P. 400 kg de carne/ha extraen solo ~3 kg P/ha (6,8 g P/kg de carne).",
+     "simple": "En suelos pampeanos pobres en P, 22 kg de fósforo por hectárea dieron +3,8 t de forraje en 3 años — 171 kg de pasto por kg de P, cuando bastaban 30 para pagarlo. Analiza el suelo primero: la respuesta se apaga arriba de ~23–26 ppm.",
+     "analogy": "Como arreglar el eslabón más débil de una cadena — en suelo pobre en P, todo lo demás espera al fósforo.",
+     "chart": {
+      "title": "Forraje en 3 años según dosis de P (Balcarce, kg MS/ha)",
+      "labels": [
+       "0 kg P",
+       "22 kg P",
+       "44 kg P"
+      ]
+     },
+     "apply": {
+      "finca": "Haz análisis de P Bray en los potreros que vas a mejorar en ambas fincas; donde el P sea muy bajo y siembres leguminosas (maní forrajero, Cratylia, Leucaena), pon el P a la siembra primero — es el insumo que más devuelve por dólar.",
+      "dairy": "Pasturas con leguminosas + P = proteína más barata para vacas en ordeño (un artículo complementario de Uruguay, Morón/INIA, da ~1 L de leche por 1–1,2 kg MS de leguminosa — no está en esta revisión, contexto).",
+      "broker": "El P Bray y el pH del análisis de suelo te dicen si una tierra barata lo es por una razón que se puede arreglar.",
+      "msc": "Muestra el método del punto de equilibrio: kg MS por kg de nutriente vs relación de precios — sirve para N, K o cal."
+     },
+     "links": [
+      "Coincide con Euclides 1997 (Campo Grande): cal + P en suelo muy pobre (1,7–7 ppm) subió 43% el PV/ha — el P paga más donde está más bajo.",
+      "Complementa a Lenzi 2009: las leguminosas reemplazan N, pero solo si tienen P."
+     ],
+     "quiz": [
+      {
+       "q": "¿Cuántos kg de forraje por kg de P dieron 22 kg P/ha en Balcarce?",
+       "options": [
+        "171 kg MS",
+        "30 kg MS",
+        "1.000 kg MS"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Arriba de qué P en suelo (Bray-1) la alfalfa casi deja de responder?",
+       "options": [
+        "~26 ppm",
+        "~5 ppm",
+        "~80 ppm"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Antes de comprar P para un potrero, ¿qué haces primero?",
+       "options": [
+        "Análisis de P Bray",
+        "Doblar la carga",
+        "Comprar urea"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "22 kg P/ha (~110 kg de superfosfato triple) a la siembra en suelo pobre en P (<12 ppm Bray)",
+      "result": "+3.770 kg MS/ha en 3 años (+41%); 171 kg MS/kg P vs 30 para cubrir costos; ≈ +250 kg de carne/ha en 3 años si todo se come a 15 kg MS/kg carne (estimado)",
+      "cost": "US$1,60/kg P (2006) ≈ US$35/ha; estimado NI ~US$90–120/ha por 110 kg de SFT puesto en finca (estimado)",
+      "confidence": "baja-media — revisión de extensión (E) que cita ensayos argentinos replicados; pasturas templadas con leguminosas; sin animales pesados; tabla en parte ambigua"
+     },
+     "nicaragua": {
+      "why": "La regla se transfiere (analizar suelo, P primero en suelos muy pobres, sobre todo con leguminosas), pero los números vienen de alfalfa/trébol templados, que piden más P que la Brachiaria. La Cruz: suelos caribeños ácidos y lavados probablemente pobres en P — analiza antes de sembrar leguminosas. Aposentillo: suelos volcánicos del Pacífico pueden fijar P — analiza primero."
+     },
+     "caveat": "Calibrado en suelos pampeanos casi neutros con alfalfa: los suelos ácidos que fijan P de La Cruz pueden necesitar cal primero y responder mucho menos — y no se midió peso vivo ni ganancia en dinero.",
+     "trial": "Analiza 4 potreros; en el de P más bajo fertiliza la mitad con 100 kg SFT/ha y deja la otra mitad sin nada; corta 4 cuadros de 1 m² por mitad a los 45 y 90 días de lluvia."
+    },
+    {
+     "finding": "Vacas Angus cruzadas preñadas (~510 kg) en pastizal natural de invierno, 3 inviernos (2009–12), 3 potreros por tratamiento (65–75 vacas/año), bebiendo agua fría (8,2 °C) o calentada con propano (31,1 °C). Las de agua tibia bebieron más en 2 de 3 inviernos (21,4 vs 14,7 y 26,2 vs 17,8 L/d; año 3 22,4 vs 26,0; resumen: +30%), pero el cambio de peso de la vaca (5,1 vs 9,4 kg, P=0,11), la condición corporal (4,6 ambas), el peso al nacer (38 vs 36 kg), al destete (185 vs 186 kg), el intervalo entre partos y la preñez (92 vs 89%) no difirieron (Tabla 9). El agua fría bajó la temperatura del rumen más a menudo (bajo 38 °C 9,4 vs 1,5% de las lecturas) pero la digestión de fibra fue igual (58,9 vs 57,5%).",
+     "simple": "Calentar el agua de invierno a 31 °C hizo que las vacas bebieran hasta 30% más — y no ganaron nada: mismo peso, condición, peso del ternero y preñez en 3 inviernos. Beber más no es la meta; tener suficiente agua limpia sí.",
+     "analogy": "Como llenar más el tanque del camión — si ya tenía combustible para el viaje, no llega más rápido.",
+     "chart": {
+      "title": "Agua fría (8 °C) vs calentada (31 °C), 3 inviernos",
+      "labels": [
+       "Agua L/d fría",
+       "Agua L/d tibia",
+       "Destete kg fría",
+       "Destete kg tibia",
+       "Preñez % fría",
+       "Preñez % tibia"
+      ]
+     },
+     "apply": {
+      "finca": "No pagues por cambiar la temperatura del agua; invierte en acceso (bebederos cerca del pasto) y calidad (Willms, Bica) — eso movió la ganancia, la temperatura no.",
+      "dairy": "En vacas en ordeño el consumo de agua sí pesa más (la leche es ~87% agua) — este resultado en vacas de carne no las cubre.",
+      "broker": "",
+      "msc": "Buen ejemplo de un intermedio 'significativo' (consumo +30%) sin efecto productivo — revisa siempre el resultado que paga."
+     },
+     "links": [
+      "Choca con la lectura fácil de Willms 2002/Lardner 2005 (beber más → ganar más): allí movieron la ganancia el acceso y la limpieza; aquí beber más por el calor no dio nada.",
+      "Coincide con Lopez 2016 (agua salada bajó el consumo 22% sin perder GMD): cambios de consumo solos no predicen el rendimiento."
+     ],
+     "quiz": [
+      {
+       "q": "¿Qué pasó con el peso al destete cuando las vacas bebieron agua calentada?",
+       "options": [
+        "Nada (185 vs 186 kg)",
+        "+20 kg",
+        "−15 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Cuánto más bebieron las vacas con agua tibia (resumen)?",
+       "options": [
+        "+30%",
+        "+5%",
+        "+100%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "¿Adónde debe ir primero el dinero de agua de R?",
+       "options": [
+        "Acceso y fuente limpia",
+        "Calentar o enfriar el agua",
+        "A nada"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Calentar el agua de 8 a 31 °C con calentador de propano (invierno)",
+      "result": "+30% de consumo de agua; 0 cambio en peso de la vaca, condición, peso del ternero, intervalo entre partos o preñez",
+      "cost": "Calentador + propano no reportados; el resultado dice que la ganancia es cero, así que cualquier costo es pérdida",
+      "confidence": "media — 3 inviernos, 3 potreros/tratamiento (potrero = unidad), publicado en JAS; clima frío y solo Angus; la subida de consumo no fue constante (año 3 al revés)"
+     },
+     "nicaragua": {
+      "why": "Calentar agua no aplica en Nicaragua; la lección transferible es negativa: no inviertas en cambiar la temperatura del agua (ni enfriarla) para vacas de carne — pon el dinero en bebederos, distancia y fuentes limpias en Aposentillo; a La Cruz rara vez le falta agua."
+     },
+     "caveat": "Estudio de clima frío con Angus (mínimas medias −19 a −10 °C) y solo 3 potreros por tratamiento: 'sin cambio' tiene poca potencia, y el +30% de consumo sugiere que la temperatura/sombra del bebedero en la seca de Aposentillo podría importar — sin probar.",
+     "trial": ""
+    }
+   ]
+  },
+  "pt": {
+   "hook": "Olá R, árvores em faixas a 30 m não custaram nenhum ganho às novilhas (0,50–0,60 kg/dia igual, 10 anos, Embrapa) — até a copa passar de ~48% de sombra; aí o pasto aberto fez 15,7% mais kg/ha. Desbaste para ~30% de sombra e venda os mourões. E mais: em solo pobre em P, 22 kg P/ha deram 171 kg de capim por kg de P (30 já pagam — analise o solo antes), e aquecer a água no inverno fez as vacas beberem 30% mais sem ganhar nada.",
+   "prep": [
+    {
+     "topic": "Namíbia/Botsuana (6) — sal mineral/lambedouros em savana seca (EN), terceira vez: mudo para o ensaio de lambedouros estimulantes do rúmen de Botsuana",
+     "why": "Seca longa = o mais parecido com Aposentillo; suplementação com % de parição e peso é acionável para o R.",
+     "found": "Registro na Cambridge (Animal Science) do ensaio de Botsuana; tese Roodt 2012 ainda só com resumo.",
+     "next": "Abrir o ensaio de Botsuana; guardar g/dia de lambedouro, % de parição, kg PV com vs sem, custo por cabeça. Descartar se só houver resumo sem números.",
+     "sources": [
+      {
+       "t": "Rumen-stimulatory licks, Botswana (Animal Science)",
+       "u": "https://cambridge.org/core/journals/animal-science/article/effects-of-rumen-stimulatory-licks-on-reproductive-performance-and-liveweight-gain-of-beef-cattle-in-botswana/AEDDA7C12C10AFB3C714143564C9AB34"
+      },
+      {
+       "t": "Roodt 2012, UP thesis",
+       "u": "https://repository.up.ac.za/handle/2263/29621"
+      }
+     ]
+    },
+    {
+     "topic": "África do Sul (7) — adensamento de arbustos: raleio/limpeza e capacidade de suporte ou ganho do gado (EN)",
+     "why": "Pastagens nativas e controle de arbustos é o tema menos coberto (4 linhas); os pastos secos de Aposentillo também brigam com a rebrota lenhosa.",
+     "found": "Artigo BMC Ecology 2005 e tese da UFS encontrados na busca.",
+     "next": "Guardar MS de capim/ha ou capacidade de suporte (ha/UA) antes vs depois do raleio, ganho se houver, custo por ha de limpeza.",
+     "sources": [
+      {
+       "t": "BMC Ecology 5:4 (2005)",
+       "u": "https://bmcecol.biomedcentral.com/counter/pdf/10.1186/1472-6785-5-4"
+      },
+      {
+       "t": "UFS scholar bitstream 6c595ca7",
+       "u": "https://scholar.ufs.ac.za/bitstreams/6c595ca7-07a5-42c9-8a98-c3a369dff909/download"
+      }
+     ]
+    },
+    {
+     "topic": "México (10) — qualidade da água de bebida e ganho no trópico seco (ES), ainda sem cobertura em bovinos",
+     "why": "Água tem 7 linhas e nenhuma do trópico seco latino; os poços e açudes de Aposentillo na seca são a pergunta real.",
+     "found": "Teses no repositório da UNAM e tese UAS Ureña Zatarain encontradas na busca.",
+     "next": "Guardar STD/sais ou contaminação, L/animal/dia, GMD ou leite com água limpa vs suja, custo de limpeza/tratamento.",
+     "sources": [
+      {
+       "t": "UAS thesis Ureña Zatarain",
+       "u": "https://cca.uas.edu.mx/images/posgrado/Tesis/COHORTE%202020-2022/TESIS%20MCA-URE%C3%91A%20ZATARAIN%20MAR%C3%8DA%20FERNANDA.pdf"
+      },
+      {
+       "t": "UNAM thesis 0605918",
+       "u": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000605918/3/0605918.pdf"
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "finding": "Faixas de árvores (4 linhas em 3×3 m, faixas a 30 m, 342 árvores/ha plantadas em 1997; desbastadas para 81 árvores/ha em 2016, sobretudo Eucalyptus grandis + Acacia mangium + Mimosa artemisiana) em Brachiaria decumbens vs braquiária a pleno sol, encosta de 30%, solo ácido e pobre em P. Novilhas Holandês×Gir (~200 kg), sem suplemento, águas 2002–2007 (sombra ~28%) e 2011–2016 (sombra ~48%), blocos casualizados, 3 repetições de piquete, 9 novilhas testadoras/sistema. GMD 0,502–0,601 kg/d sem diferença entre sistemas em nenhum período; com 28% de sombra a massa de forragem foi igual, mas com 48% o pasto aberto teve mais forragem, mais lotação e 15,7% mais ganho por hectare; a PB do capim foi maior sob as árvores só em 2011–16 (igual em 2002–07). Relatório anterior no mesmo local (Paciullo e Castro 2006, BOP 20, 2003–04): 467 g/d médio, 309 seca / 625 águas, 637 vs 612 g/d nas águas SSP vs aberto (NS), lotação 0,87 vs 0,89 UA/ha na seca; as árvores deram 400 mourões + 54 m³ de lenha + 12 postes ≈ R$7.020.",
+     "simple": "Árvores em faixas a 30 m não mudaram o ganho das novilhas (0,50–0,60 kg/dia igual). Quando a copa passou de ~48% de sombra, o pasto aberto produziu 16% mais quilos por hectare. Mantenha a sombra perto de 30% desbastando — e venda os mourões.",
+     "analogy": "Como um telhado no quintal: um pergolado tira o calor sem matar as plantas; uma laje mata.",
+     "chart": {
+      "title": "Ganho por hectare, árvores vs pasto aberto, por nível de sombra (aberto = 100)",
+      "labels": [
+       "~28% sombra: árvores",
+       "~28% sombra: aberto",
+       "~48% sombra: árvores",
+       "~48% sombra: aberto"
+      ]
+     },
+     "apply": {
+      "finca": "Aposentillo: plante árvores madeireiras/leguminosas em faixas a ~30 m em nível; desbaste quando a sombra sobre o capim passar de ~30% (por volta do ano 6–8); mourões e lenha pagam parte das cercas.",
+      "dairy": "Recriar novilhas em pasto arborizado não custa ganho por cabeça, então a sombra para novilhas sai de graça; o ganho apareceu em vacas em lactação (Matiguás, +0,9 L).",
+      "broker": "Uma fazenda com faixas madeireiras bem espaçadas carrega o mesmo gado mais um ativo de madeira — conte isso ao avaliar a terra.",
+      "msc": "Dez anos, blocos casualizados, dois níveis de sombra no mesmo local — uma dose-resposta limpa de sombra."
+     },
+     "links": [
+      "Concorda com Carneiro 2023 (Paraná): eucalipto denso (238 árvores/ha) cortou o ganho/ha em 41% — aqui a perda só apareceu com ~48% de sombra.",
+      "Bate com Matiguás (Nicarágua): 22–30% de cobertura arbórea subiu o leite na seca — os dois apontam para sombra moderada, não dossel fechado."
+     ],
+     "quiz": [
+      {
+       "q": "Quanto mudou o ganho diário das novilhas sob as faixas de árvores?",
+       "options": [
+        "Sem mudança significativa (0,50–0,60 kg/dia nos dois)",
+        "+25%",
+        "−30%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Com ~48% de sombra, quanto mais ganho por hectare deu o pasto aberto?",
+       "options": [
+        "+15,7%",
+        "+2%",
+        "+60%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Que decisão de fazenda sai disso?",
+       "options": [
+        "Desbastar para manter a sombra perto de 30%",
+        "Plantar o máximo de árvores possível",
+        "Tirar todas as árvores"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Faixas de árvores madeireiras/leguminosas (342 → 81 árvores/ha em 19 anos) em braquiária, sombra ~30%",
+      "result": "Mesmo ganho das novilhas (0,50–0,60 kg/d); ganho/ha igual com ~28% de sombra, −15,7% com ~48%; madeira: 400 mourões + 54 m³ de lenha + 12 postes (R$7.020, 2006)",
+      "cost": "Custo das árvores não relatado; estimativa NI US$300–600/ha em mudas, plantio e proteção (estimativa)",
+      "confidence": "média (baixada por The Skeptic) — blocos casualizados, 3 repetições, 10 estações chuvosas; mas só águas, números em parte lidos de figuras, uma só encosta"
+     },
+     "nicaragua": {
+      "why": "Aposentillo (seca longa): faixas de árvores dão sombra e mourões sem perder ganho se desbastadas; escolha espécies resistentes à seca (acácia, gliricídia, madeireiras nativas). La Cruz (muito úmida, nublada): o capim perde luz mais rápido — mantenha a sombra ainda mais baixa (~20–25%) e faixas mais largas."
+     },
+     "caveat": "Ensaio só das águas numa encosta fresca (17–24 °C) com novilhas leiteiras mestiças: a competição por água entre árvores e capim na seca de Aposentillo, e lama/parasitas sob sombra em La Cruz, nunca foram testadas — a meta de 30% não está validada lá.",
+     "trial": "Meça a sombra com um app de luxímetro em cada piquete arborizado todo março; desbaste onde passar de ~30%, e pese 10 novilhas em piquetes arborizados vs abertos a cada 30 dias."
+    },
+    {
+     "finding": "Revisão de ensaios replicados no Pampa argentino com pastagens de leguminosas (alfafa, lotus, trevos com festuca). Balcarce, 3 anos: 0 / 22 / 44 kg P/ha → 9.200 / 12.970 / 17.039 kg MS/ha acumulados, 171 e 178 kg MS por kg de P (Tabela 4); Entre Ríos base alfafa: 0 vs 32 kg P → 4.094 vs 7.321 kg MS/ha; entre ensaios ~70–410 kg MS/kg P (maior em doses baixas). P crítico no solo: 26 ppm Bray-1 para alfafa, 23 ppm para 90% do máximo em pastagens consorciadas (Quintero 1995). Economia: com P a US$1,60/kg e carne a US$0,80/kg (15 kg MS por kg de carne), o P paga quando a resposta passa de 30 kg MS por kg de P. 400 kg de carne/ha retiram só ~3 kg P/ha (6,8 g P/kg de carne).",
+     "simple": "Em solos do Pampa pobres em P, 22 kg de fósforo por hectare deram +3,8 t de forragem em 3 anos — 171 kg de capim por kg de P, quando 30 bastavam para pagar. Analise o solo antes: a resposta some acima de ~23–26 ppm.",
+     "analogy": "Como consertar o elo mais fraco da corrente — em solo pobre em P, tudo o mais espera o fósforo.",
+     "chart": {
+      "title": "Forragem em 3 anos por dose de P (Balcarce, kg MS/ha)",
+      "labels": [
+       "0 kg P",
+       "22 kg P",
+       "44 kg P"
+      ]
+     },
+     "apply": {
+      "finca": "Faça análise de P Bray nos piquetes que vai melhorar nas duas fazendas; onde o P for muito baixo e você semear leguminosas (amendoim forrageiro, Cratylia, leucena), coloque o P no plantio primeiro — é o insumo que mais devolve por dólar.",
+      "dairy": "Pastos com leguminosa + P = proteína mais barata para vacas em lactação (um artigo complementar do Uruguai, Morón/INIA, dá ~1 L de leite por 1–1,2 kg MS de leguminosa — não está nesta revisão, contexto).",
+      "broker": "O P Bray e o pH da análise de solo dizem se uma terra barata é barata por um motivo que se conserta.",
+      "msc": "Mostra o método do ponto de equilíbrio: kg MS por kg de nutriente vs relação de preços — serve para N, K ou calcário."
+     },
+     "links": [
+      "Concorda com Euclides 1997 (Campo Grande): calcário + P em solo muito pobre (1,7–7 ppm) subiu 43% o PV/ha — o P paga mais onde está mais baixo.",
+      "Complementa Lenzi 2009: leguminosas substituem N, mas só se tiverem P."
+     ],
+     "quiz": [
+      {
+       "q": "Quantos kg de forragem por kg de P deram 22 kg P/ha em Balcarce?",
+       "options": [
+        "171 kg MS",
+        "30 kg MS",
+        "1.000 kg MS"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Acima de que P no solo (Bray-1) a alfafa quase para de responder?",
+       "options": [
+        "~26 ppm",
+        "~5 ppm",
+        "~80 ppm"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Antes de comprar P para um piquete, o que você faz primeiro?",
+       "options": [
+        "Análise de P Bray",
+        "Dobrar a lotação",
+        "Comprar ureia"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "22 kg P/ha (~110 kg de superfosfato triplo) no plantio em solo pobre em P (<12 ppm Bray)",
+      "result": "+3.770 kg MS/ha em 3 anos (+41%); 171 kg MS/kg P vs 30 para empatar; ≈ +250 kg de carne/ha em 3 anos se tudo for comido a 15 kg MS/kg carne (estimativa)",
+      "cost": "US$1,60/kg P (2006) ≈ US$35/ha; estimativa NI ~US$90–120/ha por 110 kg de SFT na fazenda (estimativa)",
+      "confidence": "baixa-média — revisão de extensão (E) citando ensaios argentinos replicados; pastagens temperadas com leguminosas; nenhum animal pesado; tabela em parte ambígua"
+     },
+     "nicaragua": {
+      "why": "A regra se transfere (analisar o solo, P primeiro em solos muito pobres, sobretudo com leguminosas), mas os números vêm de alfafa/trevo temperados, que pedem mais P que a braquiária. La Cruz: solos caribenhos ácidos e lavados provavelmente pobres em P — analise antes de semear leguminosas. Aposentillo: solos vulcânicos do Pacífico podem fixar P — analise antes."
+     },
+     "caveat": "Calibrado em solos do Pampa quase neutros com alfafa: os solos ácidos que fixam P de La Cruz podem precisar de calcário antes e responder bem menos — e não se mediu peso vivo nem lucro.",
+     "trial": "Analise 4 piquetes; no de P mais baixo, aduba metade com 100 kg SFT/ha e deixa a outra sem nada; corte 4 quadros de 1 m² por metade aos 45 e 90 dias de chuva."
+    },
+    {
+     "finding": "Vacas Angus cruzadas prenhes (~510 kg) em pastagem nativa de inverno, 3 invernos (2009–12), 3 piquetes por tratamento (65–75 vacas/ano), bebendo água fria (8,2 °C) ou aquecida a propano (31,1 °C). As de água morna beberam mais em 2 de 3 invernos (21,4 vs 14,7 e 26,2 vs 17,8 L/d; ano 3 22,4 vs 26,0; resumo: +30%), mas a variação de peso da vaca (5,1 vs 9,4 kg, P=0,11), o escore corporal (4,6 ambas), o peso ao nascer (38 vs 36 kg), à desmama (185 vs 186 kg), o intervalo entre partos e a prenhez (92 vs 89%) não diferiram (Tabela 9). A água fria baixou a temperatura do rúmen mais vezes (abaixo de 38 °C 9,4 vs 1,5% das leituras), mas a digestão da fibra foi igual (58,9 vs 57,5%).",
+     "simple": "Aquecer a água de inverno a 31 °C fez as vacas beberem até 30% mais — e não ganharam nada: mesmo peso, escore, peso do bezerro e prenhez em 3 invernos. Beber mais não é a meta; ter água limpa suficiente é.",
+     "analogy": "Como encher mais o tanque do caminhão — se já tinha combustível para a viagem, não chega mais rápido.",
+     "chart": {
+      "title": "Água fria (8 °C) vs aquecida (31 °C), 3 invernos",
+      "labels": [
+       "Água L/d fria",
+       "Água L/d morna",
+       "Desmama kg fria",
+       "Desmama kg morna",
+       "Prenhez % fria",
+       "Prenhez % morna"
+      ]
+     },
+     "apply": {
+      "finca": "Não pague para mudar a temperatura da água; invista em acesso (bebedouros perto do pasto) e qualidade (Willms, Bica) — isso mexeu no ganho, a temperatura não.",
+      "dairy": "Em vacas em lactação o consumo de água pesa mais (o leite é ~87% água) — este resultado em vacas de corte não as cobre.",
+      "broker": "",
+      "msc": "Bom exemplo de um intermediário 'significativo' (consumo +30%) sem efeito produtivo — confira sempre o resultado que paga."
+     },
+     "links": [
+      "Choca com a leitura fácil de Willms 2002/Lardner 2005 (beber mais → ganhar mais): lá, acesso e limpeza mexeram no ganho; aqui, beber mais pelo calor não deu nada.",
+      "Concorda com Lopez 2016 (água salobra cortou o consumo 22% sem perder GMD): mudanças de consumo sozinhas não preveem desempenho."
+     ],
+     "quiz": [
+      {
+       "q": "O que aconteceu com o peso à desmama quando as vacas beberam água aquecida?",
+       "options": [
+        "Nada (185 vs 186 kg)",
+        "+20 kg",
+        "−15 kg"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quanto mais beberam as vacas com água morna (resumo)?",
+       "options": [
+        "+30%",
+        "+5%",
+        "+100%"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Para onde deve ir primeiro o dinheiro de água do R?",
+       "options": [
+        "Acesso e fonte limpa",
+        "Aquecer ou resfriar a água",
+        "Para nada"
+       ],
+       "a": 0
+      }
+     ],
+     "impact": {
+      "input": "Aquecer a água de 8 para 31 °C com aquecedor a propano (inverno)",
+      "result": "+30% de consumo de água; 0 mudança no peso da vaca, escore, peso do bezerro, intervalo entre partos ou prenhez",
+      "cost": "Aquecedor + propano não relatados; o resultado diz que o ganho é zero, então qualquer custo é prejuízo",
+      "confidence": "média — 3 invernos, 3 piquetes/tratamento (piquete = unidade), publicado no JAS; clima frio e só Angus; a alta de consumo não foi constante (ano 3 ao contrário)"
+     },
+     "nicaragua": {
+      "why": "Aquecer água não se aplica na Nicarágua; a lição transferível é negativa: não invista em mudar a temperatura da água (nem resfriar) para vacas de corte — coloque o dinheiro em bebedouros, distância e fontes limpas em Aposentillo; em La Cruz raramente falta água."
+     },
+     "caveat": "Estudo de clima frio com Angus (mínimas médias −19 a −10 °C) e só 3 piquetes por tratamento: 'sem mudança' tem pouco poder, e o +30% de consumo sugere que a temperatura/sombra do bebedouro na seca de Aposentillo poderia importar — não testado.",
+     "trial": ""
+    }
+   ]
+  }
+ }
+}
